@@ -5,3 +5,6 @@ dist/
 __pycache__/
 *.pyc
 .DS_Store
+
+# raw figure drawings (large PNGs; WebP copies live in content/figures/img)
+research/figures/*-rasmlar/
