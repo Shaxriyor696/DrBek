@@ -4,24 +4,16 @@
  "order": 1,
  "titleUz": "Moddalarning hujayra membranasi orqali taşilişi",
  "titleOriginal": "Transport of Substances Through Cell Membranes",
- "subtitle": "*Transport of Substances Through Cell Membranes* · II bölim · PDF 51–62 (kitob 46–57)",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (4), Netter (2), Costanzo (1), Boron (5)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 4,
   "unit": "II",
-  "pdfPages": [
-   51,
-   62
-  ],
-  "printedPages": [
-   46,
-   57
-  ],
-  "notesFile": "guyton-notes/ch04-transport-of-substances-through-cell-membranes.md",
-  "summaryFile": "guyton-notes/summaries/ch04.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (4), Netter (2), Costanzo (1), Boron (5)"
  },
  "pdfPages": [
   51,
@@ -33,258 +25,201 @@
  ],
  "outline": [
   {
-   "level": 1,
-   "title": "THE CELL MEMBRANE IS A LIPID BILAYER WITH CELL MEMBRANE TRANSPORT PROTEINS",
-   "pdfPage": 51,
-   "printedPage": "46",
-   "id": "ch04-h-the-cell-membrane-is-a-lipid-bilayer-with-cell-membrane-tran"
+   "level": 2,
+   "title": "Nima uçun hujayra içi va taşqarisi bir xil emas",
+   "id": "ch04-nima-uc-un-hujayra-ic-i-va-tas-qarisi-bir-xil-emas"
   },
   {
    "level": 2,
-   "title": "“Diffusion” Versus “Active Transport”",
-   "pdfPage": 52,
-   "printedPage": "47",
-   "id": "ch04-h-diffusion-versus-active-transport"
-  },
-  {
-   "level": 1,
-   "title": "DIFFUSION",
-   "pdfPage": 52,
-   "printedPage": "47",
-   "id": "ch04-h-diffusion"
+   "title": "Membrana — lipid qöş qavat va taşuvçi oqsillar",
+   "id": "ch04-membrana-lipid-qo-s-qavat-va-tas-uvc-i-oqsillar"
   },
   {
    "level": 2,
-   "title": "DIFFUSION THROUGH THE CELL MEMBRANE",
-   "pdfPage": 52,
-   "printedPage": "47",
-   "id": "ch04-h-diffusion-through-the-cell-membrane"
+   "title": "Diffuziya",
+   "id": "ch04-diffuziya"
   },
   {
    "level": 3,
-   "title": "Diffusion of Lipid-Soluble Substances Through the Lipid Bilayer",
-   "pdfPage": 52,
-   "printedPage": "47",
-   "id": "ch04-h-diffusion-of-lipid-soluble-substances-through-the-lipid-bila"
+   "title": "Membrana orqali diffuziya: oddiy va yengillaştirilgan",
+   "id": "ch04-membrana-orqali-diffuziya-oddiy-va-yengillas-tirilgan"
   },
   {
    "level": 3,
-   "title": "Diffusion of Water and Other Lipid-Insoluble Molecules Through Protein Channels",
-   "pdfPage": 52,
-   "printedPage": "47",
-   "id": "ch04-h-diffusion-of-water-and-other-lipid-insoluble-molecules-throu"
+   "title": "Lipid qavat orqali diffuziya",
+   "id": "ch04-lipid-qavat-orqali-diffuziya"
+  },
+  {
+   "level": 3,
+   "title": "Suvning membrana orqali ötişi va akvaporinlar",
+   "id": "ch04-suvning-membrana-orqali-o-tis-i-va-akvaporinlar"
   },
   {
    "level": 2,
-   "title": "DIFFUSION THROUGH PROTEIN PORES AND CHANNELS—SELECTIVE PERMEABILITY AND “GATING” OF CHANNELS",
-   "pdfPage": 53,
-   "printedPage": "48",
-   "id": "ch04-h-diffusion-through-protein-pores-and-channels-selective-perme"
+   "title": "Oqsil teşiklari va kanallar: tanlovçanlik va darvozalar",
+   "id": "ch04-oqsil-tes-iklari-va-kanallar-tanlovc-anlik-va-darvozalar"
   },
   {
    "level": 3,
-   "title": "Selective Permeability of Protein Channels",
-   "pdfPage": 53,
-   "printedPage": "48",
-   "id": "ch04-h-selective-permeability-of-protein-channels"
+   "title": "Tanlovçanlik: kaliy kanali misolida",
+   "id": "ch04-tanlovc-anlik-kaliy-kanali-misolida"
   },
   {
    "level": 3,
-   "title": "Gating of Protein Channels",
-   "pdfPage": 54,
-   "printedPage": "49",
-   "id": "ch04-h-gating-of-protein-channels"
+   "title": "Darvozalar: kanal qanday oçiladi va yopiladi",
+   "id": "ch04-darvozalar-kanal-qanday-oc-iladi-va-yopiladi"
   },
   {
    "level": 3,
-   "title": "Open-State Versus Closed-State of Gated Channels",
-   "pdfPage": 54,
-   "printedPage": "49",
-   "id": "ch04-h-open-state-versus-closed-state-of-gated-channels"
-  },
-  {
-   "level": 3,
-   "title": "Patch Clamp Method for Recording Ion Current Flow Through Single Channels",
-   "pdfPage": 54,
-   "printedPage": "49",
-   "id": "ch04-h-patch-clamp-method-for-recording-ion-current-flow-through-si"
+   "title": "Yagona kanal toki: “hammasi yoki heç narsa”",
+   "id": "ch04-yagona-kanal-toki-hammasi-yoki-hec-narsa"
   },
   {
    "level": 2,
-   "title": "FACILITATED DIFFUSION REQUIRESMEMBRANE CARRIER PROTEINS",
-   "pdfPage": 55,
-   "printedPage": "50",
-   "id": "ch04-h-facilitated-diffusion-requiresmembrane-carrier-proteins"
+   "title": "Yengillaştirilgan diffuziya — taşuvçi oqsillar yordamida",
+   "id": "ch04-yengillas-tirilgan-diffuziya-tas-uvc-i-oqsillar-yordamida"
+  },
+  {
+   "level": 3,
+   "title": "Töyiniş — asosiy farq",
+   "id": "ch04-to-yinis-asosiy-farq"
+  },
+  {
+   "level": 3,
+   "title": "Taşuvçi qanday işlaydi",
+   "id": "ch04-tas-uvc-i-qanday-is-laydi"
+  },
+  {
+   "level": 3,
+   "title": "Glyukoza taşuvçilari (GLUT)",
+   "id": "ch04-glyukoza-tas-uvc-ilari-glut"
   },
   {
    "level": 2,
-   "title": "FACTORS THAT AFFECT NET RATE OF DIFFUSION",
-   "pdfPage": 56,
-   "printedPage": "51",
-   "id": "ch04-h-factors-that-affect-net-rate-of-diffusion"
+   "title": "Diffuziyaning sof tezligiga ta’sir etuvçi omillar",
+   "id": "ch04-diffuziyaning-sof-tezligiga-ta-sir-etuvc-i-omillar"
   },
   {
    "level": 3,
-   "title": "Net Diffusion Rate Is Proportional to the Concentration Difference Across a Membrane",
-   "pdfPage": 56,
-   "printedPage": "51",
-   "id": "ch04-h-net-diffusion-rate-is-proportional-to-the-concentration-diff"
+   "title": "1. Konsentratsiyalar farqi",
+   "id": "ch04-1-konsentratsiyalar-farqi"
   },
   {
    "level": 3,
-   "title": "Membrane Electrical Potential and Diffusion ofIons—The “Nernst Potential”",
-   "pdfPage": 56,
-   "printedPage": "51",
-   "id": "ch04-h-membrane-electrical-potential-and-diffusion-ofions-the-nerns"
+   "title": "2. Elektr potensiali farqi",
+   "id": "ch04-2-elektr-potensiali-farqi"
   },
   {
    "level": 3,
-   "title": "Effect of a Pressure Difference Across the Membrane",
-   "pdfPage": 57,
-   "printedPage": "52",
-   "id": "ch04-h-effect-of-a-pressure-difference-across-the-membrane"
+   "title": "3. Bosim farqi",
+   "id": "ch04-3-bosim-farqi"
   },
   {
    "level": 2,
-   "title": "OSMOSIS ACROSS SELECTIVELY PERMEABLE MEMBRANES—“NETDIFFUSION” OF WATER",
-   "pdfPage": 57,
-   "printedPage": "52",
-   "id": "ch04-h-osmosis-across-selectively-permeable-membranes-netdiffusion-"
+   "title": "Osmos — suvning “sof diffuziyasi”",
+   "id": "ch04-osmos-suvning-sof-diffuziyasi"
   },
   {
    "level": 3,
-   "title": "Osmotic Pressure",
-   "pdfPage": 57,
-   "printedPage": "52",
-   "id": "ch04-h-osmotic-pressure"
+   "title": "Osmotik bosim",
+   "id": "ch04-osmotik-bosim"
   },
   {
-   "level": 4,
-   "title": "Importance of Number of Osmotic Particles (Molar Concentration) in Determining Osmotic Pressure",
-   "pdfPage": 58,
-   "printedPage": "53",
-   "id": "ch04-h-importance-of-number-of-osmotic-particles-molar-concentratio"
+   "level": 3,
+   "title": "Osmol, osmolyallik va osmolyarlik",
+   "id": "ch04-osmol-osmolyallik-va-osmolyarlik"
   },
   {
-   "level": 4,
-   "title": "Osmolality—The Osmole",
-   "pdfPage": 58,
-   "printedPage": "53",
-   "id": "ch04-h-osmolality-the-osmole"
+   "level": 3,
+   "title": "Osmotik bosimni hisoblaş",
+   "id": "ch04-osmotik-bosimni-hisoblas"
   },
   {
-   "level": 4,
-   "title": "Relationship of Osmolality to Osmotic Pressure",
-   "pdfPage": 58,
-   "printedPage": "53",
-   "id": "ch04-h-relationship-of-osmolality-to-osmotic-pressure"
-  },
-  {
-   "level": 4,
-   "title": "The Term Osmolarity",
-   "pdfPage": 58,
-   "printedPage": "53",
-   "id": "ch04-h-the-term-osmolarity"
-  },
-  {
-   "level": 1,
-   "title": "ACTIVE TRANSPORT OF SUBSTANCES THROUGH MEMBRANES",
-   "pdfPage": 58,
-   "printedPage": "53",
-   "id": "ch04-h-active-transport-of-substances-through-membranes"
+   "level": 3,
+   "title": "Samarali osmotik bosim va toniklik",
+   "id": "ch04-samarali-osmotik-bosim-va-toniklik"
   },
   {
    "level": 2,
-   "title": "Primary Active Transport and Secondary Active Transport",
-   "pdfPage": 59,
-   "printedPage": "54",
-   "id": "ch04-h-primary-active-transport-and-secondary-active-transport"
+   "title": "Faol taşiş",
+   "id": "ch04-faol-tas-is"
   },
   {
    "level": 2,
-   "title": "PRIMARY ACTIVE TRANSPORT",
-   "pdfPage": 59,
-   "printedPage": "54",
-   "id": "ch04-h-primary-active-transport"
+   "title": "Birlamçi faol taşiş",
+   "id": "ch04-birlamc-i-faol-tas-is"
   },
   {
    "level": 3,
-   "title": "Sodium-Potassium Pump Transports Sodium Ions Out of Cells and Potassium Ions into Cells",
-   "pdfPage": 59,
-   "printedPage": "54",
-   "id": "ch04-h-sodium-potassium-pump-transports-sodium-ions-out-of-cells-an"
-  },
-  {
-   "level": 4,
-   "title": "The Na+-K+ Pump Is Important for Controlling Cell Volume",
-   "pdfPage": 59,
-   "printedPage": "54",
-   "id": "ch04-h-the-na-k-pump-is-important-for-controlling-cell-volume"
-  },
-  {
-   "level": 4,
-   "title": "Electrogenic Nature of the Na+-K+ Pump",
-   "pdfPage": 60,
-   "printedPage": "55",
-   "id": "ch04-h-electrogenic-nature-of-the-na-k-pump"
+   "title": "Natriy-kaliy nasosi (Na⁺/K⁺-ATPaza)",
+   "id": "ch04-natriy-kaliy-nasosi-na-k-atpaza"
   },
   {
    "level": 3,
-   "title": "Primary Active Transport of Calcium Ions",
-   "pdfPage": 60,
-   "printedPage": "55",
-   "id": "ch04-h-primary-active-transport-of-calcium-ions"
+   "title": "Nasos hujayra hajmini saqlaydi",
+   "id": "ch04-nasos-hujayra-hajmini-saqlaydi"
   },
   {
    "level": 3,
-   "title": "Primary Active Transport of Hydrogen Ions",
-   "pdfPage": 60,
-   "printedPage": "55",
-   "id": "ch04-h-primary-active-transport-of-hydrogen-ions"
+   "title": "Nasos elektrogen",
+   "id": "ch04-nasos-elektrogen"
   },
   {
    "level": 3,
-   "title": "Energetics of Primary Active Transport",
-   "pdfPage": 60,
-   "printedPage": "55",
-   "id": "ch04-h-energetics-of-primary-active-transport"
+   "title": "Kalsiy nasoslari",
+   "id": "ch04-kalsiy-nasoslari"
+  },
+  {
+   "level": 3,
+   "title": "Vodorod ionlari nasoslari",
+   "id": "ch04-vodorod-ionlari-nasoslari"
+  },
+  {
+   "level": 3,
+   "title": "Faol taşiş energetikasi",
+   "id": "ch04-faol-tas-is-energetikasi"
   },
   {
    "level": 2,
-   "title": "SECONDARY ACTIVE TRANSPORT—CO-TRANSPORT AND COUNTER-TRANSPORT",
-   "pdfPage": 60,
-   "printedPage": "55",
-   "id": "ch04-h-secondary-active-transport-co-transport-and-counter-transpor"
+   "title": "Ikkilamçi faol taşiş — kotransport va kontratransport",
+   "id": "ch04-ikkilamc-i-faol-tas-is-kotransport-va-kontratransport"
   },
   {
    "level": 3,
-   "title": "Co-Transport of Glucose and Amino Acids Along with Sodium Ions",
-   "pdfPage": 61,
-   "printedPage": "56",
-   "id": "ch04-h-co-transport-of-glucose-and-amino-acids-along-with-sodium-io"
+   "title": "Glyukoza va aminokislotalarning Na⁺ bilan kotransporti",
+   "id": "ch04-glyukoza-va-aminokislotalarning-na-bilan-kotransporti"
   },
   {
    "level": 3,
-   "title": "Sodium Counter-Transport of Calcium and Hydrogen Ions",
-   "pdfPage": 61,
-   "printedPage": "56",
-   "id": "ch04-h-sodium-counter-transport-of-calcium-and-hydrogen-ions"
+   "title": "Natriy bilan kontratransport: Ca²⁺ va H⁺",
+   "id": "ch04-natriy-bilan-kontratransport-ca2-va-h"
   },
   {
    "level": 2,
-   "title": "ACTIVE TRANSPORT THROUGH CELLULAR SHEETS",
-   "pdfPage": 62,
-   "printedPage": "57",
-   "id": "ch04-h-active-transport-through-cellular-sheets"
+   "title": "Hujayra qavati orqali faol taşiş",
+   "id": "ch04-hujayra-qavati-orqali-faol-tas-is"
+  },
+  {
+   "level": 2,
+   "title": "Xulosa",
+   "id": "ch04-xulosa"
+  },
+  {
+   "level": 2,
+   "title": "Özingizni tekşiring",
+   "id": "ch04-o-zingizni-teks-iring"
   }
  ],
  "objectives": [
-  "ECF va ICF tarkibi (Fig. 4-1, p.51)",
-  "Diffuziya",
-  "Sof diffuziya tezligiga ta’sir etuvchi omillar (Fig. 4-9)",
-  "Osmos",
-  "Faol transport",
-  "Hujayra qatlami orqali transport (Fig. 4-15, p.62)"
+  "Hujayra içi va taşqarisi suyuqliklari tarkibidagi asosiy farqlarni biliş",
+  "Diffuziya va faol taşiş orasidagi farqni tuşuntiriş",
+  "Oddiy va yengillaştirilgan diffuziyani, kanal va taşuvçi oqsillarni farqlaş",
+  "Kanal darvozalari (kuçlaniş va ligand bilan oçiliş) qanday işlaşini tuşuntiriş",
+  "Diffuziya tezligiga ta’sir etuvçi omillarni sanab beriş",
+  "Osmos, osmotik bosim, osmolyarlik va toniklik tuşunçalarini qöllay oliş",
+  "Na⁺/K⁺ nasosining tuzilişi, vazifalari va elektrogenligini tuşuntiriş",
+  "Birlamçi va ikkilamçi faol taşişni (kotransport, kontratransport) misollar bilan tuşuntiriş",
+  "Epiteliy qavati orqali moddalar qanday taşilişini tuşuntiriş"
  ],
  "blocks": {
   "simple": [
@@ -292,1739 +227,2131 @@
     "type": "heading",
     "level": 2,
     "text": "Asosiy ğoya",
-    "id": "ch04-s-0-asosiy-goya",
-    "bid": "ch04-u0"
+    "id": "ch04-asosiy-g-oya",
+    "bid": "ch04-s0"
    },
    {
     "type": "paragraph",
-    "text": "ECF va ICF tarkibi keskin farq qiladi va bu farqni membrana yaratadi. Lipid ikki qavati suvda eruvçi moddalarga tösiq; ötiş yöllari — lipid orqali (yoğda eruvçilar), **kanal oqsillari** va **taşuvçi oqsillar**. Ikki asosiy jarayon: **diffuziya** (kinetik energiya, gradient böylab) va **faol transport** (gradientga qarşi, qöşimça energiya).",
-    "bid": "ch04-u1"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "ECF va ICF tarkibi (Fig. 4-1, p.51)",
-    "id": "ch04-s-2-ecf-va-icf-tarkibi-fig-4-1-p-51",
-    "bid": "ch04-u2"
+    "text": "Hujayra içi va taşqarisi tarkibi har xil: **taşqarida Na⁺ va Cl⁻ köp, içkarida K⁺ köp**, Ca²⁺ esa hujayra içida ~10 000 marta kam. Bu farqlarni membrana orqali taşiş mexanizmlari yaratadi va saqlaydi.",
+    "bid": "ch04-s1"
    },
    {
     "type": "table",
     "header": [
      "",
-     "ECF",
-     "ICF"
+     "Taşqarida",
+     "Içkarida"
     ],
     "rows": [
      [
       "Na⁺",
-      "142 mEq/L",
-      "10"
+      "~142",
+      "~10"
      ],
      [
       "K⁺",
-      "4",
-      "140"
-     ],
-     [
-      "Ca²⁺",
-      "2,4",
-      "0,0001"
-     ],
-     [
-      "Mg²⁺",
-      "1,2",
-      "58"
+      "~4",
+      "~140"
      ],
      [
       "Cl⁻",
-      "103",
-      "4"
+      "~103",
+      "~4–10"
      ],
      [
-      "HCO₃⁻",
-      "24",
-      "10"
-     ],
-     [
-      "Fosfatlar",
-      "4",
-      "75"
-     ],
-     [
-      "SO₄²⁻",
-      "1",
-      "2"
-     ],
-     [
-      "Glyukoza",
-      "90 mg/dl",
-      "0–20"
-     ],
-     [
-      "Aminokislotalar",
-      "30 mg/dl",
-      "200"
-     ],
-     [
-      "Lipidlar",
-      "0,5 g/dl",
-      "2–95"
-     ],
-     [
-      "PO₂",
-      "35 mm Hg",
-      "20"
-     ],
-     [
-      "PCO₂",
-      "46",
-      "50"
-     ],
-     [
-      "pH",
-      "7,4",
-      "7,0"
-     ],
-     [
-      "Oqsillar",
-      "2 g/dl",
-      "16"
+      "Osmolyarlik",
+      "~290",
+      "~290"
      ]
     ],
-    "bid": "ch04-u3"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-01",
-    "bid": "ch04-u4"
+    "bid": "ch04-s2"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Diffuziya (p.52–55)",
-    "pdfPages": [
-     52,
-     55
+    "text": "Taşiş turlari",
+    "id": "ch04-tas-is-turlari",
+    "bid": "ch04-s3"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-01",
+    "bid": "ch04-s4"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Turi",
+     "Energiya",
+     "Taşuvçi",
+     "Misol"
     ],
-    "id": "ch04-s-5-diffuziya-p-52-55",
-    "bid": "ch04-u5"
+    "rows": [
+     [
+      "Oddiy diffuziya",
+      "yöq",
+      "yöq",
+      "O₂, CO₂, suv (akvaporin), ionlar (kanal)"
+     ],
+     [
+      "Yengillaştirilgan diffuziya",
+      "yöq",
+      "bor",
+      "glyukoza (GLUT)"
+     ],
+     [
+      "Birlamçi faol",
+      "ATP",
+      "nasos",
+      "Na⁺/K⁺-ATPaza, Ca²⁺-ATPaza, H⁺/K⁺-ATPaza"
+     ],
+     [
+      "Ikkilamçi faol",
+      "Na⁺ gradiyenti",
+      "bor",
+      "SGLT, NKCC, Na⁺/Ca²⁺, Na⁺/H⁺"
+     ]
+    ],
+    "bid": "ch04-s5"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kanallar",
+    "id": "ch04-kanallar",
+    "bid": "ch04-s6"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Molekulalar soniyasiga minglab marta töqnaşib tartibsiz harakatlanadi (“issiqlik”).",
+      "text": "Selektivlik filtri faqat ma’lum ionni ötkazadi (K⁺ kanali K⁺ ni Na⁺ dan ~1000 marta oson ötkazadi).",
       "depth": 0
      },
      {
-      "text": "**Oddiy diffuziya** — taşuvçisiz: (1) lipid qavati orqali — tezlik yoğda eruvçanlikka proporsional (O₂, N₂, CO₂, spirtlar; O₂ hujayra içiga “membranasi yöqdek” kiradi); (2) suvli kanallar orqali.",
+      "text": "Darvozalar: **kuçlaniş** bilan (Na⁺, K⁺ kanallari) va **ligand** bilan (atsetilxolin retseptori) oçiladi.",
       "depth": 0
      },
      {
-      "text": "Suv: **akvaporinlar** (≥13 tur; bitta qatorda ötkazadi, gidratlangan ionlarni ötkazmaydi; AQP-2 ziçligi fiziologik özgaradi — 28, 76-boblar). Eritrotsit membranasidan har soniyada hujayra hajmidan ~100 marta köp suv har yönalişda ötadi. Moçevina diametri suvdan 20% katta, lekin ~1000 marta sekin ötadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Kanallar** xossalari: (1) tanlovçanlik, (2) darvoza (gating).",
-      "depth": 0
-     },
-     {
-      "text": "**K⁺ kanali** (Fig. 4-4): 4 subbirlik, **selektiv filtr** karbonil kislorodlari bilan qoplangan — K⁺ gidrat qobiğini taşlaydi; Na⁺ juda kiçik, kislorodlar bilan yaqin ta’sirlaşa olmaydi → K⁺ Na⁺ dan ~1000 marta oson ötadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Na⁺ kanali** 0,3–0,5 nm; filtri kuçli manfiy zaryadli aminokislotalar bilan (Fig. 4-5).",
-      "depth": 1
-     },
-     {
-      "text": "**Voltaj darvozasi**: içki manfiylik Na⁺ ning taşqi darvozasini yopiq tutadi; depolyarizatsiyada oçiladi (aksion potensial asosi). K⁺ darvozalari içki uçida, içki tomon musbat bölganda oçiladi (AP ni tugatadi).",
-      "depth": 1
-     },
-     {
-      "text": "**Ligand darvozasi**: **atsetilxolin reseptori** — ~0,65 nm manfiy zaryadli teşik, kiçik kationlarni ötkazadi (sinaps, nerv-muskul).",
-      "depth": 1
-     },
-     {
-      "text": "Kanal “hammasi yoki heç narsa” tarzida oçiladi-yopiladi (ms uluşlari); **patch-clamp** (1–2 µm uçli mikropipetka) bilan bitta kanal toki yoziladi (Fig. 4-6).",
-      "depth": 1
-     },
-     {
-      "text": "**Yengillaştirilgan diffuziya** (taşuvçi vositasida): tezlik **Vmax** ga yetadi (taşuvçining konformatsiya özgariş tezligi çeklaydi; Fig. 4-7, 4-8); ikki yönalişda ham. Glyukoza va köp aminokislotalar. **GLUT** oilasi (≥14); **GLUT4** insulin bilan 10–20 baravar faollaşadi (79-bob).",
+      "text": "Kanal “hammasi yoki heç narsa” tamoyilida oçiladi (patch-clamp).",
       "depth": 0
      }
     ],
-    "bid": "ch04-u6"
+    "bid": "ch04-s7"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-04-04",
-    "bid": "ch04-u7"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-05",
-    "bid": "ch04-u8"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-06",
-    "bid": "ch04-u9"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-07",
-    "bid": "ch04-u10"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-08",
-    "bid": "ch04-u11"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-03",
-    "placement": "by_page_range",
-    "bid": "ch04-u12"
+    "imageId": "r-ch04-04",
+    "bid": "ch04-s8"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Sof diffuziya tezligiga ta’sir etuvçi omillar (Fig. 4-9)",
-    "id": "ch04-s-13-sof-diffuziya-tezligiga-tasir-etuvchi-omillar-fig-4-9",
-    "bid": "ch04-u13"
+    "text": "Yengillaştirilgan diffuziya",
+    "id": "ch04-yengillas-tirilgan-diffuziya",
+    "bid": "ch04-s9"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Taşuvçi töyinadi (**Vmax**), stereospetsifik, raqobatga uçraydi.",
+      "depth": 0
+     },
+     {
+      "text": "**GLUT4** ni insulin membranaga çiqaradi (glyukoza kiriş 10–20 marta tezlaşadi).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-s10"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-06",
+    "bid": "ch04-s11"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Diffuziyaga ta’sir etuvçi omillar",
+    "id": "ch04-diffuziyaga-ta-sir-etuvc-i-omillar",
+    "bid": "ch04-s12"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Konsentratsiya farqi, elektr potensiali farqi (Nernst: 37 °C da ~61 mV × log(C₁/C₂)), bosim farqi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-s13"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Osmos",
+    "id": "ch04-osmos",
+    "bid": "ch04-s14"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Osmos — suvning yarim ötkazgiç membrana orqali sof harakati.",
+      "depth": 0
+     },
+     {
+      "text": "Osmotik bosimni **zarraçalar soni** belgilaydi; 1 mOsm/L ≈ **19,3 mm sim. ust.**",
+      "depth": 0
+     },
+     {
+      "text": "1 osmol glyukoza = 180 g; 58,5 g NaCl ≈ 2 osmol.",
+      "depth": 0
+     },
+     {
+      "text": "**Izotonik** (0,9% NaCl) — hajm özgarmaydi; **gipotonik** — hujayra şişadi; **gipertonik** — burişadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-s15"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-10",
+    "bid": "ch04-s16"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Na⁺/K⁺ nasosi",
+    "id": "ch04-na-k-nasosi",
+    "bid": "ch04-s17"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "1 ATP → **3 Na⁺ taşqariga, 2 K⁺ içkariga**.",
+      "depth": 0
+     },
+     {
+      "text": "Elektrogen (içkari manfiy böladi), hujayra hajmini saqlaydi, neyron energiyasining 60–70% ini sarflaydi.",
+      "depth": 0
+     },
+     {
+      "text": "Digoksin uni bloklaydi → yurak kuçliroq qisqaradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-s18"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-11",
+    "bid": "ch04-s19"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ikkilamçi faol taşiş",
+    "id": "ch04-ikkilamc-i-faol-tas-is",
+    "bid": "ch04-s20"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Kotransport** — bir yönalişda: Na⁺ + glyukoza (SGLT1 — içak, SGLT2 — buyrak), Na⁺ + aminokislotalar, NKCC.",
+      "depth": 0
+     },
+     {
+      "text": "**Kontratransport** — qarama-qarşi: Na⁺/Ca²⁺ (3:1), Na⁺/H⁺.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-s21"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-12",
+    "bid": "ch04-s22"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Epiteliy orqali taşiş",
+    "id": "ch04-epiteliy-orqali-tas-is",
+    "bid": "ch04-s23"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Apikal tomonda Na⁺ kiradi, bazolateral tomonda Na⁺/K⁺ nasosi uni qonga çiqaradi, suv osmos bilan ergaşadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-s24"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-14",
+    "bid": "ch04-s25"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Klinik nuqtalar",
+    "id": "ch04-klinik-nuqtalar",
+    "bid": "ch04-s26"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Digoksin** — Na⁺/K⁺-ATPaza blokatori; gipokaliemiyada zaharliligi oşadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Omeprazol** — H⁺/K⁺-ATPaza blokatori (yara kasalligi).",
+      "depth": 0
+     },
+     {
+      "text": "**SGLT2 ingibitorlari** — diabetda glyukozani siydik bilan çiqaradi.",
+      "depth": 0
+     },
+     {
+      "text": "**Regidratatsiya eritmasi** — glyukoza Na⁺ va suv sörilişini kuçaytiradi.",
+      "depth": 0
+     },
+     {
+      "text": "**Furosemid, tiazidlar** — NKCC2 va NCC blokatorlari.",
+      "depth": 0
+     },
+     {
+      "text": "**Mannitol** — gipertonik ta’sir bilan miya şişini kamaytiradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-s27"
+   }
+  ],
+  "full": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nima uçun hujayra içi va taşqarisi bir xil emas",
+    "id": "ch04-nima-uc-un-hujayra-ic-i-va-tas-qarisi-bir-xil-emas",
+    "bid": "ch04-o0"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayra içidagi suyuqlik (**hujayra içi suyuqligi**) va hujayralarni yuvib turuvçi suyuqlik (**hujayradan taşqari suyuqlik**) tarkibi bir-biridan keskin farq qiladi. Taşqarida **natriy (Na⁺)** va **xlorid (Cl⁻)** köp, kaliy esa kam; içkarida aksinça — **kaliy (K⁺)** köp, natriy va xlorid kam. Hujayra içida yana fosfatlar, oqsillar va magniy ham ança köp.",
+    "bid": "ch04-o1"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Modda",
+     "Hujayradan taşqari",
+     "Hujayra içi"
+    ],
+    "rows": [
+     [
+      "Na⁺",
+      "~142 mmol/L",
+      "~10 mmol/L"
+     ],
+     [
+      "K⁺",
+      "~4 mmol/L",
+      "~140 mmol/L"
+     ],
+     [
+      "Ca²⁺ (erkin)",
+      "~1,2 mmol/L",
+      "~0,0001 mmol/L"
+     ],
+     [
+      "Mg²⁺",
+      "~0,6 mmol/L",
+      "~20 mmol/L (asosan boğlangan)"
+     ],
+     [
+      "Cl⁻",
+      "~103 mmol/L",
+      "~4–10 mmol/L"
+     ],
+     [
+      "HCO₃⁻",
+      "~24–28 mmol/L",
+      "~10 mmol/L"
+     ],
+     [
+      "Fosfatlar",
+      "~2 mmol/L",
+      "~75 mmol/L (köpi organik)"
+     ],
+     [
+      "Oqsillar",
+      "~2 g/dL (plazmada 7 g/dL)",
+      "~16 g/dL"
+     ],
+     [
+      "Glyukoza",
+      "~90 mg/dL",
+      "0–20 mg/dL"
+     ],
+     [
+      "pH",
+      "7,4",
+      "~7,0–7,2"
+     ],
+     [
+      "Osmolyarlik",
+      "~290 mOsm/L",
+      "~290 mOsm/L"
+     ]
+    ],
+    "bid": "ch04-o2"
+   },
+   {
+    "type": "paragraph",
+    "text": "Jadvaldagi raqamlar taxminiy: turli darsliklar va turli hujayralarda ular biroz farq qiladi. Muhimi — farqlarning yönalişi va kattaligi. Bu farqlar hayot uçun zarur:",
+    "bid": "ch04-o3"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**K⁺ gradiyenti** tinçlik membrana potensialini hosil qiladi (5-bölim);",
+      "depth": 0
+     },
+     {
+      "text": "**Na⁺ gradiyenti** harakat potensialini “yoqadi” va köp moddalarni hujayraga kiritiş uçun energiya manbai bölib xizmat qiladi;",
+      "depth": 0
+     },
+     {
+      "text": "**Ca²⁺ gradiyenti** muskul qisqarişi, mediator ajralişi va hujayra içi signallari uçun kerak.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o4"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ammo osmolyarlik ikki tomonda deyarli bir xil: suv membranadan oson ötadi va har qanday osmotik farqni tez tekislaydi. Hujayra içi suyuqligidagi musbat va manfiy zaryadlar yiğindisi ham teng (**elektroneytrallik**).",
+    "bid": "ch04-o5"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu bölimda farqlar qanday hosil bölişi va saqlanişi — ya’ni moddalarning membrana orqali **taşiliş mexanizmlari** körib çiqiladi.",
+    "bid": "ch04-o6"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Membrana — lipid qöş qavat va taşuvçi oqsillar",
+    "id": "ch04-membrana-lipid-qo-s-qavat-va-tas-uvc-i-oqsillar",
+    "bid": "ch04-o7"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayra membranasi (2-bölim) asosan **lipid qöş qavatdan** iborat bölib, uning içida köp oqsil molekulalari joylaşgan; ularning köpi membranani butunlay teşib ötadi.",
+    "bid": "ch04-o8"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lipid qavat suv bilan aralaşmaydi. Şuning uçun u suv va suvda eriydigan moddalar (ionlar, glyukoza, aminokislotalar) uçun **töşiq** bölib xizmat qiladi. Yoğda eriydigan moddalar esa lipid qavatda erib, undan bevosita ötib ketadi.",
+    "bid": "ch04-o9"
+   },
+   {
+    "type": "paragraph",
+    "text": "Membranani teşib ötgan oqsillar lipid qavatning yaxlitligini buzib, **muqobil yöl** hosil qiladi. Ular ikki asosiy turga bölinadi:",
+    "bid": "ch04-o10"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Kanal oqsillari** — molekulaning içida oxirigaça suvli yöl bor. Bu yöldan suv va ma’lum ionlar yoki molekulalar ötadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Taşuvçi oqsillar** — taşiladigan modda bilan boğlanadi, keyin oqsil şaklini özgartirib (konformatsion özgariş), moddani membrananing narigi tomoniga ötkazadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o11"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ikkala turdagi oqsil ham odatda **tanlovçan**: faqat ma’lum moddalarni ötkazadi.",
+    "bid": "ch04-o12"
+   },
+   {
+    "type": "paragraph",
+    "text": "Taşiş ikki asosiy usulda böladi:",
+    "bid": "ch04-o13"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Diffuziya** — molekulalarning tartibsiz issiqlik harakati hisobiga, ortiqça energiya sarflamasdan, köp konsentratsiyali joydan kam konsentratsiyali joyga ötişi. U lipid qavat orqali ham, oqsillar orqali ham bölişi mumkin.",
+      "depth": 0
+     },
+     {
+      "text": "**Faol taşiş** — moddani taşuvçi oqsil yordamida energiya gradiyentiga **qarşi**, masalan kam konsentratsiyali tomondan köp konsentratsiyali tomonga ötkaziş. Buning uçun issiqlik harakatidan taşqari qöşimça energiya (ATP yoki boşqa ion gradiyenti) kerak.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o14"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-01",
+    "bid": "ch04-o15"
+   },
+   {
+    "type": "paragraph",
+    "text": "Odatda taşiş turlari quyidagiça guruhlanadi:",
+    "bid": "ch04-o16"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Turi",
+     "Energiya",
+     "Taşuvçi oqsil",
+     "Yönaliş"
+    ],
+    "rows": [
+     [
+      "Oddiy diffuziya",
+      "sarflanmaydi",
+      "kerak emas (lipid yoki kanal orqali)",
+      "gradiyent böyiça"
+     ],
+     [
+      "Yengillaştirilgan diffuziya",
+      "sarflanmaydi",
+      "kerak",
+      "gradiyent böyiça"
+     ],
+     [
+      "Birlamçi faol taşiş",
+      "ATP bevosita",
+      "kerak (nasos)",
+      "gradiyentga qarşi"
+     ],
+     [
+      "Ikkilamçi faol taşiş",
+      "boşqa ion gradiyenti (asosan Na⁺)",
+      "kerak",
+      "gradiyentga qarşi"
+     ]
+    ],
+    "bid": "ch04-o17"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Diffuziya",
+    "id": "ch04-diffuziya",
+    "bid": "ch04-o18"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tana suyuqliklaridagi barça molekula va ionlar — suv molekulalari ham, erigan moddalar ham — **doimiy harakatda**. Bu harakatni fiziklar “issiqlik” deb ataydi: harakat qança tez bölsa, harorat şunça yuqori. Harakat mutlaq noldan boşqa har qanday haroratda töxtamaydi.",
+    "bid": "ch04-o19"
+   },
+   {
+    "type": "paragraph",
+    "text": "Harakatlanayotgan molekula boşqasiga yaqinlaşganda, ular bir-birini itaradi va energiya almaşadi. Natijada bitta molekula suyuqlikda soniyasiga minglab marta goh u, goh bu tomonga urilib, tasodifiy yöl bösib yuradi. Molekulalarning suyuqlik yoki gaz içida şunday tartibsiz harakatlanişi **diffuziya** deyiladi. Ionlar ham xuddi şunday diffuziyalanadi; katta kolloid zarraçalar ham diffuziyalanadi, lekin ança sekin.",
+    "bid": "ch04-o20"
+   },
+   {
+    "type": "paragraph",
+    "text": "Diffuziyaning muhim xususiyati: agar biror joyda modda köp bölsa, undan tasodifan çiqib ketayotgan molekulalar kirib kelayotganlardan köp böladi. Şuning uçun **sof** oqim har doim köp konsentratsiyadan kam konsentratsiya tomon yönaladi va farq yöqolgunça davom etadi.",
+    "bid": "ch04-o21"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Membrana orqali diffuziya: oddiy va yengillaştirilgan",
+    "id": "ch04-membrana-orqali-diffuziya-oddiy-va-yengillas-tirilgan",
+    "bid": "ch04-o22"
+   },
+   {
+    "type": "paragraph",
+    "text": "Membrana orqali diffuziya ikki xil böladi:",
+    "bid": "ch04-o23"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Oddiy diffuziya** — molekula yoki ion membranadagi teşik yoki molekulalar orasidagi böşliqdan taşuvçi oqsil bilan boğlanmasdan ötadi. Tezligi modda miqdoriga, molekulalarning harakat tezligiga va membranadagi teşiklar soni hamda kattaligiga boğliq.",
+      "depth": 0
+     },
+     {
+      "text": "**Yengillaştirilgan diffuziya** — taşuvçi oqsil kerak. Oqsil modda bilan kimyoviy boğlanib, uni membrananing narigi tomoniga “olib ötadi”.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o24"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oddiy diffuziya ikki yöl bilan boradi: (1) yoğda eriydigan moddalar uçun — lipid qavat orqali; (2) suv va ayrim ionlar uçun — oqsillar içidagi suvli kanallar orqali.",
+    "bid": "ch04-o25"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Lipid qavat orqali diffuziya",
+    "id": "ch04-lipid-qavat-orqali-diffuziya",
+    "bid": "ch04-o26"
+   },
+   {
+    "type": "paragraph",
+    "text": "Moddaning **yoğda eruvçanligi** uning lipid qavatdan qança tez ötişini belgilaydi. Kislorod, azot, karbonat angidrid va spirtlar yoğda yaxşi eriydi: ular lipid qavatda erib, xuddi suvli eritmadagidek diffuziyalanadi. Bunday moddalarning diffuziya tezligi ularning yoğda eruvçanligiga töğri proporsional. Kislorod şu yöl bilan şunçalik köp ötadiki, hujayra içiga göyo membrana yöqdek yetib boradi. Steroid gormonlar va köp narkoz (anesteziya) moddalari ham lipid qavat orqali ötadi.",
+    "bid": "ch04-o27"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oddiy diffuziya tezligini **Fik qonuni** ifodalaydi: sof oqim konsentratsiyalar farqiga va membrana yuzasiga töğri, membrana qalinligiga esa teskari proporsional:",
+    "bid": "ch04-o28"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "J = P × A × (C₁ − C₂)",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o29"
+   },
+   {
+    "type": "paragraph",
+    "text": "bu yerda J — sof oqim, A — membrana yuzasi, C₁ − C₂ — konsentratsiyalar farqi, P — **ötkazuvçanlik koeffitsienti**. P moddaning yoğda eruvçanligi (yoğ/suv taqsimot koeffitsienti) va diffuziya koeffitsientiga töğri, membrana qalinligiga teskari proporsional. Diffuziya koeffitsienti esa molekula qança kiçik va muhit qança suyuq bölsa, şunça katta.",
+    "bid": "ch04-o30"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu qonun tibbiyotda köp joyda kerak böladi: masalan, öpkada gazlar almaşinuvi alveola devori yupqa va yuzasi juda katta bölgani uçun tez boradi; devor qalinlaşganda (öpka fibrozi) almaşinuv qiyinlaşadi (39-bölim).",
+    "bid": "ch04-o31"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Suvning membrana orqali ötişi va akvaporinlar",
+    "id": "ch04-suvning-membrana-orqali-o-tis-i-va-akvaporinlar",
+    "bid": "ch04-o32"
+   },
+   {
+    "type": "paragraph",
+    "text": "Suv membrana lipidlarida deyarli erimaydi, lekin u membranani teşib ötgan oqsillarning kanallaridan oson ötadi. Köp hujayralar membranasida suvni tanlab ötkazuvçi maxsus oqsil teşiklari — **akvaporinlar** bor. Sutemizuvçilarda kamida **13 xil** akvaporin ma’lum.",
+    "bid": "ch04-o33"
+   },
+   {
+    "type": "paragraph",
+    "text": "Suvning membranadan ötiş tezligi hayratlanarli: eritrotsit membranasi orqali har soniyada har bir yönalişda ötadigan suv hajmi eritrotsitning özi hajmidan **~100 marta** köp. Odatda ikki yönalişdagi oqim aniq teng böladi, şuning uçun hujayra hajmi özgarmaydi.",
+    "bid": "ch04-o34"
+   },
+   {
+    "type": "paragraph",
+    "text": "Suvda eriydigan boşqa kiçik molekulalar ham kanallardan ötişi mumkin, lekin molekula kattalaşgan sari ötiş keskin kamayadi. Masalan, **moçevina** (karbamid) molekulasining diametri suvnikidan atigi **20%** katta, lekin u membrana teşiklaridan suvga nisbatan **~1000 marta** sekin ötadi. Şunday bölsa ham, suvning ötiş tezligi juda katta bölgani uçun moçevina bir neça daqiqada membranadan ötib ulguradi.",
+    "bid": "ch04-o35"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Nefrogen qandsiz diabet.** Buyrak yiğuvçi nayçalarida suv **akvaporin-2** orqali qayta sörib olinadi; antidiuretik gormon (ADG) bu kanallarni hujayra içidagi pufakçalardan membranaga çiqaradi. Akvaporin-2 geni yoki ADG retseptori tuğma nuqsonli bölsa, ADG köp bölsa ham suv qayta sörilmaydi: kuniga bir neça litr suyultirilgan siydik ajraladi va bemor doim çanqaydi (29-bölim).",
+    "bid": "ch04-o36"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Oqsil teşiklari va kanallar: tanlovçanlik va darvozalar",
+    "id": "ch04-oqsil-tes-iklari-va-kanallar-tanlovc-anlik-va-darvozalar",
+    "bid": "ch04-o37"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kompyuterda qurilgan uç ölçamli modellar kanallarning hujayradan taşqari suyuqlikdan hujayra içigaça çözilgan nayça şaklidagi yöl ekanini körsatgan. Bu yöl orqali moddalar oddiy diffuziya bilan ötadi.",
+    "bid": "ch04-o38"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oqsil yöllari ikki xil:",
+    "bid": "ch04-o39"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Teşiklar (poralar)** — doimo oçiq nayçalar. Ularning tanlovçanligi teşik diametri va devoridagi zaryadlarga boğliq. Masalan, akvaporin teşigi şunçalik torki, suv molekulalari undan **bittadan, qator bölib** ötadi, suv qobiği bilan öralgan ionlar esa umuman siğmaydi. Ayrim akvaporinlarning (masalan, akvaporin-2 ning) membranadagi soni fiziologik holatga qarab özgarib turadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Kanallar** — ikki muhim xususiyatga ega: (1) ma’lum moddalarga **tanlab ötkazuvçan**; (2) köpçiligi **darvozalar** yordamida oçilib-yopiladi. Oçiq kanal orqali soniyasiga millionlab ion ötadi — taşuvçi oqsilnikidan bir neça tartib köp.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o40"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Tanlovçanlik: kaliy kanali misolida",
+    "id": "ch04-tanlovc-anlik-kaliy-kanali-misolida",
+    "bid": "ch04-o41"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kanalning tanlovçanligi uning diametri, şakli, içki devoridagi elektr zaryadlar va kimyoviy boğlarga boğliq.",
+    "bid": "ch04-o42"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Kaliy kanallari** K⁺ ni Na⁺ ga nisbatan **~1000 marta** oson ötkazadi. Buni faqat ion ölçami bilan tuşuntirib bölmaydi, çunki K⁺ ioni Na⁺ dan biroz katta. Rentgen kristallografiyasi kaliy kanalining **tetramer** ekanini körsatdi: markaziy teşik atrofida tört bir xil oqsil subbirligi joylaşgan. Teşikning taşqi qismida **teşik ilmoqlari** tor **selektivlik filtrini** hosil qiladi. Filtr devori **karbonil kislorodlari** bilan qoplangan.",
+    "bid": "ch04-o43"
+   },
+   {
+    "type": "paragraph",
+    "text": "Suv qobiği bilan öralgan K⁺ ioni filtrga kirganda karbonil kislorodlari bilan özaro ta’sirlaşadi va suv molekulalarining köpini “taşlab”, filtrdan suvsiz holda ötadi. Kislorodlar orasidagi masofa esa kiçikroq Na⁺ ioni bilan yaqin ta’sirlaşiş uçun juda katta. Na⁺ suv qobiğini taşlay olmaydi va filtrga kira olmaydi.",
+    "bid": "ch04-o44"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-03",
+    "bid": "ch04-o45"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Natriy kanali** eng muhim kanallardan biri. Uning diametri atigi **0,3–0,5 nm**. Teşikning eng tor qismi — selektivlik filtri — **kuçli manfiy zaryadli** aminokislotalar bilan qoplangan. Bu zaryadlar kiçik Na⁺ ionlarini suv qobiğidan qisman ajratib, kanalga tortadi (ion töliq suvsizlanişi şart emas). Kanalga kirgan Na⁺ diffuziya qonunlariga binoan har ikki tomonga harakatlanişi mumkin.",
+    "bid": "ch04-o46"
+   },
+   {
+    "type": "paragraph",
+    "text": "Turli ion kanallarining selektivlik filtrlari ham har xil. Ular kanal kationni yoki anionni, yoki aniq bir ionni — Na⁺, K⁺, Ca²⁺ ni — ötkazişini belgilaydi.",
+    "bid": "ch04-o47"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Darvozalar: kanal qanday oçiladi va yopiladi",
+    "id": "ch04-darvozalar-kanal-qanday-oc-iladi-va-yopiladi",
+    "bid": "ch04-o48"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Darvozalar** kanallarning ötkazuvçanligini boşqaradi. Darvozani kanal oqsilining bir bölagi deb tasavvur qiliş mumkin: oqsil şaklini özgartirganda bu bölak teşikni yopadi yoki undan uzoqlaşadi. Darvozalar ikki asosiy usulda boşqariladi:",
+    "bid": "ch04-o49"
    },
    {
     "type": "list",
     "ordered": true,
     "items": [
      {
-      "text": "Konsentratsiya farqi: tezlik ∝ (Co − Ci).",
+      "text": "**Kuçlaniş bilan boşqariladigan (kuçlanişga boğliq) darvoza.** Darvoza oqsilining şakli membranadagi elektr potensialiga javob beradi. Masalan, natriy kanalining taşqi tomondagi darvozasi membrana içi kuçli manfiy bölganda mahkam yopiq turadi; içki tomon manfiy zaryadini yöqotişi bilan darvoza birdan oçilib, Na⁺ hujayraga oqib kiradi. Nervlarda harakat potensialining paydo bölişi aynan şunga asoslangan. Kaliy kanallarining darvozalari esa kanalning **içki** uçida joylaşgan va membrana içi musbat bölganda oçiladi; bu harakat potensialini tugatişga yordam beradi (5-bölim).",
       "depth": 0
      },
      {
-      "text": "Elektr potensial — **Nernst tenglamasi** (37°C, bir valentli ion): EMF (mV) = ±61 × log(C1/C2).",
-      "depth": 0
-     },
-     {
-      "text": "Bosim farqi (kapillyarlarda içkarida ~20 mm Hg köp).",
+      "text": "**Kimyoviy (ligand bilan) boşqariladigan darvoza.** Kanal oqsiliga biror kimyoviy modda — **ligand** — boğlanganda oqsil şakli özgarib, darvoza oçiladi (yoki yopiladi). Eng muhim misol — **atsetilxolin retseptori**. Atsetilxolin hujayradan taşqari tomondan boğlanadi va diametri **~0,65 nm** bölgan manfiy zaryadli teşikni oçadi. Undan şu diametrdan kiçik musbat ionlar (asosan Na⁺, şuningdek K⁺) va zaryadsiz molekulalar ötadi. Bu kanal nerv hujayrasidan muskulga (7-bölim) va bir neyrondan boşqasiga (46-bölim) signal uzatişda hal qiluvçi ahamiyatga ega.",
       "depth": 0
      }
     ],
-    "bid": "ch04-u14"
+    "bid": "ch04-o50"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-04-09",
-    "bid": "ch04-u15"
+    "imageId": "r-ch04-04",
+    "bid": "ch04-o51"
+   },
+   {
+    "type": "paragraph",
+    "text": "Darvozalarni boşqa signallar ham oçişi mumkin: hujayra içidagi ikkilamçi vositaçilar (masalan, cAMP), mexanik çöziliş, harorat, yoruğlik (köz retseptorlarida). Bu turlar keyingi bölimlarda uçraydi.",
+    "bid": "ch04-o52"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Yagona kanal toki: “hammasi yoki heç narsa”",
+    "id": "ch04-yagona-kanal-toki-hammasi-yoki-hec-narsa",
+    "bid": "ch04-o53"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bitta kanal orqali ötadigan tokni **patch-clamp** usuli bilan yozib oliş mumkin. Uçining diametri atigi **1–2 µm** bölgan mikropipetka hujayra membranasiga tegiziladi va içidan sörib olinadi. Pipetka çeti membranaga yopişib, uçida kiçkina membrana “yamoği” (patch) qoladi; undan ötadigan tok ölçanadi. Yamoqni hujayradan ajratib, erkin eritmaga ham olib ötiş mumkin: şunda membrana ikki tomonidagi ionlar konsentratsiyasini istagança özgartiriş, ikki tomon orasidagi kuçlanişni esa ma’lum qiymatda “qotiriş” (clamp) mumkin. Yamoq şunçalik kiçik qilinadiki, unda bitta kanal oqsili qoladi.",
+    "bid": "ch04-o54"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bunday yozuvlar kanal **“hammasi yoki heç narsa”** tamoyilida işlaşini körsatadi: darvoza birdan oçiladi va birdan yopiladi. Har bir oçiq holat millisekundning bir bölagidan bir neça millisekundgaça davom etadi. Bir kuçlanişda kanal deyarli doim yopiq, boşqasida deyarli doim oçiq böladi; oraliq kuçlanişlarda esa u goh oçilib, goh yopilib turadi va örtaça tok maksimal va minimal qiymatlar orasida böladi.",
+    "bid": "ch04-o55"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-05",
+    "bid": "ch04-o56"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Kanalopatiyalar.** Ion kanali genlaridagi mutatsiyalar köp kasalliklarga sabab böladi: muskul kanallari nuqsonida — tuğma miotoniya va davriy falajlar, yurak kanallari nuqsonida — uzun QT sindromi va xavfli aritmiyalar, miya kanallarida — epilepsiyaning ayrim irsiy şakllari. **Kistoz fibrozda** (mukovistsidoz) epiteliyning xlorid kanali — **CFTR** buziladi: Cl⁻ va uning ortidan suv ajralmaydi, nafas yöllari va oşqozon osti bezi yöllari quyuq şilliq bilan tiqiladi (2-bölim).",
+    "bid": "ch04-o57"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Osmos (p.57–58)",
-    "pdfPages": [
-     57,
-     58
-    ],
-    "id": "ch04-s-16-osmos-p-57-58",
-    "bid": "ch04-u16"
+    "text": "Yengillaştirilgan diffuziya — taşuvçi oqsillar yordamida",
+    "id": "ch04-yengillas-tirilgan-diffuziya-tas-uvc-i-oqsillar-yordamida",
+    "bid": "ch04-o58"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yengillaştirilgan diffuziyani **taşuvçi vositasidagi diffuziya** ham deyiladi: modda membranadan ma’lum taşuvçi oqsil yordamida ötadi, taşuvçi uning diffuziyasini “yengillaştiradi”.",
+    "bid": "ch04-o59"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Töyiniş — asosiy farq",
+    "id": "ch04-to-yinis-asosiy-farq",
+    "bid": "ch04-o60"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oçiq kanal orqali oddiy diffuziya tezligi modda konsentratsiyasi oşgan sari unga **proporsional** ravişda ösaveradi. Yengillaştirilgan diffuziyada esa konsentratsiya oşgan sari tezlik ma’lum **maksimal qiymatga — Vmax ga** yaqinlaşadi va undan oşmaydi: barça taşuvçilar band bölib qoladi. Bunga **töyiniş** deyiladi. Past konsentratsiyalarda esa yengillaştirilgan diffuziya odatda oddiy diffuziyadan tezroq.",
+    "bid": "ch04-o61"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-06",
+    "bid": "ch04-o62"
+   },
+   {
+    "type": "paragraph",
+    "text": "Taşuvçining moddaga moyilligini **Km** — taşiş tezligi Vmax ning yarmiga teng bölgan konsentratsiya — ifodalaydi: Km qança kiçik bölsa, moyillik şunça yuqori (fermentlardagi Mixaelis–Menten boğliqligiga öxşaş). Membranaga köproq taşuvçi oqsil qöyiliş Vmax ni oşiradi — bu taşişni boşqarişning muhim usuli.",
+    "bid": "ch04-o63"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Taşuvçi qanday işlaydi",
+    "id": "ch04-tas-uvc-i-qanday-is-laydi",
+    "bid": "ch04-o64"
+   },
+   {
+    "type": "paragraph",
+    "text": "Taşuvçi oqsil içida modda boğlanadigan joy — **boğlaniş joyi** bor. Modda unga kelib boğlanadi, keyin bir lahzada oqsil şaklini özgartiradi va boğlaniş joyi membrananing narigi tomoniga oçiladi. Boğlaniş kuçsiz bölgani uçun issiqlik harakati moddani ajratib yuboradi va u narigi tomonda böşaladi. Taşuvçi heç qaçon bir vaqtda ikki tomonga oçiq bölmaydi — kanaldan asosiy farqi şu.",
+    "bid": "ch04-o65"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu mexanizm töyinişni yaxşi tuşuntiradi: taşiş tezligi taşuvçi oqsilning ikki holat orasida “aylaniş” tezligidan oşa olmaydi. Taşuvçi soniyasiga yuzlab–minglab molekulani ötkazadi, oçiq kanal esa millionlab ionni. Yana bir muhim xususiyat — modda bu mexanizm bilan **har ikki yönalişda** ötişi mumkin; sof oqim konsentratsiyalar farqiga qarab yönaladi.",
+    "bid": "ch04-o66"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-07",
+    "bid": "ch04-o67"
+   },
+   {
+    "type": "paragraph",
+    "text": "Taşuvçili taşişning uçta belgisi bor:",
+    "bid": "ch04-o68"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Suvning konsentratsiya farqi tufayli sof harakati. Töxtatiş uçun kerakli bosim — **osmotik bosim** (Fig. 4-10, 4-11).",
+      "text": "**töyiniş** — Vmax mavjud;",
       "depth": 0
      },
      {
-      "text": "Osmotik bosim zarraçalar **soniga** boğliq, massaga emas (kiçik zarra tezroq, kinetik energiya bir xil: k = mv²/2).",
+      "text": "**stereospetsifiklik** — masalan, glyukoza taşuvçisi D-glyukozani taşiydi, uning közgudagi aksi bölgan L-glyukozani esa taşimaydi (oddiy diffuziya bunday farqlamaydi);",
       "depth": 0
      },
      {
-      "text": "**Osmol** — 1 g-molekulyar oğirlik osmotik faol modda: 180 g glyukoza = 1 osm; 58,5 g NaCl = 2 osm.",
-      "depth": 0
-     },
-     {
-      "text": "Tana suyuqliklari osmolyalligi ~**300 mOsm/kg** suv.",
-      "depth": 0
-     },
-     {
-      "text": "37°C da 1 osm/L = **19 300 mm Hg**; 1 mOsm/L = 19,3 mm Hg; hisoblangan 5790, ölçangan ~5500 mm Hg (ionlararo tortişuv; koeffitsient 0,93).",
-      "depth": 0
-     },
-     {
-      "text": "**Osmolyallik** (osm/kg suv) va **osmolyarlik** (osm/L eritma) — suyultirilgan eritmalarda farq <1%; amalda osmolyarlik ölçanadi.",
+      "text": "**raqobat** — tuzilişi öxşaş moddalar bir taşuvçi uçun “talaşadi”: masalan, galaktoza glyukoza taşilişini sekinlaştiradi.",
       "depth": 0
      }
     ],
-    "bid": "ch04-u17"
+    "bid": "ch04-o69"
    },
    {
-    "type": "figure",
-    "imageId": "gh14-fig-04-10",
-    "bid": "ch04-u18"
+    "type": "heading",
+    "level": 3,
+    "text": "Glyukoza taşuvçilari (GLUT)",
+    "id": "ch04-glyukoza-tas-uvc-ilari-glut",
+    "bid": "ch04-o70"
    },
    {
-    "type": "figure",
-    "imageId": "gh14-fig-04-11",
-    "bid": "ch04-u19"
+    "type": "paragraph",
+    "text": "Yengillaştirilgan diffuziya bilan ötadigan eng muhim moddalar — **glyukoza** va aminokislotalarning köpçiligi. Turli töqimalarda glyukozani taşiydigan **GLUT** oilasining kamida **14 a’zosi** topilgan; ularning ayrimlari tuzilişi glyukozaga öxşaş boşqa monosaxaridlarni (galaktoza, fruktoza) ham taşiydi.",
+    "bid": "ch04-o71"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ulardan biri — **GLUT4** — skelet muskuli va yoğ töqimasida joylaşgan va **insulin** ta’sirida faollaşadi. Tinç holatda GLUT4 hujayra içidagi pufakçalarda saqlanadi; insulin ularni membranaga çiqaradi va glyukozaning yengillaştirilgan diffuziyasi **10–20 marta** tezlaşadi. Insulin organizmda glyukozadan foydalanişni asosan şu yöl bilan boşqaradi (79-bölim).",
+    "bid": "ch04-o72"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **2-tip qandli diabet.** Bu kasallikda muskul va yoğ hujayralari insulinga yaxşi javob bermaydi (insulinga rezistentlik): GLUT4 membranaga yetarliça çiqmaydi, glyukoza hujayralarga kam kiradi va qonda töplanadi. Jismoniy mehnat insulin bölmasa ham muskulda GLUT4 ni membranaga çiqaradi — diabetda jismoniy faollik foydali bölişining sabablaridan biri şu.",
+    "bid": "ch04-o73"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Faol transport (p.58–61)",
-    "pdfPages": [
-     58,
-     61
-    ],
-    "id": "ch04-s-20-faol-transport-p-58-61",
-    "bid": "ch04-u20"
+    "text": "Diffuziyaning sof tezligiga ta’sir etuvçi omillar",
+    "id": "ch04-diffuziyaning-sof-tezligiga-ta-sir-etuvc-i-omillar",
+    "bid": "ch04-o74"
+   },
+   {
+    "type": "paragraph",
+    "text": "Köp moddalar membranadan diffuziyalanişi mumkin. Lekin odatda muhimi — moddaning kerakli yönalişdagi **sof** (natijaviy) diffuziya tezligi. U bir neça omilga boğliq.",
+    "bid": "ch04-o75"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "1. Konsentratsiyalar farqi",
+    "id": "ch04-1-konsentratsiyalar-farqi",
+    "bid": "ch04-o76"
+   },
+   {
+    "type": "paragraph",
+    "text": "Moddaning hujayra içiga kiriş tezligi uning **taşqi** konsentratsiyasiga proporsional, çunki aynan şu konsentratsiya har soniyada membrananing taşqi yuzasiga neçta molekula urilişini belgilaydi. Taşqariga çiqiş tezligi esa **içki** konsentratsiyaga proporsional. Demak, sof diffuziya taşqi va içki konsentratsiyalar ayirmasiga proporsional:",
+    "bid": "ch04-o77"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Na⁺, K⁺, Ca²⁺, Fe, H⁺, Cl⁻, I⁻, urat, qandlar, köp aminokislotalar.",
+      "text": "sof diffuziya ∝ (Cₜ − Cᵢ)",
       "depth": 0
-     },
-     {
-      "text": "**Birlamçi** — energiya bevosita ATP dan; **ikkilamçi** — boşqa ion (asosan Na⁺) gradientida saqlangan energiyadan.",
-      "depth": 0
-     },
-     {
-      "text": "**Na⁺-K⁺ nasosi** (Fig. 4-12): α subbirlik (MW ~100 000) — içkarida 3 Na⁺ boğlaş joyi, taşqarida 2 K⁺ joyi, ATPaza faolligi; β (~55 000). 3 Na⁺ çiqariladi, 2 K⁺ kiritiladi, 1 ATP. Teskari işlab ATP sintezlaşi ham mumkin. Nerv hujayralarida energiya ehtiyojining 60–70% şu nasosga.",
-      "depth": 0
-     },
-     {
-      "text": "**Hujayra hajmini nazorat**: içkaridagi çiqib keta olmaydigan manfiy oqsillar kationlarni va suvni tortadi; nasos sof ion çiqarib suvni ham çiqaradi; hujayra şişsa — nasos faollaşadi. Nasossiz hujayralar yorilgunça şişadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Elektrogen**: har siklda bitta musbat zaryad taşqariga → içki manfiylik.",
-      "depth": 1
-     },
-     {
-      "text": "**Ca²⁺ nasoslari**: sitozol Ca²⁺ ECF dan ~10 000 marta kam; membranadagi (taşqariga) va organellalarga (sarkoplazmatik tör, mitoxondriya) nasoslar.",
-      "depth": 0
-     },
-     {
-      "text": "**H⁺ nasosi**: oşqozon **parietal hujayralari** — H⁺ konsentratsiyasini million marta oşiradi (HCl); buyrakning distal nayçalari va kortikal yiğuvçi nayçalaridagi **interkalyar hujayralar** — ~900 baravar gradientga qarşi (31-bob).",
-      "depth": 0
-     },
-     {
-      "text": "**Energetika**: Energiya (kal/osm) = 1400 × log(C1/C2): 10 baravar — 1400 kal, 100 baravar — 2800 kal. Buyrak nayçasi va bez hujayralari energiyasining 90% gaça şunga sarflaydi.",
-      "depth": 0
-     },
-     {
-      "text": "**Ikkilamçi faol transport**:",
-      "depth": 0
-     },
-     {
-      "text": "**Ko-transport** (bir yönalişda): Na⁺–glyukoza (taşuvçi glyukoza ham boğlangandagina konformatsiyani özgartiradi; içak va buyrak epiteliysi — 28, 66-boblar), Na⁺–aminokislotalar (≥5 taşuvçi); K⁺, Cl⁻, HCO₃⁻, fosfat, yod, temir, urat.",
-      "depth": 1
-     },
-     {
-      "text": "**Qarşi transport** (Fig. 4-14): **Na⁺–Ca²⁺** (deyarli barça membranalarda), **Na⁺–H⁺** (ayniqsa proksimal nayça; konsentratsiyalaşda kuçsiz, lekin juda köp H⁺ taşiydi — 31-bob).",
-      "depth": 1
      }
     ],
-    "bid": "ch04-u21"
+    "bid": "ch04-o78"
+   },
+   {
+    "type": "paragraph",
+    "text": "bu yerda Cₜ — taşqi, Cᵢ — içki konsentratsiya.",
+    "bid": "ch04-o79"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "2. Elektr potensiali farqi",
+    "id": "ch04-2-elektr-potensiali-farqi",
+    "bid": "ch04-o80"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ionlar zaryadli bölgani uçun ularning harakatiga membranadagi **elektr potensiali** ham ta’sir qiladi. Ikki tomonda konsentratsiya bir xil bölsa ham, bir tomon musbat, ikkinçisi manfiy zaryadlansa, manfiy ionlar musbat tomonga tortiladi va sof diffuziya boşlanadi. Vaqt ötib bu tomonda ionlar köpayadi va endi konsentratsiya farqi ularni teskari tomonga itara boşlaydi. Konsentratsiya farqi yetarliça kattalaşganda ikki kuç bir-birini muvozanatlaydi.",
+    "bid": "ch04-o81"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tana haroratida (37 °C) bir valentli ion uçun berilgan konsentratsiya farqini muvozanatlovçi kuçlanişni **Nernst tenglamasi** beradi:",
+    "bid": "ch04-o82"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "E (mV) = ± 61 × log (C₁ / C₂)",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o83"
+   },
+   {
+    "type": "paragraph",
+    "text": "bu yerda C₁ va C₂ — membrananing ikki tomonidagi konsentratsiyalar. Konsentratsiyalar 10 marta farq qilsa, bir valentli ion uçun muvozanat kuçlanişi ~61 mV ga, ikki valentli ion (Ca²⁺) uçun esa ~30 mV ga teng. Bu tenglama nerv impulslarini tuşuniş uçun juda muhim va 5-bölimda batafsil körib çiqiladi.",
+    "bid": "ch04-o84"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ion uçun “harakatlantiruvçi kuç” konsentratsiya va elektr kuçlarining yiğindisi — **elektrokimyoviy gradiyent**. Masalan, Na⁺ uçun ikkala kuç ham bir yönalişda — hujayra içiga qaratilgan: taşqarida Na⁺ köp, hujayra içi esa manfiy.",
+    "bid": "ch04-o85"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "3. Bosim farqi",
+    "id": "ch04-3-bosim-farqi",
+    "bid": "ch04-o86"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zan membrananing ikki tomoni orasida sezilarli **bosim farqi** paydo böladi. Masalan, köp kapillyarlarda içkaridagi bosim taşqaridagidan **~20 mm sim. ust.** yuqori. Bosim — ma’lum lahzada yuzaga urilayotgan molekulalar kuçlarining yiğindisi. Bir tomonda bosim yuqori bölsa, u tomonda membranaga, kanallarga köproq molekula urilib turadi va moddalarning yuqori bosimli tomondan past bosimli tomonga sof harakati boşlanadi. Kapillyarlarda suyuqlikning filtrlanişi aynan şunga asoslangan (16-bölim).",
+    "bid": "ch04-o87"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-04-12",
-    "bid": "ch04-u22"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-14",
-    "bid": "ch04-u23"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-13",
-    "placement": "by_page_range",
-    "bid": "ch04-u24"
+    "imageId": "r-ch04-08",
+    "bid": "ch04-o88"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Hujayra qatlami orqali transport (Fig. 4-15, p.62)",
-    "id": "ch04-s-25-hujayra-qatlami-orqali-transport-fig-4-15-p-62",
-    "bid": "ch04-u25"
+    "text": "Osmos — suvning “sof diffuziyasi”",
+    "id": "ch04-osmos-suvning-sof-diffuziyasi",
+    "bid": "ch04-o89"
    },
    {
     "type": "paragraph",
-    "text": "Içak, buyrak nayçasi, ekzokrin bezlar, öt pufagi, xoroid çigal epiteliysi: lyuminal tomonda Na⁺ va suv diffuziya bilan kiradi (çötkasimon hoşiya); **bazolateral** membranada Na⁺ faol çiqariladi → gradient → suv osmos bilan ergaşadi. Hujayralar lyuminal qutbda ziç birikmalar bilan boğlangan. Ozuqalarning sörilişi va filtratning qayta sörilişi şu tamoyilda.",
-    "bid": "ch04-u26"
+    "text": "Membranadan eng köp diffuziyalanadigan modda — **suv**. Odatda ikki yönalişda ötadigan suv miqdori aynan teng bölgani uçun sof oqim nolga teng va hujayra hajmi özgarmaydi. Ammo membrana ikki tomonida **suv konsentratsiyasi farqi** paydo bölsa, suvning sof harakati boşlanadi va hujayra şişadi yoki qisqaradi. Suv konsentratsiyasi farqi tufayli suvning membrana orqali sof harakati **osmos** deyiladi.",
+    "bid": "ch04-o90"
+   },
+   {
+    "type": "paragraph",
+    "text": "Misol: membrananing bir tomonida toza suv, ikkinçi tomonida natriy xlorid eritmasi. Suv membranadan oson ötadi, Na⁺ va Cl⁻ esa juda qiyin ötadi — membrana suvga nisbatan **tanlab ötkazuvçan (yarim ötkazgiç)**. Eritmada Na⁺ va Cl⁻ ionlari suv molekulalarining bir qismini “siqib çiqargan”, şuning uçun u tomonda suv konsentratsiyasi toza suvdagidan past. Natijada toza suv tomonidan kanallarga köproq suv molekulasi urilib, suv eritma tomoniga ötadi — osmos sodir böladi.",
+    "bid": "ch04-o91"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Osmotik bosim",
+    "id": "ch04-osmotik-bosim",
+    "bid": "ch04-o92"
+   },
+   {
+    "type": "paragraph",
+    "text": "Agar NaCl eritmasi tomoniga bosim berilsa, suvning eritmaga ötişi sekinlaşadi, töxtaydi yoki hatto teskari yönalişga özgaradi. Osmosni töxtatiş uçun kerak bölgan bosim eritmaning **osmotik bosimi** deyiladi.",
+    "bid": "ch04-o93"
+   },
+   {
+    "type": "paragraph",
+    "text": "Buni U-şaklidagi idişda körsatiş mumkin: ikki ustunni yarim ötkazgiç membrana ajratib turadi, bir tomonda toza suv, ikkinçisida membranadan ötmaydigan modda eritmasi. Suv eritma tomonga ötgan sari ustunlar balandligi farqi ösadi. Nihoyat bu farq hosil qilgan gidrostatik bosim osmosni töxtatadi. Şu paytdagi bosim farqi eritmaning osmotik bosimiga teng.",
+    "bid": "ch04-o94"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-04-15",
-    "bid": "ch04-u27"
+    "imageId": "r-ch04-09",
+    "bid": "ch04-o95"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Osmotik bosimni zarraçalar soni belgilaydi, ularning massasi emas.** Erigan har bir zarraça — molekula yoki ion — massasidan qat’i nazar membranaga örtaça bir xil bosim beradi. Katta zarraçalar sekinroq, kiçiklari tezroq harakatlanadi, natijada ularning örtaça kinetik energiyasi (mv²/2) bir xil böladi.",
+    "bid": "ch04-o96"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Osmol, osmolyallik va osmolyarlik",
+    "id": "ch04-osmol-osmolyallik-va-osmolyarlik",
+    "bid": "ch04-o97"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritma konsentratsiyasini zarraçalar soni böyiça ifodalaş uçun grammlar örniga **osmol** birligi işlatiladi.",
+    "bid": "ch04-o98"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**1 osmol** — osmotik faol moddaning 1 gramm-molekulasi. Masalan, glyukoza ionlarga ajralmaydi, şuning uçun 180 g glyukoza = 1 osmol. NaCl esa ikkita ionga ajraladi: 58,5 g NaCl ≈ 2 osmol (amalda ionlar bir-birini tortgani uçun biroz kamroq, ~1,85).",
+      "depth": 0
+     },
+     {
+      "text": "**Osmolyallik** — 1 kg suvdagi osmollar soni (mOsm/kg H₂O).",
+      "depth": 0
+     },
+     {
+      "text": "**Osmolyarlik** — 1 litr eritmadagi osmollar soni (mOsm/L).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o99"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aslida osmotik bosimni osmolyallik belgilaydi, lekin tana suyuqliklari kabi suyultirilgan eritmalarda ikkalasi orasidagi farq 1% dan kam; osmolyarlikni ölçaş esa osonroq. Hujayra içi va taşqarisi suyuqliklarining normal osmolyalligi **~280–300 mOsm/kg** (köp manbalarda ~290; Guyton ~300 deb oladi).",
+    "bid": "ch04-o100"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Osmotik bosimni hisoblaş",
+    "id": "ch04-osmotik-bosimni-hisoblas",
+    "bid": "ch04-o101"
+   },
+   {
+    "type": "paragraph",
+    "text": "37 °C da 1 mOsm/L konsentratsiya **19,3 mm sim. ust.** osmotik bosim hosil qiladi. Demak, ~300 mOsm/L li tana suyuqliklarining hisoblangan osmotik bosimi ~5790 mm sim. ust. Ölçangan qiymat esa örtaça ~5500 mm sim. ust. — hisoblanganning ~0,93 qismi. Sababi: Na⁺ va Cl⁻ kabi ionlar bir-birini tortadi va suyuqlikda töliq erkin harakatlana olmaydi, şuning uçun özining töliq osmotik ta’sirini körsata olmaydi.",
+    "bid": "ch04-o102"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu raqamlar osmotik kuçlar qança katta ekanini körsatadi: hujayra içi va taşqarisi orasida atigi bir neça mOsm farq ham ön millimetrlab simob ustuniga teng bosim hosil qiladi.",
+    "bid": "ch04-o103"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Samarali osmotik bosim va toniklik",
+    "id": "ch04-samarali-osmotik-bosim-va-toniklik",
+    "bid": "ch04-o104"
+   },
+   {
+    "type": "paragraph",
+    "text": "Membranadan **erkin ötadigan** modda uzoq muddatda osmotik bosim hosil qilmaydi: u ikki tomonda tenglaşib oladi. Moddaning membranadan qança ötişini **aks ettiriş koeffitsienti (σ)** ifodalaydi:",
+    "bid": "ch04-o105"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "σ = 1 — modda membranadan umuman ötmaydi (masalan, albumin kapillyar devorida, hujayra içi oqsillari hujayra membranasida); töliq osmotik ta’sir körsatadi;",
+      "depth": 0
+     },
+     {
+      "text": "σ = 0 — modda erkin ötadi (masalan, moçevina hujayra membranasi uçun deyarli şunday); samarali osmotik bosim hosil qilmaydi;",
+      "depth": 0
+     },
+     {
+      "text": "köpçilik moddalar uçun σ 0 va 1 orasida.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o106"
+   },
+   {
+    "type": "paragraph",
+    "text": "Şuning uçun ikki xil atama farqlanadi:",
+    "bid": "ch04-o107"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**izo-, giper-, gipoosmotik** — eritmalarning hisoblangan osmolyarligini soliştiradi;",
+      "depth": 0
+     },
+     {
+      "text": "**izo-, giper-, gipotonik** — eritma hujayraga qanday ta’sir qilişini, ya’ni **samarali** osmotik bosimni ifodalaydi (faqat membranadan ötmaydigan zarraçalar hisobga olinadi).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o108"
+   },
+   {
+    "type": "paragraph",
+    "text": "Masalan, ~300 mOsm/L moçevina eritmasi plazmaga nisbatan izoosmotik, lekin hujayra uçun gipotonik: moçevina hujayraga kiradi, uning ortidan suv ham kiradi va hujayra şişadi.",
+    "bid": "ch04-o109"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-10",
+    "bid": "ch04-o110"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Izotonik** eritmada (0,9% NaCl, ~300 mOsm/L) hujayra hajmi özgarmaydi.",
+      "depth": 0
+     },
+     {
+      "text": "**Gipotonik** eritmada (masalan, toza suvda) suv hujayraga kiradi, hujayra şişadi; eritrotsit yorilib ketişi mumkin (**gemoliz**).",
+      "depth": 0
+     },
+     {
+      "text": "**Gipertonik** eritmada suv hujayradan çiqadi va hujayra burişadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o111"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Vena içiga yuboriladigan eritmalar.** **0,9% NaCl** (fiziologik eritma) izotonik: yuborilgan hajmning hammasi hujayradan taşqari suyuqlikda qoladi va qon tomirlaridagi hajmni tiklaşda işlatiladi. **5% glyukoza** eritmasi ham dastlab izoosmotik, lekin glyukoza tezda hujayralarga kirib parçalanadi va amalda “toza suv” qoladi: u barça suyuqlik bölmalariga taqsimlanadi, köp qismi hujayralarga ötadi. Bemorga katta hajmda toza suv (yoki juda gipotonik eritma) vena içiga yuborilmaydi — eritrotsitlar gemolizga uçraydi (25-bölim).",
+    "bid": "ch04-o112"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Giponatriemiya va miya.** Qonda Na⁺ keskin kamaysa (masalan, ADG ortiqça ajraladigan holatlarda), hujayradan taşqari suyuqlik gipotonik bölib qoladi va suv hujayralarga kiradi. Bundan eng avval miya azoblanadi: miya şişi, boş oğriği, tutqanoq, koma rivojlanadi. Ammo surunkali buzilişni juda tez tuzatiş ham xavfli: miya hujayralari moslaşib ulgurmaydi va nerv tolalarining miyelin qobiği şikastlanadi (**osmotik demiyelinizatsiya**). Şuning uçun Na⁺ sekin, nazorat ostida tiklanadi.",
+    "bid": "ch04-o113"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Mannitol.** Mannitol hujayra membranasidan va qon-miya töşiğidan deyarli ötmaydigan modda. Vena içiga yuborilganda u qon plazmasini gipertonik qiladi va miya töqimasidan suvni “tortib oladi”. Şuning uçun mannitol miya şişida boş suyagi içi bosimini pasaytiriş uçun qöllanadi.",
+    "bid": "ch04-o114"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch04-s-28-bogliqlik",
-    "bid": "ch04-u28"
+    "text": "Faol taşiş",
+    "id": "ch04-faol-tas-is",
+    "bid": "ch04-o115"
    },
    {
     "type": "paragraph",
-    "text": "Membrana tuzilişi → 2-bob; Nernst va membrana potensiali → 5-bob; atsetilxolin kanali → 7, 46-boblar; buyrak transporti → 28-bob; H⁺ sekretsiyasi → 31-bob; içak sörilişi → 66-bob; insulin va GLUT4 → 79-bob.",
-    "bid": "ch04-u29"
-   }
-  ],
-  "full": [
-   {
-    "type": "paragraph",
-    "text": "**Figure 4-1** lists the approximate concentrations of important electrolytes and other substances in the _extracellular fluid_ and _intracellular fluid._ Note that the extracellular fluid contains a large amount of _sodium_ but only a small amount of _potassium._ The opposite is true of the intracellular fluid. Also, the extracellular fluid contains a large amount of _chloride_ ions, whereas the intracellular fluid contains very little of these ions. However, the concentrations of _phosphates_ and _proteins_ in the intracellular fluid are considerably greater than those in the extracellular fluid. These differences are extremely important to the life of the cell. The purpose of this chapter is to explain how the differences are brought about by the cell membrane transport mechanisms.",
-    "pdfPage": 51,
-    "bid": "ch04-f0"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-01",
-    "bid": "ch04-f1"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "THE CELL MEMBRANE IS A LIPID BILAYER WITH CELL MEMBRANE TRANSPORT PROTEINS",
-    "pdfPage": 51,
-    "id": "ch04-h-the-cell-membrane-is-a-lipid-bilayer-with-cell-membrane-tran",
-    "bid": "ch04-f2"
+    "text": "Ba’zan hujayra içida biror moddani taşqaridagidan ança köp saqlaş kerak (masalan, K⁺ ni), boşqa moddani esa — taşqarida köp bölsa ham — hujayra içida juda kam saqlaş kerak (masalan, Na⁺ ni). Oddiy diffuziya bunga erişa olmaydi: u oxir-oqibat ikki tomondagi konsentratsiyalarni tenglaştiradi. Demak, qandaydir energiya manbai K⁺ ni hujayraga, Na⁺ ni esa hujayradan çiqaradi.",
+    "bid": "ch04-o116"
    },
    {
     "type": "paragraph",
-    "text": "The structure of the membrane covering the outside of every cell of the body is discussed in Chapter 2 and illustrated in **Figure 2-3** and **Figure 4-2**. This membrane consists almost entirely of a _lipid bilayer_ with large numbers of protein molecules in the lipid, many of which penetrate all the way through the membrane.",
-    "pdfPage": 51,
-    "bid": "ch04-f3"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-02",
-    "bid": "ch04-f4"
+    "text": "Membrana moddani konsentratsiya (yoki elektr, yoki bosim) gradiyentiga **qarşi** taşisa, bu **faol taşiş** deyiladi. Faol taşiladigan moddalarga misollar: Na⁺, K⁺, Ca²⁺, Fe²⁺, H⁺, Cl⁻, yod, urat ionlari, bir neça xil qand va aminokislotalarning köpçiligi.",
+    "bid": "ch04-o117"
    },
    {
     "type": "paragraph",
-    "text": "The lipid bilayer is not miscible with the extracellular fluid or the intracellular fluid. Therefore, it constitutes a barrier against movement of water molecules and watersoluble substances between the extracellular and intracellular fluid compartments. However, as shown in **Figure 4-2** by the leftmost arrow, lipid-soluble substances can diffuse directly through the lipid substance.",
-    "pdfPage": 51,
-    "bid": "ch04-f5"
+    "text": "Energiya manbaiga qarab faol taşiş ikki turga bölinadi:",
+    "bid": "ch04-o118"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Birlamçi faol taşiş** — energiya bevosita ATP (yoki boşqa yuqori energiyali fosfat birikmasi) parçalanişidan olinadi. Taşuvçi oqsil özi ATPaza fermenti bölib işlaydi — u **nasos** deyiladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Ikkilamçi faol taşiş** — energiya birlamçi faol taşiş avval hosil qilgan **ion gradiyentida** (asosan Na⁺ gradiyentida) saqlangan energiyadan olinadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o119"
    },
    {
     "type": "paragraph",
-    "text": "The membrane protein molecules interrupt the continuity of the lipid bilayer, constituting an alternative pathway through the cell membrane. Many of these penetrating proteins can function as _transport proteins._ Some proteins have watery spaces all the way through the molecule and allow free movement of water, as well as selected ions or molecules; these proteins are called _channel proteins._ Other proteins, called _carrier proteins,_ bind with molecules or ions that are to be transported, and conformational changes in the protein molecules then move the substances through the interstices of the protein to the other side of the membrane. Channel proteins and carrier proteins are usually selective for the types of molecules or ions that are allowed to cross the membrane.",
-    "pdfPage": 51,
-    "pdfPageEnd": 52,
-    "bid": "ch04-f6"
-   },
-   {
-    "type": "paragraph",
-    "text": "Transport through the cell membrane, either directly through the lipid bilayer or through the proteins, occurs via one of two basic processes, _diffusion_ or _active transport._",
-    "pdfPage": 52,
-    "lead": "“Diffusion” Versus “Active Transport.”",
-    "anchor": "ch04-h-diffusion-versus-active-transport",
-    "bid": "ch04-f7"
-   },
-   {
-    "type": "paragraph",
-    "text": "Although many variations of these basic mechanisms exist, _diffusion_ means random molecular movement of substances molecule by molecule, either through intermolecular spaces in the membrane or in combination with a carrier protein. The energy that causes diffusion is the energy of the normal kinetic motion of matter.",
-    "pdfPage": 52,
-    "bid": "ch04-f8"
-   },
-   {
-    "type": "paragraph",
-    "text": "In contrast, _active transport_ means movement of ions or other substances across the membrane in combination with a carrier protein in such a way that the carrier protein causes the substance to move against an energy gradient, such as from a low-concentration state to a highconcentration state. This movement requires an additional source of energy besides kinetic energy. A more detailed explanation of the basic physics and physical chemistry of these two processes is provided later in this chapter.",
-    "pdfPage": 52,
-    "bid": "ch04-f9"
+    "text": "Ikkala holatda ham taşiş membranani teşib ötgan **taşuvçi oqsillar** orqali böladi. Lekin faol taşişda taşuvçi moddaga energiya berib, uni elektrokimyoviy gradiyentga qarşi harakatlantira oladi.",
+    "bid": "ch04-o120"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "DIFFUSION",
-    "pdfPage": 52,
-    "id": "ch04-h-diffusion",
-    "bid": "ch04-f10"
-   },
-   {
-    "type": "paragraph",
-    "text": "All molecules and ions in the body fluids, including water molecules and dissolved substances, are in constant motion, with each particle moving in its separate way. The motion of these particles is what physicists call “heat”— the greater the motion, the higher the temperature—and the motion never ceases, except at absolute zero temperature. When a moving molecule, A, approaches a stationary molecule, B, the electrostatic and other nuclear forces of molecule A repel molecule B, transferring some of the energy of motion of molecule A to molecule B. Consequently, molecule B gains kinetic energy of motion, whereas molecule A slows down, losing some of its kinetic energy. As shown in **Figure 4-3**, a single molecule in a solution bounces among the other molecules—first in one direction, then another, then another, and so forth— randomly bouncing thousands of times each second. This continual movement of molecules among one another in liquids or gases is called _diffusion._",
-    "pdfPage": 52,
-    "bid": "ch04-f11"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-03",
-    "bid": "ch04-f12"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ions diffuse in the same manner as whole molecules, and even suspended colloid particles diffuse in a similar manner, except that the colloids diffuse far less rapidly than molecular substances because of their large size.",
-    "pdfPage": 52,
-    "bid": "ch04-f13"
+    "text": "Birlamçi faol taşiş",
+    "id": "ch04-birlamc-i-faol-tas-is",
+    "bid": "ch04-o121"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "DIFFUSION THROUGH THE CELL MEMBRANE",
-    "pdfPage": 52,
-    "id": "ch04-h-diffusion-through-the-cell-membrane",
-    "bid": "ch04-f14"
+    "text": "Natriy-kaliy nasosi (Na⁺/K⁺-ATPaza)",
+    "id": "ch04-natriy-kaliy-nasosi-na-k-atpaza",
+    "bid": "ch04-o122"
    },
    {
     "type": "paragraph",
-    "text": "Diffusion through the cell membrane is divided into two subtypes, called _simple diffusion_ and _facilitated diffusion._ Simple diffusion means that kinetic movement of molecules or ions occurs through a membrane opening or through intermolecular spaces without interaction with carrier proteins in the membrane. The rate of diffusion is determined by the amount of substance available, the velocity of kinetic motion, and the number and sizes of openings in the membrane through which the molecules or ions can move.",
-    "pdfPage": 52,
-    "bid": "ch04-f15"
+    "text": "Eng yaxşi örganilgan faol taşiş mexanizmi — **natriy-kaliy nasosi**. U barça hujayralarda Na⁺ ni hujayradan taşqariga, ayni vaqtda K⁺ ni taşqaridan hujayra içiga haydaydi. Nasos Na⁺ va K⁺ konsentratsiyalari farqini saqlaydi va hujayra içida manfiy kuçlaniş hosil bölişiga hissa qöşadi. U nerv va muskul faoliyatining asosi hamdir (5-bölim).",
+    "bid": "ch04-o123"
    },
    {
     "type": "paragraph",
-    "text": "Facilitated diffusion requires interaction of a carrier protein. The carrier protein aids passage of molecules or ions through the membrane by binding chemically with them and shuttling them through the membrane in this form.",
-    "pdfPage": 52,
-    "bid": "ch04-f16"
+    "text": "**Tuzilişi.** Taşuvçi oqsil ikki globulyar oqsildan iborat kompleks:",
+    "bid": "ch04-o124"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "katta **α subbirlik** (molekulyar massasi ~100 000) — nasosning asosiy, işçi qismi;",
+      "depth": 0
+     },
+     {
+      "text": "kiçik **β subbirlik** (~55 000) — α subbirlikni membranaga yönaltiradi va unda mustahkamlaydi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o125"
    },
    {
     "type": "paragraph",
-    "text": "Simple diffusion can occur through the cell membrane by two pathways: (1) through the interstices of the lipid bilayer if the diffusing substance is lipid-soluble; and (2) through watery channels that penetrate all the way through some of the large transport proteins, as shown to the left in **Figure 4-2**.",
-    "pdfPage": 52,
-    "bid": "ch04-f17"
+    "text": "α subbirlikning uçta muhim xususiyati bor:",
+    "bid": "ch04-o126"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "hujayra içiga qaragan qismida **Na⁺ uçun uçta boğlaniş joyi**;",
+      "depth": 0
+     },
+     {
+      "text": "taşqi qismida **K⁺ uçun ikkita boğlaniş joyi**;",
+      "depth": 0
+     },
+     {
+      "text": "içki qismida, Na⁺ boğlaniş joylari yaqinida, **ATPaza faolligi**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o127"
    },
    {
     "type": "paragraph",
-    "text": "The _lipid solubility_ of a substance is an important factor for determining how rapidly it diffuses through the lipid bilayer. For example, the lipid solubilities of oxygen, nitrogen, carbon dioxide, and alcohols are high, and all these substances can dissolve directly in the lipid bilayer and diffuse through the cell membrane in the same manner that diffusion of water solutes occurs in a watery solution. The rate of diffusion of each of these substances through the membrane is directly proportional to its lipid solubility. Especially large amounts of oxygen can be transported in this way; therefore, oxygen can be delivered to the interior of the cell almost as though the cell membrane did not exist.",
-    "pdfPage": 52,
-    "lead": "Diffusion of Lipid-Soluble Substances Through the Lipid Bilayer.",
-    "anchor": "ch04-h-diffusion-of-lipid-soluble-substances-through-the-lipid-bila",
-    "bid": "ch04-f18"
+    "text": "**Işlaşi.** Içkaridan 3 ta Na⁺ va taşqaridan 2 ta K⁺ boğlanganda oqsilning ATPaza funksiyasi faollaşadi. Bir molekula ATP ADP ga parçalanadi va yuqori energiyali fosfat boği energiyasi ajraladi. Bu energiya oqsil şaklini özgartiradi: 3 ta Na⁺ taşqariga, 2 ta K⁺ içkariga çiqariladi. Soddalaştirilgan sikl:",
+    "bid": "ch04-o128"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Oqsilning boğlaniş joylari içkariga qaragan; u Na⁺ ga yuqori moyil — 3 ta Na⁺ boğlanadi.",
+      "depth": 0
+     },
+     {
+      "text": "ATP parçalanadi, fosfat qoldiği oqsilga birikadi (fosforillaniş).",
+      "depth": 0
+     },
+     {
+      "text": "Oqsil şakli özgaradi, boğlaniş joylari taşqariga oçiladi, Na⁺ ga moyillik pasayadi — 3 ta Na⁺ taşqarida ajraladi.",
+      "depth": 0
+     },
+     {
+      "text": "Endi oqsil K⁺ ga moyil — taşqaridan 2 ta K⁺ boğlanadi; fosfat ajraladi.",
+      "depth": 0
+     },
+     {
+      "text": "Oqsil dastlabki şakliga qaytadi, 2 ta K⁺ hujayra içida ajraladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o129"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch04-11",
+    "bid": "ch04-o130"
    },
    {
     "type": "paragraph",
-    "text": "Even though water is highly insoluble in the membrane lipids, it readily passes through channels in protein molecules that penetrate all the way through the membrane. Many of the body’s cell membranes contain protein “pores” called _aquaporins_ that selectively permit rapid passage of water through the membrane. The aquaporins are highly specialized, and there are at least 13 different types in various cells of mammals.",
-    "pdfPage": 52,
-    "lead": "Diffusion of Water and Other Lipid-Insoluble Mole-cules Through Protein Channels.",
-    "bid": "ch04-f19"
+    "text": "Boşqa fermentlar kabi Na⁺/K⁺-ATPaza ham **teskari yönalişda** işlay oladi. Tajribada Na⁺ va K⁺ gradiyentlari şunçalik oşirilsaki, ulardagi energiya ATP parçalaniş energiyasidan katta bölsa, ionlar gradiyent böyiça oqadi va nasos ADP va fosfatdan **ATP sintezlaydi**. Reaksiya qaysi tomonga borişini ATP, ADP va fosfat nisbati hamda Na⁺ va K⁺ ning elektrokimyoviy gradiyentlari belgilaydi.",
+    "bid": "ch04-o131"
    },
    {
     "type": "paragraph",
-    "text": "The rapidity with which water molecules can diffuse through most cell membranes is astounding. For example, the total amount of water that diffuses in each direction through the red blood cell membrane during each second is about 100 times as great as the volume of the red blood cell.",
-    "pdfPage": 52,
-    "pdfPageEnd": 53,
-    "bid": "ch04-f20"
-   },
-   {
-    "type": "paragraph",
-    "text": "Other lipid-insoluble molecules can pass through the protein pore channels in the same way as water molecules if they are water-soluble and small enough. However, as they become larger, their penetration falls off rapidly. For example, the diameter of the urea molecule is only 20% greater than that of water, yet its penetration through the cell membrane pores is about 1000 times less than that of water. Even so, given the astonishing rate of water penetration, this amount of urea penetration still allows rapid transport of urea through the membrane within minutes.",
-    "pdfPage": 53,
-    "bid": "ch04-f21"
+    "text": "Nasos juda köp energiya sarflaydi. Elektr jihatdan faol nerv hujayralarida hujayra energiyasining **60–70%** i Na⁺ ni çiqariş va K⁺ ni kiritişga ketişi mumkin.",
+    "bid": "ch04-o132"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "DIFFUSION THROUGH PROTEIN PORES AND CHANNELS—SELECTIVE PERMEABILITY AND “GATING” OF CHANNELS",
-    "pdfPage": 53,
-    "id": "ch04-h-diffusion-through-protein-pores-and-channels-selective-perme",
-    "bid": "ch04-f22"
+    "text": "Nasos hujayra hajmini saqlaydi",
+    "id": "ch04-nasos-hujayra-hajmini-saqlaydi",
+    "bid": "ch04-o133"
    },
    {
     "type": "paragraph",
-    "text": "Computerized three-dimensional reconstructions of protein pores and channels have demonstrated tubular pathways all the way from the extracellular to the intracellular fluid. Therefore, substances can move by simple diffusion directly along these pores and channels from one side of the membrane to the other.",
-    "pdfPage": 53,
-    "bid": "ch04-f23"
+    "text": "Na⁺/K⁺ nasosining eng muhim vazifalaridan biri — **hujayra hajmini boşqariş**. Nasos işlamasa, köpçilik hujayralar yorilguniça şişib ketardi.",
+    "bid": "ch04-o134"
    },
    {
     "type": "paragraph",
-    "text": "Pores are composed of integral cell membrane proteins that form open tubes through the membrane and are always open. However, the diameter of a pore and its electrical charges provide selectivity that permits only certain molecules to pass through. For example, _aquaporins_ permit rapid passage of water through cell membranes but exclude other molecules. Aquaporins have a narrow pore that permits water molecules to diffuse through the membrane in single file. The pore is too narrow to permit passage of any hydrated ions. As discussed in Chapters 28 and 76, the density of some aquaporins (e.g., aquaporin-2) in cell membranes is not static but is altered in different physiological conditions.",
-    "pdfPage": 53,
-    "bid": "ch04-f24"
+    "text": "Sababi şunda: hujayra içida taşqariga çiqa olmaydigan köp oqsillar va boşqa organik molekulalar bor. Ularning köpi manfiy zaryadli bölgani uçun köp musbat ionlarni (K⁺, Na⁺ va b.) özi atrofida uşlab turadi. Bu molekula va ionlarning hammasi hujayra içiga suv osmosini keltirib çiqaradi. Heç narsa qarşilik qilmasa, hujayra yorilguniça şişaveradi.",
+    "bid": "ch04-o135"
    },
    {
     "type": "paragraph",
-    "text": "The protein channels are distinguished by two important characteristics: (1) they are often _selectively permeable_ to certain substances; and (2) many of the channels can be opened or closed by _gates_ that are regulated by electrical signals _(voltage-gated channels)_ or chemicals that bind to the channel proteins _(ligand-gated channels)._ Thus, ion channels are flexible dynamic structures, and subtle conformational changes influence gating and ion selectivity.",
-    "pdfPage": 53,
-    "bid": "ch04-f25"
+    "text": "Nasos bunga yöl qöymaydi: u har safar 3 ta Na⁺ ni çiqarib, 2 ta K⁺ ni kiritadi. Bundan taşqari membrana Na⁺ ni K⁺ ga nisbatan ança yomon ötkazadi, şuning uçun taşqariga çiqarilgan Na⁺ asosan taşqarida qoladi. Amalda Na⁺ membrana uçun “ötmaydigan” moddaga aylanadi va hujayra içidagi ötmaydigan oqsillar ta’sirini muvozanatlaydi. Natijada ionlarning sof çiqişi suvni ham hujayradan çiqaradi. Hujayra qandaydir sabab bilan şişa boşlasa, nasos avtomatik faollaşadi va yana köproq ionni, ular bilan birga suvni çiqaradi. Şu tariqa nasos hujayra hajmini doimiy “nazorat qilib” turadi.",
+    "bid": "ch04-o136"
    },
    {
     "type": "paragraph",
-    "text": "Many protein channels are highly selective for transport of one or more specific ions or molecules. This selectivity results from specific characteristics of the channel, such as its diameter, shape, and the nature of the electrical charges and chemical bonds along its inside surfaces.",
-    "pdfPage": 53,
-    "lead": "Selective Permeability of Protein Channels.",
-    "anchor": "ch04-h-selective-permeability-of-protein-channels",
-    "bid": "ch04-f26"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Potassium channels_ permit passage of potassium ions across the cell membrane about 1000 times more readily than they permit passage of sodium ions. This high degree of selectivity cannot be explained entirely by the molecular diameters of the ions because potassium ions are slightly larger than sodium ions. Using x-ray crystallography, potassium channels were found to have a _tetrameric structure_ consisting of four identical protein subunits surrounding a central pore (**Figure 4-4**). At the top of the channel pore are _pore loops_ that form a narrow _selectivity filter_. Lining the selectivity filter are _carbonyl oxygens._ When hydrated potassium ions enter the selectivity filter, they interact with the carbonyl oxygens and shed most of their bound water molecules, permitting the dehydrated potassium ions to pass through the channel. The carbonyl oxygens are too far apart, however, to enable them to interact closely with the smaller sodium ions, which are therefore effectively excluded by the selectivity filter from passing through the pore.",
-    "pdfPage": 53,
-    "bid": "ch04-f27"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-04",
-    "bid": "ch04-f28"
-   },
-   {
-    "type": "paragraph",
-    "text": "Different selectivity filters for the various ion channels are believed to determine, in large part, the specificity of various channels for cations or anions or for particular ions, such as sodium (Na+), potassium (K+), and calcium (Ca2+), that gain access to the channels.",
-    "pdfPage": 53,
-    "bid": "ch04-f29"
-   },
-   {
-    "type": "paragraph",
-    "text": "One of the most important of the protein channels, the _sodium channel,_ is only 0.3 to 0.5 nanometer in diameter, but the ability of sodium channels to discriminate sodium ions among other competing ions in the surrounding fluids is crucial for proper cellular function.",
-    "pdfPage": 53,
-    "bid": "ch04-f30"
-   },
-   {
-    "type": "paragraph",
-    "text": "The narrowest part of the sodium channel’s open pore, the _selectivity filter_, is lined with _strongly negatively charged_ amino acid residues, as shown in the top panel of **Figure 4-5**. These strong negative charges can pull small _dehydrated_ sodium ions away from their hydrating water molecules into these channels, although the ions do not need to be fully dehydrated to pass through the channels. Once in the channel, the sodium ions diffuse in either direction according to the usual laws of diffusion. Thus, the sodium channel is highly selective for passage of sodium ions.",
-    "pdfPage": 54,
-    "bid": "ch04-f31"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-05",
-    "bid": "ch04-f32"
-   },
-   {
-    "type": "paragraph",
-    "text": "Gating of protein channels provides a means of controlling ion permeability of the channels. This mechanism is shown in both panels of **Figure 4-5** for selective gating of sodium and potassium ions. Some of the gates are thought to be gatelike extensions of the transport protein molecule, which can close the opening of the channel or can be lifted away from the opening by a conformational change in the shape of the protein molecule.",
-    "pdfPage": 54,
-    "lead": "Gating of Protein Channels.",
-    "anchor": "ch04-h-gating-of-protein-channels",
-    "bid": "ch04-f33"
-   },
-   {
-    "type": "paragraph",
-    "text": "The opening and closing of gates are controlled in two principal ways: 1. \u0007_Voltage gating._ In the case of voltage gating, the molecular conformation of the gate or its chemical bonds responds to the electrical potential across the cell membrane. For example, in the top panel of **Figure 4-5**, a strong negative charge on the inside of the cell membrane may cause the outside sodium gates to remain tightly closed. Conversely, when the inside of the membrane loses its negative charge, these gates open suddenly and allow sodium to pass inward through the sodium pores. This process is the basic mechanism for eliciting action potentials in nerves that are responsible for nerve signals. In the bottom panel of **Figure 4-5**, the potassium gates are on the intracellular ends of the potassium channels, and they open when the inside of the cell membrane becomes positively charged. The opening of these gates is partly responsible for terminating the action potential, a process discussed in Chapter 5. 2. \u0007_Chemical (ligand) gating._ Some protein channel gates are opened by the binding of a chemical substance (a ligand) with the protein, which causes a conformational or chemical bonding change in the protein molecule that opens or closes the gate. One of the most important instances of chemical gating is the effect of the neurotransmitter acetylcholine on the _acetylcholine receptor_ which serves as a ligand-gated ion channel_._ Acetylcholine opens the gate of this channel, providing a negatively charged pore about 0.65 nanometer in diameter that allows uncharged molecules or positive ions smaller than this diameter to pass through. This gate is exceedingly important for the transmission of nerve signals from one nerve cell to another (see Chapter 46) and from nerve cells to muscle cells to cause muscle contraction (see Chapter 7).",
-    "pdfPage": 54,
-    "bid": "ch04-f34"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 4-6A** shows two recordings of electrical current flowing through a single sodium channel when there was an approximately 25-millivolt potential gradient across the membrane. Note that the channel conducts current in an all-or-none fashion. That is, the gate of the channel snaps open and then snaps closed, with each open state lasting for only a fraction of a millisecond, up to several milliseconds, demonstrating the rapidity with which changes can occur during the opening and closing of the protein gates. At one voltage potential, the channel may remain closed all the time or almost all the time, whereas at another voltage, it may remain open either all or most of the time. At in-between voltages, as shown in the figure, the gates tend to snap open and closed intermittently, resulting in an average current flow somewhere between the minimum and maximum.",
-    "pdfPage": 54,
-    "lead": "Open-State Versus Closed-State of Gated Channels.",
-    "anchor": "ch04-h-open-state-versus-closed-state-of-gated-channels",
-    "bid": "ch04-f35"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-06",
-    "bid": "ch04-f36"
-   },
-   {
-    "type": "paragraph",
-    "text": "The patch clamp method for recording ion current flow through single protein channels is illustrated in **Figure 4-6B**. A micropipette with a tip diameter of only 1 or 2 micrometers is abutted against the outside of a cell membrane. Suction is then applied inside the pipette to pull the membrane against the tip of the pipette, which creates a seal where the edges of the pipette touch the cell membrane. The result is a minute membrane “patch” at the tip of the pipette through which electrical current flow can be recorded.",
-    "pdfPage": 54,
-    "lead": "Patch Clamp Method for Recording Ion Current Flow Through Single Channels.",
-    "anchor": "ch04-h-patch-clamp-method-for-recording-ion-current-flow-through-si",
-    "bid": "ch04-f37"
-   },
-   {
-    "type": "paragraph",
-    "text": "Alternatively, as shown at the bottom right in **Figure 4-6B**, the small cell membrane patch at the end of the pipette can be torn away from the cell. The pipette with its sealed patch is then inserted into a free solution, which allows the concentrations of ions both inside the micropipette and in the outside solution to be altered as desired. Also, the voltage between the two sides of the membrane can be set, or “clamped,” to a given voltage.",
-    "pdfPage": 54,
-    "pdfPageEnd": 55,
-    "bid": "ch04-f38"
-   },
-   {
-    "type": "paragraph",
-    "text": "It has been possible to make such patches small enough so that only a single channel protein is found in the membrane patch being studied. By varying the concentrations of different ions, as well as the voltage across the membrane, one can determine the transport characteristics of the single channel, along with its gating properties.",
-    "pdfPage": 55,
-    "bid": "ch04-f39"
+    "text": "Hujayralar qisqa muddatli hajm özgarişlariga boşqa yöllar bilan ham javob beradi: şişgan hujayra K⁺ va Cl⁻ kanallarini oçib, ular bilan suvni çiqaradi; qisqargan hujayra esa ion taşuvçilarini faollaştirib, tuz va suvni içkariga oladi. Uzoq davom etadigan osmotik özgarişlarda (masalan, miyada) hujayralar maxsus organik moddalarni (inozitol, taurin va b.) töplaydi yoki çiqaradi.",
+    "bid": "ch04-o137"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "FACILITATED DIFFUSION REQUIRES MEMBRANE CARRIER PROTEINS",
-    "pdfPage": 55,
-    "id": "ch04-h-facilitated-diffusion-requires-membrane-carrier-proteins",
-    "bid": "ch04-f40"
+    "text": "Nasos elektrogen",
+    "id": "ch04-nasos-elektrogen",
+    "bid": "ch04-o138"
    },
    {
     "type": "paragraph",
-    "text": "Facilitated diffusion is also called _carrier-mediated diffusion_ because a substance transported in this manner diffuses through the membrane with the help of a specific carrier protein. That is, the carrier _facilitates_ diffusion of the substance to the other side.",
-    "pdfPage": 55,
-    "bid": "ch04-f41"
+    "text": "Nasos har siklda 3 ta musbat zaryadni çiqarib, 2 tasini kiritadi — demak, har siklda hujayra içidan **bitta musbat zaryad** taşqariga çiqariladi. Taşqari musbat, içkari esa musbat ionlar yetişmasligi tufayli manfiy böla boşlaydi. Membrana orqali elektr potensiali hosil qilgani uçun nasos **elektrogen** deyiladi. Uning tinçlik potensialiga bevosita hissasi kiçik (bir neça millivolt); asosiy roli — K⁺ va Na⁺ gradiyentlarini yaratiş, tinçlik potensiali esa asosan şu gradiyentlar hisobiga hosil böladi (5-bölim).",
+    "bid": "ch04-o139"
    },
    {
     "type": "paragraph",
-    "text": "Facilitated diffusion differs from simple diffusion in the following important way. Although the rate of simple diffusion through an open channel increases proportionately with the concentration of the diffusing substance, in facilitated diffusion the rate of diffusion approaches a maximum, called Vmax, as the concentration of the diffusing substance increases. This difference between simple diffusion and facilitated diffusion is demonstrated in **Figure 4-7**. The figure shows that as the concentration of the diffusing substance increases, the rate of simple diffusion continues to increase proportionately but, in the case of facilitated diffusion, the rate of diffusion cannot rise higher than the Vmax level.",
-    "pdfPage": 55,
-    "bid": "ch04-f42"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-07",
-    "bid": "ch04-f43"
-   },
-   {
-    "type": "paragraph",
-    "text": "What is it that limits the rate of facilitated diffusion? A probable answer is the mechanism illustrated in **Figure 4-8**. This Figure shows a carrier protein with a pore large enough to transport a specific molecule partway through. It also shows a binding receptor on the inside of the protein carrier. The molecule to be transported enters the pore and becomes bound. Then, in a fraction of a second, a conformational or chemical change occurs in the carrier protein, so that the pore now opens to the opposite side of the membrane. Because the binding force of the receptor is weak, the thermal motion of the attached molecule causes it to break away and be released on the opposite side of the membrane. The rate at which molecules can be transported by this mechanism can never be greater than the rate at which the carrier protein molecule can undergo change back and forth between its two states. Note specifically, though, that this mechanism allows the transported molecule to move—that is, diffuse—in either direction through the membrane.",
-    "pdfPage": 55,
-    "bid": "ch04-f44"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-08",
-    "bid": "ch04-f45"
-   },
-   {
-    "type": "paragraph",
-    "text": "Among the many substances that cross cell membranes by facilitated diffusion are _glucose_ and most of the _amino acids._ In the case of glucose, at least 14 members of a family of membrane proteins (called _GLUT_) that transport glucose molecules have been discovered in various tissues. Some of these GLUT proteins transport other monosaccharides that have structures similar to that of glucose, including galactose and fructose. One of these, glucose transporter 4 (GLUT4), is activated by insulin, which can increase the rate of facilitated diffusion of glucose as much as 10- to 20-fold in insulin-sensitive tissues. This is the principal mechanism whereby insulin controls glucose use in the body, as discussed in Chapter 79.",
-    "pdfPage": 56,
-    "bid": "ch04-f46"
+    "boxed": true,
+    "text": "🩺 **Yurak glikozidlari (digoksin).** Angişvonagul (digitalis) va strofantdan olinadigan glikozidlar (digoksin, ouabain) Na⁺/K⁺-ATPazaga taşqi tomondan, K⁺ boğlanadigan joy yaqinida boğlanib, uni susaytiradi. Yurak muskuli hujayralarida Na⁺ köpayadi, Na⁺/Ca²⁺ almaşinuvçisi sekinlaşadi va hujayra içida Ca²⁺ köpayadi — yurak kuçliroq qisqaradi. Bu dorilar yurak yetişmovçiligida va ayrim aritmiyalarda qöllanadi. K⁺ glikozid bilan bir joy uçun raqobatlaşgani sababli, qonda K⁺ kam bölsa (**gipokaliemiya**, masalan, siydik haydovçi dorilar fonida), glikozid nasosga köproq boğlanadi va zaharli ta’siri (xavfli aritmiyalar) kuçayadi.",
+    "bid": "ch04-o140"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "FACTORS THAT AFFECT NET RATE OF DIFFUSION",
-    "pdfPage": 56,
-    "id": "ch04-h-factors-that-affect-net-rate-of-diffusion",
-    "bid": "ch04-f47"
+    "text": "Kalsiy nasoslari",
+    "id": "ch04-kalsiy-nasoslari",
+    "bid": "ch04-o141"
    },
    {
     "type": "paragraph",
-    "text": "By now, it is evident that many substances can diffuse through the cell membrane. What is usually important is the _net_ rate of diffusion of a substance in the desired direction. This net rate is determined by several factors.",
-    "pdfPage": 56,
-    "bid": "ch04-f48"
+    "text": "Deyarli barça hujayralarning sitozolida Ca²⁺ juda past saqlanadi — hujayradan taşqari suyuqlikdagidan **~10 000 marta** kam (~100 nmol/L ga qarşi ~1 mmol/L). Bunga asosan ikki xil birlamçi faol Ca²⁺ nasosi yordamida erişiladi:",
+    "bid": "ch04-o142"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**plazmatik membrana Ca²⁺-ATPazasi (PMCA)** — Ca²⁺ ni hujayradan taşqariga çiqaradi (1 ATP ga 1 Ca²⁺);",
+      "depth": 0
+     },
+     {
+      "text": "**sarkoplazmatik va endoplazmatik retikulum Ca²⁺-ATPazasi (SERCA)** — Ca²⁺ ni hujayra içidagi omborlarga, masalan muskulning sarkoplazmatik törige haydaydi (1 ATP ga 2 Ca²⁺).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o143"
    },
    {
     "type": "paragraph",
-    "text": "**Figure 4-9A** shows a cell membrane with a high concentration of a substance on the outside and a low concentration of a substance on the inside. The rate at which the substance diffuses _inward_ is proportional to the concentration of molecules on the _outside_ because this concentration determines how many molecules strike the outside of the membrane each second. Conversely, the rate at which molecules diffuse _outward_ is proportional to their concentration _inside_ the membrane. Therefore, the rate of net diffusion into the cell is proportional to the concentration on the outside _minus_ the concentration on the inside:",
-    "pdfPage": 56,
-    "lead": "Net Diffusion Rate Is Proportional to the Concen-tration Difference Across a Membrane.",
-    "bid": "ch04-f49"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-09",
-    "bid": "ch04-f50"
-   },
-   {
-    "type": "paragraph",
-    "text": "in which Co is the concentration outside and Ci is the concentration inside the cell.",
-    "pdfPage": 56,
-    "bid": "ch04-f51"
-   },
-   {
-    "type": "paragraph",
-    "text": "If an electrical potential is applied across the membrane, as shown in **Figure 4-9B**, the electrical charges of the ions cause them to move through the membrane even though no concentration difference exists to cause movement. Thus, in the left panel of **Figure 4-9B**, the concentration of _negative_ ions is the same on both sides of the membrane, but a positive charge has been applied to the right side of the membrane, and a negative charge has been applied to the left, creating an electrical gradient across the membrane. The positive charge attracts the negative ions, whereas the negative charge repels them. Therefore, net diffusion occurs from left to right. After some time, large quantities of negative ions have moved to the right, creating the condition shown in the right panel of **Figure 4-9B**, in which a concentration difference of the ions has developed in the direction opposite to the electrical potential difference. The concentration difference now tends to move the ions to the left, whereas the electrical difference tends to move them to the right. When the concentration difference rises high enough, the two effects balance each other. At normal body temperature (98.6°F; 37°C), the electrical difference that will balance a given concentration difference of _univalent_ ions—such as Na+ ions—can be determined from the following formula, called the _Nernst equation:_ in which EMF is the electromotive force (voltage) between side 1 and side 2 of the membrane, C1 is the concentration on side 1, and C2 is the concentration on side 2. This equation is extremely important in understanding the transmission of nerve impulses and is discussed in Chapter 5.",
-    "pdfPage": 56,
-    "lead": "Membrane Electrical Potential and Diffusion of Ions—The “Nernst Potential.”",
-    "pdfPageEnd": 57,
-    "bid": "ch04-f52"
-   },
-   {
-    "type": "paragraph",
-    "text": "At times, a considerable pressure difference develops between the two sides of a diffusible membrane. This pressure difference occurs, for example, at the blood capillary membranes in all tissues of the body. The pressure in many capillaries is about 20 mm Hg greater inside than outside.",
-    "pdfPage": 57,
-    "lead": "Effect of a Pressure Difference Across the Membrane.",
-    "anchor": "ch04-h-effect-of-a-pressure-difference-across-the-membrane",
-    "bid": "ch04-f53"
-   },
-   {
-    "type": "paragraph",
-    "text": "Pressure actually means the sum of all the forces of the different molecules striking a unit surface area at a given instant. Therefore, having a higher pressure on one side of a membrane than on the other side means that the sum of all the forces of the molecules striking the channels on that side of the membrane is greater than on the other side. In most cases, this situation is caused by greater numbers of molecules striking the membrane per second on one side than on the other side. The result is that increased amounts of energy are available to cause a net movement of molecules from the high-pressure side toward the low-pressure side. This effect is demonstrated in **Figure 4-9C**, which shows a piston developing high pressure on one side of a pore, thereby causing more molecules to strike the pore on this side and, therefore, more molecules to diffuse to the other side.",
-    "pdfPage": 57,
-    "bid": "ch04-f54"
+    "text": "Ikkala nasos ham Na⁺/K⁺-ATPaza kabi ATPaza fermenti; farqi — ularda Na⁺ örniga Ca²⁺ uçun juda tanlovçan boğlaniş joyi bor. Mitoxondriyalar ham Ca²⁺ ni yutib olişi mumkin. Bundan taşqari Ca²⁺ ni Na⁺/Ca²⁺ almaşinuvçisi ham çiqaradi (pastroqda).",
+    "bid": "ch04-o144"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "OSMOSIS ACROSS SELECTIVELY PERMEABLE MEMBRANES—“NET DIFFUSION” OF WATER",
-    "pdfPage": 57,
-    "id": "ch04-h-osmosis-across-selectively-permeable-membranes-net-diffusion",
-    "bid": "ch04-f55"
+    "text": "Vodorod ionlari nasoslari",
+    "id": "ch04-vodorod-ionlari-nasoslari",
+    "bid": "ch04-o145"
    },
    {
     "type": "paragraph",
-    "text": "By far, the most abundant substance that diffuses through the cell membrane is water. Enough water ordinarily diffuses in each direction through the red blood cell membrane per second to equal about _100 times the volume of the cell itself._ Yet, the amount that normally diffuses in the two directions is balanced so precisely that zero net movement of water occurs. Therefore, the volume of the cell remains constant. However, under certain conditions, a _concentration difference for water_ can develop across a membrane. When this concentration difference for water develops, net movement of water does occur across the cell membrane, causing the cell to swell or shrink, depending on the direction of the water movement. This process of net movement of water caused by a concentration difference of water is called _osmosis._",
-    "pdfPage": 57,
-    "bid": "ch04-f56"
+    "text": "Vodorod ionlarining birlamçi faol taşilişi organizmning ikki joyida ayniqsa muhim:",
+    "bid": "ch04-o146"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Oşqozon bezlarining parietal hujayralari** — organizmdagi eng kuçli H⁺ taşiş mexanizmiga ega. **H⁺/K⁺-ATPaza** H⁺ ni K⁺ ga almaştirib çiqaradi; H⁺ konsentratsiyasi bez böşliğida taxminan **million marta** oşadi va Cl⁻ bilan birga **xlorid kislota** hosil qiladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Buyrak distal kanalçalarining oxirgi qismi va pöstloq yiğuvçi nayçalarining interkalyar hujayralari** — qondan kanalça suyuqligiga H⁺ ni **~900 marta** konsentratsiya gradiyentiga qarşi çiqaradi. Şu yöl bilan organizmdan ortiqça kislota çiqariladi (31-bölim).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o147"
    },
    {
     "type": "paragraph",
-    "text": "To illustrate osmosis, let us assume the conditions shown in **Figure 4-10**, with pure water on one side of the cell membrane and a solution of sodium chloride on the other side. Water molecules pass through the cell membrane with ease, whereas sodium and chloride ions pass through only with difficulty. Therefore, sodium chloride solution is actually a mixture of permeant water molecules and nonpermeant sodium and chloride ions, and the membrane is said to be _selectively permeable_ to water but much less so to sodium and chloride ions. Yet, the presence of the sodium and chloride has displaced some of the water molecules on the side of the membrane where these ions are present and, therefore, has reduced the concentration of water molecules to less than that of pure water. As a result, in the example shown in **Figure 4-10**, more water molecules strike the channels on the left side, where there is pure water, than on the right side, where the water concentration has been reduced. Thus, net movement of water occurs from left to right—that is, _osmosis_ occurs from the pure water into the sodium chloride solution.",
-    "pdfPage": 57,
-    "bid": "ch04-f57"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-10",
-    "bid": "ch04-f58"
+    "boxed": true,
+    "text": "🩺 **Proton nasosi ingibitorlari.** **Omeprazol** va unga öxşaş dorilar oşqozon parietal hujayralaridagi H⁺/K⁺-ATPazani qaytmas bloklaydi va xlorid kislota ajralişini keskin kamaytiradi. Ular oşqozon va ön ikki barmoq içak yarasi va reflyuks-ezofagitni davolaşda keng qöllanadi.",
+    "bid": "ch04-o148"
    },
    {
     "type": "paragraph",
-    "text": "If in **Figure 4-10** pressure were applied to the sodium chloride solution, osmosis of water into this solution would be slowed, stopped, or even reversed. The amount of pressure required to stop osmosis is called the _osmotic pressure_ of the sodium chloride solution.",
-    "pdfPage": 57,
-    "bid": "ch04-f59"
+    "text": "Boşqa birlamçi nasoslar ham bor: lizosoma va sekretor pufakçalar içini kislotali qiladigan **V-tip H⁺-ATPaza**, misni taşiydigan ATPazalar, dorilarni va boşqa moddalarni hujayradan çiqaradigan **ABC taşuvçilari**. ABC oilasidan bölgan **P-glikoprotein** (MDR1) ösma hujayralarida köpaysa, kimyoterapiya dorilarini hujayradan haydab çiqaradi — ösmaning dorilarga çidamliligi şu bilan tuşuntiriladi.",
+    "bid": "ch04-o149"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Faol taşiş energetikasi",
+    "id": "ch04-faol-tas-is-energetikasi",
+    "bid": "ch04-o150"
    },
    {
     "type": "paragraph",
-    "text": "The principle of a pressure difference opposing osmosis is demonstrated in **Figure 4-11**, which shows a selectively permeable membrane separating two columns of fluid, one containing pure water and the other containing a solution of water and any solute that will not penetrate the membrane. Osmosis of water from chamber B into chamber A causes the levels of the fluid columns to become farther and farther apart, until eventually a pressure difference develops between the two sides of the membrane that is great enough to oppose the osmotic effect. The pressure difference across the membrane at this point is equal to the osmotic pressure of the solution that contains the nondiffusible solute.",
-    "pdfPage": 57,
-    "bid": "ch04-f60"
+    "text": "Moddani membranadan faol taşiş uçun kerakli energiya uning **qança marta konsentrlanişiga** boğliq. Moddani 10 marta konsentrlaşga ketadigan energiyaga nisbatan 100 marta konsentrlaş ikki baravar, 1000 marta konsentrlaş esa uç baravar köp energiya talab qiladi. Ya’ni energiya konsentrlaş darajasining **logarifmiga** proporsional:",
+    "bid": "ch04-o151"
    },
    {
-    "type": "figure",
-    "imageId": "gh14-fig-04-11",
-    "bid": "ch04-f61"
-   },
-   {
-    "type": "paragraph",
-    "text": "The osmotic pressure exerted by particles in a solution, whether they are molecules or ions, is determined by the number of particles per unit volume of fluid, not by the mass of the particles. The reason for this is that each particle in a solution, regardless of its mass, exerts, on average, the same amount of pressure against the membrane. That is, large particles, which have greater mass (m) than small particles, move at a slower velocity (v). The small particles move at higher velocities in such a way that their average kinetic energies (k), as determined by the following equation, are the same for each small particle as for each large particle. Consequently, the factor that determines the osmotic pressure of a solution is the concentration of the solution in terms of the number of particles (which is the same as its _molar concentration_ if it is a nondissociated molecule), not in terms of mass of the solute.",
-    "pdfPage": 58,
-    "lead": "Importance of Number of Osmotic Particles (Molar Concentration) in Determining Osmotic Pressure.",
-    "anchor": "ch04-h-importance-of-number-of-osmotic-particles-molar-concentratio",
-    "bid": "ch04-f62"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Energiya (kal/osmol) ≈ 1400 × log (C₁ / C₂)",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o152"
    },
    {
     "type": "paragraph",
-    "text": "To express the concentration of a solution in terms of numbers of particles, a unit called the _osmole_ is used in place of grams.",
-    "pdfPage": 58,
-    "lead": "Osmolality—The Osmole.",
-    "anchor": "ch04-h-osmolality-the-osmole",
-    "bid": "ch04-f63"
-   },
-   {
-    "type": "paragraph",
-    "text": "One osmole is 1 gram molecular weight of osmotically active solute. Thus, 180 grams of glucose, which is 1 gram molecular weight of glucose, is equal to 1 osmole of glucose because glucose does not dissociate into ions. If a solute dissociates into two ions, 1 gram molecular weight of the solute will become 2 osmoles because the number of osmotically active particles is now twice as great as for the nondissociated solute. Therefore, when fully dissociated, 1 gram molecular weight of sodium chloride, 58.5 grams, is equal to 2 osmoles.",
-    "pdfPage": 58,
-    "bid": "ch04-f64"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, a solution that has _1 osmole of solute dissolved in each kilogram of water_ is said to have an _osmolality of 1 osmole per kilogram,_ and a solution that has 1/1000 osmole dissolved per kilogram has an osmolality of 1 milliosmole per kilogram. The normal osmolality of the extracellular and intracellular fluids is about _300 milliosmoles per kilogram of water._",
-    "pdfPage": 58,
-    "bid": "ch04-f65"
-   },
-   {
-    "type": "paragraph",
-    "text": "At normal body temperature, 37°C (98.6°F), a concentration of 1 osmole per liter will cause 19,300 mm Hg osmotic pressure in the solution. Likewise, _1 milliosmole_ per liter concentration is equivalent to _19.3 mm Hg_ osmotic pressure. Multiplying this value by the 300-milliosmolar concentration of the body fluids gives a total calculated osmotic pressure of the body fluids of 5790 mm Hg. The measured value for this, however, averages only about 5500 mm Hg. The reason for this difference is that many ions in the body fluids, such as sodium and chloride ions, are highly attracted to one another; consequently, they cannot move entirely unrestrained in the fluids and create their full osmotic pressure potential. Therefore, on average, the actual osmotic pressure of the body fluids is about 0.93 times the calculated value.",
-    "pdfPage": 58,
-    "lead": "Relationship of Osmolality to Osmotic Pressure.",
-    "anchor": "ch04-h-relationship-of-osmolality-to-osmotic-pressure",
-    "bid": "ch04-f66"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Osmolarity_ is the osmolar concentration expressed as _osmoles per liter of solution_ rather than osmoles per kilogram of water. Although, strictly speaking, it is osmoles per kilogram of water (osmolality) that determines osmotic pressure, the quantitative differences between osmolarity and osmolality are less than 1% for dilute solutions such as those in the body. Because it is far more practical to measure osmolarity than osmolality, measuring osmolarity is the usual practice in physiological studies.",
-    "pdfPage": 58,
-    "lead": "The Term Osmolarity.",
-    "anchor": "ch04-h-the-term-osmolarity",
-    "bid": "ch04-f67"
+    "text": "Demak, 1 osmol moddani 10 marta konsentrlaş uçun ~1400 kaloriya, 100 marta uçun ~2800 kaloriya kerak. Bu juda katta sarf: buyrak kanalçalari epiteliysi va köp bez hujayralari energiyasining **90% igaça** qismini faqat şu maqsadga sarflaydi.",
+    "bid": "ch04-o153"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "ACTIVE TRANSPORT OF SUBSTANCES THROUGH MEMBRANES",
-    "pdfPage": 58,
-    "id": "ch04-h-active-transport-of-substances-through-membranes",
-    "bid": "ch04-f68"
+    "text": "Ikkilamçi faol taşiş — kotransport va kontratransport",
+    "id": "ch04-ikkilamc-i-faol-tas-is-kotransport-va-kontratransport",
+    "bid": "ch04-o154"
    },
    {
     "type": "paragraph",
-    "text": "At times, a large concentration of a substance is required in the intracellular fluid, even though the extracellular fluid contains only a small concentration. This situation is true, for example, for potassium ions. Conversely, it is important to keep the concentrations of other ions very low inside the cell, even though their concentrations in the extracellular fluid are high. This situation is especially true for sodium ions. Neither of these two effects could occur by simple diffusion because simple diffusion eventually equilibrates concentrations on the two sides of the membrane. Instead, some energy source must cause excess movement of potassium ions to the inside of cells and excess movement of sodium ions to the outside of cells. When a cell membrane moves molecules or ions uphill against a concentration gradient (or uphill against an electrical or pressure gradient), the process is called _active transport._",
-    "pdfPage": 58,
-    "bid": "ch04-f69"
+    "text": "Na⁺ birlamçi faol taşiş bilan hujayradan çiqarilgani uçun membrana orqali katta **Na⁺ konsentratsiya gradiyenti** hosil böladi: taşqarida köp, içkarida kam. Bu gradiyent — energiya **ombori**: taşqaridagi ortiqça Na⁺ doim hujayraga kiriş uçun intiladi (bunga hujayra içining manfiy potensiali ham yordam beradi). Mos şaroitda Na⁺ ning şu diffuziya energiyasi boşqa moddalarni ham özi bilan membrana orqali “tortib” ötkaza oladi.",
+    "bid": "ch04-o155"
    },
    {
     "type": "paragraph",
-    "text": "Some examples of substances that are actively transported through at least some cell membranes include sodium, potassium, calcium, iron, hydrogen, chloride, iodide, and urate ions, several different sugars, and most of the amino acids.",
-    "pdfPage": 58,
-    "pdfPageEnd": 59,
-    "bid": "ch04-f70"
+    "text": "Na⁺ boşqa moddani özi bilan olib ötişi uçun **boğlovçi mexanizm** — yana bir taşuvçi oqsil kerak. Bu oqsilda ham Na⁺, ham taşiladigan modda uçun boğlaniş joylari bor. Ikki xil yönaliş farqlanadi:",
+    "bid": "ch04-o156"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Kotransport (simport)** — Na⁺ va boşqa modda **bir yönalişda**, hujayra içiga ötadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Kontratransport (antiport, almaşinuv)** — Na⁺ hujayraga kiradi, boşqa modda esa **qarama-qarşi yönalişda**, hujayradan çiqadi. Bunda Na⁺ taşuvçining taşqi qismiga, çiqariladigan modda esa içki qismiga boğlanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o157"
    },
    {
     "type": "paragraph",
-    "text": "Active transport is divided into two types according to the source of the energy used to facilitate the transport, _primary active transport_ and _secondary active transport._ In primary active transport, the energy is derived directly from the breakdown of adenosine triphosphate (ATP) or some other high-energy phosphate compound. In secondary active transport, the energy is derived secondarily from energy that has been stored in the form of ionic concentration differences of secondary molecular or ionic substances between the two sides of a cell membrane, created originally by primary active transport. In both cases, transport depends on _carrier proteins_ that penetrate through the cell membrane, as is true for facilitated diffusion. However, in active transport, the carrier protein functions differently from the carrier in facilitated diffusion because it is capable of imparting energy to the transported substance to move it against the electrochemical gradient. The following sections provide some examples of primary active transport and secondary active transport, with more detailed explanations of their principles of function.",
-    "pdfPage": 59,
-    "lead": "Primary Active Transport and Secondary Active Transport.",
-    "anchor": "ch04-h-primary-active-transport-and-secondary-active-transport",
-    "bid": "ch04-f71"
+    "text": "Ikkinçi moddaning harakati gradiyentga qarşi bölişi mumkin, lekin umumiy jarayon uçun energiyani Na⁺ ning gradiyent böyiça oqişi beradi. Bu gradiyentni esa oxir-oqibat Na⁺/K⁺ nasosi va ATP ta’minlaydi. Şuning uçun nasos töxtasa (masalan, ouabain ta’sirida), Na⁺ gradiyenti asta-sekin yöqoladi va barça ikkilamçi faol taşiş jarayonlari ham susayadi.",
+    "bid": "ch04-o158"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "PRIMARY ACTIVE TRANSPORT",
-    "pdfPage": 59,
-    "id": "ch04-h-primary-active-transport",
-    "bid": "ch04-f72"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Sodium-Potassium Pump Transports Sodium Ions Out of Cells and Potassium Ions into Cells",
-    "pdfPage": 59,
-    "id": "ch04-h-sodium-potassium-pump-transports-sodium-ions-out-of-cells-an",
-    "bid": "ch04-f73"
+    "text": "Glyukoza va aminokislotalarning Na⁺ bilan kotransporti",
+    "id": "ch04-glyukoza-va-aminokislotalarning-na-bilan-kotransporti",
+    "bid": "ch04-o159"
    },
    {
     "type": "paragraph",
-    "text": "Among the substances that are transported by primary active transport are sodium, potassium, calcium, hydrogen, chloride, and a few other ions. The active transport mechanism that has been studied in greatest detail is the _sodium-potassium_ (Na+-K+) pump, a transporter that pumps sodium ions outward through the cell membrane of all cells and, at the same time, pumps potassium ions from the outside to the inside. This pump is responsible for maintaining the sodium and potassium concentration differences across the cell membrane, as well as for establishing a negative electrical voltage inside the cells. Indeed, Chapter 5 shows that this pump is also the basis of nerve function, transmitting nerve signals throughout the nervous system.",
-    "pdfPage": 59,
-    "bid": "ch04-f74"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 4-12** shows the basic physical components of the Na+-K+ pump. The _carrier protein_ is a complex of two separate globular proteins—a larger one called the α subunit, with a molecular weight of about 100,000, and a smaller one called the β subunit, with a molecular weight of about 55,000. Although the function of the smaller protein is not known (except that it might anchor the protein complex in the lipid membrane), the larger protein has three specific features that are important for the functioning of the pump: 1. \u0007It has three _binding sites for sodium ions_ on the portion of the protein that protrudes to the inside of the cell.",
-    "pdfPage": 59,
-    "bid": "ch04-f75"
+    "text": "Glyukoza va köp aminokislotalar köp hujayralarga katta konsentratsiya gradiyentiga qarşi aynan kotransport yöli bilan kiradi. Taşuvçi oqsilning taşqi tomonida ikkita boğlaniş joyi bor — biri Na⁺ uçun, biri glyukoza uçun. Oqsilning muhim xususiyati: glyukoza ham boğlanmaguniça Na⁺ ni içkariga ötkazadigan şakl özgarişi sodir bölmaydi. Ikkalasi ham boğlangandan keyingina oqsil şaklini özgartiradi va Na⁺ bilan glyukoza bir vaqtda hujayraga ötadi. Bu taşuvçi **natriy-glyukoza kotransporteri (SGLT)** deyiladi.",
+    "bid": "ch04-o160"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-04-12",
-    "bid": "ch04-f76"
+    "imageId": "r-ch04-12",
+    "bid": "ch04-o161"
    },
    {
     "type": "paragraph",
-    "text": "2. \u0007It has two _binding sites for potassium ions_ on the outside. 3. \u0007The inside portion of this protein near the sodium binding sites has adenosine triphosphatase (AT- Pase) activity. When two potassium ions bind on the outside of the carrier protein and three sodium ions bind on the inside, the ATPase function of the protein becomes activated. Activation of the ATPase function leads to cleavage of one molecule of ATP, splitting it to adenosine diphosphate (ADP) and liberating a high-energy phosphate bond of energy. This liberated energy is believed to cause a chemical and conformational change in the protein carrier molecule, extruding three sodium ions to the outside and two potassium ions to the inside.",
-    "pdfPage": 59,
-    "bid": "ch04-f77"
+    "text": "Ikki asosiy turi:",
+    "bid": "ch04-o162"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**SGLT1** — içak epiteliysida (va buyrak kanalçasining oxirgi qismida); har bir glyukoza bilan **2 ta Na⁺** ni taşiydi;",
+      "depth": 0
+     },
+     {
+      "text": "**SGLT2** — buyrak proksimal kanalçasining boşlanğiç qismida; **1 Na⁺ : 1 glyukoza** nisbatida işlaydi va filtrlangan glyukozaning köp qismini qayta sörib oladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o163"
    },
    {
     "type": "paragraph",
-    "text": "As with other enzymes, the Na+-K+ ATPase pump can run in reverse. If the electrochemical gradients for Na+ and K+ are experimentally increased to the degree that the energy stored in their gradients is greater than the chemical energy of ATP hydrolysis, these ions will move down their concentration gradients, and the Na+-K+ pump will synthesize ATP from ADP and phosphate. The phosphorylated form of the Na+-K+ pump, therefore, can either donate its phosphate to ADP to produce ATP or use the energy to change its conformation and pump Na+ out of the cell and K+ into the cell. The relative concentrations of ATP, ADP, and phosphate, as well as the electrochemical gradients for Na+ and K+, determine the direction of the enzyme reaction. For some cells, such as electrically active nerve cells, 60% to 70% of the cell’s energy requirement may be devoted to pumping Na+ out of the cell and K+ into the cell.",
-    "pdfPage": 59,
-    "bid": "ch04-f78"
+    "text": "Birga taşiladigan Na⁺ qança köp bölsa, taşuvçi glyukozani şunça kuçli konsentrlay oladi: 1:1 taşuvçi glyukozani taxminan 100 marta, 2:1 taşuvçi esa ming martalab konsentrlay oladi.",
+    "bid": "ch04-o164"
    },
    {
     "type": "paragraph",
-    "text": "One of the most important functions of the Na+-K+ pump is to control the cell volume. Without function of this pump, most cells of the body would swell until they burst.",
-    "pdfPage": 59,
-    "lead": "The Na+-K+ Pump Is Important for Controlling Cell Volume.",
-    "anchor": "ch04-h-the-na-k-pump-is-important-for-controlling-cell-volume",
-    "bid": "ch04-f79"
+    "text": "Aminokislotalarning Na⁺ bilan kotransporti ham xuddi şunday boradi, faqat boşqa taşuvçi oqsillar orqali. Kamida **beşta** aminokislota taşuvçisi aniqlangan; har biri tuzilişi öxşaş aminokislotalarning ma’lum guruhini taşiydi. Glyukoza va aminokislotalarning Na⁺ bilan kotransporti ayniqsa içak va buyrak kanalçalari epiteliysida muhim (28 va 66-bölimlar).",
+    "bid": "ch04-o165"
    },
    {
     "type": "paragraph",
-    "text": "The mechanism for controlling the volume is as follows. Inside the cell are large numbers of proteins and other organic molecules that cannot escape from the cell. Most of these proteins and other organic molecules are negatively charged and, therefore, attract large numbers of potassium, sodium, and other positive ions. All these molecules and ions then cause osmosis of water to the interior of the cell. Unless this process is checked, the cell will swell indefinitely until it bursts. The normal mechanism for preventing this outcome is the Na+-K+ pump. Note again that this mechanism pumps three Na+ ions to the outside of the cell for every two K+ ions pumped to the interior. Also, the membrane is far less permeable to sodium ions than to potassium ions and, once the sodium ions are on the outside, they have a strong tendency to stay there. This process thus represents a net loss of ions out the cell, which also initiates osmosis of water out of the cell.",
-    "pdfPage": 60,
-    "bid": "ch04-f80"
+    "text": "Boşqa muhim kotransport tizimlari: K⁺, Cl⁻, bikarbonat, fosfat, yod, temir va urat ionlarining kotransporti. Masalan:",
+    "bid": "ch04-o166"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Na⁺–K⁺–2Cl⁻ kotransporteri (NKCC)** — 1 Na⁺, 1 K⁺ va 2 Cl⁻ ni birga taşiydi; buyrakda Henle qovuzloğining yoğon kötariluvçi qismida joylaşgan;",
+      "depth": 0
+     },
+     {
+      "text": "**Na⁺–Cl⁻ kotransporteri (NCC)** — buyrak distal kanalçasida;",
+      "depth": 0
+     },
+     {
+      "text": "**Na⁺–yod simporteri** — qalqonsimon bezda yodni töplaydi (77-bölim).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o167"
    },
    {
     "type": "paragraph",
-    "text": "If a cell begins to swell for any reason, the Na+-K+ pump is automatically activated, moving still more ions to the exterior and carrying water with them. Therefore, the Na+-K+ pump performs a continual surveillance role in maintaining normal cell volume.",
-    "pdfPage": 60,
-    "bid": "ch04-f81"
+    "boxed": true,
+    "text": "🩺 **Oğiz orqali regidratatsiya eritmasi.** Vabo (xolera) va boşqa oğir iç ketişlarda içak Na⁺ va suvni köp yöqotadi, lekin SGLT1 işlayveradi. Tarkibida tuz va glyukoza bölgan eritma içilganda glyukoza Na⁺ ni özi bilan içak hujayralariga olib kiradi, ular ortidan esa osmos bilan suv ham sörilib ketadi. Bu oddiy usul har yili millionlab bolalarning hayotini saqlab qoladi (66-bölim).",
+    "bid": "ch04-o168"
    },
    {
     "type": "paragraph",
-    "text": "The fact that the Na+-K+ pump moves three Na+ ions to the exterior for every two K+ ions that are moved to the interior means that a net of one positive charge is moved from the interior of the cell to the exterior of the cell for each cycle of the pump. This action creates positivity outside the cell but results in a deficit of positive ions inside the cell; that is, it causes negativity on the inside. Therefore, the Na+-K+ pump is said to be _electrogenic_ because it creates an electrical potential across the cell membrane. As discussed in Chapter 5, this electrical potential is a basic requirement in nerve and muscle fibers for transmitting nerve and muscle signals.",
-    "pdfPage": 60,
-    "lead": "Electrogenic Nature of the Na+-K+ Pump.",
-    "anchor": "ch04-h-electrogenic-nature-of-the-na-k-pump",
-    "bid": "ch04-f82"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Primary Active Transport of Calcium Ions",
-    "pdfPage": 60,
-    "id": "ch04-h-primary-active-transport-of-calcium-ions",
-    "bid": "ch04-f83"
+    "boxed": true,
+    "text": "🩺 **SGLT2 ingibitorlari.** **Empagliflozin**, **dapagliflozin** kabi dorilar buyrakdagi SGLT2 ni bloklaydi: glyukozaning bir qismi qayta sörilmay siydik bilan çiqib ketadi va qondagi glyukoza pasayadi. Ular 2-tip qandli diabetni davolaşda, şuningdek yurak yetişmovçiligi va surunkali buyrak kasalligida qöllanadi.",
+    "bid": "ch04-o169"
    },
    {
     "type": "paragraph",
-    "text": "Another important primary active transport mechanism is the _calcium pump._ Calcium ions are normally maintained at an extremely low concentration in the intracellular cytosol of virtually all cells in the body, at a concentration about 10,000 times less than that in the extracellular fluid. This level of maintenance is achieved mainly by two primary active transport calcium pumps. One, which is in the cell membrane, pumps calcium to the outside of the cell. The other pumps calcium ions into one or more of the intracellular vesicular organelles of the cell, such as the sarcoplasmic reticulum of muscle cells and the mitochondria in all cells. In each of these cases, the carrier protein penetrates the membrane and functions as an enzyme ATPase, with the same capability to cleave ATP as the ATPase of the sodium carrier protein. The difference is that this protein has a highly specific binding site for calcium instead of for sodium.",
-    "pdfPage": 60,
-    "bid": "ch04-f84"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Primary Active Transport of Hydrogen Ions",
-    "pdfPage": 60,
-    "id": "ch04-h-primary-active-transport-of-hydrogen-ions",
-    "bid": "ch04-f85"
-   },
-   {
-    "type": "paragraph",
-    "text": "Primary active transport of hydrogen ions is especially important at two places in the body: (1) in the gastric glands of the stomach; and (2) in the late distal tubules and cortical collecting ducts of the kidneys.",
-    "pdfPage": 60,
-    "bid": "ch04-f86"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the gastric glands, the deep-lying _parietal cells_ have the most potent primary active mechanism for transporting hydrogen ions of any part of the body. This mechanism is the basis for secreting hydrochloric acid in stomach digestive secretions. At the secretory ends of the gastric gland parietal cells, the hydrogen ion concentration is increased as much as a million-fold and then is released into the stomach, along with chloride ions, to form hydrochloric acid.",
-    "pdfPage": 60,
-    "bid": "ch04-f87"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the renal tubules, special _intercalated cells_ found in the late distal tubules and cortical collecting ducts also transport hydrogen ions by primary active transport. In this case, large amounts of hydrogen ions are secreted from the blood into the renal tubular fluid for the purpose of eliminating excess hydrogen ions from the body fluids. The hydrogen ions can be secreted into the renal tubular fluid against a concentration gradient of about 900-fold. Yet, as discussed in Chapter 31, most of these hydrogen ions combine with tubular fluid buffers before they are eliminated in the urine",
-    "pdfPage": 60,
-    "bid": "ch04-f88"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Energetics of Primary Active Transport",
-    "pdfPage": 60,
-    "id": "ch04-h-energetics-of-primary-active-transport",
-    "bid": "ch04-f89"
-   },
-   {
-    "type": "paragraph",
-    "text": "The amount of energy required to transport a substance actively through a membrane is determined by how much the substance is concentrated during transport. Compared with the energy required to concentrate a substance 10-fold, concentrating it 100-fold requires twice as much energy, and concentrating it 1000-fold requires three times as much energy. In other words, the energy required is proportional to the _logarithm_ of the degree that the substance is concentrated, as expressed by the following formula:",
-    "pdfPage": 60,
-    "bid": "ch04-f90"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, in terms of calories, the amount of energy required to concentrate 1 osmole of a substance 10-fold is about 1400 calories, whereas to concentrate it 100-fold, 2800 calories are required. One can see that the energy expenditure for concentrating substances in cells or for removing substances from cells against a concentration gradient can be tremendous. Some cells, such as those lining the renal tubules and many glandular cells, expend as much as 90% of their energy for this purpose alone.",
-    "pdfPage": 60,
-    "bid": "ch04-f91"
+    "boxed": true,
+    "text": "🩺 **Siydik haydovçi dorilar.** Ayrim kuçli diuretiklar aynan kotransporterlarni bloklaydi: **furosemid** Henle qovuzloğidagi NKCC2 ni, **tiazidlar** esa distal kanalçadagi NCC ni. Na⁺ va Cl⁻ qayta sörilmaydi, ular bilan birga suv ham siydikka ötadi (32-bölim).",
+    "bid": "ch04-o170"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "SECONDARY ACTIVE TRANSPORT— CO-TRANSPORT AND COUNTER-TRANSPORT",
-    "pdfPage": 60,
-    "id": "ch04-h-secondary-active-transport-co-transport-and-counter-transpor",
-    "bid": "ch04-f92"
+    "text": "Natriy bilan kontratransport: Ca²⁺ va H⁺",
+    "id": "ch04-natriy-bilan-kontratransport-ca2-va-h",
+    "bid": "ch04-o171"
    },
    {
     "type": "paragraph",
-    "text": "When sodium ions are transported out of cells by primary active transport, a large concentration gradient of sodium ions across the cell membrane usually develops, with a high concentration outside the cell and a low concentration inside. This gradient represents a storehouse of energy, because the excess sodium outside the cell membrane is always attempting to diffuse to the interior. Under appropriate conditions, this diffusion energy of sodium can pull other substances along with the sodium through the cell membrane. This phenomenon, called _cotransport,_ is one form of _secondary active transport._",
-    "pdfPage": 60,
-    "pdfPageEnd": 61,
-    "bid": "ch04-f93"
+    "text": "Ikki muhim kontratransport mexanizmi — **natriy-kalsiy** va **natriy-vodorod** almaşinuvi.",
+    "bid": "ch04-o172"
    },
    {
-    "type": "paragraph",
-    "text": "For sodium to pull another substance along with it, a coupling mechanism is required; this is achieved by means of still another carrier protein in the cell membrane. The carrier in this case serves as an attachment point for both the sodium ion and the substance to be co-transported. Once they are both attached, the energy gradient of the sodium ion causes the sodium ion and the other substance to be transported together to the interior of the cell.",
-    "pdfPage": 61,
-    "bid": "ch04-f94"
-   },
-   {
-    "type": "paragraph",
-    "text": "In _counter-transport,_ sodium ions again attempt to diffuse to the interior of the cell because of their large concentration gradient. However, this time, the substance to be transported is on the inside of the cell and is transported to the outside. Therefore, the sodium ion binds to the carrier protein, where it projects to the exterior surface of the membrane, and the substance to be countertransported binds to the interior projection of the carrier protein. Once both have become bound, a conformational change occurs, and energy released by the action of the sodium ion moving to the interior causes the other substance to move to the exterior.",
-    "pdfPage": 61,
-    "bid": "ch04-f95"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Co-Transport of Glucose and Amino Acids Along with Sodium Ions",
-    "pdfPage": 61,
-    "id": "ch04-h-co-transport-of-glucose-and-amino-acids-along-with-sodium-io",
-    "bid": "ch04-f96"
-   },
-   {
-    "type": "paragraph",
-    "text": "Glucose and many amino acids are transported into most cells against large concentration gradients; the mechanism of this action is entirely by co-transport, as shown in **Figure 4-13**. Note that the transport carrier protein has two binding sites on its exterior side, one for sodium and one for glucose. Also, the concentration of sodium ions is high on the outside and low on the inside, which provides energy for the transport. A special property of the transport protein is that a conformational change to allow sodium movement to the interior will not occur until a glucose molecule also attaches. When they both become attached, the conformational change takes place, and the sodium and glucose are transported to the inside of the cell at the same time. Hence, this is a _sodium-glucose co-transporter_. Sodium-glucose cotransporters are especially important for transporting glucose across renal and intestinal epithelial cells, as discussed in Chapters 28 and 66.",
-    "pdfPage": 61,
-    "bid": "ch04-f97"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Na⁺/Ca²⁺ almaşinuvçisi (NCX)** — barça yoki deyarli barça hujayralar membranasida bor: Na⁺ hujayraga kiradi, Ca²⁺ taşqariga çiqadi. Odatda **3 Na⁺ ga 1 Ca²⁺** almaşadi, şuning uçun u ham elektrogen. Bu mexanizm ayrim hujayralardagi birlamçi faol Ca²⁺ taşişiga qöşimça işlaydi; ayniqsa Ca²⁺ köp kiradigan yurak muskuli va neyronlarda muhim.",
+      "depth": 0
+     },
+     {
+      "text": "**Na⁺/H⁺ almaşinuvçisi (NHE)** — köp töqimalarda bor. Ayniqsa muhim joyi — buyrakning **proksimal kanalçalari**: Na⁺ kanalça böşliğidan hujayraga kiradi, H⁺ esa kanalça böşliğiga çiqariladi. H⁺ ni konsentrlaş kuçi jihatidan bu mexanizm distal kanalçalardagi birlamçi faol H⁺ taşişidan ança kuçsiz, lekin u **juda köp miqdordagi** H⁺ ni taşiy oladi — şuning uçun tana suyuqliklarida H⁺ ni boşqarişda hal qiluvçi rol öynaydi (31-bölim). Köp hujayralarda NHE hujayra içi pH ini ham saqlaydi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o173"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-04-13",
-    "bid": "ch04-f98"
+    "imageId": "r-ch04-13",
+    "bid": "ch04-o174"
    },
    {
     "type": "paragraph",
-    "text": "_Sodium co-transport of amino acids_ occurs in the same manner as for glucose, except that it uses a different set of transport proteins. At least five _amino acid transport proteins_ have been identified, each of which is responsible for transporting one subset of amino acids with specific molecular characteristics.",
-    "pdfPage": 61,
-    "bid": "ch04-f99"
-   },
-   {
-    "type": "paragraph",
-    "text": "Sodium co-transport of glucose and amino acids occurs especially through the epithelial cells of the intestinal tract and the renal tubules of the kidneys to promote absorption of these substances into the blood. This process will be discussed in later chapters.",
-    "pdfPage": 61,
-    "bid": "ch04-f100"
-   },
-   {
-    "type": "paragraph",
-    "text": "Other important co-transport mechanisms in at least some cells include co-transport of potassium, chloride, bicarbonate, phosphate, iodine, iron, and urate ions.",
-    "pdfPage": 61,
-    "bid": "ch04-f101"
+    "text": "Na⁺ ga boğliq bölmagan almaşinuvçilar ham bor. Masalan, eritrotsitlardagi **Cl⁻/HCO₃⁻ almaşinuvçisi** CO₂ ni taşişda muhim rol öynaydi (41-bölim).",
+    "bid": "ch04-o175"
    },
    {
     "type": "heading",
-    "level": 4,
-    "text": "Sodium Counter-Transport of Calcium and Hydrogen Ions",
-    "pdfPage": 61,
-    "id": "ch04-h-sodium-counter-transport-of-calcium-and-hydrogen-ions",
-    "bid": "ch04-f102"
+    "level": 2,
+    "text": "Hujayra qavati orqali faol taşiş",
+    "id": "ch04-hujayra-qavati-orqali-faol-tas-is",
+    "bid": "ch04-o176"
    },
    {
     "type": "paragraph",
-    "text": "Two especially important counter-transporters (i.e., transport in a direction opposite to the primary ion) are _sodium-calcium counter-transport_ and _sodium-hydrogen counter-transport_ (**Figure 4-14**).",
-    "pdfPage": 61,
-    "bid": "ch04-f103"
+    "text": "Organizmning köp joylarida moddalar faqat bitta membranadan emas, **butun hujayra qavatidan** ötişi kerak. Bunday taşiş quyidagi joylarda boradi:",
+    "bid": "ch04-o177"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "içak epiteliysi;",
+      "depth": 0
+     },
+     {
+      "text": "buyrak kanalçalari epiteliysi;",
+      "depth": 0
+     },
+     {
+      "text": "barça ekzokrin bezlar epiteliysi;",
+      "depth": 0
+     },
+     {
+      "text": "öt pufagi epiteliysi;",
+      "depth": 0
+     },
+     {
+      "text": "miya qorinçalarining tomirli çigali va boşqa membranalar.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o178"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bunday epiteliy hujayralari ikki xil yuzaga ega: böşliqqa (içak yoki kanalça böşliğiga) qaragan **apikal** membrana va qon tomirlari tomonidagi **bazolateral** membrana. Hujayralar apikal qutbda bir-biri bilan **ziç birikmalar** orqali mahkam tutaşgan. Şu tufayli membrana oqsillari ikki yuza orasida aralaşib ketmaydi va har bir yuzada özining taşuvçilari joylaşadi.",
+    "bid": "ch04-o179"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayra qavati orqali taşişning asosiy tamoyili:",
+    "bid": "ch04-o180"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "hujayraning **bir tomonidagi** membrana orqali **faol taşiş**;",
+      "depth": 0
+     },
+     {
+      "text": "keyin hujayraning **qarama-qarşi tomonidagi** membrana orqali **oddiy yoki yengillaştirilgan diffuziya**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o181"
+   },
+   {
+    "type": "paragraph",
+    "text": "Masalan, içak, öt pufagi va buyrak kanalçalari epiteliysida Na⁺ quyidagiça taşiladi:",
+    "bid": "ch04-o182"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Hujayralarning böşliqqa qaragan yuzasidagi cötkasimon hoşiya Na⁺ va suvni yaxşi ötkazadi. Na⁺ böşliqdan hujayraga gradiyent böyiça diffuziyalanadi (kanallar va kotransporterlar orqali).",
+      "depth": 0
+     },
+     {
+      "text": "Hujayraning bazal va yon (bazolateral) membranalarida Na⁺ **Na⁺/K⁺ nasoslari** yordamida hujayradan taşqari suyuqlikka — biriktiruvçi töqima va qon tomirlari tomonga faol haydaladi.",
+      "depth": 0
+     },
+     {
+      "text": "Bu bazolateral tomonda yuqori Na⁺ konsentratsiyasini hosil qiladi va **suv osmos bilan** Na⁺ ortidan ergaşadi. Cl⁻ ham elektroneytrallik uçun Na⁺ ortidan ötadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o183"
+   },
+   {
+    "type": "paragraph",
+    "text": "Natijada bazolateral yuzadagi Na⁺ ning faol taşilişi nafaqat Na⁺ ning, balki **suvning** ham epiteliy qavatidan ötişini ta’minlaydi.",
+    "bid": "ch04-o184"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-04-14",
-    "bid": "ch04-f104"
+    "imageId": "r-ch04-14",
+    "bid": "ch04-o185"
    },
    {
     "type": "paragraph",
-    "text": "Sodium-calcium counter-transport occurs through all or almost all cell membranes, with sodium ions moving to the interior and calcium ions to the exterior; both are bound to the same transport protein in a countertransport mode. This mechanism is in addition to the primary active transport of calcium that occurs in some cells.",
-    "pdfPage": 61,
-    "bid": "ch04-f105"
+    "text": "Moddalar epiteliydan ikki yöl bilan ötişi mumkin: hujayra içi orqali (**transtsellyulyar**) va hujayralar orasidan, ziç birikmalar orqali (**paratsellyulyar**). Ziç birikmalar ba’zi epiteliylarda (ingiçka içak, buyrak proksimal kanalçasi) ança “sizuvçan”: ular katta hajmdagi suv va tuzni ötkazadi. Boşqalarida (siydik pufagi, yiğuvçi nayçalar) juda ziç: ular katta konsentratsiya farqlarini uşlab tura oladi.",
+    "bid": "ch04-o186"
    },
    {
     "type": "paragraph",
-    "text": "Sodium-hydrogen counter-transport occurs in several tissues. An especially important example is in the _proximal tubules_ of the kidneys, where sodium ions move from the lumen of the tubule to the interior of the tubular cell and hydrogen ions are counter-transported into the tubule lumen. As a mechanism for concentrating hydrogen ions, counter-transport is not nearly as powerful as the primary active transport of hydrogen ions that occurs in the more distal renal tubules, but it can transport extremely _large numbers of hydrogen ions,_ thus making it a key to hydrogen ion control in the body fluids, as discussed in detail in Chapter 31.",
-    "pdfPage": 61,
-    "bid": "ch04-f106"
+    "text": "Içakdan deyarli barça ozuqa moddalari, ionlar va boşqa moddalar qonga aynan şu mexanizmlar orqali sörib olinadi. Buyrak kanalçalari ham xuddi şu yöl bilan birlamçi siydikdagi moddalarni qayta sörib oladi. Bu jarayonlar 28 va 66-bölimlarda batafsil körib çiqiladi.",
+    "bid": "ch04-o187"
    },
    {
     "type": "heading",
-    "level": 3,
-    "text": "ACTIVE TRANSPORT THROUGH CELLULAR SHEETS",
-    "pdfPage": 62,
-    "id": "ch04-h-active-transport-through-cellular-sheets",
-    "bid": "ch04-f107"
+    "level": 2,
+    "text": "Xulosa",
+    "id": "ch04-xulosa",
+    "bid": "ch04-o188"
    },
    {
-    "type": "paragraph",
-    "text": "At many places in the body, substances must be transported all the way through a cellular sheet instead of simply through the cell membrane. Transport of this type occurs through the following: (1) intestinal epithelium; (2) epithelium of the renal tubules; (3) epithelium of all exocrine glands; (4) epithelium of the gallbladder; and (5) membrane of the choroid plexus of the brain, along with other membranes.",
-    "pdfPage": 62,
-    "bid": "ch04-f108"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Hujayra içi suyuqligi K⁺, fosfat va oqsillarga, taşqi suyuqlik esa Na⁺ va Cl⁻ ga boy; Ca²⁺ hujayra içida ~10 000 marta kam. Osmolyarlik ikki tomonda bir xil (~290 mOsm/L).",
+      "depth": 0
+     },
+     {
+      "text": "Membrananing lipid qavati suv va suvda eriydigan moddalar uçun töşiq; yoğda eriydigan moddalar (O₂, CO₂, spirt) undan bevosita ötadi.",
+      "depth": 0
+     },
+     {
+      "text": "Oqsil yöllari: doim oçiq teşiklar (akvaporinlar), tanlovçan va darvozali kanallar, taşuvçi oqsillar.",
+      "depth": 0
+     },
+     {
+      "text": "Kanallar ionlarni selektivlik filtri yordamida tanlaydi; darvozalar kuçlaniş yoki ligand bilan oçiladi; kanal “hammasi yoki heç narsa” tamoyilida işlaydi.",
+      "depth": 0
+     },
+     {
+      "text": "Yengillaştirilgan diffuziya taşuvçi orqali boradi, töyinadi (Vmax), stereospetsifik va raqobatga uçraydi; glyukoza GLUT orqali ötadi, GLUT4 ni insulin boşqaradi.",
+      "depth": 0
+     },
+     {
+      "text": "Sof diffuziya konsentratsiya, elektr potensiali va bosim farqlariga boğliq; muvozanat kuçlanişini Nernst tenglamasi beradi.",
+      "depth": 0
+     },
+     {
+      "text": "Osmos — suvning sof diffuziyasi; osmotik bosimni zarraçalar soni belgilaydi; 1 mOsm/L ≈ 19,3 mm sim. ust. Toniklik faqat membranadan ötmaydigan moddalarga boğliq.",
+      "depth": 0
+     },
+     {
+      "text": "Na⁺/K⁺-ATPaza 1 ATP hisobiga 3 Na⁺ ni çiqarib, 2 K⁺ ni kiritadi; u elektrogen va hujayra hajmini saqlaydi.",
+      "depth": 0
+     },
+     {
+      "text": "Ca²⁺ va H⁺ ham birlamçi faol taşiladi (PMCA, SERCA, H⁺/K⁺-ATPaza).",
+      "depth": 0
+     },
+     {
+      "text": "Ikkilamçi faol taşişda Na⁺ gradiyenti energiyasi işlatiladi: kotransport (SGLT, NKCC) va kontratransport (NCX, NHE).",
+      "depth": 0
+     },
+     {
+      "text": "Epiteliy qavati orqali taşiş: bir tomonda faol taşiş, ikkinçi tomonda diffuziya; suv Na⁺ ortidan osmos bilan ötadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o189"
    },
    {
-    "type": "paragraph",
-    "text": "The basic mechanism for transport of a substance through a cellular sheet is as follows: (1) _active transport_ through the cell membrane _on one side_ of the transporting cells in the sheet; and then (2) either _simple diffusion_ or _facilitated diffusion_ through the membrane _on the opposite side_ of the cell.",
-    "pdfPage": 62,
-    "bid": "ch04-f109"
+    "type": "heading",
+    "level": 2,
+    "text": "Özingizni tekşiring",
+    "id": "ch04-o-zingizni-teks-iring",
+    "bid": "ch04-o190"
    },
    {
-    "type": "paragraph",
-    "text": "**Figure 4-15** shows a mechanism for the transport of sodium ions through the epithelial sheet of the intestines, gallbladder, and renal tubules. This figure shows that the epithelial cells are connected together tightly at the luminal pole by means of junctions. The brush border on the luminal surfaces of the cells is permeable to both sodium ions and water. Therefore, sodium and water diffuse readily from the lumen into the interior of the cell. Then, at the basal and lateral membranes of the cells, sodium ions are actively transported into the extracellular fluid of the surrounding connective tissue and blood vessels. This action creates a high sodium ion concentration gradient across these membranes, which in turn causes osmosis of water. Thus, active transport of sodium ions at the basolateral sides of the epithelial cells results in the transport not only of sodium ions but also of water.",
-    "pdfPage": 62,
-    "bid": "ch04-f110"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-04-15",
-    "bid": "ch04-f111"
-   },
-   {
-    "type": "paragraph",
-    "text": "It is through these mechanisms that almost all nutrients, ions, and other substances are absorbed into the blood from the intestine. These mechanisms are also how the same substances are reabsorbed from the glomerular filtrate by the renal tubules.",
-    "pdfPage": 62,
-    "bid": "ch04-f112"
-   },
-   {
-    "type": "paragraph",
-    "text": "Numerous examples of the different types of transport discussed in this chapter are provided throughout this text.",
-    "pdfPage": 62,
-    "bid": "ch04-f113"
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Nima uçun kislorod hujayraga göyo membrana yöqdek kiradi, glyukoza esa taşuvçisiz kira olmaydi?",
+      "depth": 0
+     },
+     {
+      "text": "Kaliy kanali nima uçun özidan kiçik bölgan Na⁺ ni ötkazmaydi?",
+      "depth": 0
+     },
+     {
+      "text": "Oddiy va yengillaştirilgan diffuziya grafiklari qanday farq qiladi va buning sababi nimada?",
+      "depth": 0
+     },
+     {
+      "text": "~300 mOsm/L moçevina eritmasi izoosmotik, lekin nima uçun eritrotsit unda şişadi?",
+      "depth": 0
+     },
+     {
+      "text": "Na⁺/K⁺ nasosi töxtasa, hujayra hajmi, membrana potensiali va glyukozaning Na⁺ bilan kotransporti qanday özgaradi?",
+      "depth": 0
+     },
+     {
+      "text": "Nima uçun qonda K⁺ kam bölganda digoksinning zaharli ta’siri kuçayadi?",
+      "depth": 0
+     },
+     {
+      "text": "Oğiz orqali regidratatsiya eritmasiga nima uçun glyukoza qöşiladi?",
+      "depth": 0
+     }
+    ],
+    "bid": "ch04-o191"
    }
   ]
  },
  "glossary": [
   {
-   "id": "ch04-t-kanal-oqsillari",
-   "termUz": "kanal oqsillari",
-   "original": null,
-   "contextUz": "Lipid ikki qavati suvda eruvçi moddalarga tösiq; ötiş yöllari — lipid orqali (yoğda eruvçilar), kanal oqsillari va taşuvçi oqsillar.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-hujayradan-tas-qari-suyuqlik",
+   "termUz": "hujayradan taşqari suyuqlik",
+   "original": "extracellular fluid",
+   "contextUz": "Hujayralardan taşqaridagi suyuqlik: qon plazmasi va hujayralararo suyuqlik; Na⁺ va Cl⁻ ga boy."
   },
   {
-   "id": "ch04-t-tashuvchi-oqsillar",
-   "termUz": "taşuvçi oqsillar",
-   "original": null,
-   "contextUz": "Lipid ikki qavati suvda eruvçi moddalarga tösiq; ötiş yöllari — lipid orqali (yoğda eruvçilar), kanal oqsillari va taşuvçi oqsillar.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-hujayra-ic-i-suyuqligi",
+   "termUz": "hujayra içi suyuqligi",
+   "original": "intracellular fluid",
+   "contextUz": "Hujayralar içidagi suyuqlik; K⁺, fosfatlar va oqsillarga boy."
   },
   {
    "id": "ch04-t-diffuziya",
    "termUz": "diffuziya",
-   "original": "kinetik energiya, gradient bo‘ylab",
-   "contextUz": "Ikki asosiy jarayon: diffuziya (kinetik energiya, gradient böylab) va faol transport (gradientga qarşi, qöşimça energiya).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch04-t-faol-transport",
-   "termUz": "faol transport",
-   "original": "gradientga qarshi, qo‘shimcha energiya",
-   "contextUz": "Ikki asosiy jarayon: diffuziya (kinetik energiya, gradient böylab) va faol transport (gradientga qarşi, qöşimça energiya).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "diffusion",
+   "contextUz": "Molekulalarning issiqlik harakati hisobiga köp konsentratsiyadan kam konsentratsiyaga tartibsiz ötişi."
   },
   {
    "id": "ch04-t-oddiy-diffuziya",
-   "termUz": "Oddiy diffuziya",
-   "original": null,
-   "contextUz": "Oddiy diffuziya — taşuvçisiz: (1) lipid qavati orqali — tezlik yoğda eruvçanlikka proporsional (O₂, N₂, CO₂, spirtlar; O₂ hujayra içiga “membranasi yöqdek” kiradi); (2) suvli kanallar orqali.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "oddiy diffuziya",
+   "original": "simple diffusion",
+   "contextUz": "Moddaning lipid qavat yoki kanal orqali taşuvçi oqsilsiz ötişi."
   },
   {
-   "id": "ch04-t-akvaporinlar",
-   "termUz": "akvaporinlar",
-   "original": null,
-   "contextUz": "Suv: akvaporinlar (≥13 tur; bitta qatorda ötkazadi, gidratlangan ionlarni ötkazmaydi; AQP-2 ziçligi fiziologik özgaradi — 28, 76-boblar).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-yengillas-tirilgan-diffuziya",
+   "termUz": "yengillaştirilgan diffuziya",
+   "original": "facilitated diffusion",
+   "contextUz": "Moddaning taşuvçi oqsil yordamida, energiya sarflamasdan gradiyent böyiça ötişi."
   },
   {
-   "id": "ch04-t-kanallar",
-   "termUz": "Kanallar",
-   "original": null,
-   "contextUz": "Kanallar xossalari: (1) tanlovçanlik, (2) darvoza (gating).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-faol-tas-is",
+   "termUz": "faol taşiş",
+   "original": "active transport",
+   "contextUz": "Moddaning energiya sarflab gradiyentga qarşi taşilişi."
   },
   {
-   "id": "ch04-t-k-kanali",
-   "termUz": "K⁺ kanali",
-   "original": "Fig. 4-4",
-   "contextUz": "K⁺ kanali (Fig. 4-4): 4 subbirlik, selektiv filtr karbonil kislorodlari bilan qoplangan — K⁺ gidrat qobiğini taşlaydi; Na⁺ juda kiçik, kislorodlar bilan yaqin ta’sirlaşa olmaydi → K⁺ Na⁺ dan ~1000 marta oson ötadi.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-birlamc-i-faol-tas-is",
+   "termUz": "birlamçi faol taşiş",
+   "original": "primary active transport",
+   "contextUz": "Energiya bevosita ATP parçalanişidan olinadigan faol taşiş."
   },
   {
-   "id": "ch04-t-selektiv-filtr",
-   "termUz": "selektiv filtr",
-   "original": null,
-   "contextUz": "4-4): 4 subbirlik, selektiv filtr karbonil kislorodlari bilan qoplangan — K⁺ gidrat qobiğini taşlaydi; Na⁺ juda kiçik, kislorodlar bilan yaqin ta’sirlaşa olmaydi → K⁺ Na⁺ dan ~1000 marta oson ötadi.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-ikkilamc-i-faol-tas-is",
+   "termUz": "ikkilamçi faol taşiş",
+   "original": "secondary active transport",
+   "contextUz": "Energiya boşqa ion (asosan Na⁺) gradiyentidan olinadigan faol taşiş."
   },
   {
-   "id": "ch04-t-na-kanali",
-   "termUz": "Na⁺ kanali",
-   "original": null,
-   "contextUz": "Na⁺ kanali 0,3–0,5 nm; filtri kuçli manfiy zaryadli aminokislotalar bilan (Fig.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-kanal-oqsili",
+   "termUz": "kanal oqsili",
+   "original": "channel protein",
+   "contextUz": "Içida suvli yöl bölgan va ma’lum ionlarni ötkazadigan membrana oqsili."
   },
   {
-   "id": "ch04-t-voltaj-darvozasi",
-   "termUz": "Voltaj darvozasi",
-   "original": null,
-   "contextUz": "Voltaj darvozasi: içki manfiylik Na⁺ ning taşqi darvozasini yopiq tutadi; depolyarizatsiyada oçiladi (aksion potensial asosi).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-tas-uvc-i-oqsil",
+   "termUz": "taşuvçi oqsil",
+   "original": "carrier protein",
+   "contextUz": "Modda bilan boğlanib, şaklini özgartirib uni membrananing narigi tomoniga ötkazadigan oqsil."
   },
   {
-   "id": "ch04-t-ligand-darvozasi",
-   "termUz": "Ligand darvozasi",
-   "original": null,
-   "contextUz": "Ligand darvozasi: atsetilxolin reseptori — ~0,65 nm manfiy zaryadli teşik, kiçik kationlarni ötkazadi (sinaps, nerv-muskul).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-akvaporin",
+   "termUz": "akvaporin",
+   "original": "aquaporin",
+   "contextUz": "Suvni tanlab tez ötkazadigan oqsil teşigi."
   },
   {
-   "id": "ch04-t-atsetilxolin-reseptori",
-   "termUz": "atsetilxolin reseptori",
-   "original": null,
-   "contextUz": "Ligand darvozasi: atsetilxolin reseptori — ~0,65 nm manfiy zaryadli teşik, kiçik kationlarni ötkazadi (sinaps, nerv-muskul).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-selektivlik-filtri",
+   "termUz": "selektivlik filtri",
+   "original": "selectivity filter",
+   "contextUz": "Kanalning ionlarni tanlab ötkazadigan eng tor qismi."
+  },
+  {
+   "id": "ch04-t-darvoza",
+   "termUz": "darvoza",
+   "original": "gate",
+   "contextUz": "Kanal oqsilining teşikni oçib-yopadigan qismi."
+  },
+  {
+   "id": "ch04-t-kuc-lanis-ga-bog-liq-kanal",
+   "termUz": "kuçlanişga boğliq kanal",
+   "original": "voltage-gated channel",
+   "contextUz": "Membrana potensiali özgarganda oçiladigan yoki yopiladigan kanal."
+  },
+  {
+   "id": "ch04-t-ligand-bilan-oc-iladigan-kanal",
+   "termUz": "ligand bilan oçiladigan kanal",
+   "original": "ligand-gated channel",
+   "contextUz": "Kimyoviy modda boğlanganda oçiladigan kanal."
   },
   {
    "id": "ch04-t-patch-clamp",
    "termUz": "patch-clamp",
-   "original": "1–2 µm uchli mikropipetka",
-   "contextUz": "Kanal “hammasi yoki heç narsa” tarzida oçiladi-yopiladi (ms uluşlari); patch-clamp (1–2 µm uçli mikropipetka) bilan bitta kanal toki yoziladi (Fig.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "patch clamp",
+   "contextUz": "Membrananing kiçik qismidagi, hatto bitta kanaldagi tokni yozib oliş usuli."
   },
   {
-   "id": "ch04-t-yengillashtirilgan-diffuziya",
-   "termUz": "Yengillaştirilgan diffuziya",
-   "original": "tashuvchi vositasida",
-   "contextUz": "Yengillaştirilgan diffuziya (taşuvçi vositasida): tezlik Vmax ga yetadi (taşuvçining konformatsiya özgariş tezligi çeklaydi; Fig.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-to-yinis",
+   "termUz": "töyiniş",
+   "original": "saturation",
+   "contextUz": "Barça taşuvçilar band bölganda taşiş tezligining Vmax da töxtab qolişi."
   },
   {
    "id": "ch04-t-vmax",
    "termUz": "Vmax",
-   "original": null,
-   "contextUz": "Yengillaştirilgan diffuziya (taşuvçi vositasida): tezlik Vmax ga yetadi (taşuvçining konformatsiya özgariş tezligi çeklaydi; Fig.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "maximal transport rate",
+   "contextUz": "Taşuvçi orqali taşişning maksimal tezligi."
   },
   {
    "id": "ch04-t-glut",
    "termUz": "GLUT",
-   "original": null,
-   "contextUz": "GLUT oilasi (≥14); GLUT4 insulin bilan 10–20 baravar faollaşadi (79-bob).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch04-t-glut4",
-   "termUz": "GLUT4",
-   "original": null,
-   "contextUz": "GLUT oilasi (≥14); GLUT4 insulin bilan 10–20 baravar faollaşadi (79-bob).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "glucose transporter",
+   "contextUz": "Glyukozani yengillaştirilgan diffuziya bilan taşiydigan oqsillar oilasi."
   },
   {
    "id": "ch04-t-nernst-tenglamasi",
    "termUz": "Nernst tenglamasi",
-   "original": "37°C, bir valentli ion",
-   "contextUz": "Elektr potensial — Nernst tenglamasi (37°C, bir valentli ion): EMF (mV) = ±61 × log(C1/C2).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "Nernst equation",
+   "contextUz": "Ionning konsentratsiya farqini muvozanatlovçi membrana kuçlanişini hisoblaydigan tenglama."
+  },
+  {
+   "id": "ch04-t-elektrokimyoviy-gradiyent",
+   "termUz": "elektrokimyoviy gradiyent",
+   "original": "electrochemical gradient",
+   "contextUz": "Ionni harakatlantiruvçi konsentratsiya va elektr kuçlarining yiğindisi."
+  },
+  {
+   "id": "ch04-t-osmos",
+   "termUz": "osmos",
+   "original": "osmosis",
+   "contextUz": "Suvning yarim ötkazgiç membrana orqali kam konsentratsiyali eritmadan köp konsentratsiyali eritmaga sof ötişi."
   },
   {
    "id": "ch04-t-osmotik-bosim",
    "termUz": "osmotik bosim",
-   "original": "Fig. 4-10, 4-11",
-   "contextUz": "Töxtatiş uçun kerakli bosim — osmotik bosim (Fig. 4-10, 4-11).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch04-t-soniga",
-   "termUz": "soniga",
-   "original": null,
-   "contextUz": "Osmotik bosim zarraçalar soniga boğliq, massaga emas (kiçik zarra tezroq, kinetik energiya bir xil: k = mv²/2).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "osmotic pressure",
+   "contextUz": "Osmosni töxtatiş uçun kerak bölgan bosim."
   },
   {
    "id": "ch04-t-osmol",
-   "termUz": "Osmol",
-   "original": null,
-   "contextUz": "Osmol — 1 g-molekulyar oğirlik osmotik faol modda: 180 g glyukoza = 1 osm; 58,5 g NaCl = 2 osm.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch04-t-300-mosm-kg",
-   "termUz": "300 mOsm/kg",
-   "original": null,
-   "contextUz": "Tana suyuqliklari osmolyalligi ~300 mOsm/kg suv.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch04-t-19-300-mm-hg",
-   "termUz": "19 300 mm Hg",
-   "original": null,
-   "contextUz": "37°C da 1 osm/L = 19 300 mm Hg; 1 mOsm/L = 19,3 mm Hg; hisoblangan 5790, ölçangan ~5500 mm Hg (ionlararo tortişuv; koeffitsient 0,93).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "osmol",
+   "original": "osmole",
+   "contextUz": "Osmotik faol zarraçalarning 1 gramm-molekulasi."
   },
   {
    "id": "ch04-t-osmolyallik",
-   "termUz": "Osmolyallik",
-   "original": "osm/kg suv",
-   "contextUz": "Osmolyallik (osm/kg suv) va osmolyarlik (osm/L eritma) — suyultirilgan eritmalarda farq <1%; amalda osmolyarlik ölçanadi.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "osmolyallik",
+   "original": "osmolality",
+   "contextUz": "1 kg suvdagi osmotik faol zarraçalar soni."
   },
   {
    "id": "ch04-t-osmolyarlik",
    "termUz": "osmolyarlik",
-   "original": "osm/L eritma",
-   "contextUz": "Osmolyallik (osm/kg suv) va osmolyarlik (osm/L eritma) — suyultirilgan eritmalarda farq <1%; amalda osmolyarlik ölçanadi.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "osmolarity",
+   "contextUz": "1 litr eritmadagi osmotik faol zarraçalar soni."
   },
   {
-   "id": "ch04-t-birlamchi",
-   "termUz": "Birlamçi",
-   "original": null,
-   "contextUz": "Birlamçi — energiya bevosita ATP dan; ikkilamçi — boşqa ion (asosan Na⁺) gradientida saqlangan energiyadan.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-aks-ettiris-koeffitsienti",
+   "termUz": "aks ettiriş koeffitsienti",
+   "original": "reflection coefficient",
+   "contextUz": "Moddaning membranadan ötmaslik darajasi (0 — erkin ötadi, 1 — umuman ötmaydi)."
   },
   {
-   "id": "ch04-t-ikkilamchi",
-   "termUz": "ikkilamçi",
-   "original": null,
-   "contextUz": "Birlamçi — energiya bevosita ATP dan; ikkilamçi — boşqa ion (asosan Na⁺) gradientida saqlangan energiyadan.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-izotonik-eritma",
+   "termUz": "izotonik eritma",
+   "original": "isotonic solution",
+   "contextUz": "Hujayra hajmini özgartirmaydigan eritma."
   },
   {
-   "id": "ch04-t-na-k-nasosi",
-   "termUz": "Na⁺-K⁺ nasosi",
-   "original": "Fig. 4-12",
-   "contextUz": "Na⁺-K⁺ nasosi (Fig. 4-12): α subbirlik (MW ~100 000) — içkarida 3 Na⁺ boğlaş joyi, taşqarida 2 K⁺ joyi, ATPaza faolligi; β (~55 000).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-gipotonik-eritma",
+   "termUz": "gipotonik eritma",
+   "original": "hypotonic solution",
+   "contextUz": "Hujayra şişişiga olib keladigan eritma."
   },
   {
-   "id": "ch04-t-hujayra-hajmini-nazorat",
-   "termUz": "Hujayra hajmini nazorat",
-   "original": null,
-   "contextUz": "Hujayra hajmini nazorat: içkaridagi çiqib keta olmaydigan manfiy oqsillar kationlarni va suvni tortadi; nasos sof ion çiqarib suvni ham çiqaradi; hujayra şişsa — nasos faollaşadi.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-gipertonik-eritma",
+   "termUz": "gipertonik eritma",
+   "original": "hypertonic solution",
+   "contextUz": "Hujayra burişişiga olib keladigan eritma."
   },
   {
-   "id": "ch04-t-elektrogen",
-   "termUz": "Elektrogen",
-   "original": null,
-   "contextUz": "Elektrogen: har siklda bitta musbat zaryad taşqariga → içki manfiylik.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-natriy-kaliy-nasosi",
+   "termUz": "natriy-kaliy nasosi",
+   "original": "sodium-potassium pump",
+   "contextUz": "1 ATP hisobiga 3 Na⁺ ni çiqarib, 2 K⁺ ni kiritadigan Na⁺/K⁺-ATPaza."
   },
   {
-   "id": "ch04-t-ca-nasoslari",
-   "termUz": "Ca²⁺ nasoslari",
-   "original": null,
-   "contextUz": "Ca²⁺ nasoslari: sitozol Ca²⁺ ECF dan ~10 000 marta kam; membranadagi (taşqariga) va organellalarga (sarkoplazmatik tör, mitoxondriya) nasoslar.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-elektrogen-nasos",
+   "termUz": "elektrogen nasos",
+   "original": "electrogenic pump",
+   "contextUz": "Har siklda zaryad farqi hosil qilib, membrana potensialiga hissa qöşadigan nasos."
   },
   {
-   "id": "ch04-t-h-nasosi",
-   "termUz": "H⁺ nasosi",
-   "original": null,
-   "contextUz": "H⁺ nasosi: oşqozon parietal hujayralari — H⁺ konsentratsiyasini million marta oşiradi (HCl); buyrakning distal nayçalari va kortikal yiğuvçi nayçalaridagi interkalyar hujayralar — ~900 baravar gradientga qarşi (31-bob).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-kotransport",
+   "termUz": "kotransport",
+   "original": "co-transport",
+   "contextUz": "Ikki moddaning bitta taşuvçi orqali bir yönalişda taşilişi."
   },
   {
-   "id": "ch04-t-parietal-hujayralari",
-   "termUz": "parietal hujayralari",
-   "original": null,
-   "contextUz": "H⁺ nasosi: oşqozon parietal hujayralari — H⁺ konsentratsiyasini million marta oşiradi (HCl); buyrakning distal nayçalari va kortikal yiğuvçi nayçalaridagi interkalyar hujayralar — ~900 baravar gradientga qarşi (31-bob).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-kontratransport",
+   "termUz": "kontratransport",
+   "original": "counter-transport",
+   "contextUz": "Ikki moddaning bitta taşuvçi orqali qarama-qarşi yönalişda taşilişi."
   },
   {
-   "id": "ch04-t-interkalyar-hujayralar",
-   "termUz": "interkalyar hujayralar",
-   "original": null,
-   "contextUz": "H⁺ nasosi: oşqozon parietal hujayralari — H⁺ konsentratsiyasini million marta oşiradi (HCl); buyrakning distal nayçalari va kortikal yiğuvçi nayçalaridagi interkalyar hujayralar — ~900 baravar gradientga qarşi (31-bob).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-natriy-glyukoza-kotransporteri",
+   "termUz": "natriy-glyukoza kotransporteri",
+   "original": "sodium-glucose cotransporter",
+   "contextUz": "Glyukozani Na⁺ bilan birga hujayraga kiritadigan taşuvçi (SGLT)."
   },
   {
-   "id": "ch04-t-energetika",
-   "termUz": "Energetika",
-   "original": null,
-   "contextUz": "Energetika: Energiya (kal/osm) = 1400 × log(C1/C2): 10 baravar — 1400 kal, 100 baravar — 2800 kal.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-natriy-kalsiy-almas-inuvc-isi",
+   "termUz": "natriy-kalsiy almaşinuvçisi",
+   "original": "sodium-calcium exchanger",
+   "contextUz": "3 Na⁺ ni kiritib, 1 Ca²⁺ ni çiqaradigan taşuvçi."
   },
   {
-   "id": "ch04-t-ikkilamchi-faol-transport",
-   "termUz": "Ikkilamçi faol transport",
-   "original": null,
-   "contextUz": "Ikkilamçi faol transport: Ko-transport (bir yönalişda): Na⁺–glyukoza (taşuvçi glyukoza ham boğlangandagina konformatsiyani özgartiradi; içak va buyrak epiteliysi — 28, 66-boblar), Na⁺–aminokislotalar (≥5 taşuvçi); K⁺, Cl⁻, HCO₃⁻, fosfat, yod, temir, urat.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-natriy-vodorod-almas-inuvc-isi",
+   "termUz": "natriy-vodorod almaşinuvçisi",
+   "original": "sodium-hydrogen exchanger",
+   "contextUz": "Na⁺ ni kiritib, H⁺ ni çiqaradigan taşuvçi."
   },
   {
-   "id": "ch04-t-ko-transport",
-   "termUz": "Ko-transport",
-   "original": "bir yo‘nalishda",
-   "contextUz": "Ikkilamçi faol transport: Ko-transport (bir yönalişda): Na⁺–glyukoza (taşuvçi glyukoza ham boğlangandagina konformatsiyani özgartiradi; içak va buyrak epiteliysi — 28, 66-boblar), Na⁺–aminokislotalar (≥5 taşuvçi); K⁺, Cl⁻, HCO₃⁻, fosfat, yod, temir, urat.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-apikal-membrana",
+   "termUz": "apikal membrana",
+   "original": "apical membrane",
+   "contextUz": "Epiteliy hujayrasining böşliqqa qaragan yuzasi."
   },
   {
-   "id": "ch04-t-qarshi-transport",
-   "termUz": "Qarşi transport",
-   "original": "Fig. 4-14",
-   "contextUz": "Qarşi transport (Fig. 4-14): Na⁺–Ca²⁺ (deyarli barça membranalarda), Na⁺–H⁺ (ayniqsa proksimal nayça; konsentratsiyalaşda kuçsiz, lekin juda köp H⁺ taşiydi — 31-bob).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-bazolateral-membrana",
+   "termUz": "bazolateral membrana",
+   "original": "basolateral membrane",
+   "contextUz": "Epiteliy hujayrasining qon tomirlari tomonidagi yuzasi."
   },
   {
-   "id": "ch04-t-na-ca",
-   "termUz": "Na⁺–Ca²⁺",
-   "original": "deyarli barcha membranalarda",
-   "contextUz": "4-14): Na⁺–Ca²⁺ (deyarli barça membranalarda), Na⁺–H⁺ (ayniqsa proksimal nayça; konsentratsiyalaşda kuçsiz, lekin juda köp H⁺ taşiydi — 31-bob).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch04-t-na-h",
-   "termUz": "Na⁺–H⁺",
-   "original": null,
-   "contextUz": "4-14): Na⁺–Ca²⁺ (deyarli barça membranalarda), Na⁺–H⁺ (ayniqsa proksimal nayça; konsentratsiyalaşda kuçsiz, lekin juda köp H⁺ taşiydi — 31-bob).",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch04-t-bazolateral",
-   "termUz": "bazolateral",
-   "original": null,
-   "contextUz": "Içak, buyrak nayçasi, ekzokrin bezlar, öt pufagi, xoroid çigal epiteliysi: lyuminal tomonda Na⁺ va suv diffuziya bilan kiradi (çötkasimon hoşiya); bazolateral membranada Na⁺ faol çiqariladi → gradient → suv osmos bilan ergaşadi.",
-   "lessonId": "ch04",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch04-t-zic-birikma",
+   "termUz": "ziç birikma",
+   "original": "tight junction",
+   "contextUz": "Epiteliy hujayralarini apikal qutbda bir-biriga mahkam biriktiruvçi tuzilma."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 51,
-   "printedPage": "46",
-   "text": "Some proteins have watery spaces all the way through the molecule and allow free movement of water, as well as selected ions or molecules; these proteins are called channel proteins"
-  },
-  {
-   "pdfPage": 52,
-   "printedPage": "47",
-   "text": "This continual movement of molecules among one another in liquids or gases is called diffusion. 52 Diffusion through the cell membrane is divided into two subtypes, called simple diffusion and facilitated diffusion"
-  },
-  {
-   "pdfPage": 55,
-   "printedPage": "50",
-   "text": "This graph shows that facilitated diffusion approaches a maximum rate, called the Vmax"
-  },
-  {
-   "pdfPage": 57,
-   "printedPage": "52",
-   "text": "Chapter 4 of univalent ions—such as Na+ ions—can be determined from the following formula, called the Nernst equation: EMF (in millivolts ) = ±61log Transport of Substances Through Cell Membranes Water NaCl solution C1 C2 UNIT II in which EMF is the electromotive force (voltage) between side 1 and side 2 of the membrane, C1 is the concentration on side 1, and C2 is the concentration on side 2"
-  },
-  {
-   "pdfPage": 57,
-   "printedPage": "52",
-   "text": "This process of net movement of water caused by a concentration difference of water is called osmosis"
-  },
-  {
-   "pdfPage": 57,
-   "printedPage": "52",
-   "text": "The amount of pressure required to stop osmosis is called the osmotic pressure of the sodium chloride solution"
-  },
-  {
-   "pdfPage": 58,
-   "printedPage": "53",
-   "text": "To express the concentration of a solution in terms of numbers of particles, a unit called the osmole is used in place of grams"
-  },
-  {
-   "pdfPage": 58,
-   "printedPage": "53",
-   "text": "When a cell membrane moves molecules or ions uphill against a concentration gradient (or uphill against an electrical or pressure gradient), the process is called active transport"
-  },
-  {
-   "pdfPage": 59,
-   "printedPage": "54",
-   "text": "The carrier protein is a complex of two separate globular proteins—a larger one called the α subunit, with a molecular weight of about 100,000, and a smaller one called the β subunit, with a molecular weight of about 55,000"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 53,
-   "printedPage": "48",
-   "text": "Potassium channels permit passage of potassium ions across the cell membrane about 1000 times more readily than they permit passage of sodium ions"
-  },
-  {
-   "pdfPage": 53,
-   "printedPage": "48",
-   "text": "This high degree of selectivity cannot be explained entirely by the Pore loop Outside Selectivity filter UNIT II through the red blood cell membrane during each second is about 100 times as great as the volume of the red blood cell"
-  },
-  {
-   "pdfPage": 53,
-   "printedPage": "48",
-   "text": "For example, the diameter of the urea molecule is only 20% greater than that of water, yet its penetration through the cell membrane pores is about 1000 times less than that of water"
-  },
-  {
-   "pdfPage": 54,
-   "printedPage": "49",
-   "text": "The patch clamp method for recording ion current flow through single protein channels is illustrated in Figure 4-6B. A micropipette with a tip diameter of only 1 or 2 micrometers is abutted against the outside of a cell membrane"
-  },
-  {
-   "pdfPage": 56,
-   "printedPage": "51",
-   "text": "One of these, glucose transporter 4 (GLUT4), is activated by insulin, which can increase the rate of facilitated diffusion of glucose as much as 10-to 20-fold in insulin-sensitive tissues"
-  },
-  {
-   "pdfPage": 56,
-   "printedPage": "51",
-   "text": "At normal body temperature (98.6°F; 37°C), the electrical difference that will balance a given concentration difference"
-  },
-  {
-   "pdfPage": 57,
-   "printedPage": "52",
-   "text": "The pressure in many capillaries is about 20 mm Hg greater inside than outside"
-  },
-  {
-   "pdfPage": 57,
-   "printedPage": "52",
-   "text": "Enough water ordinarily diffuses in each direction through the red blood cell membrane per second to equal about 100 times the volume of the cell itself"
-  },
-  {
-   "pdfPage": 58,
-   "printedPage": "53",
-   "text": "Thus, 180 grams of glucose, which is 1 gram molecular weight of glucose, is equal to 1 osmole of glucose because glucose does not dissociate into ions"
-  },
-  {
-   "pdfPage": 58,
-   "printedPage": "53",
-   "text": "Therefore, when fully dissociated, 1 gram molecular weight of sodium chloride, 58.5 grams, is equal to 2 osmoles. 58 normal body temperature, 37°C (98.6°F), a concentration of 1 osmole per liter will cause 19,300 mm Hg osmotic pressure in the solution"
-  },
-  {
-   "pdfPage": 58,
-   "printedPage": "53",
-   "text": "Likewise, 1 milliosmole per liter concentration is equivalent to 19.3 mm Hg osmotic pressure"
-  },
-  {
-   "pdfPage": 58,
-   "printedPage": "53",
-   "text": "Multiplying this value by the 300-milliosmolar concentration of the body fluids gives a total calculated osmotic pressure of the body fluids of 5790 mm Hg"
-  },
-  {
-   "pdfPage": 58,
-   "printedPage": "53",
-   "text": "The measured value for this, however, averages only about 5500 mm Hg"
-  },
-  {
-   "pdfPage": 58,
-   "printedPage": "53",
-   "text": "Therefore, on average, the actual osmotic pressure of the body fluids is about 0.93 times the calculated value"
-  },
-  {
-   "pdfPage": 58,
-   "printedPage": "53",
-   "text": "Although, strictly speaking, it is osmoles per kilogram of water (osmolality) that determines osmotic pressure, the quantitative differences between osmolarity and osmolality are less than 1% for dilute solutions such as those in the body"
-  },
-  {
-   "pdfPage": 59,
-   "printedPage": "54",
-   "text": "For some cells, such as electrically active nerve cells, 60% to 70% of the cell’s energy requirement may be devoted to pumping Na+ out of the cell and K+ into the cell"
-  },
-  {
-   "pdfPage": 60,
-   "printedPage": "55",
-   "text": "Calcium ions are normally maintained at an extremely low concentration in the intracellular cytosol of virtually all cells in the body, at a concentration about 10,000 times less than that in the extracellular fluid"
-  },
-  {
-   "pdfPage": 60,
-   "printedPage": "55",
-   "text": "The hydrogen ions can be secreted into the renal tubular fluid against a concentration gradient of about 900-fold"
-  },
-  {
-   "pdfPage": 60,
-   "printedPage": "55",
-   "text": "Compared with the energy required to concentrate a substance 10-fold, concentrating it 100-fold requires twice as much energy, and concentrating it 1000-fold requires three times as much energy"
-  },
-  {
-   "pdfPage": 60,
-   "printedPage": "55",
-   "text": "In other words, the energy required is proportional to the logarithm of the degree that the substance is concentrated, as expressed by the following formula: Energy (in calories per osmole) = 1400 log C1 C2 Thus, in terms of calories, the amount of energy required to concentrate 1 osmole of a substance 10-fold is about 1400 calories, whereas to concentrate it 100-fold, 2800 calories are required"
-  },
-  {
-   "pdfPage": 60,
-   "printedPage": "55",
-   "text": "Some cells, such as those lining the renal tubules and many glandular cells, expend as much as 90% of their energy for this purpose alone"
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-04-01",
-  "gh14-fig-04-02",
-  "gh14-fig-04-03",
-  "gh14-fig-04-04",
-  "gh14-fig-04-05",
-  "gh14-fig-04-06",
-  "gh14-fig-04-07",
-  "gh14-fig-04-08",
-  "gh14-fig-04-09",
-  "gh14-fig-04-10",
-  "gh14-fig-04-11",
-  "gh14-fig-04-12",
-  "gh14-fig-04-13",
-  "gh14-fig-04-14",
-  "gh14-fig-04-15"
+  "r-ch04-01",
+  "r-ch04-03",
+  "r-ch04-04",
+  "r-ch04-05",
+  "r-ch04-06",
+  "r-ch04-07",
+  "r-ch04-08",
+  "r-ch04-09",
+  "r-ch04-10",
+  "r-ch04-11",
+  "r-ch04-12",
+  "r-ch04-13",
+  "r-ch04-14"
  ],
- "estMinutes": 37,
+ "estMinutes": 31,
  "counts": {
-  "figures": 15,
-  "figuresIncluded": 15,
-  "terms": 42,
-  "words": 7344,
-  "unplacedInSummary": 1
+  "figures": 13,
+  "figuresIncluded": 13,
+  "terms": 40,
+  "words": 5611,
+  "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T13:59:02+00:00"
+ "importedAt": "2026-11-14T13:59:02+00:00",
+ "own": true
 }

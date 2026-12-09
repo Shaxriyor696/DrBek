@@ -2,26 +2,18 @@
  "id": "ch07",
  "topicId": "02",
  "order": 4,
- "titleUz": "Skelet muskulining qözğalişi: nerv-muskul uzatilişi va qözğaliş-qisqariş boğlanişi",
+ "titleUz": "Skelet muskulining qözğalişi — nerv-muskul uzatilişi va qözğaliş-qisqariş boğlanişi",
  "titleOriginal": "Excitation of Skeletal Muscle: Neuromuscular Transmission and Excitation-Contraction Coupling",
- "subtitle": "*Excitation of Skeletal Muscle: Neuromuscular Transmission and Excitation-Contraction Coupling* · II bölim · PDF 92–99 (kitob 87–94)",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (7), Costanzo (1), Boron (8, 9), Netter (3)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 7,
   "unit": "II",
-  "pdfPages": [
-   92,
-   99
-  ],
-  "printedPages": [
-   87,
-   94
-  ],
-  "notesFile": "guyton-notes/ch07-excitation-of-skeletal-muscle-neuromuscular-transmission-and.md",
-  "summaryFile": "guyton-notes/summaries/ch07.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (7), Costanzo (1), Boron (8, 9), Netter (3)"
  },
  "pdfPages": [
   92,
@@ -33,113 +25,175 @@
  ],
  "outline": [
   {
-   "level": 1,
-   "title": "Neuromuscular Junction and Transmission of Impulses from Nerve Endings to Skeletal Muscle Fibers",
-   "pdfPage": 92,
-   "printedPage": "87",
-   "id": "ch07-h-neuromuscular-junction-and-transmission-of-impulses-from-ner"
+   "level": 2,
+   "title": "Nervdan muskulgaça — signal qanday ötadi",
+   "id": "ch07-nervdan-muskulgac-a-signal-qanday-o-tadi"
   },
   {
    "level": 2,
-   "title": "PHYSIOLOGIC ANATOMY OF THE NEUROMUSCULAR JUNCTION—THE MOTOR END PLATE",
-   "pdfPage": 92,
-   "printedPage": "87",
-   "id": "ch07-h-physiologic-anatomy-of-the-neuromuscular-junction-the-motor-"
+   "title": "Nerv-muskul sinapsi",
+   "id": "ch07-nerv-muskul-sinapsi"
+  },
+  {
+   "level": 3,
+   "title": "Umumiy tuzilişi",
+   "id": "ch07-umumiy-tuzilis-i"
+  },
+  {
+   "level": 3,
+   "title": "Sinaps kesimi",
+   "id": "ch07-sinaps-kesimi"
   },
   {
    "level": 2,
-   "title": "SECRETION OF ACETYLCHOLINE BY THE NERVE TERMINALS",
-   "pdfPage": 92,
-   "printedPage": "87",
-   "id": "ch07-h-secretion-of-acetylcholine-by-the-nerve-terminals"
+   "title": "Atsetilxolinning ajralişi",
+   "id": "ch07-atsetilxolinning-ajralis-i"
   },
   {
    "level": 3,
-   "title": "Acetylcholine Opens Ion Channels on Postsynaptic Membranes",
-   "pdfPage": 93,
-   "printedPage": "88",
-   "id": "ch07-h-acetylcholine-opens-ion-channels-on-postsynaptic-membranes"
+   "title": "Ca²⁺ — ajralişning kaliti",
+   "id": "ch07-ca2-ajralis-ning-kaliti"
   },
   {
    "level": 3,
-   "title": "Destruction of the Released Acetylcholine by Acetylcholinesterase",
-   "pdfPage": 94,
-   "printedPage": "89",
-   "id": "ch07-h-destruction-of-the-released-acetylcholine-by-acetylcholinest"
+   "title": "Atsetilxolin hosil bölişi va ajralişining bosqiçlari",
+   "id": "ch07-atsetilxolin-hosil-bo-lis-i-va-ajralis-ining-bosqic-lari"
   },
   {
    "level": 3,
-   "title": "End Plate Potential and Excitation of the Skeletal Muscle Fiber",
-   "pdfPage": 94,
-   "printedPage": "89",
-   "id": "ch07-h-end-plate-potential-and-excitation-of-the-skeletal-muscle-fi"
-  },
-  {
-   "level": 3,
-   "title": "Safety Factor for Transmission at the Neuromuscular Junction—Fatigue of the Junction",
-   "pdfPage": 95,
-   "printedPage": "90",
-   "id": "ch07-h-safety-factor-for-transmission-at-the-neuromuscular-junction"
-  },
-  {
-   "level": 1,
-   "title": "Muscle Action Potential",
-   "pdfPage": 96,
-   "printedPage": "91",
-   "id": "ch07-h-muscle-action-potential"
+   "title": "Kvantlar",
+   "id": "ch07-kvantlar"
   },
   {
    "level": 2,
-   "title": "Action Potentials Spread to the Interior of the Muscle Fiber by Way of Transverse Tubules",
-   "pdfPage": 96,
-   "printedPage": "91",
-   "id": "ch07-h-action-potentials-spread-to-the-interior-of-the-muscle-fiber"
-  },
-  {
-   "level": 1,
-   "title": "Excitation-Contraction Coupling",
-   "pdfPage": 96,
-   "printedPage": "91",
-   "id": "ch07-h-excitation-contraction-coupling"
-  },
-  {
-   "level": 2,
-   "title": "Transverse Tubule–Sarcoplasmic Reticulum System",
-   "pdfPage": 96,
-   "printedPage": "91",
-   "id": "ch07-h-transverse-tubule-sarcoplasmic-reticulum-system"
-  },
-  {
-   "level": 2,
-   "title": "Release of Calcium Ions by the Sarcoplasmic Reticulum",
-   "pdfPage": 96,
-   "printedPage": "91",
-   "id": "ch07-h-release-of-calcium-ions-by-the-sarcoplasmic-reticulum"
+   "title": "Atsetilxolin muskul membranasiga qanday ta’sir qiladi",
+   "id": "ch07-atsetilxolin-muskul-membranasiga-qanday-ta-sir-qiladi"
   },
   {
    "level": 3,
-   "title": "Calcium Pump Removes Calcium Ions from the Myofibrillar Fluid After Contraction Occurs",
-   "pdfPage": 96,
-   "printedPage": "91",
-   "id": "ch07-h-calcium-pump-removes-calcium-ions-from-the-myofibrillar-flui"
+   "title": "Atsetilxolin boşqaradigan ion kanallari",
+   "id": "ch07-atsetilxolin-bos-qaradigan-ion-kanallari"
   },
   {
    "level": 3,
-   "title": "Excitatory Pulse of Calcium Ions",
-   "pdfPage": 97,
-   "printedPage": "92",
-   "id": "ch07-h-excitatory-pulse-of-calcium-ions"
+   "title": "Kanaldan qaysi ionlar ötadi",
+   "id": "ch07-kanaldan-qaysi-ionlar-o-tadi"
+  },
+  {
+   "level": 3,
+   "title": "Oxirgi plastinka potensiali",
+   "id": "ch07-oxirgi-plastinka-potensiali"
+  },
+  {
+   "level": 3,
+   "title": "Atsetilxolinning yöq qilinişi",
+   "id": "ch07-atsetilxolinning-yo-q-qilinis-i"
+  },
+  {
+   "level": 3,
+   "title": "Xavfsizlik omili va sinaps çarçaşi",
+   "id": "ch07-xavfsizlik-omili-va-sinaps-c-arc-as-i"
+  },
+  {
+   "level": 2,
+   "title": "Nerv-muskul uzatilişiga ta’sir qiluvçi dorilar va zaharlar",
+   "id": "ch07-nerv-muskul-uzatilis-iga-ta-sir-qiluvc-i-dorilar-va-zaharlar"
+  },
+  {
+   "level": 3,
+   "title": "Atsetilxolinga öxşaş ta’sir qiluvçi moddalar",
+   "id": "ch07-atsetilxolinga-o-xs-as-ta-sir-qiluvc-i-moddalar"
+  },
+  {
+   "level": 3,
+   "title": "Atsetilxolinesterazani bloklaydigan moddalar",
+   "id": "ch07-atsetilxolinesterazani-bloklaydigan-moddalar"
+  },
+  {
+   "level": 3,
+   "title": "Uzatilişni bloklaydigan moddalar — kurare",
+   "id": "ch07-uzatilis-ni-bloklaydigan-moddalar-kurare"
+  },
+  {
+   "level": 2,
+   "title": "Nerv-muskul kasalliklari",
+   "id": "ch07-nerv-muskul-kasalliklari"
+  },
+  {
+   "level": 3,
+   "title": "Miasteniya gravis",
+   "id": "ch07-miasteniya-gravis"
+  },
+  {
+   "level": 3,
+   "title": "Lambert–Iton sindromi",
+   "id": "ch07-lambert-iton-sindromi"
+  },
+  {
+   "level": 3,
+   "title": "Botulizm",
+   "id": "ch07-botulizm"
+  },
+  {
+   "level": 2,
+   "title": "Muskul harakat potensiali",
+   "id": "ch07-muskul-harakat-potensiali"
+  },
+  {
+   "level": 3,
+   "title": "Harakat potensiali tola içkarisiga T nayçalar orqali kiradi",
+   "id": "ch07-harakat-potensiali-tola-ic-karisiga-t-nayc-alar-orqali-kirad"
+  },
+  {
+   "level": 2,
+   "title": "Qözğaliş-qisqariş boğlanişi",
+   "id": "ch07-qo-zg-alis-qisqaris-bog-lanis-i"
+  },
+  {
+   "level": 3,
+   "title": "T nayçalar va sarkoplazmatik tör",
+   "id": "ch07-t-nayc-alar-va-sarkoplazmatik-to-r"
+  },
+  {
+   "level": 3,
+   "title": "Ca²⁺ ning sarkoplazmatik tördan çiqişi",
+   "id": "ch07-ca2-ning-sarkoplazmatik-to-rdan-c-iqis-i"
+  },
+  {
+   "level": 3,
+   "title": "Ca²⁺ ning qaytarib olinişi — böşaşiş",
+   "id": "ch07-ca2-ning-qaytarib-olinis-i-bo-s-as-is"
+  },
+  {
+   "level": 3,
+   "title": "Ca²⁺ “impulsi”",
+   "id": "ch07-ca2-impulsi"
+  },
+  {
+   "level": 3,
+   "title": "Xavfli gipertermiya",
+   "id": "ch07-xavfli-gipertermiya"
+  },
+  {
+   "level": 2,
+   "title": "Xulosa",
+   "id": "ch07-xulosa"
+  },
+  {
+   "level": 2,
+   "title": "Özingizni tekşiring",
+   "id": "ch07-o-zingizni-teks-iring"
   }
  ],
  "objectives": [
-  "Nerv-muskul birikmasining anatomiyasi",
-  "ACh sekretsiyasi",
-  "Postsinaptik membrana",
-  "Dorilar",
-  "Miasteniya gravis",
-  "Muskul AP si",
-  "Qo‘zg‘alish-qisqarish bog‘lanishi",
-  "Xavfli gipertermiya"
+  "Nerv-muskul sinapsining (harakat oxirgi plastinkasining) tuzilişini tuşuntiriş",
+  "Atsetilxolin sintezi, ajralişi va parçalanişining bosqiçlarini va Ca²⁺ ning rolini biliş",
+  "Atsetilxolin retseptori kanalining tuzilişi va oxirgi plastinka potensiali qanday hosil bölişini tuşuntiriş",
+  "Nerv-muskul uzatilişiga ta’sir qiluvçi dori va zaharlarni (kurare, botulin toksini, xolinesteraza ingibitorlari) tasniflaş",
+  "Miasteniya va boşqa nerv-muskul kasalliklarining fiziologik asosini tuşuntiriş",
+  "Skelet muskuli harakat potensialining xususiyatlarini biliş",
+  "T nayçalar va sarkoplazmatik törning tuzilişini va qözğaliş-qisqariş boğlanişini tuşuntiriş",
+  "Ca²⁺ impulsi, SERCA nasosi va xavfli gipertermiyaning mexanizmini biliş"
  ],
  "blocks": {
   "simple": [
@@ -147,1172 +201,1276 @@
     "type": "heading",
     "level": 2,
     "text": "Asosiy ğoya",
-    "id": "ch07-s-0-asosiy-goya",
-    "bid": "ch07-u0"
+    "id": "ch07-asosiy-g-oya",
+    "bid": "ch07-s0"
    },
    {
     "type": "paragraph",
-    "text": "Orqa miya oldingi şoxidagi yirik motoneyronning AP si **nerv-muskul birikmasi**da atsetilxolin (ACh) çiqarilişi orqali muskul tolasida AP ga aylanadi. Bu AP **T-nayçalar** orqali tola içiga kiradi va dihidropiridin–rianodin reseptorlari orqali SR dan Ca²⁺ çiqaradi — **qözğaliş-qisqariş boğlanişi**.",
-    "bid": "ch07-u1"
+    "text": "Nerv impulsi muskulga **atsetilxolin** orqali ötadi. Muskuldagi harakat potensiali **T nayçalar** orqali içkariga kirib, sarkoplazmatik tördan **Ca²⁺** çiqaradi — muskul qisqaradi.",
+    "bid": "ch07-s1"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Nerv-muskul birikmasining anatomiyasi (p.92, Fig. 7-1)",
-    "pdfPages": [
-     92,
-     92
+    "text": "Nerv-muskul sinapsi",
+    "id": "ch07-nerv-muskul-sinapsi",
+    "bid": "ch07-s2"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch07-01",
+    "bid": "ch07-s3"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Harakat potensiali nerv uçiga keladi.",
+      "depth": 0
+     },
+     {
+      "text": "Ca²⁺ kanallari oçiladi → Ca²⁺ kiradi.",
+      "depth": 0
+     },
+     {
+      "text": "Pufakçalar (~125 ta) atsetilxolinni yoriqqa çiqaradi.",
+      "depth": 0
+     },
+     {
+      "text": "Atsetilxolin retseptorning 2 ta **alfa** bölinmasiga birikadi → kanal oçiladi → **Na⁺ kiradi**.",
+      "depth": 0
+     },
+     {
+      "text": "**Oxirgi plastinka potensiali** → muskulda harakat potensiali.",
+      "depth": 0
+     },
+     {
+      "text": "**Atsetilxolinesteraza** atsetilxolinni parçalaydi.",
+      "depth": 0
+     }
     ],
-    "id": "ch07-s-2-nerv-muskul-birikmasining-anatomiyasi-p-92-fig-7-1",
-    "bid": "ch07-u2"
+    "bid": "ch07-s4"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch07-02",
+    "bid": "ch07-s5"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Har nerv tolasi 3 dan bir neça yuzgaça muskul tolasini innervatsiya qiladi; birikma tola örtasida; ~2% dan taşqari har tolada bitta.",
-      "depth": 0
-     },
-     {
-      "text": "**Motor oxirgi plastinka** — muskul yuzasiga botgan nerv terminallari, Şvann hujayralari bilan qoplangan.",
-      "depth": 0
-     },
-     {
-      "text": "**Sinaptik ariqça**, **sinaptik yoriq** 20–30 nm; tubida **subneyral burmalar** (yuzani oşiradi).",
-      "depth": 0
-     },
-     {
-      "text": "Terminalda mitoxondriyalar (ATP — ACh sintezi uçun); bitta plastinkada ~300 000 sinaptik pufakça. Yoriqda **atsetilxolinesteraza** — ACh ni bir neça ms da parçalaydi.",
+      "text": "Xavfsizlik omili ~3: normal impuls kerakligidan 3 marta kuçli.",
       "depth": 0
      }
     ],
-    "bid": "ch07-u3"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-01",
-    "bid": "ch07-u4"
+    "bid": "ch07-s6"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "ACh sekretsiyasi (p.92–94, Fig. 7-2)",
-    "pdfPages": [
-     92,
-     94
+    "text": "Dorilar va zaharlar",
+    "id": "ch07-dorilar-va-zaharlar",
+    "bid": "ch07-s7"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Modda",
+     "Ta’siri"
     ],
-    "id": "ch07-s-5-ach-sekretsiyasi-p-92-94-fig-7-2",
-    "bid": "ch07-u5"
+    "rows": [
+     [
+      "Botulin toksini",
+      "atsetilxolin ajralmaydi"
+     ],
+     [
+      "Kurare",
+      "retseptorni bloklaydi"
+     ],
+     [
+      "Suksinilxolin",
+      "uzoq depolyarizatsiya → falaj"
+     ],
+     [
+      "Neostigmin",
+      "atsetilxolinesterazani bloklaydi"
+     ],
+     [
+      "Fosfororganik birikmalar",
+      "atsetilxolinesterazani haftalab bloklaydi"
+     ]
+    ],
+    "bid": "ch07-s8"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kasalliklar",
+    "id": "ch07-kasalliklar",
+    "bid": "ch07-s9"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Har impulsda ~125 pufakça böşaydi.",
+      "text": "**Miasteniya gravis** — retseptorlarga qarşi antitanalar; ptoz, ikkilanib köriş, çarçaşda kuçayadigan holsizlik; davo — piridostigmin.",
       "depth": 0
      },
      {
-      "text": "Nerv membranasining içki yuzasida **ziç çiziqlar**; ularning ikki tomonida **kuçlanişga boğliq Ca²⁺ kanallari**. AP → Ca²⁺ kiradi → (taxminan) Ca²⁺-kalmodulin boğliq proteinkinaza → **sinapsin**larni fosforlaydi → pufakçalar sitoskeletdan böşab **faol zonaga** borib, ekzotsitoz bilan böşaydi.",
+      "text": "**Lambert–Iton sindromi** — presinaptik Ca²⁺ kanallariga antitanalar.",
       "depth": 0
      },
      {
-      "text": "Bosqiçlar (p.95): (1) ~40 nm pufakçalar motoneyron tanasidagi Goljida hosil bölib akson böylab oqim bilan keladi; (2) ACh terminal sitozolida sintezlanib pufakçalarga töplanadi (~10 000 molekula/pufakça); (3) AP terminal içida Ca²⁺ ni ~100 baravar oşiradi → pufakça birlaşiş tezligi ~10 000 baravar ortadi; (4) bir neça ms da ACh esteraza bilan **atsetat + xolin**ga parçalanadi, xolin qayta sörilib işlatiladi (butun ketma-ketlik 5–10 ms). Zaxira bir neça ming impulsga yetadi; yangi pufakçalar **klatrinli qoplangan çuqurçalar** orqali ~20 s da hosil böladi.",
+      "text": "**Botulizm** — konservalar, falaj; kiçik dozada — botoks.",
       "depth": 0
      }
     ],
-    "bid": "ch07-u6"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-02",
-    "bid": "ch07-u7"
+    "bid": "ch07-s10"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Postsinaptik membrana (p.93–94, Fig. 7-3)",
-    "pdfPages": [
-     93,
-     94
-    ],
-    "id": "ch07-s-8-postsinaptik-membrana-p-93-94-fig-7-3",
-    "bid": "ch07-u8"
+    "text": "Muskul harakat potensiali",
+    "id": "ch07-muskul-harakat-potensiali",
+    "bid": "ch07-s11"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**ACh reseptori** — MW ~275 000; homilada 2α, β, δ, γ; kattalarda γ örniga **ε**. Ikki ACh ikki α subbirlikka boğlanganda kanal oçiladi: diametri ~0,65 nm, Na⁺, K⁺, Ca²⁺ ötadi; oğzidagi manfiy zaryadlar Cl⁻ ni ötkazmaydi. Bitta kanal 1 ms da 15 000–30 000 Na⁺ ötkazadi.",
-      "depth": 0
-     },
-     {
-      "text": "Asosan Na⁺ kiradi: ECF da Na⁺ köp va içki −80...−90 mV Na⁺ ni tortib K⁺ çiqişiga tösqinlik qiladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Oxirgi plastinka potensiali (EPP)**: +50–75 mV mahalliy siljiş; 20–30 mV dan ortiq kötariliş odatda AP ni boşlaş uçun yetarli (Fig. 7-4).",
-      "depth": 0
-     },
-     {
-      "text": "EPP zaiflaşuvi: **kurare** (ACh bilan reseptor uçun raqobat), **botulin toksini** (ACh çiqişini kamaytiradi).",
-      "depth": 0
-     },
-     {
-      "text": "**Xavfsizlik omili**: EPP kerakligidan ~3 baravar katta. >100 Hz da bir neça daqiqa qözğatilsa pufakçalar tugaydi — **birikma çarçoqi** (amalda faqat eng oğir işda).",
+      "text": "Tinçlik **−80…−90 mV**, davomiyligi **1–5 ms**, tezligi **3–5 m/s**.",
       "depth": 0
      }
     ],
-    "bid": "ch07-u9"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-04",
-    "bid": "ch07-u10"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-03",
-    "bid": "ch07-u11"
+    "bid": "ch07-s12"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Dorilar (p.95)",
-    "pdfPages": [
-     95,
-     95
+    "text": "Qözğaliş-qisqariş boğlanişi",
+    "id": "ch07-qo-zg-alis-qisqaris-bog-lanis-i",
+    "bid": "ch07-s13"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch07-04",
+    "bid": "ch07-s14"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Harakat potensiali **T nayçalar** böylab içkariga kiradi.",
+      "depth": 0
+     },
+     {
+      "text": "**DHP retseptori** kuçlanişni sezadi → **rianodin retseptori** oçiladi.",
+      "depth": 0
+     },
+     {
+      "text": "Sarkoplazmatik tördan **Ca²⁺** çiqadi (~500 marta oşadi).",
+      "depth": 0
+     },
+     {
+      "text": "Ca²⁺ troponin C ga birikadi → qisqariş.",
+      "depth": 0
+     },
+     {
+      "text": "**SERCA** nasosi Ca²⁺ ni qaytaradi (ATP) → böşaşiş.",
+      "depth": 0
+     }
     ],
-    "id": "ch07-s-12-dorilar-p-95",
-    "bid": "ch07-u12"
+    "bid": "ch07-s15"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch07-05",
+    "bid": "ch07-s16"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**ACh ga öxşaş** (esteraza parçalamaydi yoki sekin): metaxolin, karbaxol, **nikotin** → uzoq depolyarizatsiya, spazm.",
+      "text": "Skelet muskulida taşqi Ca²⁺ kerak emas (mexanik boğlaniş).",
       "depth": 0
      },
      {
-      "text": "**Antixolinesterazalar**: **neostigmin**, **fizostigmin** (bir neça soat), **diizopropil-ftorfosfat** (nerv gazi, haftalab) → ACh töplanadi, spazm, laringospazm bilan ölim.",
-      "depth": 0
-     },
-     {
-      "text": "**Kurare-simon** blokatorlar: **d-tubokurarin**.",
+      "text": "**Xavfli gipertermiya** — anesteziyada Ca²⁺ nazoratsiz çiqadi; davo — **dantrolen**.",
       "depth": 0
      }
     ],
-    "bid": "ch07-u13"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Miasteniya gravis (p.96)",
-    "pdfPages": [
-     96,
-     96
-    ],
-    "id": "ch07-s-14-miasteniya-gravis-p-96",
-    "bid": "ch07-u14"
-   },
-   {
-    "type": "paragraph",
-    "text": "~1/20 000 kişida. ACh reseptorlariga qarşi **autoantitelolar** → EPP Na⁺ kanallarini oçişga yetmaydi → zaiflik; oğir holda nafas muskullari tufayli ölim. **Neostigmin** bir neça soatga yaxşilaydi.",
-    "bid": "ch07-u15"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Muskul AP si (p.96)",
-    "pdfPages": [
-     96,
-     96
-    ],
-    "id": "ch07-s-16-muskul-ap-si-p-96",
-    "bid": "ch07-u16"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Tinçlik potensiali −80...−90 mV (neyrondan 10–20 mV manfiyroq).",
-      "depth": 0
-     },
-     {
-      "text": "AP davomiyligi 1–5 ms (yirik miyelinli nervdan ~5 baravar uzun).",
-      "depth": 0
-     },
-     {
-      "text": "Ötkaziş tezligi 3–5 m/s (yirik miyelinli nervning ~1/13 qismi).",
-      "depth": 0
-     }
-    ],
-    "bid": "ch07-u17"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Qözğaliş-qisqariş boğlanişi (p.96–98, Fig. 7-5 – 7-7)",
-    "pdfPages": [
-     96,
-     98
-    ],
-    "id": "ch07-s-18-qozgalish-qisqarish-boglanishi-p-96-98-fig-7-5-7-7",
-    "bid": "ch07-u18"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**T-nayçalar** — hujayra membranasining içki davomlari, taşqi suyuqlikka oçiq; tolani köndalang kesib ötadi va tarmoqlanadi. Qurbaqada sarkomerga 1 ta (Z diskda), sutemizuvçilar yuragida ham şunday; sutemizuvçilar skelet muskulida sarkomerga 2 ta (A–I çegarasida).",
-      "depth": 0
-     },
-     {
-      "text": "**SR**: T-nayçaga tegib turgan **terminal sisternalar** + miofibrillalarni örab olgan böylama nayçalar.",
-      "depth": 0
-     },
-     {
-      "text": "T-nayça AP → kuçlaniş sensori **dihidropiridin (DHP) reseptorlari** → SR dagi **rianodin reseptori (RyR)** Ca²⁺ çiqariş kanallari oçiladi (bir neça ms) → Ca²⁺ sarkoplazmaga.",
-      "depth": 0
-     },
-     {
-      "text": "**SERCA** (SR Ca²⁺-ATPaza) Ca²⁺ ni ~10 000 baravar konsentratsiyalaydi; içkarida **kalsekvestrin** (bir molekula 40 tagaça Ca²⁺).",
-      "depth": 0
-     },
-     {
-      "text": "**Ca²⁺ impulsi**: tinçlikda <10⁻⁷ M (qisqarişga yetmaydi); qözğalişda 2 × 10⁻⁴ M gaça (~500 baravar, maksimal qisqariş uçun kerakligidan ~10 baravar köp). Skelet muskulida ~1/20 s; yurakda ~1/3 s (uzun AP). Uzoq qisqariş uçun qator AP lar kerak.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch07-u19"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-05",
-    "bid": "ch07-u20"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-07",
-    "placement": "by_page_range",
-    "bid": "ch07-u21"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-06",
-    "placement": "by_page_range",
-    "bid": "ch07-u22"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Xavfli gipertermiya (p.97–99)",
-    "pdfPages": [
-     97,
-     99
-    ],
-    "id": "ch07-s-23-xavfli-gipertermiya-p-97-99",
-    "bid": "ch07-u23"
-   },
-   {
-    "type": "paragraph",
-    "text": "Moyil odamlarda **galotan, izofluran** yoki **suksinilxolin** qözğatadi; kamida 6 mutatsiya, ayniqsa RyR va DHP reseptorlari genlarida → SR dan nazoratsiz Ca²⁺ çiqişi → kuçli qisqariş, metabolizm keskin oşadi, issiqlik, hujayra atsidozi, energiya tugaşi. Belgilar: muşak rigidligi, yuqori isitma, taxikardiya; oğir holda **rabdomioliz** va **giperkaliyemiya**. Davo: tez sovutiş va **dantrolen** (RyR antagonisti).",
-    "bid": "ch07-u24"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch07-s-25-bogliqlik",
-    "bid": "ch07-u25"
-   },
-   {
-    "type": "paragraph",
-    "text": "AP → 5-bob; aktin-miozin mexanizmi → 6-bob; yurakda Ca²⁺ ning T-nayçalardan ham kirişi → 9-bob; MNS sinapslari va çarçoqi → 46-bob; avtonom mediatorlar → 61-bob.",
-    "bid": "ch07-u26"
+    "bid": "ch07-s17"
    }
   ],
   "full": [
    {
     "type": "heading",
     "level": 2,
-    "text": "NEUROMUSCULAR JUNCTION AND TRANSMISSION OF IMPULSES FROM NERVE ENDINGS TO SKELETAL MUSCLE FIBERS",
-    "pdfPage": 92,
-    "id": "ch07-h-neuromuscular-junction-and-transmission-of-impulses-from-ner",
-    "bid": "ch07-f0"
+    "text": "Nervdan muskulgaça — signal qanday ötadi",
+    "id": "ch07-nervdan-muskulgac-a-signal-qanday-o-tadi",
+    "bid": "ch07-o0"
    },
    {
     "type": "paragraph",
-    "text": "Skeletal muscle fibers are innervated by large myelinated nerve fibers that originate from large motoneurons in the anterior horns of the spinal cord. As discussed in Chap ter 6, each nerve fiber, after entering the muscle belly, normally branches and stimulates from three to several hundred skeletal muscle fibers. Each nerve ending makes a junction, called the _neuromuscular junction_, with the muscle fiber near its midpoint. The action potential initi ated in the muscle fiber by the nerve signal travels in both directions toward the muscle fiber ends. With the excep tion of about 2% of the muscle fibers, there is only one such junction per muscle fiber.",
-    "pdfPage": 92,
-    "bid": "ch07-f1"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "PHYSIOLOGIC ANATOMY OF THE NEUROMUSCULAR JUNCTION—THE MOTOR END PLATE",
-    "pdfPage": 92,
-    "id": "ch07-h-physiologic-anatomy-of-the-neuromuscular-junction-the-motor-",
-    "bid": "ch07-f2"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 7-1A** and **B** shows the neuromuscular junction from a large myelinated nerve fiber to a skeletal muscle fiber. The nerve fiber forms a complex of _branching nerve terminals_ that invaginate into the surface of the muscle fiber but lie outside the muscle fiber plasma membrane. The entire structure is called the _motor end plate._ It is cov ered by one or more Schwann cells that insulate it from the surrounding fluids.",
-    "pdfPage": 92,
-    "bid": "ch07-f3"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-01",
-    "bid": "ch07-f4"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 7-1C** shows the junction between a single axon terminal and the muscle fiber membrane. The invaginated membrane is called the _synaptic gutter_ or _synaptic trough_, and the space between the terminal and the fiber mem brane is called the _synaptic space_ or _synaptic cleft,_ which is 20 to 30 nanometers wide. At the bottom of the gut ter are numerous smaller _folds_ of the muscle membrane called _subneural clefts_, which greatly increase the surface area at which the synaptic transmitter can act.",
-    "pdfPage": 92,
-    "bid": "ch07-f5"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the axon terminal are many mitochondria that sup ply adenosine triphosphate (ATP), the energy source used for synthesis of a transmitter, _acetylcholine,_ which excites the muscle fiber membrane. Acetylcholine is synthesized in the cytoplasm of the terminal but is absorbed rap idly into many small _synaptic vesicles_, about 300,000 of which are normally in the terminals of a single end plate. In the synaptic space are large quantities of the enzyme _acetylcholinesterase_, which destroys acetylcholine a few milliseconds after it has been released from the synaptic vesicles.",
-    "pdfPage": 92,
-    "bid": "ch07-f6"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "SECRETION OF ACETYLCHOLINE BY THE NERVE TERMINALS",
-    "pdfPage": 92,
-    "id": "ch07-h-secretion-of-acetylcholine-by-the-nerve-terminals",
-    "bid": "ch07-f7"
-   },
-   {
-    "type": "paragraph",
-    "text": "When a nerve impulse reaches the neuromuscular junc tion, about 125 vesicles of acetylcholine are released from the terminals into the synaptic space. Some of the details of this mechanism can be seen in **Figure 7-2**, which shows an expanded view of a synaptic space with the neu ral membrane above and the muscle membrane and its subneural clefts below.",
-    "pdfPage": 92,
-    "bid": "ch07-f8"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-02",
-    "bid": "ch07-f9"
-   },
-   {
-    "type": "paragraph",
-    "text": "On the inside surface of the neural membrane are lin ear _dense bars_, shown in cross section in **Figure 7-2**. To each side of each dense bar are protein particles that pen etrate the neural membrane; these are _voltage-gated cal cium channels_. When an action potential spreads over the terminal, these channels open and allow calcium ions to diffuse from the synaptic space to the interior of the nerve terminal. The calcium ions, in turn, are believed to acti vate _Ca2+-calmodulin–dependent protein kinase_, which, in turn, phosphorylates _synapsin_ proteins that anchor the acetylcholine vesicles to the cytoskeleton of the pre synaptic terminal. This process frees the acetylcholine vesicles from the cytoskeleton and allows them to move to the _active zone_ of the presynaptic neural membrane adjacent to the dense bars. The vesicles then dock at the release sites, fuse with the neural membrane, and empty their acetylcholine into the synaptic space by the process of _exocytosis_.",
-    "pdfPage": 92,
-    "bid": "ch07-f10"
-   },
-   {
-    "type": "paragraph",
-    "text": "Although some of the aforementioned details are spec ulative, it is known that the effective stimulus for causing acetylcholine release from the vesicles is entry of calcium ions and that acetylcholine from the vesicles is then emp tied through the neural membrane adjacent to the dense bars.",
-    "pdfPage": 92,
-    "bid": "ch07-f11"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 7-2** also shows many small _acetyl choline receptors_ and _voltage-gated sodium channels_ in the muscle fiber membrane. The _acetylcholine-gated ion channels_ are located almost entirely near the mouths of the subneural clefts lying immediately below the dense bar areas, where the acetylcholine is emptied into the syn aptic space. The voltage-gated sodium channels also line the subneural clefts.",
-    "pdfPage": 93,
-    "lead": "Acetylcholine Opens Ion Channels on Postsynaptic Membranes.",
-    "anchor": "ch07-h-acetylcholine-opens-ion-channels-on-postsynaptic-membranes",
-    "bid": "ch07-f12"
-   },
-   {
-    "type": "paragraph",
-    "text": "Each acetylcholine receptor is a protein complex that has a total molecular weight of approximately 275,000. The fetal acetylcholine receptor complex is composed of five subunit proteins, two _alpha_ proteins and one each of _beta, delta_, and _gamma_ proteins. In the adult, an _epsilon_ protein substitutes for the gamma protein in this recep tor complex. These protein molecules penetrate all the way through the membrane, lying side by side in a circle to form a tubular channel, illustrated in **Figure 7-3**. The channel remains constricted, as shown in part A of the figure, until two acetylcholine molecules attach respec tively to the two _alpha_ subunit proteins. This attachment causes a conformational change that opens the channel, as shown in part B of the figure.",
-    "pdfPage": 93,
-    "bid": "ch07-f13"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-03",
-    "bid": "ch07-f14"
-   },
-   {
-    "type": "paragraph",
-    "text": "The acetylcholine-gated channel has a diameter of about 0.65 nanometer, which is large enough to allow the important positive ions—sodium (Na+), potassium (K+), and calcium (Ca2+)—to move easily through the opening. Patch clamp studies have shown that one of these chan nels, when opened by acetylcholine, can transmit 15,000 to 30,000 sodium ions in 1 millisecond. Conversely, nega tive ions, such as chloride ions, do not pass through because of strong negative charges in the mouth of the channel that repel these negative ions.",
-    "pdfPage": 93,
-    "bid": "ch07-f15"
-   },
-   {
-    "type": "paragraph",
-    "text": "In practice, far more sodium ions flow through the acetylcholine-gated channels than any other ions for two reasons. First, there are only two positive ions present in large concentrations—sodium ions in the extracellular fluid and potassium ions in the intracel lular fluid. Second, the negative potential on the inside of the muscle membrane, −80 to −90 millivolts, pulls the positively charged sodium ions to the inside of the fiber while simultaneously preventing efflux of the pos itively charged potassium ions when they attempt to pass outward.",
-    "pdfPage": 94,
-    "bid": "ch07-f16"
-   },
-   {
-    "type": "paragraph",
-    "text": "As shown in **Figure 7-3B**, the principal effect of open ing the acetylcholine-gated channels is to allow sodium ions to flow to the inside of the fiber, carrying positive charges with them. This action creates a local positive potential change inside the muscle fiber membrane, called the _end plate potential._ This end plate potential normally causes sufficient depolarization to open neighboring voltage-gated sodium channels, allowing even greater sodium ion inflow and initiating an action potential that spreads along the muscle membrane and causes muscle contraction.",
-    "pdfPage": 94,
-    "bid": "ch07-f17"
-   },
-   {
-    "type": "paragraph",
-    "text": "The acetylcholine, once released into the synaptic space, continues to activate acetylcholine re ceptors as long as the acetylcholine persists in the space. However, it is rapidly destroyed by the enzyme _acetylcho linesterase_, which is attached mainly to the spongy layer of fine connective tissue that fills the synaptic space be tween the presynaptic nerve terminal and the postsynap tic muscle membrane. A small amount of acetylcholine diffuses out of the synaptic space and is then no longer available to act on the muscle fiber membrane.",
-    "pdfPage": 94,
-    "lead": "Destruction of the Released Acetylcholine by Acetylcholinesterase.",
-    "anchor": "ch07-h-destruction-of-the-released-acetylcholine-by-acetylcholinest",
-    "bid": "ch07-f18"
-   },
-   {
-    "type": "paragraph",
-    "text": "The short time that the acetylcholine remains in the synaptic space—a few milliseconds at most—normally is sufficient to excite the muscle fiber. Then the rapid removal of the acetylcholine prevents continued muscle re-excitation after the muscle fiber has recovered from its initial action potential.",
-    "pdfPage": 94,
-    "bid": "ch07-f19"
-   },
-   {
-    "type": "paragraph",
-    "text": "The sudden insurgence of sodium ions into the muscle fiber when the acetylcholine-gated chan nels open causes the electrical potential inside the fiber at the _local area of the end plate_ to increase in the positive direction as much as 50 to 75 millivolts, creating a _local potential_ called the _end plate potential_. Recall from Chap ter 5 that a sudden increase in nerve membrane potential of more than 20 to 30 millivolts is normally sufficient to initiate more and more sodium channel opening, thus ini tiating an action potential at the muscle fiber membrane.",
-    "pdfPage": 94,
-    "lead": "End Plate Potential and Excitation of the Skeletal Muscle Fiber.",
-    "anchor": "ch07-h-end-plate-potential-and-excitation-of-the-skeletal-muscle-fi",
-    "bid": "ch07-f20"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 7-4** illustrates an end plate potential initiat ing the action potential. This figure shows three separate end plate potentials. End plate potentials A and C are too weak to elicit an action potential, but they do pro duce weak local end plate voltage changes, as recorded in the figure. By contrast, end plate potential B is much stronger and causes enough sodium channels to open so that the self-regenerative effect of more and more sodium ions flowing to the interior of the fiber initiates an action potential. The weakness of the end plate potential at point A was caused by poisoning of the muscle fiber with _curare_, a drug that blocks the gating action of ace tylcholine on the acetylcholine channels by competing for the acetylcholine receptor sites. The weakness of the end plate potential at point C resulted from the effect of _botu linum toxin_, a bacterial poison that decreases the quantity of acetylcholine release by the nerve terminals.",
-    "pdfPage": 94,
-    "pdfPageEnd": 95,
-    "bid": "ch07-f21"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-07-04",
-    "bid": "ch07-f22"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ordinarily, each impulse that arrives at the neuromuscular junction causes about three times as much end plate potential as that required to stimulate the muscle fiber. Therefore, the normal neuromuscular junction is said to have a high _safety factor_. However, stimulation of the nerve fiber at rates greater than 100 times per second for several min utes may diminish the number of acetylcholine vesicles so much that impulses fail to pass into the muscle fiber. This situation is called _fatigue_ of the neuromuscular junction, and it is the same effect that causes fatigue of synapses in the central nervous system when the synapses are overex cited. Under normal functioning conditions, measurable fatigue of the neuromuscular junction occurs rarely and, even then, only at the most exhausting levels of muscle activity.",
-    "pdfPage": 95,
-    "lead": "Safety Factor for Transmission at the Neuromuscular Junction—Fatigue of the Junction.",
-    "anchor": "ch07-h-safety-factor-for-transmission-at-the-neuromuscular-junction",
-    "bid": "ch07-f23"
-   },
-   {
-    "type": "paragraph",
-    "text": "Acetylcholine formation and release at the neuromuscular junction occur in the following stages: 1. \u0007Small vesicles, about 40 nanometers in size, are formed by the Golgi apparatus in the cell body of the motoneu ron in the spinal cord. These vesicles are then trans ported by axoplasm that streams through the core of the axon from the central cell body in the spinal cord all the way to the neuromuscular junction at the tips of the peripheral nerve fibers. About 300,000 of these small vesicles collect in the nerve terminals of a single skeletal muscle end plate. 2. \u0007Acetylcholine is synthesized in the cytosol of the nerve fiber terminal but is immediately transported through the membranes of the vesicles to their interior, where it is stored in highly concentrated form—about 10,000 molecules of acetylcholine in each vesicle. 3. \u0007When an action potential arrives at the nerve terminal, it opens many _calcium channels_ in the membrane of the nerve terminal because this terminal has an abundance of voltage-gated calcium channels. As a result, the cal cium ion concentration inside the terminal membrane increases about 100-fold, which in turn increases the rate of fusion of the acetylcholine vesicles with the ter minal membrane about 10,000-fold. This fusion makes many of the vesicles rupture, allowing _exocytosis_ of ace tylcholine into the synaptic space. About 125 vesicles usually rupture with each action potential. Then, after a few milliseconds, the acetylcholine is split by acetylcho linesterase into acetate ion and choline, and the choline is actively reabsorbed into the neural terminal to be re used to form new acetylcholine. This sequence of events occurs within a period of 5 to 10 milliseconds. 4. \u0007The number of vesicles available in the nerve ending is sufficient to allow transmission of only a few thousand nerve to muscle impulses. Therefore, for continued function of the neuromuscular junction, new vesicles need to be re-formed rapidly. Within a few seconds after each action potential is over, coated pits appear in the terminal nerve membrane, caused by contractile pro teins in the nerve ending, especially the protein _clathrin_, which is attached to the membrane in the areas of the original vesicles. Within about 20 seconds, the proteins contract and cause the pits to break away to the interior of the membrane, thus forming new vesicles. Within another few seconds, acetylcholine is transported to the interior of these vesicles, and they are then ready for a new cycle of acetylcholine release.",
-    "pdfPage": 95,
-    "boxed": true,
-    "bid": "ch07-f24"
-   },
-   {
-    "type": "paragraph",
-    "text": "Several compounds, including _methacholine, carbachol_, and _nicotine_, have nearly the same effect on the muscle fiber as acetylcholine. The main differences be tween these drugs and acetylcholine are that the drugs are not destroyed by cholinesterase or are destroyed so slowly that their action often persists for many minutes to several hours. The drugs work by causing localized areas of depo larization of the muscle fiber membrane at the motor end plate where the acetylcholine receptors are located. Then, every time the muscle fiber recovers from a previous con traction, these depolarized areas, by virtue of leaking ions, initiate a new action potential, thereby causing a state of muscle spasm.",
-    "pdfPage": 95,
-    "lead": "Drugs That Stimulate the Muscle Fiber by Acetylcholine-Like Action.",
-    "boxed": true,
-    "bid": "ch07-f25"
-   },
-   {
-    "type": "paragraph",
-    "text": "Three particularly well-known drugs—_neostigmine, physostigmine_, and _diiso propyl fluorophosphate_—inactivate acetylcholinesterase in the synapses so that it no longer hydrolyzes acetylcholine. Therefore, with each successive nerve impulse, additional acetylcholine accumulates and stimulates the muscle fiber repetitively. This activity causes _muscle spasm_ when even a few nerve impulses reach the muscle. Unfortunately, it can also cause death as a result of laryngeal spasm, which smothers a person.",
-    "pdfPage": 95,
-    "lead": "Drugs That Stimulate the Neuromuscular Junction by Inactivating Acetylcholinesterase.",
-    "boxed": true,
-    "bid": "ch07-f26"
-   },
-   {
-    "type": "paragraph",
-    "text": "Neostigmine and physostigmine combine with acetyl cholinesterase to inactivate the acetylcholinesterase for up to several hours, after which these drugs are displaced from the acetylcholinesterase so that the esterase once again be comes active. Conversely, diisopropyl fluorophosphate, which is a powerful nerve gas poison, inactivates acetylcho linesterase for weeks, which makes this poison particularly lethal.",
-    "pdfPage": 95,
-    "boxed": true,
-    "bid": "ch07-f27"
-   },
-   {
-    "type": "paragraph",
-    "text": "A group of drugs known as _curariform drugs_ can prevent the passage of impulses from the nerve ending into the muscle. For example. d-tubocurarine blocks the action of acetylcholine on the muscle fiber acetylcholine receptors, thus preventing sufficient increase in permeability of the muscle membrane channels to initiate an action potential.",
-    "pdfPage": 95,
-    "lead": "Drugs That Block Transmission at the Neuromuscular Junction.",
-    "boxed": true,
-    "bid": "ch07-f28"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Myasthenia gravis_, which occurs in about 1 in every 20,000 persons, causes muscle weakness because of the inability of the neuromuscular junctions to transmit enough signals from the nerve fibers to the muscle fibers. Antibodies that attack the acetylcholine receptors have been demonstrat ed in the blood of most patients with myasthenia gravis. Therefore, myasthenia gravis is believed to be an autoim mune disease in which the patients have developed anti bodies that block or destroy their own acetylcholine recep tors at the postsynaptic neuromuscular junction.",
-    "pdfPage": 96,
-    "boxed": true,
-    "bid": "ch07-f29"
-   },
-   {
-    "type": "paragraph",
-    "text": "Regardless of the cause, the end plate potentials that occur in the muscle fibers are mostly too weak to initiate opening of the voltage-gated sodium channels, and muscle fiber depolarization does not occur. If the disease is intense enough, the patient may die of respiratory failure as a result of severe weakness of the respiratory muscles. The disease can usually be ameliorated for several hours by adminis tering _neostigmine_ or some other anticholinesterase drug, which allows larger than normal amounts of acetylcholine to accumulate in the synaptic space. Within minutes, some of those affected can begin to function almost normally un til a new dose of neostigmine is required a few hours later.",
-    "pdfPage": 96,
-    "boxed": true,
-    "bid": "ch07-f30"
+    "text": "Skelet muskuli özidan-özi qisqarmaydi: uni harakatlantiruvçi nerv qözğatadi. Bu bölimda ikki savolga javob beriladi: (1) nerv impulsi nerv uçidan muskul tolasiga qanday ötadi (**nerv-muskul uzatilişi**); (2) muskul tolasi membranasidagi harakat potensiali tola içidagi qisqariş apparatini qanday işga tuşiradi (**qözğaliş-qisqariş boğlanişi**). Qisqarişning özi — aktin va miozin iplarining sirpanişi — 6-bölimda körib çiqilgan.",
+    "bid": "ch07-o1"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "MUSCLE ACTION POTENTIAL",
-    "pdfPage": 96,
-    "id": "ch07-h-muscle-action-potential",
-    "bid": "ch07-f31"
-   },
-   {
-    "type": "paragraph",
-    "text": "Almost everything discussed in Chapter 5 regarding the initiation and conduction of action potentials in nerve fibers applies equally to skeletal muscle fibers, except for quantitative differences. Some of the quantitative aspects of muscle potentials are as follows: 1. \u0007The resting membrane potential is about −80 to −90 millivolts in skeletal fibers, about 10 to 20 millivolts more negative than in neurons. 2. \u0007The duration of the action potential is 1 to 5 mil liseconds in skeletal muscle, about five times as long as in large myelinated nerves. 3. \u0007The velocity of conduction is 3 to 5 m/sec, about 1/13 the velocity of conduction in the large myeli nated nerve fibers that excite skeletal muscle.",
-    "pdfPage": 96,
-    "bid": "ch07-f32"
+    "text": "Nerv-muskul sinapsi",
+    "id": "ch07-nerv-muskul-sinapsi",
+    "bid": "ch07-o2"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "Action Potentials Spread to the Interior of the Muscle Fiber by Way of Transverse Tubules",
-    "pdfPage": 96,
-    "id": "ch07-h-action-potentials-spread-to-the-interior-of-the-muscle-fiber",
-    "bid": "ch07-f33"
+    "text": "Umumiy tuzilişi",
+    "id": "ch07-umumiy-tuzilis-i",
+    "bid": "ch07-o3"
    },
    {
     "type": "paragraph",
-    "text": "The skeletal muscle fiber is so large that action poten tials spreading along its surface membrane cause almost no current flow deep within the fiber. Maximum muscle contraction, however, requires the current to penetrate deeply into the muscle fiber to the vicinity of the separate myofibrils. This penetration is achieved by transmission of action potentials along _transverse tubules_ (T tubules) that penetrate all the way through the muscle fiber, from one side of the fiber to the other, as illustrated in **Figure 7-5**. The T tubule action poten tials cause release of calcium ions inside the muscle fiber in the immediate vicinity of the myofibrils, and these calcium ions then cause contraction. The overall process is called _excitation-contraction_ coupling.",
-    "pdfPage": 96,
-    "bid": "ch07-f34"
+    "text": "Skelet muskuli tolalarini orqa miya oldingi şoxlaridagi katta motoneyronlardan çiqadigan **yoğon miyelinli nerv tolalari** innervatsiyalaydi. Har bir nerv tolasi muskul içiga kirgaç tarmoqlanadi va **uçtan bir neça yuzgaça** muskul tolasini qözğatadi (harakat birligi, 6-bölim). Har bir nerv uçi muskul tolasi bilan uning örtasiga yaqin joyda birikma hosil qiladi — bu **nerv-muskul sinapsi** (nerv-muskul birikmasi). Nerv signali tolada boşlagan harakat potensiali tolaning ikkala uçi tomon tarqaladi. Taxminan **2%** tolani hisobga olmasa, har bir muskul tolasida faqat bitta şunday sinaps bor.",
+    "bid": "ch07-o4"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yoğon miyelinli nerv tolasi uçida **tarmoqlangan nerv terminallari** majmuasini hosil qiladi. Ular muskul tolasi yuzasiga botib kiradi, lekin uning plazmatik membranasidan taşqarida yotadi. Butun bu tuzilma **harakat oxirgi plastinkasi** deyiladi. Uni bir yoki bir neça **Şvann hujayrasi** qoplab, atrofdagi suyuqliklardan izolyatsiya qiladi.",
+    "bid": "ch07-o5"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Sinaps kesimi",
+    "id": "ch07-sinaps-kesimi",
+    "bid": "ch07-o6"
+   },
+   {
+    "type": "paragraph",
+    "text": "Muskul membranasining nerv terminali botib kirgan çuqurçasi **sinaptik nov** (ariqça), terminal bilan muskul membranasi orasidagi böşliq esa **sinaptik yoriq** deyiladi; uning kengligi **20–30 nm** (ba’zi manbalarda 50 nm gaça). Novning tubida muskul membranasining köp mayda **burmalari** — **subneyral yoriqlar** (postsinaptik burmalar) bor. Ular mediator ta’sir qiladigan yuzani ança kattalaştiradi.",
+    "bid": "ch07-o7"
+   },
+   {
+    "type": "paragraph",
+    "text": "Akson terminalida ATP beruvçi köp **mitoxondriyalar** bor. ATP energiyasi muskul membranasini qözğatuvçi mediator — **atsetilxolin** sintezi uçun sarflanadi. Atsetilxolin terminal sitoplazmasida sintezlanadi va tezda köp sonli mayda **sinaptik pufakçalarga** yutiladi; bitta oxirgi plastinkaning terminallarida normada taxminan **300 000** ta pufakça bor. Sinaptik yoriqda esa köp miqdorda **atsetilxolinesteraza** fermenti joylaşgan; u pufakçalardan ajralgan atsetilxolinni bir neça millisekundda parçalaydi.",
+    "bid": "ch07-o8"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-07-05",
-    "bid": "ch07-f35"
+    "imageId": "r-ch07-01",
+    "bid": "ch07-o9"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "EXCITATION-CONTRACTION COUPLING",
-    "pdfPage": 96,
-    "id": "ch07-h-excitation-contraction-coupling",
-    "bid": "ch07-f36"
+    "text": "Atsetilxolinning ajralişi",
+    "id": "ch07-atsetilxolinning-ajralis-i",
+    "bid": "ch07-o10"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "Transverse Tubule–Sarcoplasmic Reticulum System",
-    "pdfPage": 96,
-    "id": "ch07-h-transverse-tubule-sarcoplasmic-reticulum-system",
-    "bid": "ch07-f37"
+    "text": "Ca²⁺ — ajralişning kaliti",
+    "id": "ch07-ca2-ajralis-ning-kaliti",
+    "bid": "ch07-o11"
    },
    {
     "type": "paragraph",
-    "text": "**Figure 7-5** shows myofibrils surrounded by the T tubule– sarcoplasmic reticulum system. The T tubules are small and run transverse to the myofibrils. They begin at the cell membrane and penetrate all the way from one side of the muscle fiber to the opposite side. Not shown in the figure is that these tubules branch among themselves and form entire _planes_ of T tubules interlacing among all the separate myofibrils. Also, _where the T tubules originate from the cell membrane, they are open to the exterior of the muscle fiber._ Therefore, they communicate with the extracellular fluid surrounding the muscle fiber and con tain extracellular fluid in their lumens. In other words, _the T tubules are actually internal extensions of the cell mem brane_. Therefore, when an action potential spreads over a muscle fiber membrane, a potential change also spreads along the T tubules to the deep interior of the muscle fiber. The electrical currents surrounding these T tubules then elicit the muscle contraction.",
-    "pdfPage": 96,
-    "bid": "ch07-f38"
+    "text": "Nerv impulsi nerv-muskul sinapsiga yetib kelganda terminallardan sinaptik yoriqqa taxminan **125** pufakça atsetilxolin ajraladi (Boron böyiça ~200).",
+    "bid": "ch07-o12"
    },
    {
     "type": "paragraph",
-    "text": "**Figure 7-5** also shows a sarcoplasmic _reticulum_, in yellow. This sarcoplasmic reticulum is composed of two major parts: (1) large chambers called _terminal cisternae_ that abut the T tubules; and (2) long longitudinal tubules that surround all surfaces of the contracting myofibrils.",
-    "pdfPage": 96,
-    "bid": "ch07-f39"
+    "text": "Nerv membranasining içki yuzasida çiziqsimon **ziç plankalar** (dense bars) joylaşgan. Har bir plankaning ikki yonida membranani teşib ötgan oqsil zarraçalar bor — bular **kuçlanişga boğliq Ca²⁺ kanallari**. Harakat potensiali terminal böylab tarqalganda bu kanallar oçiladi va Ca²⁺ sinaptik yoriqdan terminal içiga kiradi. Terminal içidagi Ca²⁺ taxminan **100 marta** oşadi, bu esa pufakçalarning terminal membranasi bilan qöşiliş tezligini taxminan **10 000 marta** oşiradi.",
+    "bid": "ch07-o13"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ca²⁺ pufakçalarni qanday “qöyib yuboradi”? Taxminiy ketma-ketlik:",
+    "bid": "ch07-o14"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Ca²⁺ **Ca²⁺–kalmodulinga boğliq proteinkinazani** faollaştiradi;",
+      "depth": 0
+     },
+     {
+      "text": "u pufakçalarni terminal sitoskeletiga “langar” qilib turgan **sinapsin** oqsillarini fosforlaydi;",
+      "depth": 0
+     },
+     {
+      "text": "pufakçalar sitoskeletdan ozod bölib, ziç plankalar yonidagi presinaptik membrananing **faol zonasiga** köçadi;",
+      "depth": 0
+     },
+     {
+      "text": "pufakçalar maxsus joylarda membranaga “qöniladi”, u bilan qöşiladi va atsetilxolinni **ekzotsitoz** yöli bilan sinaptik yoriqqa töqadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o15"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qöşilişni maxsus oqsillar — **SNARE** majmuasi (pufakçadagi sinaptobrevin, membranadagi sintaksin va SNAP-25) bajaradi, Ca²⁺ ni esa pufakçadagi **sinaptotagmin** sezadi. Bu tafsilotlarning bir qismi hali taxminiy, lekin aniq ma’lumki, ajralişni boşlovçi asosiy omil — **Ca²⁺ ning terminalga kirişi**.",
+    "bid": "ch07-o16"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch07-02",
+    "bid": "ch07-o17"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "Release of Calcium Ions by the Sarcoplasmic Reticulum",
-    "pdfPage": 96,
-    "id": "ch07-h-release-of-calcium-ions-by-the-sarcoplasmic-reticulum",
-    "bid": "ch07-f40"
+    "text": "Atsetilxolin hosil bölişi va ajralişining bosqiçlari",
+    "id": "ch07-atsetilxolin-hosil-bo-lis-i-va-ajralis-ining-bosqic-lari",
+    "bid": "ch07-o18"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Pufakçalar** (~40 nm) orqa miyadagi motoneyron tanasida Golji apparatida hosil böladi. Ular aksonning özagi böylab oqadigan aksoplazma bilan orqa miyadan periferik nerv tolalarining eng uçidagi nerv-muskul sinapsigaça taşiladi. Bitta oxirgi plastinkaning terminallarida ~300 000 pufakça töplanadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Atsetilxolin** nerv terminalining sitozolida atsetil-KoA va xolindan (**xolinatsetiltransferaza** fermenti yordamida) sintezlanadi va darhol pufakçalar içiga taşiladi. U yerda juda yuqori konsentratsiyada — har bir pufakçada **~10 000 molekula** saqlanadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Harakat potensiali** terminalga kelganda köp Ca²⁺ kanallari oçiladi, Ca²⁺ ~100 marta, pufakçalar qöşiliş tezligi ~10 000 marta oşadi. Har bir harakat potensialida odatda **~125** pufakça yoriladi. Bir neça millisekunddan keyin atsetilxolinesteraza atsetilxolinni **atsetat** va **xolinga** parçalaydi, xolin esa nerv terminaliga faol qayta sörib olinib, yangi atsetilxolin sintezi uçun işlatiladi. Bu hodisalarning hammasi **5–10 ms** içida keçadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Pufakçalarning qayta tiklanişi.** Nerv uçidagi tayyor pufakçalar faqat bir neça ming impulsga yetadi. Şuning uçun yangi pufakçalar tez hosil bölişi kerak. Har bir harakat potensialidan bir neça soniya keyin terminal membranasida asl pufakçalar örnida **qoplangan çuqurçalar** paydo böladi; ularni nerv uçidagi qisqaruvçi oqsillar, ayniqsa **klatrin** hosil qiladi. Taxminan **20 s** içida oqsillar qisqarib, çuqurçalarni membranadan içkariga uzib oladi va yangi pufakçalar hosil böladi. Yana bir neça soniyada ular atsetilxolin bilan tölib, keyingi siklga tayyor böladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o19"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Kvantlar",
+    "id": "ch07-kvantlar",
+    "bid": "ch07-o20"
    },
    {
     "type": "paragraph",
-    "text": "One of the special features of the sarcoplasmic reticulum is that within its vesicular tubules is an excess of calcium ions in high concentration. Many of these ions are released from each vesicle when an action potential occurs in the adjacent T tubule.",
-    "pdfPage": 96,
-    "bid": "ch07-f41"
+    "text": "Atsetilxolin “porsiya-porsiya” — **kvantlar** bilan ajraladi: bitta kvant — bitta pufakçaning içidagi atsetilxolin. Tinçlikda ham pufakçalar vaqti-vaqti bilan tasodifan bittadan qöşilib turadi va muskul membranasida taxminan **0,4 mV** li kiçik **miniatyur oxirgi plastinka potensiallarini** hosil qiladi. Bu kuzatiş (Katts, 1970-yil Nobel mukofoti) mediatorning pufakçalar bilan ajralişini isbotladi.",
+    "bid": "ch07-o21"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Atsetilxolin muskul membranasiga qanday ta’sir qiladi",
+    "id": "ch07-atsetilxolin-muskul-membranasiga-qanday-ta-sir-qiladi",
+    "bid": "ch07-o22"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Atsetilxolin boşqaradigan ion kanallari",
+    "id": "ch07-atsetilxolin-bos-qaradigan-ion-kanallari",
+    "bid": "ch07-o23"
    },
    {
     "type": "paragraph",
-    "text": "**Figures 7-6 and 7-7** show that the action potential of the T tubule causes current flow into the sarcoplasmic reticular cisternae where they abut the T tubule. As the action potential reaches the T tubule, the voltage change is sensed by dihydropyridine _receptors_ linked to _calcium release channels_, also called _ryanodine receptor channels_, in the adjacent sarcoplasmic reticular cisternae (see **Fig ure 7-6**). Activation of dihydropyridine receptors triggers the opening of the calcium release channels in the cister nae, as well as in their attached longitudinal tubules. These channels remain open for a few milliseconds, releasing calcium ions into the sarcoplasm surrounding the myo fibrils and causing contraction, as discussed in Chapter 6.",
-    "pdfPage": 96,
-    "bid": "ch07-f42"
+    "text": "Muskul tolasi membranasida köp mayda **atsetilxolin retseptorlari** va **kuçlanişga boğliq Na⁺ kanallari** bor. Atsetilxolin boşqaradigan kanallar deyarli butunlay atsetilxolin töqiladigan ziç plankalar ostidagi subneyral yoriqlarning oğzi yaqinida (burmalar çöqqisida) joylaşgan. Kuçlanişga boğliq Na⁺ kanallari esa subneyral yoriqlarning içini qoplaydi.",
+    "bid": "ch07-o24"
+   },
+   {
+    "type": "paragraph",
+    "text": "Har bir atsetilxolin retseptori — molekulyar massasi taxminan **275 000** bölgan oqsil kompleksi. Bu **nikotinik** retseptor (nikotin ham uni faollaştiradi).",
+    "bid": "ch07-o25"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Homila** retseptori beşta bölinmadan iborat: ikkita **alfa**, bittadan **beta, delta** va **gamma**.",
+      "depth": 0
+     },
+     {
+      "text": "**Katta yoşdagi** odamda gamma örnini **epsilon** bölinma egallaydi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o26"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu oqsillar membranani töliq teşib ötadi va aylana böylab yonma-yon turib, nayçasimon kanal hosil qiladi. Ikkita atsetilxolin molekulasi ikkita **alfa** bölinmaga birikmaguniça kanal toraygan (yopiq) holatda qoladi. Birikiş oqsil şaklini özgartiradi va kanal oçiladi.",
+    "bid": "ch07-o27"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-07-06",
-    "bid": "ch07-f43"
+    "imageId": "r-ch07-03",
+    "bid": "ch07-o28"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Kanaldan qaysi ionlar ötadi",
+    "id": "ch07-kanaldan-qaysi-ionlar-o-tadi",
+    "bid": "ch07-o29"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oçiq kanalning diametri taxminan **0,65 nm** — bu muhim musbat ionlar — Na⁺, K⁺ va Ca²⁺ ning bemalol ötişi uçun yetarli. Patch-klamp tadqiqotlari körsatdiki, atsetilxolin oçgan bitta kanal **1 ms** da **15 000–30 000** Na⁺ ionini ötkaza oladi. Cl⁻ kabi manfiy ionlar esa ötmaydi: kanal oğzidagi kuçli manfiy zaryadlar ularni itarib yuboradi.",
+    "bid": "ch07-o30"
+   },
+   {
+    "type": "paragraph",
+    "text": "Amalda kanal orqali boşqa ionlarga qaraganda ança köp **Na⁺** ötadi. Buning ikki sababi bor:",
+    "bid": "ch07-o31"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Yuqori konsentratsiyada faqat ikkita musbat ion bor: hujayradan taşqari suyuqlikda Na⁺, hujayra içida K⁺.",
+      "depth": 0
+     },
+     {
+      "text": "Muskul membranasi içidagi manfiy potensial (**−80…−90 mV**) musbat Na⁺ ni tolaning içiga tortadi va ayni vaqtda musbat K⁺ ning çiqişiga qarşilik qiladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o32"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kanal Na⁺ va K⁺ ni deyarli farqlamagani uçun uning **reversiya potensiali** ~**0 mV** atrofida (Na⁺ va K⁺ muvozanat potensiallarining örtasi). Ya’ni kanallar oçilganda membrana potensiali nol tomon tortiladi — bu böğagadan ança yuqori.",
+    "bid": "ch07-o33"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Oxirgi plastinka potensiali",
+    "id": "ch07-oxirgi-plastinka-potensiali",
+    "bid": "ch07-o34"
+   },
+   {
+    "type": "paragraph",
+    "text": "Atsetilxolin boşqaradigan kanallar oçilişining asosiy natijasi — Na⁺ ning tolaga oqib kirişi va u bilan musbat zaryadlarning içkariga kirişi. Bu oxirgi plastinka sohasida membrana içida mahalliy musbat potensial özgarişini hosil qiladi — bu **oxirgi plastinka potensiali** deyiladi. Uning kattaligi **50–75 mV** gaça yetişi mumkin (manbalarda ~40 mV ham keltiriladi). 5-bölimdan ma’lumki, membrana potensialining **20–30 mV** dan ortiq tösatdan oşişi Na⁺ kanallarini köplab oçiş va harakat potensialini boşlaş uçun odatda yetarli.",
+    "bid": "ch07-o35"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oxirgi plastinka potensiali — harakat potensiali **emas**, balki **mahalliy** potensial: u tarqalmaydi, masofa bilan söniladi va kattaligi ajralgan atsetilxolin miqdoriga boğliq. Lekin normada u qöşni kuçlanişga boğliq Na⁺ kanallarini oçiş uçun yetarliça kuçli; Na⁺ yana köproq kiradi va muskul membranasi böylab tarqaladigan **harakat potensiali** boşlanadi.",
+    "bid": "ch07-o36"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-07-07",
-    "bid": "ch07-f44"
+    "imageId": "r-ch07-07",
+    "bid": "ch07-o37"
    },
    {
     "type": "paragraph",
-    "text": "Once the calcium ions have been released from the sarcoplasmic tubules and have diffused among the myofibrils, muscle contraction continues as long as the calcium ion concen tration remains high. However, a continually active calcium pump located in the walls of the sarcoplasmic reticulum pumps calcium ions away from the myofibrils back into the sarcoplasmic tubules (see **Figure 7-6**). This pump, called SERCA (**s**arcoplasmic **r**eticulum **C**a2+-**A**TPase), can concentrate the calcium ions about 10,000-fold inside the tubules. In addition, inside the reticulum is a _calciumbinding protein_ called _calsequestrin,_ which can bind up to 40 calcium ions for each molecule of calsequestrin.",
-    "pdfPage": 96,
-    "lead": "Calcium Pump Removes Calcium Ions from the Myofibrillar Fluid After Contraction Occurs.",
-    "pdfPageEnd": 97,
-    "anchor": "ch07-h-calcium-pump-removes-calcium-ions-from-the-myofibrillar-flui",
-    "bid": "ch07-f45"
+    "text": "Rasmdagi uç holatni taqqoslaş foydali:",
+    "bid": "ch07-o38"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Normal** oxirgi plastinka potensiali kuçli va harakat potensialini “portlatadi”.",
+      "depth": 0
+     },
+     {
+      "text": "**Kurare** bilan zaharlanganda potensial kuçsiz: kurare atsetilxolin bilan retseptor joylari uçun **raqobatlaşib**, kanallarning oçilişini bloklaydi.",
+      "depth": 0
+     },
+     {
+      "text": "**Botulin toksini** ta’sirida ham kuçsiz: bu bakteriya zahari nerv uçidan ajraladigan atsetilxolin **miqdorini kamaytiradi**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o39"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Atsetilxolinning yöq qilinişi",
+    "id": "ch07-atsetilxolinning-yo-q-qilinis-i",
+    "bid": "ch07-o40"
    },
    {
     "type": "paragraph",
-    "text": "The normal resting state concentration (<10−7 molar) of calcium ions in the cytosol that bathes the myofibrils is too little to elicit con traction. Therefore, the troponin-tropomyosin complex keeps the actin filaments inhibited and maintains a re laxed state of the muscle.",
-    "pdfPage": 97,
-    "lead": "Excitatory Pulse of Calcium Ions.",
-    "anchor": "ch07-h-excitatory-pulse-of-calcium-ions",
-    "bid": "ch07-f46"
+    "text": "Sinaptik yoriqqa ajralgan atsetilxolin yoriqda turgan ekan, retseptorlarni faollaştirişda davom etadi. Ammo uni **atsetilxolinesteraza** tezda parçalaydi. Bu ferment asosan presinaptik terminal bilan postsinaptik membrana orasidagi böşliqni töldirgan nozik biriktiruvçi töqimaning ğovak qatlamiga (bazal membranaga) birikkan. Atsetilxolinning oz qismi esa yoriqdan diffuziyalanib çiqib ketadi va endi muskulga ta’sir qilmaydi.",
+    "bid": "ch07-o41"
    },
    {
     "type": "paragraph",
-    "text": "Conversely, full excitation of the T tubule and sar coplasmic reticulum system causes enough release of calcium ions to increase the concentration in the myo fibrillar fluid to as high as 2 × 10−4 molar concentration, a 500-fold increase, which is about 10 times the level required to cause maximum muscle contraction. Imme diately thereafter, the calcium pump depletes the calcium ions again. The total duration of this calcium pulse in the usual skeletal muscle fiber lasts about 1/20 of a second, although it may last several times as long in some fibers and several times less in others. In heart muscle, the cal cium pulse lasts about one-third of a second because of the long duration of the cardiac action potential.",
-    "pdfPage": 97,
-    "bid": "ch07-f47"
+    "text": "Atsetilxolinning yoriqda qisqa — köpi bilan bir neça millisekund — turişi normada muskul tolasini qözğatiş uçun yetarli. Uning tez yöq qilinişi esa tola birinçi harakat potensialidan tiklangandan keyin uning qayta-qayta qözğalişining oldini oladi: bitta nerv impulsi — bitta muskul impulsi.",
+    "bid": "ch07-o42"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Xavfsizlik omili va sinaps çarçaşi",
+    "id": "ch07-xavfsizlik-omili-va-sinaps-c-arc-as-i",
+    "bid": "ch07-o43"
    },
    {
     "type": "paragraph",
-    "text": "During this calcium pulse, muscle contraction occurs. If the contraction is to continue without interruption for long intervals, a series of calcium pulses must be initiated by a continuous series of repetitive action potentials, as discussed in Chapter 6.",
-    "pdfPage": 97,
-    "bid": "ch07-f48"
+    "text": "Odatda nerv-muskul sinapsiga kelgan har bir impuls muskul tolasini qözğatiş uçun kerak bölganidan taxminan **uç marta** katta oxirgi plastinka potensialini hosil qiladi. Şuning uçun normal sinapsning **xavfsizlik omili** yuqori deyiladi.",
+    "bid": "ch07-o44"
    },
    {
     "type": "paragraph",
-    "text": "In susceptible individuals, _malignant hyperthermia_ and a _hypermetabolic crisis_ may be triggered by exposure to certain types of anesthetics, including halothane and iso flurane, or succinylcholine. At least six genetic mutations, especially of the ryanodine receptor or dihydropyridine receptor genes, have been shown to increase susceptibil ity greatly to developing malignant hyperthermia during anesthesia. Little is known about the specific mechanisms whereby anesthetics interact with these abnormal recep tors to trigger malignant hyperthermia. It is known, how ever, that these mutations cause unregulated passage of cal cium from the sarcoplasmic reticulum into the intracellular spaces, which in turn causes the muscle fibers to contract excessively. These sustained muscled contractions greatly increase metabolic rate, generating large amounts of heat and causing cellular acidosis, as a well as depletion of en ergy stores.",
-    "pdfPage": 97,
+    "text": "Ammo nerv tolasi bir neça daqiqa davomida soniyasiga **100 martadan** ortiq qözğatilsa, atsetilxolin pufakçalari şunça kamayib ketadiki, impulslar muskul tolasiga öta olmay qoladi. Bu **nerv-muskul sinapsining çarçaşi** deyiladi; markaziy nerv tizimidagi sinapslar ortiqça qözğatilganda ham xuddi şunday çarçaydi. Normal şaroitda sinapsning sezilarli çarçaşi kam bölib, faqat eng holdan toydiradigan muskul faolligida kuzatiladi.",
+    "bid": "ch07-o45"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nerv-muskul uzatilişiga ta’sir qiluvçi dorilar va zaharlar",
+    "id": "ch07-nerv-muskul-uzatilis-iga-ta-sir-qiluvc-i-dorilar-va-zaharlar",
+    "bid": "ch07-o46"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sinapsning har bir bosqiçi dori yoki zahar uçun nişon bölişi mumkin.",
+    "bid": "ch07-o47"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Ta’sir joyi",
+     "Modda",
+     "Natija"
+    ],
+    "rows": [
+     [
+      "Nerv impulsi",
+      "tetrodotoksin, saksitoksin",
+      "Na⁺ kanallari bloklanadi, impuls terminalga yetmaydi"
+     ],
+     [
+      "Atsetilxolin ajralişi",
+      "botulin toksini",
+      "ajraliş töxtaydi → falaj"
+     ],
+     [
+      "Atsetilxolin sintezi",
+      "gemixoliniy",
+      "xolinning qayta sörilişi bloklanadi"
+     ],
+     [
+      "Retseptorni qözğatiş",
+      "metaxolin, karbaxol, nikotin, suksinilxolin",
+      "uzoq depolyarizatsiya → spazm, keyin falaj"
+     ],
+     [
+      "Retseptorni bloklaş",
+      "d-tubokurarin (kurare), pankuroniy, α-bungarotoksin",
+      "atsetilxolin ta’sir qila olmaydi → falaj"
+     ],
+     [
+      "Atsetilxolinesterazani bloklaş",
+      "neostigmin, fizostigmin, piridostigmin; fosfororganik birikmalar",
+      "atsetilxolin töplanadi → kuçli qözğaliş, spazm"
+     ]
+    ],
+    "bid": "ch07-o48"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Atsetilxolinga öxşaş ta’sir qiluvçi moddalar",
+    "id": "ch07-atsetilxolinga-o-xs-as-ta-sir-qiluvc-i-moddalar",
+    "bid": "ch07-o49"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Metaxolin, karbaxol** va **nikotin** muskul tolasiga atsetilxolinga deyarli öxşaş ta’sir qiladi. Asosiy farq: ularni xolinesteraza parçalamaydi yoki juda sekin parçalaydi, şuning uçun ta’siri köpinça bir neça daqiqadan bir neça soatgaça davom etadi. Ular retseptorlar joylaşgan oxirgi plastinkada membranani mahalliy depolyarizatsiyalaydi. Muskul tolasi har safar oldingi qisqarişdan tiklanganda, depolyarizatsiyalangan bu qismlar ion “sizdirib”, yangi harakat potensialini boşlaydi — natijada **muskul spazmi** paydo böladi.",
+    "bid": "ch07-o50"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Atsetilxolinesterazani bloklaydigan moddalar",
+    "id": "ch07-atsetilxolinesterazani-bloklaydigan-moddalar",
+    "bid": "ch07-o51"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Neostigmin**, **fizostigmin** va **diizopropilftorfosfat** sinapsdagi atsetilxolinesterazani nofaol qiladi va u atsetilxolinni parçalay olmay qoladi. Natijada har bir keyingi nerv impulsida atsetilxolin töplanib boradi va muskul tolasini takror-takror qözğatadi. Bir neça impuls ham **muskul spazmiga** olib keladi. Afsuski, bu **hiqildoq spazmi** tufayli bögilib ölimga ham sabab bölişi mumkin.",
+    "bid": "ch07-o52"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Neostigmin va fizostigmin** atsetilxolinesteraza bilan birikib, uni **bir neça soatgaça** nofaol qiladi; keyin fermentdan ajraladi va esteraza yana faollaşadi (**qaytar** ingibitorlar).",
+      "depth": 0
+     },
+     {
+      "text": "**Diizopropilftorfosfat** — kuçli **nerv gazi** zahari; u atsetilxolinesterazani **haftalab** nofaol qiladi, şuning uçun ayniqsa xavfli. Unga öxşaş **fosfororganik** birikmalarga harbiy zaharlovçi moddalar (zarin) va ba’zi insektitsidlar kiradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o53"
+   },
+   {
+    "type": "paragraph",
     "boxed": true,
-    "pdfPageEnd": 99,
-    "bid": "ch07-f49"
+    "text": "🩺 **Fosfororganik zaharlaniş.** Qişloq xöjaligida işlatiladigan ba’zi insektitsidlar bilan zaharlanganda atsetilxolin barça xolinergik sinapslarda töplanadi. Muskarin belgilari: köz qoraçiğining torayişi, söl oqişi, terlaş, bronxlarda şilliq köpayişi, qorin oğriği va diareya, yurak urişining sekinlaşişi. Nikotin (nerv-muskul) belgilari: muskul tolalarining titrab tortilişi (fassikulyatsiyalar), keyin holsizlik va **nafas muskullarining falaji**. Davolaş: atropin (muskarin ta’sirini bloklaydi), fermentni qayta faollaştiruvçi pralidoksim va zarur bölsa sun’iy nafas.",
+    "bid": "ch07-o54"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Uzatilişni bloklaydigan moddalar — kurare",
+    "id": "ch07-uzatilis-ni-bloklaydigan-moddalar-kurare",
+    "bid": "ch07-o55"
    },
    {
     "type": "paragraph",
-    "text": "Symptoms of malignant include muscle rigidity, high fever, and rapid heart rate. Additional complications in se vere cases may include rapid breakdown of skeletal muscle (_rhabdomyolysis_) and a high plasma potassium level due to release of large amounts of potassium from damaged muscle cells. Treatment of malignant hyperthermia gener ally involves rapid cooling and the administration of _dant rolene_, a drug that antagonizes ryanodine receptors, which inhibits calcium ion release for the sarcoplasmic reticulum and thereby attenuating muscle contraction.",
-    "pdfPage": 99,
+    "text": "**Kurarega öxşaş dorilar** impulsning nerv uçidan muskulga ötişini töxtatadi. Masalan, **d-tubokurarin** muskul tolasidagi atsetilxolin retseptorlarida atsetilxolin bilan raqobatlaşib, uning ta’sirini bloklaydi. Natijada membrana kanallarining ötkazuvçanligi harakat potensialini boşlaş uçun yetarliça oşmaydi.",
+    "bid": "ch07-o56"
+   },
+   {
+    "type": "paragraph",
     "boxed": true,
-    "bid": "ch07-f50"
+    "text": "🩺 **Anesteziyadagi miorelaksantlar.** Jarrohlikda muskullarni böşaştiriş uçun ikki xil dori işlatiladi. **Depolyarizatsiyalamaydigan** (kurareşimon) dorilar — rokuroniy, vekuroniy, pankuroniy — retseptorlarni raqobatli bloklaydi; ularning ta’sirini neostigmin (atsetilxolinni köpaytirib) qaytaradi. **Depolyarizatsiyalovçi** dori — **suksinilxolin** — retseptorni atsetilxolin kabi oçadi, lekin xolinesteraza uni sekin parçalaydi: avval muskullarda qisqa titraşlar (fassikulyatsiyalar), keyin membrana uzoq depolyarizatsiyada qolib Na⁺ kanallari inaktivatsiyalanadi va falaj boşlanadi. U tez ta’sir qilgani uçun traxeyani intubatsiya qilişda qulay. Miorelaksant olgan bemorda nafas muskullari ham falajlangani uçun sun’iy nafas şart.",
+    "bid": "ch07-o57"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nerv-muskul kasalliklari",
+    "id": "ch07-nerv-muskul-kasalliklari",
+    "bid": "ch07-o58"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Miasteniya gravis",
+    "id": "ch07-miasteniya-gravis",
+    "bid": "ch07-o59"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Miasteniya gravis** (lot. “oğir muskul holsizligi”) taxminan **20 000** odamdan birida uçraydi. Nerv-muskul sinapslari nerv tolalaridan muskul tolalariga yetarli signal ötkaza olmagani uçun **muskul holsizligi** rivojlanadi. Bemorlarning köpçiligida qonda **atsetilxolin retseptorlariga qarşi antitanalar** topilgan. Demak, miasteniya — **autoimmun** kasallik: organizm postsinaptik membranadagi öz atsetilxolin retseptorlarini bloklaydigan yoki yemiradigan antitanalar işlab çiqaradi. Komplement ta’sirida postsinaptik burmalar ham yassilanadi.",
+    "bid": "ch07-o60"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sababi qanday bölişidan qat’i nazar, muskul tolalarida hosil bölgan oxirgi plastinka potensiallari asosan kuçlanişga boğliq Na⁺ kanallarini oçiş uçun **juda kuçsiz** böladi va tola depolyarizatsiyalanmaydi — ya’ni sinapsning xavfsizlik omili kamayadi. Kasallik oğir bölsa, bemor nafas muskullarining kuçli holsizligi tufayli **nafas yetişmovçiligidan** ölişi mumkin.",
+    "bid": "ch07-o61"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kasallik odatda **neostigmin** yoki boşqa antixolinesteraza dori bilan bir neça soatga yengillaştiriladi: dori sinaptik yoriqda atsetilxolinni normaldagidan köproq töplaşga imkon beradi. Ba’zi bemorlar bir neça daqiqada deyarli normal işlay boşlaydi va bir neça soatdan keyin yangi doza kerak böladi.",
+    "bid": "ch07-o62"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Miasteniya klinikasi.** Kasallik köpinça yoş ayollarda yoki keksa erkaklarda boşlanadi. Tipik belgi — **çarçaşga boğliq holsizlik**: işlatilgan sari muskul kuçsizlanadi, dam olgandan keyin tiklanadi, belgilar kun oxirida kuçayadi. Köpinça köz muskullaridan boşlanadi: **qovoq osilişi (ptoz)** va **ikkilanib köriş**; keyin yutiş, gapiriş, qöl-oyoq muskullari ham zararlanadi. Bemorlarning bir qismida **ayrisimon bez** (timus) kattalaşgan yoki ösmasi (timoma) bor. Taşxis: antitanalar, elektromiografiyada takroriy stimulda javobning kamayişi, antixolinesteraza dori bilan sinama. Davolaş: **piridostigmin** (uzoq ta’sirli antixolinesteraza), immunitetni pasaytiruvçi dorilar, plazmaferez, timusni olib taşlaş. Dozani haddan oşiriş ham holsizlik beradi (xolinergik kriz) — atsetilxolin ortiqça töplanib, membrana depolyarizatsiyada qotib qoladi.",
+    "bid": "ch07-o63"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Lambert–Iton sindromi",
+    "id": "ch07-lambert-iton-sindromi",
+    "bid": "ch07-o64"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu kasallikda antitanalar postsinaptik retseptorlarga emas, **presinaptik terminaldagi kuçlanişga boğliq Ca²⁺ kanallariga** (asosan P/Q-tip) qarşi qaratilgan. Ca²⁺ kirişi kamaygani uçun atsetilxolin kam ajraladi. Köpinça **mayda hujayrali öpka saratoni** bilan birga uçraydi. Miasteniyadan farqi: asosan qöl-oyoqlarning yaqin qismlaridagi muskullar zararlanadi, köz muskullari kamroq; takroriy qisqarişda yoki tez takroriy stimulda Ca²⁺ terminalda töplanib, muskul javobi **kuçayadi** (miasteniyada esa susayadi).",
+    "bid": "ch07-o65"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Botulizm",
+    "id": "ch07-botulizm",
+    "bid": "ch07-o66"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Botulin toksini** — *Clostridium botulinum* bakteriyasi zahari, tabiatdagi eng kuçli zaharlardan biri. U nerv terminaliga kirib, pufakçalarning membrana bilan qöşilişi uçun zarur SNARE oqsillarini (SNAP-25, sinaptobrevin, sintaksin) kesadi — atsetilxolin ajralmaydi.",
+    "bid": "ch07-o67"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Botulizm va botoks.** Botulizm köpinça notöğri tayyorlangan uy konservalari (ayniqsa göşt, baliq, qöziqorin) orqali yuqadi; bakteriya sporalari qaynatişga soatlab çidaydi, toksinning özi esa uzoq qizdirilganda parçalanadi. Belgilar 18–36 soatda boşlanadi: oğiz qurişi, **ikkilanib köriş**, qovoq osilişi, yutiş va gapirişning qiyinlaşişi, keyin yuqoridan pastga tuşuvçi falaj; es-hoş saqlanadi. Ölim sababi — nafas muskullari falaji. Davolaş: antitoksin va sun’iy nafas. Juda kiçik dozalardagi toksin (**botoks**) tibbiyotda muskulni mahalliy böşaştiriş uçun qöllanadi: ğilaylik, qovoq va böyin spazmlari, distoniya, muskul spastikligi, kosmetik ajinlar; ta’siri 3–6 oy saqlanadi — keyin nerv uçlari yangi sinapslar hosil qiladi.",
+    "bid": "ch07-o68"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Qoqşol (tetanus) toksini** ham xuddi şunday mexanizmda (sinaptobrevinni kesib) işlaydi, lekin u nerv böylab orqa miyaga borib, **tormozlovçi** interneyronlardan mediator ajralişini töxtatadi — natijada aksinça, kuçli muskul tirişişlari (çaynov muskullari spazmi — trizm) paydo böladi.",
+    "bid": "ch07-o69"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Muskul harakat potensiali",
+    "id": "ch07-muskul-harakat-potensiali",
+    "bid": "ch07-o70"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nerv tolalaridagi harakat potensialining boşlanişi va ötkazilişi haqida 5-bölimda aytilganlarning deyarli hammasi skelet muskuli tolalariga ham taalluqli; farqlar faqat miqdoriy:",
+    "bid": "ch07-o71"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Tinçlik membrana potensiali** skelet tolalarida taxminan **−80…−90 mV** — neyronlardagidan 10–20 mV manfiyroq.",
+      "depth": 0
+     },
+     {
+      "text": "**Harakat potensialining davomiyligi** skelet muskulida **1–5 ms** — yoğon miyelinli nervlardagidan taxminan **5 marta** uzoq.",
+      "depth": 0
+     },
+     {
+      "text": "**Ötkaziş tezligi** **3–5 m/s** — skelet muskulini qözğatuvçi yoğon miyelinli nerv tolalaridagidan taxminan **13 marta** sekin.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o72"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Harakat potensiali tola içkarisiga T nayçalar orqali kiradi",
+    "id": "ch07-harakat-potensiali-tola-ic-karisiga-t-nayc-alar-orqali-kirad",
+    "bid": "ch07-o73"
+   },
+   {
+    "type": "paragraph",
+    "text": "Skelet muskuli tolasi şunça yoğonki, uning yuzasidagi membrana böylab tarqalgan harakat potensiali tolaning çuqur qismlarida deyarli heç qanday tok hosil qilmaydi. Ammo maksimal qisqariş uçun tok tolaning içkarisiga — har bir miofibrilla yaqiniga kirişi kerak. Buni tolani bir yonidan ikkinçi yonigaça teşib ötadigan **köndalang nayçalar** (**T nayçalar**) böylab tarqaladigan harakat potensiallari ta’minlaydi. T nayçadagi harakat potensiallari miofibrillalarning bevosita yonida Ca²⁺ ajralişini çaqiradi, Ca²⁺ esa qisqarişni boşlaydi. Bu umumiy jarayon **qözğaliş-qisqariş boğlanişi** deyiladi.",
+    "bid": "ch07-o74"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Qözğaliş-qisqariş boğlanişi",
+    "id": "ch07-qo-zg-alis-qisqaris-bog-lanis-i",
+    "bid": "ch07-o75"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "T nayçalar va sarkoplazmatik tör",
+    "id": "ch07-t-nayc-alar-va-sarkoplazmatik-to-r",
+    "bid": "ch07-o76"
+   },
+   {
+    "type": "paragraph",
+    "text": "**T nayçalar** kiçkina bölib, miofibrillalarga köndalang yönalgan. Ular hujayra membranasidan boşlanadi va tolaning bir yonidan qarama-qarşi yonigaça ötadi. Nayçalar özaro tarmoqlanib, alohida miofibrillalar orasida T nayçalarning butun **tekisliklarini** hosil qiladi. T nayçalar hujayra membranasidan boşlanadigan joyda **taşqariga oçiq** — demak, muskul tolasini örab turgan hujayradan taşqari suyuqlik bilan tutaşgan va ularning içida hujayradan taşqari suyuqlik bor. Boşqaça aytganda, **T nayçalar — hujayra membranasining içkariga davom etgan qismlari**. Şuning uçun harakat potensiali muskul tolasi membranasi böylab tarqalganda, potensial özgarişi T nayçalar böylab tolaning çuqur içkarisiga ham tarqaladi.",
+    "bid": "ch07-o77"
+   },
+   {
+    "type": "paragraph",
+    "text": "Skelet muskulida T nayçalar odatda **A va I disklarning çegarasida** joylaşadi — har bir sarkomerda ikkitadan (yurak muskulida esa Z çiziq sohasida).",
+    "bid": "ch07-o78"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Sarkoplazmatik tör** ikki asosiy qismdan iborat:",
+    "bid": "ch07-o79"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "T nayçalarga yopişib turgan katta kameralar — **terminal sisternalar**;",
+      "depth": 0
+     },
+     {
+      "text": "qisqaruvçi miofibrillalarning barça yuzalarini örab turadigan uzun **böylama nayçalar**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o80"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bitta T nayça va uning ikki yonidagi ikkita terminal sisterna birgalikda **triada** deyiladi.",
+    "bid": "ch07-o81"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch07-04",
+    "bid": "ch07-o82"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ca²⁺ ning sarkoplazmatik tördan çiqişi",
+    "id": "ch07-ca2-ning-sarkoplazmatik-to-rdan-c-iqis-i",
+    "bid": "ch07-o83"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sarkoplazmatik törning muhim xususiyati — uning pufakçasimon nayçalari içida Ca²⁺ ortiqça, yuqori konsentratsiyada saqlanadi. Qöşni T nayçada harakat potensiali paydo bölganda bu ionlarning köp qismi ajraladi.",
+    "bid": "ch07-o84"
+   },
+   {
+    "type": "paragraph",
+    "text": "T nayçadagi harakat potensiali kuçlaniş özgarişini keltirib çiqaradi. Bu özgarişni T nayça membranasidagi **digidropiridin (DHP) retseptorlari** sezadi. DHP retseptori — L-tip kuçlanişga boğliq Ca²⁺ kanali bölib, skelet muskulida asosan **kuçlaniş sensori** vazifasini bajaradi. U qöşni terminal sisterna membranasidagi **Ca²⁺ çiqaruvçi kanallar** — **rianodin retseptori kanallari** (RyR1) bilan boğlangan. DHP retseptorlarining faollaşişi sisternalardagi va ularga tutaş böylama nayçalardagi Ca²⁺ çiqaruvçi kanallarni oçadi. Bu kanallar bir neça millisekund oçiq turadi, miofibrillalarni örab turgan sarkoplazmaga Ca²⁺ çiqaradi va qisqarişni boşlaydi (6-bölim).",
+    "bid": "ch07-o85"
+   },
+   {
+    "type": "paragraph",
+    "text": "Skelet muskulida DHP va rianodin retseptorlari **mexanik** boğlangan: DHP retseptorlari törttadan guruh bölib rianodin retseptorining “oyoqçalari” qarşisida turadi, ularning şakli özgarişi RyR1 ni bevosita “tortib” oçadi. Şuning uçun skelet muskulida qisqariş uçun **taşqi Ca²⁺ ning kirişi şart emas**. Yurak muskulida esa boşqaça: u yerda DHP kanali orqali kirgan Ca²⁺ rianodin retseptorini oçadi — “**Ca²⁺ ta’sirida Ca²⁺ çiqişi**” (9-bölim).",
+    "bid": "ch07-o86"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch07-05",
+    "bid": "ch07-o87"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Kalsiy kanali blokatorlari va skelet muskuli.** Gipertoniyada keng işlatiladigan **nifedipin, amlodipin** kabi digidropiridinlar L-tip Ca²⁺ kanallarini bloklaydi va tomir silliq muskulini böşaştiradi. Skelet muskulining kuçiga esa ular deyarli ta’sir qilmaydi: skelet muskulida qisqariş taşqi Ca²⁺ kirişiga emas, DHP retseptorining mexanik “sensor” vazifasiga boğliq.",
+    "bid": "ch07-o88"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ca²⁺ ning qaytarib olinişi — böşaşiş",
+    "id": "ch07-ca2-ning-qaytarib-olinis-i-bo-s-as-is",
+    "bid": "ch07-o89"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ca²⁺ sarkoplazmatik nayçalardan çiqib miofibrillalar orasiga tarqalgaç, uning konsentratsiyasi yuqori turguniça qisqariş davom etadi. Lekin sarkoplazmatik tör devorlarida doimiy işlab turgan **Ca²⁺ nasosi** Ca²⁺ ni miofibrillalardan uzoqlaştirib, sarkoplazmatik nayçalarga qaytarib haydaydi. Bu nasos **SERCA** (sarkoplazmatik-endoplazmatik retikulum Ca²⁺-ATPazasi) deyiladi; u ATP energiyasi hisobiga nayçalar içida Ca²⁺ ni **~10 000 marta** konsentrlay oladi. Bundan taşqari, tör içida Ca²⁺ ni boğlaydigan **kalsekvestrin** oqsili bor; uning har bir molekulasi **40 tagaça** Ca²⁺ boğlay oladi. Kalsekvestrin töplangan Ca²⁺ ni “yumşoq” saqlaydi va uni çiqariş uçun tayyor holda uşlab turadi.",
+    "bid": "ch07-o90"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ca²⁺ “impulsi”",
+    "id": "ch07-ca2-impulsi",
+    "bid": "ch07-o91"
+   },
+   {
+    "type": "paragraph",
+    "text": "Miofibrillalarni yuvib turgan sitozoldagi tinçlikdagi Ca²⁺ konsentratsiyasi (**10⁻⁷ mol/L** dan kam) qisqarişni çaqiriş uçun juda oz. Şuning uçun troponin–tropomiozin kompleksi aktin iplarini tormozlab, muskulni böşaşgan holatda uşlab turadi.",
+    "bid": "ch07-o92"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aksinça, T nayçalar va sarkoplazmatik tör töliq qözğalganda ajralgan Ca²⁺ miofibrillalar atrofidagi suyuqlikda konsentratsiyani **2 × 10⁻⁴ mol/L** gaça — taxminan **500 marta** oşiradi; bu maksimal qisqariş uçun kerak bölgan darajadan taxminan **10 marta** köp. Şundan söng darhol Ca²⁺ nasosi Ca²⁺ ni yana kamaytiradi. Odatdagi skelet muskuli tolasida bu **Ca²⁺ impulsining** umumiy davomiyligi taxminan **1/20 s**; ba’zi tolalarda bir neça marta uzoqroq, boşqalarida bir neça marta qisqaroq. Yurak muskulida Ca²⁺ impulsi uzoq harakat potensiali tufayli taxminan **1/3 s** davom etadi.",
+    "bid": "ch07-o93"
+   },
+   {
+    "type": "paragraph",
+    "text": "Muskul qisqarişi aynan şu Ca²⁺ impulsi davomida keçadi. Qisqariş uzoq vaqt uzluksiz davom etişi uçun uzluksiz takrorlanuvçi harakat potensiallari ketma-ket Ca²⁺ impulslarini boşlab turişi kerak (çastota summatsiyasi va tetanus, 6-bölim).",
+    "bid": "ch07-o94"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch07-06",
+    "bid": "ch07-o95"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qözğaliş-qisqariş boğlanişining umumiy ketma-ketligi:",
+    "bid": "ch07-o96"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Muskul tolasi membranasida harakat potensiali.",
+      "depth": 0
+     },
+     {
+      "text": "Harakat potensiali T nayçalar böylab tola içkarisiga tarqaladi.",
+      "depth": 0
+     },
+     {
+      "text": "DHP retseptorlari kuçlaniş özgarişini sezadi va rianodin retseptorlarini oçadi.",
+      "depth": 0
+     },
+     {
+      "text": "Sarkoplazmatik tördan Ca²⁺ çiqadi, sitozolda Ca²⁺ ~500 marta oşadi.",
+      "depth": 0
+     },
+     {
+      "text": "Ca²⁺ troponin C ga birikadi, tropomiozin suriladi, köndalang köprikçalar sikli boşlanadi — qisqariş.",
+      "depth": 0
+     },
+     {
+      "text": "SERCA nasosi Ca²⁺ ni törga qaytaradi, troponin–tropomiozin aktinni yana yopadi — böşaşiş.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o97"
+   },
+   {
+    "type": "paragraph",
+    "text": "Diqqat qiliş kerak: **böşaşiş ham faol jarayon** — u Ca²⁺ ni nasos bilan haydaş uçun ATP talab qiladi.",
+    "bid": "ch07-o98"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Xavfli gipertermiya",
+    "id": "ch07-xavfli-gipertermiya",
+    "bid": "ch07-o99"
+   },
+   {
+    "type": "paragraph",
+    "text": "Moyilligi bor odamlarda ba’zi anestetiklar — **galotan, izofluran** kabi ingalyatsion anestetiklar yoki **suksinilxolin** ta’sirida **xavfli gipertermiya** va **gipermetabolik kriz** boşlanişi mumkin. Kamida oltita gen mutatsiyasi, ayniqsa **rianodin retseptori** yoki **DHP retseptori** genlaridagi mutatsiyalar anesteziya paytida bu holatga moyillikni keskin oşiradi. Anestetiklarning bu nuqsonli retseptorlarga qanday ta’sir qilişi aniq ma’lum emas. Ammo ma’lumki, mutatsiyalar Ca²⁺ ning sarkoplazmatik tördan sitozolga **nazoratsiz** çiqişiga sabab böladi va muskul tolalari haddan taşqari qisqaradi. Bu uzoq muskul qisqarişlari metabolizm tezligini keskin oşiradi, köp issiqlik hosil qiladi, hujayra içida atsidoz paydo böladi va energiya zahiralari tugaydi.",
+    "bid": "ch07-o100"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Xavfli gipertermiya — anesteziyadagi favqulodda holat.** Belgilar: **muskul rigidligi** (ayniqsa çaynov muskullari), tana haroratining tez kötarilişi (har 5 daqiqada ~1 °C gaça), taxikardiya, nafas çiqarilgan havoda CO₂ ning keskin oşişi. Oğir holatda skelet muskuli tez yemiriladi (**rabdomioliz**), şikastlangan hujayralardan köp K⁺ çiqib **giperkaliemiya** rivojlanadi — yurak töxtaşi xavfi. Davolaş: qözğatuvçi anestetikni darhol töxtatiş, tez sovutiş va **dantrolen** — rianodin retseptorlarini bloklab, sarkoplazmatik tördan Ca²⁺ çiqişini kamaytiradi va qisqarişni susaytiradi. Dantrolen qöllana boşlangandan keyin ölim darajasi keskin kamaygan. Moyillik autosom-dominant irsiylanadi, şuning uçun anesteziyadan oldin oilada bunday holatlar bölgan-bölmaganini söraş muhim.",
+    "bid": "ch07-o101"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Xulosa",
+    "id": "ch07-xulosa",
+    "bid": "ch07-o102"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Nerv-muskul sinapsi — yoğon miyelinli motor akson uçi va muskul tolasi örtasidagi harakat oxirgi plastinkasi; har bir tolada odatda bitta sinaps.",
+      "depth": 0
+     },
+     {
+      "text": "Terminalda ~300 000 pufakça, har birida ~10 000 atsetilxolin molekulasi. Harakat potensiali Ca²⁺ kanallarini oçadi, Ca²⁺ ~100 marta oşadi va ~125 pufakça ekzotsitoz bilan böşaladi.",
+      "depth": 0
+     },
+     {
+      "text": "Atsetilxolin nikotinik retseptorning ikkita **alfa** bölinmasiga birikib kanalni oçadi (diametri 0,65 nm); asosan Na⁺ kiradi → **oxirgi plastinka potensiali** (50–75 mV) → harakat potensiali.",
+      "depth": 0
+     },
+     {
+      "text": "Atsetilxolinesteraza atsetilxolinni bir neça ms da atsetat va xolinga parçalaydi; xolin qayta sörib olinadi.",
+      "depth": 0
+     },
+     {
+      "text": "Normal sinapsning xavfsizlik omili ~3; juda tez stimulda sinaps çarçaydi.",
+      "depth": 0
+     },
+     {
+      "text": "Dorilar: kurare — retseptor blokadasi; botulin toksini — ajraliş blokadasi; neostigmin va fosfororganik birikmalar — atsetilxolinesteraza blokadasi; suksinilxolin — depolyarizatsiyalovçi blokada.",
+      "depth": 0
+     },
+     {
+      "text": "Miasteniya gravis — atsetilxolin retseptorlariga qarşi autoantitanalar; çarçaşga boğliq holsizlik; antixolinesteraza dorilar yordam beradi.",
+      "depth": 0
+     },
+     {
+      "text": "Skelet muskuli harakat potensiali: tinçlik −80…−90 mV, davomiyligi 1–5 ms, tezligi 3–5 m/s.",
+      "depth": 0
+     },
+     {
+      "text": "T nayçalar harakat potensialini tola içiga olib kiradi. DHP retseptori (kuçlaniş sensori) rianodin retseptorini mexanik oçadi → sarkoplazmatik tördan Ca²⁺ çiqadi.",
+      "depth": 0
+     },
+     {
+      "text": "SERCA Ca²⁺ ni törga qaytaradi (ATP sarflab), kalsekvestrin uni boğlaydi. Ca²⁺ impulsi skelet muskulida ~1/20 s.",
+      "depth": 0
+     },
+     {
+      "text": "Xavfli gipertermiya — rianodin retseptori mutatsiyasida anestetiklar ta’sirida Ca²⁺ ning nazoratsiz çiqişi; davosi — dantrolen.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o103"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Özingizni tekşiring",
+    "id": "ch07-o-zingizni-teks-iring",
+    "bid": "ch07-o104"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Nima uçun nerv terminaliga Ca²⁺ kirmasa atsetilxolin ajralmaydi? Lambert–Iton sindromi buni qanday tasdiqlaydi?",
+      "depth": 0
+     },
+     {
+      "text": "Atsetilxolin kanali Na⁺ ni ham, K⁺ ni ham ötkazsa, nima uçun natijada membrana depolyarizatsiyalanadi?",
+      "depth": 0
+     },
+     {
+      "text": "Oxirgi plastinka potensiali harakat potensialidan qanday farq qiladi?",
+      "depth": 0
+     },
+     {
+      "text": "Neostigmin miasteniyada nima uçun foydali, kurare bilan zaharlanişda-çi?",
+      "depth": 0
+     },
+     {
+      "text": "Suksinilxolin va kurare falaj çaqiradi — ularning mexanizmlari qanday farq qiladi?",
+      "depth": 0
+     },
+     {
+      "text": "Nima uçun skelet muskuli qisqarişi uçun taşqi Ca²⁺ kerak emas, yurak muskuli uçun esa kerak?",
+      "depth": 0
+     },
+     {
+      "text": "Xavfli gipertermiyada nima uçun harorat kötariladi va dantrolen qanday yordam beradi?",
+      "depth": 0
+     }
+    ],
+    "bid": "ch07-o105"
    }
   ]
  },
  "glossary": [
   {
-   "id": "ch07-t-nerv-muskul-birikmasi",
-   "termUz": "nerv-muskul birikmasi",
-   "original": null,
-   "contextUz": "Orqa miya oldingi şoxidagi yirik motoneyronning AP si nerv-muskul birikmasida atsetilxolin (ACh) çiqarilişi orqali muskul tolasida AP ga aylanadi.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-nerv-muskul-sinapsi",
+   "termUz": "nerv-muskul sinapsi",
+   "original": "neuromuscular junction",
+   "contextUz": "Motor nerv uçi bilan skelet muskuli tolasi orasidagi kimyoviy sinaps."
   },
   {
-   "id": "ch07-t-t-naychalar",
-   "termUz": "T-nayçalar",
-   "original": null,
-   "contextUz": "Bu AP T-nayçalar orqali tola içiga kiradi va dihidropiridin–rianodin reseptorlari orqali SR dan Ca²⁺ çiqaradi — qözğaliş-qisqariş boğlanişi.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-qozgalish-qisqarish-boglanishi",
-   "termUz": "qözğaliş-qisqariş boğlanişi",
-   "original": null,
-   "contextUz": "Bu AP T-nayçalar orqali tola içiga kiradi va dihidropiridin–rianodin reseptorlari orqali SR dan Ca²⁺ çiqaradi — qözğaliş-qisqariş boğlanişi.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-motor-oxirgi-plastinka",
-   "termUz": "Motor oxirgi plastinka",
-   "original": null,
-   "contextUz": "Motor oxirgi plastinka — muskul yuzasiga botgan nerv terminallari, Şvann hujayralari bilan qoplangan.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-sinaptik-ariqcha",
-   "termUz": "Sinaptik ariqça",
-   "original": null,
-   "contextUz": "Sinaptik ariqça, sinaptik yoriq 20–30 nm; tubida subneyral burmalar (yuzani oşiradi).",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-harakat-oxirgi-plastinkasi",
+   "termUz": "harakat oxirgi plastinkasi",
+   "original": "motor end plate",
+   "contextUz": "Nerv terminallari va ular ostidagi muskul membranasidan iborat sinaps sohasi."
   },
   {
    "id": "ch07-t-sinaptik-yoriq",
    "termUz": "sinaptik yoriq",
-   "original": null,
-   "contextUz": "Sinaptik ariqça, sinaptik yoriq 20–30 nm; tubida subneyral burmalar (yuzani oşiradi).",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "synaptic cleft",
+   "contextUz": "Nerv terminali va muskul membranasi orasidagi 20–30 nm li böşliq."
   },
   {
-   "id": "ch07-t-subneyral-burmalar",
-   "termUz": "subneyral burmalar",
-   "original": "yuzani oshiradi",
-   "contextUz": "Sinaptik ariqça, sinaptik yoriq 20–30 nm; tubida subneyral burmalar (yuzani oşiradi).",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-subneyral-yoriqlar",
+   "termUz": "subneyral yoriqlar",
+   "original": "subneural clefts",
+   "contextUz": "Postsinaptik muskul membranasining mediator ta’sir yuzasini kattalaştiruvçi burmalari."
+  },
+  {
+   "id": "ch07-t-sinaptik-pufakc-a",
+   "termUz": "sinaptik pufakça",
+   "original": "synaptic vesicle",
+   "contextUz": "Mediator saqlanadigan mayda membranali pufakça."
+  },
+  {
+   "id": "ch07-t-atsetilxolin",
+   "termUz": "atsetilxolin",
+   "original": "acetylcholine",
+   "contextUz": "Nerv-muskul sinapsining qözğatuvçi mediatori."
   },
   {
    "id": "ch07-t-atsetilxolinesteraza",
    "termUz": "atsetilxolinesteraza",
-   "original": null,
-   "contextUz": "Yoriqda atsetilxolinesteraza — ACh ni bir neça ms da parçalaydi.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "acetylcholinesterase",
+   "contextUz": "Atsetilxolinni atsetat va xolinga parçalovçi ferment."
   },
   {
-   "id": "ch07-t-zich-chiziqlar",
-   "termUz": "ziç çiziqlar",
-   "original": null,
-   "contextUz": "Nerv membranasining içki yuzasida ziç çiziqlar; ularning ikki tomonida kuçlanişga boğliq Ca²⁺ kanallari.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-ekzotsitoz",
+   "termUz": "ekzotsitoz",
+   "original": "exocytosis",
+   "contextUz": "Pufakçaning membrana bilan qöşilib, içidagini taşqariga çiqarişi."
   },
   {
-   "id": "ch07-t-kuchlanishga-bogliq-ca-kanallari",
-   "termUz": "kuçlanişga boğliq Ca²⁺ kanallari",
-   "original": null,
-   "contextUz": "Nerv membranasining içki yuzasida ziç çiziqlar; ularning ikki tomonida kuçlanişga boğliq Ca²⁺ kanallari.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-faol-zona",
+   "termUz": "faol zona",
+   "original": "active zone",
+   "contextUz": "Pufakçalar qöşiladigan presinaptik membrana sohasi."
   },
   {
-   "id": "ch07-t-sinapsin",
-   "termUz": "sinapsin",
-   "original": null,
-   "contextUz": "AP → Ca²⁺ kiradi → (taxminan) Ca²⁺-kalmodulin boğliq proteinkinaza → sinapsinlarni fosforlaydi → pufakçalar sitoskeletdan böşab faol zonaga borib, ekzotsitoz bilan böşaydi.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-kvant",
+   "termUz": "kvant",
+   "original": "quantum",
+   "contextUz": "Bitta pufakçadan ajraladigan mediator miqdori."
   },
   {
-   "id": "ch07-t-faol-zonaga",
-   "termUz": "faol zonaga",
-   "original": null,
-   "contextUz": "AP → Ca²⁺ kiradi → (taxminan) Ca²⁺-kalmodulin boğliq proteinkinaza → sinapsinlarni fosforlaydi → pufakçalar sitoskeletdan böşab faol zonaga borib, ekzotsitoz bilan böşaydi.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-nikotinik-retseptor",
+   "termUz": "nikotinik retseptor",
+   "original": "nicotinic receptor",
+   "contextUz": "Atsetilxolin oçadigan beş bölinmali kation kanali."
   },
   {
-   "id": "ch07-t-atsetat-xolin",
-   "termUz": "atsetat + xolin",
-   "original": null,
-   "contextUz": "95): (1) ~40 nm pufakçalar motoneyron tanasidagi Goljida hosil bölib akson böylab oqim bilan keladi; (2) ACh terminal sitozolida sintezlanib pufakçalarga töplanadi (~10 000 molekula/pufakça); (3) AP terminal içida Ca²⁺ ni ~100 baravar oşiradi → pufakça birlaşiş tezligi ~10 000 baravar ortadi; (4) bir neça ms da ACh esteraza bilan atsetat + xolinga parçalanadi, xolin qayta sörilib",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-oxirgi-plastinka-potensiali",
+   "termUz": "oxirgi plastinka potensiali",
+   "original": "end plate potential",
+   "contextUz": "Atsetilxolin ta’sirida oxirgi plastinkada hosil bölgan mahalliy depolyarizatsiya."
   },
   {
-   "id": "ch07-t-klatrinli-qoplangan-chuqurchalar",
-   "termUz": "klatrinli qoplangan çuqurçalar",
-   "original": null,
-   "contextUz": "Zaxira bir neça ming impulsga yetadi; yangi pufakçalar klatrinli qoplangan çuqurçalar orqali ~20 s da hosil böladi.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-miniatyur-oxirgi-plastinka-potensiali",
+   "termUz": "miniatyur oxirgi plastinka potensiali",
+   "original": "miniature end plate potential",
+   "contextUz": "Bitta pufakça özidan-özi ajralganda hosil bölgan ~0,4 mV li kiçik potensial."
   },
   {
-   "id": "ch07-t-ach-reseptori",
-   "termUz": "ACh reseptori",
-   "original": null,
-   "contextUz": "ACh reseptori — MW ~275 000; homilada 2α, β, δ, γ; kattalarda γ örniga ε.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-xavfsizlik-omili",
+   "termUz": "xavfsizlik omili",
+   "original": "safety factor",
+   "contextUz": "Oxirgi plastinka potensialining harakat potensialiga kerakli darajadan neçta marta katta ekani."
   },
   {
-   "id": "ch07-t-oxirgi-plastinka-potensiali-epp",
-   "termUz": "Oxirgi plastinka potensiali (EPP)",
-   "original": null,
-   "contextUz": "Oxirgi plastinka potensiali (EPP): +50–75 mV mahalliy siljiş; 20–30 mV dan ortiq kötariliş odatda AP ni boşlaş uçun yetarli (Fig.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-sinaps-c-arc-as-i",
+   "termUz": "sinaps çarçaşi",
+   "original": "synaptic fatigue",
+   "contextUz": "Juda tez stimulda pufakçalar tugab, uzatiliş töxtaşi."
   },
   {
    "id": "ch07-t-kurare",
    "termUz": "kurare",
-   "original": "ACh bilan reseptor uchun raqobat",
-   "contextUz": "EPP zaiflaşuvi: kurare (ACh bilan reseptor uçun raqobat), botulin toksini (ACh çiqişini kamaytiradi).",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "curare",
+   "contextUz": "Atsetilxolin retseptorlarini raqobatli bloklovçi modda."
   },
   {
    "id": "ch07-t-botulin-toksini",
    "termUz": "botulin toksini",
-   "original": "ACh chiqishini kamaytiradi",
-   "contextUz": "EPP zaiflaşuvi: kurare (ACh bilan reseptor uçun raqobat), botulin toksini (ACh çiqişini kamaytiradi).",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "botulinum toxin",
+   "contextUz": "Atsetilxolin ajralişini töxtatuvçi bakteriya zahari."
   },
   {
-   "id": "ch07-t-xavfsizlik-omili",
-   "termUz": "Xavfsizlik omili",
-   "original": null,
-   "contextUz": "Xavfsizlik omili: EPP kerakligidan ~3 baravar katta.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-birikma-charchoqi",
-   "termUz": "birikma çarçoqi",
-   "original": "amalda faqat eng og‘ir ishda",
-   "contextUz": ">100 Hz da bir neça daqiqa qözğatilsa pufakçalar tugaydi — birikma çarçoqi (amalda faqat eng oğir işda).",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-ach-ga-oxshash",
-   "termUz": "ACh ga öxşaş",
-   "original": "esteraza parchalamaydi yoki sekin",
-   "contextUz": "ACh ga öxşaş (esteraza parçalamaydi yoki sekin): metaxolin, karbaxol, nikotin → uzoq depolyarizatsiya, spazm.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-nikotin",
-   "termUz": "nikotin",
-   "original": null,
-   "contextUz": "ACh ga öxşaş (esteraza parçalamaydi yoki sekin): metaxolin, karbaxol, nikotin → uzoq depolyarizatsiya, spazm.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-antixolinesterazalar",
-   "termUz": "Antixolinesterazalar",
-   "original": null,
-   "contextUz": "Antixolinesterazalar: neostigmin, fizostigmin (bir neça soat), diizopropil-ftorfosfat (nerv gazi, haftalab) → ACh töplanadi, spazm, laringospazm bilan ölim.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-neostigmin",
-   "termUz": "neostigmin",
-   "original": null,
-   "contextUz": "Antixolinesterazalar: neostigmin, fizostigmin (bir neça soat), diizopropil-ftorfosfat (nerv gazi, haftalab) → ACh töplanadi, spazm, laringospazm bilan ölim.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-fizostigmin",
-   "termUz": "fizostigmin",
-   "original": "bir necha soat",
-   "contextUz": "Antixolinesterazalar: neostigmin, fizostigmin (bir neça soat), diizopropil-ftorfosfat (nerv gazi, haftalab) → ACh töplanadi, spazm, laringospazm bilan ölim.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-diizopropil-ftorfosfat",
-   "termUz": "diizopropil-ftorfosfat",
-   "original": "nerv gazi, haftalab",
-   "contextUz": "Antixolinesterazalar: neostigmin, fizostigmin (bir neça soat), diizopropil-ftorfosfat (nerv gazi, haftalab) → ACh töplanadi, spazm, laringospazm bilan ölim.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-kurare-simon",
-   "termUz": "Kurare-simon",
-   "original": null,
-   "contextUz": "Kurare-simon blokatorlar: d-tubokurarin.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-d-tubokurarin",
-   "termUz": "d-tubokurarin",
-   "original": null,
-   "contextUz": "Kurare-simon blokatorlar: d-tubokurarin.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-autoantitelolar",
-   "termUz": "autoantitelolar",
-   "original": null,
-   "contextUz": "ACh reseptorlariga qarşi autoantitelolar → EPP Na⁺ kanallarini oçişga yetmaydi → zaiflik; oğir holda nafas muskullari tufayli ölim.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-sr",
-   "termUz": "SR",
-   "original": null,
-   "contextUz": "SR: T-nayçaga tegib turgan terminal sisternalar + miofibrillalarni örab olgan böylama nayçalar.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-terminal-sisternalar",
-   "termUz": "terminal sisternalar",
-   "original": null,
-   "contextUz": "SR: T-nayçaga tegib turgan terminal sisternalar + miofibrillalarni örab olgan böylama nayçalar.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-dihidropiridin-dhp-reseptorlari",
-   "termUz": "dihidropiridin (DHP) reseptorlari",
-   "original": null,
-   "contextUz": "T-nayça AP → kuçlaniş sensori dihidropiridin (DHP) reseptorlari → SR dagi rianodin reseptori (RyR) Ca²⁺ çiqariş kanallari oçiladi (bir neça ms) → Ca²⁺ sarkoplazmaga.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-rianodin-reseptori-ryr",
-   "termUz": "rianodin reseptori (RyR)",
-   "original": null,
-   "contextUz": "T-nayça AP → kuçlaniş sensori dihidropiridin (DHP) reseptorlari → SR dagi rianodin reseptori (RyR) Ca²⁺ çiqariş kanallari oçiladi (bir neça ms) → Ca²⁺ sarkoplazmaga.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-serca",
-   "termUz": "SERCA",
-   "original": "SR Ca²⁺-ATPaza",
-   "contextUz": "SERCA (SR Ca²⁺-ATPaza) Ca²⁺ ni ~10 000 baravar konsentratsiyalaydi; içkarida kalsekvestrin (bir molekula 40 tagaça Ca²⁺).",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-kalsekvestrin",
-   "termUz": "kalsekvestrin",
-   "original": "bir molekula 40 tagacha Ca²⁺",
-   "contextUz": "SERCA (SR Ca²⁺-ATPaza) Ca²⁺ ni ~10 000 baravar konsentratsiyalaydi; içkarida kalsekvestrin (bir molekula 40 tagaça Ca²⁺).",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-ca-impulsi",
-   "termUz": "Ca²⁺ impulsi",
-   "original": null,
-   "contextUz": "Ca²⁺ impulsi: tinçlikda <10⁻⁷ M (qisqarişga yetmaydi); qözğalişda 2 × 10⁻⁴ M gaça (~500 baravar, maksimal qisqariş uçun kerakligidan ~10 baravar köp).",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch07-t-galotan-izofluran",
-   "termUz": "galotan, izofluran",
-   "original": null,
-   "contextUz": "Moyil odamlarda galotan, izofluran yoki suksinilxolin qözğatadi; kamida 6 mutatsiya, ayniqsa RyR va DHP reseptorlari genlarida → SR dan nazoratsiz Ca²⁺ çiqişi → kuçli qisqariş, metabolizm keskin oşadi, issiqlik, hujayra atsidozi, energiya tugaşi.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-antixolinesteraza-dori",
+   "termUz": "antixolinesteraza dori",
+   "original": "anticholinesterase",
+   "contextUz": "Atsetilxolinesterazani bloklab, atsetilxolinni köpaytiruvçi dori (neostigmin)."
   },
   {
    "id": "ch07-t-suksinilxolin",
    "termUz": "suksinilxolin",
-   "original": null,
-   "contextUz": "Moyil odamlarda galotan, izofluran yoki suksinilxolin qözğatadi; kamida 6 mutatsiya, ayniqsa RyR va DHP reseptorlari genlarida → SR dan nazoratsiz Ca²⁺ çiqişi → kuçli qisqariş, metabolizm keskin oşadi, issiqlik, hujayra atsidozi, energiya tugaşi.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "succinylcholine",
+   "contextUz": "Depolyarizatsiyalovçi miorelaksant."
   },
   {
-   "id": "ch07-t-rabdomioliz",
-   "termUz": "rabdomioliz",
-   "original": null,
-   "contextUz": "Belgilar: muşak rigidligi, yuqori isitma, taxikardiya; oğir holda rabdomioliz va giperkaliyemiya.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-miasteniya-gravis",
+   "termUz": "miasteniya gravis",
+   "original": "myasthenia gravis",
+   "contextUz": "Atsetilxolin retseptorlariga qarşi autoantitanalar tufayli muskul holsizligi."
   },
   {
-   "id": "ch07-t-giperkaliyemiya",
-   "termUz": "giperkaliyemiya",
-   "original": null,
-   "contextUz": "Belgilar: muşak rigidligi, yuqori isitma, taxikardiya; oğir holda rabdomioliz va giperkaliyemiya.",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch07-t-lambert-iton-sindromi",
+   "termUz": "Lambert–Iton sindromi",
+   "original": "Lambert–Eaton syndrome",
+   "contextUz": "Presinaptik Ca²⁺ kanallariga qarşi autoantitanalar bilan keçadigan holsizlik."
+  },
+  {
+   "id": "ch07-t-qo-zg-alis-qisqaris-bog-lanis-i",
+   "termUz": "qözğaliş-qisqariş boğlanişi",
+   "original": "excitation-contraction coupling",
+   "contextUz": "Muskul harakat potensialini Ca²⁺ ajralişi va qisqariş bilan boğlovçi jarayon."
+  },
+  {
+   "id": "ch07-t-t-nayc-a",
+   "termUz": "T nayça",
+   "original": "transverse tubule",
+   "contextUz": "Hujayra membranasining tola içiga köndalang davom etgan nayçasi."
+  },
+  {
+   "id": "ch07-t-terminal-sisterna",
+   "termUz": "terminal sisterna",
+   "original": "terminal cisterna",
+   "contextUz": "Sarkoplazmatik törning T nayçaga yopişgan kengaygan qismi."
+  },
+  {
+   "id": "ch07-t-triada",
+   "termUz": "triada",
+   "original": "triad",
+   "contextUz": "Bitta T nayça va ikki terminal sisternadan iborat tuzilma."
+  },
+  {
+   "id": "ch07-t-digidropiridin-retseptori",
+   "termUz": "digidropiridin retseptori",
+   "original": "dihydropyridine receptor",
+   "contextUz": "T nayçadagi L-tip Ca²⁺ kanali; skelet muskulida kuçlaniş sensori."
+  },
+  {
+   "id": "ch07-t-rianodin-retseptori",
+   "termUz": "rianodin retseptori",
+   "original": "ryanodine receptor",
+   "contextUz": "Sarkoplazmatik tördagi Ca²⁺ çiqaruvçi kanal."
+  },
+  {
+   "id": "ch07-t-serca-nasosi",
+   "termUz": "SERCA nasosi",
+   "original": "SERCA pump",
+   "contextUz": "Ca²⁺ ni sitozoldan sarkoplazmatik törga haydovçi Ca²⁺-ATPaza."
+  },
+  {
+   "id": "ch07-t-kalsekvestrin",
+   "termUz": "kalsekvestrin",
+   "original": "calsequestrin",
+   "contextUz": "Sarkoplazmatik tör içida Ca²⁺ ni boğlab saqlovçi oqsil."
+  },
+  {
+   "id": "ch07-t-ca2-impulsi",
+   "termUz": "Ca²⁺ impulsi",
+   "original": "calcium pulse",
+   "contextUz": "Qözğalişda sitozolda Ca²⁺ ning qisqa vaqtga keskin oşişi."
+  },
+  {
+   "id": "ch07-t-xavfli-gipertermiya",
+   "termUz": "xavfli gipertermiya",
+   "original": "malignant hyperthermia",
+   "contextUz": "Anestetiklar ta’sirida Ca²⁺ ning nazoratsiz çiqişi bilan keçadigan gipermetabolik kriz."
   },
   {
    "id": "ch07-t-dantrolen",
    "termUz": "dantrolen",
-   "original": "RyR antagonisti",
-   "contextUz": "Davo: tez sovutiş va dantrolen (RyR antagonisti).",
-   "lessonId": "ch07",
-   "topicId": "02",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "dantrolene",
+   "contextUz": "Rianodin retseptorini bloklab, Ca²⁺ çiqişini kamaytiruvçi dori."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 92,
-   "printedPage": "87",
-   "text": "Each nerve ending makes a junction, called the neuromuscular junction, with the muscle fiber near its midpoint"
-  },
-  {
-   "pdfPage": 92,
-   "printedPage": "87",
-   "text": "The entire structure is called the motor end plate"
-  },
-  {
-   "pdfPage": 92,
-   "printedPage": "87",
-   "text": "The invaginated membrane is called the synaptic gutter or synaptic trough, and the space between the terminal and the fiber membrane is called the synaptic space or synaptic cleft, which is 20 to 30 nanometers wide"
-  },
-  {
-   "pdfPage": 94,
-   "printedPage": "89",
-   "text": "This action creates a local positive potential change inside the muscle fiber membrane, called the end plate potential"
-  },
-  {
-   "pdfPage": 94,
-   "printedPage": "89",
-   "text": "The sudden insurgence of sodium ions into the muscle fiber when the acetylcholine-gated channels open causes the electrical potential inside the fiber at the local area of the end plate to increase in the positive direction as much as 50 to 75 millivolts, creating a local potential called the end plate potential"
-  },
-  {
-   "pdfPage": 95,
-   "printedPage": "90",
-   "text": "This situation is called fatigue of the neuromuscular junction, and it is the same effect that causes fatigue of synapses in the central nervous system when the synapses are overexcited"
-  },
-  {
-   "pdfPage": 96,
-   "printedPage": "91",
-   "text": "The overall process is called excitation-contraction coupling"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 92,
-   "printedPage": "87",
-   "text": "With the exception of about 2% of the muscle fibers, there is only one such junction per muscle fiber"
-  },
-  {
-   "pdfPage": 92,
-   "printedPage": "87",
-   "text": "The invaginated membrane is called the synaptic gutter or synaptic trough, and the space between the terminal and the fiber membrane is called the synaptic space or synaptic cleft, which is 20 to 30 nanometers wide"
-  },
-  {
-   "pdfPage": 94,
-   "printedPage": "89",
-   "text": "Second, the negative potential on the inside of the muscle membrane, −80 to −90 millivolts, pulls the positively charged sodium ions to the inside of the fiber while simultaneously preventing efflux of the positively charged potassium ions when they attempt to pass outward"
-  },
-  {
-   "pdfPage": 94,
-   "printedPage": "89",
-   "text": "The sudden insurgence of sodium ions into the muscle fiber when the acetylcholine-gated channels open causes the electrical potential inside the fiber at the local area of the end plate to increase in the positive direction as much as 50 to 75 millivolts, creating a local potential called the end plate potential"
-  },
-  {
-   "pdfPage": 94,
-   "printedPage": "89",
-   "text": "Recall from Chapter 5 that a sudden increase in nerve membrane potential of more than 20 to 30 millivolts is normally sufficient to initiate more and more sodium channel opening, thus initiating an action potential at the muscle fiber membrane"
-  },
-  {
-   "pdfPage": 95,
-   "printedPage": "90",
-   "text": "However, stimulation of the nerve fiber at rates greater than 100 times per second for several minutes may diminish the number of acetylcholine vesicles so much that impulses fail to pass into the muscle fiber"
-  },
-  {
-   "pdfPage": 95,
-   "printedPage": "90",
-   "text": "Acetylcholine Formation and Release Acetylcholine formation and release at the neuromuscular junction occur in the following stages: 1.\t\u0007Small vesicles, about 40 nanometers in size, are formed by the Golgi apparatus in the cell body of the motoneuron in the spinal cord"
-  },
-  {
-   "pdfPage": 95,
-   "printedPage": "90",
-   "text": "As a result, the calcium ion concentration inside the terminal membrane increases about 100-fold, which in turn increases the rate of fusion of the acetylcholine vesicles with the terminal membrane about 10,000-fold"
-  },
-  {
-   "pdfPage": 95,
-   "printedPage": "90",
-   "text": "This sequence of events occurs within a period of 5 to 10 milliseconds. 4.\t\u0007The number of vesicles available in the nerve ending is sufficient to allow transmission of only a few thousand nerve to muscle impulses"
-  },
-  {
-   "pdfPage": 95,
-   "printedPage": "90",
-   "text": "Within about 20 seconds, the proteins contract and cause the pits to break away to the interior of the membrane, thus forming new vesicles"
-  },
-  {
-   "pdfPage": 97,
-   "printedPage": "92",
-   "text": "This pump, called SERCA (sarcoplasmic reticulum Ca2+-ATPase), can concentrate the calcium ions about 10,000-fold inside the tubules"
-  },
-  {
-   "pdfPage": 97,
-   "printedPage": "92",
-   "text": "Conversely, full excitation of the T tubule and sarcoplasmic reticulum system causes enough release of calcium ions to increase the concentration in the myofibrillar fluid to as high as 2 × 10−4 molar concentration, a 500-fold increase, which is about 10 times the level required to cause maximum muscle contraction"
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-07-01",
-  "gh14-fig-07-02",
-  "gh14-fig-07-03",
-  "gh14-fig-07-04",
-  "gh14-fig-07-05",
-  "gh14-fig-07-06",
-  "gh14-fig-07-07"
+  "r-ch07-01",
+  "r-ch07-02",
+  "r-ch07-03",
+  "r-ch07-07",
+  "r-ch07-04",
+  "r-ch07-05",
+  "r-ch07-06"
  ],
- "estMinutes": 18,
+ "estMinutes": 19,
  "counts": {
   "figures": 7,
   "figuresIncluded": 7,
-  "terms": 41,
-  "words": 3566,
+  "terms": 32,
+  "words": 3469,
   "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T13:59:02+00:00"
+ "importedAt": "2026-11-14T13:59:02+00:00",
+ "own": true
 }
