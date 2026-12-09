@@ -1,240 +1,372 @@
 {
- "origin": "Claude (DrStudy sessiyasi) — kitobning özbekça izohlari (Guyton & Hall, 14-naşr) asosida, 2026-11-17. Ekspert tekşiruvi kerak.",
+ "origin": "Claude (iMedu sessiyasi) — iMedu’ning öz matni (Guyton, Netter, Costanzo, Boron asosida) böyiça, 2026-12-09. Ekspert tekşiruvi kerak.",
  "questions": [
   {
    "id": "q02-c04-01",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch04",
-   "stem": "Hujayradan taşqari suyuqlikda (ECF) Na⁺ konsentratsiyasi taxminan qança?",
+   "stem": "Qaysi ion hujayradan taşqari suyuqlikda köp, hujayra içida esa kam?",
    "options": [
     {
      "id": "q02-c04-01-a",
-     "text": "142 mEq/L"
+     "text": "Natriy (Na⁺)"
     },
     {
      "id": "q02-c04-01-b",
-     "text": "140 mEq/L"
+     "text": "Magniy (Mg²⁺)"
     },
     {
      "id": "q02-c04-01-c",
-     "text": "4 mEq/L"
+     "text": "Fosfat"
     },
     {
      "id": "q02-c04-01-d",
-     "text": "10 mEq/L"
+     "text": "Kaliy (K⁺)"
     }
    ],
    "answerOptionId": "q02-c04-01-a",
-   "explanation": "Fig. 4-1: Na⁺ ECF da 142, ICF da 10 mEq/L; K⁺ esa ECF da 4, ICF da 140 mEq/L.",
+   "explanation": "Taşqarida Na⁺ ~142 mEq/L, içkarida ~10 mEq/L; K⁺ esa aksinça — taşqarida ~4, içkarida ~140 mEq/L.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch04",
     "topicId": "02",
-    "blockId": "ch04-u3",
-    "printedPage": 46,
-    "pdfPage": 51,
-    "basis": "summary_uz"
+    "blockId": "ch04-o0",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c04-02",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch04",
-   "stem": "Nima uçun K⁺ kanali K⁺ ni Na⁺ dan ~1000 marta oson ötkazadi?",
+   "stem": "Akvaporinlar qanday vazifani bajaradi?",
    "options": [
     {
      "id": "q02-c04-02-a",
-     "text": "Kanal teşigi kuçli manfiy zaryadli aminokislotalar bilan qoplangan"
+     "text": "Ca²⁺ ni sarkoplazmatik törga qaytaradi"
     },
     {
      "id": "q02-c04-02-b",
-     "text": "Na⁺ ioni K⁺ dan kattaroq bölgani uçun teşikka siğmaydi"
+     "text": "Glyukozani Na⁺ bilan birga taşiydi"
     },
     {
      "id": "q02-c04-02-c",
-     "text": "Kanal faqat ATP bor paytda oçiladi"
+     "text": "K⁺ ni ATP hisobiga hujayraga haydaydi"
     },
     {
      "id": "q02-c04-02-d",
-     "text": "Selektiv filtr karbonil kislorodlari bilan qoplangan, K⁺ gidrat qobiğini taşlab ular bilan ta’sirlaşadi"
+     "text": "Membranada suvning tez ötişi uçun kanal hosil qiladi"
     }
    ],
    "answerOptionId": "q02-c04-02-d",
-   "explanation": "K⁺ kanali filtridagi karbonil kislorodlar K⁺ bilan yaqin ta’sirlaşadi; Na⁺ juda kiçik bölgani uçun ular bilan yaqin ta’sirlaşa olmaydi.",
+   "explanation": "Akvaporinlar faqat suvni ötkazuvçi kanallar; buyrakda akvaporin-2 vazopressin ta’sirida membranaga kiritiladi (nefrogen qandsiz diabetda bu tizim buzilgan).",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch04",
     "topicId": "02",
-    "blockId": "ch04-u6",
-    "printedPage": 46,
-    "pdfPage": 51,
-    "basis": "summary_uz"
+    "blockId": "ch04-o32",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c04-03",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch04",
-   "stem": "Yengillaştirilgan (taşuvçi vositasidagi) diffuziyaning asosiy xususiyati qaysi?",
+   "stem": "Yengillaştirilgan diffuziyani oddiy diffuziyadan ajratib turuvçi asosiy belgi qaysi?",
    "options": [
     {
      "id": "q02-c04-03-a",
-     "text": "Töğridan-töğri ATP energiyasini sarflaydi"
+     "text": "Modda konsentratsiya gradiyentiga qarşi taşiladi"
     },
     {
      "id": "q02-c04-03-b",
-     "text": "Tezligi konsentratsiyaga çeksiz proporsional oşadi"
+     "text": "Faqat yoğda eriydigan moddalar taşiladi"
     },
     {
      "id": "q02-c04-03-c",
-     "text": "Konsentratsiya oşgani sari tezlik maksimal qiymatga (Vmax) yetib töxtaydi"
+     "text": "Töyiniş: konsentratsiya oşgan sari tezlik maksimal qiymatga (Vmax) yetib, boşqa oşmaydi"
     },
     {
      "id": "q02-c04-03-d",
-     "text": "Moddani konsentratsiya gradientiga qarşi taşiydi"
+     "text": "ATP energiyasi sarflanadi"
     }
    ],
    "answerOptionId": "q02-c04-03-c",
-   "explanation": "Taşuvçining konformatsiya özgariş tezligi çeklagani uçun yengillaştirilgan diffuziya Vmax ga yetadi; glyukoza va köp aminokislotalar şu yöl bilan ötadi.",
+   "explanation": "Taşuvçi oqsillar soni çeklangan va har bir sikl vaqt oladi, şuning uçun tezlik töyinadi. Oddiy diffuziya tezligi esa konsentratsiyaga töğri proporsional oşaveradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch04",
     "topicId": "02",
-    "blockId": "ch04-u6",
-    "printedPage": 46,
-    "pdfPage": 51,
-    "basis": "summary_uz"
+    "blockId": "ch04-o58",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c04-04",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch04",
-   "stem": "58,5 g NaCl eritmada neça osmolga teng?",
+   "stem": "Insulin muskul va yoğ hujayralarida glyukoza kirişini qanday oşiradi?",
    "options": [
     {
      "id": "q02-c04-04-a",
-     "text": "2 osm"
+     "text": "GLUT4 taşuvçilarini hujayra içidagi pufakçalardan membranaga çiqaradi"
     },
     {
      "id": "q02-c04-04-b",
-     "text": "1 osm"
+     "text": "Na⁺/K⁺ nasosini bloklaydi"
     },
     {
      "id": "q02-c04-04-c",
-     "text": "0,5 osm"
+     "text": "Glyukozani faol taşiş bilan gradiyentga qarşi haydaydi"
     },
     {
      "id": "q02-c04-04-d",
-     "text": "58,5 osm"
+     "text": "Membrana fosfolipidlarini eritadi"
     }
    ],
    "answerOptionId": "q02-c04-04-a",
-   "explanation": "Osmotik bosim zarraçalar soniga boğliq: NaCl Na⁺ va Cl⁻ ga dissotsiatsiyalanadi, şuning uçun 1 mol = 2 osm (180 g glyukoza = 1 osm).",
+   "explanation": "Insulin ta’sirida GLUT4 membranaga köçadi va glyukoza kirişi 10–20 marta oşadi; 2-tur diabetda bu jarayon susaygan.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch04",
     "topicId": "02",
-    "blockId": "ch04-u17",
-    "printedPage": 46,
-    "pdfPage": 51,
-    "basis": "summary_uz"
+    "blockId": "ch04-o70",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c04-05",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch04",
-   "stem": "Na⁺-K⁺ nasosi bitta siklda neçta ionni taşiydi?",
+   "stem": "Eritrotsit gipotonik eritmaga solinsa nima böladi?",
    "options": [
     {
      "id": "q02-c04-05-a",
-     "text": "1 Na⁺ taşqariga, 1 K⁺ içkariga"
+     "text": "Hajmi özgarmaydi"
     },
     {
      "id": "q02-c04-05-b",
-     "text": "2 Na⁺ taşqariga, 3 K⁺ içkariga"
+     "text": "Suv hujayradan çiqadi, hujayra burişadi"
     },
     {
      "id": "q02-c04-05-c",
-     "text": "3 Na⁺ taşqariga, 2 K⁺ içkariga, 1 ATP sarflab"
+     "text": "Suv hujayraga kiradi, hujayra şişadi va yorilişi (gemoliz) mumkin"
     },
     {
      "id": "q02-c04-05-d",
-     "text": "3 K⁺ taşqariga, 2 Na⁺ içkariga"
+     "text": "Hujayra faqat K⁺ yöqotadi"
     }
    ],
    "answerOptionId": "q02-c04-05-c",
-   "explanation": "Nasos har siklda 3 Na⁺ ni çiqarib, 2 K⁺ ni kiritadi va 1 ATP sarflaydi; şuning uçun u elektrogen.",
-   "difficulty": "easy",
+   "explanation": "Gipotonik eritmada hujayradan taşqari osmolyarlik past, suv osmos bilan hujayraga kiradi. Gipertonik eritmada esa hujayra burişadi, izotonik eritmada hajmi özgarmaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch04",
     "topicId": "02",
-    "blockId": "ch04-u21",
-    "printedPage": 46,
-    "pdfPage": 51,
-    "basis": "summary_uz"
+    "blockId": "ch04-o104",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c04-06",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch04",
-   "stem": "Na⁺–glyukoza ko-transporti qaysi transport turiga kiradi?",
+   "stem": "Nima uçun 300 mOsm/L moçevina eritmasi eritrotsit uçun izoosmotik bölsa ham gipotonik ta’sir qiladi?",
    "options": [
     {
      "id": "q02-c04-06-a",
-     "text": "Oddiy diffuziya"
+     "text": "Moçevina Na⁺/K⁺ nasosini töxtatadi"
     },
     {
      "id": "q02-c04-06-b",
-     "text": "Ikkilamçi faol transport"
+     "text": "Moçevina membranadan öta oladi, şuning uçun samarali osmotik bosim hosil qilmaydi"
     },
     {
      "id": "q02-c04-06-c",
-     "text": "Pinotsitoz"
+     "text": "Moçevina suvni hujayradan tortib çiqaradi"
     },
     {
      "id": "q02-c04-06-d",
-     "text": "Birlamçi faol transport"
+     "text": "Moçevina hujayra içida parçalanib, osmolyarlikni kamaytiradi"
     }
    ],
    "answerOptionId": "q02-c04-06-b",
-   "explanation": "Ko-transport energiyani bevosita ATP dan emas, Na⁺ gradientida saqlangan energiyadan oladi — bu ikkilamçi faol transport.",
+   "explanation": "Tonikligi faqat membranadan ötmaydigan zarraçalar belgilaydi. Moçevina hujayraga kirib, suvni ham olib kiradi — hujayra şişadi.",
    "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch04",
     "topicId": "02",
-    "blockId": "ch04-u21",
-    "printedPage": 46,
-    "pdfPage": 51,
-    "basis": "summary_uz"
+    "blockId": "ch04-o104",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c04-07",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch04",
+   "stem": "Na⁺/K⁺-ATPaza bir siklda neçta ionni qaysi yönalişda taşiydi?",
+   "options": [
+    {
+     "id": "q02-c04-07-a",
+     "text": "1 Na⁺ ni çiqaradi, 1 K⁺ ni kiritadi"
+    },
+    {
+     "id": "q02-c04-07-b",
+     "text": "3 Na⁺ ni kiritadi, 2 K⁺ ni çiqaradi"
+    },
+    {
+     "id": "q02-c04-07-c",
+     "text": "3 Na⁺ ni hujayradan çiqaradi, 2 K⁺ ni hujayraga kiritadi"
+    },
+    {
+     "id": "q02-c04-07-d",
+     "text": "2 Na⁺ ni çiqaradi, 3 K⁺ ni kiritadi"
+    }
+   ],
+   "answerOptionId": "q02-c04-07-c",
+   "explanation": "Nasos har siklda bitta ATP sarflaydi va bitta musbat zaryadni ortiqça çiqaradi — şuning uçun u elektrogen.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch04",
+    "topicId": "02",
+    "blockId": "ch04-o122",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c04-08",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch04",
+   "stem": "Digoksin Na⁺/K⁺ nasosini bloklaydi. Gipokaliemiya nima uçun digoksin toksikligini kuçaytiradi?",
+   "options": [
+    {
+     "id": "q02-c04-08-a",
+     "text": "Gipokaliemiya digoksinni jigarda faollaştiradi"
+    },
+    {
+     "id": "q02-c04-08-b",
+     "text": "Gipokaliemiyada digoksin buyrakdan tezroq çiqariladi"
+    },
+    {
+     "id": "q02-c04-08-c",
+     "text": "K⁺ va digoksin nasosdagi bir joy uçun raqobatlaşadi; K⁺ kam bölsa digoksin nasosga köproq birikadi"
+    },
+    {
+     "id": "q02-c04-08-d",
+     "text": "K⁺ kam bölganda yurak hujayralarida nasos umuman bölmaydi"
+    }
+   ],
+   "answerOptionId": "q02-c04-08-c",
+   "explanation": "Nasosning K⁺ birikadigan joyiga digoksin ham birikadi. Qonda K⁺ kam bölsa, raqobat kamayadi va dori ta’siri — hamda aritmiya xavfi — oşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch04",
+    "topicId": "02",
+    "blockId": "ch04-o122",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c04-09",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch04",
+   "stem": "Içakda glyukoza epiteliy hujayrasiga qanday kiradi?",
+   "options": [
+    {
+     "id": "q02-c04-09-a",
+     "text": "SGLT1 orqali Na⁺ bilan birga (kotransport) — Na⁺ gradiyenti energiyasi hisobiga"
+    },
+    {
+     "id": "q02-c04-09-b",
+     "text": "Pinotsitoz bilan"
+    },
+    {
+     "id": "q02-c04-09-c",
+     "text": "Oddiy diffuziya bilan lipid qavat orqali"
+    },
+    {
+     "id": "q02-c04-09-d",
+     "text": "GLUT2 orqali gradiyentga qarşi, ATP sarflab"
+    }
+   ],
+   "answerOptionId": "q02-c04-09-a",
+   "explanation": "Bu ikkilamçi faol taşiş: Na⁺ gradiyentini Na⁺/K⁺ nasosi yaratadi. Oğiz orqali regidratatsiya eritmasida glyukoza Na⁺ va suv sörilişini şu yöl bilan kuçaytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch04",
+    "topicId": "02",
+    "blockId": "ch04-o159",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c04-10",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch04",
+   "stem": "Na⁺/Ca²⁺ almaştirgiçi (NCX) qanday işlaydi?",
+   "options": [
+    {
+     "id": "q02-c04-10-a",
+     "text": "Na⁺ va Ca²⁺ ni birga hujayraga kiritadi"
+    },
+    {
+     "id": "q02-c04-10-b",
+     "text": "Ca²⁺ ni ATP hisobiga sarkoplazmatik törga haydaydi"
+    },
+    {
+     "id": "q02-c04-10-c",
+     "text": "3 Na⁺ ni hujayraga kiritib, 1 Ca²⁺ ni hujayradan çiqaradi"
+    },
+    {
+     "id": "q02-c04-10-d",
+     "text": "1 Na⁺ ni kiritib, 3 Ca²⁺ ni çiqaradi"
+    }
+   ],
+   "answerOptionId": "q02-c04-10-c",
+   "explanation": "Bu kontratransport — ikkilamçi faol taşiş: Na⁺ ning gradiyent böylab kirişi energiyasi Ca²⁺ ni hujayradan çiqariş uçun işlatiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch04",
+    "topicId": "02",
+    "blockId": "ch04-o171",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c05-01",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch05",
-   "stem": "Nernst tenglamasiga köra (37°C), içkarida K⁺ konsentratsiyasi taşqaridagidan 10 baravar köp bölsa, K⁺ ning muvozanat potensiali qança?",
+   "stem": "K⁺ hujayra içida taşqaridagidan 10 marta köp bölsa, K⁺ ning Nernst potensiali taxminan qança (37 °C)?",
    "options": [
     {
      "id": "q02-c05-01-a",
@@ -250,894 +382,1422 @@
     },
     {
      "id": "q02-c05-01-d",
-     "text": "−10 mV"
+     "text": "0 mV"
     }
    ],
    "answerOptionId": "q02-c05-01-c",
-   "explanation": "EMF = ±61 × log(C_içki/C_taşqi); log10 = 1, musbat ion uçun belgi manfiy → −61 mV.",
-   "difficulty": "medium",
+   "explanation": "E = −61 × log(10) = −61 mV. Musbat ion içkaridan taşqariga diffuziyalansa, içki potensial manfiy böladi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch05",
     "topicId": "02",
-    "blockId": "ch05-u3",
-    "printedPage": 58,
-    "pdfPage": 63,
-    "basis": "summary_uz"
+    "blockId": "ch05-o10",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c05-02",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch05",
-   "stem": "Yirik nerv tolasida faqat K⁺ diffuziyasi hosil qiladigan potensial qança?",
+   "stem": "Goldman tenglamasiga köra membrana potensialiga har bir ionning hissasi nimaga proporsional?",
    "options": [
     {
      "id": "q02-c05-02-a",
-     "text": "−86 mV"
+     "text": "Faqat ionning zaryadiga"
     },
     {
      "id": "q02-c05-02-b",
-     "text": "+61 mV"
+     "text": "Na⁺/K⁺ nasosining tezligiga"
     },
     {
      "id": "q02-c05-02-c",
-     "text": "−70 mV"
+     "text": "Ionning molekulyar massasiga"
     },
     {
      "id": "q02-c05-02-d",
-     "text": "−94 mV"
+     "text": "Membrananing şu ionga ötkazuvçanligiga"
     }
    ],
    "answerOptionId": "q02-c05-02-d",
-   "explanation": "K⁺ nisbati 35, log35 = 1,54 × (−61) = −94 mV. Na⁺ qöşilsa −86 mV, nasos hissasi bilan ≈ −90 mV.",
+   "explanation": "Qaysi ionning kanallari köproq oçiq bölsa, membrana potensiali şu ionning Nernst potensialiga yaqinlaşadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch05",
     "topicId": "02",
-    "blockId": "ch05-u9",
-    "printedPage": 58,
-    "pdfPage": 63,
-    "basis": "summary_uz"
+    "blockId": "ch05-o17",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c05-03",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch05",
-   "stem": "Aksion potensialning depolyarizatsiya bosqiçi nima sababdan yuz beradi?",
+   "stem": "Katta nerv tolasining −90 mV tinçlik potensiali qanday tarkibiy qismlardan iborat?",
    "options": [
     {
      "id": "q02-c05-03-a",
-     "text": "K⁺ kanallari köproq oçiladi"
+     "text": "Faqat Na⁺/K⁺ nasosining hissasi"
     },
     {
      "id": "q02-c05-03-b",
-     "text": "Na⁺-K⁺ nasosi tezlaşadi"
+     "text": "Na⁺ diffuziyasi (+61 mV) va Cl⁻ diffuziyasi"
     },
     {
      "id": "q02-c05-03-c",
-     "text": "Membrananing Na⁺ ga ötkazuvçanligi keskin oşadi"
+     "text": "K⁺ diffuziyasi (~−94 mV), Na⁺ ning oz kirişi (→ ~−86 mV) va Na⁺/K⁺ nasosining elektrogen hissasi (~−4 mV)"
     },
     {
      "id": "q02-c05-03-d",
-     "text": "Cl⁻ ionlari hujayraga kiradi"
+     "text": "Ca²⁺ diffuziyasi va K⁺ nasosi"
     }
    ],
    "answerOptionId": "q02-c05-03-c",
-   "explanation": "Kuçlanişga boğliq Na⁺ kanallari oçilib, Na⁺ ötkazuvçanligi 500–5000 marta oşadi va Na⁺ hujayraga kiradi.",
+   "explanation": "Tinçlik potensialini asosan K⁺ diffuziyasi belgilaydi; K⁺ sizib çiqiş kanallari K⁺ ni Na⁺ dan ~100 marta yaxşi ötkazadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch05",
     "topicId": "02",
-    "blockId": "ch05-u13",
-    "printedPage": 58,
-    "pdfPage": 63,
-    "basis": "summary_uz"
+    "blockId": "ch05-o41",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c05-04",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch05",
-   "stem": "Tetrodotoksin qaysi kanalni tösadi?",
+   "stem": "Giperkaliemiyada (qonda K⁺ köp) tinçlik membrana potensiali qanday özgaradi?",
    "options": [
     {
      "id": "q02-c05-04-a",
-     "text": "Atsetilxolin reseptorini"
+     "text": "Faqat nasos hissasi özgaradi"
     },
     {
      "id": "q02-c05-04-b",
-     "text": "K⁺ kanalini içki tomondan"
+     "text": "Hujayralar giperpolyarizatsiyalanadi"
     },
     {
      "id": "q02-c05-04-c",
-     "text": "Kuçlanişga boğliq Na⁺ kanalini taşqi tomondan"
+     "text": "K⁺ ning Nernst potensiali kamroq manfiy böladi, hujayralar depolyarizatsiyalanadi"
     },
     {
      "id": "q02-c05-04-d",
-     "text": "Ca²⁺ kanallarini"
+     "text": "Özgarmaydi, çunki K⁺ potensialga ta’sir qilmaydi"
     }
    ],
    "answerOptionId": "q02-c05-04-c",
-   "explanation": "Voltaj-qisqiç tajribalarida tetrodotoksin Na⁺ kanallarini taşqaridan, tetraetilammoniy esa K⁺ kanallarini içkaridan tösgan.",
+   "explanation": "Taşqi K⁺ oşsa içki/taşqi nisbat kamayadi va E(K) kamroq manfiy böladi. Uzoq depolyarizatsiyada Na⁺ kanallari inaktivatsiyalanadi — holsizlik va xavfli aritmiyalar.",
    "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch05",
     "topicId": "02",
-    "blockId": "ch05-u13",
-    "printedPage": 58,
-    "pdfPage": 63,
-    "basis": "summary_uz"
+    "blockId": "ch05-o41",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c05-05",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch05",
-   "stem": "Miyelinli tolada aksion potensial qayerda hosil böladi?",
+   "stem": "Kuçlanişga boğliq Na⁺ kanali repolyarizatsiya boşlanişida nima uçun yopiladi?",
    "options": [
     {
      "id": "q02-c05-05-a",
-     "text": "Butun tola böylab uzluksiz"
+     "text": "Aktivatsiya darvozasi darhol yopiladi"
     },
     {
      "id": "q02-c05-05-b",
-     "text": "Faqat Ranvye böğinlarida (saltator ötkaziş)"
+     "text": "Inaktivatsiya darvozasi depolyarizatsiyadan söng sekin yopiladi"
     },
     {
      "id": "q02-c05-05-c",
-     "text": "Faqat Şvann hujayralari içida"
+     "text": "K⁺ kanali Na⁺ kanalini mexanik bosib qöyadi"
     },
     {
      "id": "q02-c05-05-d",
-     "text": "Faqat akson tepaçasida"
+     "text": "Na⁺ gradiyenti butunlay yöqoladi"
     }
    ],
    "answerOptionId": "q02-c05-05-b",
-   "explanation": "Miyelin ion oqimini ~5000 marta kamaytiradi, şuning uçun AP faqat böğinlarda hosil bölib, \"sakrab\" tarqaladi — bu tezlikni 5–50 baravar oşiradi.",
-   "difficulty": "easy",
+   "explanation": "Aktivatsiya darvozasini oçgan şu kuçlaniş özgarişi inaktivatsiya darvozasini ham yopadi, lekin sekinroq. Inaktivatsiya darvozasi membrana tinçlik darajasiga qaytmaguniça qayta oçilmaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch05",
     "topicId": "02",
-    "blockId": "ch05-u28",
-    "printedPage": 58,
-    "pdfPage": 63,
-    "basis": "summary_uz"
+    "blockId": "ch05-o55",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c05-06",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch05",
-   "stem": "Mahalliy anestetiklar (prokain, tetrakain) qanday ta’sir qiladi?",
+   "stem": "Tetrodotoksin harakat potensialiga qanday ta’sir qiladi?",
    "options": [
     {
      "id": "q02-c05-06-a",
-     "text": "Na⁺ kanallarining aktivatsiya darvozalarini qiyin oçiladigan qiladi"
+     "text": "Kuçlanişga boğliq Na⁺ kanallarini taşqaridan bloklaydi — harakat potensiali hosil bölmaydi"
     },
     {
      "id": "q02-c05-06-b",
-     "text": "Na⁺-K⁺ nasosini töxtatadi"
+     "text": "Ca²⁺ kanallarini oçadi"
     },
     {
      "id": "q02-c05-06-c",
-     "text": "K⁺ kanallarini doimiy oçiq tutadi"
+     "text": "K⁺ kanallarini içkaridan bloklaydi — repolyarizatsiya keçikadi"
     },
     {
      "id": "q02-c05-06-d",
-     "text": "Hujayradan taşqari Ca²⁺ ni kamaytiradi"
+     "text": "Na⁺/K⁺ nasosini bloklaydi"
     }
    ],
    "answerOptionId": "q02-c05-06-a",
-   "explanation": "Ular Na⁺ aktivatsiya darvozalari oçilişini qiyinlaştiradi; xavfsizlik omili 1 dan kam bölsa impuls ötmaydi.",
-   "difficulty": "hard",
+   "explanation": "Tetrodotoksin fugu baliğida bor; Na⁺ kanallari bloklanib, nafas muskullari falajlanadi. K⁺ kanallarini esa tetraetilammoniy bloklaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch05",
     "topicId": "02",
-    "blockId": "ch05-u33",
-    "printedPage": 58,
-    "pdfPage": 63,
-    "basis": "summary_uz"
+    "blockId": "ch05-o64",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c05-07",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch05",
+   "stem": "Qonda Ca²⁺ kamayganda (gipokalsiemiya) nima uçun tetaniya paydo böladi?",
+   "options": [
+    {
+     "id": "q02-c05-07-a",
+     "text": "Nerv tolalari giperpolyarizatsiyalanadi"
+    },
+    {
+     "id": "q02-c05-07-b",
+     "text": "Na⁺ kanallari butunlay bloklanadi"
+    },
+    {
+     "id": "q02-c05-07-c",
+     "text": "Na⁺ kanallari kiçik depolyarizatsiyada ham oçilib, nerv tolalari özidan-özi impuls çiqaradi"
+    },
+    {
+     "id": "q02-c05-07-d",
+     "text": "Muskullar Ca²⁺ siz umuman qisqara olmaydi"
+    }
+   ],
+   "answerOptionId": "q02-c05-07-c",
+   "explanation": "Taşqi Ca²⁺ Na⁺ kanallarini “stabillaydi”. U kamaysa qözğaluvçanlik keskin oşadi — Trusso va Xvostek belgilari.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch05",
+    "topicId": "02",
+    "blockId": "ch05-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c05-08",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch05",
+   "stem": "Miyelinli tolada saltator ötkaziş nima uçun tezroq va tejamkorroq?",
+   "options": [
+    {
+     "id": "q02-c05-08-a",
+     "text": "Harakat potensiali faqat Ranvye böğinlarida hosil böladi va impuls böğindan böğinga sakraydi"
+    },
+    {
+     "id": "q02-c05-08-b",
+     "text": "Miyelin Na⁺ kanallarini köpaytiradi"
+    },
+    {
+     "id": "q02-c05-08-c",
+     "text": "Miyelinli tolalarda harakat potensiali bölmaydi"
+    },
+    {
+     "id": "q02-c05-08-d",
+     "text": "Miyelin K⁺ ni tez taşqariga çiqaradi"
+    }
+   ],
+   "answerOptionId": "q02-c05-08-a",
+   "explanation": "Faqat böğinlar depolyarizatsiyalanadi: tezlik 5–50 marta oşadi va ion yöqotiş ~100 marta kamayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch05",
+    "topicId": "02",
+    "blockId": "ch05-o118",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c05-09",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch05",
+   "stem": "Absolyut refrakter davr nima?",
+   "options": [
+    {
+     "id": "q02-c05-09-a",
+     "text": "Harakat potensialidan oldingi tinçlik davri"
+    },
+    {
+     "id": "q02-c05-09-b",
+     "text": "Har qanday kuçli stimul ham yangi harakat potensialini çaqira olmaydigan davr"
+    },
+    {
+     "id": "q02-c05-09-c",
+     "text": "Nasos gradiyentlarni tiklaydigan davr"
+    },
+    {
+     "id": "q02-c05-09-d",
+     "text": "Faqat kuçli stimul harakat potensiali çaqira oladigan davr"
+    }
+   ],
+   "answerOptionId": "q02-c05-09-b",
+   "explanation": "Bu davrda Na⁺ kanallari inaktivatsiyalangan. Katta miyelinli tolada u ~1/2500 s, şuning uçun tola soniyasiga ~2500 gaça impuls ötkaza oladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch05",
+    "topicId": "02",
+    "blockId": "ch05-o135",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c05-10",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch05",
+   "stem": "Lidokain kabi mahalliy anestetiklar qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q02-c05-10-a",
+     "text": "Atsetilxolin retseptorlarini bloklaydi"
+    },
+    {
+     "id": "q02-c05-10-b",
+     "text": "Miyelinni vaqtinça yemiradi"
+    },
+    {
+     "id": "q02-c05-10-c",
+     "text": "K⁺ kanallarini oçib, membranani giperpolyarizatsiyalaydi"
+    },
+    {
+     "id": "q02-c05-10-d",
+     "text": "Na⁺ kanallarini bloklab, xavfsizlik omilini 1 dan kiçik qiladi — impuls nervdan ötmaydi"
+    }
+   ],
+   "answerOptionId": "q02-c05-10-d",
+   "explanation": "Mahalliy anestetiklar — membrana stabilizatorlari. Ular tez-tez oçilib turgan kanallarni yaxşiroq bloklaydi, şuning uçun ingiçka oğriq tolalari birinçi “öçadi”.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch05",
+    "topicId": "02",
+    "blockId": "ch05-o138",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c06-01",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch06",
-   "stem": "Sarkomer nima?",
+   "stem": "Qisqariş paytida qaysi disk uzunligi özgarmaydi?",
    "options": [
     {
      "id": "q02-c06-01-a",
-     "text": "I disk va H zona birligi"
+     "text": "Sarkomer"
     },
     {
      "id": "q02-c06-01-b",
-     "text": "Ikki qöşni Z disk orasidagi qism"
+     "text": "A disk"
     },
     {
      "id": "q02-c06-01-c",
-     "text": "Ikki A disk orasidagi qism"
+     "text": "I disk"
     },
     {
      "id": "q02-c06-01-d",
-     "text": "Bitta miozin ipi"
+     "text": "H zona"
     }
    ],
    "answerOptionId": "q02-c06-01-b",
-   "explanation": "Sarkomer — ikki Z disk orasi; qisqargan holatda ~2 µm uzunlikda maksimal kuç beradi.",
+   "explanation": "A disk uzunligi miozin ipi uzunligiga teng (1,6 µm) va özgarmaydi; I disk va H zona qisqaradi, Z disklar yaqinlaşadi — bu sirpanuvçi iplar nazariyasining dalili.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch06",
     "topicId": "02",
-    "blockId": "ch06-u3",
-    "printedPage": 73,
-    "pdfPage": 78,
-    "basis": "summary_uz"
+    "blockId": "ch06-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c06-02",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch06",
-   "stem": "Tinç holatda aktindagi faol joylarni qaysi oqsil yopib turadi?",
+   "stem": "Skelet muskulida Ca²⁺ qisqarişni qanday boşlaydi?",
    "options": [
     {
      "id": "q02-c06-02-a",
-     "text": "Troponin C"
+     "text": "Miozin yengil zanjirini fosforlaydi"
     },
     {
      "id": "q02-c06-02-b",
-     "text": "Miozin"
+     "text": "Aktin iplarini Z diskdan ajratadi"
     },
     {
      "id": "q02-c06-02-c",
-     "text": "Titin"
+     "text": "Kalmodulinga birikib MLCK ni faollaştiradi"
     },
     {
      "id": "q02-c06-02-d",
-     "text": "Tropomiozin"
+     "text": "Troponin C ga birikadi, tropomiozin suriladi va aktinning faol joylari oçiladi"
     }
    ],
    "answerOptionId": "q02-c06-02-d",
-   "explanation": "Tropomiozin tinçlikda faol joylarni yopadi; Ca²⁺ troponin C ga boğlangaç tropomiozin siljiydi va faol joylar oçiladi.",
+   "explanation": "Tinçlikda tropomiozin aktinning faol joylarini yopib turadi. Ca²⁺ troponin C ga (törttagaça) birikkanda faol joylar oçiladi va köprikçalar sikli boşlanadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch06",
     "topicId": "02",
-    "blockId": "ch06-u11",
-    "printedPage": 73,
-    "pdfPage": 78,
-    "basis": "summary_uz"
+    "blockId": "ch06-o48",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c06-03",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch06",
-   "stem": "Miozin boşining aktindan ajralişi uçun nima kerak?",
+   "stem": "Köndalang köprikça siklining qaysi bosqiçi uçun yangi ATP molekulasi şart?",
    "options": [
     {
      "id": "q02-c06-03-a",
-     "text": "Yangi ATP molekulasining boğlanişi"
+     "text": "Miozin boşining aktindan ajralişi uçun"
     },
     {
      "id": "q02-c06-03-b",
-     "text": "Atsetilxolin"
+     "text": "Aktin ipining Z diskka birikişi uçun"
     },
     {
      "id": "q02-c06-03-c",
-     "text": "Ca²⁺ ning troponin C ga boğlanişi"
+     "text": "Ca²⁺ ning troponin C ga birikişi uçun"
     },
     {
      "id": "q02-c06-03-d",
-     "text": "ADP ning boğlanişi"
+     "text": "Tropomiozinning surilişi uçun"
     }
    ],
    "answerOptionId": "q02-c06-03-a",
-   "explanation": "ADP va Pi ajralgaç yangi ATP boğlanadi va boş aktindan ajraladi; ATP yöqligida köprikçalar ajralmaydi (rigor mortis).",
+   "explanation": "Yangi ATP birikkanda boş aktindan ajraladi, ATP parçalanib boşni qayta “tortadi”. ATP bölmasa boşlar aktinga mahkam birikib qoladi — rigor mortis.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch06",
     "topicId": "02",
-    "blockId": "ch06-u11",
-    "printedPage": 73,
-    "pdfPage": 78,
-    "basis": "summary_uz"
+    "blockId": "ch06-o56",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c06-04",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch06",
-   "stem": "Muskuldagi ATP va fosfokreatin birgalikda neça soniya maksimal qisqarişni ta’minlaydi?",
+   "stem": "Sarkomerning qaysi uzunligida faol taranglik eng katta böladi?",
    "options": [
     {
      "id": "q02-c06-04-a",
-     "text": "1–2 s"
+     "text": "~1,6 µm — Z disklar miozin uçlariga tekkanda"
     },
     {
      "id": "q02-c06-04-b",
-     "text": "~1 daqiqa"
+     "text": "~3,6 µm — aktin va miozin ustma-ust tuşmaganda"
     },
     {
      "id": "q02-c06-04-c",
-     "text": "5–8 s"
+     "text": "~2,0–2,2 µm — aktin va miozin optimal ustma-ust tuşganda"
     },
     {
      "id": "q02-c06-04-d",
-     "text": "2–4 soat"
+     "text": "Uzunlikka boğliq emas"
     }
    ],
    "answerOptionId": "q02-c06-04-c",
-   "explanation": "Faqat ATP 1–2 s ga yetadi; fosfokreatin bilan birga 5–8 s; glikoliz ~1 daqiqagaça, oksidativ metabolizm esa soatlab.",
-   "difficulty": "hard",
+   "explanation": "Bu uzunlikda aktin miozinning barça köprikçalarini qoplaydi. Juda uzun sarkomerda ustma-ust tuşiş kam, juda qisqasida aktin uçlari va miozin bir-biriga xalaqit beradi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch06",
     "topicId": "02",
-    "blockId": "ch06-u22",
-    "printedPage": 73,
-    "pdfPage": 78,
-    "basis": "summary_uz"
+    "blockId": "ch06-o64",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c06-05",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch06",
-   "stem": "Sekin (I tip, qizil) muskul tolalari uçun nima xos?",
+   "stem": "Muskuldagi ATP va fosfokreatin birgalikda maksimal qisqarişni taxminan qança vaqt ta’minlaydi?",
    "options": [
     {
      "id": "q02-c06-05-a",
-     "text": "Köp mitoxondriya, köp kapillyar va köp mioglobin"
+     "text": "5–8 s"
     },
     {
      "id": "q02-c06-05-b",
-     "text": "Mitoxondriyaning yöqligi"
+     "text": "Bir neça soat"
     },
     {
      "id": "q02-c06-05-c",
-     "text": "Yirik tolalar va kuçli rivojlangan SR"
+     "text": "1–2 s"
     },
     {
      "id": "q02-c06-05-d",
-     "text": "Köp glikolitik ferment va kam qon ta’minoti"
+     "text": "~1 daqiqa"
     }
    ],
    "answerOptionId": "q02-c06-05-a",
-   "explanation": "Sekin tolalar kiçik, köp kapillyar, mitoxondriya va mioglobinga ega; tez tolalar katta, SR va glikolitik fermentlarga boy.",
+   "explanation": "Töplangan ATP faqat 1–2 s ga yetadi; fosfokreatin bilan 5–8 s; glikoliz ~1 daqiqagaça; uzoq iş energiyasining 95% dan ortiğini oksidlaniş beradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch06",
     "topicId": "02",
-    "blockId": "ch06-u24",
-    "printedPage": 73,
-    "pdfPage": 78,
-    "basis": "summary_uz"
+    "blockId": "ch06-o80",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c06-06",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch06",
-   "stem": "Rigor mortis (ölim qotişi) sababi nima?",
+   "stem": "Sekin (I tip, “qizil”) muskul tolalariga qaysi belgi xos?",
    "options": [
     {
      "id": "q02-c06-06-a",
-     "text": "Muskul oqsillarining darhol parçalanişi"
+     "text": "Mioglobin kam, tez çarçaydi"
     },
     {
      "id": "q02-c06-06-b",
-     "text": "ATP tugaşi tufayli köprikçalar aktindan ajrala olmaydi"
+     "text": "Mioglobin, mitoxondriya va kapillyarlar köp; çarçaşga çidamli"
     },
     {
      "id": "q02-c06-06-c",
-     "text": "Atsetilxolinning töplanişi"
+     "text": "Juda yoğon va yoğon nerv tolasi bilan innervatsiyalangan"
     },
     {
      "id": "q02-c06-06-d",
-     "text": "Ca²⁺ ning SR ga qaytarilişi"
+     "text": "Keng sarkoplazmatik tör va köp glikoliz fermentlari"
     }
    ],
    "answerOptionId": "q02-c06-06-b",
-   "explanation": "Ölimdan bir neça soat keyin ATP tugaydi va köprikçalar ajralmaydi; 15–25 soatda lizosoma fermentlari ta’sirida ötadi.",
-   "difficulty": "hard",
+   "explanation": "Sekin tolalar oksidlovçi metabolizmga moslaşgan; kambalasimon muskul asosan şunday tolalardan iborat. Tez (oq) tolalar esa katta, glikolitik va tez çarçaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch06",
     "topicId": "02",
-    "blockId": "ch06-u31",
-    "printedPage": 73,
-    "pdfPage": 78,
-    "basis": "summary_uz"
+    "blockId": "ch06-o102",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c06-07",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch06",
+   "stem": "Harakat birligi nima?",
+   "options": [
+    {
+     "id": "q02-c06-07-a",
+     "text": "Bitta muskul tolasi va unga boradigan barça nerv tolalari"
+    },
+    {
+     "id": "q02-c06-07-b",
+     "text": "Bitta muskul va uning payi"
+    },
+    {
+     "id": "q02-c06-07-c",
+     "text": "Bitta sarkomer"
+    },
+    {
+     "id": "q02-c06-07-d",
+     "text": "Bitta motoneyron va u innervatsiyalaydigan barça muskul tolalari"
+    }
+   ],
+   "answerOptionId": "q02-c06-07-d",
+   "explanation": "Hiqildoqning ba’zi muskullarida harakat birligida 2–3 tola, kambalasimon muskulda esa bir neça yuz tola böladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch06",
+    "topicId": "02",
+    "blockId": "ch06-o107",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c06-08",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch06",
+   "stem": "“Hajm tamoyili” nimani anglatadi?",
+   "options": [
+    {
+     "id": "q02-c06-08-a",
+     "text": "Barça harakat birliklari bir vaqtda qözğaladi"
+    },
+    {
+     "id": "q02-c06-08-b",
+     "text": "Katta harakat birliklari doim birinçi qözğaladi"
+    },
+    {
+     "id": "q02-c06-08-c",
+     "text": "Muskul hajmi oşsa, qisqariş tezligi oşadi"
+    },
+    {
+     "id": "q02-c06-08-d",
+     "text": "Kuç oşgan sari avval kiçik, keyin tobora katta harakat birliklari işga qöşiladi"
+    }
+   ],
+   "answerOptionId": "q02-c06-08-d",
+   "explanation": "Kiçik motoneyronlar qözğaluvçanroq va birinçi qözğaladi. Şuning uçun kuçsiz qisqarişda kuç kiçik qadamlar bilan nozik boşqariladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch06",
+    "topicId": "02",
+    "blockId": "ch06-o112",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c06-09",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch06",
+   "stem": "Çastota summatsiyasida tetanus nima uçun yuzaga keladi?",
+   "options": [
+    {
+     "id": "q02-c06-09-a",
+     "text": "ATP butunlay tugaydi"
+    },
+    {
+     "id": "q02-c06-09-b",
+     "text": "Nerv-muskul sinapsi çarçaydi"
+    },
+    {
+     "id": "q02-c06-09-c",
+     "text": "Har bir harakat potensiali oldingisidan kuçliroq böladi"
+    },
+    {
+     "id": "q02-c06-09-d",
+     "text": "Harakat potensiallari orasida sarkoplazmada yetarli Ca²⁺ saqlanib qoladi va muskul böşaşmaydi"
+    }
+   ],
+   "answerOptionId": "q02-c06-09-d",
+   "explanation": "Yakka qisqariş (25–200 ms) harakat potensialidan (bir neça ms) ança uzoq, şuning uçun tez stimullarda qisqarişlar qöşilib, silliq uzluksiz qisqarişga aylanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch06",
+    "topicId": "02",
+    "blockId": "ch06-o112",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c06-10",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch06",
+   "stem": "Dyuşenn muskul distrofiyasining sababi nima?",
+   "options": [
+    {
+     "id": "q02-c06-10-a",
+     "text": "Rianodin retseptori mutatsiyasi"
+    },
+    {
+     "id": "q02-c06-10-b",
+     "text": "X xromosomadagi distrofin geni mutatsiyasi"
+    },
+    {
+     "id": "q02-c06-10-c",
+     "text": "Miozin oğir zanjiri mutatsiyasi"
+    },
+    {
+     "id": "q02-c06-10-d",
+     "text": "Atsetilxolin retseptorlariga qarşi antitanalar"
+    }
+   ],
+   "answerOptionId": "q02-c06-10-b",
+   "explanation": "Distrofin aktinni sarkolemma oqsillariga boğlaydi. U bölmasa membrana beqaror bölib, Ca²⁺ kiradi va tolalar yemiriladi. Kasallik X-boğliq retsessiv, faqat erkaklarda uçraydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch06",
+    "topicId": "02",
+    "blockId": "ch06-o152",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c07-01",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch07",
-   "stem": "Nerv-muskul birikmasida sinaptik yoriqda atsetilxolinni qaysi ferment parçalaydi?",
+   "stem": "Nerv uçidan atsetilxolin ajralişini bevosita nima boşlaydi?",
    "options": [
     {
      "id": "q02-c07-01-a",
-     "text": "Xolinatsetiltransferaza"
+     "text": "Atsetilxolinesterazaning faollaşişi"
     },
     {
      "id": "q02-c07-01-b",
-     "text": "Monoaminoksidaza"
+     "text": "Na⁺ ning terminaldan çiqişi"
     },
     {
      "id": "q02-c07-01-c",
-     "text": "Atsetilxolinesteraza"
+     "text": "Kuçlanişga boğliq kanallar orqali Ca²⁺ ning terminalga kirişi"
     },
     {
      "id": "q02-c07-01-d",
-     "text": "Katalaza"
+     "text": "K⁺ ning terminalga kirişi"
     }
    ],
    "answerOptionId": "q02-c07-01-c",
-   "explanation": "Yoriqdagi atsetilxolinesteraza ACh ni bir neça millisekundda atsetat va xolinga parçalaydi.",
+   "explanation": "Ca²⁺ terminalda ~100 marta oşadi va pufakçalarning membrana bilan qöşiliş tezligini ~10 000 marta oşiradi; har bir impulsda ~125 pufakça ekzotsitoz qilinadi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch07",
     "topicId": "02",
-    "blockId": "ch07-u3",
-    "printedPage": 87,
-    "pdfPage": 92,
-    "basis": "summary_uz"
+    "blockId": "ch07-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c07-02",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch07",
-   "stem": "Nerv uçidan atsetilxolin pufakçalarining çiqişini bevosita qaysi ion qözğatadi?",
+   "stem": "Nikotinik atsetilxolin retseptori kanali oçilişi uçun nima kerak?",
    "options": [
     {
      "id": "q02-c07-02-a",
-     "text": "K⁺ ning çiqişi"
+     "text": "Bitta atsetilxolinning gamma bölinmaga birikişi"
     },
     {
      "id": "q02-c07-02-b",
-     "text": "Ca²⁺ ning terminalga kirişi"
+     "text": "Ikkita atsetilxolin molekulasining ikkita alfa bölinmaga birikişi"
     },
     {
      "id": "q02-c07-02-c",
-     "text": "Mg²⁺ ning kirişi"
+     "text": "Ca²⁺ ning retseptorga birikişi"
     },
     {
      "id": "q02-c07-02-d",
-     "text": "Cl⁻ ning kirişi"
+     "text": "Membrananing −55 mV gaça depolyarizatsiyasi"
     }
    ],
    "answerOptionId": "q02-c07-02-b",
-   "explanation": "AP kuçlanişga boğliq Ca²⁺ kanallarini oçadi; Ca²⁺ ~100 baravar oşib, pufakçalarning ekzotsitozini qözğatadi.",
+   "explanation": "Retseptor beş bölinmadan iborat (katta yoşda 2 alfa, beta, delta, epsilon). Ikkala alfa bölinmaga atsetilxolin birikkanda kanal oçiladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch07",
     "topicId": "02",
-    "blockId": "ch07-u6",
-    "printedPage": 87,
-    "pdfPage": 92,
-    "basis": "summary_uz"
+    "blockId": "ch07-o23",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c07-03",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch07",
-   "stem": "Oxirgi plastinka potensialining xavfsizlik omili taxminan qança?",
+   "stem": "Atsetilxolin oçgan kanal orqali nima uçun asosan Na⁺ ötadi?",
    "options": [
     {
      "id": "q02-c07-03-a",
-     "text": "Kerakligiga teng"
+     "text": "Kanal faqat Na⁺ ni ötkazadi"
     },
     {
      "id": "q02-c07-03-b",
-     "text": "Kerakligidan 10 baravar kiçik"
+     "text": "K⁺ kanaldan ötiş uçun juda katta"
     },
     {
      "id": "q02-c07-03-c",
-     "text": "Kerakligidan 100 baravar katta"
+     "text": "Kanal oğzidagi musbat zaryadlar K⁺ ni itaradi"
     },
     {
      "id": "q02-c07-03-d",
-     "text": "AP uçun kerakligidan ~3 baravar katta"
+     "text": "Na⁺ taşqarida köp va manfiy içki potensial uni içkariga tortadi; K⁺ ning çiqişiga esa potensial qarşilik qiladi"
     }
    ],
    "answerOptionId": "q02-c07-03-d",
-   "explanation": "EPP kerakligidan ~3 baravar katta, şuning uçun uzatiş işonçli; faqat juda yuqori çastotada uzoq qözğatilsa çarçoq paydo böladi.",
+   "explanation": "Kanal (0,65 nm) Na⁺, K⁺ va Ca²⁺ ni ötkazadi, Cl⁻ ni esa oğzidagi manfiy zaryadlar itaradi. Sof natija — Na⁺ kirişi va oxirgi plastinka potensiali.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch07",
     "topicId": "02",
-    "blockId": "ch07-u9",
-    "printedPage": 87,
-    "pdfPage": 92,
-    "basis": "summary_uz"
+    "blockId": "ch07-o29",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c07-04",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch07",
-   "stem": "Miasteniya gravisning sababi nima?",
+   "stem": "Kurare nerv-muskul uzatilişini qanday bloklaydi?",
    "options": [
     {
      "id": "q02-c07-04-a",
-     "text": "Atsetilxolinesterazaning ortiqça faolligi"
+     "text": "Atsetilxolin ajralişini töxtatadi"
     },
     {
      "id": "q02-c07-04-b",
-     "text": "Ca²⁺ kanallarining mutatsiyasi"
+     "text": "Ca²⁺ ning nerv uçiga kirişini töxtatadi"
     },
     {
      "id": "q02-c07-04-c",
-     "text": "Botulin toksini"
+     "text": "Atsetilxolinesterazani bloklaydi"
     },
     {
      "id": "q02-c07-04-d",
-     "text": "Atsetilxolin reseptorlariga qarşi autoantitelolar"
+     "text": "Atsetilxolin bilan retseptor uçun raqobatlaşadi"
     }
    ],
    "answerOptionId": "q02-c07-04-d",
-   "explanation": "Autoantitelolar ACh reseptorlarini kamaytiradi, EPP Na⁺ kanallarini oçişga yetmaydi; neostigmin holatni bir neça soatga yaxşilaydi.",
-   "difficulty": "medium",
+   "explanation": "Kurare ta’sirida oxirgi plastinka potensiali kuçsiz bölib, böğagaga yetmaydi. Atsetilxolin ajralişini esa botulin toksini kamaytiradi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch07",
     "topicId": "02",
-    "blockId": "ch07-u15",
-    "printedPage": 87,
-    "pdfPage": 92,
-    "basis": "summary_uz"
+    "blockId": "ch07-o34",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c07-05",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch07",
-   "stem": "Skelet muskulida T-nayçadagi aksion potensial qaysi reseptorlar orqali SR dan Ca²⁺ çiqaradi?",
+   "stem": "Neostigmin qanday ta’sir qiladi?",
    "options": [
     {
      "id": "q02-c07-05-a",
-     "text": "Dihidropiridin reseptorlari → rianodin reseptorlari"
+     "text": "Atsetilxolinesterazani bir neça soatga nofaol qilib, sinapsda atsetilxolinni köpaytiradi"
     },
     {
      "id": "q02-c07-05-b",
-     "text": "Atsetilxolin reseptorlari → SERCA"
+     "text": "Atsetilxolin retseptorlarini qaytmas bloklaydi"
     },
     {
      "id": "q02-c07-05-c",
-     "text": "Kalmodulin → MLCK"
+     "text": "Atsetilxolin sintezini töxtatadi"
     },
     {
      "id": "q02-c07-05-d",
-     "text": "β-adrenoreseptorlar → cAMP"
+     "text": "Na⁺ kanallarini bloklaydi"
     }
    ],
    "answerOptionId": "q02-c07-05-a",
-   "explanation": "DHP reseptorlari kuçlaniş sensori bölib, SR dagi rianodin reseptorlarini (Ca²⁺ çiqariş kanallarini) oçadi.",
-   "difficulty": "hard",
+   "explanation": "Neostigmin — qaytar antixolinesteraza dori; miasteniyada yordam beradi va kurareşimon miorelaksantlar ta’sirini qaytaradi. Fosfororganik birikmalar esa fermentni haftalab bloklaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch07",
     "topicId": "02",
-    "blockId": "ch07-u19",
-    "printedPage": 87,
-    "pdfPage": 92,
-    "basis": "summary_uz"
+    "blockId": "ch07-o51",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c07-06",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch07",
-   "stem": "Xavfli gipertermiyani davolaşda qaysi dori işlatiladi?",
+   "stem": "Miasteniya gravisning sababi nima?",
    "options": [
     {
      "id": "q02-c07-06-a",
-     "text": "Dantrolen (rianodin reseptori antagonisti)"
+     "text": "Postsinaptik atsetilxolin retseptorlariga qarşi autoantitanalar"
     },
     {
      "id": "q02-c07-06-b",
-     "text": "Galotan"
+     "text": "Distrofin geni mutatsiyasi"
     },
     {
      "id": "q02-c07-06-c",
-     "text": "Neostigmin"
+     "text": "Atsetilxolinesteraza yetişmovçiligi"
     },
     {
      "id": "q02-c07-06-d",
-     "text": "Suksinilxolin"
+     "text": "Presinaptik Ca²⁺ kanallariga qarşi antitanalar"
     }
    ],
    "answerOptionId": "q02-c07-06-a",
-   "explanation": "Xavfli gipertermiyada SR dan nazoratsiz Ca²⁺ çiqadi; davo — tez sovutiş va dantrolen. Galotan va suksinilxolin esa uni qözğatadi.",
-   "difficulty": "hard",
+   "explanation": "Retseptorlar bloklanadi yoki yemiriladi, oxirgi plastinka potensiali böğagaga yetmaydi. Belgi — çarçaşga boğliq holsizlik, ptoz, ikkilanib köriş. Presinaptik Ca²⁺ kanallariga antitanalar Lambert–Iton sindromida böladi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch07",
     "topicId": "02",
-    "blockId": "ch07-u24",
-    "printedPage": 87,
-    "pdfPage": 92,
-    "basis": "summary_uz"
+    "blockId": "ch07-o59",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c07-07",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch07",
+   "stem": "Skelet muskuli harakat potensialining nerv tolasinikidan farqi qaysi javobda töğri körsatilgan?",
+   "options": [
+    {
+     "id": "q02-c07-07-a",
+     "text": "Tinçlik potensiali −50 mV, davomiyligi 200 ms"
+    },
+    {
+     "id": "q02-c07-07-b",
+     "text": "Faqat Ca²⁺ kanallari hisobiga hosil böladi"
+    },
+    {
+     "id": "q02-c07-07-c",
+     "text": "Davomiyligi 1–5 ms (taxminan 5 marta uzoq), tezligi 3–5 m/s (taxminan 13 marta sekin)"
+    },
+    {
+     "id": "q02-c07-07-d",
+     "text": "Davomiyligi 0,1 ms, tezligi 100 m/s"
+    }
+   ],
+   "answerOptionId": "q02-c07-07-c",
+   "explanation": "Skelet muskuli tinçlik potensiali −80…−90 mV; harakat potensiali yoğon miyelinli nervdagidan uzoqroq va sekinroq tarqaladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch07",
+    "topicId": "02",
+    "blockId": "ch07-o70",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c07-08",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch07",
+   "stem": "Skelet muskulida DHP (digidropiridin) retseptori qanday vazifani bajaradi?",
+   "options": [
+    {
+     "id": "q02-c07-08-a",
+     "text": "Ca²⁺ ni saqlovçi oqsil"
+    },
+    {
+     "id": "q02-c07-08-b",
+     "text": "T naycada kuçlaniş sensori bölib, sarkoplazmatik tördagi rianodin retseptorini mexanik oçadi"
+    },
+    {
+     "id": "q02-c07-08-c",
+     "text": "Sarkoplazmatik törda Ca²⁺ ni qaytaruvçi nasos"
+    },
+    {
+     "id": "q02-c07-08-d",
+     "text": "Atsetilxolinni boğlovçi retseptor"
+    }
+   ],
+   "answerOptionId": "q02-c07-08-b",
+   "explanation": "Skelet muskulida DHP va rianodin retseptorlari mexanik boğlangan, şuning uçun taşqi Ca²⁺ kirişi şart emas. Yurakda esa DHP orqali kirgan Ca²⁺ rianodin retseptorini oçadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch07",
+    "topicId": "02",
+    "blockId": "ch07-o83",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c07-09",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch07",
+   "stem": "Skelet muskulining böşaşişi uçun nima zarur?",
+   "options": [
+    {
+     "id": "q02-c07-09-a",
+     "text": "Atsetilxolin ajralişining kuçayişi"
+    },
+    {
+     "id": "q02-c07-09-b",
+     "text": "Troponin C ga Ca²⁺ ning köproq birikişi"
+    },
+    {
+     "id": "q02-c07-09-c",
+     "text": "Rianodin retseptorining oçilişi"
+    },
+    {
+     "id": "q02-c07-09-d",
+     "text": "SERCA nasosining ATP hisobiga Ca²⁺ ni sarkoplazmatik törga qaytarişi"
+    }
+   ],
+   "answerOptionId": "q02-c07-09-d",
+   "explanation": "Böşaşiş ham faol jarayon: SERCA Ca²⁺ ni ~10 000 marta konsentrlaydi, kalsekvestrin uni tör içida boğlaydi; Ca²⁺ kamaygaç tropomiozin faol joylarni yana yopadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch07",
+    "topicId": "02",
+    "blockId": "ch07-o89",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c07-10",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch07",
+   "stem": "Xavfli gipertermiyada asosiy patologik jarayon va davosi qaysi?",
+   "options": [
+    {
+     "id": "q02-c07-10-a",
+     "text": "Anestetiklar ta’sirida nuqsonli rianodin retseptoridan Ca²⁺ nazoratsiz çiqadi; davo — dantrolen va sovutiş"
+    },
+    {
+     "id": "q02-c07-10-b",
+     "text": "Na⁺ kanallari bloklanadi; davo — kalsiy yuboriş"
+    },
+    {
+     "id": "q02-c07-10-c",
+     "text": "Atsetilxolin ortiqça ajraladi; davo — atropin"
+    },
+    {
+     "id": "q02-c07-10-d",
+     "text": "Gipotalamus belgilangan qiymatni kötaradi; davo — paratsetamol"
+    }
+   ],
+   "answerOptionId": "q02-c07-10-a",
+   "explanation": "Uzoq muskul qisqarişlari köp issiqlik, atsidoz va giperkaliemiya beradi. Dantrolen rianodin retseptorini bloklab, Ca²⁺ çiqişini kamaytiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch07",
+    "topicId": "02",
+    "blockId": "ch07-o99",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c08-01",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch08",
-   "stem": "Silliq muskulda Ca²⁺ qaysi oqsilga boğlanib qisqarişni boşlaydi?",
+   "stem": "Unitar (visseral) silliq muskul tolalari nima uçun bitta birlik kabi birga qisqaradi?",
    "options": [
     {
      "id": "q02-c08-01-a",
-     "text": "Kalmodulin"
+     "text": "Ular köp tirqişli birikmalar bilan boğlangan va ionlar bir hujayradan keyingisiga ötadi"
     },
     {
      "id": "q02-c08-01-b",
-     "text": "Kalsekvestrin"
+     "text": "Ular faqat bitta gormonga javob beradi"
     },
     {
      "id": "q02-c08-01-c",
-     "text": "Tropomiozin"
+     "text": "Ularda sarkomerlar bir xil uzunlikda"
     },
     {
      "id": "q02-c08-01-d",
-     "text": "Troponin C"
+     "text": "Har bir tolaga alohida nerv uçi boradi"
     }
    ],
    "answerOptionId": "q02-c08-01-a",
-   "explanation": "Silliq muskulda troponin yöq: Ca²⁺ kalmodulinga boğlanib, miozin yengil zanjir kinazasini (MLCK) faollaştiradi.",
+   "explanation": "Unitar silliq muskul — sintitsiy: içak, siydik nayi, baçadon, köp tomirlar. Köp birlikli silliq muskulda esa har bir tola mustaqil va asosan nerv boşqaradi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch08",
     "topicId": "02",
-    "blockId": "ch08-u1",
-    "printedPage": 95,
-    "pdfPage": 100,
-    "basis": "summary_uz"
+    "blockId": "ch08-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c08-02",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch08",
-   "stem": "Qaysi a’zolarning silliq muskuli unitar (visseral) turga kiradi?",
+   "stem": "Silliq muskulda skelet muskulidagi Z disk vazifasini nima bajaradi?",
    "options": [
     {
      "id": "q02-c08-02-a",
-     "text": "Közning siliar muskuli va rangdor parda"
+     "text": "Kaveolalar"
     },
     {
      "id": "q02-c08-02-b",
-     "text": "Soç kötaruvçi muskullar"
+     "text": "Varikozlar"
     },
     {
      "id": "q02-c08-02-c",
-     "text": "Içak, siydik yöllari va baçadon"
+     "text": "Ziç tanaçalar"
     },
     {
      "id": "q02-c08-02-d",
-     "text": "Skelet muskullari"
+     "text": "T nayçalar"
     }
    ],
    "answerOptionId": "q02-c08-02-c",
-   "explanation": "Unitar silliq muskulda tolalar tirqişli birikmalar bilan boğlanib bir birlik bölib qisqaradi; siliar muskul, rangdor parda va piloerektorlar — köp birlikli.",
+   "explanation": "Aktin iplari sitoplazmadagi va membranadagi ziç tanaçalarga birikadi; qöşni hujayralarning ziç tanaçalari kuçni bir-biriga uzatadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch08",
     "topicId": "02",
-    "blockId": "ch08-u3",
-    "printedPage": 95,
-    "pdfPage": 100,
-    "basis": "summary_uz"
+    "blockId": "ch08-o18",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c08-03",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch08",
-   "stem": "\"Latç\" mexanizmining ahamiyati nimada?",
+   "stem": "Silliq muskulda Ca²⁺ qisqarişni qanday boşlaydi?",
    "options": [
     {
      "id": "q02-c08-03-a",
-     "text": "Muskulni çarçoqdan butunlay himoya qiliş"
+     "text": "Miozin fosfatazani faollaştiradi"
     },
     {
      "id": "q02-c08-03-b",
-     "text": "Juda kam energiya sarflab uzoq vaqt kuçni saqlaş"
+     "text": "Kalmodulin bilan birikib MLCK ni faollaştiradi, MLCK miozin regulyator yengil zanjirini fosforlaydi"
     },
     {
      "id": "q02-c08-03-c",
-     "text": "Ca²⁺ siz qisqariş"
+     "text": "Aktinni bevosita fosforlaydi"
     },
     {
      "id": "q02-c08-03-d",
-     "text": "Skelet muskulidan tezroq qisqariş"
+     "text": "Troponin C ga birikib, tropomiozinni suradi"
     }
    ],
    "answerOptionId": "q02-c08-03-b",
-   "explanation": "Latç holatida qözğaliş kamaysa ham kuç saqlanadi, energiya sarfi 1/300 gaça kamayadi — soatlab tonus uçun muhim.",
+   "explanation": "Silliq muskulda troponin yöq; boşqaruv miozin tomonida. Fosforlangan miozin boşi aktin bilan siklik birikiş-ajralişni boşlaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch08",
     "topicId": "02",
-    "blockId": "ch08-u9",
-    "printedPage": 95,
-    "pdfPage": 100,
-    "basis": "summary_uz"
+    "blockId": "ch08-o46",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c08-04",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch08",
-   "stem": "Qovuq tez töldirilganda bosim avval keskin oşib, 15–60 s içida deyarli dastlabki darajaga qaytadi. Bu hodisa nima deyiladi?",
+   "stem": "Silliq muskul böşaşişi uçun Ca²⁺ ni kamaytirişdan taşqari yana nima kerak?",
    "options": [
     {
      "id": "q02-c08-04-a",
-     "text": "Zinapoya effekti"
+     "text": "Rianodin retseptorining oçilişi"
     },
     {
      "id": "q02-c08-04-b",
-     "text": "Tetanizatsiya"
+     "text": "Atsetilxolinesterazaning işlaşi"
     },
     {
      "id": "q02-c08-04-c",
-     "text": "Stress-relaksatsiya"
+     "text": "Miozin fosfatazaning regulyator yengil zanjirdan fosfatni ajratişi"
     },
     {
      "id": "q02-c08-04-d",
-     "text": "Latç mexanizmi"
+     "text": "Troponin I ning faollaşişi"
     }
    ],
    "answerOptionId": "q02-c08-04-c",
-   "explanation": "Stress-relaksatsiya kovak a’zoga hajm özgarsa ham bosimni saqlaş imkonini beradi.",
-   "difficulty": "hard",
+   "explanation": "Ca²⁺ kamayganda boşqa jarayonlar özidan-özi teskari ketadi, lekin miozin fosforlanişini faqat miozin fosfataza olib taşlaydi; böşaşiş vaqti köp jihatdan uning miqdoriga boğliq.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch08",
     "topicId": "02",
-    "blockId": "ch08-u9",
-    "printedPage": 95,
-    "pdfPage": 100,
-    "basis": "summary_uz"
+    "blockId": "ch08-o59",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c08-05",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch08",
-   "stem": "Silliq muskulda qisqariş uçun Ca²⁺ asosan qayerdan keladi?",
+   "stem": "Silliq muskulning “qulf” (latch) mexanizmi nimani ta’minlaydi?",
    "options": [
     {
      "id": "q02-c08-05-a",
-     "text": "Hujayradan taşqari suyuqlikdan"
+     "text": "Tonik qisqarişni juda kam energiya bilan soatlab saqlaşni"
     },
     {
      "id": "q02-c08-05-b",
-     "text": "Yadrodan"
+     "text": "Muskulning 80% gaça qisqarişini"
     },
     {
      "id": "q02-c08-05-c",
-     "text": "Faqat kuçli rivojlangan SR dan"
+     "text": "Qisqarişning juda tez boşlanişini"
     },
     {
      "id": "q02-c08-05-d",
-     "text": "Mitoxondriyadan"
+     "text": "Harakat potensialining tez tarqalişini"
     }
    ],
    "answerOptionId": "q02-c08-05-a",
-   "explanation": "Silliq muskulda SR kam rivojlangan, Ca²⁺ asosan ECF dan kiradi; şuning uçun qisqariş kuçi taşqi Ca²⁺ ga kuçli boğliq.",
+   "explanation": "Köprikçalar aktinga uzoq birikib turadi, ATP esa faqat boş ajralganda sarflanadi — kuç saqlanadi, energiya sarfi skelet muskulidagidan 300 martagaça kam.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch08",
     "topicId": "02",
-    "blockId": "ch08-u11",
-    "printedPage": 95,
-    "pdfPage": 100,
-    "basis": "summary_uz"
+    "blockId": "ch08-o37",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q02-c08-06",
-   "version": 1,
+   "version": 2,
    "topicId": "02",
    "lessonId": "ch08",
-   "stem": "Silliq muskulning tinçlik membrana potensiali qança?",
+   "stem": "Köp silliq muskullarda qisqarişni çaqiradigan Ca²⁺ ning asosiy manbai qaysi?",
    "options": [
     {
      "id": "q02-c08-06-a",
-     "text": "−80...−90 mV"
+     "text": "Faqat yaxşi rivojlangan sarkoplazmatik tör"
     },
     {
      "id": "q02-c08-06-b",
-     "text": "−50...−60 mV"
+     "text": "Hujayradan taşqari suyuqlik — Ca²⁺ kanallar orqali hujayraga kiradi"
     },
     {
      "id": "q02-c08-06-c",
-     "text": "+30 mV"
+     "text": "Yadro"
     },
     {
      "id": "q02-c08-06-d",
-     "text": "−94 mV"
+     "text": "Mitoxondriyalar"
     }
    ],
    "answerOptionId": "q02-c08-06-b",
-   "explanation": "Silliq muskulda tinçlik potensiali −50...−60 mV, ya’ni skelet muskulinikidan ~30 mV kam manfiy.",
+   "explanation": "Silliq muskulda sarkoplazmatik tör sust rivojlangan. Şuning uçun taşqi Ca²⁺ normaning 1/3–1/10 qismiga tuşsa qisqariş töxtaydi; Ca²⁺ diffuziyasi latent davrni (200–300 ms) belgilaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch08",
     "topicId": "02",
-    "blockId": "ch08-u19",
-    "printedPage": 95,
-    "pdfPage": 100,
-    "basis": "summary_uz"
+    "blockId": "ch08-o51",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c08-07",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch08",
+   "stem": "Nima uçun kalsiy kanali blokatorlari (nifedipin, amlodipin) qon bosimini pasaytiradi, lekin skelet muskulini zaiflaştirmaydi?",
+   "options": [
+    {
+     "id": "q02-c08-07-a",
+     "text": "Skelet muskulida L-tip Ca²⁺ kanallari umuman yöq"
+    },
+    {
+     "id": "q02-c08-07-b",
+     "text": "Skelet muskuli Ca²⁺ siz qisqaradi"
+    },
+    {
+     "id": "q02-c08-07-c",
+     "text": "Bu dorilar faqat yurakka ta’sir qiladi"
+    },
+    {
+     "id": "q02-c08-07-d",
+     "text": "Tomir silliq muskuli qisqarişi taşqi Ca²⁺ kirişiga boğliq, skelet muskulida esa Ca²⁺ sarkoplazmatik tördan mexanik boğlaniş bilan çiqadi"
+    }
+   ],
+   "answerOptionId": "q02-c08-07-d",
+   "explanation": "Skelet muskulida DHP retseptori asosan kuçlaniş sensori; qisqariş taşqi Ca²⁺ kirişini talab qilmaydi. Silliq muskul esa taşqi Ca²⁺ ga kuçli boğliq.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch08",
+    "topicId": "02",
+    "blockId": "ch08-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c08-08",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch08",
+   "stem": "Vegetativ nervlar silliq muskulga mediatorni qanday ajratadi?",
+   "options": [
+    {
+     "id": "q02-c08-08-a",
+     "text": "Tirqişli birikmalar orqali bevosita"
+    },
+    {
+     "id": "q02-c08-08-b",
+     "text": "Akson böylab joylaşgan varikozlardan, köpinça muskul hujayrasidan biroz uzoqroqda (diffuz birikmalar)"
+    },
+    {
+     "id": "q02-c08-08-c",
+     "text": "Faqat qonga gormon sifatida"
+    },
+    {
+     "id": "q02-c08-08-d",
+     "text": "Skelet muskulidagidek harakat oxirgi plastinkasi orqali"
+    }
+   ],
+   "answerOptionId": "q02-c08-08-b",
+   "explanation": "Varikozlarda atsetilxolin yoki noradrenalin saqlovçi pufakçalar bor. Köp birlikli silliq muskulda varikozlar membranaga 20–30 nm yaqinlaşib, kontakt birikmalar hosil qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch08",
+    "topicId": "02",
+    "blockId": "ch08-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c08-09",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch08",
+   "stem": "Içak silliq muskulidagi sekin tölqinlar haqida qaysi fikr töğri?",
+   "options": [
+    {
+     "id": "q02-c08-09-a",
+     "text": "Ular Na⁺ kanallari hisobiga hosil bölgan çöqqi potensiallari"
+    },
+    {
+     "id": "q02-c08-09-b",
+     "text": "Ular harakat potensiali emas; çöqqisi ~−35 mV ga yetganda harakat potensiallarini boşlaydi"
+    },
+    {
+     "id": "q02-c08-09-c",
+     "text": "Ularning özi kuçli qisqarişni çaqiradi"
+    },
+    {
+     "id": "q02-c08-09-d",
+     "text": "Ular faqat nerv impulsi kelganda paydo böladi"
+    }
+   ],
+   "answerOptionId": "q02-c08-09-b",
+   "explanation": "Sekin tölqinlar — mahalliy ritmik tebranişlar (pacemaker tölqinlar). Ularning çöqqisida bir yoki bir neça harakat potensiali paydo bölib, ritmik qisqarişni boşlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch08",
+    "topicId": "02",
+    "blockId": "ch08-o89",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q02-c08-10",
+   "version": 2,
+   "topicId": "02",
+   "lessonId": "ch08",
+   "stem": "Quyidagi omillardan qaysi biri arteriolalar silliq muskulini böşaştirib, tomirni kengaytiradi?",
+   "options": [
+    {
+     "id": "q02-c08-10-a",
+     "text": "Töqimada kislorod yetişmasligi"
+    },
+    {
+     "id": "q02-c08-10-b",
+     "text": "Angiotenzin II"
+    },
+    {
+     "id": "q02-c08-10-c",
+     "text": "Qon bosimining kötarilişi"
+    },
+    {
+     "id": "q02-c08-10-d",
+     "text": "Endotelin"
+    }
+   ],
+   "answerOptionId": "q02-c08-10-a",
+   "explanation": "Mahalliy O₂ yetişmasligi, CO₂ va H⁺ köpayişi, adenozin, laktat, K⁺, NO va haroratning oşişi tomirni kengaytiradi. Angiotenzin II va endotelin esa toraytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch08",
+    "topicId": "02",
+    "blockId": "ch08-o100",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   }

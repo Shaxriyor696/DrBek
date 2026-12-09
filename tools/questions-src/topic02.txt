@@ -1,215 +1,357 @@
-# 02 Membrana, nerv va muşak
+# 02 Membrana, nerv va muskul — iMedu'ning öz matni asosida (2026-12-09)
+# Blok: o<N> — Töliq matn bölimi (sarlavha), s<N> — Qisqa xulosa bloki
+
 @ch04
-Q u3 e | Hujayradan taşqari suyuqlikda (ECF) Na⁺ konsentratsiyasi taxminan qança?
-+ 142 mEq/L
-- 10 mEq/L
-- 4 mEq/L
-- 140 mEq/L
-E Fig. 4-1: Na⁺ ECF da 142, ICF da 10 mEq/L; K⁺ esa ECF da 4, ICF da 140 mEq/L.
+Q o0 e | Qaysi ion hujayradan taşqari suyuqlikda köp, hujayra içida esa kam?
++ Natriy (Na⁺)
+- Kaliy (K⁺)
+- Fosfat
+- Magniy (Mg²⁺)
+E Taşqarida Na⁺ ~142 mEq/L, içkarida ~10 mEq/L; K⁺ esa aksinça — taşqarida ~4, içkarida ~140 mEq/L.
 
-Q u6 m | Nima uçun K⁺ kanali K⁺ ni Na⁺ dan ~1000 marta oson ötkazadi?
-+ Selektiv filtr karbonil kislorodlari bilan qoplangan, K⁺ gidrat qobiğini taşlab ular bilan ta’sirlaşadi
-- Na⁺ ioni K⁺ dan kattaroq bölgani uçun teşikka siğmaydi
-- Kanal faqat ATP bor paytda oçiladi
-- Kanal teşigi kuçli manfiy zaryadli aminokislotalar bilan qoplangan
-E K⁺ kanali filtridagi karbonil kislorodlar K⁺ bilan yaqin ta’sirlaşadi; Na⁺ juda kiçik bölgani uçun ular bilan yaqin ta’sirlaşa olmaydi.
+Q o32 m | Akvaporinlar qanday vazifani bajaradi?
++ Membranada suvning tez ötişi uçun kanal hosil qiladi
+- Glyukozani Na⁺ bilan birga taşiydi
+- K⁺ ni ATP hisobiga hujayraga haydaydi
+- Ca²⁺ ni sarkoplazmatik törga qaytaradi
+E Akvaporinlar faqat suvni ötkazuvçi kanallar; buyrakda akvaporin-2 vazopressin ta’sirida membranaga kiritiladi (nefrogen qandsiz diabetda bu tizim buzilgan).
 
-Q u6 m | Yengillaştirilgan (taşuvçi vositasidagi) diffuziyaning asosiy xususiyati qaysi?
-+ Konsentratsiya oşgani sari tezlik maksimal qiymatga (Vmax) yetib töxtaydi
-- Moddani konsentratsiya gradientiga qarşi taşiydi
-- Töğridan-töğri ATP energiyasini sarflaydi
-- Tezligi konsentratsiyaga çeksiz proporsional oşadi
-E Taşuvçining konformatsiya özgariş tezligi çeklagani uçun yengillaştirilgan diffuziya Vmax ga yetadi; glyukoza va köp aminokislotalar şu yöl bilan ötadi.
+Q o58 m | Yengillaştirilgan diffuziyani oddiy diffuziyadan ajratib turuvçi asosiy belgi qaysi?
++ Töyiniş: konsentratsiya oşgan sari tezlik maksimal qiymatga (Vmax) yetib, boşqa oşmaydi
+- ATP energiyasi sarflanadi
+- Modda konsentratsiya gradiyentiga qarşi taşiladi
+- Faqat yoğda eriydigan moddalar taşiladi
+E Taşuvçi oqsillar soni çeklangan va har bir sikl vaqt oladi, şuning uçun tezlik töyinadi. Oddiy diffuziya tezligi esa konsentratsiyaga töğri proporsional oşaveradi.
 
-Q u17 m | 58,5 g NaCl eritmada neça osmolga teng?
-+ 2 osm
-- 1 osm
-- 0,5 osm
-- 58,5 osm
-E Osmotik bosim zarraçalar soniga boğliq: NaCl Na⁺ va Cl⁻ ga dissotsiatsiyalanadi, şuning uçun 1 mol = 2 osm (180 g glyukoza = 1 osm).
+Q o70 m | Insulin muskul va yoğ hujayralarida glyukoza kirişini qanday oşiradi?
++ GLUT4 taşuvçilarini hujayra içidagi pufakçalardan membranaga çiqaradi
+- Na⁺/K⁺ nasosini bloklaydi
+- Glyukozani faol taşiş bilan gradiyentga qarşi haydaydi
+- Membrana fosfolipidlarini eritadi
+E Insulin ta’sirida GLUT4 membranaga köçadi va glyukoza kirişi 10–20 marta oşadi; 2-tur diabetda bu jarayon susaygan.
 
-Q u21 e | Na⁺-K⁺ nasosi bitta siklda neçta ionni taşiydi?
-+ 3 Na⁺ taşqariga, 2 K⁺ içkariga, 1 ATP sarflab
-- 2 Na⁺ taşqariga, 3 K⁺ içkariga
-- 1 Na⁺ taşqariga, 1 K⁺ içkariga
-- 3 K⁺ taşqariga, 2 Na⁺ içkariga
-E Nasos har siklda 3 Na⁺ ni çiqarib, 2 K⁺ ni kiritadi va 1 ATP sarflaydi; şuning uçun u elektrogen.
+Q o104 m | Eritrotsit gipotonik eritmaga solinsa nima böladi?
++ Suv hujayraga kiradi, hujayra şişadi va yorilişi (gemoliz) mumkin
+- Suv hujayradan çiqadi, hujayra burişadi
+- Hajmi özgarmaydi
+- Hujayra faqat K⁺ yöqotadi
+E Gipotonik eritmada hujayradan taşqari osmolyarlik past, suv osmos bilan hujayraga kiradi. Gipertonik eritmada esa hujayra burişadi, izotonik eritmada hajmi özgarmaydi.
 
-Q u21 h | Na⁺–glyukoza ko-transporti qaysi transport turiga kiradi?
-+ Ikkilamçi faol transport
-- Birlamçi faol transport
-- Oddiy diffuziya
-- Pinotsitoz
-E Ko-transport energiyani bevosita ATP dan emas, Na⁺ gradientida saqlangan energiyadan oladi — bu ikkilamçi faol transport.
+Q o104 h | Nima uçun 300 mOsm/L moçevina eritmasi eritrotsit uçun izoosmotik bölsa ham gipotonik ta’sir qiladi?
++ Moçevina membranadan öta oladi, şuning uçun samarali osmotik bosim hosil qilmaydi
+- Moçevina hujayra içida parçalanib, osmolyarlikni kamaytiradi
+- Moçevina Na⁺/K⁺ nasosini töxtatadi
+- Moçevina suvni hujayradan tortib çiqaradi
+E Tonikligi faqat membranadan ötmaydigan zarraçalar belgilaydi. Moçevina hujayraga kirib, suvni ham olib kiradi — hujayra şişadi.
+
+Q o122 e | Na⁺/K⁺-ATPaza bir siklda neçta ionni qaysi yönalişda taşiydi?
++ 3 Na⁺ ni hujayradan çiqaradi, 2 K⁺ ni hujayraga kiritadi
+- 2 Na⁺ ni çiqaradi, 3 K⁺ ni kiritadi
+- 3 Na⁺ ni kiritadi, 2 K⁺ ni çiqaradi
+- 1 Na⁺ ni çiqaradi, 1 K⁺ ni kiritadi
+E Nasos har siklda bitta ATP sarflaydi va bitta musbat zaryadni ortiqça çiqaradi — şuning uçun u elektrogen.
+
+Q o122 h | Digoksin Na⁺/K⁺ nasosini bloklaydi. Gipokaliemiya nima uçun digoksin toksikligini kuçaytiradi?
++ K⁺ va digoksin nasosdagi bir joy uçun raqobatlaşadi; K⁺ kam bölsa digoksin nasosga köproq birikadi
+- Gipokaliemiyada digoksin buyrakdan tezroq çiqariladi
+- K⁺ kam bölganda yurak hujayralarida nasos umuman bölmaydi
+- Gipokaliemiya digoksinni jigarda faollaştiradi
+E Nasosning K⁺ birikadigan joyiga digoksin ham birikadi. Qonda K⁺ kam bölsa, raqobat kamayadi va dori ta’siri — hamda aritmiya xavfi — oşadi.
+
+Q o159 m | Içakda glyukoza epiteliy hujayrasiga qanday kiradi?
++ SGLT1 orqali Na⁺ bilan birga (kotransport) — Na⁺ gradiyenti energiyasi hisobiga
+- GLUT2 orqali gradiyentga qarşi, ATP sarflab
+- Oddiy diffuziya bilan lipid qavat orqali
+- Pinotsitoz bilan
+E Bu ikkilamçi faol taşiş: Na⁺ gradiyentini Na⁺/K⁺ nasosi yaratadi. Oğiz orqali regidratatsiya eritmasida glyukoza Na⁺ va suv sörilişini şu yöl bilan kuçaytiradi.
+
+Q o171 m | Na⁺/Ca²⁺ almaştirgiçi (NCX) qanday işlaydi?
++ 3 Na⁺ ni hujayraga kiritib, 1 Ca²⁺ ni hujayradan çiqaradi
+- 1 Na⁺ ni kiritib, 3 Ca²⁺ ni çiqaradi
+- Ca²⁺ ni ATP hisobiga sarkoplazmatik törga haydaydi
+- Na⁺ va Ca²⁺ ni birga hujayraga kiritadi
+E Bu kontratransport — ikkilamçi faol taşiş: Na⁺ ning gradiyent böylab kirişi energiyasi Ca²⁺ ni hujayradan çiqariş uçun işlatiladi.
 
 @ch05
-Q u3 m | Nernst tenglamasiga köra (37°C), içkarida K⁺ konsentratsiyasi taşqaridagidan 10 baravar köp bölsa, K⁺ ning muvozanat potensiali qança?
+Q o10 e | K⁺ hujayra içida taşqaridagidan 10 marta köp bölsa, K⁺ ning Nernst potensiali taxminan qança (37 °C)?
 + −61 mV
 - +61 mV
 - −94 mV
-- −10 mV
-E EMF = ±61 × log(C_içki/C_taşqi); log10 = 1, musbat ion uçun belgi manfiy → −61 mV.
+- 0 mV
+E E = −61 × log(10) = −61 mV. Musbat ion içkaridan taşqariga diffuziyalansa, içki potensial manfiy böladi.
 
-Q u9 m | Yirik nerv tolasida faqat K⁺ diffuziyasi hosil qiladigan potensial qança?
-+ −94 mV
-- −86 mV
-- −70 mV
-- +61 mV
-E K⁺ nisbati 35, log35 = 1,54 × (−61) = −94 mV. Na⁺ qöşilsa −86 mV, nasos hissasi bilan ≈ −90 mV.
+Q o17 m | Goldman tenglamasiga köra membrana potensialiga har bir ionning hissasi nimaga proporsional?
++ Membrananing şu ionga ötkazuvçanligiga
+- Faqat ionning zaryadiga
+- Ionning molekulyar massasiga
+- Na⁺/K⁺ nasosining tezligiga
+E Qaysi ionning kanallari köproq oçiq bölsa, membrana potensiali şu ionning Nernst potensialiga yaqinlaşadi.
 
-Q u13 m | Aksion potensialning depolyarizatsiya bosqiçi nima sababdan yuz beradi?
-+ Membrananing Na⁺ ga ötkazuvçanligi keskin oşadi
-- K⁺ kanallari köproq oçiladi
-- Na⁺-K⁺ nasosi tezlaşadi
-- Cl⁻ ionlari hujayraga kiradi
-E Kuçlanişga boğliq Na⁺ kanallari oçilib, Na⁺ ötkazuvçanligi 500–5000 marta oşadi va Na⁺ hujayraga kiradi.
+Q o41 m | Katta nerv tolasining −90 mV tinçlik potensiali qanday tarkibiy qismlardan iborat?
++ K⁺ diffuziyasi (~−94 mV), Na⁺ ning oz kirişi (→ ~−86 mV) va Na⁺/K⁺ nasosining elektrogen hissasi (~−4 mV)
+- Faqat Na⁺/K⁺ nasosining hissasi
+- Na⁺ diffuziyasi (+61 mV) va Cl⁻ diffuziyasi
+- Ca²⁺ diffuziyasi va K⁺ nasosi
+E Tinçlik potensialini asosan K⁺ diffuziyasi belgilaydi; K⁺ sizib çiqiş kanallari K⁺ ni Na⁺ dan ~100 marta yaxşi ötkazadi.
 
-Q u13 h | Tetrodotoksin qaysi kanalni tösadi?
-+ Kuçlanişga boğliq Na⁺ kanalini taşqi tomondan
-- K⁺ kanalini içki tomondan
-- Ca²⁺ kanallarini
-- Atsetilxolin reseptorini
-E Voltaj-qisqiç tajribalarida tetrodotoksin Na⁺ kanallarini taşqaridan, tetraetilammoniy esa K⁺ kanallarini içkaridan tösgan.
+Q o41 h | Giperkaliemiyada (qonda K⁺ köp) tinçlik membrana potensiali qanday özgaradi?
++ K⁺ ning Nernst potensiali kamroq manfiy böladi, hujayralar depolyarizatsiyalanadi
+- Hujayralar giperpolyarizatsiyalanadi
+- Özgarmaydi, çunki K⁺ potensialga ta’sir qilmaydi
+- Faqat nasos hissasi özgaradi
+E Taşqi K⁺ oşsa içki/taşqi nisbat kamayadi va E(K) kamroq manfiy böladi. Uzoq depolyarizatsiyada Na⁺ kanallari inaktivatsiyalanadi — holsizlik va xavfli aritmiyalar.
 
-Q u28 e | Miyelinli tolada aksion potensial qayerda hosil böladi?
-+ Faqat Ranvye böğinlarida (saltator ötkaziş)
-- Butun tola böylab uzluksiz
-- Faqat akson tepaçasida
-- Faqat Şvann hujayralari içida
-E Miyelin ion oqimini ~5000 marta kamaytiradi, şuning uçun AP faqat böğinlarda hosil bölib, "sakrab" tarqaladi — bu tezlikni 5–50 baravar oşiradi.
+Q o55 m | Kuçlanişga boğliq Na⁺ kanali repolyarizatsiya boşlanişida nima uçun yopiladi?
++ Inaktivatsiya darvozasi depolyarizatsiyadan söng sekin yopiladi
+- Aktivatsiya darvozasi darhol yopiladi
+- Na⁺ gradiyenti butunlay yöqoladi
+- K⁺ kanali Na⁺ kanalini mexanik bosib qöyadi
+E Aktivatsiya darvozasini oçgan şu kuçlaniş özgarişi inaktivatsiya darvozasini ham yopadi, lekin sekinroq. Inaktivatsiya darvozasi membrana tinçlik darajasiga qaytmaguniça qayta oçilmaydi.
 
-Q u33 h | Mahalliy anestetiklar (prokain, tetrakain) qanday ta’sir qiladi?
-+ Na⁺ kanallarining aktivatsiya darvozalarini qiyin oçiladigan qiladi
-- K⁺ kanallarini doimiy oçiq tutadi
-- Na⁺-K⁺ nasosini töxtatadi
-- Hujayradan taşqari Ca²⁺ ni kamaytiradi
-E Ular Na⁺ aktivatsiya darvozalari oçilişini qiyinlaştiradi; xavfsizlik omili 1 dan kam bölsa impuls ötmaydi.
+Q o64 m | Tetrodotoksin harakat potensialiga qanday ta’sir qiladi?
++ Kuçlanişga boğliq Na⁺ kanallarini taşqaridan bloklaydi — harakat potensiali hosil bölmaydi
+- K⁺ kanallarini içkaridan bloklaydi — repolyarizatsiya keçikadi
+- Ca²⁺ kanallarini oçadi
+- Na⁺/K⁺ nasosini bloklaydi
+E Tetrodotoksin fugu baliğida bor; Na⁺ kanallari bloklanib, nafas muskullari falajlanadi. K⁺ kanallarini esa tetraetilammoniy bloklaydi.
+
+Q o79 m | Qonda Ca²⁺ kamayganda (gipokalsiemiya) nima uçun tetaniya paydo böladi?
++ Na⁺ kanallari kiçik depolyarizatsiyada ham oçilib, nerv tolalari özidan-özi impuls çiqaradi
+- Muskullar Ca²⁺ siz umuman qisqara olmaydi
+- Na⁺ kanallari butunlay bloklanadi
+- Nerv tolalari giperpolyarizatsiyalanadi
+E Taşqi Ca²⁺ Na⁺ kanallarini “stabillaydi”. U kamaysa qözğaluvçanlik keskin oşadi — Trusso va Xvostek belgilari.
+
+Q o118 m | Miyelinli tolada saltator ötkaziş nima uçun tezroq va tejamkorroq?
++ Harakat potensiali faqat Ranvye böğinlarida hosil böladi va impuls böğindan böğinga sakraydi
+- Miyelin Na⁺ kanallarini köpaytiradi
+- Miyelinli tolalarda harakat potensiali bölmaydi
+- Miyelin K⁺ ni tez taşqariga çiqaradi
+E Faqat böğinlar depolyarizatsiyalanadi: tezlik 5–50 marta oşadi va ion yöqotiş ~100 marta kamayadi.
+
+Q o135 e | Absolyut refrakter davr nima?
++ Har qanday kuçli stimul ham yangi harakat potensialini çaqira olmaydigan davr
+- Faqat kuçli stimul harakat potensiali çaqira oladigan davr
+- Harakat potensialidan oldingi tinçlik davri
+- Nasos gradiyentlarni tiklaydigan davr
+E Bu davrda Na⁺ kanallari inaktivatsiyalangan. Katta miyelinli tolada u ~1/2500 s, şuning uçun tola soniyasiga ~2500 gaça impuls ötkaza oladi.
+
+Q o138 m | Lidokain kabi mahalliy anestetiklar qanday ta’sir qiladi?
++ Na⁺ kanallarini bloklab, xavfsizlik omilini 1 dan kiçik qiladi — impuls nervdan ötmaydi
+- K⁺ kanallarini oçib, membranani giperpolyarizatsiyalaydi
+- Atsetilxolin retseptorlarini bloklaydi
+- Miyelinni vaqtinça yemiradi
+E Mahalliy anestetiklar — membrana stabilizatorlari. Ular tez-tez oçilib turgan kanallarni yaxşiroq bloklaydi, şuning uçun ingiçka oğriq tolalari birinçi “öçadi”.
 
 @ch06
-Q u3 e | Sarkomer nima?
-+ Ikki qöşni Z disk orasidagi qism
-- Ikki A disk orasidagi qism
-- Bitta miozin ipi
-- I disk va H zona birligi
-E Sarkomer — ikki Z disk orasi; qisqargan holatda ~2 µm uzunlikda maksimal kuç beradi.
+Q o9 e | Qisqariş paytida qaysi disk uzunligi özgarmaydi?
++ A disk
+- I disk
+- H zona
+- Sarkomer
+E A disk uzunligi miozin ipi uzunligiga teng (1,6 µm) va özgarmaydi; I disk va H zona qisqaradi, Z disklar yaqinlaşadi — bu sirpanuvçi iplar nazariyasining dalili.
 
-Q u11 m | Tinç holatda aktindagi faol joylarni qaysi oqsil yopib turadi?
-+ Tropomiozin
-- Troponin C
-- Titin
-- Miozin
-E Tropomiozin tinçlikda faol joylarni yopadi; Ca²⁺ troponin C ga boğlangaç tropomiozin siljiydi va faol joylar oçiladi.
+Q o48 m | Skelet muskulida Ca²⁺ qisqarişni qanday boşlaydi?
++ Troponin C ga birikadi, tropomiozin suriladi va aktinning faol joylari oçiladi
+- Miozin yengil zanjirini fosforlaydi
+- Kalmodulinga birikib MLCK ni faollaştiradi
+- Aktin iplarini Z diskdan ajratadi
+E Tinçlikda tropomiozin aktinning faol joylarini yopib turadi. Ca²⁺ troponin C ga (törttagaça) birikkanda faol joylar oçiladi va köprikçalar sikli boşlanadi.
 
-Q u11 m | Miozin boşining aktindan ajralişi uçun nima kerak?
-+ Yangi ATP molekulasining boğlanişi
-- Ca²⁺ ning troponin C ga boğlanişi
-- ADP ning boğlanişi
-- Atsetilxolin
-E ADP va Pi ajralgaç yangi ATP boğlanadi va boş aktindan ajraladi; ATP yöqligida köprikçalar ajralmaydi (rigor mortis).
+Q o56 m | Köndalang köprikça siklining qaysi bosqiçi uçun yangi ATP molekulasi şart?
++ Miozin boşining aktindan ajralişi uçun
+- Ca²⁺ ning troponin C ga birikişi uçun
+- Tropomiozinning surilişi uçun
+- Aktin ipining Z diskka birikişi uçun
+E Yangi ATP birikkanda boş aktindan ajraladi, ATP parçalanib boşni qayta “tortadi”. ATP bölmasa boşlar aktinga mahkam birikib qoladi — rigor mortis.
 
-Q u22 h | Muskuldagi ATP va fosfokreatin birgalikda neça soniya maksimal qisqarişni ta’minlaydi?
+Q o64 m | Sarkomerning qaysi uzunligida faol taranglik eng katta böladi?
++ ~2,0–2,2 µm — aktin va miozin optimal ustma-ust tuşganda
+- ~1,6 µm — Z disklar miozin uçlariga tekkanda
+- ~3,6 µm — aktin va miozin ustma-ust tuşmaganda
+- Uzunlikka boğliq emas
+E Bu uzunlikda aktin miozinning barça köprikçalarini qoplaydi. Juda uzun sarkomerda ustma-ust tuşiş kam, juda qisqasida aktin uçlari va miozin bir-biriga xalaqit beradi.
+
+Q o80 m | Muskuldagi ATP va fosfokreatin birgalikda maksimal qisqarişni taxminan qança vaqt ta’minlaydi?
 + 5–8 s
 - 1–2 s
 - ~1 daqiqa
-- 2–4 soat
-E Faqat ATP 1–2 s ga yetadi; fosfokreatin bilan birga 5–8 s; glikoliz ~1 daqiqagaça, oksidativ metabolizm esa soatlab.
+- Bir neça soat
+E Töplangan ATP faqat 1–2 s ga yetadi; fosfokreatin bilan 5–8 s; glikoliz ~1 daqiqagaça; uzoq iş energiyasining 95% dan ortiğini oksidlaniş beradi.
 
-Q u24 m | Sekin (I tip, qizil) muskul tolalari uçun nima xos?
-+ Köp mitoxondriya, köp kapillyar va köp mioglobin
-- Yirik tolalar va kuçli rivojlangan SR
-- Köp glikolitik ferment va kam qon ta’minoti
-- Mitoxondriyaning yöqligi
-E Sekin tolalar kiçik, köp kapillyar, mitoxondriya va mioglobinga ega; tez tolalar katta, SR va glikolitik fermentlarga boy.
+Q o102 m | Sekin (I tip, “qizil”) muskul tolalariga qaysi belgi xos?
++ Mioglobin, mitoxondriya va kapillyarlar köp; çarçaşga çidamli
+- Keng sarkoplazmatik tör va köp glikoliz fermentlari
+- Juda yoğon va yoğon nerv tolasi bilan innervatsiyalangan
+- Mioglobin kam, tez çarçaydi
+E Sekin tolalar oksidlovçi metabolizmga moslaşgan; kambalasimon muskul asosan şunday tolalardan iborat. Tez (oq) tolalar esa katta, glikolitik va tez çarçaydi.
 
-Q u31 h | Rigor mortis (ölim qotişi) sababi nima?
-+ ATP tugaşi tufayli köprikçalar aktindan ajrala olmaydi
-- Ca²⁺ ning SR ga qaytarilişi
-- Atsetilxolinning töplanişi
-- Muskul oqsillarining darhol parçalanişi
-E Ölimdan bir neça soat keyin ATP tugaydi va köprikçalar ajralmaydi; 15–25 soatda lizosoma fermentlari ta’sirida ötadi.
+Q o107 e | Harakat birligi nima?
++ Bitta motoneyron va u innervatsiyalaydigan barça muskul tolalari
+- Bitta muskul tolasi va unga boradigan barça nerv tolalari
+- Bitta sarkomer
+- Bitta muskul va uning payi
+E Hiqildoqning ba’zi muskullarida harakat birligida 2–3 tola, kambalasimon muskulda esa bir neça yuz tola böladi.
+
+Q o112 m | “Hajm tamoyili” nimani anglatadi?
++ Kuç oşgan sari avval kiçik, keyin tobora katta harakat birliklari işga qöşiladi
+- Katta harakat birliklari doim birinçi qözğaladi
+- Barça harakat birliklari bir vaqtda qözğaladi
+- Muskul hajmi oşsa, qisqariş tezligi oşadi
+E Kiçik motoneyronlar qözğaluvçanroq va birinçi qözğaladi. Şuning uçun kuçsiz qisqarişda kuç kiçik qadamlar bilan nozik boşqariladi.
+
+Q o112 h | Çastota summatsiyasida tetanus nima uçun yuzaga keladi?
++ Harakat potensiallari orasida sarkoplazmada yetarli Ca²⁺ saqlanib qoladi va muskul böşaşmaydi
+- Har bir harakat potensiali oldingisidan kuçliroq böladi
+- ATP butunlay tugaydi
+- Nerv-muskul sinapsi çarçaydi
+E Yakka qisqariş (25–200 ms) harakat potensialidan (bir neça ms) ança uzoq, şuning uçun tez stimullarda qisqarişlar qöşilib, silliq uzluksiz qisqarişga aylanadi.
+
+Q o152 m | Dyuşenn muskul distrofiyasining sababi nima?
++ X xromosomadagi distrofin geni mutatsiyasi
+- Atsetilxolin retseptorlariga qarşi antitanalar
+- Rianodin retseptori mutatsiyasi
+- Miozin oğir zanjiri mutatsiyasi
+E Distrofin aktinni sarkolemma oqsillariga boğlaydi. U bölmasa membrana beqaror bölib, Ca²⁺ kiradi va tolalar yemiriladi. Kasallik X-boğliq retsessiv, faqat erkaklarda uçraydi.
 
 @ch07
-Q u3 e | Nerv-muskul birikmasida sinaptik yoriqda atsetilxolinni qaysi ferment parçalaydi?
-+ Atsetilxolinesteraza
-- Monoaminoksidaza
-- Xolinatsetiltransferaza
-- Katalaza
-E Yoriqdagi atsetilxolinesteraza ACh ni bir neça millisekundda atsetat va xolinga parçalaydi.
+Q o11 e | Nerv uçidan atsetilxolin ajralişini bevosita nima boşlaydi?
++ Kuçlanişga boğliq kanallar orqali Ca²⁺ ning terminalga kirişi
+- Na⁺ ning terminaldan çiqişi
+- Atsetilxolinesterazaning faollaşişi
+- K⁺ ning terminalga kirişi
+E Ca²⁺ terminalda ~100 marta oşadi va pufakçalarning membrana bilan qöşiliş tezligini ~10 000 marta oşiradi; har bir impulsda ~125 pufakça ekzotsitoz qilinadi.
 
-Q u6 m | Nerv uçidan atsetilxolin pufakçalarining çiqişini bevosita qaysi ion qözğatadi?
-+ Ca²⁺ ning terminalga kirişi
-- K⁺ ning çiqişi
-- Cl⁻ ning kirişi
-- Mg²⁺ ning kirişi
-E AP kuçlanişga boğliq Ca²⁺ kanallarini oçadi; Ca²⁺ ~100 baravar oşib, pufakçalarning ekzotsitozini qözğatadi.
+Q o23 m | Nikotinik atsetilxolin retseptori kanali oçilişi uçun nima kerak?
++ Ikkita atsetilxolin molekulasining ikkita alfa bölinmaga birikişi
+- Bitta atsetilxolinning gamma bölinmaga birikişi
+- Membrananing −55 mV gaça depolyarizatsiyasi
+- Ca²⁺ ning retseptorga birikişi
+E Retseptor beş bölinmadan iborat (katta yoşda 2 alfa, beta, delta, epsilon). Ikkala alfa bölinmaga atsetilxolin birikkanda kanal oçiladi.
 
-Q u9 m | Oxirgi plastinka potensialining xavfsizlik omili taxminan qança?
-+ AP uçun kerakligidan ~3 baravar katta
-- Kerakligiga teng
-- Kerakligidan 10 baravar kiçik
-- Kerakligidan 100 baravar katta
-E EPP kerakligidan ~3 baravar katta, şuning uçun uzatiş işonçli; faqat juda yuqori çastotada uzoq qözğatilsa çarçoq paydo böladi.
+Q o29 m | Atsetilxolin oçgan kanal orqali nima uçun asosan Na⁺ ötadi?
++ Na⁺ taşqarida köp va manfiy içki potensial uni içkariga tortadi; K⁺ ning çiqişiga esa potensial qarşilik qiladi
+- Kanal faqat Na⁺ ni ötkazadi
+- K⁺ kanaldan ötiş uçun juda katta
+- Kanal oğzidagi musbat zaryadlar K⁺ ni itaradi
+E Kanal (0,65 nm) Na⁺, K⁺ va Ca²⁺ ni ötkazadi, Cl⁻ ni esa oğzidagi manfiy zaryadlar itaradi. Sof natija — Na⁺ kirişi va oxirgi plastinka potensiali.
 
-Q u15 m | Miasteniya gravisning sababi nima?
-+ Atsetilxolin reseptorlariga qarşi autoantitelolar
-- Atsetilxolinesterazaning ortiqça faolligi
-- Botulin toksini
-- Ca²⁺ kanallarining mutatsiyasi
-E Autoantitelolar ACh reseptorlarini kamaytiradi, EPP Na⁺ kanallarini oçişga yetmaydi; neostigmin holatni bir neça soatga yaxşilaydi.
+Q o34 e | Kurare nerv-muskul uzatilişini qanday bloklaydi?
++ Atsetilxolin bilan retseptor uçun raqobatlaşadi
+- Atsetilxolin ajralişini töxtatadi
+- Atsetilxolinesterazani bloklaydi
+- Ca²⁺ ning nerv uçiga kirişini töxtatadi
+E Kurare ta’sirida oxirgi plastinka potensiali kuçsiz bölib, böğagaga yetmaydi. Atsetilxolin ajralişini esa botulin toksini kamaytiradi.
 
-Q u19 h | Skelet muskulida T-nayçadagi aksion potensial qaysi reseptorlar orqali SR dan Ca²⁺ çiqaradi?
-+ Dihidropiridin reseptorlari → rianodin reseptorlari
-- Atsetilxolin reseptorlari → SERCA
-- Kalmodulin → MLCK
-- β-adrenoreseptorlar → cAMP
-E DHP reseptorlari kuçlaniş sensori bölib, SR dagi rianodin reseptorlarini (Ca²⁺ çiqariş kanallarini) oçadi.
+Q o51 m | Neostigmin qanday ta’sir qiladi?
++ Atsetilxolinesterazani bir neça soatga nofaol qilib, sinapsda atsetilxolinni köpaytiradi
+- Atsetilxolin retseptorlarini qaytmas bloklaydi
+- Atsetilxolin sintezini töxtatadi
+- Na⁺ kanallarini bloklaydi
+E Neostigmin — qaytar antixolinesteraza dori; miasteniyada yordam beradi va kurareşimon miorelaksantlar ta’sirini qaytaradi. Fosfororganik birikmalar esa fermentni haftalab bloklaydi.
 
-Q u24 h | Xavfli gipertermiyani davolaşda qaysi dori işlatiladi?
-+ Dantrolen (rianodin reseptori antagonisti)
-- Suksinilxolin
-- Neostigmin
-- Galotan
-E Xavfli gipertermiyada SR dan nazoratsiz Ca²⁺ çiqadi; davo — tez sovutiş va dantrolen. Galotan va suksinilxolin esa uni qözğatadi.
+Q o59 m | Miasteniya gravisning sababi nima?
++ Postsinaptik atsetilxolin retseptorlariga qarşi autoantitanalar
+- Presinaptik Ca²⁺ kanallariga qarşi antitanalar
+- Atsetilxolinesteraza yetişmovçiligi
+- Distrofin geni mutatsiyasi
+E Retseptorlar bloklanadi yoki yemiriladi, oxirgi plastinka potensiali böğagaga yetmaydi. Belgi — çarçaşga boğliq holsizlik, ptoz, ikkilanib köriş. Presinaptik Ca²⁺ kanallariga antitanalar Lambert–Iton sindromida böladi.
+
+Q o70 e | Skelet muskuli harakat potensialining nerv tolasinikidan farqi qaysi javobda töğri körsatilgan?
++ Davomiyligi 1–5 ms (taxminan 5 marta uzoq), tezligi 3–5 m/s (taxminan 13 marta sekin)
+- Davomiyligi 0,1 ms, tezligi 100 m/s
+- Tinçlik potensiali −50 mV, davomiyligi 200 ms
+- Faqat Ca²⁺ kanallari hisobiga hosil böladi
+E Skelet muskuli tinçlik potensiali −80…−90 mV; harakat potensiali yoğon miyelinli nervdagidan uzoqroq va sekinroq tarqaladi.
+
+Q o83 m | Skelet muskulida DHP (digidropiridin) retseptori qanday vazifani bajaradi?
++ T naycada kuçlaniş sensori bölib, sarkoplazmatik tördagi rianodin retseptorini mexanik oçadi
+- Sarkoplazmatik törda Ca²⁺ ni qaytaruvçi nasos
+- Atsetilxolinni boğlovçi retseptor
+- Ca²⁺ ni saqlovçi oqsil
+E Skelet muskulida DHP va rianodin retseptorlari mexanik boğlangan, şuning uçun taşqi Ca²⁺ kirişi şart emas. Yurakda esa DHP orqali kirgan Ca²⁺ rianodin retseptorini oçadi.
+
+Q o89 m | Skelet muskulining böşaşişi uçun nima zarur?
++ SERCA nasosining ATP hisobiga Ca²⁺ ni sarkoplazmatik törga qaytarişi
+- Atsetilxolin ajralişining kuçayişi
+- Rianodin retseptorining oçilişi
+- Troponin C ga Ca²⁺ ning köproq birikişi
+E Böşaşiş ham faol jarayon: SERCA Ca²⁺ ni ~10 000 marta konsentrlaydi, kalsekvestrin uni tör içida boğlaydi; Ca²⁺ kamaygaç tropomiozin faol joylarni yana yopadi.
+
+Q o99 h | Xavfli gipertermiyada asosiy patologik jarayon va davosi qaysi?
++ Anestetiklar ta’sirida nuqsonli rianodin retseptoridan Ca²⁺ nazoratsiz çiqadi; davo — dantrolen va sovutiş
+- Atsetilxolin ortiqça ajraladi; davo — atropin
+- Na⁺ kanallari bloklanadi; davo — kalsiy yuboriş
+- Gipotalamus belgilangan qiymatni kötaradi; davo — paratsetamol
+E Uzoq muskul qisqarişlari köp issiqlik, atsidoz va giperkaliemiya beradi. Dantrolen rianodin retseptorini bloklab, Ca²⁺ çiqişini kamaytiradi.
 
 @ch08
-Q u1 e | Silliq muskulda Ca²⁺ qaysi oqsilga boğlanib qisqarişni boşlaydi?
-+ Kalmodulin
-- Troponin C
-- Tropomiozin
-- Kalsekvestrin
-E Silliq muskulda troponin yöq: Ca²⁺ kalmodulinga boğlanib, miozin yengil zanjir kinazasini (MLCK) faollaştiradi.
+Q o8 e | Unitar (visseral) silliq muskul tolalari nima uçun bitta birlik kabi birga qisqaradi?
++ Ular köp tirqişli birikmalar bilan boğlangan va ionlar bir hujayradan keyingisiga ötadi
+- Har bir tolaga alohida nerv uçi boradi
+- Ularda sarkomerlar bir xil uzunlikda
+- Ular faqat bitta gormonga javob beradi
+E Unitar silliq muskul — sintitsiy: içak, siydik nayi, baçadon, köp tomirlar. Köp birlikli silliq muskulda esa har bir tola mustaqil va asosan nerv boşqaradi.
 
-Q u3 m | Qaysi a’zolarning silliq muskuli unitar (visseral) turga kiradi?
-+ Içak, siydik yöllari va baçadon
-- Közning siliar muskuli va rangdor parda
-- Soç kötaruvçi muskullar
-- Skelet muskullari
-E Unitar silliq muskulda tolalar tirqişli birikmalar bilan boğlanib bir birlik bölib qisqaradi; siliar muskul, rangdor parda va piloerektorlar — köp birlikli.
+Q o18 m | Silliq muskulda skelet muskulidagi Z disk vazifasini nima bajaradi?
++ Ziç tanaçalar
+- Kaveolalar
+- Varikozlar
+- T nayçalar
+E Aktin iplari sitoplazmadagi va membranadagi ziç tanaçalarga birikadi; qöşni hujayralarning ziç tanaçalari kuçni bir-biriga uzatadi.
 
-Q u9 m | "Latç" mexanizmining ahamiyati nimada?
-+ Juda kam energiya sarflab uzoq vaqt kuçni saqlaş
-- Skelet muskulidan tezroq qisqariş
-- Ca²⁺ siz qisqariş
-- Muskulni çarçoqdan butunlay himoya qiliş
-E Latç holatida qözğaliş kamaysa ham kuç saqlanadi, energiya sarfi 1/300 gaça kamayadi — soatlab tonus uçun muhim.
+Q o46 m | Silliq muskulda Ca²⁺ qisqarişni qanday boşlaydi?
++ Kalmodulin bilan birikib MLCK ni faollaştiradi, MLCK miozin regulyator yengil zanjirini fosforlaydi
+- Troponin C ga birikib, tropomiozinni suradi
+- Aktinni bevosita fosforlaydi
+- Miozin fosfatazani faollaştiradi
+E Silliq muskulda troponin yöq; boşqaruv miozin tomonida. Fosforlangan miozin boşi aktin bilan siklik birikiş-ajralişni boşlaydi.
 
-Q u9 h | Qovuq tez töldirilganda bosim avval keskin oşib, 15–60 s içida deyarli dastlabki darajaga qaytadi. Bu hodisa nima deyiladi?
-+ Stress-relaksatsiya
-- Latç mexanizmi
-- Tetanizatsiya
-- Zinapoya effekti
-E Stress-relaksatsiya kovak a’zoga hajm özgarsa ham bosimni saqlaş imkonini beradi.
+Q o59 m | Silliq muskul böşaşişi uçun Ca²⁺ ni kamaytirişdan taşqari yana nima kerak?
++ Miozin fosfatazaning regulyator yengil zanjirdan fosfatni ajratişi
+- Troponin I ning faollaşişi
+- Atsetilxolinesterazaning işlaşi
+- Rianodin retseptorining oçilişi
+E Ca²⁺ kamayganda boşqa jarayonlar özidan-özi teskari ketadi, lekin miozin fosforlanişini faqat miozin fosfataza olib taşlaydi; böşaşiş vaqti köp jihatdan uning miqdoriga boğliq.
 
-Q u11 m | Silliq muskulda qisqariş uçun Ca²⁺ asosan qayerdan keladi?
-+ Hujayradan taşqari suyuqlikdan
-- Faqat kuçli rivojlangan SR dan
-- Mitoxondriyadan
-- Yadrodan
-E Silliq muskulda SR kam rivojlangan, Ca²⁺ asosan ECF dan kiradi; şuning uçun qisqariş kuçi taşqi Ca²⁺ ga kuçli boğliq.
+Q o37 m | Silliq muskulning “qulf” (latch) mexanizmi nimani ta’minlaydi?
++ Tonik qisqarişni juda kam energiya bilan soatlab saqlaşni
+- Qisqarişning juda tez boşlanişini
+- Harakat potensialining tez tarqalişini
+- Muskulning 80% gaça qisqarişini
+E Köprikçalar aktinga uzoq birikib turadi, ATP esa faqat boş ajralganda sarflanadi — kuç saqlanadi, energiya sarfi skelet muskulidagidan 300 martagaça kam.
 
-Q u19 m | Silliq muskulning tinçlik membrana potensiali qança?
-+ −50...−60 mV
-- −80...−90 mV
-- −94 mV
-- +30 mV
-E Silliq muskulda tinçlik potensiali −50...−60 mV, ya’ni skelet muskulinikidan ~30 mV kam manfiy.
+Q o51 m | Köp silliq muskullarda qisqarişni çaqiradigan Ca²⁺ ning asosiy manbai qaysi?
++ Hujayradan taşqari suyuqlik — Ca²⁺ kanallar orqali hujayraga kiradi
+- Faqat yaxşi rivojlangan sarkoplazmatik tör
+- Mitoxondriyalar
+- Yadro
+E Silliq muskulda sarkoplazmatik tör sust rivojlangan. Şuning uçun taşqi Ca²⁺ normaning 1/3–1/10 qismiga tuşsa qisqariş töxtaydi; Ca²⁺ diffuziyasi latent davrni (200–300 ms) belgilaydi.
+
+Q o56 h | Nima uçun kalsiy kanali blokatorlari (nifedipin, amlodipin) qon bosimini pasaytiradi, lekin skelet muskulini zaiflaştirmaydi?
++ Tomir silliq muskuli qisqarişi taşqi Ca²⁺ kirişiga boğliq, skelet muskulida esa Ca²⁺ sarkoplazmatik tördan mexanik boğlaniş bilan çiqadi
+- Skelet muskulida L-tip Ca²⁺ kanallari umuman yöq
+- Bu dorilar faqat yurakka ta’sir qiladi
+- Skelet muskuli Ca²⁺ siz qisqaradi
+E Skelet muskulida DHP retseptori asosan kuçlaniş sensori; qisqariş taşqi Ca²⁺ kirişini talab qilmaydi. Silliq muskul esa taşqi Ca²⁺ ga kuçli boğliq.
+
+Q o69 m | Vegetativ nervlar silliq muskulga mediatorni qanday ajratadi?
++ Akson böylab joylaşgan varikozlardan, köpinça muskul hujayrasidan biroz uzoqroqda (diffuz birikmalar)
+- Skelet muskulidagidek harakat oxirgi plastinkasi orqali
+- Faqat qonga gormon sifatida
+- Tirqişli birikmalar orqali bevosita
+E Varikozlarda atsetilxolin yoki noradrenalin saqlovçi pufakçalar bor. Köp birlikli silliq muskulda varikozlar membranaga 20–30 nm yaqinlaşib, kontakt birikmalar hosil qiladi.
+
+Q o89 m | Içak silliq muskulidagi sekin tölqinlar haqida qaysi fikr töğri?
++ Ular harakat potensiali emas; çöqqisi ~−35 mV ga yetganda harakat potensiallarini boşlaydi
+- Ularning özi kuçli qisqarişni çaqiradi
+- Ular faqat nerv impulsi kelganda paydo böladi
+- Ular Na⁺ kanallari hisobiga hosil bölgan çöqqi potensiallari
+E Sekin tölqinlar — mahalliy ritmik tebranişlar (pacemaker tölqinlar). Ularning çöqqisida bir yoki bir neça harakat potensiali paydo bölib, ritmik qisqarişni boşlaydi.
+
+Q o100 m | Quyidagi omillardan qaysi biri arteriolalar silliq muskulini böşaştirib, tomirni kengaytiradi?
++ Töqimada kislorod yetişmasligi
+- Qon bosimining kötarilişi
+- Angiotenzin II
+- Endotelin
+E Mahalliy O₂ yetişmasligi, CO₂ va H⁺ köpayişi, adenozin, laktat, K⁺, NO va haroratning oşişi tomirni kengaytiradi. Angiotenzin II va endotelin esa toraytiradi.

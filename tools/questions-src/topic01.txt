@@ -1,171 +1,215 @@
-# 01 Hujayra va umumiy fiziologiya
+# 01 Hujayra va umumiy fiziologiya — iMedu'ning öz matni asosida (2026-12-09)
+# Blok: o<N> — Töliq matn bölimi (sarlavha), s<N> — Qisqa xulosa bloki
+
 @ch01
-Q u1 e | Organizmning "içki muhiti" (milieu intérieur) deb nimaga aytiladi?
-+ Hujayradan taşqari suyuqlikka (ECF)
-- Hujayra içidagi suyuqlikka (ICF)
-- Faqat qon plazmasiga
-- Orqa miya suyuqligiga
-E Claude Bernard içki muhit deb hujayralarni örab turgan hujayradan taşqari suyuqlikni (ECF) atagan; barça a’zolar uning doimiyligini saqlaşga xizmat qiladi.
+Q o11 e | Klod Bernar organizmning “içki muhiti” deb nimani atagan?
++ Hujayradan taşqari suyuqlikni
+- Hujayra içi suyuqligini
+- Faqat qon plazmasini
+- Orqa miya suyuqligini
+E Hujayralar hujayradan taşqari suyuqlik içida yaşaydi: undan kislorod va ozuqa oladi, unga çiqindilarni çiqaradi. Şuning uçun Bernar uni içki muhit deb atagan.
 
-Q u3 e | Kattalar tanasidagi suyuqlikning taxminan qança qismi hujayra içida joylaşgan?
-+ ~2/3 qismi
-- ~1/3 qismi
-- ~1/2 qismi
-- ~1/10 qismi
-E Tana suyuqligining ~2/3 qismi hujayra içida (ICF), ~1/3 qismi hujayradan taşqarida (ECF).
+Q o11 e | 70 kg li katta yoşli odamda hujayra içi suyuqligi taxminan qança?
++ ~28 L (tana vaznining ~40%)
+- ~14 L (tana vaznining ~20%)
+- ~3,5 L (tana vaznining ~5%)
+- ~42 L (tana vaznining ~60%)
+E Tana vaznining ~60% i suv: ~40% (~28 L) hujayra içida, ~20% (~14 L) hujayradan taşqarida — undan ~10,5 L interstitsial suyuqlik, ~3,5 L plazma.
 
-Q u3 m | Qaysi ionlar asosan hujayra içidagi suyuqlikda (ICF) köp böladi?
-+ K⁺, Mg²⁺ va fosfat
-- Na⁺, Cl⁻ va HCO₃⁻
-- Ca²⁺ va Cl⁻
-- Na⁺ va glyukoza
-E ECF da Na⁺, Cl⁻, HCO₃⁻ köp; ICF da esa K⁺, Mg²⁺ va fosfat ustun.
+Q o11 m | Qaysi ion hujayra içida köp, hujayradan taşqari suyuqlikda esa kam?
++ Kaliy (K⁺)
+- Natriy (Na⁺)
+- Xlorid (Cl⁻)
+- Bikarbonat (HCO₃⁻)
+E Taşqarida Na⁺, Cl⁻ va HCO₃⁻ köp; içkarida K⁺ (~140 mmol/L), fosfatlar va oqsillar köp. Bu farqlarni membrana nasoslari uşlab turadi.
 
-Q u9 m | Baroreseptor refleksida arterial bosim oşganda nima yuz beradi?
-+ Vazomotor markaz tormozlanadi, simpatik faollik kamayadi va bosim pasayadi
+Q o20 m | Isitma boşlanişida harorat normadan yuqori bölsa ham odam nima uçun sovqotadi va titraydi?
++ Gipotalamus harorat uçun belgilangan qiymatni yuqoriga surgan, organizm haroratni yangi nuqtagaça kötarmoqda
+- Harorat boşqaruv tizimi butunlay işdan çiqqan
+- Teri tomirlari kengayib, issiqlik tez yöqolmoqda
+- Ter bezlari haddan taşqari köp ter ajratmoqda
+E Isitmada belgilangan qiymat (masalan, 39 °C ga) suriladi. Haqiqiy harorat undan past bölgani uçun organizm issiqlik hosil qiladi va uni tejaydi — sovqotiş, titraş.
+
+Q o54 m | Arterial bosim kötarilganda baroretseptor refleksi qanday javob beradi?
++ Vazomotor markaz simpatik faollikni kamaytiradi, yurak sekinlaşadi va tomirlar kengayadi
 - Simpatik faollik oşib, tomirlar torayadi
-- Yurak qisqariş kuçi oşadi
-- Nafas markazi qözğaladi va bosim pasayadi
-E Uyqu arteriyasi va aorta ravoğidagi çöziliş reseptorlari uzunçoq miyaga signal beradi → vazomotor markaz tormozlanadi → tomirlar kengayadi, yurak kuçi kamayadi → bosim pasayadi.
+- Yurak qisqariş kuçi va çastotasi oşadi
+- Buyraklar darhol suvni uşlab qola boşlaydi
+E Uyqu arteriyasi va aorta ravoğidagi baroretseptorlar çöziliş oşganini sezadi, uzunçoq miyaga impulslar köpayadi va vazomotor markaz simpatik faollikni pasaytiradi — bosim normaga qaytadi.
 
-Q u13 h | Bosim 100→175 mm Hg ga oşişi kerak bölgan holatda baroreseptorlar bilan u faqat 25 mm Hg ga oşdi. Tizimning kuçaytiriş koeffitsienti (gain) qança?
+Q o54 e | Ovqatdan keyin qonda glyukoza kötarilganda oşqozon osti bezining qaysi hujayralari javob beradi va qaysi gormonni ajratadi?
++ Beta-hujayralar — insulin
+- Alfa-hujayralar — glyukagon
+- Beta-hujayralar — glyukagon
+- Alfa-hujayralar — insulin
+E Glyukoza kötarilganda beta-hujayralar insulin ajratadi va glyukozaning muskul va yoğ hujayralariga kirişini kuçaytiradi; oç qolganda alfa-hujayralar glyukagon ajratadi.
+
+Q o81 h | Tizim işlamaganda bosim 60 mmHg ga kötarilardi, tizim işlaganda esa faqat 20 mmHg ga kötarildi. Kuçaytiriş koeffitsienti (gain) neçaga teng?
 + −2
 - −3
 - −0,5
-- −33
-E Gain = tuzatiş / qolgan xato = −50 / +25 = −2. Harorat nazoratining gain qiymati esa ≈ −33.
+- +2
+E Tuzatiş = 20 − 60 = −40 mmHg, qolgan xato = +20 mmHg. Gain = tuzatiş / xato = −40 / +20 = −2. Manfiy belgi manfiy teskari aloqani bildiradi.
 
-Q u13 e | Organizmdagi nazorat tizimlarining köpçiligi qaysi tamoyil asosida işlaydi?
-+ Manfiy qayta aloqa
-- Musbat qayta aloqa
-- Oldindan boşqariş (feed-forward)
-- Adaptiv nazorat
-E Köpçilik tizimlarda oğiş uni bartaraf etuvçi javobni çaqiradi — bu manfiy qayta aloqa.
+Q o88 m | Quyidagilardan qaysi biri organizm uçun foydali musbat teskari aloqaga misol?
++ Tuğruq paytida oksitotsin ajralişi va baçadon qisqarişlarining kuçayib boriş
+- Qon bosimining baroretseptorlar bilan boşqarilişi
+- CO₂ köpayganda nafasning çuqurlaşişi
+- Glyukoza kötarilganda insulin ajralişi
+E Musbat teskari aloqa dastlabki özgarişni kuçaytiradi. Baçadon böynining çözilişi oksitotsinni, oksitotsin esa qisqarişlarni kuçaytiradi — bu bola tuğilguniça davom etadi va keyin töxtaydi. Qolgan misollar manfiy teskari aloqa.
 
-Q u13 m | Quyidagilardan qaysi biri foydali musbat qayta aloqaga misol böladi?
-+ Tuğruq paytida baçadon böyni çözilişining qisqarişni kuçaytirişi
-- Baroreseptor refleksi
-- CO₂ oşganda nafasning tezlaşişi
-- Tana haroratining terlaş orqali tuşirilişi
-E Musbat qayta aloqaning foydali misollari: qon ivişi, tuğruq (baçadon böyni çözilişi → kuçliroq qisqariş) va nerv impulsidagi Na⁺ kanallarining oçilişi.
+Q o88 h | Odam tösatdan 2 L qon yöqotsa, nima uçun holat davolanmasa ölimga olib kelişi mumkin?
++ Musbat teskari aloqa ustun keladi: bosim tuşadi → koronar oqim kamayadi → yurak kuçsizlanadi → bosim yana tuşadi
+- Manfiy teskari aloqa haddan taşqari kuçayib, bosimni juda kötarib yuboradi
+- Qonning kislorod taşiş xususiyati butunlay yöqoladi
+- Baroretseptorlar yangi bosimga darhol moslaşib qoladi
+E 1 L yöqotişda manfiy teskari aloqa mexanizmlari ustun kelib odam tiklanadi. 2 L da esa “ayovsiz doira” — musbat teskari aloqa — nazoratdan çiqib ketadi.
 
-Q u9 h | Qondagi Ca²⁺ konsentratsiyasi me’yorning yarmidan pastga tuşsa qanday holat kuzatiladi?
-+ Tetaniya
-- Yurak depressiyasi
-- Falaj
-- Atsidoz
-E Table 1-1 böyiça: Ca²⁺ yarmidan pastda — tetaniya; K⁺ 1/3 dan pastda — falaj; K⁺ 2 baravardan oşsa — yurak depressiyasi.
+Q o98 m | Yugurişni boşlaşimiz bilan, muskullarda kislorod yetişmovçiligi paydo bölmasdan oldin yurak urişi va nafas tezlaşadi. Bu qanday boşqaruv?
++ Oldindan sozlovçi (feed-forward) boşqaruv
+- Manfiy teskari aloqa
+- Musbat teskari aloqa
+- Sutkalik (sirkad) ritm
+E Oldindan sozlovçi boşqaruvda miya kerakli özgarişni oldindan taxmin qilib, buyruqni xato yuzaga kelmasdan oldin beradi.
 
 @ch02
-Q u1 e | Hujayra energiyasining qança qismi mitoxondriyada ATP sifatida hosil böladi?
-+ >95%
-- ~50%
-- ~5%
-- ~75%
-E Hujayra energiyasining 95% dan ortiği mitoxondriyada hosil böladi; glikoliz 5% dan kamini beradi.
+Q o9 e | Hujayra membranasining asosini nima taşkil etadi?
++ Fosfolipidlarning qöş qavati
+- Kollagen tolalari
+- Bir qavat oqsil molekulalari
+- Glikogen donaçalari
+E Fosfolipidlarning gidrofil boşçalari taşqariga, gidrofob dumlari içkariga qaragan qöş qavat hosil qiladi; bu yoğli qatlam suvda eriydigan moddalarni deyarli ötkazmaydi.
 
-Q u7 m | Hujayra membranasining tarkibida qaysi komponent eng köp?
-+ Oqsil (~55%)
-- Fosfolipid (~55%)
-- Xolesterin (~40%)
-- Uglevod (~25%)
-E Membrana: 55% oqsil, 25% fosfolipid, 13% xolesterin, 4% boşqa lipid, 3% uglevod.
+Q o9 m | Nima uçun kislorod va CO₂ membrana orqali oson ötadi, glyukoza esa taşuvçisiz deyarli ötmaydi?
++ Kislorod va CO₂ yoğda eriydi va lipid qavatdan öta oladi, glyukoza esa suvda eriydi
+- Glyukoza molekulasi juda katta, uni heç qanday taşuvçi ötkaza olmaydi
+- Kislorod va CO₂ uçun membranada maxsus nasoslar bor
+- Glyukoza membrana oqsillariga yopişib qoladi
+E Membrananing örtasidagi yoğli qatlam yoğda eriydigan moddalarni (O₂, CO₂, spirt) oson ötkazadi, suvda eriydiganlarni (ionlar, glyukoza, moçevina) esa ötkazmaydi.
 
-Q u7 e | Qaysi moddalar lipid ikki qavati orqali oson ötadi?
-+ O₂, CO₂ va spirt kabi yoğda eruvçi moddalar
-- Ionlar va glyukoza
-- Moçevina va ionlar
-- Oqsillar
-E Lipid ikki qavati suvda eruvçi moddalarni (ionlar, glyukoza, moçevina) ötkazmaydi, yoğda eruvçilar (O₂, CO₂, spirt) esa oson ötadi.
+Q o28 m | Steroid gormonlar sintezi qaysi organellada boradi?
++ Silliq (agranulyar) endoplazmatik törda
+- Donador (granulyar) endoplazmatik törda
+- Lizosomalarda
+- Yadroçada
+E Silliq ER da lipidlar — fosfolipidlar, xolesterin va steroid gormonlar — sintezlanadi. Donador ER ribosomalarida esa oqsillar hosil böladi.
 
-Q u10 m | Silliq endoplazmatik törning asosiy vazifalaridan biri qaysi?
-+ Lipid sintezi va dori-zaharlarni zararsizlantiriş
-- Ribosomalar yordamida oqsil sintezi
-- Lizosomalarni hosil qiliş
-- ATP sintezi
-E Silliq ER lipid sintezlaydi, glikogen parçalovçi fermentlarga ega va dori-zaharlarni zararsizlantiradi. Oqsil sintezi donador ERda böladi.
+Q o48 m | Lizosoma fermentlari tasodifan sitoplazmaga çiqib qolsa, nima uçun hujayra darhol şikastlanmaydi?
++ Fermentlar kislotali muhitda (pH ~4,5–5) işlaydi, sitozolning neytral pH ida esa deyarli faol emas
+- Sitoplazmada ularni darhol parçalovçi proteazalar bor
+- Lizosoma fermentlari faqat bakteriyalarga ta’sir qiladi
+- Ular sitoplazmada darhol yadroga köçib ketadi
+E Lizosoma içidagi kislotali muhitni proton nasosi hosil qiladi; fermentlar aynan şu pH da eng faol. Sitozolning neytral muhiti hujayrani özini özi hazm qilişdan himoya qiladi.
 
-Q u10 m | Lizosomalar içidagi muhit pH qiymati taxminan qança?
-+ ~5
-- ~7,4
-- ~8
-- ~2
-E Lizosomalar 250–750 nm kattalikda, 40 gaça gidrolaza saqlaydi, içki pH ~5.
+Q o65 e | Mitoxondriya DNK si (mtDNK) nima uçun onadan irsiylanadi?
++ Zigotadagi mitoxondriyalar deyarli butunlay tuxum hujayradan ötadi
+- mtDNK faqat X xromosomada joylaşgan
+- Spermatozoidda DNK umuman bölmaydi
+- Ota mitoxondriyalari zigotada dominant emas
+E Zigotaning mitoxondriyalari tuxum hujayradan keladi, şuning uçun mitoxondrial kasalliklar (masalan, Leber neyropatiyasi, MELAS) onadan barça farzandlarga ötişi mumkin.
 
-Q u10 h | Içilgan spirtning taxminan yarmini atsetaldegidga aylantiradigan organella qaysi?
-+ Peroksisoma
-- Lizosoma
-- Golji apparati
-- Mitoxondriya
-E Peroksisomalar oksidazalar va katalaza (H₂O₂) yordamida zaharlarni oksidlaydi, içilgan spirtning ~yarmini atsetaldegidga aylantiradi.
+Q o65 h | Qönğir yoğ töqimasining mitoxondriyalari issiqlik hosil qilişi qanday mexanizmga asoslangan?
++ Ajratuvçi oqsil (termogenin) protonlarni ATP-sintazani çetlab matriksga qaytaradi
+- Ularda Krebs sikli fermentlari yöq
+- Ular ATP ni darhol ADP ga parçalab yuboradi
+- Elektron taşiş zanjiri kislorodsiz işlaydi
+E Protonlar ATP-sintaza orqali emas, termogenin orqali qaytgani uçun gradiyent energiyasi ATP emas, issiqlik bölib ajraladi — bu çaqaloqlarda tana haroratini saqlaşda muhim.
 
-Q u21 m | Pinotsitoz jarayonida qoplangan çuqurçalar ostida qaysi oqsil joylaşgan?
-+ Klatrin
-- Aktin
-- Dinein
-- Tubulin
-E Oqsil reseptorga boğlanadi → qoplangan çuqurçalar hosil böladi, ularning ostida klatrin joylaşgan → invaginatsiya → pufakça.
+Q o75 m | Kolxitsin, vinkristin va paklitaksel kabi dorilar hujayraning qaysi tuzilmasiga ta’sir qiladi?
++ Mikronayçalarga
+- Mikrofilamentlarga (aktin)
+- Oraliq filamentlarga (keratin)
+- Ribosomalarga
+E Bu dorilar tubulin va böliniş dukining işini buzadi: kolxitsin podagrada, vinkristin va paklitaksel saratonga qarşi kimyoterapiyada işlatiladi.
 
-Q u29 h | Harakatçan kiprikçaning tuzilişi qanday?
-+ 9+2 mikronayça (aksonema), harakatni dinein ta’minlaydi
-- 9+0 mikronayça, harakatni miozin ta’minlaydi
-- Aktin filamentlari töplami
-- 9 ta uçlik mikronayça (sentriola kabi)
-E Kiprikça 9+2 mikronayçadan iborat; dinein (ATPaza) qöllari qöşni dubletda "örmalab" egilişni hosil qiladi.
+Q o131 m | Bir molekula glyukoza töliq oksidlanganda taxminan qança ATP hosil böladi va ularning asosiy qismi qayerda sintezlanadi?
++ ~30–32 ta; 90% dan köpi mitoxondriyada
+- 2 ta; hammasi sitoplazmada
+- ~38 ta; hammasi sitoplazmada
+- ~10 ta; asosan yadroda
+E Glikoliz sitoplazmada sof 2 ATP beradi; Krebs sikli va oksidlovçi fosforlaniş mitoxondriyada qolgan ATP ning asosiy qismini hosil qiladi.
+
+Q o131 h | Sianid nima uçun juda tez halok qiladi?
++ Elektron taşiş zanjirining oxirgi fermenti — sitoxrom oksidazani bloklaydi va hujayralar kislorodni işlata olmaydi
+- Gemoglobinning kislorod biriktirişini butunlay töxtatadi
+- Glikoliz fermentlarini bloklaydi
+- Na⁺/K⁺ nasosini bevosita bloklaydi
+E Qonda kislorod yetarli bölsa ham, sianid ta’sirida hujayralar uni oksidlovçi fosforlanişda işlata olmaydi va ATP hosil bölişi keskin kamayadi.
+
+Q o158 m | Apoptozda nekrozdan farqli ravişda nima uçun yalliğlaniş bölmaydi?
++ Hujayra membrana bilan öralgan apoptotik tanaçalarga bölinadi va makrofaglar ularni tez yutadi; içidagi moddalar tökilmaydi
+- Apoptozda hujayra şişib yoriladi
+- Apoptoz faqat immun hujayralarida böladi
+- Apoptozda kaspazalar yalliğlaniş hujayralarini öldiradi
+E Nekrozda hujayra şişadi, membrana yoriladi va içidagi moddalar tökilib yalliğlaniş çaqiradi. Apoptoz esa tartibli, “sokin” ölim.
 
 @ch03
-Q u3 e | DNKda qaysi azotli asoslar özaro juftlaşadi?
-+ A–T va G–C
-- A–G va T–C
-- A–C va G–T
-- A–U va G–C
-E DNK zanjirlari orasida kuçsiz vodorod boğlari: adenin–timin, guanin–sitozin.
+Q o6 e | DNK da qaysi asoslar bir-biri bilan juftlaşadi?
++ A — T va G — C
+- A — G va T — C
+- A — U va G — C
+- A — C va G — T
+E DNK zanjirlari komplementar: adenin timin bilan (2 ta vodorod boği), guanin sitozin bilan (3 ta vodorod boği) juftlaşadi. RNK da timin örnida urasil böladi.
 
-Q u11 e | RNK DNKdan qanday farq qiladi?
-+ Ribozaga ega va timin örniga urasil bor
-- Dezoksiribozaga ega va urasil örniga timin bor
-- Ikki zanjirli va timin saqlaydi
-- Fosfat örniga sulfat saqlaydi
-E RNKda qand — riboza (qöşimça OH), timin örniga esa urasil böladi.
+Q o19 e | RNK DNK dan qaysi belgilari bilan farq qiladi?
++ Qandi riboza, timin örnida urasil bor, odatda bir zanjirli
+- Qandi dezoksiriboza, adenin örnida urasil bor, ikki zanjirli
+- Faqat yadroda bölişi, oqsil kodlamasligi
+- Guanin örnida inozin bor, halqasimon
+E RNK nukleotidlarida riboza va urasil bor, molekula odatda bir zanjirli.
 
-Q u11 m | Pre-mRNKdan intronlarni olib taşlaş jarayoni nima deyiladi?
-+ Splaysing
-- Translyatsiya
-- Replikatsiya
-- Metillaniş
-E Pre-mRNKdagi intronlar splaysing orqali olib taşlanadi, ekzonlar qoladi; buni snRNK boşqaradi.
+Q o24 m | Pre-mRNK yetilişida splaysing nima?
++ Intronlarning kesib taşlanişi va ekzonlarning bir-biriga ulanişi
+- 5′ uçiga qalpoqça qöşilişi
+- 3′ uçiga poli-A dum qöşilişi
+- mRNK ning ribosomaga birikişi
+E Splaysingni splaysosoma bajaradi. Muqobil splaysingda ekzonlar turliça birikib, bitta gendan bir neçta farqli oqsil hosil böladi.
 
-Q u17 h | Translyatsiyada har bir aminokislotani zanjirga qöşiş uçun neçta yuqori energiyali boğ sarflanadi?
-+ 4 ta
-- 1 ta
-- 2 ta
-- 8 ta
-E Aminokislotani faollaştirişga 2 ta, peptid boğ hosil qilişga yana 2 ta (GTP) — jami 4 ta yuqori energiyali boğ.
+Q o31 e | Qaysi kodon oqsil sintezini boşlaydi va qaysi aminokislotani kodlaydi?
++ AUG — metionin
+- UAA — metionin
+- UGA — triptofan
+- AUG — heç qaysi
+E AUG — start kodon, metioninni kodlaydi. UAA, UAG va UGA — stop kodonlar. 64 kodondan 61 tasi aminokislotalarni kodlaydi.
 
-Q u21 m | Bazal promotorning TATA box qismiga qaysi oqsil birinçi bölib boğlanadi?
-+ TATA-boğlovçi oqsil (TFIID kompleksi bilan)
-- RNK-polimeraza III
-- DNK-ligaza
-- Helikaza
-E Bazal promotor — TATA box (TATAAA); unga TATA-boğlovçi oqsil va TFIID kompleks boğlanadi, TFIIB esa RNK-polimeraza II ni boğlaydi.
+Q o36 m | Antibiotiklarning köpi (tetratsiklinlar, aminoglikozidlar, makrolidlar) nima uçun odam hujayralariga kam ta’sir qilib, bakteriyalarni yöq qiladi?
++ Ular bakteriya ribosomasini bloklaydi, u esa odam ribosomasidan tuzilişi böyiça farq qiladi
+- Ular faqat bakteriya DNK sini kesadi
+- Odam hujayralarida ribosoma bölmaydi
+- Ular bakteriya membranasidagi fosfolipidlarni eritadi
+E Bu antibiotiklar bakteriyalarda oqsil sintezini töxtatadi. Mitoxondriya ribosomalari bakteriyanikiga öxşagani uçun ba’zi nojöya ta’sirlar qisman şu bilan boğliq.
 
-Q u24 m | Hujayra hayot siklining qaysi bosqiçi eng köp vaqt oladi?
-+ Interfaza (>95% vaqt)
-- Mitoz
-- Metafaza
-- Telofaza
-E Hayot sikli 10–30 soat; mitoz ~30 min davom etadi, 95% dan ortiq vaqt interfazaga töğri keladi.
+Q o57 m | Gistonlar atsetillanganda gen faolligi qanday özgaradi?
++ Xromatin böşaşadi va genlar oson öqiladi (faollaşadi)
+- Xromatin ziçlaşadi va genlar öçadi
+- DNK ketma-ketligi özgarib, mutatsiya hosil böladi
+- Gen faolligiga ta’sir qilmaydi
+E Gistonlar atsetillanişi xromatinni böşaştirib, transkripsiyani yengillaştiradi. DNK metillanişi esa odatda genni öçiradi. Ikkalasi ham epigenetik mexanizm.
 
-Q u28 m | Telomerazalar qaysi hujayralarda faol böladi?
-+ Ilik va teri ildiz hujayralari, jinsiy hujayralar (saratonda ham)
-- Faqat neyronlarda
-- Barça yetuk somatik hujayralarda bir xil
-- Faqat eritrotsitlarda
-E Telomeraza ilik va teri ildiz hujayralari hamda jinsiy hujayralarda faol, saratonda patologik faollaşadi.
+Q o69 m | DNK şikastlanganda p53 oqsili hujayrani qanday himoya qiladi?
++ p21 ni faollaştirib siklni töxtatadi; şikast katta bölsa hujayrani apoptozga yönaltiradi
+- DNK polimerazani faollaştirib, bölinişni tezlaştiradi
+- Telomerazani faollaştiradi
+- Siklin D ni köpaytirib, hujayrani S fazasiga ötkazadi
+E p53 “genom qöriqçisi”: p21 CDK larni tormozlaydi va DNK ni ta’mirlaşga vaqt beradi; ta’mirlab bölmasa, hujayra apoptoz bilan yöq qilinadi.
 
-Q u28 h | Apoptozning nekrozdan asosiy farqi nimada?
-+ Kaspazalar bilan dasturlangan, hujayra qisqaradi va yalliğlaniş çaqirmaydi
-- Hujayra şişib yoriladi va yalliğlaniş böladi
-- Faqat bakteriya ta’sirida yuz beradi
-- Faqat embrionda kuzatiladi
-E Apoptozda kaspazalar kaskadi işlaydi, hujayra qisqaradi va makrofag yutadi — yalliğlanişsiz. Nekrozda hujayra şişib yoriladi va yalliğlaniş çaqiradi.
+Q o79 h | Nima uçun orqada qoluvçi zanjir uzluksiz emas, Okazaki fragmentlari bilan sintezlanadi?
++ DNK polimeraza faqat 5′ → 3′ yönalişda sintezlaydi, zanjirlar esa antiparallel
+- Bu zanjirda primaza işlamaydi
+- Bu zanjirda helikaza bölmaydi
+- Ligaza bu zanjirni uzib turadi
+E Yetakçi zanjir vilka oçilayotgan tomonga uzluksiz sintezlanadi; qarama-qarşi zanjir esa qisqa bölaklar bilan sintezlanadi va ular keyin ligaza bilan ulanadi.
+
+Q o99 m | Meyoz natijasida bitta hujayradan qanday hujayralar hosil böladi?
++ 4 ta gaploid (23 xromosomali), genetik jihatdan har xil hujayra
+- 2 ta diploid (46 xromosomali), bir xil hujayra
+- 4 ta diploid, bir xil hujayra
+- 2 ta gaploid, bir xil hujayra
+E Meyozda DNK bir marta nusxalanadi, hujayra esa ikki marta bölinadi. Krossingover va gomologlarning tasodifiy taqsimlanişi genetik xilma-xillik beradi.
+
+Q o125 h | Proto-onkogen va ösma supressor gen mutatsiyalarining asosiy farqi nimada?
++ Proto-onkogenni onkogenga aylantiriş uçun bitta nusxadagi faollaştiruvçi mutatsiya yetarli, supressor gen uçun esa ikkala nusxa işdan çiqişi kerak
+- Ikkalasi uçun ham faqat bitta nusxa mutatsiyasi yetarli
+- Supressor genlar faqat mitoxondriyada joylaşgan
+- Proto-onkogenlar faqat jinsiy hujayralarda uçraydi
+E Onkogen “bosilib qolgan gaz pedali”, işdan çiqqan supressor gen (p53, Rb) esa “buzilgan tormoz”. Saraton odatda bir neçta mutatsiyaning yillar davomida töplanişidan kelib çiqadi.
