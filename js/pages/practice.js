@@ -1,6 +1,6 @@
-import { h, icon, mount, toast, rid, emptyBox, confirmBox, fmtDate, inline, ring } from '../ui.js?v=mwv0pg5k';
-import { get, post, put } from '../api.js?v=mwv0pg5k';
-import { setDirty } from '../main.js?v=mwv0pg5k';
+import { h, icon, mount, toast, rid, emptyBox, confirmBox, fmtDate, inline, ring } from '../ui.js?v=mxgahv6j';
+import { get, post, put } from '../api.js?v=mxgahv6j';
+import { setDirty } from '../main.js?v=mxgahv6j';
 
 const pct = (a) => (a.percent === null || a.percent === undefined ? '—' : `${a.percent}%`);
 
@@ -139,7 +139,7 @@ export async function attempt({ el, params, navigate }) {
             h('li', {}, icon('layers'), h('span', {}, h('b', {}, 'Rejim: '), A.mode === 'exam' ? 'imtihon (javoblar oxirida)' : 'maşq (har savolni tekşiriş)')),
             h('li', {}, icon('target'), h('span', {}, 'Test ixtiyoriy'))),
           h('button', { type: 'button', class: 'btn primary lg block', style: { marginTop: '16px' }, onclick: submit }, icon('flag'), 'Yakunlaş')))),
-    h('div', { class: 'autosave' }, h('span', { class: 'row', style: { gap: '8px' } }, icon('cloud', 'sm'), saveState), h('span', {}, 'Manba: Guyton & Hall, 14-naşr · savollar tekşirilmagan')));
+    h('div', { class: 'autosave' }, h('span', { class: 'row', style: { gap: '8px' } }, icon('cloud', 'sm'), saveState), h('span', {}, 'Manba: iMedu bölimlari · savollar tekşirilmagan')));
   saveState.textContent = 'Javoblar avtomatik saqlanadi';
   draw();
 }
@@ -147,7 +147,7 @@ export async function attempt({ el, params, navigate }) {
 function srcLink(s) {
   if (!s) return null;
   const txt = `Manba: ${s.lessonTitle || (s.lessonId ? `${+s.lessonId.slice(2)}-bob` : '')}${s.printedPage ? `, kitob ${s.printedPage}-bet` : ''}${s.figure ? `, ${s.figure}` : ''}`;
-  return s.lessonId && s.topicId ? h('a', { href: `/topics/${s.topicId}/sections/${s.lessonId}?tab=${/-f\d+$/.test(s.blockId || '') ? 'uzfull' : 'simple'}${s.blockId ? `#${s.blockId}` : ''}` }, txt) : h('span', {}, txt);
+  return s.lessonId && s.topicId ? h('a', { href: `/topics/${s.topicId}/sections/${s.lessonId}?tab=${/-f\d+$/.test(s.blockId || '') ? 'uzfull' : /-o\d+$/.test(s.blockId || '') ? 'full' : 'simple'}${s.blockId ? `#${s.blockId}` : ''}` }, txt) : h('span', {}, txt);
 }
 
 const MEDAL = '<svg viewBox="0 0 120 140" width="140" height="160" aria-hidden="true"><path d="M38 78 22 134l22-10 12 18 14-52Z" fill="#14989B"/><path d="M82 78l16 56-22-10-12 18-14-52Z" fill="#0B6E73"/><circle cx="60" cy="56" r="46" fill="#E9B949"/><circle cx="60" cy="56" r="37" fill="#F5D16E" stroke="#D49B21" stroke-width="3"/><path d="m60 34 7 14 15 2-11 11 3 15-14-7-14 7 3-15-11-11 15-2Z" fill="#D49B21"/></svg>';

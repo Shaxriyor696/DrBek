@@ -1,8 +1,8 @@
 // Source-grounded AI chat widget, shared by the reader side panel and the assistant page.
-import { h, icon, mount, toast } from './ui.js?v=mwv0pg5k';
-import { get, post, streamPost } from './api.js?v=mwv0pg5k';
-import { openFigure } from './common.js?v=mwv0pg5k';
-import { navigate } from './main.js?v=mwv0pg5k';
+import { h, icon, mount, toast } from './ui.js?v=mxgahv6j';
+import { get, post, streamPost } from './api.js?v=mxgahv6j';
+import { openFigure } from './common.js?v=mxgahv6j';
+import { navigate } from './main.js?v=mxgahv6j';
 
 const QUICK = [['explain', 'Soddalaştir', 'zap'], ['example', 'Misol keltir', 'book'], ['term', 'Atamani izohla', 'file'], ['quiz', 'Savol ber', 'help']];
 
