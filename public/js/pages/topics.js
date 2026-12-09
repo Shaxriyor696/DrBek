@@ -96,7 +96,7 @@ export async function topic({ el, params, setTitle }) {
     ['lightbulb', 'Tuşuntirişlar', cov.summaryUz.found > 0],
     ['file', 'Asosiy atamalar', true],
     ['image', 'Rasmlar', cov.figures.included > 0],
-    ['book', 'Ma’lumot (UZ)', d.sections.some((s) => s.translation)],
+    ['book', 'Ma’lumot (UZ)', d.sections.some((s) => s.translation || s.own)],
     ['test', 'Test', d.topicQuestionCount > 0],
     ['layers', 'Manbalar', d.books.length > 0],
   ];

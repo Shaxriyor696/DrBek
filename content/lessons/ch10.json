@@ -4,24 +4,16 @@
  "order": 2,
  "titleUz": "Yurakning ritmik qözğalişi",
  "titleOriginal": "Rhythmical Excitation of the Heart",
- "subtitle": "*Rhythmical Excitation of the Heart* · III bölim · PDF 123–129 (kitob 118–124)",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (10), Boron (21), Costanzo (4), Netter (3)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 10,
   "unit": "III",
-  "pdfPages": [
-   123,
-   129
-  ],
-  "printedPages": [
-   118,
-   124
-  ],
-  "notesFile": "guyton-notes/ch10-rhythmical-excitation-of-the-heart.md",
-  "summaryFile": "guyton-notes/summaries/ch10.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (10), Boron (21), Costanzo (4), Netter (3)"
  },
  "pdfPages": [
   123,
@@ -33,170 +25,134 @@
  ],
  "outline": [
   {
-   "level": 1,
-   "title": "Specialized Excitatory and Conductive System of the Heart",
-   "pdfPage": 123,
-   "printedPage": "118",
-   "id": "ch10-h-specialized-excitatory-and-conductive-system-of-the-heart"
+   "level": 2,
+   "title": "Yurakning özini özi qözğatiş tizimi",
+   "id": "ch10-yurakning-o-zini-o-zi-qo-zg-atis-tizimi"
   },
   {
    "level": 2,
-   "title": "Sinus (Sinoatrial) Node",
-   "pdfPage": 123,
-   "printedPage": "118",
-   "id": "ch10-h-sinus-sinoatrial-node"
+   "title": "Ötkazuvçi tizimning qismlari",
+   "id": "ch10-o-tkazuvc-i-tizimning-qismlari"
   },
   {
    "level": 2,
-   "title": "AUTOMATIC ELECTRICAL RHYTHMICITYOF THE SINUS FIBERS",
-   "pdfPage": 123,
-   "printedPage": "118",
-   "id": "ch10-h-automatic-electrical-rhythmicityof-the-sinus-fibers"
-  },
-  {
-   "level": 3,
-   "title": "Mechanism of Sinus Nodal Rhythmicity",
-   "pdfPage": 123,
-   "printedPage": "118",
-   "id": "ch10-h-mechanism-of-sinus-nodal-rhythmicity"
-  },
-  {
-   "level": 3,
-   "title": "Leakiness of Sinus Nodal Fibers to Sodium and Calcium Causes Self-Excitation",
-   "pdfPage": 124,
-   "printedPage": "119",
-   "id": "ch10-h-leakiness-of-sinus-nodal-fibers-to-sodium-and-calcium-causes"
+   "title": "Sinus tugun",
+   "id": "ch10-sinus-tugun"
   },
   {
    "level": 2,
-   "title": "INTERNODAL AND INTERATRIAL PATHWAYS TRANSMIT CARDIAC IMPULSES THROUGH THE ATRIA",
-   "pdfPage": 125,
-   "printedPage": "120",
-   "id": "ch10-h-internodal-and-interatrial-pathways-transmit-cardiac-impulse"
+   "title": "Sinus tugun tolalarining avtomatik ritmikligi",
+   "id": "ch10-sinus-tugun-tolalarining-avtomatik-ritmikligi"
+  },
+  {
+   "level": 3,
+   "title": "Tinçlik potensiali kamroq manfiy",
+   "id": "ch10-tinc-lik-potensiali-kamroq-manfiy"
+  },
+  {
+   "level": 3,
+   "title": "Sekin diastolik depolyarizatsiya",
+   "id": "ch10-sekin-diastolik-depolyarizatsiya"
+  },
+  {
+   "level": 3,
+   "title": "Nima uçun tola doimiy depolyarizatsiyalangan holda qolmaydi?",
+   "id": "ch10-nima-uc-un-tola-doimiy-depolyarizatsiyalangan-holda-qolmaydi"
   },
   {
    "level": 2,
-   "title": "THE ATRIOVENTRICULAR NODE DELAYS IMPULSE CONDUCTION FROM THE ATRIA TO THE VENTRICLES",
-   "pdfPage": 125,
-   "printedPage": "120",
-   "id": "ch10-h-the-atrioventricular-node-delays-impulse-conduction-from-the"
-  },
-  {
-   "level": 3,
-   "title": "Cause of the Slow Conduction",
-   "pdfPage": 125,
-   "printedPage": "120",
-   "id": "ch10-h-cause-of-the-slow-conduction"
+   "title": "Impulsning bölmaçalar böylab tarqalişi",
+   "id": "ch10-impulsning-bo-lmac-alar-bo-ylab-tarqalis-i"
   },
   {
    "level": 2,
-   "title": "RAPID TRANSMISSION OF THE CARDIAC IMPULSE IN THE VENTRICULAR PURKINJE SYSTEM",
-   "pdfPage": 125,
-   "printedPage": "120",
-   "id": "ch10-h-rapid-transmission-of-the-cardiac-impulse-in-the-ventricular"
-  },
-  {
-   "level": 3,
-   "title": "The A-V Bundle Is Normally a One-Way Conduction Path",
-   "pdfPage": 126,
-   "printedPage": "121",
-   "id": "ch10-h-the-a-v-bundle-is-normally-a-one-way-conduction-path"
-  },
-  {
-   "level": 3,
-   "title": "Distribution of the Purkinje Fibers in the Ventricles—Left and Right Bundle Branches",
-   "pdfPage": 126,
-   "printedPage": "121",
-   "id": "ch10-h-distribution-of-the-purkinje-fibers-in-the-ventricles-left-a"
+   "title": "AV tugun: impulsning keçikişi",
+   "id": "ch10-av-tugun-impulsning-kec-ikis-i"
   },
   {
    "level": 2,
-   "title": "TRANSMISSION OF THE CARDIAC IMPULSE IN THE VENTRICULAR MUSCLE",
-   "pdfPage": 126,
-   "printedPage": "121",
-   "id": "ch10-h-transmission-of-the-cardiac-impulse-in-the-ventricular-muscl"
+   "title": "Purkinye tizimida tez ötkaziş",
+   "id": "ch10-purkinye-tizimida-tez-o-tkazis"
+  },
+  {
+   "level": 3,
+   "title": "AV tutam faqat bir tomonga ötkazadi",
+   "id": "ch10-av-tutam-faqat-bir-tomonga-o-tkazadi"
+  },
+  {
+   "level": 3,
+   "title": "Purkinye tolalarining qorinçalarda tarqalişi",
+   "id": "ch10-purkinye-tolalarining-qorinc-alarda-tarqalis-i"
   },
   {
    "level": 2,
-   "title": "SUMMARY OF THE SPREAD OF THE CARDIAC IMPULSE THROUGH THE HEART",
-   "pdfPage": 126,
-   "printedPage": "121",
-   "id": "ch10-h-summary-of-the-spread-of-the-cardiac-impulse-through-the-hea"
-  },
-  {
-   "level": 1,
-   "title": "CONTROL OF EXCITATION ANDCONDUCTIONIN THE HEART",
-   "pdfPage": 127,
-   "printedPage": "122",
-   "id": "ch10-h-control-of-excitation-andconductionin-the-heart"
+   "title": "Impulsning qorinça muskulida tarqalişi",
+   "id": "ch10-impulsning-qorinc-a-muskulida-tarqalis-i"
   },
   {
    "level": 2,
-   "title": "The Sinus Node is the Normal Pacemaker of the Heart",
-   "pdfPage": 127,
-   "printedPage": "122",
-   "id": "ch10-h-the-sinus-node-is-the-normal-pacemaker-of-the-heart"
+   "title": "Impuls tarqalişining umumiy manzarasi",
+   "id": "ch10-impuls-tarqalis-ining-umumiy-manzarasi"
   },
   {
    "level": 3,
-   "title": "Abnormal Pacemakers—Ectopic Pacemaker",
-   "pdfPage": 127,
-   "printedPage": "122",
-   "id": "ch10-h-abnormal-pacemakers-ectopic-pacemaker"
+   "title": "Turli joylardagi harakat potensiallari",
+   "id": "ch10-turli-joylardagi-harakat-potensiallari"
   },
   {
    "level": 2,
-   "title": "ROLE OF THE PURKINJE SYSTEM IN CAUSING SYNCHRONOUS CONTRACTION OF THE VENTRICULAR MUSCLE",
-   "pdfPage": 127,
-   "printedPage": "122",
-   "id": "ch10-h-role-of-the-purkinje-system-in-causing-synchronous-contracti"
+   "title": "Sinus tugun — normal pacemaker",
+   "id": "ch10-sinus-tugun-normal-pacemaker"
+  },
+  {
+   "level": 3,
+   "title": "Ektopik pacemaker",
+   "id": "ch10-ektopik-pacemaker"
+  },
+  {
+   "level": 3,
+   "title": "AV blokada va Stoks–Adams sindromi",
+   "id": "ch10-av-blokada-va-stoks-adams-sindromi"
   },
   {
    "level": 2,
-   "title": "SYMPATHETIC AND PARASYMPATHETIC NERVES CONTROL HEART RHYTHMICITY AND IMPULSE CONDUCTION BY THE CARDIAC NERVES",
-   "pdfPage": 128,
-   "printedPage": "123",
-   "id": "ch10-h-sympathetic-and-parasympathetic-nerves-control-heart-rhythmi"
+   "title": "Purkinye tizimi va qorinçalarning bir vaqtda qisqarişi",
+   "id": "ch10-purkinye-tizimi-va-qorinc-alarning-bir-vaqtda-qisqaris-i"
+  },
+  {
+   "level": 2,
+   "title": "Vegetativ nervlar yurak ritmi va ötkazişini boşqaradi",
+   "id": "ch10-vegetativ-nervlar-yurak-ritmi-va-o-tkazis-ini-bos-qaradi"
   },
   {
    "level": 3,
-   "title": "Parasympathetic (Vagal) Stimulation Slows the Cardiac Rhythm and Conduction",
-   "pdfPage": 128,
-   "printedPage": "123",
-   "id": "ch10-h-parasympathetic-vagal-stimulation-slows-the-cardiac-rhythm-a"
+   "title": "Parasimpatik (adaşgan nerv) ta’siri",
+   "id": "ch10-parasimpatik-adas-gan-nerv-ta-siri"
   },
   {
    "level": 3,
-   "title": "Mechanism of the Vagal Effects",
-   "pdfPage": 128,
-   "printedPage": "123",
-   "id": "ch10-h-mechanism-of-the-vagal-effects"
+   "title": "Simpatik ta’sir",
+   "id": "ch10-simpatik-ta-sir"
   },
   {
-   "level": 3,
-   "title": "Sympathetic Stimulation Increases the Cardiac Rhythm and Conduction",
-   "pdfPage": 128,
-   "printedPage": "123",
-   "id": "ch10-h-sympathetic-stimulation-increases-the-cardiac-rhythm-and-con"
+   "level": 2,
+   "title": "Xulosa",
+   "id": "ch10-xulosa"
   },
   {
-   "level": 3,
-   "title": "Mechanism of the Sympathetic Effect",
-   "pdfPage": 128,
-   "printedPage": "123",
-   "id": "ch10-h-mechanism-of-the-sympathetic-effect"
+   "level": 2,
+   "title": "Özingizni tekşiring",
+   "id": "ch10-o-zingizni-teks-iring"
   }
  ],
  "objectives": [
-  "Tizim tarkibi (Fig. 10-1)",
-  "Sinus tuguni",
-  "Bo‘lmachalar orqali o‘tkazish",
-  "A-V tugun — kechiktirish",
-  "Purkinye tizimi",
-  "Qorincha muskuli bo‘ylab",
-  "Sinus tuguni — me’yoriy ritm yetakchisi",
-  "Purkinye tizimi va sinxron qisqarish",
-  "Avtonom nazorat"
+  "Yurakning qözğatuvçi va ötkazuvçi tizimi qismlarini va joylaşuvini biliş",
+  "Sinus tugun tolasining özini özi qözğatişini (sekin diastolik depolyarizatsiya) va uning ion toklarini tuşuntiriş",
+  "Impulsning bölmaçalar, AV tugun, His–Purkinye tizimi va qorinça muskuli böylab tarqaliş vaqtlarini biliş",
+  "AV tugundagi keçikişning sababi va ahamiyatini tuşuntiriş",
+  "Nima uçun sinus tugun normal pacemaker ekanini va ektopik pacemaker tuşunçasini tuşuntiriş",
+  "Purkinye tizimining qorinçalarni bir vaqtda qisqartirişdagi rolini biliş",
+  "Simpatik va parasimpatik nervlarning yurak ritmi va ötkazuvçanligiga ta’sirini tuşuntiriş"
  ],
  "blocks": {
   "simple": [
@@ -204,1190 +160,1323 @@
     "type": "heading",
     "level": 2,
     "text": "Asosiy ğoya",
-    "id": "ch10-s-0-asosiy-goya",
-    "bid": "ch10-u0"
+    "id": "ch10-asosiy-g-oya",
+    "bid": "ch10-s0"
    },
    {
     "type": "paragraph",
-    "text": "Yurak kuniga ~100 000, umr böyi ~3 mlrd marta qisqaradi. Maxsus tizim (1) ritmik impuls hosil qiladi va (2) uni tez ötkazadi: bölmaçalar qorinçalardan ~1/6 s oldin qisqaradi, qorinçaning barça qismlari deyarli bir vaqtda qisqaradi. Bu tizim ayniqsa işemiyadan şikastlanadi → aritmiyalar.",
-    "bid": "ch10-u1"
+    "text": "Yurak özini özi qözğatadi. Impuls **sinus tugun**da hosil böladi va maxsus ötkazuvçi tizim orqali yurak böylab tarqaladi.",
+    "bid": "ch10-s1"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Tizim tarkibi (Fig. 10-1)",
-    "id": "ch10-s-2-tizim-tarkibi-fig-10-1",
-    "bid": "ch10-u2"
+    "text": "Ötkazuvçi tizim",
+    "id": "ch10-o-tkazuvc-i-tizim",
+    "bid": "ch10-s2"
    },
    {
     "type": "paragraph",
-    "text": "**Sinus (S-A) tuguni** → **tugunlararo yöllar** → **A-V tugun** (keçiktiradi) → **A-V tutami** → **öng va çap oyoqçalar** → **Purkinye tolalari**.",
-    "bid": "ch10-u3"
+    "text": "**SA tugun** → tugunlararo yöllar → **AV tugun** (keçikiş) → **His tutami** → öng va çap oyoqçalar → **Purkinye tolalari**.",
+    "bid": "ch10-s3"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-10-01",
-    "bid": "ch10-u4"
+    "imageId": "r-ch10-01",
+    "bid": "ch10-s4"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Sinus tuguni (p.123–125)",
-    "pdfPages": [
-     123,
-     125
-    ],
-    "id": "ch10-s-5-sinus-tuguni-p-123-125",
-    "bid": "ch10-u5"
+    "text": "Sinus tugun nima uçun özi qözğaladi?",
+    "id": "ch10-sinus-tugun-nima-uc-un-o-zi-qo-zg-aladi",
+    "bid": "ch10-s5"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Öng bölmaçaning yuqori orqa-yon devorida, yuqori kovak vena oğzidan sal pastda; ~3 mm eni, 15 mm uzunligi, 1 mm qalinligi. Tolalari 3–5 µm (bölmaça tolasi 10–15 µm), qisqaruvçi iplar deyarli yöq; bölmaça tolalariga bevosita ulangan.",
+      "text": "Tinçlik potensiali **−55…−60 mV** (qorinçada −90).",
       "depth": 0
      },
      {
-      "text": "**Tinçlik potensiali −55...−60 mV** (qorinça tolasida −85...−90): membrana Na⁺ va Ca²⁺ ga “sizuvçan”.",
+      "text": "Membrana Na⁺ va Ca²⁺ ni ötkazib turadi: **I_f** (“ğalati” tok) → potensial sekin kötariladi (**sekin diastolik depolyarizatsiya**).",
       "depth": 0
      },
      {
-      "text": "−55 mV da **tez Na⁺ kanallari inaktivlangan** (bir neça ms dan köp −55 dan musbatroq bölsa inaktivatsiya darvozalari yopiq qoladi) → AP faqat sekin **L-tip Ca²⁺ (Na⁺-Ca²⁺) kanallari** bilan → AP sekin kötariladi va sekin qaytadi (Fig. 10-2).",
+      "text": "**−40 mV** böğada L-tip Ca²⁺ kanallari oçiladi → harakat potensiali.",
       "depth": 0
      },
      {
-      "text": "**Öz-özidan qözğaliş**: Na⁺ ning içkariga **“funny” toki** → diastolada potensial asta kötariladi → ~**−40 mV** (bösağa) da L-tip Ca²⁺ kanallari faollaşib AP.",
-      "depth": 0
-     },
-     {
-      "text": "Doimiy depolyarizatsiya bölmasligi sababi: L-tip kanallar 100–150 ms da inaktivlanadi va bir vaqtda köp K⁺ kanallari oçiladi → repolyarizatsiya; K⁺ kanallari yana bir neça öndan bir soniya oçiq — **giperpolyarizatsiya** (−55...−60 mV). Keyin K⁺ kanallari asta yopilib, Na⁺/Ca²⁺ sizişi ustun keladi → yana bösağaga → sikl takrorlanadi.",
+      "text": "K⁺ çiqadi → repolyarizatsiya → yana boşidan.",
       "depth": 0
      }
     ],
-    "bid": "ch10-u6"
+    "bid": "ch10-s6"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-10-02",
-    "bid": "ch10-u7"
+    "imageId": "r-ch10-02",
+    "bid": "ch10-s7"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Bölmaçalar orqali ötkaziş (p.125)",
-    "pdfPages": [
-     125,
-     125
-    ],
-    "id": "ch10-s-8-bolmachalar-orqali-otkazish-p-125",
-    "bid": "ch10-u8"
+    "text": "Vaqtlar",
+    "id": "ch10-vaqtlar",
+    "bid": "ch10-s8"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Bölmaça muskulida ~0,3 m/s; maxsus tolali tasmalarda ~1 m/s: **oldingi bölmaçalararo tasma (Baçman tutami)** — çap bölmaçaga; **oldingi, örta va orqa tugunlararo yöllar** — A-V tugunga.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch10-u9"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "A-V tugun — keçiktiriş (p.125, Fig. 10-3)",
-    "pdfPages": [
-     125,
-     125
-    ],
-    "id": "ch10-s-10-a-v-tugun-kechiktirish-p-125-fig-10-3",
-    "bid": "ch10-u10"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Öng bölmaça orqa devorida, trikuspidal klapan orqasida.",
+      "text": "Impuls AV tugunga **0,03 s** da yetadi.",
       "depth": 0
      },
      {
-      "text": "Vaqtlar (sinus tugunidan): A-V tugunga ~0,03 s; tugunning özida +0,09 s; A-V tutamining teşib ötuvçi qismida +0,04 s → A-V tizimida jami ~0,13 s; umumiy keçikiş ~**0,16 s** qorinçalarning qisqaruvçi muskuliga yetgunça.",
+      "text": "AV tugun va tutamda keçikiş ~0,13 s → qorinçalarga **0,16 s** da.",
       "depth": 0
      },
      {
-      "text": "Sabab: ketma-ket hujayralar orasida **tirqişli birikmalar soni kam** → ion ötişiga katta qarşilik.",
+      "text": "Keçikiş sababi — **tirqişli birikmalar kam**; maqsadi — bölmaçalar qorinçalarni töldirib ulguradi.",
+      "depth": 0
+     },
+     {
+      "text": "Purkinye tolalari **1,5–4 m/s** — barça qorinça ~0,06 s da qözğaladi → **sinxron qisqariş**.",
       "depth": 0
      }
     ],
-    "bid": "ch10-u11"
+    "bid": "ch10-s9"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-10-03",
-    "bid": "ch10-u12"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Purkinye tizimi (p.125–126)",
-    "pdfPages": [
-     125,
-     126
-    ],
-    "id": "ch10-s-13-purkinye-tizimi-p-125-126",
-    "bid": "ch10-u13"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Juda yirik tolalar (qorinça tolasidan ham katta); tezlik **1,5–4,0 m/s** — oddiy qorinça muskulidan ~6, ba’zi A-V tugun tolalaridan ~150 baravar tez; sabab — interkalyar disklardagi tirqişli birikmalarning juda yuqori ötkazuvçanligi. Miofibrillalari kam.",
-      "depth": 0
-     },
-     {
-      "text": "**A-V tutami — bir tomonlama yöl**: qorinçadan bölmaçaga teskari ötkazmaydi; boşqa joylarda bölmaça va qorinça **uzluksiz fibroz tösiq** bilan ajralgan. Kamdan-kam **qöşimça yöl** (anomal muskul köprigi) — re-entry va jiddiy aritmiyalar.",
-      "depth": 0
-     },
-     {
-      "text": "Tutam qorinçalararo tösiq böylab çöqqi tomon 5–15 mm tuşib, öng va çap oyoqçalarga bölinadi (endokard ostida), çöqqiga, söng atrofdan asos tomon qaytadi; uçlari muskul qalinligining ~1/3 gaça kiradi. Oyoqçalardan Purkinye uçlarigaça ~**0,03 s**.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch10-u14"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Qorinça muskuli böylab (p.126)",
-    "pdfPages": [
-     126,
-     126
-    ],
-    "id": "ch10-s-15-qorincha-muskuli-boylab-p-126",
-    "bid": "ch10-u15"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "0,3–0,5 m/s (Purkinyening 1/6). Muskul qöş spiral bölib öralgani uçun impuls sirtga qiyşiq boradi; endokarddan epikardga yana ~0,03 s.",
-      "depth": 0
-     },
-     {
-      "text": "Fig. 10-4: impulsning yurak qismlarida paydo böliş vaqtlari — EKG ni tuşuniş uçun biliş şart.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch10-u16"
+    "imageId": "r-ch10-03",
+    "bid": "ch10-s10"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-10-04",
-    "bid": "ch10-u17"
+    "imageId": "r-ch10-04",
+    "bid": "ch10-s11"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Sinus tuguni — me’yoriy ritm yetakçisi (p.127)",
-    "pdfPages": [
-     127,
-     127
+    "text": "Pacemaker ierarxiyasi",
+    "id": "ch10-pacemaker-ierarxiyasi",
+    "bid": "ch10-s12"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Pacemaker",
+     "Ritm"
     ],
-    "id": "ch10-s-18-sinus-tuguni-meyoriy-ritm-yetakchisi-p-127",
-    "bid": "ch10-u18"
+    "rows": [
+     [
+      "SA tugun",
+      "70–80/min"
+     ],
+     [
+      "AV tugun",
+      "40–60/min"
+     ],
+     [
+      "Purkinye",
+      "15–40/min"
+     ]
+    ],
+    "bid": "ch10-s13"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Içki çastotalar: sinus tuguni **70–80**/min, A-V tugun **40–60**, Purkinye **15–40**. Sinus tuguni tezroq bölgani uçun boşqalarini öz bösağasiga yetmasdan oldin razryadlaydi.",
+      "text": "Eng tez pacemaker ritmni belgilaydi.",
       "depth": 0
      },
      {
-      "text": "**Ektopik pacemaker** — boşqa joy sinus tugunidan tezroq bölsa (A-V tugun, Purkinye, kamdan-kam bölmaça/qorinça muskuli) → qisqariş ketma-ketligi buziladi, pompa susayadi.",
+      "text": "Boşqa joydagi pacemaker — **ektopik**.",
       "depth": 0
      },
      {
-      "text": "**A-V blokada**: bölmaçalar sinus ritmida, qorinçalar Purkinye ritmida 15–40/min. Tösatdan blokadada Purkinye tolalari “overdrive” bilan bostirilgani uçun 5–20 s ritm boşlamaydi → 4–5 s dan keyin huşdan ketiş — **Stoks-Adams sindromi**; uzoq bölsa ölim.",
+      "text": "Tösatdan AV blokada → qorinçalar 5–20 s töxtaydi → huşdan ketiş (**Stoks–Adams**).",
       "depth": 0
      }
     ],
-    "bid": "ch10-u19"
+    "bid": "ch10-s14"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Purkinye tizimi va sinxron qisqariş (p.127–128)",
-    "pdfPages": [
-     127,
-     128
-    ],
-    "id": "ch10-s-20-purkinye-tizimi-va-sinxron-qisqarish-p-127-128",
-    "bid": "ch10-u20"
-   },
-   {
-    "type": "paragraph",
-    "text": "Birinçi va oxirgi qorinça tolasi orasidagi farq atigi 0,03–0,06 s → ikkala qorinça deyarli bir vaqtda (~0,3 s) qisqaradi. Sekin ötkazişda pompa 20–30% kamayadi; **implantatsiya qilinadigan resinxronizatsiya qurilmalari** kattalaşgan, zaif yurakda bölmaça va ikkala qorinça vaqtini tiklaydi.",
-    "bid": "ch10-u21"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Avtonom nazorat (p.128–129)",
-    "pdfPages": [
-     128,
-     129
-    ],
-    "id": "ch10-s-22-avtonom-nazorat-p-128-129",
-    "bid": "ch10-u22"
+    "text": "Nervlar",
+    "id": "ch10-nervlar",
+    "bid": "ch10-s15"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Vagus** asosan S-A va A-V tugunlarga, kamroq bölmaçalarga, qorinçalarga juda kam; **simpatik** — barça qismlarga, ayniqsa qorinça muskuliga.",
+      "text": "**Adaşgan nerv** (atsetilxolin): K⁺ çiqadi → giperpolyarizatsiya → ritm ↓, AV ötkaziş ↓.",
       "depth": 0
      },
      {
-      "text": "**Vagus (ACh)**: sinus ritmini sekinlaştiradi, A-V ötişni pasaytiradi. Kuçsiz–örtaça stimul çastotani yarmigaça; kuçli stimul sinus tugunini töxtatadi yoki A-V ni töliq tösadi → qorinçalar 5–20 s töxtaydi, keyin Purkinye (köpinça tösiq qismi) 15–40/min — **qorinça “qoçişi”**. Mexanizm: ACh K⁺ ötkazuvçanligini oşiradi → **giperpolyarizatsiya**: sinus tugunida −65...−75 mV (me’yor −55...−60) → bösağaga yetiş uzoqlaşadi; A-V tugunda xavfsizlik omili kamayadi → keçikiş yoki blok.",
-      "depth": 0
-     },
-     {
-      "text": "**Simpatik (noradrenalin → β1-adrenoreseptorlar)**: sinus razryadini tezlaştiradi; barça qismlarda ötkaziş va qözğaluvçanlikni oşiradi; bölmaça va qorinça qisqariş kuçini keskin oşiradi. Maksimal stimul çastotani deyarli 3 baravar, kuçni 2 baravargaça oşiradi. Mexanizm (taxminan): Na⁺ va Ca²⁺ ötkazuvçanligi ↑ → sinus tugunida diastolik potensial tezroq kötariladi; A-V da ötiş vaqti qisqaradi; Ca²⁺ ning ortişi qisqariş kuçini oşiradi.",
+      "text": "**Simpatik** (noradrenalin, β₁): Na⁺ va Ca²⁺ ↑ → ritm ↑, ötkaziş ↑, kuç ↑.",
       "depth": 0
      }
     ],
-    "bid": "ch10-u23"
+    "bid": "ch10-s16"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch10-06",
+    "bid": "ch10-s17"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch10-s-24-bogliqlik",
-    "bid": "ch10-u24"
+    "text": "Klinik nuqtalar",
+    "id": "ch10-klinik-nuqtalar",
+    "bid": "ch10-s18"
    },
    {
-    "type": "paragraph",
-    "text": "Yurak AP va plato → 9-bob; EKG → 11–12-boblar; aritmiyalar, bloklar, re-entry → 13-bob; avtonom reseptorlar → 61-bob.",
-    "bid": "ch10-u25"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**WPW sindromi** — qöşimça yöl: PR qisqa, delta tölqini.",
+      "depth": 0
+     },
+     {
+      "text": "**Kardiostimulyator** — töliq AV blokadada.",
+      "depth": 0
+     },
+     {
+      "text": "**β-blokatorlar** — ritmni sekinlaştiradi; **atropin** — tezlaştiradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-s19"
    }
   ],
   "full": [
    {
-    "type": "paragraph",
-    "text": "The human heart has a special system for rhythmic self-excitation and repetitive contraction approximately 100,000 times each day or 3 billion times in the average human lifetime. This impressive feat is performed by a system that does the following: (1) generates electrical impulses to initiate rhythmical contraction of the heart muscle; and (2) conducts these impulses rapidly through the heart. When this system functions normally, the atria contract about one-sixth of a second ahead of ventricular contraction, which allows filling of the ventricles before they pump blood through the lungs and peripheral circu lation. Another especially important feature of the system is that it allows all portions of the ventricles to contract almost simultaneously, which is essential for the most effective pressure generation in the ventricular chambers.",
-    "pdfPage": 123,
-    "bid": "ch10-f0"
+    "type": "heading",
+    "level": 2,
+    "text": "Yurakning özini özi qözğatiş tizimi",
+    "id": "ch10-yurakning-o-zini-o-zi-qo-zg-atis-tizimi",
+    "bid": "ch10-o0"
    },
    {
     "type": "paragraph",
-    "text": "This rhythmical and conductive system of the heart is susceptible to damage by heart disease, especially by ischemia resulting from inadequate coronary blood flow. The effect is often a bizarre heart rhythm or an abnor mal sequence of contraction of the heart chambers, and the pumping effectiveness of the heart can be affected severely, even to the extent of causing death.",
-    "pdfPage": 123,
-    "bid": "ch10-f1"
+    "text": "Inson yuragi kuniga taxminan **100 000** marta, butun umr davomida esa örtaça **3 milliard** marta qisqaradi. Buni maxsus tizim ta’minlaydi. U:",
+    "bid": "ch10-o1"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "yurak muskulining ritmik qisqarişini boşlaydigan **elektr impulslarini hosil qiladi**;",
+      "depth": 0
+     },
+     {
+      "text": "bu impulslarni yurak böylab **tez ötkazadi**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o2"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tizim normal işlaganda bölmaçalar qorinçalardan taxminan **1/6 soniya oldin** qisqaradi. Bu qorinçalarga qonni öpkalar va tanaga haydaşdan oldin töliş imkonini beradi. Tizimning yana bir muhim xususiyati — u qorinçalarning **barça qismlarini deyarli bir vaqtda** qisqartiradi; bu qorinça kameralarida eng samarali bosim hosil qiliş uçun zarur.",
+    "bid": "ch10-o3"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu ritmik va ötkazuvçi tizim yurak kasalliklarida, ayniqsa koronar qon oqimi yetişmasligidan kelib çiqadigan **işemiyada** oson şikastlanadi. Natijada ğayrioddiy ritm yoki kameralar qisqarişining notöğri ketma-ketligi paydo böladi va yurakning haydaş samaradorligi keskin, hatto ölimga olib keladigan darajada pasayişi mumkin.",
+    "bid": "ch10-o4"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "SPECIALIZED EXCITATORY AND CONDUCTIVE SYSTEM OF THE HEART",
-    "pdfPage": 123,
-    "id": "ch10-h-specialized-excitatory-and-conductive-system-of-the-heart",
-    "bid": "ch10-f2"
+    "text": "Ötkazuvçi tizimning qismlari",
+    "id": "ch10-o-tkazuvc-i-tizimning-qismlari",
+    "bid": "ch10-o5"
    },
    {
-    "type": "paragraph",
-    "text": "**Figure 10-1** shows the specialized excitatory and con ductive system of the heart that controls cardiac con tractions. The figure shows the sinus node (also called sinoatrial [S-A] node), in which the normal rhythmical impulses are generated; the internodal pathways that con duct impulses from the sinus node to the atrioventricular (A-V) node; the A-V node in which impulses from the atria are delayed before passing into the ventricles; the A-V bundle, which conducts impulses from the atria into the ventricles; and the left and right bundle branches of Purkinje fibers, which conduct the cardiac impulses to all parts of the ventricles.",
-    "pdfPage": 123,
-    "bid": "ch10-f3"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-10-01",
-    "bid": "ch10-f4"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "SINUS (SINOATRIAL) NODE",
-    "pdfPage": 123,
-    "id": "ch10-h-sinus-sinoatrial-node",
-    "bid": "ch10-f5"
-   },
-   {
-    "type": "paragraph",
-    "text": "The sinus node is a small, flattened, ellipsoid strip of spe cialized cardiac muscle about 3 mm wide, 15 mm long, and 1 mm thick. It is located in the superior posterolateral wall of the right atrium immediately below and slightly lateral to the opening of the superior vena cava. The fibers of this node have almost no contractile muscle filaments and are each only 3 to 5 micrometers (μm) in diameter, in contrast to a diameter of 10 to 15 μm for the surround ing atrial muscle fibers. However, the sinus nodal fibers connect directly with the atrial muscle fibers, so that any action potential that begins in the sinus node spreads immediately into the atrial muscle wall.",
-    "pdfPage": 123,
-    "bid": "ch10-f6"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "AUTOMATIC ELECTRICAL RHYTHMICITY OF THE SINUS FIBERS",
-    "pdfPage": 123,
-    "id": "ch10-h-automatic-electrical-rhythmicity-of-the-sinus-fibers",
-    "bid": "ch10-f7"
-   },
-   {
-    "type": "paragraph",
-    "text": "Some cardiac fibers have the capability of _self-excitation_, a process that can cause automatic rhythmical discharge and contraction. This capability is especially true of the heart’s specialized conducting system, including fibers of the sinus node. For this reason, the sinus node ordinarily controls the beat rate of the entire heart, as discussed in detail later in this chapter. First, let us describe this auto matic rhythmicity.",
-    "pdfPage": 123,
-    "bid": "ch10-f8"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 102** shows action potentials recorded from inside a sinus nodal fiber for three heartbeats and, by comparison, a single ventricular muscle fiber action potential. Note that the resting membrane potential of the sinus nodal fiber between discharges is about –55 to –60 millivolts, in comparison with –85 to –90 millivolts for the ventricu lar muscle fiber. The cause of this lower negativity is that the cell membranes of the sinus fibers are naturally leaky to sodium and calcium ions, and positive charges of the entering sodium and calcium ions neutralize some of the intracellular negativity.",
-    "pdfPage": 123,
-    "lead": "Mechanism of Sinus Nodal Rhythmicity.",
-    "anchor": "ch10-h-mechanism-of-sinus-nodal-rhythmicity",
-    "bid": "ch10-f9"
-   },
-   {
-    "type": "paragraph",
-    "text": "Before we explain the rhythmicity of the sinus nodal fibers, first recall from the discussions of Chapters 5 and 9 that cardiac muscle has three main types of membrane ion channels that play important roles in causing the voltage changes of the action potential. They are (1) _fast sodium channels_, (2) _calcium channels (particularly L-type_ or _“slow” calcium channels)_, and (3) _potassium channels_ (see **Figure 9-5**).",
-    "pdfPage": 123,
-    "bid": "ch10-f10"
-   },
-   {
-    "type": "paragraph",
-    "text": "Opening of the fast sodium channels for a few 10,000ths of a second is responsible for the rapid upstroke spike of the action potential observed in ventricular mus cle because of rapid influx of positive sodium ions to the interior of the fiber. Then, the plateau of the ventricular action potential is caused primarily by slower opening of the slow sodium-calcium channels, which lasts for about 0.3 second. Finally, opening of potassium channels allows for the diffusion of large amounts of positive potassium ions in the outward direction through the fiber membrane and returns the membrane potential to its resting level.",
-    "pdfPage": 124,
-    "bid": "ch10-f11"
-   },
-   {
-    "type": "paragraph",
-    "text": "However, there is a difference in the function of these channels in the sinus nodal fiber because the resting potential is much less negative—only –55 millivolts in the nodal fiber instead of the –90 millivolts in the ven tricular muscle fiber. At this level of –55 millivolts, the fast sodium channels mainly have already become inacti vated, or blocked. This is because any time the membrane potential remains less negative than about –55 millivolts for more than a few milliseconds, the inactivation gates on the inside of the cell membrane that close the fast sodium channels become closed and remain so. There fore, only the slow sodium-calcium channels can open (i.e., can become activated) and thereby cause the action potential. As a result, the atrial nodal action potential is slower to develop than the action potential of the ventric ular muscle. Also, after the action potential does occur, return of the potential to its negative state occurs slowly as well, rather than the abrupt return that occurs for the ventricular fiber.",
-    "pdfPage": 124,
-    "bid": "ch10-f12"
-   },
-   {
-    "type": "paragraph",
-    "text": "Because of the high sodi um ion concentration in the extracellular fluid outside the nodal fiber, as well as a moderate number of already open sodium channels, positive sodium ions from outside the fibers normally tend to leak to the inside through inward, “funny” currents. Therefore, between heartbeats, the in flux of positively charged sodium ions causes a slow rise in the resting membrane potential in the positive direc tion. Thus, as shown in **Figure 10-2**, the resting potential gradually rises and becomes less negative between each two heartbeats. When the potential reaches a threshold voltage of about –40 millivolts, the L-type calcium chan nels become activated, thus causing the action potential. Therefore, basically, the inherent leakiness of the sinus nodal fibers to sodium and calcium ions causes their selfexcitation.",
-    "pdfPage": 124,
-    "lead": "Leakiness of Sinus Nodal Fibers to Sodium and Calcium Causes Self-Excitation.",
-    "anchor": "ch10-h-leakiness-of-sinus-nodal-fibers-to-sodium-and-calcium-causes",
-    "bid": "ch10-f13"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Sinus (sinus-bölmaça, SA) tugun** — normal ritmik impulslar şu yerda hosil böladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Tugunlararo yöllar** — impulsni sinus tugundan AV tugunga ötkazadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Bölmaçalararo tutam (Baxman tutami)** — impulsni çap bölmaçaga ötkazadi.",
+      "depth": 0
+     },
+     {
+      "text": "**AV (bölmaça-qorinça) tugun** — bölmaçalardan kelgan impuls bu yerda qorinçalarga ötişdan oldin **keçikadi**.",
+      "depth": 0
+     },
+     {
+      "text": "**AV tutam (His tutami)** — impulsni bölmaçalardan qorinçalarga ötkazadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Öng va çap oyoqçalar**, çap oyoqçaning **old va orqa tarmoqlari**.",
+      "depth": 0
+     },
+     {
+      "text": "**Purkinye tolalari** — impulsni qorinçalarning barça qismlariga yetkazadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o6"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-10-02",
-    "bid": "ch10-f14"
+    "imageId": "r-ch10-01",
+    "bid": "ch10-o7"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sinus tugun",
+    "id": "ch10-sinus-tugun",
+    "bid": "ch10-o8"
    },
    {
     "type": "paragraph",
-    "text": "Why does this leakiness to sodium and calcium ions not cause the sinus nodal fibers to remain depolarized all the time? Two events occur during the course of the action potential to prevent such a constant state of depo larization. First, the L-type calcium channels become inactivated (i.e., they close) within about 100 to 150 mil liseconds after opening; and second, at about the same time, greatly increased numbers of potassium channels open. Therefore, influx of positive calcium and sodium ions through the L-type calcium channels ceases, while at the same time large quantities of positive potassium ions diffuse out of the fiber. Both these effects reduce the intracellular potential back to its negative resting level and therefore terminate the action potential. Furthermore, the potassium channels remain open for another few tenths of a second, temporarily continuing movement of posi tive charges out of the cell, with resultant excess negativity inside the fiber; this process is called _hyperpolarization._ The hyperpolarization state initially carries the resting membrane potential down to about –55 to –60 millivolts at the termination of the action potential.",
-    "pdfPage": 124,
-    "bid": "ch10-f15"
+    "text": "Sinus tugun — maxsus yurak muskulidan iborat kiçik, yassi, ellipssimon tasma: eni **~3 mm**, uzunligi **~15 mm**, qalinligi **~1 mm**. U öng bölmaçaning yuqori orqa-yon devorida, **yuqori kovak vena** quyiladigan joyning biroz pastida va yon tomonida joylaşgan.",
+    "bid": "ch10-o9"
    },
    {
     "type": "paragraph",
-    "text": "Why is this new state of hyperpolarization not main tained forever? The reason is that during the next few tenths of a second after the action potential is over, pro gressively more and more potassium channels close. The inward-leaking sodium (“funny” current) and calcium ions once again overbalance the outward flux of potas sium ions, which causes the resting potential to drift upward once more, finally reaching the threshold level for discharge at a potential of about –40 millivolts. Then, the entire process begins again: self-excitation to cause the action potential, recovery from the action potential, hyperpolarization after the action potential is over, drift of the resting potential to threshold, and finally re-excitation to elicit another cycle. This process continues throughout a person’s life.",
-    "pdfPage": 124,
-    "pdfPageEnd": 125,
-    "bid": "ch10-f16"
+    "text": "Tugun tolalarida qisqaruvçi filamentlar deyarli yöq. Ularning diametri atigi **3–5 µm** (atrofdagi bölmaça muskuli tolalariniki **10–15 µm**). Lekin sinus tugun tolalari bölmaça muskuli tolalari bilan bevosita boğlangan, şuning uçun tugunda boşlangan harakat potensiali darhol bölmaça devoriga tarqaladi.",
+    "bid": "ch10-o10"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sinus tugun tolalarining avtomatik ritmikligi",
+    "id": "ch10-sinus-tugun-tolalarining-avtomatik-ritmikligi",
+    "bid": "ch10-o11"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zi yurak tolalari **özini özi qözğatiş** qobiliyatiga ega: ular taşqi stimulsiz ritmik razryadlanadi va qisqaradi. Bu ayniqsa yurakning maxsus ötkazuvçi tizimiga, jumladan sinus tugun tolalariga xos. Şuning uçun odatda butun yurak urişi tezligini sinus tugun boşqaradi.",
+    "bid": "ch10-o12"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "INTERNODAL AND INTERATRIAL PATHWAYS TRANSMIT CARDIAC IMPULSES THROUGH THE ATRIA",
-    "pdfPage": 125,
-    "id": "ch10-h-internodal-and-interatrial-pathways-transmit-cardiac-impulse",
-    "bid": "ch10-f17"
+    "text": "Tinçlik potensiali kamroq manfiy",
+    "id": "ch10-tinc-lik-potensiali-kamroq-manfiy",
+    "bid": "ch10-o13"
    },
    {
     "type": "paragraph",
-    "text": "The ends of the sinus nodal fibers connect directly with the surrounding atrial muscle fibers. Therefore, action potentials originating in the sinus node travel outward into these atrial muscle fibers. In this way, the action potential spreads through the entire atrial muscle mass and, eventually, to the A-V node. The velocity of conduc tion in most atrial muscle is about 0.3 m/sec, but conduc tion is more rapid, about 1 m/sec, in several small bands of atrial fibers. One of these bands, called the _anterior interatrial band_ (also called _Bachman’s bundle_), passes through the anterior walls of the atria to the left atrium. In addition, three other small bands curve through the ante rior, lateral, and posterior atrial walls and terminate in the A-V node, shown in **Figure 10-1** and **Figure 10-3**; these are called, respectively, the _anterior, middle,_ and _posterior internodal pathways_. The cause of more rapid velocity of conduction in these bands is the presence of specialized conduction fibers. These fibers are similar to even more rapidly conducting Purkinje fibers of the ventricles, dis cussed below.",
-    "pdfPage": 125,
-    "bid": "ch10-f18"
+    "text": "Sinus tugun tolasining razryadlar orasidagi membrana potensiali taxminan **−55…−60 mV**; qorinça muskuli tolasida esa **−85…−90 mV**. Sababi — sinus tugun tolalarining membranasi tabiatan **Na⁺ va Ca²⁺ ni ötkazib turadi**: kirgan musbat ionlar hujayra içidagi manfiylikning bir qismini neytrallaydi.",
+    "bid": "ch10-o14"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yurak muskulida harakat potensialini uç turdagi kanal hosil qiladi (9-bölim):",
+    "bid": "ch10-o15"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**tez Na⁺ kanallari** — qorinça muskulida harakat potensialining tez kötariliş qismini beradi;",
+      "depth": 0
+     },
+     {
+      "text": "**L-tip (sekin) Ca²⁺ kanallari** — qorinçada ~0,3 s davom etadigan platoni beradi;",
+      "depth": 0
+     },
+     {
+      "text": "**K⁺ kanallari** — K⁺ ning çiqişi membranani tinçlik darajasiga qaytaradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o16"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sinus tugun tolasida bu kanallar boşqaça işlaydi. Membrana potensiali **−55 mV** atrofida bölgani uçun **tez Na⁺ kanallari asosan inaktivlangan**: potensial bir neça millisoniyadan köp −55 mV dan kamroq manfiy bölsa, Na⁺ kanallarining içki “inaktivatsiya darvozalari” yopiladi va yopiq qoladi. Şuning uçun harakat potensialini faqat **sekin Ca²⁺ kanallari** hosil qiladi. Natijada tugundagi harakat potensiali qorinça muskulidagiga qaraganda **sekinroq kötariladi** va **sekinroq** tinçlik darajasiga qaytadi.",
+    "bid": "ch10-o17"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Sekin diastolik depolyarizatsiya",
+    "id": "ch10-sekin-diastolik-depolyarizatsiya",
+    "bid": "ch10-o18"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tugun tolasi taşqarisida Na⁺ konsentratsiyasi yuqori va bir qism Na⁺ kanallari oçiq turadi. Şuning uçun razryadlar orasida musbat Na⁺ ionlari hujayraga sekin sizib kiradi — bu **“funny” (ğalati) tok, I_f**. Natijada membrana potensiali ikki uriş orasida asta-sekin musbat tomonga siljiydi — **sekin diastolik depolyarizatsiya** (pacemaker potensiali). Potensial **~−40 mV** böğaga yetganda **L-tip Ca²⁺ kanallari** oçiladi va harakat potensiali boşlanadi. Diastolik depolyarizatsiyaning oxirgi qismiga **T-tip Ca²⁺ kanallari** ham hissa qöşadi.",
+    "bid": "ch10-o19"
+   },
+   {
+    "type": "paragraph",
+    "text": "Demak, sinus tugun tolalarining özini özi qözğatişi ularning **Na⁺ va Ca²⁺ ni tabiiy ötkazib turişi** bilan boğliq.",
+    "bid": "ch10-o20"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Nima uçun tola doimiy depolyarizatsiyalangan holda qolmaydi?",
+    "id": "ch10-nima-uc-un-tola-doimiy-depolyarizatsiyalangan-holda-qolmaydi",
+    "bid": "ch10-o21"
+   },
+   {
+    "type": "paragraph",
+    "text": "Harakat potensiali davomida ikki hodisa sodir böladi:",
+    "bid": "ch10-o22"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "L-tip Ca²⁺ kanallari oçilgandan **100–150 ms** keyin **inaktivlanadi** (yopiladi);",
+      "depth": 0
+     },
+     {
+      "text": "taxminan şu vaqtda köp **K⁺ kanallari oçiladi**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o23"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ca²⁺ va Na⁺ ning L-tip kanallar orqali kirişi töxtaydi, köp K⁺ esa tolani tark etadi. Membrana potensiali manfiy darajaga qaytadi va harakat potensiali tugaydi. K⁺ kanallari yana bir neça öndan bir soniya oçiq qoladi va hujayra içi vaqtinça ortiqça manfiy böladi — **giperpolyarizatsiya**; harakat potensiali oxirida potensial **−55…−60 mV** gaça tuşadi.",
+    "bid": "ch10-o24"
+   },
+   {
+    "type": "paragraph",
+    "text": "Giperpolyarizatsiya ham abadiy saqlanmaydi. Keyingi bir neça öndan bir soniyada K⁺ kanallari tobora köp **yopiladi**. Hujayraga kiruvçi Na⁺ (I_f) va Ca²⁺ yana K⁺ ning çiqişidan ustun keladi, potensial yana kötariladi va ~−40 mV böğaga yetadi. Butun jarayon qaytalanadi: özini özi qözğatiş → harakat potensiali → tiklaniş → giperpolyarizatsiya → böğagaça siljiş → yana qözğaliş. Bu jarayon butun umr davom etadi.",
+    "bid": "ch10-o25"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-10-03",
-    "bid": "ch10-f19"
+    "imageId": "r-ch10-02",
+    "bid": "ch10-o26"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Ivabradin.** Bu dori sinus tugundagi **I_f** kanallarini (HCN4) tanlab bloklaydi. Diastolik depolyarizatsiya sekinlaşadi va yurak urişi tezligi kamayadi, qisqariş kuçi va arterial bosim esa deyarli özgarmaydi. Ivabradin yurak yetişmovçiligi va stenokardiyada, β-blokatorlar yetarli yordam bermaganda yoki ularni qöllab bölmaganda işlatiladi. Faqat sinus ritmida samarali (bölmaçalar fibrillyatsiyasida emas).",
+    "bid": "ch10-o27"
    },
    {
     "type": "heading",
-    "level": 3,
-    "text": "THE ATRIOVENTRICULAR NODE DELAYS IMPULSE CONDUCTION FROM THE ATRIA TO THE VENTRICLES",
-    "pdfPage": 125,
-    "id": "ch10-h-the-atrioventricular-node-delays-impulse-conduction-from-the",
-    "bid": "ch10-f20"
+    "level": 2,
+    "text": "Impulsning bölmaçalar böylab tarqalişi",
+    "id": "ch10-impulsning-bo-lmac-alar-bo-ylab-tarqalis-i",
+    "bid": "ch10-o28"
    },
    {
     "type": "paragraph",
-    "text": "The atrial conductive system is organized so that the car diac impulse does not travel from the atria into the ven tricles too rapidly; this delay allows time for the atria to empty their blood into the ventricles before ventricular contraction begins. It is primarily the A-V node and its adjacent conductive fibers that delay this transmission into the ventricles.",
-    "pdfPage": 125,
-    "bid": "ch10-f21"
+    "text": "Sinus tugun tolalarining uçlari atrofdagi bölmaça muskuli tolalari bilan bevosita ulangan. Harakat potensiali tugundan bölmaça tolalariga, ular orqali butun bölmaça muskuliga va oxirida AV tugunga tarqaladi.",
+    "bid": "ch10-o29"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Bölmaça muskulining köp qismida ötkaziş tezligi **~0,3 m/s**.",
+      "depth": 0
+     },
+     {
+      "text": "Bir neça kiçik tolalar tasmasida tezlik **~1 m/s**:",
+      "depth": 0
+     },
+     {
+      "text": "**old bölmaçalararo tutam (Baxman tutami)** — bölmaçalarning old devori orqali çap bölmaçaga boradi;",
+      "depth": 1
+     },
+     {
+      "text": "**old, örta va orqa tugunlararo yöllar** — bölmaçalarning old, yon va orqa devorlari böylab egilib, AV tugunda tugaydi.",
+      "depth": 1
+     }
+    ],
+    "bid": "ch10-o30"
    },
    {
     "type": "paragraph",
-    "text": "The A-V node is located in the posterior wall of the right atrium, immediately behind the tricuspid valve, as shown in **Figure 10-1**. **Figure 10-3** diagrams the differ ent parts of this node, plus its connections with the enter ing atrial internodal pathway fibers and the exiting A-V bundle. This figure also shows the approximate intervals of time (in fractions of a second) between the initial onset of the cardiac impulse in the sinus node and its subse quent appearance in the A-V nodal system. Note that the impulse, after traveling through the internodal pathways, reaches the A-V node about 0.03 second after its origin in the sinus node. Then, there is a delay of another 0.09 sec ond in the A-V node itself before the impulse enters the penetrating portion of the A-V bundle, where it passes into the ventricles. A final delay of another 0.04 second occurs mainly in this penetrating A-V bundle, which is composed of multiple small fascicles passing through the fibrous tissue separating the atria from the ventricles.",
-    "pdfPage": 125,
-    "bid": "ch10-f22"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, the total delay in the A-V nodal and A-V bundle system is about 0.13 second. This delay, in addition to the initial conduction delay of 0.03 second from the sinus node to the A-V node, makes a total delay of 0.16 second before the excitatory signal finally reaches the contracting muscle of the ventricles.",
-    "pdfPage": 125,
-    "bid": "ch10-f23"
-   },
-   {
-    "type": "paragraph",
-    "text": "The slow conduction in the transitional, nodal, and penetrating A-V bundle fibers is caused mainly by diminished numbers of gap junctions between successive cells in the conducting pathways, so there is great resistance to conduction of excitatory ions from one conducting fiber to the next. Therefore, it is easy to see why each succeeding cell is slow to be excited.",
-    "pdfPage": 125,
-    "lead": "Cause of the Slow Conduction.",
-    "anchor": "ch10-h-cause-of-the-slow-conduction",
-    "bid": "ch10-f24"
+    "text": "Bu tasmalarda tezlik yuqori, çunki ularda qorinçalarning yanada tezroq ötkazuvçi Purkinye tolalariga öxşaş **maxsus ötkazuvçi tolalar** bor.",
+    "bid": "ch10-o31"
    },
    {
     "type": "heading",
-    "level": 3,
-    "text": "RAPID TRANSMISSION OF THE CARDIAC IMPULSE IN THE VENTRICULAR PURKINJE SYSTEM",
-    "pdfPage": 125,
-    "id": "ch10-h-rapid-transmission-of-the-cardiac-impulse-in-the-ventricular",
-    "bid": "ch10-f25"
+    "level": 2,
+    "text": "AV tugun: impulsning keçikişi",
+    "id": "ch10-av-tugun-impulsning-kec-ikis-i",
+    "bid": "ch10-o32"
    },
    {
     "type": "paragraph",
-    "text": "Special Purkinje fibers lead from the A-V node through the A-V bundle into the ventricles. Except for the initial portion of these fibers, where they penetrate the A-V fibrous barrier, they have functional characteristics that are the opposite of those of the A-V nodal fibers. They are very large fibers, even larger than the normal ventricu lar muscle fibers, and they transmit action potentials at a velocity of 1.5 to 4.0 m/sec, a velocity about six times that in the usual ventricular muscle and 150 times that in some of the A-V nodal fibers. This velocity allows almost instan taneous transmission of the cardiac impulse throughout the entire remainder of the ventricular muscle.",
-    "pdfPage": 125,
-    "pdfPageEnd": 126,
-    "bid": "ch10-f26"
+    "text": "Bölmaçalar ötkazuvçi tizimi impuls bölmaçalardan qorinçalarga **juda tez ötib ketmasligi** uçun taşkil topgan. Bu keçikiş bölmaçalarga qorinçalar qisqarişidan oldin qonni qorinçalarga böşatiş uçun vaqt beradi. Keçikişni asosan **AV tugun** va unga qöşni ötkazuvçi tolalar hosil qiladi.",
+    "bid": "ch10-o33"
    },
    {
     "type": "paragraph",
-    "text": "The rapid transmission of action potentials by Pur kinje fibers is believed to be caused by a very high level of permeability of the gap junctions at the intercalated discs between the successive cells that make up the Purkinje fibers. Therefore, ions are transmitted easily from one cell to the next, thus enhancing the velocity of transmission. The Purkinje fibers also have very few myofibrils, which means that they contract little or not at all during the course of impulse transmission.",
-    "pdfPage": 126,
-    "bid": "ch10-f27"
+    "text": "AV tugun öng bölmaçaning orqa devorida, **uç tavaqali klapanning bevosita orqasida** joylaşgan. Impulsning vaqtlari (sinus tugunda boşlangan paytdan hisoblaganda):",
+    "bid": "ch10-o34"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Joy",
+     "Vaqt"
+    ],
+    "rows": [
+     [
+      "Tugunlararo yöllar orqali AV tugunga yetiş",
+      "0,03 s"
+     ],
+     [
+      "AV tugunning özidagi keçikiş",
+      "+ 0,09 s"
+     ],
+     [
+      "AV tutamning kirib boruvçi qismidagi keçikiş",
+      "+ 0,04 s"
+     ],
+     [
+      "**Qorinçalar muskuliga yetiş**",
+      "**0,16 s**"
+     ]
+    ],
+    "bid": "ch10-o35"
    },
    {
     "type": "paragraph",
-    "text": "A special characteristic of the A-V bundle is the inability, except in abnormal states, of action potentials to travel backward from the ventricles to the atria. This characteristic prevents re-entry of cardiac impulses by this route from the ventricles to the atria, allowing only forward conduction from the atria to the ventricles.",
-    "pdfPage": 126,
-    "lead": "The A-V Bundle Is Normally a One-Way Conduction Path.",
-    "anchor": "ch10-h-the-a-v-bundle-is-normally-a-one-way-conduction-path",
-    "bid": "ch10-f28"
-   },
-   {
-    "type": "paragraph",
-    "text": "Furthermore, it should be recalled that everywhere, except at the A-V bundle, the atrial muscle is separated from the ventricular muscle by a continuous fibrous bar rier, a portion of which is shown in **Figure 10-3**. This barrier normally acts as an insulator to prevent passage of the cardiac impulse between atrial and ventricular muscle through any other route besides forward conduc tion through the A-V bundle. In rare cases, an abnormal muscle bridge, or accessory pathway, does penetrate the fibrous barrier elsewhere besides at the A-V bundle. Under such conditions, the cardiac impulse can re-enter the atria from the ventricles and cause serious cardiac arrhythmias.",
-    "pdfPage": 126,
-    "bid": "ch10-f29"
-   },
-   {
-    "type": "paragraph",
-    "text": "After penetrating the fibrous tissue between the atrial and ventricular muscle, the distal portion of the A-V bundle passes downward in the ven tricular septum for 5 to 15 mm toward the apex of the heart, as shown in **Figures 10-1** and **10-3**. Then, the bundle divides into left and right bundle branches that lie beneath the endo cardium on the two respective sides of the ventricular sep tum. Each branch spreads downward toward the apex of the ventricle, progressively dividing into smaller branches. These branches, in turn, course sidewise around each ventricular chamber and back toward the base of the heart. The ends of the Purkinje fibers penetrate about one-third of the way into the muscle mass and finally become continuous with the car diac muscle fibers.",
-    "pdfPage": 126,
-    "lead": "Distribution of the Purkinje Fibers in the Ventricles—Left and Right Bundle Branches.",
-    "anchor": "ch10-h-distribution-of-the-purkinje-fibers-in-the-ventricles-left-a",
-    "bid": "ch10-f30"
-   },
-   {
-    "type": "paragraph",
-    "text": "The total elapsed time averages only 0.03 second from the time the cardiac impulse enters the bundle branches in the ventricular septum until it reaches the termina tions of the Purkinje fibers. Therefore, once the cardiac impulse enters the ventricular Purkinje conductive sys tem, it spreads almost immediately to the entire ventricu lar muscle mass.",
-    "pdfPage": 126,
-    "bid": "ch10-f31"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "TRANSMISSION OF THE CARDIAC IMPULSE IN THE VENTRICULAR MUSCLE",
-    "pdfPage": 126,
-    "id": "ch10-h-transmission-of-the-cardiac-impulse-in-the-ventricular-muscl",
-    "bid": "ch10-f32"
-   },
-   {
-    "type": "paragraph",
-    "text": "Once the impulse reaches the ends of the Purkinje fibers, it is transmitted through the ventricular muscle mass by the ventricular muscle fibers themselves. The velocity of transmission is now only 0.3 to 0.5 m/sec, one-sixth that in the Purkinje fibers.",
-    "pdfPage": 126,
-    "bid": "ch10-f33"
-   },
-   {
-    "type": "paragraph",
-    "text": "The cardiac muscle wraps around the heart in a double spiral, with fibrous septa between the spiraling layers; there fore, the cardiac impulse does not necessarily travel directly outward toward the surface of the heart but, instead, angu lates toward the surface along the directions of the spirals. Because of this angulation, transmission from the endocardial surface to the epicardial surface of the ventricle requires as much as another 0.03 second, approximately equal to the time required for transmission through the entire ventricular por tion of the Purkinje system. Thus, the total time for transmis sion of the cardiac impulse from the initial bundle branches to the last of the ventricular muscle fibers in the normal heart is about 0.06 second.",
-    "pdfPage": 126,
-    "bid": "ch10-f34"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "SUMMARY OF THE SPREAD OF THE CARDIAC IMPULSE THROUGH THE HEART",
-    "pdfPage": 126,
-    "id": "ch10-h-summary-of-the-spread-of-the-cardiac-impulse-through-the-hea",
-    "bid": "ch10-f35"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 10-4** summarizes the transmission of the cardiac impulse through the human heart. The numbers on the figure represent the intervals of time, in fractions of a sec ond, that lapse between the origin of the cardiac impulse in the sinus node and its appearance at each respective point in the heart. Note that the impulse spreads at mod erate velocity through the atria but is delayed more than 0.1 second in the A-V nodal region before appearing in the ventricular septal A-V bundle. Once it has entered this bundle, it spreads very rapidly through the Purkinje fibers to the entire endocardial surfaces of the ventricles. Then, the impulse once again spreads slightly less rapidly through the ventricular muscle to the epicardial surfaces.",
-    "pdfPage": 126,
-    "pdfPageEnd": 127,
-    "bid": "ch10-f36"
+    "text": "AV tutamning **kirib boruvçi qismi** bölmaçalarni qorinçalardan ajratib turuvçi fibroz töqimadan ötuvçi köp mayda tutamlardan iborat. Demak, AV tugun va AV tutam tizimidagi umumiy keçikiş **~0,13 s**; sinus tugundan AV tugungaça bölgan 0,03 s bilan birga qözğaliş signali qorinçalarning qisqaruvçi muskuliga **0,16 s** da yetadi.",
+    "bid": "ch10-o36"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-10-04",
-    "bid": "ch10-f37"
+    "imageId": "r-ch10-03",
+    "bid": "ch10-o37"
    },
    {
     "type": "paragraph",
-    "text": "It is important that the student learn in detail the course of the cardiac impulse through the heart and the precise times of its appearance in each separate part of the heart. A thorough quantitative knowledge of this process is essential for understanding electrocardiography, which is discussed in Chapters 11 through 13.",
-    "pdfPage": 127,
-    "bid": "ch10-f38"
+    "text": "**Sekin ötkazişning sababi.** Ötiş tolalari, tugun tolalari va AV tutamning kirib boruvçi qismidagi tolalarda ketma-ket hujayralar orasidagi **tirqişli birikmalar kam**. Şuning uçun qözğatuvçi ionlarning bir toladan keyingisiga ötişiga qarşilik katta va har bir keyingi hujayra sekin qözğaladi.",
+    "bid": "ch10-o38"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Purkinye tizimida tez ötkaziş",
+    "id": "ch10-purkinye-tizimida-tez-o-tkazis",
+    "bid": "ch10-o39"
+   },
+   {
+    "type": "paragraph",
+    "text": "AV tugundan AV tutam orqali qorinçalarga maxsus **Purkinye tolalari** boradi. Fibroz tösiqdan ötadigan boşlanğiç qismidan taşqari, ularning xususiyatlari AV tugun tolalarinikiga **qarama-qarşi**:",
+    "bid": "ch10-o40"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "ular juda yoğon — hatto oddiy qorinça muskuli tolalaridan ham yoğon;",
+      "depth": 0
+     },
+     {
+      "text": "harakat potensialini **1,5–4,0 m/s** tezlikda ötkazadi — bu oddiy qorinça muskulidagidan ~6 marta, ba’zi AV tugun tolalaridagidan ~150 marta tez;",
+      "depth": 0
+     },
+     {
+      "text": "ulardagi interkalyar disklarning **tirqişli birikmalari ötkazuvçanligi juda yuqori**, şuning uçun ionlar hujayradan hujayraga oson ötadi;",
+      "depth": 0
+     },
+     {
+      "text": "miofibrillalar juda kam, impuls ötkazayotganda ular deyarli qisqarmaydi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o41"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu tezlik impulsni qorinça muskulining qolgan barça qismiga deyarli bir zumda yetkazadi.",
+    "bid": "ch10-o42"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "CONTROL OF EXCITATION AND CONDUCTION IN THE HEART",
-    "pdfPage": 127,
-    "id": "ch10-h-control-of-excitation-and-conduction-in-the-heart",
-    "bid": "ch10-f39"
+    "text": "AV tutam faqat bir tomonga ötkazadi",
+    "id": "ch10-av-tutam-faqat-bir-tomonga-o-tkazadi",
+    "bid": "ch10-o43"
+   },
+   {
+    "type": "paragraph",
+    "text": "AV tutamning muhim xususiyati — normal şaroitda harakat potensiali undan **qorinçalardan bölmaçalarga qaytib ötolmaydi**. Bu impulsning qorinçalardan bölmaçalarga qayta kirişiga yöl qöymaydi.",
+    "bid": "ch10-o44"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bundan taşqari, AV tutamdan boşqa hamma joyda bölmaça muskuli qorinça muskulidan **uzluksiz fibroz tösiq** bilan ajralgan. Bu tösiq izolyator vazifasini bajaradi: impuls bölmaçalardan qorinçalarga faqat AV tutam orqali öta oladi.",
+    "bid": "ch10-o45"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Qöşimça yöl va WPW sindromi.** Kamdan-kam hollarda fibroz tösiqni AV tutamdan boşqa joyda ğayritabiiy muskul köprikçasi — **qöşimça yöl** (Kent tutami) teşib ötadi. Impuls AV tugundagi keçikişni aylanib ötib, qorinçalarning bir qismini erta qözğatadi: EKG da **PR qisqa**, QRS boşida sekin kötariluvçi **delta tölqini** böladi — **Vulf–Parkinson–Uayt (WPW) sindromi**. Qöşimça yöl orqali impuls qorinçalardan bölmaçalarga qaytib kirişi va xavfli taxikardiyalarni çaqirişi mumkin. Davolaşda qöşimça yöl kateter orqali **radiotölqinli ablatsiya** bilan yöq qilinadi.",
+    "bid": "ch10-o46"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "THE SINUS NODE IS THE NORMAL PACE MAKER OF THE HEART",
-    "pdfPage": 127,
-    "id": "ch10-h-the-sinus-node-is-the-normal-pace-maker-of-the-heart",
-    "bid": "ch10-f40"
+    "text": "Purkinye tolalarining qorinçalarda tarqalişi",
+    "id": "ch10-purkinye-tolalarining-qorinc-alarda-tarqalis-i",
+    "bid": "ch10-o47"
    },
    {
     "type": "paragraph",
-    "text": "In discussing the genesis and transmission of the cardiac impulse through the heart, we have noted that the impulse normally arises in the sinus node. In some abnormal con ditions, this is not the case. Other parts of the heart can also exhibit intrinsic rhythmical excitation in the same way as the sinus nodal fibers; this is particularly true of the A-V nodal and Purkinje fibers.",
-    "pdfPage": 127,
-    "bid": "ch10-f41"
+    "text": "Fibroz töqimadan ötgaç, AV tutamning distal qismi qorinçalararo tösiq böylab yurak çöqqisi tomon **5–15 mm** pastga tuşadi. Keyin u **çap va öng oyoqçalarga** bölinadi; ular tösiqning ikki tomonida endokard ostida yotadi. Har bir oyoqça qorinça çöqqisi tomon tarqalib, tobora mayda tarmoqlarga bölinadi. Bu tarmoqlar qorinça kameralarini yon tomondan aylanib, yurak asosiga qaytadi. Purkinye tolalarining uçlari muskul qalinligining taxminan **uçdan bir** qismigaça kirib boradi va yurak muskuli tolalari bilan qöşilib ketadi.",
+    "bid": "ch10-o48"
    },
    {
     "type": "paragraph",
-    "text": "The A-V nodal fibers, when not stimulated from some outside source, discharge at an intrinsic rhythmical rate of 40 to 60 times per minute, and the Purkinje fibers dis charge at a rate somewhere between 15 and 40 times per minute. These rates are in contrast to the normal rate of the sinus node of 70 to 80 times per minute.",
-    "pdfPage": 127,
-    "bid": "ch10-f42"
+    "text": "Impuls qorinçalararo tösiqdagi oyoqçalarga kirgan paytdan Purkinye tolalarining uçlarigaça atigi **~0,03 s** ötadi. Demak, impuls Purkinye tizimiga kirgaç deyarli bir zumda butun qorinça muskuliga tarqaladi.",
+    "bid": "ch10-o49"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Impulsning qorinça muskulida tarqalişi",
+    "id": "ch10-impulsning-qorinc-a-muskulida-tarqalis-i",
+    "bid": "ch10-o50"
    },
    {
     "type": "paragraph",
-    "text": "Why then does the sinus node rather than the A-V node or the Purkinje fibers control the heart’s rhythmic ity? The answer derives from the fact that the discharge rate of the sinus node is considerably faster than the natu ral self-excitatory discharge rate of either the A-V node or the Purkinje fibers. Each time the sinus node discharges, its impulse is conducted into both the A-V node and Purkinje fibers, also discharging their excitable membranes. How ever, the sinus node discharges again before either the A-V node or Purkinje fibers can reach their own thresholds for self-excitation. Therefore, the new impulse from the sinus node discharges both the A-V node and Purkinje fibers before self-excitation can occur in either of these sites.",
-    "pdfPage": 127,
-    "bid": "ch10-f43"
+    "text": "Impuls Purkinye tolalari uçlariga yetgaç, qorinça muskuli tolalarining özi orqali tarqaladi. Endi tezlik atigi **0,3–0,5 m/s** — Purkinye tolalaridagining 1/6 qismi.",
+    "bid": "ch10-o51"
    },
    {
     "type": "paragraph",
-    "text": "Thus, the sinus node controls the beat of the heart because its rate of rhythmical discharge is faster than that of any other part of the heart. Therefore, the sinus node is almost always the pacemaker of the normal heart.",
-    "pdfPage": 127,
-    "bid": "ch10-f44"
+    "text": "Yurak muskuli yurakni **qöş spiral** bölib örab turadi, spiral qatlamlar orasida fibroz tösiqlar bor. Şuning uçun impuls yurak yuzasiga töğri emas, spirallar yönalişi böylab qiya tarqaladi. Bu tufayli qorinçaning endokard yuzasidan epikard yuzasigaça ötiş yana **~0,03 s** oladi — qorinçalardagi Purkinye tizimidan ötiş vaqtiga teng. Demak, normal yurakda impuls oyoqçalar boşidan qorinça muskulining eng oxirgi tolasigaça **~0,06 s** da yetadi.",
+    "bid": "ch10-o52"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Impuls tarqalişining umumiy manzarasi",
+    "id": "ch10-impuls-tarqalis-ining-umumiy-manzarasi",
+    "bid": "ch10-o53"
    },
    {
     "type": "paragraph",
-    "text": "Occasio nally, some other part of the heart develops a rhythmical discharge rate that is more rapid than that of the sinus node. For example, this development sometimes occurs in the A-V node or in the Purkinje fibers when one of these becomes abnormal. In either case, the pacemaker of the heart shifts from the sinus node to the A-V node or to the excited Purkinje fibers. Under rarer conditions, a place in the atrial or ventricular muscle develops excessive excit ability and becomes the pacemaker.",
-    "pdfPage": 127,
-    "lead": "Abnormal Pacemakers—Ectopic Pacemaker.",
-    "anchor": "ch10-h-abnormal-pacemakers-ectopic-pacemaker",
-    "bid": "ch10-f45"
+    "text": "Impuls bölmaçalar böylab örtaça tezlikda tarqaladi, AV tugun sohasida **0,1 s dan köp** keçikadi, keyin qorinçalararo tösiqdagi AV tutamga kirib, Purkinye tolalari orqali qorinçalarning barça **endokard yuzalariga** juda tez tarqaladi. Söngra yana biroz sekinroq qorinça muskuli orqali **epikard yuzalariga** ötadi.",
+    "bid": "ch10-o54"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Joy",
+     "Impuls yetadigan vaqt"
+    ],
+    "rows": [
+     [
+      "Sinus tugun",
+      "0,00 s"
+     ],
+     [
+      "Bölmaçalar",
+      "0,03–0,09 s"
+     ],
+     [
+      "AV tugun",
+      "0,12–0,16 s"
+     ],
+     [
+      "Qorinçalararo tösiq",
+      "0,17–0,19 s"
+     ],
+     [
+      "Qorinça çöqqisi",
+      "0,19 s"
+     ],
+     [
+      "Qorinça asosi (epikard)",
+      "0,21–0,22 s"
+     ]
+    ],
+    "bid": "ch10-o55"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch10-04",
+    "bid": "ch10-o56"
    },
    {
     "type": "paragraph",
-    "text": "A pacemaker elsewhere than the sinus node is called an _ectopic pacemaker_. An ectopic pacemaker causes an abnormal sequence of contraction of the different parts of the heart and can cause significant weakening of heart pumping.",
-    "pdfPage": 127,
-    "bid": "ch10-f46"
-   },
-   {
-    "type": "paragraph",
-    "text": "Another cause of shift of the pacemaker is blockage of transmission of the cardiac impulse from the sinus node to the other parts of the heart. The new pacemaker then usually occurs at the A-V node or in the penetrating por tion of the A-V bundle on the way to the ventricles.",
-    "pdfPage": 127,
-    "bid": "ch10-f47"
-   },
-   {
-    "type": "paragraph",
-    "text": "When A-V block occurs—that is, when the cardiac impulse fails to pass from the atria into the ventricles through the A-V nodal and bundle system—the atria con tinue to beat at the normal rate of rhythm of the sinus node while a new pacemaker usually develops in the Pur kinje system of the ventricles and drives the ventricular muscle at a new rate, somewhere between 15 and 40 beats per minute. After sudden A-V bundle block, the Purkinje system does not begin to emit its intrinsic rhythmical impulses until 5 to 20 seconds later because, before the blockage, the Purkinje fibers had been “overdriven” by the rapid sinus impulses and, consequently, are in a sup pressed state. During these 5 to 20 seconds, the ventricles fail to pump blood, and the person faints after the first 4 to 5 seconds because of lack of blood flow to the brain. This delayed pickup of the heartbeat is called _StokesAdams syndrome_. If the delay period is too long, it can lead to death.",
-    "pdfPage": 127,
-    "bid": "ch10-f48"
+    "text": "Impulsning yurak böylab yöli va har bir joyga yetiş vaqtini aniq biliş muhim: busiz elektrokardiografiyani (11–13-bölimlar) tuşunib bölmaydi.",
+    "bid": "ch10-o57"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "ROLE OF THE PURKINJE SYSTEM IN CAUSING SYNCHRONOUS CONTRACTION OF THE VENTRICULAR MUSCLE",
-    "pdfPage": 127,
-    "id": "ch10-h-role-of-the-purkinje-system-in-causing-synchronous-contracti",
-    "bid": "ch10-f49"
+    "text": "Turli joylardagi harakat potensiallari",
+    "id": "ch10-turli-joylardagi-harakat-potensiallari",
+    "bid": "ch10-o58"
    },
    {
     "type": "paragraph",
-    "text": "The rapid conduction of the Purkinje system normally permits the cardiac impulse to arrive at almost all por tions of the ventricles within a narrow span of time, excit ing the first ventricular muscle fiber only 0.03 to 0.06 second ahead of excitation of the last ventricular muscle fiber. This timing causes all portions of the ventricular muscle in both ventricles to begin contracting at almost the same time and then to continue contracting for about another 0.3 second.",
-    "pdfPage": 127,
-    "bid": "ch10-f50"
+    "text": "Yurakning har bir qismida harakat potensiali öz şakliga ega:",
+    "bid": "ch10-o59"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**SA tugun** — tinçlik potensiali yöq, sekin diastolik depolyarizatsiya, sekin kötariliş;",
+      "depth": 0
+     },
+     {
+      "text": "**bölmaça muskuli** — tez kötariliş, qisqaroq plato;",
+      "depth": 0
+     },
+     {
+      "text": "**AV tugun** — sinus tugunga öxşaş, sekin kötariluvçi;",
+      "depth": 0
+     },
+     {
+      "text": "**His–Purkinye tizimi** — tez kötariliş va eng uzun plato;",
+      "depth": 0
+     },
+     {
+      "text": "**qorinça muskuli** — tez kötariliş, uzun plato.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o60"
    },
    {
     "type": "paragraph",
-    "text": "Effective pumping by the two ventricular chambers requires this synchronous type of contraction. If the car diac impulse should travel through the ventricles slowly, much of the ventricular mass would contract before contraction of the remainder, in which case the overall pumping effect would be greatly depressed. Indeed, in some types of cardiac dysfunction, several of which are discussed in Chapters 12 and 13, slow transmission does occur, and the pumping effectiveness of the ventricles is decreased as much as 20% to 30%. Implantable cardiac resynchronization devices are types of pacemakers using electrical wires or leads that can be inserted into the car diac chambers to restore appropriate timing between the atria and both ventricles to improve pumping effective ness in patients with enlarged and weakened hearts.",
-    "pdfPage": 127,
-    "pdfPageEnd": 128,
-    "bid": "ch10-f51"
+    "text": "Bu harakat potensiallari vaqt böyiça ketma-ket keladi va ularning yiğindisi tana yuzasida **EKG** sifatida qayd etiladi: bölmaçalar depolyarizatsiyasi — P tişi, qorinçalar depolyarizatsiyasi — QRS, qorinçalar repolyarizatsiyasi — T tişi.",
+    "bid": "ch10-o61"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch10-05",
+    "bid": "ch10-o62"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Sinus tugun — normal pacemaker",
+    "id": "ch10-sinus-tugun-normal-pacemaker",
+    "bid": "ch10-o63"
+   },
+   {
+    "type": "paragraph",
+    "text": "Normal holda impuls sinus tugunda hosil böladi. Lekin boşqa qismlar ham sinus tugundek özini özi ritmik qözğata oladi — ayniqsa **AV tugun** va **Purkinye tolalari**.",
+    "bid": "ch10-o64"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Pacemaker",
+     "Özining ritmi"
+    ],
+    "rows": [
+     [
+      "Sinus tugun",
+      "70–80 marta/min"
+     ],
+     [
+      "AV tugun",
+      "40–60 marta/min"
+     ],
+     [
+      "Purkinye tolalari",
+      "15–40 marta/min"
+     ]
+    ],
+    "bid": "ch10-o65"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Töqima",
+     "Ötkaziş tezligi"
+    ],
+    "rows": [
+     [
+      "Bölmaça muskuli",
+      "~0,3 m/s"
+     ],
+     [
+      "Maxsus bölmaça tasmalari",
+      "~1 m/s"
+     ],
+     [
+      "AV tugun",
+      "~0,05 m/s (eng sekin)"
+     ],
+     [
+      "Purkinye tolalari",
+      "1,5–4 m/s"
+     ],
+     [
+      "Qorinça muskuli",
+      "0,3–0,5 m/s"
+     ]
+    ],
+    "bid": "ch10-o66"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Nima uçun ritmni sinus tugun belgilaydi?** Sinus tugun AV tugun va Purkinye tolalaridan **tezroq** razryadlanadi. Har safar sinus tugun razryadlanganda uning impulsi AV tugun va Purkinye tolalariga ötib, ularni ham razryadlaydi. Sinus tugun keyingi impulsni AV tugun yoki Purkinye tolalari özining böğasiga yetişidan **oldin** yuboradi. Şuning uçun ularning özini özi qözğatişi boşlanmay qoladi. Demak, sinus tugun ritmi yurakning boşqa har qanday qismidan tez bölgani uçun deyarli har doim normal yurakning **pacemaker**i (ritm boşqaruvçisi) böladi.",
+    "bid": "ch10-o67"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "SYMPATHETIC AND PARASYMPATHETIC NERVES CONTROL HEART RHYTHMICITY AND IMPULSE CONDUCTION BY THE CARDIAC NERVES",
-    "pdfPage": 128,
-    "id": "ch10-h-sympathetic-and-parasympathetic-nerves-control-heart-rhythmi",
-    "bid": "ch10-f52"
+    "text": "Ektopik pacemaker",
+    "id": "ch10-ektopik-pacemaker",
+    "bid": "ch10-o68"
    },
    {
     "type": "paragraph",
-    "text": "The heart is supplied with both sympathetic and para sympathetic nerves, as shown in **Figure 9-14** of Chapter 9. The parasympathetic nerves (the vagi) are distributed mainly to the S-A and A-V nodes, to a lesser extent to the muscle of the two atria, and very little directly to the ventricular muscle. The sympathetic nerves, conversely, are distributed to all parts of the heart, with strong rep resentation in the ventricular muscle, as well as in all the other areas.",
-    "pdfPage": 128,
-    "bid": "ch10-f53"
+    "text": "Ba’zan yurakning boşqa qismi sinus tugundan **tezroq** ritm hosil qiladi — masalan, AV tugun yoki Purkinye tolalari şikastlanganda. Unda pacemaker sinus tugundan AV tugunga yoki qözğalgan Purkinye tolalariga ötadi. Kamdan-kam hollarda bölmaça yoki qorinça muskulining biror joyi ortiqça qözğaluvçan bölib, pacemakerga aylanadi.",
+    "bid": "ch10-o69"
    },
    {
     "type": "paragraph",
-    "text": "Stimulation of the parasym pathetic nerves to the heart (the vagi) causes _acetylcholine_ to be released at the vagal endings. This neurotransmitter has two major effects on the heart. First, it decreases the rate of rhythm of the sinus node, and second, it decreases the excitability of the A-V junctional fibers between the atrial musculature and the A-V node, thereby slowing transmission of the cardiac impulse into the ventricles.",
-    "pdfPage": 128,
-    "lead": "Parasympathetic (Vagal) Stimulation Slows the Cardiac Rhythm and Conduction.",
-    "anchor": "ch10-h-parasympathetic-vagal-stimulation-slows-the-cardiac-rhythm-a",
-    "bid": "ch10-f54"
+    "text": "Sinus tugundan boşqa joydagi pacemaker **ektopik pacemaker** deyiladi. U yurak qismlarining notöğri ketma-ketlikda qisqarişiga olib keladi va yurakning haydaşini sezilarli susaytirişi mumkin.",
+    "bid": "ch10-o70"
    },
    {
     "type": "paragraph",
-    "text": "Weak to moderate vagal stimulation slows the rate of heart pumping, often to as little as one-half normal. Fur thermore, strong stimulation of the vagi can completely stop the rhythmical excitation by the sinus node or com pletely block transmission of the cardiac impulse from the atria into the ventricles through the A-V node. In either case, rhythmical excitatory signals are no longer transmit ted into the ventricles. The ventricles may stop beating for 5 to 20 seconds, but then some small area in the Purkinje fibers, usually in the ventricular septal portion of the A-V bundle, develops a rhythm of its own and causes ventricu lar contraction at a rate of 15 to 40 beats per minute. This phenomenon is called _ventricular escape_.",
-    "pdfPage": 128,
-    "bid": "ch10-f55"
+    "text": "Pacemaker ölmaşişining yana bir sababi — impulsning sinus tugundan yurakning boşqa qismlariga ötişining **blokadasi**. Bunda yangi pacemaker odatda AV tugunda yoki AV tutamning qorinçalarga boruvçi kirib boruvçi qismida paydo böladi.",
+    "bid": "ch10-o71"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "AV blokada va Stoks–Adams sindromi",
+    "id": "ch10-av-blokada-va-stoks-adams-sindromi",
+    "bid": "ch10-o72"
    },
    {
     "type": "paragraph",
-    "text": "The acetylcholine re leased at the vagal nerve endings greatly increases the per meability of the fiber membranes to potassium ions, which allows rapid leakage of potassium out of the conductive fib ers. This process causes increased negativity inside the fibers, an effect called _hyperpolarization,_ which makes this excitable tissue much less excitable, as explained in Chapter 5.",
-    "pdfPage": 128,
-    "lead": "Mechanism of the Vagal Effects.",
-    "anchor": "ch10-h-mechanism-of-the-vagal-effects",
-    "bid": "ch10-f56"
+    "text": "**AV blokada**da impuls bölmaçalardan qorinçalarga AV tugun va tutam orqali ötolmaydi. Bölmaçalar sinus tugunning normal ritmida qisqarişda davom etadi. Qorinçalarning Purkinye tizimida esa odatda yangi pacemaker paydo bölib, qorinçalarni **15–40 marta/min** ritmda qisqartiradi.",
+    "bid": "ch10-o73"
    },
    {
     "type": "paragraph",
-    "text": "In the sinus node, the state of hyperpolarization makes the resting membrane potential of the sinus nodal fibers considerably more negative than usual—that is, −65 to",
-    "pdfPage": 128,
-    "bid": "ch10-f57"
+    "text": "AV tutam birdan blokadalanganda Purkinye tizimi özining ritmik impulslarini darhol emas, **5–20 soniyadan** keyin boşlaydi. Sababi — blokadagaça Purkinye tolalari tez sinus impulslari bilan **“bosib turilgan”** (overdrive suppression) va tormozlangan holatda edi. Bu 5–20 soniya davomida qorinçalar qon haydamaydi va miyaga qon kelmagani uçun odam birinçi **4–5 soniyadan** keyin **huşini yöqotadi**. Yurak urişining bunday keçikib tiklanişi **Stoks–Adams sindromi** deyiladi. Keçikiş juda uzoq bölsa, ölimga olib kelişi mumkin.",
+    "bid": "ch10-o74"
    },
    {
     "type": "paragraph",
-    "text": "−75 millivolts rather than the normal level of −55 to −60 millivolts. Therefore, the initial rise of the sinus nodal membrane potential caused by inward sodium and cal cium leakage requires much longer to reach the threshold potential for excitation. This requirement greatly slows the rate of rhythmicity of these nodal fibers. If the vagal stimulation is strong enough, it is possible to stop the rhythmical self-excitation of this node entirely.",
-    "pdfPage": 128,
-    "bid": "ch10-f58"
+    "boxed": true,
+    "text": "🩺 **Sun’iy kardiostimulyator.** Töliq AV blokada yoki sinus tugun kuçsizligi sindromida (sinus tugun sekin yoki uzilib işlaydi) bemorlarda huşdan ketiş xurujlari böladi. Ularga teri ostiga **elektrokardiostimulyator** qöyiladi: elektrodi vena orqali öng qorinçaga (ba’zan bölmaçaga ham) kiritiladi. Qurilma yurakning öz ritmini kuzatadi va ritm belgilangan çegaradan pasaysa, qorinçani elektr impulsi bilan qözğatadi.",
+    "bid": "ch10-o75"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Purkinye tizimi va qorinçalarning bir vaqtda qisqarişi",
+    "id": "ch10-purkinye-tizimi-va-qorinc-alarning-bir-vaqtda-qisqaris-i",
+    "bid": "ch10-o76"
    },
    {
     "type": "paragraph",
-    "text": "In the A-V node, a state of hyperpolarization caused by vagal stimulation makes it difficult for the small atrial fibers entering the node to generate enough electricity to excite the nodal fibers. Therefore, the safety factor for transmission of the cardiac impulse through the transi tional fibers into the A-V nodal fibers decreases. A mod erate decrease simply delays conduction of the impulse, but a large decrease blocks conduction entirely.",
-    "pdfPage": 128,
-    "bid": "ch10-f59"
+    "text": "Purkinye tizimining tez ötkazişi tufayli impuls qorinçalarning deyarli barça qismlariga qisqa vaqt içida yetadi: **birinçi** qorinça muskuli tolasi **oxirgisidan** atigi **0,03–0,06 s** oldin qözğaladi. Natijada ikkala qorinçaning barça qismlari deyarli **bir vaqtda** qisqara boşlaydi va yana ~0,3 s qisqarişda davom etadi.",
+    "bid": "ch10-o77"
    },
    {
     "type": "paragraph",
-    "text": "Sympathetic stimulation causes essentially the opposite effects on the heart as those caused by vagal stimulation, as follows. 1. \u0007It increases the rate of sinus nodal discharge. 2. \u0007It increases the rate of conduction, as well as the level of excitability in all portions of the heart. 3. \u0007It increases greatly the force of contraction of all the cardiac musculature, both atrial and ventricular, as discussed in Chapter 9. In short, sympathetic stimulation increases the overall activity of the heart. Maximal stimulation can almost tri ple the heartbeat frequency and can increase the strength of heart contraction as much as twofold.",
-    "pdfPage": 128,
-    "lead": "Sympathetic Stimulation Increases the Cardiac Rhythm and Conduction.",
-    "anchor": "ch10-h-sympathetic-stimulation-increases-the-cardiac-rhythm-and-con",
-    "bid": "ch10-f60"
+    "text": "Ikkala qorinça samarali haydaşi uçun aynan şunday **sinxron** qisqariş kerak. Agar impuls qorinçalar böylab sekin tarqalsa, qorinça massasining köp qismi qolgan qismidan oldin qisqarardi va umumiy haydaş keskin pasayardi. Ba’zi yurak kasalliklarida (12–13-bölimlar) ötkaziş haqiqatan sekinlaşadi va qorinçalarning haydaş samaradorligi **20–30%** ga kamayadi.",
+    "bid": "ch10-o78"
    },
    {
     "type": "paragraph",
-    "text": "Stimulation of the sympathetic nerves releases _norepinephrine_ at the sympathetic nerve endings. Norepinephrine, in turn, stimulates _beta-1 adrenergic receptors_, which mediate the effects on heart rate. The precise mechanism whereby be ta-1 adrenergic stimulation acts on cardiac muscle fibers is somewhat unclear, but is thought to increase the per meability of the fiber membrane to sodium and calcium ions. In the sinus node, an increase of sodium-calcium permeability causes a more positive resting potential. It also causes an increased rate of upward drift of the di astolic membrane potential toward the threshold level for self-excitation, thus accelerating self-excitation and, therefore, increasing the heart rate.",
-    "pdfPage": 128,
-    "lead": "Mechanism of the Sympathetic Effect.",
-    "anchor": "ch10-h-mechanism-of-the-sympathetic-effect",
-    "bid": "ch10-f61"
+    "boxed": true,
+    "text": "🩺 **Resinxronizatsiya terapiyasi.** Kengaygan va kuçsizlangan yurakda köpinça çap oyoqça blokadasi böladi: çap qorinça öngdan keçikib va notekis qisqaradi. **Yurak resinxronizatsiyasi qurilmalari** — elektrodlari öng bölmaça, öng qorinça va (koronar sinus orqali) çap qorinçaga kiritiladigan maxsus kardiostimulyatorlar. Ular bölmaçalar va ikkala qorinça orasidagi töğri vaqt munosabatini tiklab, yurakning haydaş samaradorligini oşiradi.",
+    "bid": "ch10-o79"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Vegetativ nervlar yurak ritmi va ötkazişini boşqaradi",
+    "id": "ch10-vegetativ-nervlar-yurak-ritmi-va-o-tkazis-ini-bos-qaradi",
+    "bid": "ch10-o80"
    },
    {
     "type": "paragraph",
-    "text": "In the A-V node and A-V bundles, increased sodiumcalcium permeability makes it easier for the action poten tial to excite each succeeding portion of the conducting fiber bundles, thereby decreasing the conduction time from the atria to the ventricles.",
-    "pdfPage": 128,
-    "bid": "ch10-f62"
+    "text": "Yurakka **simpatik** va **parasimpatik** nervlar keladi (9-bölim):",
+    "bid": "ch10-o81"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**parasimpatik (adaşgan) nervlar** — asosan **SA va AV tugunlarga**, kamroq bölmaçalar muskuliga, qorinça muskuliga esa juda kam;",
+      "depth": 0
+     },
+     {
+      "text": "**simpatik nervlar** — yurakning **barça qismlariga**, ayniqsa qorinça muskuliga köp.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o82"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Parasimpatik (adaşgan nerv) ta’siri",
+    "id": "ch10-parasimpatik-adas-gan-nerv-ta-siri",
+    "bid": "ch10-o83"
    },
    {
     "type": "paragraph",
-    "text": "The increase in permeability to calcium ions is at least partially responsible for the increase in contractile strength of the cardiac muscle under the influence of sympathetic stimulation. This is because calcium ions play a powerful role in exciting the contractile process of the myofibrils.",
-    "pdfPage": 128,
-    "bid": "ch10-f63"
+    "text": "Adaşgan nerv uçlaridan **atsetilxolin** ajraladi. Uning ikki asosiy ta’siri:",
+    "bid": "ch10-o84"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**sinus tugun ritmini sekinlaştiradi**;",
+      "depth": 0
+     },
+     {
+      "text": "bölmaça muskuli va AV tugun orasidagi AV birikma tolalarining **qözğaluvçanligini pasaytirib**, impulsning qorinçalarga ötişini sekinlaştiradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o85"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kuçsiz yoki örtaça ta’sir yurak urişini köpinça **yarmigaça** kamaytiradi. Kuçli ta’sir sinus tugunning ritmik qözğalişini **töliq töxtatişi** yoki impulsning AV tugun orqali ötişini **töliq blokadalaşi** mumkin. Ikkala holatda ham qorinçalarga ritmik signal kelmaydi. Qorinçalar **5–20 soniya** urişdan töxtaşi mumkin, keyin Purkinye tolalarining kiçik bir sohasi (odatda AV tutamning qorinçalararo tösiqdagi qismi) özining ritmini boşlaydi va qorinçalarni **15–40 marta/min** ritmda qisqartiradi. Bu **qorinçalarning “qoçib çiqişi”** deyiladi.",
+    "bid": "ch10-o86"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Mexanizmi.** Atsetilxolin (M₂-muskarin retseptorlari orqali) ötkazuvçi tolalar membranasining **K⁺ ötkazuvçanligini keskin oşiradi**. K⁺ tolalardan tez çiqadi va hujayra içi manfiyroq böladi — **giperpolyarizatsiya**; töqima qözğaluvçanligi keskin pasayadi.",
+    "bid": "ch10-o87"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Sinus tugunda** giperpolyarizatsiya tinçlik potensialini normal **−55…−60 mV** örniga **−65…−75 mV** gaça tuşiradi. Na⁺ va Ca²⁺ ning sizib kirişi potensialni böğagaça kötariş uçun ança uzoq vaqt talab qiladi va ritm keskin sekinlaşadi. Bundan taşqari, atsetilxolin I_f tokini ham kamaytiradi, şuning uçun diastolik depolyarizatsiya **qiyaligi** pasayadi. Adaşgan nerv ta’siri juda kuçli bölsa, tugunning özini özi qözğatişi butunlay töxtaşi mumkin.",
+      "depth": 0
+     },
+     {
+      "text": "**AV tugunda** giperpolyarizatsiya tugunga kiruvçi kiçik bölmaça tolalarining tugun tolalarini qözğatiş uçun yetarli tok hosil qilişini qiyinlaştiradi. Impulsning ötiş tolalaridan AV tugun tolalariga ötişining **xavfsizlik zaxirasi** kamayadi: örtaça kamayiş ötkazişni faqat **keçiktiradi**, katta kamayiş esa uni butunlay **bloklaydi**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o88"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Simpatik ta’sir",
+    "id": "ch10-simpatik-ta-sir",
+    "bid": "ch10-o89"
+   },
+   {
+    "type": "paragraph",
+    "text": "Simpatik ta’sir adaşgan nervnikiga deyarli **qarama-qarşi**:",
+    "bid": "ch10-o90"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "sinus tugun razryadlanişini **tezlaştiradi**;",
+      "depth": 0
+     },
+     {
+      "text": "yurakning barça qismlarida **ötkaziş tezligini** va **qözğaluvçanlikni** oşiradi;",
+      "depth": 0
+     },
+     {
+      "text": "bölmaçalar va qorinçalar muskulining **qisqariş kuçini** keskin oşiradi (9-bölim).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o91"
+   },
+   {
+    "type": "paragraph",
+    "text": "Maksimal simpatik ta’sir yurak urişini deyarli **3 baravar**, qisqariş kuçini **2 baravargaça** oşiradi.",
+    "bid": "ch10-o92"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Mexanizmi.** Simpatik nerv uçlaridan **noradrenalin** ajraladi va **β₁-adrenoretseptorlar**ni qözğatadi. Bu tola membranasining **Na⁺ va Ca²⁺ ga ötkazuvçanligini** oşiradi (I_f va Ca²⁺ toklari kuçayadi):",
+    "bid": "ch10-o93"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**sinus tugunda** tinçlik potensiali musbatroq böladi va diastolik potensialning böğa tomon siljiş **tezligi oşadi** — qiyalik tiklaşadi, özini özi qözğatiş tezlaşadi, yurak urişi tezlaşadi;",
+      "depth": 0
+     },
+     {
+      "text": "**AV tugun va AV tutamda** harakat potensiali ötkazuvçi tolalarning har bir keyingi qismini osonroq qözğatadi — bölmaçalardan qorinçalarga **ötkaziş vaqti qisqaradi**;",
+      "depth": 0
+     },
+     {
+      "text": "Ca²⁺ ötkazuvçanligining oşişi qisman yurak muskuli **qisqariş kuçining** oşişiga ham sabab böladi, çunki Ca²⁺ miofibrillalar qisqarişini kuçli qözğatadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o94"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch10-06",
+    "bid": "ch10-o95"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **β-blokatorlar va atropin.** **β-blokatorlar** (metoprolol, bisoprolol) noradrenalinning β₁-retseptorlarga ta’sirini töxtatadi: sinus ritmi sekinlaşadi, AV ötkaziş sekinlaşadi, qisqariş kuçi pasayadi va yurakning kislorodga ehtiyoji kamayadi. Ular taxikardiya, stenokardiya, gipertoniya va yurak yetişmovçiligida qöllanadi. **Atropin** esa muskarin retseptorlarini bloklab, adaşgan nervning ta’sirini olib taşlaydi: kuçli bradikardiya yoki adaşgan nerv sabab bölgan AV blokadada yurak urişini tezlaştiriş uçun vena içiga yuboriladi.",
+    "bid": "ch10-o96"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Xulosa",
+    "id": "ch10-xulosa",
+    "bid": "ch10-o97"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Ötkazuvçi tizim: **sinus tugun** → tugunlararo yöllar (va Baxman tutami) → **AV tugun** → **His tutami** → öng va çap oyoqçalar → **Purkinye tolalari**.",
+      "depth": 0
+     },
+     {
+      "text": "Sinus tugun öng bölmaçaning yuqori orqa-yon devorida, yuqori kovak vena quyilişi yonida; tolalari ingiçka (3–5 µm), qisqaruvçi filamentlari deyarli yöq.",
+      "depth": 0
+     },
+     {
+      "text": "Tugun tolasining tinçlik potensiali **−55…−60 mV**; tez Na⁺ kanallari inaktivlangan, harakat potensialini **L-tip Ca²⁺ kanallari** hosil qiladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Sekin diastolik depolyarizatsiya**: I_f (Na⁺) va Ca²⁺ ning sizib kirişi, K⁺ kanallarining yopilişi → ~**−40 mV** böğa → harakat potensiali.",
+      "depth": 0
+     },
+     {
+      "text": "Ötkaziş tezligi: bölmaçada ~0,3 m/s (tasmalarda ~1 m/s), AV tugunda eng sekin, Purkinye tolalarida 1,5–4 m/s, qorinça muskulida 0,3–0,5 m/s.",
+      "depth": 0
+     },
+     {
+      "text": "AV tugundagi keçikiş: impuls qorinçalarga **0,16 s** da yetadi (AV tugun va tutamda ~0,13 s). Sababi — **tirqişli birikmalar kam**.",
+      "depth": 0
+     },
+     {
+      "text": "AV tutam impulsni faqat **bir tomonga** ötkazadi; qolgan joyda bölmaçalar va qorinçalar **fibroz tösiq** bilan ajralgan.",
+      "depth": 0
+     },
+     {
+      "text": "Purkinye tizimida 0,03 s, qorinça muskulida yana 0,03 s: barça qorinça tolalari **~0,06 s** içida qözğaladi → **sinxron qisqariş**.",
+      "depth": 0
+     },
+     {
+      "text": "Pacemaker ierarxiyasi: SA 70–80, AV 40–60, Purkinye 15–40 marta/min. Eng tez pacemaker ritmni belgilaydi. Boşqa joydagi pacemaker — **ektopik**.",
+      "depth": 0
+     },
+     {
+      "text": "Tösatdan AV blokadada qorinçalar 5–20 s töxtaşi mumkin → huşdan ketiş (**Stoks–Adams sindromi**).",
+      "depth": 0
+     },
+     {
+      "text": "**Adaşgan nerv** (atsetilxolin, K⁺ ötkazuvçanligi ↑, giperpolyarizatsiya): ritm ↓, AV ötkaziş ↓; kuçli ta’sirda yurak töxtaydi, keyin qorinçalar “qoçib çiqadi”.",
+      "depth": 0
+     },
+     {
+      "text": "**Simpatik nerv** (noradrenalin, β₁, Na⁺ va Ca²⁺ ötkazuvçanligi ↑): ritm ↑ (×3 gaça), ötkaziş ↑, qisqariş kuçi ↑ (×2 gaça).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o98"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Özingizni tekşiring",
+    "id": "ch10-o-zingizni-teks-iring",
+    "bid": "ch10-o99"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Nima uçun sinus tugun tolasining harakat potensiali tez Na⁺ kanallari emas, Ca²⁺ kanallari hisobiga hosil böladi?",
+      "depth": 0
+     },
+     {
+      "text": "Sinus tugun tolasida tinçlik potensiali nima uçun doimiy emas va qanday böğaga yetadi?",
+      "depth": 0
+     },
+     {
+      "text": "AV tugundagi keçikiş bölmasa, yurakning haydaşi qanday özgarardi?",
+      "depth": 0
+     },
+     {
+      "text": "Nima uçun AV tugunda ötkaziş sekin, Purkinye tolalarida esa juda tez?",
+      "depth": 0
+     },
+     {
+      "text": "Nima uçun ritmni AV tugun yoki Purkinye tolalari emas, sinus tugun belgilaydi?",
+      "depth": 0
+     },
+     {
+      "text": "Tösatdan töliq AV blokada bölganda bemor nima uçun bir neça soniya huşini yöqotadi?",
+      "depth": 0
+     },
+     {
+      "text": "Atsetilxolin sinus tugun ritmini qanday mexanizm bilan sekinlaştiradi?",
+      "depth": 0
+     },
+     {
+      "text": "Noradrenalin AV ötkaziş vaqtini (PR oraliğini) qanday özgartiradi va nima uçun?",
+      "depth": 0
+     }
+    ],
+    "bid": "ch10-o100"
    }
   ]
  },
  "glossary": [
   {
-   "id": "ch10-t-sinus-s-a-tuguni",
-   "termUz": "Sinus (S-A) tuguni",
-   "original": null,
-   "contextUz": "Sinus (S-A) tuguni → tugunlararo yöllar → A-V tugun (keçiktiradi) → A-V tutami → öng va çap oyoqçalar → Purkinye tolalari.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-sinus-tugun",
+   "termUz": "sinus tugun",
+   "original": "sinoatrial (SA) node",
+   "contextUz": "Öng bölmaçadagi, normal ritmik impulslarni hosil qiluvçi tugun."
   },
   {
-   "id": "ch10-t-tugunlararo-yollar",
-   "termUz": "tugunlararo yöllar",
-   "original": null,
-   "contextUz": "Sinus (S-A) tuguni → tugunlararo yöllar → A-V tugun (keçiktiradi) → A-V tutami → öng va çap oyoqçalar → Purkinye tolalari.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-av-tugun",
+   "termUz": "AV tugun",
+   "original": "atrioventricular node",
+   "contextUz": "Impulsni bölmaçalardan qorinçalarga keçiktirib ötkazuvçi tugun."
   },
   {
-   "id": "ch10-t-a-v-tugun",
-   "termUz": "A-V tugun",
-   "original": "kechiktiradi",
-   "contextUz": "Sinus (S-A) tuguni → tugunlararo yöllar → A-V tugun (keçiktiradi) → A-V tutami → öng va çap oyoqçalar → Purkinye tolalari.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-his-tutami",
+   "termUz": "His tutami",
+   "original": "bundle of His (AV bundle)",
+   "contextUz": "AV tugundan qorinçalararo tösiqqa boruvçi ötkazuvçi tutam."
   },
   {
-   "id": "ch10-t-a-v-tutami",
-   "termUz": "A-V tutami",
-   "original": null,
-   "contextUz": "Sinus (S-A) tuguni → tugunlararo yöllar → A-V tugun (keçiktiradi) → A-V tutami → öng va çap oyoqçalar → Purkinye tolalari.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch10-t-ong-va-chap-oyoqchalar",
-   "termUz": "öng va çap oyoqçalar",
-   "original": null,
-   "contextUz": "Sinus (S-A) tuguni → tugunlararo yöllar → A-V tugun (keçiktiradi) → A-V tutami → öng va çap oyoqçalar → Purkinye tolalari.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-oyoqc-alar",
+   "termUz": "oyoqçalar",
+   "original": "bundle branches",
+   "contextUz": "His tutamining öng va çap qorinçaga boruvçi tarmoqlari."
   },
   {
    "id": "ch10-t-purkinye-tolalari",
    "termUz": "Purkinye tolalari",
-   "original": null,
-   "contextUz": "Sinus (S-A) tuguni → tugunlararo yöllar → A-V tugun (keçiktiradi) → A-V tutami → öng va çap oyoqçalar → Purkinye tolalari.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "Purkinje fibers",
+   "contextUz": "Impulsni qorinçalar muskuliga tez yetkazuvçi yoğon ötkazuvçi tolalar."
   },
   {
-   "id": "ch10-t-tinchlik-potensiali-55-60-mv",
-   "termUz": "Tinçlik potensiali −55...−60 mV",
-   "original": "qorincha tolasida −85...−90",
-   "contextUz": "Tinçlik potensiali −55...−60 mV (qorinça tolasida −85...−90): membrana Na⁺ va Ca²⁺ ga “sizuvçan”.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-tugunlararo-yo-llar",
+   "termUz": "tugunlararo yöllar",
+   "original": "internodal pathways",
+   "contextUz": "Impulsni sinus tugundan AV tugunga ötkazuvçi bölmaça tasmalari."
   },
   {
-   "id": "ch10-t-tez-na-kanallari-inaktivlangan",
-   "termUz": "tez Na⁺ kanallari inaktivlangan",
-   "original": null,
-   "contextUz": "−55 mV da tez Na⁺ kanallari inaktivlangan (bir neça ms dan köp −55 dan musbatroq bölsa inaktivatsiya darvozalari yopiq qoladi) → AP faqat sekin L-tip Ca²⁺ (Na⁺-Ca²⁺) kanallari bilan → AP sekin kötariladi va sekin qaytadi (Fig.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-baxman-tutami",
+   "termUz": "Baxman tutami",
+   "original": "Bachmann’s bundle",
+   "contextUz": "Impulsni çap bölmaçaga ötkazuvçi old bölmaçalararo tutam."
   },
   {
-   "id": "ch10-t-l-tip-ca-na-ca-kanallari",
-   "termUz": "L-tip Ca²⁺ (Na⁺-Ca²⁺) kanallari",
-   "original": null,
-   "contextUz": "−55 mV da tez Na⁺ kanallari inaktivlangan (bir neça ms dan köp −55 dan musbatroq bölsa inaktivatsiya darvozalari yopiq qoladi) → AP faqat sekin L-tip Ca²⁺ (Na⁺-Ca²⁺) kanallari bilan → AP sekin kötariladi va sekin qaytadi (Fig.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-avtomatizm",
+   "termUz": "avtomatizm",
+   "original": "automaticity",
+   "contextUz": "Töqimaning taşqi stimulsiz özini özi ritmik qözğatişi."
   },
   {
-   "id": "ch10-t-oz-ozidan-qozgalish",
-   "termUz": "Öz-özidan qözğaliş",
-   "original": null,
-   "contextUz": "Öz-özidan qözğaliş: Na⁺ ning içkariga “funny” toki → diastolada potensial asta kötariladi → ~−40 mV (bösağa) da L-tip Ca²⁺ kanallari faollaşib AP.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-pacemaker",
+   "termUz": "pacemaker",
+   "original": "pacemaker",
+   "contextUz": "Yurak ritmini belgilovçi joy."
   },
   {
-   "id": "ch10-t-funny-toki",
-   "termUz": "“funny” toki",
-   "original": null,
-   "contextUz": "Öz-özidan qözğaliş: Na⁺ ning içkariga “funny” toki → diastolada potensial asta kötariladi → ~−40 mV (bösağa) da L-tip Ca²⁺ kanallari faollaşib AP.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-sekin-diastolik-depolyarizatsiya",
+   "termUz": "sekin diastolik depolyarizatsiya",
+   "original": "slow diastolic depolarization",
+   "contextUz": "Pacemaker tolasida uriş orasida potensialning böğa tomon asta kötarilişi."
   },
   {
-   "id": "ch10-t-40-mv",
-   "termUz": "−40 mV",
-   "original": "bo‘sag‘a",
-   "contextUz": "Öz-özidan qözğaliş: Na⁺ ning içkariga “funny” toki → diastolada potensial asta kötariladi → ~−40 mV (bösağa) da L-tip Ca²⁺ kanallari faollaşib AP.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-funny-tok-i-f",
+   "termUz": "“funny” tok (I_f)",
+   "original": "funny current",
+   "contextUz": "Giperpolyarizatsiyada oçiladigan, Na⁺ ni hujayraga kirituvçi pacemaker toki."
+  },
+  {
+   "id": "ch10-t-bo-g-a-potensiali",
+   "termUz": "böğa potensiali",
+   "original": "threshold potential",
+   "contextUz": "Harakat potensiali boşlanadigan membrana potensiali (sinus tugunda ~−40 mV)."
   },
   {
    "id": "ch10-t-giperpolyarizatsiya",
    "termUz": "giperpolyarizatsiya",
-   "original": "−55...−60 mV",
-   "contextUz": "Doimiy depolyarizatsiya bölmasligi sababi: L-tip kanallar 100–150 ms da inaktivlanadi va bir vaqtda köp K⁺ kanallari oçiladi → repolyarizatsiya; K⁺ kanallari yana bir neça öndan bir soniya oçiq — giperpolyarizatsiya (−55...−60 mV).",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "hyperpolarization",
+   "contextUz": "Membrana potensialining tinçlik darajasidan manfiyroq bölişi."
   },
   {
-   "id": "ch10-t-oldingi-bolmachalararo-tasma-bachman-tutami",
-   "termUz": "oldingi bölmaçalararo tasma (Baçman tutami)",
-   "original": null,
-   "contextUz": "Bölmaça muskulida ~0,3 m/s; maxsus tolali tasmalarda ~1 m/s: oldingi bölmaçalararo tasma (Baçman tutami) — çap bölmaçaga; oldingi, örta va orqa tugunlararo yöllar — A-V tugunga.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-o-tis-tolalari",
+   "termUz": "ötiş tolalari",
+   "original": "transitional fibers",
+   "contextUz": "Bölmaça tolalarini AV tugun bilan boğlovçi kiçik tolalar."
   },
   {
-   "id": "ch10-t-oldingi-orta-va-orqa-tugunlararo-yollar",
-   "termUz": "oldingi, örta va orqa tugunlararo yöllar",
-   "original": null,
-   "contextUz": "Bölmaça muskulida ~0,3 m/s; maxsus tolali tasmalarda ~1 m/s: oldingi bölmaçalararo tasma (Baçman tutami) — çap bölmaçaga; oldingi, örta va orqa tugunlararo yöllar — A-V tugunga.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch10-t-0-16-s",
-   "termUz": "0,16 s",
-   "original": null,
-   "contextUz": "Vaqtlar (sinus tugunidan): A-V tugunga ~0,03 s; tugunning özida +0,09 s; A-V tutamining teşib ötuvçi qismida +0,04 s → A-V tizimida jami ~0,13 s; umumiy keçikiş ~0,16 s qorinçalarning qisqaruvçi muskuliga yetgunça.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch10-t-tirqishli-birikmalar-soni-kam",
-   "termUz": "tirqişli birikmalar soni kam",
-   "original": null,
-   "contextUz": "Sabab: ketma-ket hujayralar orasida tirqişli birikmalar soni kam → ion ötişiga katta qarşilik.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch10-t-1-5-4-0-m-s",
-   "termUz": "1,5–4,0 m/s",
-   "original": null,
-   "contextUz": "Juda yirik tolalar (qorinça tolasidan ham katta); tezlik 1,5–4,0 m/s — oddiy qorinça muskulidan ~6, ba’zi A-V tugun tolalaridan ~150 baravar tez; sabab — interkalyar disklardagi tirqişli birikmalarning juda yuqori ötkazuvçanligi.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch10-t-a-v-tutami-bir-tomonlama-yol",
-   "termUz": "A-V tutami — bir tomonlama yöl",
-   "original": null,
-   "contextUz": "A-V tutami — bir tomonlama yöl: qorinçadan bölmaçaga teskari ötkazmaydi; boşqa joylarda bölmaça va qorinça uzluksiz fibroz tösiq bilan ajralgan.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch10-t-uzluksiz-fibroz-tosiq",
-   "termUz": "uzluksiz fibroz tösiq",
-   "original": null,
-   "contextUz": "A-V tutami — bir tomonlama yöl: qorinçadan bölmaçaga teskari ötkazmaydi; boşqa joylarda bölmaça va qorinça uzluksiz fibroz tösiq bilan ajralgan.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch10-t-qoshimcha-yol",
-   "termUz": "qöşimça yöl",
-   "original": "anomal muskul ko‘prigi",
-   "contextUz": "Kamdan-kam qöşimça yöl (anomal muskul köprigi) — re-entry va jiddiy aritmiyalar.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch10-t-0-03-s",
-   "termUz": "0,03 s",
-   "original": null,
-   "contextUz": "Oyoqçalardan Purkinye uçlarigaça ~0,03 s.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-fibroz-to-siq",
+   "termUz": "fibroz tösiq",
+   "original": "fibrous skeleton",
+   "contextUz": "Bölmaçalarni qorinçalardan elektr ajratuvçi biriktiruvçi töqima."
   },
   {
    "id": "ch10-t-ektopik-pacemaker",
-   "termUz": "Ektopik pacemaker",
-   "original": null,
-   "contextUz": "Ektopik pacemaker — boşqa joy sinus tugunidan tezroq bölsa (A-V tugun, Purkinye, kamdan-kam bölmaça/qorinça muskuli) → qisqariş ketma-ketligi buziladi, pompa susayadi.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "ektopik pacemaker",
+   "original": "ectopic pacemaker",
+   "contextUz": "Sinus tugundan boşqa joyda paydo bölgan ritm manbai."
   },
   {
-   "id": "ch10-t-a-v-blokada",
-   "termUz": "A-V blokada",
-   "original": null,
-   "contextUz": "A-V blokada: bölmaçalar sinus ritmida, qorinçalar Purkinye ritmida 15–40/min.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-av-blokada",
+   "termUz": "AV blokada",
+   "original": "atrioventricular block",
+   "contextUz": "Impulsning bölmaçalardan qorinçalarga ötişining buzilişi."
   },
   {
    "id": "ch10-t-stoks-adams-sindromi",
-   "termUz": "Stoks-Adams sindromi",
-   "original": null,
-   "contextUz": "Tösatdan blokadada Purkinye tolalari “overdrive” bilan bostirilgani uçun 5–20 s ritm boşlamaydi → 4–5 s dan keyin huşdan ketiş — Stoks-Adams sindromi; uzoq bölsa ölim.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "Stoks–Adams sindromi",
+   "original": "Stokes–Adams syndrome",
+   "contextUz": "AV blokadada qorinçalar urişining keçikib tiklanişi tufayli huşdan ketiş."
   },
   {
-   "id": "ch10-t-implantatsiya-qilinadigan-resinxronizatsiya-qurilmalari",
-   "termUz": "implantatsiya qilinadigan resinxronizatsiya qurilmalari",
-   "original": null,
-   "contextUz": "Sekin ötkazişda pompa 20–30% kamayadi; implantatsiya qilinadigan resinxronizatsiya qurilmalari kattalaşgan, zaif yurakda bölmaça va ikkala qorinça vaqtini tiklaydi.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-bosib-turis-overdrive-supressiyasi",
+   "termUz": "bosib turiş (overdrive) supressiyasi",
+   "original": "overdrive suppression",
+   "contextUz": "Tez ritm tufayli sekinroq pacemakerning tormozlanişi."
   },
   {
-   "id": "ch10-t-vagus",
-   "termUz": "Vagus",
-   "original": null,
-   "contextUz": "Vagus asosan S-A va A-V tugunlarga, kamroq bölmaçalarga, qorinçalarga juda kam; simpatik — barça qismlarga, ayniqsa qorinça muskuliga.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-qorinc-alarning-qoc-ib-c-iqis-i",
+   "termUz": "qorinçalarning qoçib çiqişi",
+   "original": "ventricular escape",
+   "contextUz": "Yuqori pacemaker töxtaganda qorinçalarda öz ritmining paydo bölişi."
   },
   {
-   "id": "ch10-t-simpatik",
-   "termUz": "simpatik",
-   "original": null,
-   "contextUz": "Vagus asosan S-A va A-V tugunlarga, kamroq bölmaçalarga, qorinçalarga juda kam; simpatik — barça qismlarga, ayniqsa qorinça muskuliga.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-qo-s-imc-a-yo-l",
+   "termUz": "qöşimça yöl",
+   "original": "accessory pathway",
+   "contextUz": "Fibroz tösiqni teşib ötuvçi ğayritabiiy ötkazuvçi muskul köprikçasi."
   },
   {
-   "id": "ch10-t-vagus-ach",
-   "termUz": "Vagus (ACh)",
-   "original": null,
-   "contextUz": "Vagus (ACh): sinus ritmini sekinlaştiradi, A-V ötişni pasaytiradi.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-wpw-sindromi",
+   "termUz": "WPW sindromi",
+   "original": "Wolff–Parkinson–White syndrome",
+   "contextUz": "Qöşimça yöl tufayli qorinçalarning erta qözğalişi."
   },
   {
-   "id": "ch10-t-qorincha-qochishi",
-   "termUz": "qorinça “qoçişi”",
-   "original": null,
-   "contextUz": "Kuçsiz–örtaça stimul çastotani yarmigaça; kuçli stimul sinus tugunini töxtatadi yoki A-V ni töliq tösadi → qorinçalar 5–20 s töxtaydi, keyin Purkinye (köpinça tösiq qismi) 15–40/min — qorinça “qoçişi”.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-sun-iy-kardiostimulyator",
+   "termUz": "sun’iy kardiostimulyator",
+   "original": "artificial pacemaker",
+   "contextUz": "Yurakni elektr impulsi bilan qözğatuvçi implantatsiya qilinadigan qurilma."
   },
   {
-   "id": "ch10-t-simpatik-noradrenalin-1-adrenoreseptorlar",
-   "termUz": "Simpatik (noradrenalin → β1-adrenoreseptorlar)",
-   "original": null,
-   "contextUz": "Simpatik (noradrenalin → β1-adrenoreseptorlar): sinus razryadini tezlaştiradi; barça qismlarda ötkaziş va qözğaluvçanlikni oşiradi; bölmaça va qorinça qisqariş kuçini keskin oşiradi.",
-   "lessonId": "ch10",
-   "topicId": "03",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch10-t-resinxronizatsiya-terapiyasi",
+   "termUz": "resinxronizatsiya terapiyasi",
+   "original": "cardiac resynchronization therapy",
+   "contextUz": "Ikkala qorinçani bir vaqtda qözğatuvçi kardiostimulyator bilan davolaş."
+  },
+  {
+   "id": "ch10-t-atsetilxolin",
+   "termUz": "atsetilxolin",
+   "original": "acetylcholine",
+   "contextUz": "Adaşgan nerv mediatori; yurak ritmini sekinlaştiradi."
+  },
+  {
+   "id": "ch10-t-noradrenalin",
+   "termUz": "noradrenalin",
+   "original": "norepinephrine",
+   "contextUz": "Simpatik nerv mediatori; yurak ritmi va kuçini oşiradi."
+  },
+  {
+   "id": "ch10-t-β1-adrenoretseptor",
+   "termUz": "β₁-adrenoretseptor",
+   "original": "beta-1 adrenergic receptor",
+   "contextUz": "Yurakdagi noradrenalin retseptori."
+  },
+  {
+   "id": "ch10-t-m2-muskarin-retseptori",
+   "termUz": "M₂-muskarin retseptori",
+   "original": "M2 muscarinic receptor",
+   "contextUz": "Yurakdagi atsetilxolin retseptori."
+  },
+  {
+   "id": "ch10-t-ivabradin",
+   "termUz": "ivabradin",
+   "original": "ivabradine",
+   "contextUz": "I_f tokini bloklab, yurak ritmini sekinlaştiruvçi dori."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 124,
-   "printedPage": "119",
-   "text": "Furthermore, the potassium channels remain open for another few tenths of a second, temporarily continuing movement of positive charges out of the cell, with resultant excess negativity inside the fiber; this process is called hyperpolarization"
-  },
-  {
-   "pdfPage": 125,
-   "printedPage": "120",
-   "text": "One of these bands, called the anterior interatrial band (also called Bachman’s bundle), passes through the anterior walls of the atria to the left atrium"
-  },
-  {
-   "pdfPage": 125,
-   "printedPage": "120",
-   "text": "In addition, three other small bands curve through the anterior, lateral, and posterior atrial walls and terminate in the A-V node, shown in Figure 10-1 and Figure 10-3; these are called, respectively, the anterior, middle, and posterior internodal pathways"
-  },
-  {
-   "pdfPage": 127,
-   "printedPage": "122",
-   "text": "A pacemaker elsewhere than the sinus node is called an ectopic pacemaker"
-  },
-  {
-   "pdfPage": 127,
-   "printedPage": "122",
-   "text": "This delayed pickup of the heartbeat is called Stokes- Adams syndrome"
-  },
-  {
-   "pdfPage": 128,
-   "printedPage": "123",
-   "text": "This phenomenon is called ventricular escape"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 123,
-   "printedPage": "118",
-   "text": "CHAPTER 10 The human heart has a special system for rhythmic self-excitation and repetitive contraction approximately 100,000 times each day or 3 billion times in the average human lifetime"
-  },
-  {
-   "pdfPage": 123,
-   "printedPage": "118",
-   "text": "SINUS (SINOATRIAL) NODE The sinus node is a small, flattened, ellipsoid strip of specialized cardiac muscle about 3 mm wide, 15 mm long, and 1 mm thick"
-  },
-  {
-   "pdfPage": 123,
-   "printedPage": "118",
-   "text": "The fibers of this node have almost no contractile muscle filaments and are each only 3 to 5 micrometers (μm) in diameter, in contrast to a diameter of 10 to 15 μm for the surrounding atrial muscle fibers"
-  },
-  {
-   "pdfPage": 123,
-   "printedPage": "118",
-   "text": "Note that the resting membrane potential of the sinus nodal fiber between discharges is about –55 to –60 millivolts, in comparison with –85 to –90 millivolts for the ventricular muscle fiber"
-  },
-  {
-   "pdfPage": 124,
-   "printedPage": "119",
-   "text": "However, there is a difference in the function of these channels in the sinus nodal fiber because the resting potential is much less negative—only –55 millivolts in the nodal fiber instead of the –90 millivolts in the ventricular muscle fiber"
-  },
-  {
-   "pdfPage": 124,
-   "printedPage": "119",
-   "text": "At this level of –55 millivolts, the fast sodium channels mainly have already become inactivated, or blocked"
-  },
-  {
-   "pdfPage": 124,
-   "printedPage": "119",
-   "text": "This is because any time the membrane potential remains less negative than about –55 millivolts 128 for more than a few milliseconds, the inactivation gates on the inside of the cell membrane that close the fast sodium channels become closed and remain so"
-  },
-  {
-   "pdfPage": 124,
-   "printedPage": "119",
-   "text": "When the potential reaches a threshold voltage of about –40 millivolts, the L-type calcium channels become activated, thus causing the action potential"
-  },
-  {
-   "pdfPage": 124,
-   "printedPage": "119",
-   "text": "First, the L- type calcium channels become inactivated (i.e., they close) within about 100 to 150 milliseconds after opening; and second, at about the same time, greatly increased numbers of potassium channels open"
-  },
-  {
-   "pdfPage": 124,
-   "printedPage": "119",
-   "text": "The hyperpolarization state initially carries the resting membrane potential down to about –55 to –60 millivolts at the termination of the action potential"
-  },
-  {
-   "pdfPage": 125,
-   "printedPage": "120",
-   "text": "The values have been extrapolated to humans. upward once more, finally reaching the threshold level for discharge at a potential of about –40 millivolts"
-  },
-  {
-   "pdfPage": 125,
-   "printedPage": "120",
-   "text": "The velocity of conduction in most atrial muscle is about 0.3 m/sec, but conduction is more rapid, about 1 m/sec, in several small bands of atrial fibers"
-  },
-  {
-   "pdfPage": 126,
-   "printedPage": "121",
-   "text": "UNIT III The Heart velocity of 1.5 to 4.0 m/sec, a velocity about six times that in the usual ventricular muscle and 150 times that in some of the A-V nodal fibers"
-  },
-  {
-   "pdfPage": 126,
-   "printedPage": "121",
-   "text": "The velocity of transmission is now only 0.3 to 0.5 m/sec, one-sixth that in the Purkinje fibers"
-  },
-  {
-   "pdfPage": 126,
-   "printedPage": "121",
-   "text": "After penetrating the fibrous tissue between the atrial and ventricular muscle, the distal portion of the A-V bundle passes downward in the ventricular septum for 5 to 15 mm toward the apex of the heart, as shown in Figures 10-1 and 10-3"
-  },
-  {
-   "pdfPage": 127,
-   "printedPage": "122",
-   "text": "The A-V nodal fibers, when not stimulated from some outside source, discharge at an intrinsic rhythmical rate of 40 to 60 times per minute, and the Purkinje fibers discharge at a rate somewhere between 15 and 40 times per minute"
-  },
-  {
-   "pdfPage": 127,
-   "printedPage": "122",
-   "text": "These rates are in contrast to the normal rate of the sinus node of 70 to 80 times per minute"
-  },
-  {
-   "pdfPage": 127,
-   "printedPage": "122",
-   "text": "When A-V block occurs—that is, when the cardiac impulse fails to pass from the atria into the ventricles through the A-V nodal and bundle system—the atria continue to beat at the normal rate of rhythm of the sinus node while a new pacemaker usually develops in the Purkinje system of the ventricles and drives the ventricular muscle at a new rate, somewhere between 15 and 40 beats per minute"
-  },
-  {
-   "pdfPage": 127,
-   "printedPage": "122",
-   "text": "After sudden A-V bundle block, the Purkinje system does not begin to emit its intrinsic rhythmical impulses until 5 to 20 seconds later because, before the blockage, the Purkinje fibers had been “overdriven” by the rapid sinus impulses and, consequently, are in a suppressed state"
-  },
-  {
-   "pdfPage": 127,
-   "printedPage": "122",
-   "text": "During these 5 to 20 seconds, the ventricles fail to pump blood, and the person faints after the first 4 to 5 seconds because of lack of blood flow to the brain"
-  },
-  {
-   "pdfPage": 128,
-   "printedPage": "123",
-   "text": "UNIT III The Heart discussed in Chapters 12 and 13, slow transmission does occur, and the pumping effectiveness of the ventricles is decreased as much as 20% to 30%"
-  },
-  {
-   "pdfPage": 128,
-   "printedPage": "123",
-   "text": "The ventricles may stop beating for 5 to 20 seconds, but then some small area in the Purkinje fibers, usually in the ventricular septal portion of the A-V bundle, develops a rhythm of its own and causes ventricular contraction at a rate of 15 to 40 beats per minute"
-  },
-  {
-   "pdfPage": 128,
-   "printedPage": "123",
-   "text": "In the sinus node, the state of hyperpolarization makes the resting membrane potential of the sinus nodal fibers considerably more negative than usual—that is, −65 to 132 −75 millivolts rather than the normal level of −55 to −60 millivolts"
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-10-01",
-  "gh14-fig-10-02",
-  "gh14-fig-10-03",
-  "gh14-fig-10-04"
+  "r-ch10-01",
+  "r-ch10-02",
+  "r-ch10-03",
+  "r-ch10-04",
+  "r-ch10-05",
+  "r-ch10-06"
  ],
- "estMinutes": 22,
+ "estMinutes": 16,
  "counts": {
-  "figures": 4,
-  "figuresIncluded": 4,
-  "terms": 31,
-  "words": 4370,
+  "figures": 6,
+  "figuresIncluded": 6,
+  "terms": 29,
+  "words": 2888,
   "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T13:59:02+00:00"
+ "importedAt": "2026-11-14T13:59:02+00:00",
+ "own": true
 }

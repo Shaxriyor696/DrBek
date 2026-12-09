@@ -1,214 +1,744 @@
 {
- "origin": "Claude (DrStudy sessiyasi) — kitobning özbekça izohlari (Guyton & Hall, 14-naşr) asosida, 2026-11-17. Ekspert tekşiruvi kerak.",
+ "origin": "Claude (iMedu sessiyasi) — iMedu’ning öz matni (Guyton, Netter, Costanzo, Boron asosida) böyiça, 2026-12-09. Ekspert tekşiruvi kerak.",
  "questions": [
   {
    "id": "q03-c09-01",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch09",
-   "stem": "Nima uçun bölmaçalar qorinçalardan oldin qisqaradi?",
+   "stem": "Yurak muskuli nima uçun sinsitiy kabi işlaydi?",
    "options": [
     {
      "id": "q03-c09-01-a",
-     "text": "Bölmaça va qorinça sinsitiylari orasidagi fibroz töqima AP ni ötkazmaydi, impuls faqat A-V tutami orqali ötadi"
+     "text": "Hujayralar interkalyar disklardagi tirqişli birikmalar orqali ionlarni bemalol ötkazadi"
     },
     {
      "id": "q03-c09-01-b",
-     "text": "Bölmaça muskuli qorinça muskulidan qalinroq"
+     "text": "Yurak muskuli hujayralari bitta köp yadroli tolaga qöşilgan"
     },
     {
      "id": "q03-c09-01-c",
-     "text": "Bölmaçalarda AP plato fazasiz ötadi"
+     "text": "Hujayralar orasida biriktiruvçi töqima yöq"
     },
     {
      "id": "q03-c09-01-d",
-     "text": "Qorinçalarda tirqişli birikmalar yöq"
+     "text": "Har bir hujayraga alohida nerv tolasi keladi"
     }
    ],
    "answerOptionId": "q03-c09-01-a",
-   "explanation": "Yurakda ikki sinsitiy bor; ular orasidagi fibroz tösiq impulsni faqat A-V tutami orqali ötkazadi va şu tufayli keçikiş hosil böladi.",
-   "difficulty": "medium",
+   "explanation": "Tirqişli birikmalar ionlar uçun past qarşilik yaratadi, harakat potensiali bir hujayradan qöşnisiga tez ötadi. Bölmaçalar va qorinçalar — ikkita alohida sinsitiy, ular faqat AV tutam orqali boğlangan.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch09",
     "topicId": "03",
-    "blockId": "ch09-u3",
-    "printedPage": 104,
-    "pdfPage": 109,
-    "basis": "summary_uz"
+    "blockId": "ch09-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c09-02",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch09",
-   "stem": "Qorinçaning zarb hajmi me’yorda taxminan qança?",
+   "stem": "Qorinça muskuli harakat potensialidagi platoning asosiy sababi qaysi?",
    "options": [
     {
      "id": "q03-c09-02-a",
-     "text": "~70 ml"
+     "text": "L-tip Ca²⁺ kanallari uzoq oçiq turadi va K⁺ ötkazuvçanligi ~5 marta kamayadi"
     },
     {
      "id": "q03-c09-02-b",
-     "text": "~40 ml"
+     "text": "Na⁺/K⁺ nasosi vaqtinça töxtaydi"
     },
     {
      "id": "q03-c09-02-c",
-     "text": "~180 ml"
+     "text": "Cl⁻ ionlari hujayradan çiqib ketadi"
     },
     {
      "id": "q03-c09-02-d",
-     "text": "~120 ml"
+     "text": "Tez Na⁺ kanallari 0,3 s davomida oçiq qoladi"
     }
    ],
    "answerOptionId": "q03-c09-02-a",
-   "explanation": "EDV 110–120 ml, ESV 40–50 ml, demak zarb hajmi ~70 ml, otiş fraksiyasi ~60%.",
-   "difficulty": "easy",
+   "explanation": "Plato (~0,2–0,3 s) Ca²⁺ ning sekin kirişi va K⁺ çiqişining kamayişi hisobiga hosil böladi; skelet muskulida bunday plato yöq.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch09",
     "topicId": "03",
-    "blockId": "ch09-u16",
-    "printedPage": 104,
-    "pdfPage": 109,
-    "basis": "summary_uz"
+    "blockId": "ch09-o26",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c09-03",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch09",
-   "stem": "Qorinça tölişiga bölmaça qisqarişi qança qöşimça hissa qöşadi?",
+   "stem": "Nima uçun yurak muskulida tetanus bölmaydi?",
    "options": [
     {
      "id": "q03-c09-03-a",
-     "text": "~20%"
+     "text": "Refrakter davr uzun (qorinçada 0,25–0,30 s) va deyarli butun qisqariş davrini qoplaydi"
     },
     {
      "id": "q03-c09-03-b",
-     "text": "~80%"
+     "text": "Yurak muskulida aktin va miozin yöq"
     },
     {
      "id": "q03-c09-03-c",
-     "text": "~50%"
+     "text": "Yurak muskuli faqat parasimpatik nerv bilan boşqariladi"
     },
     {
      "id": "q03-c09-03-d",
-     "text": "~5%"
+     "text": "Yurak muskulida Ca²⁺ ajralmaydi"
     }
    ],
    "answerOptionId": "q03-c09-03-a",
-   "explanation": "Qonning ~80% bölmaça qisqarişidan oldin passiv oqadi; bölmaça qisqarişi qöşimça ~20% beradi.",
+   "explanation": "Qisqariş tugaguniça muskul yangi impulsga javob bermaydi, şuning uçun qisqarişlar qöşilib tetanus hosil qilmaydi — bu nasos işi uçun muhim.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch09",
     "topicId": "03",
-    "blockId": "ch09-u16",
-    "printedPage": 104,
-    "pdfPage": 109,
-    "basis": "summary_uz"
+    "blockId": "ch09-o37",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c09-04",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch09",
-   "stem": "Papillyar muskullar va pay iplarining vazifasi nima?",
+   "stem": "Yurak muskulida Ca²⁺ ni sarkoplazmatik tördan ajratadigan asosiy “tetik” nima?",
    "options": [
     {
      "id": "q03-c09-04-a",
-     "text": "Qonni bölmaçadan qorinçaga haydaydi"
+     "text": "Na⁺ kanallarining inaktivatsiyasi"
     },
     {
      "id": "q03-c09-04-b",
-     "text": "A-V klapanlarni faol yopadi"
+     "text": "Dihidropiridin retseptorining RyR1 ga mexanik tortişi"
     },
     {
      "id": "q03-c09-04-c",
-     "text": "Yarimoysimon klapanlarni oçadi"
+     "text": "Atsetilxolinning muskarin retseptorlariga ta’siri"
     },
     {
      "id": "q03-c09-04-d",
-     "text": "Klapan tavaqalarining bölmaçaga haddan taşqari qabariqlanişini oldini oladi"
+     "text": "L-tip kanallar orqali hujayraga kirgan Ca²⁺ ning RyR2 retseptorlarini oçişi"
     }
    ],
    "answerOptionId": "q03-c09-04-d",
-   "explanation": "Ular klapanni yopişga yordam bermaydi; faqat tavaqalarning bölmaçaga ağdarilişiga yöl qöymaydi.",
+   "explanation": "Bu “Ca²⁺ çaqirgan Ca²⁺ ajralişi”. Şuning uçun yurak qisqariş kuçi taşqi suyuqlikdagi Ca²⁺ ga köp boğliq.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch09",
     "topicId": "03",
-    "blockId": "ch09-u19",
-    "printedPage": 104,
-    "pdfPage": 109,
-    "basis": "summary_uz"
+    "blockId": "ch09-o42",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c09-05",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch09",
-   "stem": "Frank–Starling mexanizmining mohiyati nima?",
+   "stem": "Normal çap qorinçada otiş fraksiyasi taxminan qança?",
    "options": [
     {
      "id": "q03-c09-05-a",
-     "text": "Arterial bosim oşsa yurak çiqişi kamayadi"
+     "text": "~40 %"
     },
     {
      "id": "q03-c09-05-b",
-     "text": "Simpatik nerv yurak çastotasini oşiradi"
+     "text": "~20 %"
     },
     {
      "id": "q03-c09-05-c",
-     "text": "Qorinça tölişda qança köp çözilsa, şunça kuçli qisqaradi"
+     "text": "~60 %"
     },
     {
      "id": "q03-c09-05-d",
-     "text": "Vagus yurak qisqariş kuçini kamaytiradi"
+     "text": "~90 %"
     }
    ],
    "answerOptionId": "q03-c09-05-c",
-   "explanation": "Fiziologik çegarada yurak venalardan qaytgan barça qonni haydaydi; sababi aktin-miozin ustma-ustligining optimallaşuvi.",
-   "difficulty": "medium",
+   "explanation": "ODH 110–120 ml, zarb hajmi ~70 ml: 70/115 ≈ 60 %. Yurak yetişmovçiligida otiş fraksiyasi kamayadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch09",
     "topicId": "03",
-    "blockId": "ch09-u32",
-    "printedPage": 104,
-    "pdfPage": 109,
-    "basis": "summary_uz"
+    "blockId": "ch09-o77",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c09-06",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch09",
+   "stem": "Birinçi (I) yurak toni nimaning yopilişi bilan bağliq?",
+   "options": [
+    {
+     "id": "q03-c09-06-a",
+     "text": "Faqat aorta klapanining"
+    },
+    {
+     "id": "q03-c09-06-b",
+     "text": "AV (ikki va uç tavaqali) klapanlarning"
+    },
+    {
+     "id": "q03-c09-06-c",
+     "text": "Bölmaçalar qisqarişining"
+    },
+    {
+     "id": "q03-c09-06-d",
+     "text": "Aorta va öpka klapanlarining"
+    }
+   ],
+   "answerOptionId": "q03-c09-06-b",
+   "explanation": "I ton — qorinçalar sistolasi boşida AV klapanlarning yopilişi; II ton — sistola oxirida yarimoysimon klapanlarning yopilişi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch09",
+    "topicId": "03",
+    "blockId": "ch09-o99",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c09-07",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch09",
+   "stem": "Afterload (arterial bosim) keskin oşsa, boşqa omillar özgarmasa, zarb hajmi qanday özgaradi?",
+   "options": [
+    {
+     "id": "q03-c09-07-a",
+     "text": "Özgarmaydi"
+    },
+    {
+     "id": "q03-c09-07-b",
+     "text": "Oşadi"
+    },
+    {
+     "id": "q03-c09-07-c",
+     "text": "Kamayadi"
+    },
+    {
+     "id": "q03-c09-07-d",
+     "text": "Avval ikki marta oşadi, söng normallaşadi"
+    }
+   ],
+   "answerOptionId": "q03-c09-07-c",
+   "explanation": "Qorinça kattaroq bosimga qarşi haydaşi kerak, şuning uçun zarb hajmi kamayadi. Preload yoki qisqaruvçanlik oşsa — zarb hajmi oşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch09",
+    "topicId": "03",
+    "blockId": "ch09-o115",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c09-08",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch09",
+   "stem": "Frank–Starling mexanizmining mohiyati qaysi?",
+   "options": [
+    {
+     "id": "q03-c09-08-a",
+     "text": "Arterial bosim oşsa, yurak urişi sekinlaşadi"
+    },
+    {
+     "id": "q03-c09-08-b",
+     "text": "Diastolada qorinça qançalik köp qon bilan tölsa, keyingi qisqarişi şunçalik kuçli böladi"
+    },
+    {
+     "id": "q03-c09-08-c",
+     "text": "Simpatik nerv yurak urişini tezlaştiradi"
+    },
+    {
+     "id": "q03-c09-08-d",
+     "text": "Bölmaçalar qisqarişi qorinçalar tölişining 80 % ini beradi"
+    }
+   ],
+   "answerOptionId": "q03-c09-08-b",
+   "explanation": "Ortiqça çözilgan sarkomerlarda aktin-miozin örtaçalanişi optimal holatga yaqinlaşadi va qisqariş kuçayadi. Natijada yurak özi qaytgan qonning barçasini haydaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch09",
+    "topicId": "03",
+    "blockId": "ch09-o133",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c09-09",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch09",
+   "stem": "Kuçli simpatik stimulyatsiya yurakka qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q03-c09-09-a",
+     "text": "AV ötkazişni töxtatadi"
+    },
+    {
+     "id": "q03-c09-09-b",
+     "text": "Qisqariş kuçini kamaytirib, ritmni özgartirmaydi"
+    },
+    {
+     "id": "q03-c09-09-c",
+     "text": "Faqat ritmni sekinlaştiradi"
+    },
+    {
+     "id": "q03-c09-09-d",
+     "text": "Ritm 180–200/min gaça tezlaşadi, qisqariş kuçi ~2 marta, minutlik hajm 2–3 marta oşadi"
+    }
+   ],
+   "answerOptionId": "q03-c09-09-d",
+   "explanation": "Simpatik nervlar ham xronotrop, ham inotrop ta’sir beradi. Parasimpatik (vagus) asosan ritmni sekinlaştiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch09",
+    "topicId": "03",
+    "blockId": "ch09-o146",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c09-10",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch09",
+   "stem": "Qonda K⁺ konsentratsiyasi keskin oşsa yurakda nima kuzatiladi?",
+   "options": [
+    {
+     "id": "q03-c09-10-a",
+     "text": "Qisqariş kuçi ikki marta oşadi"
+    },
+    {
+     "id": "q03-c09-10-b",
+     "text": "Yurak spastik qisqarişda töxtaydi"
+    },
+    {
+     "id": "q03-c09-10-c",
+     "text": "Yurak böşaşadi, kengayadi, ritm sekinlaşadi va AV ötkaziş blokadalanişi mumkin"
+    },
+    {
+     "id": "q03-c09-10-d",
+     "text": "Faqat yurak urişi tezlaşadi"
+    }
+   ],
+   "answerOptionId": "q03-c09-10-c",
+   "explanation": "Giperkaliyemiya tinçlik potensialini kamroq manfiy qiladi, Na⁺ kanallari inaktivlanadi, harakat potensiali susayadi. Ca²⁺ ortiqçasi esa aksinça spastik qisqarişga olib keladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch09",
+    "topicId": "03",
+    "blockId": "ch09-o160",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c10-01",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch10",
+   "stem": "Yurakning normal ritm boşqaruvçisi (pacemaker) qayerda joylaşgan?",
+   "options": [
+    {
+     "id": "q03-c10-01-a",
+     "text": "Öng bölmaçaning yuqori orqa-yon devorida, yuqori kovak vena quyilişi yonida"
+    },
+    {
+     "id": "q03-c10-01-b",
+     "text": "AV tugunda"
+    },
+    {
+     "id": "q03-c10-01-c",
+     "text": "Çap bölmaçada, öpka venalari oğzida"
+    },
+    {
+     "id": "q03-c10-01-d",
+     "text": "Qorinçalararo tösiqning pastki qismida"
+    }
+   ],
+   "answerOptionId": "q03-c10-01-a",
+   "explanation": "Sinus tuguni ingiçka, qisqaruvçi filamentlari deyarli yöq tolalardan iborat va bölmaça muskuli bilan bevosita tutaşgan.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch10",
+    "topicId": "03",
+    "blockId": "ch10-o8",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c10-02",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch10",
+   "stem": "Sinus tuguni tolasida harakat potensialini asosan qaysi kanallar hosil qiladi?",
+   "options": [
+    {
+     "id": "q03-c10-02-a",
+     "text": "Tez Na⁺ kanallari"
+    },
+    {
+     "id": "q03-c10-02-b",
+     "text": "Akvaporinlar"
+    },
+    {
+     "id": "q03-c10-02-c",
+     "text": "Ligand bilan boşqariladigan Cl⁻ kanallari"
+    },
+    {
+     "id": "q03-c10-02-d",
+     "text": "L-tip Ca²⁺ kanallari"
+    }
+   ],
+   "answerOptionId": "q03-c10-02-d",
+   "explanation": "Tinçlik potensiali −55…−60 mV bölgani uçun tez Na⁺ kanallari inaktivlangan; şuning uçun harakat potensiali sekin, Ca²⁺ hisobiga kötariladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch10",
+    "topicId": "03",
+    "blockId": "ch10-o13",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c10-03",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch10",
+   "stem": "Sinus tugunida sekin diastolik depolyarizatsiyaga nima sabab böladi?",
+   "options": [
+    {
+     "id": "q03-c10-03-a",
+     "text": "Na⁺/K⁺ nasosining kuçayişi"
+    },
+    {
+     "id": "q03-c10-03-b",
+     "text": "Hujayradan Cl⁻ ning çiqişi"
+    },
+    {
+     "id": "q03-c10-03-c",
+     "text": "Atsetilxolin ajralişi"
+    },
+    {
+     "id": "q03-c10-03-d",
+     "text": "I_f (asosan Na⁺) tokining va Ca²⁺ ning sizib kirişi hamda K⁺ kanallarining yopilişi"
+    }
+   ],
+   "answerOptionId": "q03-c10-03-d",
+   "explanation": "Membrana asta-sekin ~−40 mV böğasiga yetadi va harakat potensiali boşlanadi — şu tufayli tugun özidan-özi ritmik qözğaladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch10",
+    "topicId": "03",
+    "blockId": "ch10-o18",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c10-04",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch10",
+   "stem": "AV tugunda impuls keçikişining asosiy sababi nima?",
+   "options": [
+    {
+     "id": "q03-c10-04-a",
+     "text": "Tolalar orasida tirqişli birikmalar kam, ion ötişiga qarşilik katta"
+    },
+    {
+     "id": "q03-c10-04-b",
+     "text": "AV tugun simpatik nerv bilan bloklangan"
+    },
+    {
+     "id": "q03-c10-04-c",
+     "text": "AV tugunda impuls ikki tomonga tarqaladi"
+    },
+    {
+     "id": "q03-c10-04-d",
+     "text": "AV tugun tolalari juda yöğon"
+    }
+   ],
+   "answerOptionId": "q03-c10-04-a",
+   "explanation": "Keçikiş tufayli bölmaçalar qorinçalardan oldin qisqarib, ularni töldirib ulguradi. Impuls qorinçalarga sinus tugunidan taxminan 0,16 s da yetadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch10",
+    "topicId": "03",
+    "blockId": "ch10-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c10-05",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch10",
+   "stem": "Yurakda impuls eng tez qayerda ötkaziladi?",
+   "options": [
+    {
+     "id": "q03-c10-05-a",
+     "text": "Bölmaça muskulida"
+    },
+    {
+     "id": "q03-c10-05-b",
+     "text": "Qorinça muskulida"
+    },
+    {
+     "id": "q03-c10-05-c",
+     "text": "AV tugunda"
+    },
+    {
+     "id": "q03-c10-05-d",
+     "text": "Purkinye tolalarida (1,5–4 m/s)"
+    }
+   ],
+   "answerOptionId": "q03-c10-05-d",
+   "explanation": "Purkinye tolalari yöğon va tirqişli birikmalarga boy. Qorinça muskulida tezlik 0,3–0,5 m/s, AV tugunda esa eng sekin.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch10",
+    "topicId": "03",
+    "blockId": "ch10-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c10-06",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch10",
+   "stem": "AV tutamning muhim xususiyati qaysi?",
+   "options": [
+    {
+     "id": "q03-c10-06-a",
+     "text": "Normal holatda eng tez ritm hosil qiladi"
+    },
+    {
+     "id": "q03-c10-06-b",
+     "text": "Impulsni faqat bölmaçalardan qorinçalarga — bir tomonga ötkazadi"
+    },
+    {
+     "id": "q03-c10-06-c",
+     "text": "Impulsni qorinçalardan bölmaçalarga qaytaradi"
+    },
+    {
+     "id": "q03-c10-06-d",
+     "text": "Bölmaçalar va qorinçalar orasidagi yagona fibroz tösiq"
+    }
+   ],
+   "answerOptionId": "q03-c10-06-b",
+   "explanation": "Qolgan joyda bölmaçalar va qorinçalar fibroz tösiq bilan ajralgan; impuls teskari qaytmasligi qayta kirişning oldini oladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch10",
+    "topicId": "03",
+    "blockId": "ch10-o43",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c10-07",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch10",
+   "stem": "Barça qorinça muskul tolalari normal holatda qança vaqt içida qözğalib bölinadi?",
+   "options": [
+    {
+     "id": "q03-c10-07-a",
+     "text": "~0,16 s"
+    },
+    {
+     "id": "q03-c10-07-b",
+     "text": "~0,01 s"
+    },
+    {
+     "id": "q03-c10-07-c",
+     "text": "~0,06 s"
+    },
+    {
+     "id": "q03-c10-07-d",
+     "text": "~0,30 s"
+    }
+   ],
+   "answerOptionId": "q03-c10-07-c",
+   "explanation": "Purkinye tizimida ~0,03 s va qorinça muskulida yana ~0,03 s. Bu deyarli sinxron qisqarişni va samarali haydaşni ta’minlaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch10",
+    "topicId": "03",
+    "blockId": "ch10-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c10-08",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch10",
+   "stem": "Nima uçun normal holatda sinus tuguni ritm boşqaruvçisi bölib qoladi?",
+   "options": [
+    {
+     "id": "q03-c10-08-a",
+     "text": "Uning özidan-özi razryad tezligi (70–80/min) AV tugun (40–60) va Purkinye (15–40) dan yuqori"
+    },
+    {
+     "id": "q03-c10-08-b",
+     "text": "Faqat sinus tugunida harakat potensiali bor"
+    },
+    {
+     "id": "q03-c10-08-c",
+     "text": "Sinus tuguni qorinçalarga bevosita tutaşgan"
+    },
+    {
+     "id": "q03-c10-08-d",
+     "text": "AV tugun va Purkinye tolalari ritmik qözğala olmaydi"
+    }
+   ],
+   "answerOptionId": "q03-c10-08-a",
+   "explanation": "Eng tez razryad beradigan joy boşqalarni ular öz böğasiga yetmasdan qözğatib, ritmni belgilaydi. Boşqa joy ritmni boşqarsa — ektopik pacemaker.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch10",
+    "topicId": "03",
+    "blockId": "ch10-o63",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c10-09",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch10",
+   "stem": "Tösatdan AV blokada bölganda bemor nima uçun huşini yöqotişi mumkin?",
+   "options": [
+    {
+     "id": "q03-c10-09-a",
+     "text": "Arterial bosim keskin oşadi"
+    },
+    {
+     "id": "q03-c10-09-b",
+     "text": "Qorinçalar ritmi 200/min gaça tezlaşadi"
+    },
+    {
+     "id": "q03-c10-09-c",
+     "text": "Qorinçalar öz ritmini boşlaguniça 5–20 s qon haydalmaydi (Stoks–Adams sindromi)"
+    },
+    {
+     "id": "q03-c10-09-d",
+     "text": "Bölmaçalar fibrillyatsiyaga tuşadi"
+    }
+   ],
+   "answerOptionId": "q03-c10-09-c",
+   "explanation": "Oldin tezroq ritmda boşqarilgan Purkinye tizimi bostirilgan holatda bölgani uçun darhol razryad bermaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch10",
+    "topicId": "03",
+    "blockId": "ch10-o72",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c10-10",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch10",
+   "stem": "Adaşgan nerv (vagus) qözğalişi sinus tuguniga qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q03-c10-10-a",
+     "text": "Noradrenalin β₁ retseptorlari orqali ritmni tezlaştiradi"
+    },
+    {
+     "id": "q03-c10-10-b",
+     "text": "Atsetilxolin K⁺ ötkazuvçanligini oşirib giperpolyarizatsiya qiladi va ritm sekinlaşadi"
+    },
+    {
+     "id": "q03-c10-10-c",
+     "text": "Faqat qorinçalar qisqariş kuçini oşiradi"
+    },
+    {
+     "id": "q03-c10-10-d",
+     "text": "Na⁺ ötkazuvçanligini oşirib ritmni tezlaştiradi"
+    }
+   ],
+   "answerOptionId": "q03-c10-10-b",
+   "explanation": "Membrana böğadan uzoqlaşadi va diastolik depolyarizatsiya böğaga keçroq yetadi; AV ötkaziş ham sekinlaşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch10",
+    "topicId": "03",
+    "blockId": "ch10-o83",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c11-01",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch11",
-   "stem": "EKG dagi T tölqini nimani aks ettiradi?",
+   "stem": "EKG dagi QRS kompleksi nimani aks ettiradi?",
    "options": [
     {
      "id": "q03-c11-01-a",
-     "text": "A-V tugundagi keçikişni"
+     "text": "AV tugundan impuls ötişini"
     },
     {
      "id": "q03-c11-01-b",
-     "text": "Qorinçalar depolyarizatsiyasini"
+     "text": "Qorinçalar repolyarizatsiyasini"
     },
     {
      "id": "q03-c11-01-c",
-     "text": "Qorinçalar repolyarizatsiyasini"
+     "text": "Qorinçalar depolyarizatsiyasini"
     },
     {
      "id": "q03-c11-01-d",
@@ -219,583 +749,1055 @@
    "explanation": "P — bölmaçalar depolyarizatsiyasi, QRS — qorinçalar depolyarizatsiyasi, T — qorinçalar repolyarizatsiyasi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch11",
     "topicId": "03",
-    "blockId": "ch11-u3",
-    "printedPage": 125,
-    "pdfPage": 130,
-    "basis": "summary_uz"
+    "blockId": "ch11-o2",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c11-02",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch11",
-   "stem": "Nima uçun bölmaçalarning repolyarizatsiya tölqini odatda EKG da körinmaydi?",
+   "stem": "Muskul töliq depolyarizatsiyalangan paytda EKG da nima qayd etiladi?",
    "options": [
     {
      "id": "q03-c11-02-a",
-     "text": "Bölmaçalar umuman repolyarizatsiyalanmaydi"
+     "text": "Maksimal musbat potensial"
     },
     {
      "id": "q03-c11-02-b",
-     "text": "U QRS kompleksi bilan bir vaqtga töğri keladi va uning ostida yaşirinadi"
+     "text": "Potensial yöq (nol), çunki muskulning barça qismlari bir xil zaryadli"
     },
     {
      "id": "q03-c11-02-c",
-     "text": "Uning voltaji manfiy bölgani uçun yozilmaydi"
+     "text": "Maksimal manfiy potensial"
     },
     {
      "id": "q03-c11-02-d",
-     "text": "U T tölqini bilan qöşilib ketadi"
+     "text": "Faqat T tişi"
     }
    ],
    "answerOptionId": "q03-c11-02-b",
-   "explanation": "Bölmaçalar P dan 0,15–0,20 s keyin repolyarizatsiyalanadi — aynan QRS paytida, şuning uçun körinmaydi.",
+   "explanation": "Tok faqat muskulning bir qismi depolyarizatsiyalangan, bir qismi hali qutblangan paytda oqadi — EKG tişlari şu paytlarda yoziladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch11",
     "topicId": "03",
-    "blockId": "ch11-u3",
-    "printedPage": 125,
-    "pdfPage": 130,
-    "basis": "summary_uz"
+    "blockId": "ch11-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c11-03",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch11",
-   "stem": "II standart ulanişda elektrodlar qanday joylaşadi?",
+   "stem": "Nima uçun bölmaçalar repolyarizatsiyasi normal EKG da körinmaydi?",
    "options": [
     {
      "id": "q03-c11-03-a",
-     "text": "Manfiy — çap oyoqda, musbat — öng qölda"
+     "text": "U juda katta voltajli bölgani uçun yozuvdan çiqib ketadi"
     },
     {
      "id": "q03-c11-03-b",
-     "text": "Manfiy — öng qölda, musbat — çap qölda"
+     "text": "Bölmaçalar umuman repolyarizatsiyalanmaydi"
     },
     {
      "id": "q03-c11-03-c",
-     "text": "Manfiy — çap qölda, musbat — çap oyoqda"
+     "text": "U T tişiga töliq qöşilib ketadi"
     },
     {
      "id": "q03-c11-03-d",
-     "text": "Manfiy — öng qölda, musbat — çap oyoqda"
+     "text": "U QRS kompleksi bilan bir vaqtda böladi va uning ostida yaşirinadi"
     }
    ],
    "answerOptionId": "q03-c11-03-d",
-   "explanation": "I: öng qöl (−) → çap qöl (+); II: öng qöl (−) → çap oyoq (+); III: çap qöl (−) → çap oyoq (+).",
+   "explanation": "Bölmaça T tişi P dan ~0,15–0,20 s keyin keladi — aynan QRS yoziladigan paytga töğri keladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch11",
     "topicId": "03",
-    "blockId": "ch11-u14",
-    "printedPage": 125,
-    "pdfPage": 130,
-    "basis": "summary_uz"
+    "blockId": "ch11-o2",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c11-04",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch11",
+   "stem": "Standart EKG qoğozida (25 mm/s) bitta katta katak qança vaqtga teng?",
+   "options": [
+    {
+     "id": "q03-c11-04-a",
+     "text": "0,20 s"
+    },
+    {
+     "id": "q03-c11-04-b",
+     "text": "0,04 s"
+    },
+    {
+     "id": "q03-c11-04-c",
+     "text": "1,00 s"
+    },
+    {
+     "id": "q03-c11-04-d",
+     "text": "0,10 s"
+    }
+   ],
+   "answerOptionId": "q03-c11-04-a",
+   "explanation": "Katta katak 5 mm = 0,20 s, kiçik katak 1 mm = 0,04 s. Vertikal böyiça 10 mm = 1 mV.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch11",
+    "topicId": "03",
+    "blockId": "ch11-o23",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c11-05",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch11",
+   "stem": "Normal PR intervali taxminan qança?",
+   "options": [
+    {
+     "id": "q03-c11-05-a",
+     "text": "~0,40 s"
+    },
+    {
+     "id": "q03-c11-05-b",
+     "text": "~0,16 s"
+    },
+    {
+     "id": "q03-c11-05-c",
+     "text": "~0,80 s"
+    },
+    {
+     "id": "q03-c11-05-d",
+     "text": "~0,04 s"
+    }
+   ],
+   "answerOptionId": "q03-c11-05-b",
+   "explanation": "PR — P boşidan QRS boşigaça, ya’ni bölmaçalardan qorinçalargaça ötkaziş vaqti. QT ~0,35–0,40 s, QRS ~0,08 s.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch11",
+    "topicId": "03",
+    "blockId": "ch11-o29",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c11-06",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch11",
+   "stem": "Ikki ketma-ket R tişi orasida 4 ta katta katak bor (25 mm/s). Yurak urişi tezligi qança?",
+   "options": [
+    {
+     "id": "q03-c11-06-a",
+     "text": "~150/min"
+    },
+    {
+     "id": "q03-c11-06-b",
+     "text": "~100/min"
+    },
+    {
+     "id": "q03-c11-06-c",
+     "text": "~60/min"
+    },
+    {
+     "id": "q03-c11-06-d",
+     "text": "~75/min"
+    }
+   ],
+   "answerOptionId": "q03-c11-06-d",
+   "explanation": "Yurak urişi ≈ 300 / katta kataklar soni = 300 / 4 = 75. Yoki 60 / RR: RR = 4 × 0,2 = 0,8 s → 75/min.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch11",
+    "topicId": "03",
+    "blockId": "ch11-o33",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c11-07",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch11",
+   "stem": "Qorinçalar depolyarizatsiyasi davomida kökrak qafasida tok asosan qaysi yönalişda oqadi?",
+   "options": [
+    {
+     "id": "q03-c11-07-a",
+     "text": "Çapdan öngga"
+    },
+    {
+     "id": "q03-c11-07-b",
+     "text": "Orqadan oldinga"
+    },
+    {
+     "id": "q03-c11-07-c",
+     "text": "Yurak asosidan çöqqisi tomon"
+    },
+    {
+     "id": "q03-c11-07-d",
+     "text": "Çöqqidan asos tomon"
+    }
+   ],
+   "answerOptionId": "q03-c11-07-c",
+   "explanation": "Faqat oxirgi ~0,01 s da tok teskari yönalişda oqadi. Şu sababli asos tomondagi elektrod manfiy, çöqqi tomondagisi musbat böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch11",
+    "topicId": "03",
+    "blockId": "ch11-o41",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c11-08",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch11",
+   "stem": "Eyntxoven qonuni qaysi?",
+   "options": [
+    {
+     "id": "q03-c11-08-a",
+     "text": "I ulaniş II va III yiğindisiga teng"
+    },
+    {
+     "id": "q03-c11-08-b",
+     "text": "aVR = I + II"
+    },
+    {
+     "id": "q03-c11-08-c",
+     "text": "Uçala ulaniş potensiallari yiğindisi doim nolga teng"
+    },
+    {
+     "id": "q03-c11-08-d",
+     "text": "II ulanişdagi potensial I va III ulanişlar potensiallari yiğindisiga teng"
+    }
+   ],
+   "answerOptionId": "q03-c11-08-d",
+   "explanation": "Agar ikki ulanişdagi potensial ma’lum bölsa, uçinçisini hisoblab topiş mumkin: II = I + III.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch11",
+    "topicId": "03",
+    "blockId": "ch11-o49",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c11-09",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch11",
+   "stem": "Normal EKG da V1 va V2 ulanişlarida QRS asosan qanday?",
+   "options": [
+    {
+     "id": "q03-c11-09-a",
+     "text": "Manfiy, çunki elektrod yurak asosiga yaqin — depolyarizatsiyaning köp qismida manfiy sohada"
+    },
+    {
+     "id": "q03-c11-09-b",
+     "text": "Butunlay nol"
+    },
+    {
+     "id": "q03-c11-09-c",
+     "text": "Juda baland musbat"
+    },
+    {
+     "id": "q03-c11-09-d",
+     "text": "V1 da musbat, V2 da yöq"
+    }
+   ],
+   "answerOptionId": "q03-c11-09-a",
+   "explanation": "V1 dan V6 gaça R tişi oşib, S tişi kamayib boradi; V4–V6 da QRS asosan musbat.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch11",
+    "topicId": "03",
+    "blockId": "ch11-o61",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c11-10",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch11",
+   "stem": "Xolter monitori nima uçun işlatiladi?",
+   "options": [
+    {
+     "id": "q03-c11-10-a",
+     "text": "Yurak klapanlarining tasvirini oliş uçun"
+    },
+    {
+     "id": "q03-c11-10-b",
+     "text": "Arterial bosimni bir marta ölçaş uçun"
+    },
+    {
+     "id": "q03-c11-10-c",
+     "text": "Kundalik faoliyat paytida EKG ni 24–48 soat uzluksiz yozib, örtinçalik aritmiyalarni topiş uçun"
+    },
+    {
+     "id": "q03-c11-10-d",
+     "text": "Faqat jismoniy yuklama paytida qon tahlili uçun"
+    }
+   ],
+   "answerOptionId": "q03-c11-10-c",
+   "explanation": "Aritmiyalar köpinça vaqti-vaqti bilan bölgani uçun oddiy 10 soniyalik EKG da körinmasligi mumkin.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch11",
+    "topicId": "03",
+    "blockId": "ch11-o76",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c12-01",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch12",
-   "stem": "Geksagonal tizimda aVF ulanişining öqi neça gradusda?",
+   "stem": "Normal yurakda qorinçalarning örtaça QRS vektori taxminan qaysi yönalişda?",
    "options": [
     {
      "id": "q03-c12-01-a",
-     "text": "0°"
+     "text": "~0°"
     },
     {
      "id": "q03-c12-01-b",
-     "text": "+60°"
+     "text": "~−90°"
     },
     {
      "id": "q03-c12-01-c",
-     "text": "−30°"
+     "text": "~+180°"
     },
     {
      "id": "q03-c12-01-d",
-     "text": "+90°"
+     "text": "~+59°"
     }
    ],
    "answerOptionId": "q03-c12-01-d",
-   "explanation": "I = 0°, II = +60°, III = +120°, aVF = +90°, aVL = −30°, aVR = +210°.",
-   "difficulty": "medium",
+   "explanation": "Depolyarizatsiyaning köp qismida çöqqi asosga nisbatan musbat, şuning uçun vektor asosdan çöqqiga — taxminan +59° ga qaraydi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch12",
     "topicId": "03",
-    "blockId": "ch12-u3",
-    "printedPage": 132,
-    "pdfPage": 137,
-    "basis": "summary_uz"
+    "blockId": "ch12-o6",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c12-02",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch12",
-   "stem": "Qorinçalarning normal örtaça elektr öqi taxminan qança?",
+   "stem": "Qaysi ulanişning öqi +120° ga teng?",
    "options": [
     {
      "id": "q03-c12-02-a",
-     "text": "+59°"
+     "text": "III"
     },
     {
      "id": "q03-c12-02-b",
-     "text": "−30°"
+     "text": "I"
     },
     {
      "id": "q03-c12-02-c",
-     "text": "+180°"
+     "text": "aVL"
     },
     {
      "id": "q03-c12-02-d",
-     "text": "+120°"
+     "text": "II"
     }
    ],
    "answerOptionId": "q03-c12-02-a",
-   "explanation": "Örtaça QRS vektori normal holatda ≈ +59°; normal diapazon ~20° dan 100° gaça.",
-   "difficulty": "easy",
+   "explanation": "I — 0°, II — +60°, aVF — +90°, III — +120°, aVL — −30°, aVR — −150°.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch12",
     "topicId": "03",
-    "blockId": "ch12-u20",
-    "printedPage": 132,
-    "pdfPage": 137,
-    "basis": "summary_uz"
+    "blockId": "ch12-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c12-03",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch12",
-   "stem": "Çap qorinça gipertrofiyasida elektr öqi qaysi tomonga oğadi?",
+   "stem": "Yurak vektori ulaniş öqiga deyarli perpendikulyar bölsa, şu ulanişda nima yoziladi?",
    "options": [
     {
      "id": "q03-c12-03-a",
-     "text": "Öngga"
+     "text": "Maksimal musbat voltaj"
     },
     {
      "id": "q03-c12-03-b",
-     "text": "Özgarmaydi"
+     "text": "Maksimal manfiy voltaj"
     },
     {
      "id": "q03-c12-03-c",
-     "text": "Çapga (gipertrofiyalangan tomonga)"
+     "text": "Juda kiçik voltaj"
     },
     {
      "id": "q03-c12-03-d",
-     "text": "Faqat pastga (+90°)"
+     "text": "Vektor voltajining aynan yarmi"
     }
    ],
    "answerOptionId": "q03-c12-03-c",
-   "explanation": "Gipertrofiyada köproq muskul böladi va depolyarizatsiya uzoqroq davom etadi, şuning uçun öq gipertrofiyalangan tomonga oğadi.",
+   "explanation": "Proyeksiya qisqa bölgani uçun yozuv kiçik. Vektor öqqa parallel bölsa, deyarli butun voltaj yoziladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch12",
     "topicId": "03",
-    "blockId": "ch12-u24",
-    "printedPage": 132,
-    "pdfPage": 137,
-    "basis": "summary_uz"
+    "blockId": "ch12-o17",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c12-04",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch12",
-   "stem": "QRS kompleksi 0,12 s dan uzun bölsa, bu köpinça nimani bildiradi?",
+   "stem": "QRS boşidagi kiçik Q tişi qanday hosil böladi?",
    "options": [
     {
      "id": "q03-c12-04-a",
-     "text": "Perikard suyuqligini"
+     "text": "Purkinye tolalarining repolyarizatsiyasi tufayli"
     },
     {
      "id": "q03-c12-04-b",
-     "text": "Faqat öpka emfizemasini"
+     "text": "Bölmaçalar repolyarizatsiyasi tufayli"
     },
     {
      "id": "q03-c12-04-c",
-     "text": "Normal holatni"
+     "text": "Çap qorinça asosining oxirgi depolyarizatsiyasi tufayli"
     },
     {
      "id": "q03-c12-04-d",
-     "text": "Ötkazuvçi tizimdagi patologik blokadani"
+     "text": "Tösiqning çap tomoni öng tomondan oldin depolyarizatsiyalanib, bir lahza çapdan öngga vektor paydo böladi"
     }
    ],
    "answerOptionId": "q03-c12-04-d",
-   "explanation": "Normal QRS 0,06–0,08 s; >0,12 s deyarli albatta ötkazuvçi tizimdagi patologik blokada belgisi.",
-   "difficulty": "hard",
+   "explanation": "Undan keyin asosiy vektor asosdan çöqqiga qaraydi (R), oxirida çap qorinça asosi tomon (S).",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch12",
     "topicId": "03",
-    "blockId": "ch12-u33",
-    "printedPage": 132,
-    "pdfPage": 137,
-    "basis": "summary_uz"
+    "blockId": "ch12-o25",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c12-05",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch12",
-   "stem": "Şikastlaniş potensialini ölçaşda nol daraja sifatida qaysi nuqta olinadi?",
+   "stem": "Nima uçun normal T tişi standart ulanişlarda musbat?",
    "options": [
     {
      "id": "q03-c12-05-a",
-     "text": "T tölqini oxiri"
+     "text": "T tişi bölmaçalar repolyarizatsiyasini aks ettiradi"
     },
     {
      "id": "q03-c12-05-b",
-     "text": "R çöqqisi"
+     "text": "Repolyarizatsiyada tok umuman oqmaydi"
     },
     {
      "id": "q03-c12-05-c",
-     "text": "J nuqta (QRS oxiri)"
+     "text": "Repolyarizatsiya taşqi yuza va çöqqidan boşlanadi, repolyarizatsiyalangan soha musbat bölgani uçun vektor yana çöqqiga qaraydi"
     },
     {
      "id": "q03-c12-05-d",
-     "text": "P tölqini çöqqisi"
+     "text": "Repolyarizatsiya depolyarizatsiya bilan aynan bir xil tartibda boradi"
     }
    ],
    "answerOptionId": "q03-c12-05-c",
-   "explanation": "J nuqtada butun qorinça depolyarizatsiyalangan, şikastlaniş toki ham yöq — şuning uçun bu daraja nol deb olinadi.",
+   "explanation": "Endokard uzoqroq qisqarib turadi (qorinça içi bosimi uning qon bilan ta’minlanişini kamaytiradi), şuning uçun oxirida repolyarizatsiyalanadi.",
    "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch12",
     "topicId": "03",
-    "blockId": "ch12-u35",
-    "printedPage": 132,
-    "pdfPage": 137,
-    "basis": "summary_uz"
+    "blockId": "ch12-o33",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c12-06",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch12",
-   "stem": "Eski (1 yildan ortiq) miokard infarktining tipik EKG belgisi qaysi?",
+   "stem": "Arterial gipertenziyada çap qorinça gipertrofiyalansa, elektr öqi qayerga oğadi?",
    "options": [
     {
      "id": "q03-c12-06-a",
-     "text": "Qisqargan P-R intervali"
+     "text": "Özgarmaydi"
     },
     {
      "id": "q03-c12-06-b",
-     "text": "Baland, uçli T tölqinlari"
+     "text": "Öngga"
     },
     {
      "id": "q03-c12-06-c",
-     "text": "Q tölqinlari"
+     "text": "Çapga"
     },
     {
      "id": "q03-c12-06-d",
-     "text": "Delta tölqini"
+     "text": "Faqat QRS uzayadi, öq özgarmaydi"
     }
    ],
    "answerOptionId": "q03-c12-06-c",
-   "explanation": "Infarktdan ~1 yil keyin şikastlaniş potensiali yöqoladi, lekin muskul yöqolgan joyga mos ulanişlarda Q tölqinlari qoladi.",
+   "explanation": "Öq gipertrofiyalangan qorinça tomon oğadi: muskul köp va depolyarizatsiya keçroq tugaydi. Öng qorinça gipertrofiyasida (öpka stenozi) — öngga oğiş.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch12",
     "topicId": "03",
-    "blockId": "ch12-u39",
-    "printedPage": 132,
-    "pdfPage": 137,
-    "basis": "summary_uz"
+    "blockId": "ch12-o55",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c12-07",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch12",
+   "stem": "Çap oyoqça blokadasidagi öq oğişini çap qorinça gipertrofiyasidagi oğişdan nima ajratib turadi?",
+   "options": [
+    {
+     "id": "q03-c12-07-a",
+     "text": "Gipertrofiyada QRS voltaji past"
+    },
+    {
+     "id": "q03-c12-07-b",
+     "text": "Oyoqça blokadasida öq öngga oğadi"
+    },
+    {
+     "id": "q03-c12-07-c",
+     "text": "Oyoqça blokadasida QRS kuçli uzayadi (≥ 0,12–0,14 s)"
+    },
+    {
+     "id": "q03-c12-07-d",
+     "text": "Gipertrofiyada P tişi yöqoladi"
+    }
+   ],
+   "answerOptionId": "q03-c12-07-c",
+   "explanation": "Blokadada impuls Purkinye tizimi orqali emas, muskul orqali sekin tarqaladi — QRS keng böladi. Gipertrofiyada QRS biroz (0,09–0,12 s gaça) uzayişi mumkin.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch12",
+    "topicId": "03",
+    "blockId": "ch12-o55",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c12-08",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch12",
+   "stem": "Qaysi holat EKG voltajini pasaytirmaydi?",
+   "options": [
+    {
+     "id": "q03-c12-08-a",
+     "text": "Yurak amiloidozi"
+    },
+    {
+     "id": "q03-c12-08-b",
+     "text": "Perikardial effuziya"
+    },
+    {
+     "id": "q03-c12-08-c",
+     "text": "Öpka emfizemasi"
+    },
+    {
+     "id": "q03-c12-08-d",
+     "text": "Qorinçalar gipertrofiyasi"
+    }
+   ],
+   "answerOptionId": "q03-c12-08-d",
+   "explanation": "Gipertrofiya muskul massasini oşirib, aksinça yuqori voltaj beradi. Effuziya tokni “qisqa tutaştiradi”, emfizema izolyator kabi işlaydi, amiloidozda miokard infiltratsiyalanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch12",
+    "topicId": "03",
+    "blockId": "ch12-o72",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c12-09",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch12",
+   "stem": "Şikastlaniş toki tahlilida J nuqtasi nima uçun nol potensial deb olinadi?",
+   "options": [
+    {
+     "id": "q03-c12-09-a",
+     "text": "J nuqtasida faqat bölmaçalar faol"
+    },
+    {
+     "id": "q03-c12-09-b",
+     "text": "J nuqtasi T tişining çöqqisi"
+    },
+    {
+     "id": "q03-c12-09-c",
+     "text": "QRS oxirida barça qorinça muskuli, şikastlangani ham, depolyarizatsiyalangan — yurak atrofida tok yöq"
+    },
+    {
+     "id": "q03-c12-09-d",
+     "text": "EKG apparati J nuqtasini avtomatik nolga tenglaydi"
+    }
+   ],
+   "answerOptionId": "q03-c12-09-c",
+   "explanation": "Begona toklar sabab izoliniyani oldindan bilib bölmaydi; J nuqtasi orqali çizilgan çiziq haqiqiy nol daraja bölib xizmat qiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch12",
+    "topicId": "03",
+    "blockId": "ch12-o87",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c12-10",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch12",
+   "stem": "Ötkir miokard infarktidan keyin EKG ning odatiy vaqt böyiça ketma-ketligi qaysi?",
+   "options": [
+    {
+     "id": "q03-c12-10-a",
+     "text": "Baland T → ST kötarilişi → patologik Q va manfiy T → Q saqlanişi mumkin"
+    },
+    {
+     "id": "q03-c12-10-b",
+     "text": "Manfiy T → baland T → ST tuşişi → normal EKG"
+    },
+    {
+     "id": "q03-c12-10-c",
+     "text": "Patologik Q → ST kötarilişi → baland T → normal EKG"
+    },
+    {
+     "id": "q03-c12-10-d",
+     "text": "ST tuşişi → keng QRS → baland P"
+    }
+   ],
+   "answerOptionId": "q03-c12-10-a",
+   "explanation": "Şikastlaniş toki dastlab kuçli, 1–3 haftada kamayib yöqoladi (kollateral qon oqimi). Muskul yöqolgan sohaga qarab Q tişi qolişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch12",
+    "topicId": "03",
+    "blockId": "ch12-o99",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c13-01",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch13",
-   "stem": "Isitmada tana harorati har 1°C ga oşganda yurak çastotasi taxminan qançaga oşadi?",
+   "stem": "Isitmada tana harorati 1 °C oşsa, yurak urişi taxminan qançaga tezlaşadi?",
    "options": [
     {
      "id": "q03-c13-01-a",
-     "text": "~18 zarba/min"
+     "text": "~18/min"
     },
     {
      "id": "q03-c13-01-b",
-     "text": "~10 zarba/min"
+     "text": "~40/min"
     },
     {
      "id": "q03-c13-01-c",
-     "text": "~40 zarba/min"
+     "text": "Özgarmaydi"
     },
     {
      "id": "q03-c13-01-d",
-     "text": "~5 zarba/min"
+     "text": "~5/min"
     }
    ],
    "answerOptionId": "q03-c13-01-a",
-   "explanation": "Har 1°F uçun ~10, ya’ni har 1°C uçun ~18 zarba/min — taxminan 40,5°C gaça.",
-   "difficulty": "medium",
+   "explanation": "Harorat sinus tuguni metabolizmini va qözğaluvçanligini oşiradi. ~40,5 °C dan yuqorida yurak muskuli holsizlanib, ritm sekinlaşişi mumkin.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch13",
     "topicId": "03",
-    "blockId": "ch13-u3",
-    "printedPage": 146,
-    "pdfPage": 151,
-    "basis": "summary_uz"
+    "blockId": "ch13-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c13-02",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch13",
-   "stem": "Mobitz I (Wenckebaç) turidagi II daraja A-V blok qanday namoyon böladi?",
+   "stem": "Karotid sinus sindromida nima uçun bradikardiya va huşdan ketiş bölişi mumkin?",
    "options": [
     {
      "id": "q03-c13-02-a",
-     "text": "P-R özgarmaydi, QRS 2:1 nisbatda tuşib qoladi"
+     "text": "Uyqu arteriyasi tiqilib, miyaga qon bormaydi"
     },
     {
      "id": "q03-c13-02-b",
-     "text": "Bölmaçalar va qorinçalar butunlay mustaqil işlaydi"
+     "text": "Simpatik nervlar haddan taşqari qözğaladi"
     },
     {
      "id": "q03-c13-02-c",
-     "text": "P tölqini butunlay yöqoladi"
+     "text": "Sinus tuguni infarktga uçraydi"
     },
     {
      "id": "q03-c13-02-d",
-     "text": "P-R asta-sekin uzayadi, keyin bitta QRS tuşib qoladi"
+     "text": "Haddan taşqari sezgir baroretseptorlar böyinga yengil bosimda ham kuçli vagus refleksini çaqiradi"
     }
    ],
    "answerOptionId": "q03-c13-02-d",
-   "explanation": "Wenckebaç’da P-R oraliği asta-sekin uzayib, keyin QRS tuşib qoladi; muammo A-V tugunda va köpinça xavfsiz.",
+   "explanation": "Atsetilxolin ta’sirida yurak keskin sekinlaşadi, ba’zan 5–10 s töxtaydi — sinkope.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch13",
     "topicId": "03",
-    "blockId": "ch13-u5",
-    "printedPage": 146,
-    "pdfPage": 151,
-    "basis": "summary_uz"
+    "blockId": "ch13-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c13-03",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch13",
-   "stem": "Stokes-Adams sindromida bemor nima sababdan huşdan ketadi?",
+   "stem": "II darajali Mobits I (Venkebax) blokadaning EKG belgisi qaysi?",
    "options": [
     {
      "id": "q03-c13-03-a",
-     "text": "Bölmaçalar fibrillyatsiyasi tufayli"
+     "text": "PR doimiy, QRS birdan tuşib qoladi"
     },
     {
      "id": "q03-c13-03-b",
-     "text": "Töliq blokda qorinçalar 5–30 s işga tuşmaydi, miya esa qon oqimisiz faqat 4–7 s çidaydi"
+     "text": "PR asta-sekin uzayib, nihoyat bitta QRS tuşib qoladi"
     },
     {
      "id": "q03-c13-03-c",
-     "text": "Vagus yurakni butunlay töxtatgani uçun"
+     "text": "Har bir P dan keyin QRS bor, PR > 0,20 s"
     },
     {
      "id": "q03-c13-03-d",
-     "text": "Qon bosimi keskin oşgani uçun"
+     "text": "P va QRS bir-biridan butunlay mustaqil"
     }
    ],
    "answerOptionId": "q03-c13-03-b",
-   "explanation": "Blokdan keyin qorinçalar \"overdrive suppression\" tufayli 5–30 s keçikib işga tuşadi; miya 4–7 s dan ortiq qon oqimisiz çidamaydi.",
-   "difficulty": "hard",
+   "explanation": "Mobits I odatda AV tugun buzilişi va köpinça xavfsiz. Mobits II (PR doimiy) His–Purkinye buzilişi va stimulyator talab qilişi mumkin.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch13",
     "topicId": "03",
-    "blockId": "ch13-u5",
-    "printedPage": 146,
-    "pdfPage": 151,
-    "basis": "summary_uz"
+    "blockId": "ch13-o17",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c13-04",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch13",
-   "stem": "Uzun QT sindromida qanday xavfli aritmiya rivojlanişi mumkin?",
+   "stem": "III darajali (töliq) AV blokadada EKG da nima köriladi?",
    "options": [
     {
      "id": "q03-c13-04-a",
-     "text": "Torsades de pointes"
+     "text": "P tişlari va QRS komplekslari bir-biridan mustaqil, qorinçalar odatda 40/min dan sekin"
     },
     {
      "id": "q03-c13-04-b",
-     "text": "Bölmaça titraşi"
+     "text": "Barça P lardan keyin QRS keladi, faqat PR uzun"
     },
     {
      "id": "q03-c13-04-c",
-     "text": "I daraja A-V blok"
+     "text": "QRS keng va 150/min tezlikda"
     },
     {
      "id": "q03-c13-04-d",
-     "text": "Sinus bradikardiyasi"
+     "text": "P tişlari umuman yöq, QRS notekis"
     }
    ],
    "answerOptionId": "q03-c13-04-a",
-   "explanation": "Repolyarizatsiya keçikişi torsades de pointes’ga olib keladi, u qorinça fibrillyatsiyasiga ötişi mumkin.",
-   "difficulty": "medium",
+   "explanation": "Qorinçalar blokadadan pastdagi joydan öz ritmini hosil qiladi va bölmaçalar nazoratidan “qoçadi”.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch13",
     "topicId": "03",
-    "blockId": "ch13-u9",
-    "printedPage": 146,
-    "pdfPage": 151,
-    "basis": "summary_uz"
+    "blockId": "ch13-o17",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c13-05",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch13",
-   "stem": "Qaysi aritmiya 1–3 daqiqa içida ölimga olib kelişi mumkin?",
+   "stem": "Töliq blokada boşlanganda qorinçalar nima uçun darhol emas, 5–30 s dan keyin uriş boşlaydi?",
    "options": [
     {
      "id": "q03-c13-05-a",
-     "text": "Qorinça fibrillyatsiyasi"
+     "text": "Overdrive suppression: tez ritmda boşqarilgan qorinça tizimining qözğaluvçanligi vaqtinça bostirilgan"
     },
     {
      "id": "q03-c13-05-b",
-     "text": "Bölmaça fibrillyatsiyasi"
+     "text": "Qorinçalarda ATP tugab qolgan"
     },
     {
      "id": "q03-c13-05-c",
-     "text": "Sinus aritmiyasi"
+     "text": "AV tugun impulslarni qorinçalarga keçiktirib yuboradi"
     },
     {
      "id": "q03-c13-05-d",
-     "text": "I daraja A-V blok"
+     "text": "Bölmaçalar fibrillyatsiyaga tuşgan"
     }
    ],
    "answerOptionId": "q03-c13-05-a",
-   "explanation": "Qorinça fibrillyatsiyasida yurak nasos sifatida işlamaydi; darhol defibrillyatsiya va CPR kerak.",
-   "difficulty": "easy",
+   "explanation": "Söng Purkinye tizimining bir qismi 15–40/min tezlikda razryad bera boşlaydi (qorinça qoçişi). Pauza paytidagi huşdan ketiş — Stoks–Adams sindromi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch13",
     "topicId": "03",
-    "blockId": "ch13-u16",
-    "printedPage": 146,
-    "pdfPage": 151,
-    "basis": "summary_uz"
+    "blockId": "ch13-o25",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c13-06",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch13",
-   "stem": "Bölmaça fibrillyatsiyasining asosiy xavfi nima?",
+   "stem": "Qorinça ekstrasistolasiga xos belgilar qaysi?",
    "options": [
     {
      "id": "q03-c13-06-a",
-     "text": "Qon bosimining keskin oşişi"
+     "text": "QRS tor, T tişi yöq"
     },
     {
      "id": "q03-c13-06-b",
-     "text": "Qorinçalarning darhol töxtaşi"
+     "text": "P QRS içida yaşiringan, QRS normal"
     },
     {
      "id": "q03-c13-06-c",
-     "text": "Yurak çiqişining 90% ga kamayişi"
+     "text": "Erta, şakli özgargan P, QRS normal"
     },
     {
      "id": "q03-c13-06-d",
-     "text": "Bölmaça quloqçasida tromb hosil bölib, insultga olib kelişi"
+     "text": "Keng va yuqori voltajli QRS, T tişi QRS ga teskari işorali"
     }
    ],
    "answerOptionId": "q03-c13-06-d",
-   "explanation": "Nasos samaradorligi faqat 20–30% kamayadi, lekin quloqçada tromb hosil bölişi insult xavfini tuğdiradi — şuning uçun antikoagulyantlar beriladi.",
+   "explanation": "Impuls sekin ötkazuvçi muskul orqali, bir yönalişda tarqaladi: QRS keng, potensiallar neytrallanmaydi, birinçi depolyarizatsiyalangan tolalar birinçi repolyarizatsiyalanadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch13",
     "topicId": "03",
-    "blockId": "ch13-u18",
-    "printedPage": 146,
-    "pdfPage": 151,
-    "basis": "summary_uz"
+    "blockId": "ch13-o41",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q03-c13-07",
-   "version": 1,
+   "version": 2,
    "topicId": "03",
    "lessonId": "ch13",
-   "stem": "EKG da \"arra tişi\" şaklidagi tölqinlar qaysi aritmiyaga xos?",
+   "stem": "Qaysi holat orttirilgan uzun QT sindromiga olib kelişi mumkin?",
    "options": [
     {
      "id": "q03-c13-07-a",
-     "text": "Qorinça ekstrasistolasi"
+     "text": "Nafas sinus aritmiyasi"
     },
     {
      "id": "q03-c13-07-b",
-     "text": "Sinus taxikardiyasi"
+     "text": "Sportçilarda bradikardiya"
     },
     {
      "id": "q03-c13-07-c",
-     "text": "Bölmaça titraşi (flutter)"
+     "text": "Gipokaliyemiya yoki gipomagniyemiya"
     },
     {
      "id": "q03-c13-07-d",
-     "text": "Qorinça fibrillyatsiyasi"
+     "text": "Giperkalsiyemiya"
     }
    ],
    "answerOptionId": "q03-c13-07-c",
-   "explanation": "Bölmaça titraşida bitta katta aylanma tölqin 200–350/min çastotada hosil bölib, \"arra tişi\" şaklidagi P tölqinlarini beradi.",
+   "explanation": "Plazmada K⁺, Mg²⁺, Ca²⁺ kamligi, ortiqça antiaritmiklar (xinidin), ba’zi antibiotiklar (ftorxinolonlar, eritromitsin) QT ni uzaytiradi va torsades de pointes xavfini oşiradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch13",
     "topicId": "03",
-    "blockId": "ch13-u20",
-    "printedPage": 146,
-    "pdfPage": 151,
-    "basis": "summary_uz"
+    "blockId": "ch13-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c13-08",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch13",
+   "stem": "Quyidagilardan qaysi biri qayta kiriş (aylanma harakat) paydo bölişiga yordam BERMAYDI?",
+   "options": [
+    {
+     "id": "q03-c13-08-a",
+     "text": "Refrakter davrning qisqarişi (adrenalin)"
+    },
+    {
+     "id": "q03-c13-08-b",
+     "text": "Ötkaziş tezligining pasayişi (işemiya, giperkaliyemiya)"
+    },
+    {
+     "id": "q03-c13-08-c",
+     "text": "Impuls yölining uzayişi (kengaygan yurak)"
+    },
+    {
+     "id": "q03-c13-08-d",
+     "text": "Refrakter davrning uzayişi"
+    }
+   ],
+   "answerOptionId": "q03-c13-08-d",
+   "explanation": "Impuls qaytib kelganda dastlabki tolalar tiklangan bölişi kerak. Uzun refrakter davr aksinça impulsni söndiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch13",
+    "topicId": "03",
+    "blockId": "ch13-o74",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c13-09",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch13",
+   "stem": "Defibrillyatsiya fibrillyatsiyani qanday töxtatadi?",
+   "options": [
+    {
+     "id": "q03-c13-09-a",
+     "text": "Tok faqat sinus tugunini qözğatadi"
+    },
+    {
+     "id": "q03-c13-09-b",
+     "text": "Tok AV tugunni butunlay bloklaydi"
+    },
+    {
+     "id": "q03-c13-09-c",
+     "text": "Kuçli tok barça qorinça muskulini bir vaqtda refrakter qiladi, söng ritm qayta boşlanadi"
+    },
+    {
+     "id": "q03-c13-09-d",
+     "text": "Tok qorinça muskulini doimiy depolyarizatsiyalangan holda qoldiradi"
+    }
+   ],
+   "answerOptionId": "q03-c13-09-c",
+   "explanation": "Yurak 3–5 s jim turadi, keyin odatda sinus tuguni ritmni tiklaydi. Qayta kiriş öçoği saqlansa, fibrillyatsiya qaytalanişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch13",
+    "topicId": "03",
+    "blockId": "ch13-o89",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q03-c13-10",
+   "version": 2,
+   "topicId": "03",
+   "lessonId": "ch13",
+   "stem": "Bölmaçalar fibrillyatsiyasida qorinçalar ritmi nima uçun mutlaqo notekis?",
+   "options": [
+    {
+     "id": "q03-c13-10-a",
+     "text": "Tartibsiz bölmaça impulslari AV tugunga tasodifiy vaqtda yetadi, RR 0,35–0,95 s oraliğida özgaradi"
+    },
+    {
+     "id": "q03-c13-10-b",
+     "text": "AV tugun impulslarni qat’iy 2:1 nisbatda ötkazadi"
+    },
+    {
+     "id": "q03-c13-10-c",
+     "text": "Qorinçalar ham fibrillyatsiyaga tuşadi"
+    },
+    {
+     "id": "q03-c13-10-d",
+     "text": "Sinus tuguni navbatma-navbat tezlaşib, sekinlaşadi"
+    }
+   ],
+   "answerOptionId": "q03-c13-10-a",
+   "explanation": "AV tugun ~0,35 s refrakter, söng keyingi impuls kelguniça yana 0–0,6 s ötadi. Qorinçalar odatda 125–150/min uradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch13",
+    "topicId": "03",
+    "blockId": "ch13-o105",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   }
