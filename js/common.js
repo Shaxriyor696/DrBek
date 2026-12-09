@@ -1,6 +1,6 @@
 // Shared client helpers: bookmark toggling, figure lightbox, status badges.
-import { h, icon, inline, toast } from './ui.js?v=mxgahv6j';
-import { get, post, del } from './api.js?v=mxgahv6j';
+import { h, icon, inline, toast } from './ui.js?v=mxgcjwh1';
+import { get, post, del } from './api.js?v=mxgcjwh1';
 
 // Toggle a bookmark. POST is idempotent (returns the existing one), so removal = POST then DELETE.
 export async function toggleBookmark(btn, { targetType, targetId, title, snippet, meta }, saved) {
