@@ -4,7 +4,7 @@
  "order": 2,
  "titleUz": "Hujayra va uning funksiyalari",
  "titleOriginal": "The Cell and Its Functions",
- "subtitle": "iMedu matni · manbalar: Netter (1), Costanzo (1), Boron (2, 62), Ganong (2)",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (2), Netter (1), Costanzo (1), Boron (2, 62), Ganong (2)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
  "translationStatus": "own",
@@ -13,7 +13,7 @@
   "chapter": 2,
   "unit": "I",
   "kind": "own",
-  "sources": "Netter (1), Costanzo (1), Boron (2, 62), Ganong (2)"
+  "sources": "Guyton & Hall (2), Netter (1), Costanzo (1), Boron (2, 62), Ganong (2)"
  },
  "pdfPages": [
   17,
@@ -491,7 +491,7 @@
    },
    {
     "type": "paragraph",
-    "text": "**Tarkibi.** Membrananing taxminan yarmidan köpi oqsillar, çorak qismi fosfolipidlar, qolgani xolesterin, boşqa lipidlar va oz miqdorda uglevodlardan iborat.",
+    "text": "**Tarkibi.** Membrananing taxminan yarmidan köpi oqsillar, çorak qismi fosfolipidlar, qolgani xolesterin, boşqa lipidlar va oz miqdorda uglevodlardan iborat. Taxminiy nisbatlar: oqsillar ~55%, fosfolipidlar ~25%, xolesterin ~13%, boşqa lipidlar ~4%, uglevodlar ~3%.",
     "bid": "ch02-o11"
    },
    {
@@ -795,13 +795,18 @@
    },
    {
     "type": "paragraph",
-    "text": "Lizosoma membranasi fermentlarni sitoplazmadan ajratib turadi. Agar ba’zi fermentlar tasodifan sitoplazmaga çiqib qolsa ham, sitozolning neytral pH ida ular deyarli işlamaydi. Bu hujayraning özini özi hazm qilişdan himoyasi.",
+    "text": "Fagotsitoz qiluvçi hujayralar (neytrofillar, makrofaglar) lizosomalarida bakteriyalarga qarşi maxsus moddalar ham bor: **lizotsim** bakteriya hujayra devorini eritadi, **laktoferrin** temirni biriktirib olib, bakteriyalar ösişiga xalaqit beradi; kislotali muhit (pH ~5) esa ferment faolligini oşiradi.",
     "bid": "ch02-o50"
    },
    {
     "type": "paragraph",
-    "text": "Lizosomalar vazifalari:",
+    "text": "Lizosoma membranasi fermentlarni sitoplazmadan ajratib turadi. Agar ba’zi fermentlar tasodifan sitoplazmaga çiqib qolsa ham, sitozolning neytral pH ida ular deyarli işlamaydi. Bu hujayraning özini özi hazm qilişdan himoyasi.",
     "bid": "ch02-o51"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lizosomalar vazifalari:",
+    "bid": "ch02-o52"
    },
    {
     "type": "list",
@@ -824,46 +829,46 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o52"
-   },
-   {
-    "type": "paragraph",
-    "text": "Lizosoma içidagi kislotali muhitni membranadagi **proton nasosi** (V-tipdagi ATPaza) ATP sarflab, vodorod ionlarini içkariga haydaş orqali hosil qiladi.",
     "bid": "ch02-o53"
    },
    {
     "type": "paragraph",
-    "text": "**Endosomalar.** Endotsitoz bilan hujayraga kirgan pufakçalar avval **erta endosomalarga** qöşiladi. Bu yerda muhit biroz kislotali bölgani uçun köp retseptorlar yuklaridan ajraladi. Retseptorlar alohida pufakçalarda hujayra membranasiga qaytariladi (**qayta işlatiş**), yuklar esa **keç endosomalar** orqali lizosomaga boradi va hazm qilinadi. Masalan, bitta LDL retseptori bir neça soat içida önlab marta membrana va hujayra içi örtasida aylanadi.",
+    "text": "Lizosoma içidagi kislotali muhitni membranadagi **proton nasosi** (V-tipdagi ATPaza) ATP sarflab, vodorod ionlarini içkariga haydaş orqali hosil qiladi.",
     "bid": "ch02-o54"
    },
    {
     "type": "paragraph",
-    "boxed": true,
-    "text": "🩺 **Oilaviy giperxolesterinemiya.** LDL retseptori geni nuqsonli bölganda jigar hujayralari qondagi “yomon” xolesterinni (LDL) yuta olmaydi. Qonda xolesterin juda yuqori böladi, ateroskleroz va miokard infarkti erta yoşda rivojlanadi (69-bölim).",
+    "text": "**Endosomalar.** Endotsitoz bilan hujayraga kirgan pufakçalar avval **erta endosomalarga** qöşiladi. Bu yerda muhit biroz kislotali bölgani uçun köp retseptorlar yuklaridan ajraladi. Retseptorlar alohida pufakçalarda hujayra membranasiga qaytariladi (**qayta işlatiş**), yuklar esa **keç endosomalar** orqali lizosomaga boradi va hazm qilinadi. Masalan, bitta LDL retseptori bir neça soat içida önlab marta membrana va hujayra içi örtasida aylanadi.",
     "bid": "ch02-o55"
    },
    {
     "type": "paragraph",
     "boxed": true,
-    "text": "🩺 **Lizosoma töplaniş kasalliklari.** Biror lizosoma fermenti tuğma yetişmasa, u parçalaşi kerak bölgan modda lizosomalarda töplanib, hujayrani şikastlaydi. 50 dan ortiq bunday kasallik ma’lum. Misollar: Ba’zilarida yetişmagan fermentni vena orqali yuboriş (ferment örnini bosuvçi terapiya) samara beradi. • **Tey–Saks kasalligi** — geksozaminidaza A yetişmovçiligi; neyronlarda gangliozidlar töplanadi, bolalikda oğir nevrologik buzilişlar; • **Goşer kasalligi** — glyukotserebrozidaza yetişmovçiligi; makrofaglarda glyukotserebrozid töplanadi, jigar va taloq kattalaşadi, suyaklar şikastlanadi; • **Pompe kasalligi** — kislotali maltaza yetişmovçiligi; muskullarda glikogen töplanadi.",
+    "text": "🩺 **Oilaviy giperxolesterinemiya.** LDL retseptori geni nuqsonli bölganda jigar hujayralari qondagi “yomon” xolesterinni (LDL) yuta olmaydi. Qonda xolesterin juda yuqori böladi, ateroskleroz va miokard infarkti erta yoşda rivojlanadi (69-bölim).",
     "bid": "ch02-o56"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Lizosoma töplaniş kasalliklari.** Biror lizosoma fermenti tuğma yetişmasa, u parçalaşi kerak bölgan modda lizosomalarda töplanib, hujayrani şikastlaydi. 50 dan ortiq bunday kasallik ma’lum. Misollar: Ba’zilarida yetişmagan fermentni vena orqali yuboriş (ferment örnini bosuvçi terapiya) samara beradi. • **Tey–Saks kasalligi** — geksozaminidaza A yetişmovçiligi; neyronlarda gangliozidlar töplanadi, bolalikda oğir nevrologik buzilişlar; • **Goşer kasalligi** — glyukotserebrozidaza yetişmovçiligi; makrofaglarda glyukotserebrozid töplanadi, jigar va taloq kattalaşadi, suyaklar şikastlanadi; • **Pompe kasalligi** — kislotali maltaza yetişmovçiligi; muskullarda glikogen töplanadi.",
+    "bid": "ch02-o57"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Peroksisomalar",
     "id": "ch02-peroksisomalar",
-    "bid": "ch02-o57"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Peroksisomalar** lizosomalarga taşqi körinişi jihatidan öxşaş, lekin ikki jihatdan farq qiladi: ular asosan Goljidan emas, özidan bölinib köpayadi (oqsillari sitozoldan import qilinadi) va içida gidrolazalar emas, **oksidazalar** bor. Oksidazalar kislorodni işlatib, turli moddalarni oksidlaydi; bunda **vodorod peroksid (H₂O₂)** hosil böladi. H₂O₂ ning özi kuçli oksidlovçi; peroksisomadagi **katalaza** fermenti uni işlatib, boşqa zaharli moddalarni zararsizlantiradi va ortiqça H₂O₂ ni suv va kislorodga parçalaydi.",
     "bid": "ch02-o58"
    },
    {
     "type": "paragraph",
-    "text": "Peroksisomalar jigar va buyrak hujayralarida ayniqsa köp. Ular:",
+    "text": "**Peroksisomalar** lizosomalarga taşqi körinişi jihatidan öxşaş, lekin ikki jihatdan farq qiladi: ular asosan Goljidan emas, özidan bölinib köpayadi (oqsillari sitozoldan import qilinadi) va içida gidrolazalar emas, **oksidazalar** bor. Oksidazalar kislorodni işlatib, turli moddalarni oksidlaydi; bunda **vodorod peroksid (H₂O₂)** hosil böladi. H₂O₂ ning özi kuçli oksidlovçi; peroksisomadagi **katalaza** fermenti uni işlatib, boşqa zaharli moddalarni zararsizlantiradi va ortiqça H₂O₂ ni suv va kislorodga parçalaydi.",
     "bid": "ch02-o59"
+   },
+   {
+    "type": "paragraph",
+    "text": "Peroksisomalar jigar va buyrak hujayralarida ayniqsa köp. Ular:",
+    "bid": "ch02-o60"
    },
    {
     "type": "list",
@@ -882,47 +887,47 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o60"
+    "bid": "ch02-o61"
    },
    {
     "type": "paragraph",
     "boxed": true,
     "text": "🩺 **Peroksisoma kasalliklari.** Peroksisomalar hosil bölmaydigan tuğma kasallikda (**Tsellveger sindromi**) çaqaloqda miya, jigar va buyrak oğir şikastlanadi. **X-boğliq adrenoleykodistrofiyada** esa juda uzun zanjirli yoğ kislotalari peroksisomaga kira olmaydi va töplanib, miya oq moddasining (miyelin) va buyrak usti bezlarining yemirilişiga olib keladi.",
-    "bid": "ch02-o61"
+    "bid": "ch02-o62"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Sekretor pufakçalar",
     "id": "ch02-sekretor-pufakc-alar",
-    "bid": "ch02-o62"
+    "bid": "ch02-o63"
    },
    {
     "type": "paragraph",
     "text": "Sekretsiya qiluvçi hujayralarda ER–Golji tizimida hosil bölgan mahsulot maxsus **sekretor pufakçalarda** (granulalarda) töplanadi. Masalan, oşqozon osti bezining atsinar hujayralarida ular hazm fermentlarining faol bölmagan şakllarini saqlaydi. Signal kelganda (masalan, gormon yoki nerv impulsi) pufakçalar hujayra membranasi bilan qöşilib, içidagisini taşqariga çiqaradi.",
-    "bid": "ch02-o63"
+    "bid": "ch02-o64"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Mitoxondriyalar — hujayraning “energiya stansiyalari”",
     "id": "ch02-mitoxondriyalar-hujayraning-energiya-stansiyalari",
-    "bid": "ch02-o64"
+    "bid": "ch02-o65"
    },
    {
     "type": "paragraph",
     "text": "**Mitoxondriyalar** hujayradagi energiyaning asosiy qismini işlab çiqaradi. Ularning soni hujayraning energiyaga bölgan ehtiyojiga boğliq: bir neça yuztadan bir neça minggaça. Yurak muskuli, jigar va buyrak kanalçalari hujayralarida ular ayniqsa köp.",
-    "bid": "ch02-o65"
+    "bid": "ch02-o66"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-08",
-    "bid": "ch02-o66"
+    "bid": "ch02-o67"
    },
    {
     "type": "paragraph",
     "text": "**Tuzilişi:**",
-    "bid": "ch02-o67"
+    "bid": "ch02-o68"
    },
    {
     "type": "list",
@@ -945,12 +950,12 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o68"
+    "bid": "ch02-o69"
    },
    {
     "type": "paragraph",
     "text": "**ATP dan taşqari vazifalari.** Mitoxondriyalar faqat energiya işlab çiqarmaydi:",
-    "bid": "ch02-o69"
+    "bid": "ch02-o70"
    },
    {
     "type": "list",
@@ -973,30 +978,35 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o70"
+    "bid": "ch02-o71"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bitta hujayradagi mitoxondriyalar soni uning energiya ehtiyojiga boğliq: 100 tadan kamdan bir neça minggaça (masalan, yurak muskuli va jigar hujayralarida juda köp).",
+    "bid": "ch02-o72"
    },
    {
     "type": "paragraph",
     "text": "Mitoxondriyalar özidan **bölinib köpayadi**: hujayra köproq energiya talab qilsa, ularning soni ortadi. Ularning öz **DNK si** bor (mtDNK) — halqasimon, taxminan **16 500 juft asosli**, 37 ta genni saqlaydi (13 ta oqsil, 2 ta rRNK, 22 ta tRNK). Mitoxondriyaning qolgan yuzlab oqsillari esa yadro DNK si bilan kodlanadi. Zigotadagi mitoxondriyalar deyarli butunlay tuxum hujayradan ötadi, şuning uçun **mtDNK onadan irsiylanadi**.",
-    "bid": "ch02-o71"
+    "bid": "ch02-o73"
    },
    {
     "type": "paragraph",
     "boxed": true,
     "text": "🩺 **Mitoxondrial kasalliklar.** mtDNK ta’mirlaş tizimi kuçsiz, şuning uçun unda mutatsiyalar yadro DNK siga nisbatan köproq uçraydi. Mitoxondriya buzilganda energiyani eng köp talab qiladigan a’zolar — miya, muskullar, yurak, köz, quloq — birinçi navbatda şikastlanadi. Misollar: **Leber irsiy köruv nervi neyropatiyasi** (tösatdan körişning yöqolişi), **MELAS sindromi** (mitoxondrial miopatiya, ensefalopatiya, laktatatsidoz va insultsimon xurujlar). Bunday kasalliklar onadan barça farzandlarga ötişi mumkin.",
-    "bid": "ch02-o72"
+    "bid": "ch02-o74"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Sitoskelet",
     "id": "ch02-sitoskelet",
-    "bid": "ch02-o73"
+    "bid": "ch02-o75"
    },
    {
     "type": "paragraph",
     "text": "Hujayra şaklini saqlaydigan, organellalarni harakatlantiradigan va hujayraning özi harakatlanişini ta’minlaydigan oqsil iplari tarmoği — **sitoskelet**. Uç xil ipdan iborat:",
-    "bid": "ch02-o74"
+    "bid": "ch02-o76"
    },
    {
     "type": "table",
@@ -1026,27 +1036,27 @@
       "“relslar” — pufakçalar taşilişi, böliniş duki, kipriklar"
      ]
     ],
-    "bid": "ch02-o75"
+    "bid": "ch02-o77"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-09",
-    "bid": "ch02-o76"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Mikrofilamentlar** köpinça hujayra membranasi ostida ziç qatlam hosil qiladi. Muskul hujayralarida aktin miozin bilan birga qisqarişni ta’minlaydi (6-bölim).",
-    "bid": "ch02-o77"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Mikronayçalar** asosan **sentrosomadan** yulduzsimon tarqaladi. Sentrosoma markazida ikkita perpendikulyar joylaşgan **sentriola** bor; har biri töqqizta uç-uçtadan mikronayça guruhidan tuzilgan silindr. Mikronayçalar böylab “motor” oqsillar — **kinezin** va **dinein** — ATP energiyasi hisobiga pufakça va organellalarni taşiydi. Masalan, nerv hujayrasida moddalar bir neça ön santimetr uzunlikdagi akson böylab şu yöl bilan taşiladi. Hujayra bölinayotganda mikronayçalar **böliniş dukini** hosil qilib, xromosomalarni qutblarga tortadi (3-bölim).",
     "bid": "ch02-o78"
    },
    {
     "type": "paragraph",
-    "text": "**Molekulyar motorlar.** Sitoskelet iplari böylab harakatlanadigan uç oila oqsil bor. Ularning hammasi ATP ni parçalab, kimyoviy energiyani mexanik harakatga aylantiradi:",
+    "text": "**Mikrofilamentlar** köpinça hujayra membranasi ostida ziç qatlam hosil qiladi. Muskul hujayralarida aktin miozin bilan birga qisqarişni ta’minlaydi (6-bölim).",
     "bid": "ch02-o79"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Mikronayçalar** asosan **sentrosomadan** yulduzsimon tarqaladi. Sentrosoma markazida ikkita perpendikulyar joylaşgan **sentriola** bor; har biri töqqizta uç-uçtadan mikronayça guruhidan tuzilgan silindr. Mikronayçalar böylab “motor” oqsillar — **kinezin** va **dinein** — ATP energiyasi hisobiga pufakça va organellalarni taşiydi. Masalan, nerv hujayrasida moddalar bir neça ön santimetr uzunlikdagi akson böylab şu yöl bilan taşiladi. Hujayra bölinayotganda mikronayçalar **böliniş dukini** hosil qilib, xromosomalarni qutblarga tortadi (3-bölim).",
+    "bid": "ch02-o80"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Molekulyar motorlar.** Sitoskelet iplari böylab harakatlanadigan uç oila oqsil bor. Ularning hammasi ATP ni parçalab, kimyoviy energiyani mexanik harakatga aylantiradi:",
+    "bid": "ch02-o81"
    },
    {
     "type": "list",
@@ -1065,41 +1075,41 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o80"
-   },
-   {
-    "type": "paragraph",
-    "boxed": true,
-    "text": "🩺 **Mikronayçalarga ta’sir qiluvçi dorilar.** Ba’zi dorilar aynan mikronayçalarga ta’sir qiladi. **Kolxitsin** tubulin yiğilişini töxtatadi va leykotsitlarning harakatini susaytiradi — şuning uçun u podagra xurujini davolaşda işlatiladi. **Vinkristin** va **paklitaksel** böliniş dukining işlaşini buzadi — tez bölinuvçi ösma hujayralari mitozda töxtab qoladi; ular saratonga qarşi kimyoterapiyada qöllanadi. Afsuski, bu dorilar nervlarning aksonal taşişini ham buzib, nevropatiya çaqirişi mumkin.",
-    "bid": "ch02-o81"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Oraliq filamentlar** hujayra turiga xos: epiteliyda **keratinlar**, biriktiruvçi töqima hujayralarida **vimentin**, muskulda **desmin**, neyronlarda **neyrofilamentlar**, yadro içida esa **laminlar**. Şuning uçun patologiyada ösma hujayrasi qaysi töqimadan kelib çiqqanini aniqlaşda oraliq filament oqsillari belgi sifatida işlatiladi.",
     "bid": "ch02-o82"
    },
    {
     "type": "paragraph",
     "boxed": true,
-    "text": "🩺 **Keratin nuqsoni.** Teri epiteliysi keratinlarining tuğma nuqsonida (**oddiy bulloz epidermoliz**) teri hujayralari mexanik ta’sirga çidamsiz böladi: yengil işqalanişdan ham pufakçalar paydo böladi. Bu oraliq filamentlarning mexanik mustahkamlik berişini yaqqol körsatadi.",
+    "text": "🩺 **Mikronayçalarga ta’sir qiluvçi dorilar.** Ba’zi dorilar aynan mikronayçalarga ta’sir qiladi. **Kolxitsin** tubulin yiğilişini töxtatadi va leykotsitlarning harakatini susaytiradi — şuning uçun u podagra xurujini davolaşda işlatiladi. **Vinkristin** va **paklitaksel** böliniş dukining işlaşini buzadi — tez bölinuvçi ösma hujayralari mitozda töxtab qoladi; ular saratonga qarşi kimyoterapiyada qöllanadi. Afsuski, bu dorilar nervlarning aksonal taşişini ham buzib, nevropatiya çaqirişi mumkin.",
     "bid": "ch02-o83"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Oraliq filamentlar** hujayra turiga xos: epiteliyda **keratinlar**, biriktiruvçi töqima hujayralarida **vimentin**, muskulda **desmin**, neyronlarda **neyrofilamentlar**, yadro içida esa **laminlar**. Şuning uçun patologiyada ösma hujayrasi qaysi töqimadan kelib çiqqanini aniqlaşda oraliq filament oqsillari belgi sifatida işlatiladi.",
+    "bid": "ch02-o84"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Keratin nuqsoni.** Teri epiteliysi keratinlarining tuğma nuqsonida (**oddiy bulloz epidermoliz**) teri hujayralari mexanik ta’sirga çidamsiz böladi: yengil işqalanişdan ham pufakçalar paydo böladi. Bu oraliq filamentlarning mexanik mustahkamlik berişini yaqqol körsatadi.",
+    "bid": "ch02-o85"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Yadro",
     "id": "ch02-yadro",
-    "bid": "ch02-o84"
+    "bid": "ch02-o86"
    },
    {
     "type": "paragraph",
     "text": "**Yadro** — hujayraning “boşqaruv markazi”. Unda **DNK** saqlanadi; DNK dagi genlar qaysi oqsillar, qaçon va qança miqdorda hosil bölişini belgilaydi. Yadro hujayra bölinişini ham boşqaradi. Eritrotsitlarda yadro bölmaydi; skelet muskuli hujayralarida esa köplab yadro bor.",
-    "bid": "ch02-o85"
+    "bid": "ch02-o87"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-10",
-    "bid": "ch02-o86"
+    "bid": "ch02-o88"
    },
    {
     "type": "list",
@@ -1110,7 +1120,7 @@
       "depth": 0
      },
      {
-      "text": "**Yadro teşiklari** — qobiqni teşib ötgan murakkab oqsil majmualari (yadro teşigi kompleksi). Mayda molekulalar ular orqali erkin ötadi, katta molekulalar esa (masalan, mRNK, ribosoma qismlari, yadro oqsillari) maxsus taşuvçi oqsillar yordamida faol taşiladi.",
+      "text": "**Yadro teşiklari** — qobiqni teşib ötgan murakkab oqsil majmualari (yadro teşigi kompleksi). Teşikning erkin ötiş qismi tor bölsa ham, molekulyar massasi taxminan 40–45 ming daltongaça bölgan molekulalar u orqali nisbatan oson ötadi. Mayda molekulalar ular orqali erkin ötadi, katta molekulalar esa (masalan, mRNK, ribosoma qismlari, yadro oqsillari) maxsus taşuvçi oqsillar yordamida faol taşiladi.",
       "depth": 0
      },
      {
@@ -1126,30 +1136,30 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o87"
+    "bid": "ch02-o89"
    },
    {
     "type": "paragraph",
     "boxed": true,
     "text": "🩺 **Progeriya.** Lamin A oqsilining nuqsonli şakli hosil bölganda yadro şakli buziladi va hujayralar erta “qariydi”. Bolalarda soç tökilişi, teri yupqalaşişi, ateroskleroz kabi qarilik belgilari juda erta paydo böladi. Bu kasallik yadro tuzilişining qariş jarayoni bilan boğliqligini körsatadi (86-bölim).",
-    "bid": "ch02-o88"
+    "bid": "ch02-o90"
    },
    {
     "type": "paragraph",
     "text": "**Hujayraning ölçami nima uçun çeklangan.** Hujayra kattalaşgan sari uning hajmi sirtiga nisbatan tezroq ösadi. Ozuqa va kislorod esa faqat sirt (membrana) orqali kiradi, içkarida diffuziya bilan tarqaladi. Şuning uçun juda katta hujayrada içki qismlar yetarli ta’minlanmay qoladi. Şu sababli köpçilik hujayralar mikroskopik ölçamda böladi, faol söradigan hujayralar esa sirtini **mikrovorsinkalar** bilan kattalaştiradi (masalan, içak va buyrak kanalçalari epiteliysi).",
-    "bid": "ch02-o89"
+    "bid": "ch02-o91"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Hujayra ixtisoslaşuvi: vazifa organellalarni belgilaydi",
     "id": "ch02-hujayra-ixtisoslas-uvi-vazifa-organellalarni-belgilaydi",
-    "bid": "ch02-o90"
+    "bid": "ch02-o92"
    },
    {
     "type": "paragraph",
     "text": "Barça hujayralarda organellalar töplami bir xil, lekin ularning miqdori hujayraning vazifasiga qarab keskin farq qiladi. Hujayraning mikroskopdagi körinişidan uning nima iş qilişini köpinça taxmin qiliş mumkin:",
-    "bid": "ch02-o91"
+    "bid": "ch02-o93"
    },
    {
     "type": "table",
@@ -1210,19 +1220,19 @@
       "butun hajm gemoglobinga töla; energiyani faqat glikolizdan oladi"
      ]
     ],
-    "bid": "ch02-o92"
+    "bid": "ch02-o94"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Hujayradan taşqari modda",
     "id": "ch02-hujayradan-tas-qari-modda",
-    "bid": "ch02-o93"
+    "bid": "ch02-o95"
    },
    {
     "type": "paragraph",
     "text": "Töqimalarda hujayralar orasidagi böşliqni faqat suyuqlik emas, balki hujayralar özi işlab çiqargan oqsil va uglevodlar tarmoği — **hujayradan taşqari matriks** — ham töldiradi. Uning asosiy tarkibiy qismlari:",
-    "bid": "ch02-o94"
+    "bid": "ch02-o96"
    },
    {
     "type": "list",
@@ -1245,47 +1255,47 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o95"
+    "bid": "ch02-o97"
    },
    {
     "type": "paragraph",
     "text": "Epiteliy va endoteliy hujayralari ostida matriks yupqa, ziç qatlam — **bazal membrana** — hosil qiladi. U hujayralar uçun tayanç, filtr (masalan, buyrak koptokçalarida, 26-bölim) va töqima tiklanişida “yönaltiruvçi” vazifasini bajaradi.",
-    "bid": "ch02-o96"
+    "bid": "ch02-o98"
    },
    {
     "type": "paragraph",
     "boxed": true,
     "text": "🩺 **Kollagen nuqsonlari.** Kollagen sintezi buzilganda töqimalar mört böladi. **S vitamini yetişmovçiligida** (singa) kollagen töğri yetilmaydi: milklar qonaydi, yaralar sekin bitadi, tomirlar mört böladi. Kollagen genlarining tuğma nuqsonlarida suyaklar oson sinadi (**osteogenesis imperfecta**) yoki teri va böğimlar haddan taşqari çöziluvçan böladi (**Ehlers–Danlos sindromi**).",
-    "bid": "ch02-o97"
+    "bid": "ch02-o99"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Hujayra hajmining boşqarilişi",
     "id": "ch02-hujayra-hajmining-bos-qarilis-i",
-    "bid": "ch02-o98"
+    "bid": "ch02-o100"
    },
    {
     "type": "paragraph",
     "text": "Hujayra içida manfiy zaryadli oqsillar va boşqa yirik molekulalar köp; ular membranadan çiqa olmaydi. Şu sababli hujayra içida osmotik faol zarraçalar köproq bölişga moyil va suv hujayraga kirib, uni şişirib yuborişi mumkin edi. Bunga **Na⁺/K⁺-ATPaza** nasosi yöl qöymaydi: u har bir siklda 3 ta Na⁺ ni çiqarib, 2 ta K⁺ ni kiritadi. Natijada hujayradan ionlar umumiy hisobda çiqib turadi va suv ham ular bilan muvozanatda saqlanadi.",
-    "bid": "ch02-o99"
+    "bid": "ch02-o101"
    },
    {
     "type": "paragraph",
     "text": "Şuning uçun energiya yetişmasa (masalan, kislorod tanqisligida — işemiyada) nasos töxtaydi, hujayra içiga natriy va suv kirib, hujayra **şişadi**. Bu nekrozning dastlabki bosqiçlaridan biri. Hujayralar taşqi muhit osmolyalligi özgarganda ham hajmini qisman tiklay oladi: ma’lum ion va organik moddalarni çiqarib yoki içkariga olib (4- va 25-bölimlar).",
-    "bid": "ch02-o100"
+    "bid": "ch02-o102"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Hujayra va undan kiçik hayot şakllari",
     "id": "ch02-hujayra-va-undan-kic-ik-hayot-s-akllari",
-    "bid": "ch02-o101"
+    "bid": "ch02-o103"
    },
    {
     "type": "paragraph",
     "text": "Hujayra ölçamlarini tasavvur qiliş uçun:",
-    "bid": "ch02-o102"
+    "bid": "ch02-o104"
    },
    {
     "type": "list",
@@ -1308,31 +1318,36 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o103"
+    "bid": "ch02-o105"
+   },
+   {
+    "type": "paragraph",
+    "text": "Demak, odatiy hujayraning diametri eng kiçik virusnikidan taxminan **1000 marta**, hajmi esa milliard marta katta.",
+    "bid": "ch02-o106"
    },
    {
     "type": "paragraph",
     "text": "Virus mustaqil hujayra emas: unda faqat irsiy material (DNK yoki RNK) va uni örab turgan oqsil qobiq bor. Virus faqat boşqa hujayra içiga kirib, uning ribosomalari va fermentlaridan foydalanib köpayadi. Bakteriyalarda esa yadro qobiği va membranali organellalar yöq, lekin ular mustaqil yaşay oladi. Odam hujayrasi ança murakkab: unda önlab ming oqsil va köplab organellalar birgalikda işlaydi.",
-    "bid": "ch02-o104"
+    "bid": "ch02-o107"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Hujayraning funksional tizimlari",
     "id": "ch02-hujayraning-funksional-tizimlari",
-    "bid": "ch02-o105"
+    "bid": "ch02-o108"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Moddalarni hujayraga kiritiş: endotsitoz",
     "id": "ch02-moddalarni-hujayraga-kiritis-endotsitoz",
-    "bid": "ch02-o106"
+    "bid": "ch02-o109"
    },
    {
     "type": "paragraph",
     "text": "Kiçik molekulalar va ionlar membrana orqali kanallar, taşuvçilar yoki diffuziya bilan ötadi (4-bölim). Katta zarraçalar esa membrananing özi botib kirişi orqali hujayra içiga olinadi. Bu jarayon **endotsitoz** deyiladi. Ikki asosiy turi bor:",
-    "bid": "ch02-o107"
+    "bid": "ch02-o110"
    },
    {
     "type": "list",
@@ -1347,12 +1362,12 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o108"
+    "bid": "ch02-o111"
    },
    {
     "type": "paragraph",
     "text": "**Retseptor vositasidagi endotsitoz.** Pinotsitozning eng samarali şakli. Hujayra membranasida ma’lum moddani tanib boğlovçi **retseptorlar** bor. Ular membrananing içki tomonida **klatrin** oqsili bilan qoplangan maxsus çuqurçalarda töplanadi:",
-    "bid": "ch02-o109"
+    "bid": "ch02-o112"
    },
    {
     "type": "list",
@@ -1375,56 +1390,56 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o110"
+    "bid": "ch02-o113"
    },
    {
     "type": "paragraph",
     "text": "Bu jarayon energiya (ATP) va hujayra taşqarisida kalsiy ionlarini talab qiladi. Pufakça uzilişi uçun aktin va miozin iplarining qisqarişi kerak.",
-    "bid": "ch02-o111"
+    "bid": "ch02-o114"
    },
    {
     "type": "paragraph",
     "text": "**Fagotsitoz** ham xuddi şunday boşlanadi: bakteriya sirtiga antitana yoki komplement oqsillari yopişgan bölsa, fagotsit uni tezroq taniydi. Fagotsit **psevdopodiyalar** (soxta oyoqçalar) çiqarib bakteriyani örab oladi va içkariga — **fagotsitar pufakça** (fagosoma) içiga olib kiradi (34-bölim).",
-    "bid": "ch02-o112"
+    "bid": "ch02-o115"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-12",
-    "bid": "ch02-o113"
+    "bid": "ch02-o116"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Hujayra içida hazm qiliş",
     "id": "ch02-hujayra-ic-ida-hazm-qilis",
-    "bid": "ch02-o114"
+    "bid": "ch02-o117"
    },
    {
     "type": "paragraph",
     "text": "Pinotsitar yoki fagotsitar pufakça hujayra içiga kirgaç, unga bir yoki bir neçta **lizosoma** qöşiladi. Lizosoma fermentlari pufakça içiga quyiladi va **hazm vakuolasi** (ikkilamçi lizosoma) hosil böladi. Fermentlar oqsillarni aminokislotalarga, uglevodlarni monosaxaridlarga, lipidlarni yoğ kislotalari va glitseringa parçalaydi. Bu kiçik molekulalar vakuola membranasidan sitoplazmaga ötib, hujayra tomonidan qayta işlatiladi.",
-    "bid": "ch02-o115"
+    "bid": "ch02-o118"
    },
    {
     "type": "paragraph",
     "text": "Hazm bölmaydigan qoldiqlar **qoldiq tanaça** içida qoladi. Ular yo ekzotsitoz bilan hujayradan çiqariladi yoki uzoq vaqt hujayrada töplanib qoladi. Masalan, keksaygan sari yurak va nerv hujayralarida **lipofussin** (“qarilik pigmenti”) donaçalari köpayadi.",
-    "bid": "ch02-o116"
+    "bid": "ch02-o119"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-13",
-    "bid": "ch02-o117"
+    "bid": "ch02-o120"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Autofagiya — hujayraning özini tozalaşi",
     "id": "ch02-autofagiya-hujayraning-o-zini-tozalas-i",
-    "bid": "ch02-o118"
+    "bid": "ch02-o121"
    },
    {
     "type": "paragraph",
     "text": "Hujayra öz içidagi eskirgan yoki şikastlangan organellalarni, notöğri buklangan oqsillarni ham lizosomalarda parçalaydi. Bu jarayon **autofagiya** (“özini yeyiş”) deyiladi:",
-    "bid": "ch02-o119"
+    "bid": "ch02-o122"
    },
    {
     "type": "list",
@@ -1451,29 +1466,29 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o120"
+    "bid": "ch02-o123"
    },
    {
     "type": "paragraph",
     "text": "Autofagiya hujayra uçun “ta’mir va qayta işlaş” tizimi. Oç qolganda u kuçayadi: hujayra öz içidagi keraksiz tuzilmalarni parçalab, energiya va aminokislota oladi. Autofagiyaning buzilişi neyrodegenerativ kasalliklar, ba’zi ösmalar va qariş jarayonlari bilan boğliq.",
-    "bid": "ch02-o121"
+    "bid": "ch02-o124"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-14",
-    "bid": "ch02-o122"
+    "bid": "ch02-o125"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Moddalarning sintezi va sekretsiyasi",
     "id": "ch02-moddalarning-sintezi-va-sekretsiyasi",
-    "bid": "ch02-o123"
+    "bid": "ch02-o126"
    },
    {
     "type": "paragraph",
     "text": "ER va Golji apparati birgalikda hujayraning “işlab çiqariş liniyasi” hisoblanadi:",
-    "bid": "ch02-o124"
+    "bid": "ch02-o127"
    },
    {
     "type": "list",
@@ -1500,34 +1515,34 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o125"
+    "bid": "ch02-o128"
    },
    {
     "type": "paragraph",
     "text": "**Ekzotsitoz** — sekretor pufakça hujayra membranasi bilan qöşilib, içidagisini taşqariga çiqarişi. Ikki turi bor: **doimiy (konstitutiv) sekretsiya** — pufakçalar töxtovsiz çiqib turadi (masalan, membrana oqsillari va hujayradan taşqari modda komponentlari); **boşqariladigan sekretsiya** — pufakçalar töplanib turadi va faqat signal kelganda, odatda hujayra içida **kalsiy** köpayganda çiqariladi (masalan, insulin, hazm fermentlari, nerv uçidagi mediatorlar).",
-    "bid": "ch02-o126"
+    "bid": "ch02-o129"
    },
    {
     "type": "paragraph",
     "text": "Ekzotsitozda hujayra membranasiga yangi membrana qöşiladi, endotsitozda esa membrana olinadi. Bu ikki jarayon membrana yuzasini muvozanatda uşlab turadi.",
-    "bid": "ch02-o127"
+    "bid": "ch02-o130"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Energiya oliş: ATP",
     "id": "ch02-energiya-olis-atp",
-    "bid": "ch02-o128"
+    "bid": "ch02-o131"
    },
    {
     "type": "paragraph",
     "text": "Hujayra bajaradigan deyarli har bir iş energiya talab qiladi. Bu energiyaning bevosita manbai — **adenozintrifosfat (ATP)**. ATP molekulasida uçta fosfat guruhi bor; oxirgi ikkita fosfat boği **makroergik** — ular uzilganda köp energiya ajraladi (bir mol uçun ~12 kkal hujayra şaroitida). ATP dan bitta fosfat ajralganda **ADP** hosil böladi; ozuqa energiyasi hisobiga ADP yana ATP ga aylanadi. Şu tarzda ATP hujayraning **“energiya valyutasi”** vazifasini bajaradi.",
-    "bid": "ch02-o129"
+    "bid": "ch02-o132"
    },
    {
     "type": "paragraph",
     "text": "**ATP qanday hosil böladi:**",
-    "bid": "ch02-o130"
+    "bid": "ch02-o133"
    },
    {
     "type": "list",
@@ -1554,28 +1569,28 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o131"
+    "bid": "ch02-o134"
    },
    {
     "type": "paragraph",
     "text": "Natijada bir molekula glyukoza töliq oksidlanganda taxminan **30–32 ta ATP** hosil böladi. Ularning **90% dan köpi mitoxondriyada** sintezlanadi.",
-    "bid": "ch02-o132"
+    "bid": "ch02-o135"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-15",
-    "bid": "ch02-o133"
+    "bid": "ch02-o136"
    },
    {
     "type": "paragraph",
     "boxed": true,
     "text": "🩺 **Sianid zaharlanişi.** Sianid elektron taşiş zanjirining oxirgi fermenti — sitoxrom oksidazani bloklaydi. Qonda kislorod yetarli bölsa ham, hujayralar uni işlata olmaydi va ATP hosil qiliş keskin kamayadi. Şuning uçun sianid juda tez halok qiluvçi zahar.",
-    "bid": "ch02-o134"
+    "bid": "ch02-o137"
    },
    {
     "type": "paragraph",
     "text": "**ATP nimaga sarflanadi.** Uç asosiy yönaliş:",
-    "bid": "ch02-o135"
+    "bid": "ch02-o138"
    },
    {
     "type": "list",
@@ -1594,24 +1609,24 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o136"
+    "bid": "ch02-o139"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-16",
-    "bid": "ch02-o137"
+    "bid": "ch02-o140"
    },
    {
     "type": "heading",
     "level": 3,
     "text": "Hujayraning harakatlanişi",
     "id": "ch02-hujayraning-harakatlanis-i",
-    "bid": "ch02-o138"
+    "bid": "ch02-o141"
    },
    {
     "type": "paragraph",
     "text": "**Amyobasimon harakat.** Ba’zi hujayralar töqimalar orasida mustaqil “örmalab” yura oladi: oq qon hujayralari (töqimaga çiqqan neytrofil va makrofaglar), fibroblastlar (yara bitişida), embrion hujayralari, teri epiteliysi hujayralari va afsuski, ösma hujayralari ham. Harakat quyidagiça böladi:",
-    "bid": "ch02-o139"
+    "bid": "ch02-o142"
    },
    {
     "type": "list",
@@ -1630,22 +1645,22 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o140"
+    "bid": "ch02-o143"
    },
    {
     "type": "paragraph",
     "text": "Harakat yönalişini **kimyoviy signallar** belgilaydi: hujayra ma’lum modda köp bölgan tomonga (masalan, bakteriya mahsulotlari, yalliğlaniş moddalari tomonga) harakatlanadi. Bu **xemotaksis** deyiladi.",
-    "bid": "ch02-o141"
+    "bid": "ch02-o144"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-17",
-    "bid": "ch02-o142"
+    "bid": "ch02-o145"
    },
    {
     "type": "paragraph",
     "text": "**Kipriklar harakati.** **Kipriklar** — hujayra sirtidagi uzunligi bir neça mikrometr bölgan ingiçka ösimtalar. Ular nafas yöllarida va baçadon naylarida köp.",
-    "bid": "ch02-o143"
+    "bid": "ch02-o146"
    },
    {
     "type": "list",
@@ -1664,35 +1679,35 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o144"
+    "bid": "ch02-o147"
    },
    {
     "type": "paragraph",
     "text": "Nafas yöllarida kipriklar şilliqni va unga yopişgan çang va mikroblarni halqum tomonga suradi (**mukotsiliar tozalaş**). Baçadon nayida esa tuxum hujayrani baçadon tomonga harakatlantiradi. Spermatozoidning dumi (xivçini) ham xuddi şunday tuzilgan.",
-    "bid": "ch02-o145"
+    "bid": "ch02-o148"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-18",
-    "bid": "ch02-o146"
+    "bid": "ch02-o149"
    },
    {
     "type": "paragraph",
     "boxed": true,
     "text": "🩺 **Birlamçi silliar diskineziya (Kartagener sindromi).** Dinein oqsillari tuğma nuqsonli bölganda kipriklar harakatlanmaydi. Natijada nafas yöllari tozalanmaydi — surunkali bronxit, sinusit, bronxoektazlar rivojlanadi. Spermatozoidlar harakatsiz bölgani uçun erkaklarda bepuştlik kuzatiladi. Embrion rivojlanişida a’zolarning töğri joylaşuvi ham kipriklarga boğliq bölgani uçun bemorlarning yarmida içki a’zolar közgudagidek teskari joylaşgan böladi.",
-    "bid": "ch02-o147"
+    "bid": "ch02-o150"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Hujayralar bir-biri bilan qanday “gaplaşadi”",
     "id": "ch02-hujayralar-bir-biri-bilan-qanday-gaplas-adi",
-    "bid": "ch02-o148"
+    "bid": "ch02-o151"
    },
    {
     "type": "paragraph",
     "text": "Hujayraga taşqaridan keladigan signal — gormon, mediator, ösiş omili — odatda **retseptor** oqsiliga boğlanadi. Retseptorlar tört asosiy turga bölinadi:",
-    "bid": "ch02-o149"
+    "bid": "ch02-o152"
    },
    {
     "type": "table",
@@ -1723,12 +1738,12 @@
       "steroid va qalqonsimon bez gormonlari"
      ]
     ],
-    "bid": "ch02-o150"
+    "bid": "ch02-o153"
    },
    {
     "type": "paragraph",
     "text": "**Ikkilamçi xabarçilar.** Köp hollarda taşqi signal (birlamçi xabarçi) membranadan ötmaydi. Uning “xabarini” hujayra içida kiçik molekulalar — **ikkilamçi xabarçilar** — tarqatadi:",
-    "bid": "ch02-o151"
+    "bid": "ch02-o154"
    },
    {
     "type": "list",
@@ -1751,30 +1766,30 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o152"
+    "bid": "ch02-o155"
    },
    {
     "type": "paragraph",
     "text": "Ikkilamçi xabarçilar signalni **kuçaytiradi**: bitta gormon molekulasi minglab cAMP molekulalarining, ular esa yana köproq ferment molekulalarining faollaşişiga olib keladi. Şu sababli gormonlar qonda juda kiçik konsentratsiyada ham ta’sir qiladi. Signal uzatiş batafsil 75-bölimda körib çiqiladi.",
-    "bid": "ch02-o153"
+    "bid": "ch02-o156"
    },
    {
     "type": "paragraph",
     "boxed": true,
     "text": "🩺 **Vabo (xolera).** Vabo toksini içak epiteliysidagi G-oqsilni doimiy faol holatda “qotirib” qöyadi. Hujayra içida cAMP juda köpayadi, xlorid va suv içak böşliğiga töxtovsiz çiqadi — kuniga bir neça ön litrgaça suvli iç ketişi va oğir suvsizlaniş rivojlanadi (67-bölim).",
-    "bid": "ch02-o154"
+    "bid": "ch02-o157"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Hujayra ölimi: apoptoz va nekroz",
     "id": "ch02-hujayra-o-limi-apoptoz-va-nekroz",
-    "bid": "ch02-o155"
+    "bid": "ch02-o158"
    },
    {
     "type": "paragraph",
     "text": "Hujayralar ikki xil yöl bilan halok böladi:",
-    "bid": "ch02-o156"
+    "bid": "ch02-o159"
    },
    {
     "type": "list",
@@ -1789,17 +1804,17 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o157"
+    "bid": "ch02-o160"
    },
    {
     "type": "figure",
     "imageId": "r-ch02-19",
-    "bid": "ch02-o158"
+    "bid": "ch02-o161"
    },
    {
     "type": "paragraph",
     "text": "**Apoptoz qanday boşlanadi.** Ikki asosiy yöl bor:",
-    "bid": "ch02-o159"
+    "bid": "ch02-o162"
    },
    {
     "type": "list",
@@ -1814,17 +1829,17 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o160"
+    "bid": "ch02-o163"
    },
    {
     "type": "paragraph",
     "text": "Ikkala yöl ham oxirida **ijroçi kaspazalarni** (masalan, kaspaza-3) faollaştiradi va ular hujayra oqsillarini va DNK ni tartibli parçalaydi.",
-    "bid": "ch02-o161"
+    "bid": "ch02-o164"
    },
    {
     "type": "paragraph",
     "text": "Apoptoz organizm uçun juda zarur:",
-    "bid": "ch02-o162"
+    "bid": "ch02-o165"
    },
    {
     "type": "list",
@@ -1851,19 +1866,19 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o163"
+    "bid": "ch02-o166"
    },
    {
     "type": "paragraph",
     "text": "Odam tanasida har kuni ön milliardlab hujayra apoptoz bilan halok böladi va şunça yangisi hosil böladi. Apoptoz yetarli bölmasa — **ösmalar** va **autoimmun kasalliklar** rivojlanişiga yöl oçiladi; ortiqça bölsa — **neyrodegenerativ kasalliklar** (masalan, Altsgeymer, Parkinson) va töqima yöqotilişi kuzatiladi.",
-    "bid": "ch02-o164"
+    "bid": "ch02-o167"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Xulosa",
     "id": "ch02-xulosa",
-    "bid": "ch02-o165"
+    "bid": "ch02-o168"
    },
    {
     "type": "list",
@@ -1906,14 +1921,14 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o166"
+    "bid": "ch02-o169"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Özingizni tekşiring",
     "id": "ch02-o-zingizni-teks-iring",
-    "bid": "ch02-o167"
+    "bid": "ch02-o170"
    },
    {
     "type": "list",
@@ -1948,7 +1963,7 @@
       "depth": 0
      }
     ],
-    "bid": "ch02-o168"
+    "bid": "ch02-o171"
    }
   ]
  },
@@ -2232,12 +2247,12 @@
   "r-ch02-18",
   "r-ch02-19"
  ],
- "estMinutes": 29,
+ "estMinutes": 30,
  "counts": {
   "figures": 16,
   "figuresIncluded": 16,
   "terms": 43,
-  "words": 5214,
+  "words": 5317,
   "unplacedInSummary": 0
  },
  "review": {
