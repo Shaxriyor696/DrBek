@@ -1,9 +1,9 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=mxgcjwh1';
-import { get } from '../api.js?v=mxgcjwh1';
-import { bookmarkButton } from '../common.js?v=mxgcjwh1';
-import { loc } from '../main.js?v=mxgcjwh1';
-import { normalizeSearchText as norm } from '../search-text.js?v=mxgcjwh1';
-import { themeVars } from '../topic-theme.js?v=mxgcjwh1';
+import { h, icon, mount, emptyBox } from '../ui.js?v=mxgmpbdq';
+import { get } from '../api.js?v=mxgmpbdq';
+import { bookmarkButton } from '../common.js?v=mxgmpbdq';
+import { loc } from '../main.js?v=mxgmpbdq';
+import { normalizeSearchText as norm } from '../search-text.js?v=mxgmpbdq';
+import { themeVars } from '../topic-theme.js?v=mxgmpbdq';
 
 export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=3');
 
@@ -96,7 +96,7 @@ export async function topic({ el, params, setTitle }) {
     ['lightbulb', 'Tuşuntirişlar', cov.summaryUz.found > 0],
     ['file', 'Asosiy atamalar', true],
     ['image', 'Rasmlar', cov.figures.included > 0],
-    ['book', 'Ma’lumot (UZ)', d.sections.some((s) => s.translation)],
+    ['book', 'Ma’lumot (UZ)', d.sections.some((s) => s.translation || s.own)],
     ['test', 'Test', d.topicQuestionCount > 0],
     ['layers', 'Manbalar', d.books.length > 0],
   ];

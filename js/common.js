@@ -1,6 +1,6 @@
 // Shared client helpers: bookmark toggling, figure lightbox, status badges.
-import { h, icon, inline, toast } from './ui.js?v=mxgcjwh1';
-import { get, post, del } from './api.js?v=mxgcjwh1';
+import { h, icon, inline, toast } from './ui.js?v=mxgmpbdq';
+import { get, post, del } from './api.js?v=mxgmpbdq';
 
 // Toggle a bookmark. POST is idempotent (returns the existing one), so removal = POST then DELETE.
 export async function toggleBookmark(btn, { targetType, targetId, title, snippet, meta }, saved) {
@@ -68,13 +68,13 @@ export async function openFigure(imageIdOrFigure, { onSave, onNote } = {}) {
       h('button', { type: 'button', class: 'btn small', onclick: () => { scale = 1; apply(); } }, '100%'),
       onSave ? h('button', { type: 'button', class: 'btn small', onclick: () => onSave(f) }, icon('bookmark'), 'Saqlaş') : null,
       onNote ? h('button', { type: 'button', class: 'btn small', onclick: () => { close(); onNote(f); } }, icon('note'), 'Qayd') : null,
-      window.DS_DEMO ? null : h('a', { class: 'btn small', href: pdfHref, target: '_blank', rel: 'noopener' }, icon('external'), 'Kitobdagi sahifani oçiş'),
+      window.DS_DEMO || f.bookEditionId === 'imedu' ? null : h('a', { class: 'btn small', href: pdfHref, target: '_blank', rel: 'noopener' }, icon('external'), 'Kitobdagi sahifani oçiş'),
       closeBtn),
     stage,
     h('div', { class: 'lb-cap' },
       h('p', { style: { margin: '0 0 6px' } }, h('b', {}, `${f.figureNumber}. `), (f.originalCaption || '').replace(/^(Figure|Table)\s*\d+-\d+\.?\s*/, '')),
       f.captionUz ? h('p', { style: { margin: '0 0 6px' } }, inline(f.captionUz)) : null,
-      h('div', { class: 'row xs', style: { flexWrap: 'wrap', gap: '8px' } },
+      f.bookEditionId === 'imedu' ? null : h('div', { class: 'row xs', style: { flexWrap: 'wrap', gap: '8px' } },
         h('span', {}, `Manba: Guyton & Hall, 14-naşr · kitob sahifasi ${f.printedPageLabel ?? '—'} (PDF ${f.pdfPage})`),
         statusBadge(f.reviewStatus),
         f.cropMethod === 'full_page_fallback' || !f.cropMethod ? h('span', { class: 'badge warn' }, 'Qölda kesiş kerak') : null)));
@@ -93,5 +93,5 @@ export function figureBlock(f, onOpen) {
     h('button', { type: 'button', class: 'fig-btn', onclick: () => onOpen(f), 'aria-label': `${figLabel(f)} — kattalaştiriş` },
       f.url ? h('img', { src: f.url, alt: f.altTextUz || f.originalCaption || figLabel(f), loading: 'lazy', width: f.dimensions?.[0], height: f.dimensions?.[1] }) : h('div', { class: 'empty small' }, icon('image'), 'Rasm kesib olinmagan — kitob sahifasini oçing')),
     h('figcaption', {}, h('b', {}, `${figLabel(f)}. `), f.captionUz ? inline(f.captionUz) : (f.originalCaption || '').replace(/^(Figure|Table)\s*\d+-\d+\.?\s*/, ''),
-      h('span', { class: 'xs muted', style: { display: 'block' } }, f.bookEditionId === 'imedu' ? 'iMedu rasmi · ' : `Kitob, ${f.printedPageLabel ?? '—'}-bet · `, f.reviewStatus === 'approved' ? 'tasdiqlangan' : 'tekşirilişi kerak')));
+      own ? null : h('span', { class: 'xs muted', style: { display: 'block' } }, `Kitob, ${f.printedPageLabel ?? '—'}-bet · `, f.reviewStatus === 'approved' ? 'tasdiqlangan' : 'tekşirilişi kerak')));
 }
