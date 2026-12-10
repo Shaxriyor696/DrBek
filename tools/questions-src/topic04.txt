@@ -1,347 +1,902 @@
-# 04 Qon aylaniş
-@ch14
-Q u3 e | Qon hajmining eng katta qismi qayerda joylaşgan?
-+ Katta doira venalarida (~64%)
-- Arteriyalarda (~13%)
-- Kapillyarlarda (~7%)
-- Öpkada (~9%)
-E Katta doira 84% ni oladi: venalar 64%, arteriyalar 13%, arteriolalar va kapillyarlar 7%; yurak 7%, öpka 9%.
+# 04 Qon aylaniş — ch14–24: iMedu’ning öz matni asosida (2026-12-10)
+# Blok: o<N> — Töliq matn bölimi (sarlavha), s<N> — Qisqa xulosa bloki, u<N> — kitob darsi bloki
 
-Q u3 m | Nima uçun kapillyarlarda qon oqimining tezligi eng past?
+@ch14
+Q o11 e | Qon hajmining eng katta qismi qayerda joylaşgan?
++ Katta doira venalarida (~64 %)
+- Katta doira arteriyalarida (~13 %)
+- Kapillyarlarda (~7 %)
+- Öpka tomirlarida (~9 %)
+E Katta doirada qonning ~84 % i: venalar ~64 %, arteriyalar ~13 %, arteriola va kapillyarlar ~7 %; yurak ~7 %, öpka ~9 %. Şuning uçun venalar “qon ombori” deyiladi.
+
+Q o15 e | Nima uçun kapillyarlarda qon oqimi eng sekin?
 + Kapillyarlarning umumiy kesim yuzasi eng katta
 - Kapillyarlarda bosim eng yuqori
 - Kapillyar devori eng qalin
 - Kapillyarlarda qon qovuşqoqligi eng past
-E Umumiy kesim yuzasi eng katta bölgani uçun tezlik aortadagi ~33 sm/s dan kapillyarda ~0,3 mm/s gaça tuşadi.
+E Oqim barça kesimlarda bir xil bölgani uçun tezlik umumiy kesim yuzasiga teskari proporsional: aortada ~33 sm/s, kapillyarda ~0,3 mm/s. Sekin oqim moddalar almaşinuvi uçun qulay.
 
-Q u11 m | Tomir diametri 2 baravar oşsa, Puazeyl qonuniga köra oqim neça baravar oşadi?
-+ 16 baravar
-- 2 baravar
-- 4 baravar
-- 8 baravar
-E Oqim radiusning törtinçi darajasiga proporsional: 2⁴ = 16. Diametr 1, 2, 4 bölganda oqim 1, 16, 256 ml/min.
+Q o23 m | Katta doirada bosimning eng katta tuşişi qayerda yuz beradi?
++ Arteriolalarda
+- Aortada
+- Kapillyarlarda
+- Katta venalarda
+E Arteriolalar qarşilikning asosiy joyi: bosim ~85 dan ~30 mm sim. ust. gaça tuşadi. Kapillyar boşida ~35, oxirida ~10 mm sim. ust.
 
-Q u11 m | Katta qon aylaniş doirasidagi qarşilikning ~2/3 qismini qaysi tomirlar beradi?
-+ Arteriolalar
-- Aorta
-- Kapillyarlar
-- Venalar
-E Arteriolalar diametrini ~4 marta özgartira oladi va bu oqimni ~100 marta özgartiradi; ular qarşilikning ~2/3 qismini beradi.
+Q o37 e | Om qonuniga köra qon oqimi (Q) nimaga teng?
++ Bosim farqi / qarşilik (ΔP / R)
+- Bosim × qarşilik
+- Qarşilik / bosim farqi
+- Mutlaq bosim / tomir uzunligi
+E Q = ΔP / R. Oqimni tomirdagi mutlaq bosim emas, uçlari orasidagi bosim farqi belgilaydi.
 
-Q u11 h | Bir buyrak olib taşlansa (nefrektomiya) umumiy periferik qarşilik qanday özgaradi?
-+ Oşadi, çunki parallel tarmoq yöqolib umumiy ötkazuvçanlik kamayadi
-- Kamayadi, çunki qon oqadigan tomirlar kamayadi
+Q o83 m | Tomir radiusi 2 marta oşsa, boşqa omillar özgarmasa, oqim qança oşadi?
++ 16 marta
+- 2 marta
+- 4 marta
+- 8 marta
+E Puazeyl qonuniga köra oqim radiusning törtinçi darajasiga proporsional: 2⁴ = 16. Şuning uçun arteriolalar diametrining kiçik özgarişi oqimni keskin özgartiradi.
+
+Q o61 m | Qaysi holat turbulent oqim ehtimolini oşiradi?
++ Kamqonlik (qovuşqoqlik pasayadi, tezlik oşadi)
+- Qon qovuşqoqligining oşişi
+- Tomir diametrining kiçrayişi va oqimning sekinlaşişi
+- Polisitemiya
+E Reynolds soni = tezlik × diametr × ziçlik / qovuşqoqlik. Kamqonlikda qovuşqoqlik kamayib, tezlik oşadi — Re oşadi va turbulentlik (şovqin) paydo bölişi mumkin.
+
+Q o102 m | Parallel ulangan tomirlarga yana bitta parallel tomir qöşilsa, umumiy qarşilik qanday özgaradi?
++ Kamayadi
+- Oşadi
 - Özgarmaydi
-- Avval kamayib, keyin nolga tuşadi
-E Parallel ulanganda ötkazuvçanliklar qöşiladi; bitta tarmoq olib taşlansa umumiy ötkazuvçanlik kamayadi, qarşilik esa oşadi.
+- Qöşilgan tomir qarşiligiga teng böladi
+E Parallel ulanişda ötkazuvçanliklar qöşiladi: 1/R = 1/R₁ + 1/R₂ + … Har bir yangi yöl umumiy qarşilikni kamaytiradi. Ketma-ket ulanişda esa qarşiliklar qöşiladi.
+
+Q o117 m | Gematokrit oşganda qon oqimiga qanday ta’sir qiladi?
++ Qovuşqoqlik keskin oşadi va oqim kamayadi
+- Qovuşqoqlik kamayadi, oqim oşadi
+- Qovuşqoqlikka ta’sir qilmaydi
+- Faqat kapillyarlarda oqim oşadi
+E Normal gematokritda (~40 %) qon suvdan ~3 marta, polisitemiyada (60–70 %) ~10 marta qovuşqoq. Puazeyl qonunida qovuşqoqlik mahrajda — oqim kamayadi.
+
+Q o123 m | Qon oqimi autoregulyatsiyasi nima?
++ Arterial bosim 70–175 mm sim. ust. oraliğida özgarganda töqima qon oqimining deyarli özgarmasligi
+- Bosim oşganda oqimning töğri proporsional oşişi
+- Simpatik nervlar bilan butun tanada oqimni bir xil uşlaş
+- Yurak urişining bosimga qarab özgarişi
+E Bosim oşganda tomirlar torayadi (miogen va metabolik mexanizmlar), şuning uçun oqim faqat biroz oşadi. Bu töqimaning öz ehtiyojiga qarab oqimni boşqarişi.
+
+Q o137 h | Laplas qonuniga köra devor tarangligi nimaga proporsional?
++ Bosim × radius
+- Bosim / radius
+- Radius / devor qalinligi
+- Faqat devor qalinligiga
+E T = P × r. Kengaygan tomirda (anevrizma) yoki kattalaşgan yurakda bir xil bosimda devor tarangligi katta — devor yanada çöziladi, yurakka esa köproq energiya kerak.
 
 @ch15
-Q u3 m | Venalar arteriyalardan neça marta çöziluvçanroq?
-+ ~8 marta
-- ~2 marta
-- ~24 marta
-- ~100 marta
-E Venalar ~8 marta çöziluvçanroq; hajmi ham ~3 marta katta bölgani uçun komplayensi ~24 marta katta.
+Q o9 m | Nima uçun vena kompliansi unga mos arteriyanikidan ~24 marta katta?
++ Vena ~8 marta çöziluvçanroq va hajmi ~3 marta katta
+- Venaning devori arteriyanikidan 24 marta yupqa
+- Venada bosim arteriyadagidan 24 marta past
+- Venalarda klapanlar bor
+E Komplians = çöziluvçanlik × hajm = 8 × 3 = 24. Şuning uçun venalar köp qonni kiçik bosim özgarişi bilan sağlaydi.
 
-Q u7 m | Puls bosimini asosan qaysi ikki omil belgilaydi?
-+ Zarba hajmi va arterial komplayens
-- Yurak çastotasi va qon qovuşqoqligi
-- Venoz bosim va gematokrit
-- Kapillyar bosimi va limfa oqimi
-E Puls bosimi ≈ zarba hajmi / arterial komplayens; uçinçi, kamroq ahamiyatli omil — haydaş xarakteri.
+Q o15 e | Soğlom odamga yarim litr qon tez quyilsa, venoz bosim qanday özgaradi?
++ Deyarli özgarmaydi — venalar kompliansi juda katta
+- Ikki marta oşadi
+- Nolgaça tuşadi
+- Arterial bosimga tenglaşadi
+E Venoz tizimda 2000–3500 ml qon bor; bosimni atigi 3–5 mm sim. ust. ga özgartiriş uçun hajmni bir neça yuz ml ga özgartiriş kerak.
 
-Q u11 e | Korotkov usulida birinçi eşitilgan taqillaş tovuşi nimaga töğri keladi?
-+ Sistolik bosimga
-- Diastolik bosimga
-- Örtaça arterial bosimga
-- Markaziy venoz bosimga
-E Birinçi tovuş sistolik bosimni, tovuşlarning yöqolişi esa diastolik bosimni körsatadi.
+Q o32 m | Puls bosimini asosan qaysi ikki omil belgilaydi?
++ Zarb hajmi va arterial tizim kompliansi
+- Yurak uriş tezligi va venoz bosim
+- Qon qovuşqoqligi va gematokrit
+- Diastolik bosim va periferik qarşilik
+E Puls bosimi ≈ zarb hajmi / arterial komplians. Keksalikda arteriyalar qattiqlaşib, komplians kamayadi va puls bosimi oşadi.
 
-Q u15 m | Tik turgan odamda oyoq venalaridagi bosim (qimirlamay turganda) taxminan qança?
-+ ~+90 mm Hg
-- ~0 mm Hg
-- ~+20 mm Hg
-- ~−10 mm Hg
-E Har 13,6 mm qon ustuni 1 mm Hg qöşadi; öng bölmaça ~0, oyoq venalari ~+90 mm Hg. Yurganda muşak nasosi uni <20 mm Hg da uşlaydi.
+Q o38 m | Aorta klapani yetişmovçiligida aorta bosimi pulsi qanday özgaradi?
++ Diastolik bosim juda past tuşadi va insizura yöqoladi
+- Puls juda kiçik va sekin kötariladi
+- Sistolik bosim pasayadi, diastolik oşadi
+- Puls özgarmaydi
+E Haydalgan qon diastolada çap qorinçaga qaytadi, bosim zarblar orasida nolgaça tuşişi mumkin. Yopiladigan klapan yöq — insizura ham yöq. Kiçik, sekin puls — aorta stenoziga xos.
 
-Q u21 h | Simpatik qözğalişda taloq qisqarganda nima sodir böladi?
-+ ~50 ml konsentrlangan eritrotsit çiqib, gematokrit 1–2% oşadi
-- Qon hajmi 1 litrga köpayadi
-- Limfotsitlar işlab çiqarilişi töxtaydi
-- Taloq eritrotsitlarni parçalaşni tezlaştiradi
-E Taloq qizil pulpasida uşlab qolingan eritrotsitlar simpatik qözğalişda çiqariladi — ~50 ml, gematokrit 1–2% oşadi.
+Q o42 m | Puls tölqini qayerda eng tez tarqaladi?
++ Kiçik arteriyalarda (15–35 m/s)
+- Aortada (3–5 m/s)
+- Katta venalarda
+- Kapillyarlarda
+E Segment kompliansi qançalik kiçik bölsa, tölqin şunça tez: aorta 3–5, katta arteriyalar 7–10, kiçik arteriyalar 15–35 m/s.
+
+Q o56 e | Auskultativ usulda manjet bosimi pasaytirilganda birinçi Korotkov toni nimani körsatadi?
++ Sistolik bosimni
+- Diastolik bosimni
+- Örtaça arterial bosimni
+- Venoz bosimni
+E Manjet bosimi sistolikdan pastga tuşganda qon siqilgan arteriyadan otilib öta boşlaydi va taqillagan tovuş eşitiladi. Tovuşlar yöqolgan payt — diastolik bosim.
+
+Q o73 m | Arterial bosim 120/90 mm sim. ust. bölsa, örtaça arterial bosim taxminan qança?
++ ~100 mm sim. ust.
+- ~105 mm sim. ust.
+- ~110 mm sim. ust.
+- ~90 mm sim. ust.
+E Örtaça bosim ≈ diastolik + ⅓ puls bosimi = 90 + 30/3 = 100. U oddiy örtaça (105) emas, çunki siklning köp qismi diastolaga töğri keladi.
+
+Q o96 m | Mutlaqo qimirlamay tik turgan odamda oyoq panjasi venalaridagi bosim taxminan qança?
++ ~+90 mm sim. ust.
+- ~0 mm sim. ust.
+- ~+20 mm sim. ust.
+- ~−10 mm sim. ust.
+E Yurak va oyoq orasidagi qon ustunining ağirligi bosimni ~90 mm sim. ust. ga kötaradi. Yurganda venoz nasos uni ~20 dan pastda uşlaydi.
+
+Q o96 h | Nima uçun tik turganda sagittal sinusda bosim manfiy (~−10 mm sim. ust.)?
++ Sinus puçaya olmaydigan boş suyagi içida, gidrostatik “sörğiç” hosil böladi
+- Sinusda klapanlar bor
+- Böyin venalarida bosim musbat
+- Miya içi bosimi atmosfera bosimidan yuqori
+E Böyin venalari puçayib bosim 0 da qoladi, boş suyagi içidagi sinuslar esa puçaymaydi — yuqoriroqda bosim manfiy. Sinus oçilsa havo emboliyasi xavfi bor.
+
+Q o127 m | Taloq qanday qilib eritrotsitlar ombori bölib xizmat qiladi?
++ Qizil pulpada eritrotsitlar uşlanib qoladi, simpatik qözğalişda qonga çiqariladi
+- Oq pulpada yangi eritrotsitlar hosil böladi
+- Venoz sinuslarda faqat plazma saqlanadi
+- Taloq eritrotsitlarni gemoglobinsiz saqlaydi
+E Kapillyardan sizgan eritrotsitlar trabekulalar törida qoladi, plazma sinuslarga ötadi. Taloq qisqarganda ~50 ml quyuq eritrotsit ajralib, gematokrit 1–2 % oşadi.
 
 @ch16
-Q u3 m | Gematoensefalik tösiqning asosi nima?
-+ Miya kapillyarlaridagi ziç birikmalar
-- Kapillyarlardagi keng fenestralar
-- Kapillyar devorining yöqligi
-- Limfa tomirlarining köpligi
-E Miya kapillyarlarida asosan ziç birikmalar bor, faqat suv, O₂, CO₂ kabi juda kiçik molekulalar ötadi.
+Q o9 e | Kapillyar devori orqali suv va kiçik ionlar asosan qayerdan ötadi?
++ Endotelial hujayralar orasidagi hujayralararo tirqişlardan
+- Faqat kaveolalar orqali
+- Bazal membranadagi teşiklardan
+- Endotelial hujayra yadrosi orqali
+E Tirqişlar (6–7 nm) kapillyar yuzasining 1/1000 qismi, lekin molekulalar issiqlik harakati juda tez bölgani uçun suv va suvda eriydigan moddalar bemalol diffuziyalanadi.
 
-Q u15 m | Starling kuçlaridan qaysi biri suyuqlikni kapillyar içiga tortadi?
-+ Plazma kolloid osmotik (onkotik) bosimi (Πp)
+Q o22 m | Nima uçun O₂ kapillyar devoridan glyukozaga qaraganda köp marta tez ötadi?
++ O₂ yoğda eriydi va endotelial hujayra membranasining butun yuzasidan ötadi
+- O₂ molekulasi faqat fenestralardan ötadi
+- Glyukoza kaveolalar bilan taşiladi
+- O₂ maxsus taşuvçi oqsil bilan ötadi
+E Lipofil moddalar (O₂, CO₂) butun membranadan ötadi; glyukoza, Na⁺ kabi yoğda erimaydigan moddalar faqat tirqişlardan ötadi.
+
+Q o43 e | Qaysi Starling kuçi suyuqlikni kapillyarga — içkariga tortadi?
++ Plazma kolloid-osmotik bosimi (Πp)
 - Kapillyar gidrostatik bosimi (Pc)
-- Interstitsial kolloid osmotik bosimi (Πif)
-- Manfiy interstitsial gidrostatik bosim
-E Πp suyuqlikni içkariga tortadi; Pc, Πif va manfiy Pif esa taşqariga yönaltiradi.
+- Interstitsial kolloid-osmotik bosim (Πif)
+- Manfiy interstitsial gidrostatik bosim (Pif)
+E Πp (~28 mm sim. ust.) suyuqlikni içkariga tortadi. Pc, Πif va manfiy Pif suyuqlikni taşqariga itaradi.
 
-Q u23 e | Plazma onkotik bosimining ~80% qismini qaysi oqsil ta’minlaydi?
+Q o74 m | Kapillyar arterial uçida Pc = 30, Pif = −3, Πp = 28, Πif = 8 mm sim. ust. Sof filtratsiya bosimi qança?
++ +13 mm sim. ust.
+- +7 mm sim. ust.
+- −7 mm sim. ust.
+- +0,3 mm sim. ust.
+E SFB = Pc − Pif − Πp + Πif = 30 + 3 − 28 + 8 = 13. Venoz uçda (Pc = 10) −7, butun kapillyar uçun örtaça +0,3.
+
+Q o64 m | Plazma kolloid-osmotik bosimining ~80 % ini qaysi oqsil hosil qiladi?
 + Albumin
 - Globulinlar
 - Fibrinogen
 - Gemoglobin
-E Osmotik bosim molekulalar soniga boğliq; albumin eng köp va nisbatan kiçik bölgani uçun Πp ning ~80% ini beradi.
+E Osmotik bosim molekulalar soniga boğliq; albuminning molekulyar massasi kiçik (69 000) va konsentratsiyasi yuqori. Albumin kamaysa (sirroz, nefrotik sindrom) şiş paydo böladi.
 
-Q u28 m | Kapillyar arterial uçida filtrlangan suyuqlikning qança qismi limfa orqali qaytadi?
-+ ~1/10 qismi
-- ~9/10 qismi
-- Hammasi
-- ~1/2 qismi
-E Filtrlangan suyuqlikning ~9/10 qismi venoz uçida qayta söriladi, qolgan ~1/10 qismi limfaga ötadi.
+Q o82 m | Normal şaroitda butun tanada (buyraklardan taşqari) sof filtratsiya qança va u qayerga ketadi?
++ ~2 ml/daq, limfa orqali qonga qaytadi
+- ~20 ml/daq, venoz kapillyarlarda qayta söriladi
+- ~2 L/daq, buyraklar orqali çiqariladi
+- Nolga teng — filtratsiya va reabsorbsiya aynan teng
+E 0,3 mm sim. ust. nomuvozanat ~2 ml/daq sof filtratsiya beradi (Kf ≈ 6,67 ml/daq/mm sim. ust.); bu suyuqlikni limfa tizimi qaytaradi.
 
-Q u41 m | Jigar sirrozi yoki nefrotik sindromda şiş qaysi mexanizm bilan rivojlanadi?
-+ Albumin kamayib, plazma onkotik bosimi pasayadi
-- Kapillyar gidrostatik bosimi keskin pasayadi
-- Limfa oqimi 20 marta oşadi
-- Interstitsial bosim manfiyroq böladi
-E Albumin kamayişi Πp ni tuşiradi, suyuqlik içkariga yetarli tortilmaydi va interstitsiyda töplanadi.
+Q o92 h | Örtaça kapillyar bosimi 20 mm sim. ust. ga oşsa, nima uçun şiş rivojlanadi?
++ Sof filtratsiya ~68 marta oşadi va limfa tizimi uni olib keta olmaydi
+- Plazma onkotik bosimi ham 20 mm sim. ust. ga oşadi
+- Limfa tomirlari bekilib qoladi
+- Interstitsial bosim yanada manfiy böladi
+E SFB 0,3 dan 20,3 gaça oşadi — filtratsiya 68 marta köp. Limfa tizimi bunça suyuqlikni olib ketişga 2–5 marta yetmaydi.
+
+Q o103 m | Limfa kapillyari tuzilişining qaysi xususiyati oqsillarni bir tomonlama kiritadi?
++ Ustma-ust tuşgan endotelial çetlar içkariga oçiladigan klapan hosil qiladi
+- Devorida qalin silliq muskul qavati bor
+- Endotelial hujayralar zic boğlamalar bilan tutaşgan
+- Kapillyar devorida fenestralar yöq
+E Biriktiruvçi filamentlar kapillyarni töqimaga boğlab turadi; suyuqlik klapanni itarib kiradi, teskari oqim esa klapanni yopadi.
+
+Q o113 m | Interstitsial bosim −6 dan 0 mm sim. ust. gaça kötarilganda limfa oqimi qanday özgaradi?
++ 20 martadan köp oşadi
+- Ikki marta kamayadi
+- Özgarmaydi
+- Töxtaydi
+E Bosim 0 dan 1–2 mm sim. ust. yuqori bölganda oqim maksimumga yetadi va boşqa oşmaydi — töqima bosimi katta limfa tomirlarini siqa boşlaydi.
+
+Q o57 m | Nima uçun böş teri osti töqimasida interstitsial bosim manfiy (~−3 mm sim. ust.)?
++ Limfa tizimi ortiqça suyuqlikni doimiy haydab turadi
+- Kapillyar bosimi manfiy
+- Plazma onkotik bosimi interstitsial bosimdan past
+- Teri atmosfera bosimidan yuqori bosimga ega
+E Limfa tomirlari suyuqlik kirişi bilan qisqarib uni qonga haydaydi — interstitsiyda kiçik manfiy bosim qoladi. U töqimalarni bir-biriga “yopiştirib” turadi.
 
 @ch17
-Q u5 e | Bazal holatda yurak çiqarişining eng katta uluşini qaysi a’zolar oladi?
-+ Jigar (~27%) va buyraklar (~22%)
-- Miya (~50%)
-- Teri (~30%)
-- Yurak (~20%)
-E Jadval 17-1: jigar 27%, buyraklar 22%, muşaklar 15%, miya 14%.
+Q o4 e | Tinç holatda qaysi a’zoga 100 g töqima hisobiga eng köp qon keladi?
++ Buyraklar (~360 ml/daq/100 g)
+- Miya (~50 ml/daq/100 g)
+- Skelet muskuli (~4 ml/daq/100 g)
+- Teri (~3 ml/daq/100 g)
+E Buyraklar ~1100 ml/daq oladi — bu qonni tozalaş va suyuqlik tarkibini boşqariş uçun zarur. Buyrak usti bezlari va qalqonsimon bezda ham oqim juda yuqori.
 
-Q u9 m | Arteriya qisqa vaqt yopilib, keyin oçilganda oqimning normadan 4–7 marta oşişi nima deyiladi?
+Q o19 m | Qaysi modda yurakda koronar qon oqimini mahalliy boşqarişda ayniqsa muhim?
++ Adenozin
+- Noradrenalin
+- Endotelin
+- Vazopressin
+E Yurak faolligi oşganda O₂ kamayadi, ATF parçalanadi va adenozin ajraladi — u koronar tomirlarni kengaytiradi.
+
+Q o32 e | Arteriya bir neça daqiqa bekitilib, keyin oçilganda qon oqimining normadan 4–7 marta oşişi nima deyiladi?
 + Reaktiv giperemiya
-- Aktiv giperemiya
+- Faol giperemiya
 - Autoregulyatsiya
 - Vazomotsiya
-E Reaktiv giperemiyada ortiqça oqim yopiliş davrida töplangan O₂ qarzini deyarli aniq qoplaydi.
+E Oqim yöqligi vazodilatatorlarni töplaydi; ortiqça oqim bekitiş paytida töplangan kislorod qarzini qoplaydi. Faol giperemiya esa töqima faolligi oşganda böladi.
 
-Q u11 m | Miogen autoregulyatsiya qanday işlaydi?
-+ Tomir çözilganda silliq muşak depolyarizatsiyalanib, Ca²⁺ kiradi va tomir torayadi
-- O₂ köpaysa tomir kengayadi
-- Simpatik nerv çözilişni sezib tomirni kengaytiradi
-- Endoteliy çözilganda endotelin kamayadi
-E Miogen javob nerv va gormonlarsiz işlaydi; asosiy roli tomirni ortiqça çözilişdan himoya qiliş.
+Q o45 m | Miogen autoregulyatsiya qanday boşlanadi?
++ Tomir çözilişi silliq muskul membranasini depolyarizatsiya qilib Ca²⁺ kirişini oşiradi
+- Endoteliy bosim oşganda NO ajratadi
+- Simpatik nervlar bosim oşişini sezadi
+- Töqimadagi adenozin yuvilib ketadi
+E Miogen javob nerv va gormonlarsiz ham yuzaga keladi va ayniqsa arteriolalarda kuçli. Vazodilatatorlar yuvilişi — metabolik nazariya.
 
-Q u13 m | Azot oksidi (NO) tomirni qaysi yöl orqali böşaştiradi?
-+ Guanilatsiklaza → cGMP → PKG
-- Adenilatsiklaza → cAMP → PKA
-- Fosfolipaza C → IP₃ → Ca²⁺
-- Ca²⁺-kalmodulin → MLCK
-E NO eruvçan guanilatsiklazani faollaştiradi → cGMP → PKG → tomir böşaşadi. Sildenafil cGMP parçalanişini töxtatadi.
+Q o49 m | Miya qon oqimini boşqarişda kisloroddan taşqari qaysi omillar ayniqsa muhim?
++ CO₂ va H⁺ konsentratsiyasi
+- Natriy va xlor konsentratsiyasi
+- Simpatik nervlar va noradrenalin
+- Glyukoza va insulin
+E CO₂ yoki H⁺ oşsa, miya tomirlari kengayadi va ortiqçasi tez yuviladi; miya qözğaluvçanligi bu ionlarning aniq nazoratiga boğliq.
 
-Q u15 h | Gipoksiyada angiogenezni asosan qaysi omil işga tuşiradi?
-+ HIF (gipoksiya bilan induksiyalanuvçi omil) — u VEGF va boşqa ösiş omillarini köpaytiradi
-- Angiostatin
-- Endostatin
-- Endotelin
-E Gipoksiya HIF ni faollaştiradi, u esa VEGF, FGF, PDGF, angiogenin kabi ösiş omillarini köpaytiradi. Angiostatin va endostatin esa ingibitorlar.
+Q o53 m | Azot oksidi (NO) tomir silliq muskulini qanday böşaştiradi?
++ Eruvçan guanilatsiklazani faollaştirib sGMF ni oşiradi
+- Adenilatsiklazani tormozlab sAMF ni kamaytiradi
+- α-adrenoretseptorlarni bloklaydi
+- Hujayraga Ca²⁺ kirişini oşiradi
+E NO → guanilatsiklaza → sGMF → protein kinaza G → Ca²⁺ kamayadi → böşaşiş. Sildenafil sGMF parçalaydigan FDE-5 ni tormozlab, NO ta’sirini uzaytiradi.
+
+Q o53 e | Qon oqimi oşganda kattaroq yuqoridagi arteriyalardan NO ajralişini nima kuçaytiradi?
++ Endoteliyga ta’sir qiladigan siljiş kuçlanişi
+- Qonda kislorodning oşişi
+- Simpatik nervlarning qözğalişi
+- Venoz bosimning pasayişi
+E Oqim oşganda qovuşqoq işqalaş endotelial hujayralarni qiyşaytiradi va NO ajraladi — yuqoridagi tomirlar ham kengayadi.
+
+Q o68 m | Töqimada kislorod yetişmasa angiogenezni qaysi zanjir kuçaytiradi?
++ HIF hosil böladi → VEGF kabi angiogen omillar ifodasi oşadi
+- Endostatin köpayadi → tomirlar östadi
+- Angiotenzin II → kapillyarlar yopiladi
+- Gistamin → kollateral tomirlar yöqoladi
+E Gipoksiya induksiyalaydigan omillar (HIF) VEGF, FGF, PDGF va angiogenin genlarini faollaştiradi. Angiostatin va endostatin — angiogenez ingibitorlari.
+
+Q o87 h | Surunkali gipertenziyada mayda arteriyalarda qanday remodellaniş boradi?
++ Içkariga eutrofik — teşik torayadi, devor kesim yuzasi özgarmaydi
+- Taşqariga — teşik kengayadi
+- Gipertrofik — devor kesim yuzasi keskin oşadi, teşik kengayadi
+- Heç qanday özgariş bölmaydi
+E Mayda tomirlar bosimga torayiş bilan javob beradi va hujayralar kiçik teşik atrofida qayta joylaşadi. Torayişga qodir bölmagan katta arteriyalarda esa gipertrofik remodellaniş böladi.
+
+Q o98 m | Qaysi modda eng kuçli vazokonstriktorlardan biri bölib, kuçli qon yöqotişda bosimni saqlaşga yordam beradi?
++ Vazopressin (antidiuretik gormon)
+- Bradikinin
+- Gistamin
+- Atsetat
+E Vazopressin angiotenzin II dan ham kuçli vazokonstriktor; qon yöqotişda uning konsentratsiyasi oşib, bosim pasayişini sezilarli kamaytiradi.
 
 @ch18
-Q u8 m | Uzunçoq miyadagi vazomotor markazning qaysi qismi IX va X nervlardan signal olib reflekslarni boşqaradi?
-+ Nucleus tractus solitarius (NTS) — sensor soha
-- Vazokonstriktor soha
-- Vazodilatator soha
-- Gipotalamusning oldingi qismi
-E NTS IX va X nervlar orqali signallarni qabul qilib, baroreflek kabi reflekslarni boşqaradi.
+Q o14 e | Simpatik vazokonstriksiya qaysi a’zolarda ayniqsa kuçli?
++ Buyraklar, içak, taloq va teri
+- Miya, yurak va skelet muskuli
+- Faqat miya
+- Faqat kapillyarlar
+E Miya, yurak va skelet muskulida simpatik vazokonstriksiya ança kuçsiz — bu a’zolar qon oqimi asosan mahalliy boşqariladi.
 
-Q u10 m | Simpatik vazokonstriktor tolalar doimiy ravişda qanday çastotada razryad beradi?
-+ 0,5–2 impuls/s
-- 20–50 impuls/s
-- 100 impuls/s
-- Razryad bermaydi, faqat stressda işlaydi
-E Bu doimiy razryad vazomotor tonusni ta’minlaydi; töliq spinal anesteziyada bosim 100 dan 50 mm Hg ga tuşadi.
+Q o21 m | Töliq spinal anesteziyadan keyin arterial bosim nima uçun ~50 mm sim. ust. gaça tuşadi?
++ Simpatik vazokonstriktor tonus yöqoladi
+- Yurak urişi töxtaydi
+- Qon hajmi ikki marta kamayadi
+- Baroretseptorlar haddan taşqari qözğaladi
+E Normalda vazomotor markaz tolalar orqali doimiy 0,5–2 imp/s yuboradi va tomirlarni qisman toraytiradi. Bu tonus yöqolsa tomirlar kengayadi va bosim keskin pasayadi.
 
-Q u16 e | Simpatik vazokonstriktor tolalar uçida qaysi mediator ajraladi?
-+ Noradrenalin (α-retseptorlarga ta’sir qiladi)
-- Atsetilxolin (M-retseptorlarga)
-- Adrenalin (β₂-retseptorlarga)
-- Dofamin
-E Vazokonstriktor tolalar noradrenalin çiqaradi va u α-retseptorlar orqali tomirni toraytiradi.
+Q o39 m | Vazovagal sinkopeda huşdan ketiş qanday rivojlanadi?
++ Muskul tomirlari kengayadi va vagus yurak urişini keskin sekinlaştiradi
+- Simpatik tizim kuçli qözğalib bosim oşadi
+- Qon miyadan oyoqlarga gravitatsiya bilan oqib ketadi
+- Baroretseptorlar butunlay işdan çiqadi
+E Kuçli hayajon pöstloqdan gipotalamus va vagus markazlariga ötadi: muskul vazodilatatsiyasi va bradikardiya bosimni tuşiradi, miyaga qon oqimi kamayadi.
 
-Q u20 m | Vazovagal sinkopda huşdan ketiş mexanizmi qanday?
-+ Muşaklarda tomir kengayadi va vagus yurakni keskin sekinlaştiradi
-- Simpatik tizim kuçli qözğalib, bosim keskin oşadi
-- Venoz qaytiş keskin oşadi
-- Miya tomirlari torayadi va CO₂ töplanadi
-E Emotsional qözğalişda vazodilatator tizim faollaşib, bir vaqtda vagus yurakni sekinlaştiradi — bosim tuşib, miyaga qon kamayadi.
+Q o59 m | Karotid sinus baroretseptorlari qaysi bosim atrofida eng sezgir?
++ ~100 mm sim. ust. (normal bosim)
+- ~30 mm sim. ust.
+- ~180 mm sim. ust.
+- ~250 mm sim. ust.
+E 0–50/60 da impuls yöq, ~180 da maksimum; egri çiziq normal bosim atrofida eng tik — refleks eng kerak joyda eng samarali.
+
+Q o62 e | Arterial bosim keskin oşganda baroretseptor refleksi nima qiladi?
++ Vazokonstriktor markazni tormozlaydi va vagusni qözğatadi — bosim pasayadi
+- Simpatik tizimni qözğatib bosimni yana oşiradi
+- Faqat buyrak orqali suyuqlik çiqarişni oşiradi
+- Nafasni tezlaştiradi
+E Natija: arteriolalar va venalar kengayadi, yurak uriş tezligi va qisqariş kuçi kamayadi. Bosim pasayganda hammasi teskari.
+
+Q o72 m | Baroretseptor nervlari kesilgan itda kunlik arterial bosim qanday özgaradi?
++ Tebranişlar ~2,5 marta kengayadi, örtaça bosim deyarli özgarmaydi
+- Örtaça bosim ikki marta oşadi
+- Bosim doim 50 mm sim. ust. da qoladi
+- Bosim tebranişlari yöqoladi
+E Baroretseptorlar daqiqama-daqiqa tebranişlarni ~3 marta kamaytiradi, lekin 1–2 kunda moslaşgani uçun uzoq muddatli darajani yolğiz özi belgilamaydi.
+
+Q o81 m | Xemoretseptor refleksi qaysi bosimda bosimni boşqarişda muhim bölib qoladi?
++ Arterial bosim 80 mm sim. ust. dan past bölganda
+- Bosim 120 mm sim. ust. dan yuqori bölganda
+- Faqat bosim 200 mm sim. ust. dan oşganda
+- Har qanday bosimda baroretseptorlardan kuçliroq
+E Bosim pasayganda karotid va aorta tanaçalarida O₂ kamayadi, CO₂ va H⁺ töplanadi — xemoretseptorlar vazomotor markazni qözğatadi.
+
+Q o91 m | Qon hajmi oşib bölmaçalar çözilganda qaysi özgariş yuz beradi?
++ ADG sekretsiyasi kamayadi va bölmaça natriyuretik peptidi ajraladi
+- ADG sekretsiyasi oşadi
+- Afferent arteriolalar torayadi
+- Buyrak simpatik faolligi oşadi
+E Hajm refleksi: buyrak simpatik faolligi kamayadi, afferent arteriolalar kengayadi, ADG kamayadi, natriyuretik peptid ajraladi — siydik köpayib, hajm normalga qaytadi.
+
+Q o99 h | MNT işemik javobi qaysi bosim oraliğida eng kuçli işlaydi?
++ Bosim 60 dan pastda boşlanadi, 15–20 mm sim. ust. da maksimal
+- 80–120 mm sim. ust. oraliğida
+- Faqat 200 mm sim. ust. dan yuqorida
+- Normal bosimda doimiy işlaydi
+E Vazomotor markazda CO₂ töplanib, simpatik tizimni juda kuçli qözğatadi; bosim 250 mm sim. ust. gaça oşişi mumkin. Bu normal boşqaruv emas, “oxirgi çora” mexanizmi.
+
+Q o105 m | Kuşing reaksiyasi nima sababli yuzaga keladi?
++ Miya atrofidagi suyuqlik bosimi oşib miya arteriyalarini siqadi va işemiya boşlanadi
+- Karotid sinus haddan taşqari çöziladi
+- Bölmaçalar çözilib Beynbrij refleksi qözğaladi
+- Qonda kislorod haddan taşqari oşadi
+E Arterial bosim orqa miya suyuqligi bosimidan biroz yuqori darajagaça kötariladi va miyaga qon oqimi tiklanadi. Klinikada — gipertenziya, bradikardiya va nafas buzilişi.
 
 @ch19
-Q u1 e | Arterial bosimni uzoq muddatda asosan qaysi tizim belgilaydi?
-+ Buyrak–tana suyuqligi tizimi (bosim diurezi va natriyurezi)
-- Baroreseptor refleksi
-- Simpatik vazokonstriktor tonus
-- Kemoreseptorlar
-E Bosim oşsa buyrak köproq suv va tuz çiqaradi, qon hajmi kamayib bosim pasayadi; bu tizimning kuçaytiriş koeffitsienti deyarli çeksiz.
+Q o7 e | Arterial bosim ~50 mm sim. ust. bölganda buyrak tuz va suv çiqarişi qanday böladi?
++ Deyarli nolga teng
+- Normal (1×)
+- Normaldan 2 marta köp
+- Normaldan 4–6 marta köp
+E Buyrak çiqarişi egri çiziği: 50 mm sim. ust. da siydik deyarli ajralmaydi, 100 da normal, 200 da 4–6×.
 
-Q u2 m | Uzoq muddatli arterial bosimni qaysi ikki omil özgartira oladi?
-+ Buyrak çiqariş egri çiziğining siljişi va tuz-suv iste’moli darajasi
-- Yurak çastotasi va qon qovuşqoqligi
-- Baroreseptor sezgirligi va nafas çastotasi
-- Faqat umumiy periferik qarşilik
-E Muvozanat nuqtasi buyrak çiqariş egri çiziği va iste’mol çiziği kesişgan joyda; faqat şu ikkisi uni özgartiradi.
+Q o17 m | Arterial bosim muvozanat nuqtasidan bir neça mm yuqori bölsa, buyrak–suyuqlik tizimi qanday ta’sir qiladi?
++ Çiqariş iste’moldan biroz köp bölib qoladi va bosim aynan muvozanat nuqtasigaça tuşadi
+- Bosim qisman tuşadi va yangi, biroz yuqori darajada qoladi
+- Kiçik farqlarga javob bermaydi, faqat baroretseptorlar tuzatadi
+- Bosim muvozanatdan pastgaça tuşib ketadi
+E Bosim muvozanatdan biroz yuqori bölsa ham çiqariş iste’moldan köp bölib qoladi, şuning uçun bosim töliq qaytadi — bu “deyarli çeksiz kuçaytiriş” tamoyili.
 
-Q u10 h | Umumiy periferik qarşilik oşsa, lekin buyrak normal işlasa, arterial bosim qanday özgaradi?
-+ Darhol kötariladi, lekin 1–2 kunda bosim diurezi orqali normaga qaytadi
-- Doimiy ravişda yuqori bölib qoladi
-- Darhol pasayadi
-- Özgarmaydi
-E Bosimni uzoq muddat kötaradigan narsa buyrak içidagi qarşilik (egri çiziq siljişi), butun tana qarşiligining özi emas.
+Q o21 m | Uzoq muddatli örtaça arterial bosimni qaysi ikki omil belgilaydi?
++ Buyrak çiqarişi egri çiziğining siljişi va tuz-suv iste’moli darajasi
+- Yurak uriş tezligi va zarb hajmi
+- Umumiy periferik qarşilik va yurak çiqarişi
+- Baroretseptor sezgirligi va simpatik tonus
+E Muvozanat nuqtasini faqat buyrak egri çiziğini bosim öqi böylab siljitiş yoki iste’mol darajasini özgartiriş surishi mumkin.
 
-Q u5 m | Normal odamda tuz iste’moli 6 marta oşsa, arterial bosim qanday özgaradi?
-+ Deyarli özgarmaydi (tuzga sezgir emas)
-- 6 marta oşadi
-- 50 mm Hg ga oşadi
-- Keskin pasayadi
-E Normal surunkali buyrak egri çiziği juda tik; tuzga sezgirlik nefronlar yöqolganda yoki angiotenzin II/aldosteron ortiqça bölganda paydo böladi.
+Q o27 m | Nima uçun soğlom odamda tuz iste’moli 6 marta oşsa ham bosim deyarli özgarmaydi?
++ Surunkali buyrak egri çiziği juda tik: simpatik faollik, angiotenzin II va aldosteron kamayib bosim natriurezini kuçaytiradi
+- Ortiqça tuz töqimalarda töplanib, qonga ötmaydi
+- Yurak çiqarişi kamayib bosimni muvozanatlaydi
+- Baroretseptorlar tuz ortiqçaligini sezib, bosimni pasaytiradi
+E Bosim oşganda antinatriuretik tizimlar susayadi, şuning uçun surunkali egri tik va tuzga sezgirlik past. Buyrak şikastlanganda egri yassilanib odam tuzga sezgir böladi.
+
+Q o36 h | Bemorda buyraklar normal işlaydi, lekin uzoq muddat periferik qarşilik juda past (masalan, AV şunt). Arterial bosim qanday böladi?
++ Deyarli normal, yurak çiqarişi esa oşgan
+- Doimiy past (gipotenziya)
+- Doimiy yuqori
+- Normal, yurak çiqarişi ham normal
+E Bosimni uzoq muddat buyrak belgilagan muvozanat nuqtasi boşqaradi. Qarşilik özgarsa yurak çiqarişi teskari özgaradi, bosim esa normaga yaqin qoladi.
+
+Q o42 m | Hujayradan taşqari suyuqlik oşganda yurak çiqarişi qaysi qöşimça mexanizm bilan periferik qarşilikni ham oşiradi?
++ Töqima qon oqimining autoregulyatsiyasi
+- Baroretseptor refleksi
+- Stress-relaksatsiya
+- Renin ajralişining oşişi
+E Ortiqça oqim töqimalarda arteriolalarni toraytiradi (autoregulyatsiya). Şuning uçun çiqariş atigi 5–10 % oşsa ham bosim 150 mm sim. ust. gaça kötarilişi mumkin.
+
+Q o63 h | Hajm yuklamasi gipertenziyasi bir neça haftadan keyin qaysi körsatkiçlar bilan tavsiflanadi?
++ Bosim va periferik qarşilik yuqori, yurak çiqarişi va hajm deyarli normal
+- Bosim va yurak çiqarişi yuqori, qarşilik past
+- Bosim yuqori, qon hajmi 40 % oşgan, qarşilik normal
+- Bosim normal, qarşilik va çiqariş yuqori
+E Avval hajm va yurak çiqarişi oşadi; keyin autoregulyatsiya çiqarişni normaga qaytarib qarşilikni oşiradi. Qarşilik oşişi — gipertenziyaning sababi emas, oqibati.
+
+Q o78 e | Angiotenzin I ni angiotenzin II ga aylantiruvçi ferment asosan qayerda joylaşgan?
++ Öpka tomirlari endoteliysida
+- Buyrakning yukstaglomerulyar hujayralarida
+- Jigar hujayralarida
+- Buyrak usti bezi pöstloğida
+E AAF asosan öpka endoteliysida (buyrak va tomirlarda ham bor). Renin — YG hujayralarda, angiotenzinogen — jigarda hosil böladi.
+
+Q o88 m | Qon yöqotiş bosimni 50 mm sim. ust. gaça tuşirdi. Renin–angiotenzin tizimi bloklangan bölsa, bosim qayergaça tiklanadi?
++ Taxminan 60 mm sim. ust. gaça (tizim işlasa ~83 gaça)
+- Taxminan 83 mm sim. ust. gaça (tizim işlasa ~100 gaça)
+- Umuman tiklanmaydi
+- Töliq normaga — 100 mm sim. ust. gaça
+E Tajribada renin–angiotenzin tizimi bosimni ~83 gaça, bloklanganda faqat ~60 gaça qaytargan. Tizim töliq faollaşişi uçun ~20 daqiqa kerak.
+
+Q o108 h | Bir buyrakli Goldblatt gipertenziyasida 5–7 kundan keyin nima uçun renin ajralişi normaga qaytadi, bosim esa yuqori qoladi?
++ Qisqiçdan keyingi buyrak arteriyasi bosimi normaga qaytib buyrak işemiyasi yöqoladi, bosimni esa uşlangan tuz va suv saqlaydi
+- Renin zahirasi tugaydi, bosimni simpatik tizim uşlab turadi
+- AAF faolligi oşib, kam renin ham yetarli böladi
+- Baroretseptorlar yangi bosimga moslaşib reninni tormozlaydi
+E Erta kötariliş — renin–angiotenzin vazokonstriksiyasi; keyin tuz va suv uşlanişi aorta bosimini qisqiçdan keyin normal siydik hosil böladigan darajagaça kötaradi.
+
+Q o135 m | Birlamçi (essensial) gipertenziya xavfining asosiy omili qaysi?
++ Ortiqça vazn va kam harakat
+- Bitta gen mutatsiyasi
+- Buyrak arteriyasi stenozi
+- Buyrak usti bezi ösmasi
+E Gipertenziyalarning 90–95 % i birlamçi; ortiqça yoğ töqimasi xavfning 65–75 % iga sabab bölişi mumkin. Monogen turlar <1 %.
+
+Q o149 m | Qaysi bosim boşqaruv mexanizmi kuçaytiriş koeffitsiyenti deyarli çeksiz bölib, bosimni töliq normaga qaytaradi?
++ Buyrak–tana suyuqliği mexanizmi
+- Baroretseptor refleksi
+- MNT işemik javobi
+- Kapillyar suyuqlik siljişi
+E Nerv reflekslari soniyalarda işlaydi, lekin moslaşadi; örta mexanizmlar daqiqalar–soatlarda. Buyrak–suyuqlik tizimi sekin, lekin bosimni töliq muvozanat nuqtasiga qaytaradi.
 
 @ch20
-Q u2 m | Normal şaroitda yurak çiqarişini asosan nima belgilaydi?
-+ Periferik omillar — venoz qaytiş (Frank–Starling mexanizmi orqali)
-- Faqat yurak uriş çastotasi
-- Faqat simpatik nerv tizimi
-- Aortaning diametri
-E Yurak öziga kelgan qonni avtomatik haydaydi, şuning uçun yurak çiqarişi asosan venoz qaytiş bilan belgilanadi.
+Q o8 e | 70 kg li katta odamda normal yurak indeksi taxminan qança?
++ ~3 L/daq/m²
+- ~1,5 L/daq/m²
+- ~5 L/daq/m²
+- ~8 L/daq/m²
+E 70 kg li odam tanasining yuzasi ~1,7 m², yurak çiqarişi ~5 L/daq; demak yurak indeksi ~3 L/daq/m². 10 yoşda u 4 dan oşadi, 80 yoşda ~2,4 gaça tuşadi.
 
-Q u6 e | Yurak indeksi örtaça qança?
-+ ~3 l/min/m²
-- ~5 l/min/m²
-- ~1 l/min/m²
-- ~13 l/min/m²
-E 70 kg odamda tana yuzasi ~1,7 m², yurak çiqarişi ~5 l/min, indeks ~3 l/min/m².
+Q o12 m | Normal şaroitda yurak çiqarişini asosan nima belgilaydi?
++ Venoz qaytiş — töqima metabolizmiga boğliq mahalliy qon oqimlari yiğindisi
+- Faqat yurak uriş tezligi
+- Faqat simpatik nervlar
+- Aorta klapanining ölçami
+E Frank–Starling mexanizmi tufayli yurak kelgan qonni avtomatik haydaydi; şuning uçun yurak çiqarişini odatda periferik omillar, ya’ni venoz qaytiş belgilaydi.
 
-Q u12 m | Quyidagi holatlardan qaysi birida yurak çiqarişi surunkali ravişda yuqori böladi?
-+ Beriberi, AV fistula, gipertireoz, anemiya
-- Gipotireoz va tört oyoq-qöl amputatsiyasi
-- Kardiogen şok
-- Yurak tamponadasi
-E Yuqori yurak çiqarişi deyarli doim umumiy periferik qarşilikning surunkali pasayişidan kelib çiqadi.
+Q o32 m | Normal yurak çiqarişi egri çiziğining platosi qança va maksimal nerv qözğalişi uni qançagaça kötaradi?
++ ~13 L/daq dan ~25 L/daq gaça
+- ~5 L/daq dan ~8 L/daq gaça
+- ~13 L/daq dan ~50 L/daq gaça
+- ~25 L/daq dan ~40 L/daq gaça
+E Normal plato ~13 L/daq (normal çiqarişdan 2,5×). Simpatik qözğaliş yurak urişini 180–200 gaça, kontraktillikni 2× oşirib platoni ~25 L/daq ga kötaradi; marafonçilarda gipertrofiya bilan 30–40 L/daq.
 
-Q u8 h | Simpatik qözğaliş bilan birga yurak çiqarişining maksimal platosi taxminan qançaga yetadi?
-+ ~25 l/min
-- ~5 l/min
-- ~13 l/min
-- ~60 l/min
-E Normal plato ~13 l/min; simpatik qözğalişda ~25 l/min; gipertrofiya bilan birga 30–40 l/min gaça.
+Q o40 h | Dinitrofenol bilan tomirlar kengaytirilganda vegetativ nerv nazorati bloklangan itda nima kuzatiladi?
++ Bosim yarmigaça tuşadi, yurak çiqarişi atigi ~1,6× oşadi
+- Bosim saqlanadi, yurak çiqarişi ~4× oşadi
+- Bosim oşadi, yurak çiqarişi kamayadi
+- Bosim va yurak çiqarişi özgarmaydi
+E Nerv nazorati bölsa bosim saqlanib çiqariş ~4× oşadi. Nerv reflekslari bloklansa bosim normaning yarmiga tuşadi va çiqariş faqat 1,6× oşadi — yuqori çiqariş uçun bosimni uşlab turiş zarur.
+
+Q o47 m | Beri-beri, AV oqma, gipertireoz va anemiyada yurak çiqarişi oşişining umumiy sababi nima?
++ Surunkali kamaygan umumiy periferik qarşilik
+- Yurakning özi ortiqça qözğalişi
+- Qon hajmining keskin kamayişi
+- Plevra içi bosimining oşişi
+E Bu holatlarning barçasida periferik qarşilik surunkali kamaygan; Om qonuniga köra bosim özgarmasa çiqariş qarşilikka teskari özgaradi.
+
+Q o62 h | Plevra içi bosimi normal −4 dan +2 mm sim. ust. ga kötarilsa, yurak çiqarişi egri çiziği qanday siljiydi?
++ 6 mm sim. ust. öngga
+- 2 mm sim. ust. öngga
+- 6 mm sim. ust. çapga
+- Siljimaydi, faqat platosi pasayadi
+E Bölmalarni töldiriş uçun öng bölmaça bosimi taşqi bosim oşgan miqdorda (−4 → +2, ya’ni 6 mm) oşişi kerak, şuning uçun butun egri 6 mm öngga suriladi.
+
+Q o73 m | Venoz qaytiş egri çiziğida öng bölmaça bosimi ~−2 mm sim. ust. dan pastga tuşganda plato hosil bölişining sababi nima?
++ Kökrakka kiradigan yirik venalar puçayadi
+- Yurak haydaşi töxtaydi
+- Psf nolga tuşadi
+- Arteriolalar torayadi
+E Manfiy bosim venalar devorini kökrakka kiriş joyida bir-biriga yopiştiradi va periferiyadan qöşimça oqimga yöl bermaydi.
+
+Q o78 m | Normal holatda qon hajmi taxminan qança bölganda örtaça qon aylaniş töldiriş bosimi deyarli nolga teng böladi?
++ ~4000 ml (stresssiz hajm)
+- ~2000 ml
+- ~5000 ml
+- ~7000 ml
+E 4000 ml gaça qon tomirlarni bosim hosil qilmay töldiradi (stresssiz hajm). 5000 ml da töldiriş bosimi normal 7 mm sim. ust.
+
+Q o90 h | Venoz qaytişga qarşilik yarmigaça kamaysa (Psf özgarmasa), venoz qaytiş egri çiziği qanday özgaradi?
++ Yuqoriga burilib qiyaligi 2× oşadi, lekin nolni yana 7 mm sim. ust. da kesadi
+- Öngga parallel suriladi, nol nuqtasi 14 ga köçadi
+- Pastga burilib qiyaligi yarmiga tuşadi
+- Çapga parallel suriladi
+E Venoz qaytiş = (Psf − öng bölmaça bosimi) / qarşilik. Qarşilik yarmiga tuşsa oqim 2× oşadi, lekin öng bölmaça bosimi Psf ga yetganda qaytiş baribir nol — egri buriladi, siljimaydi.
+
+Q o105 h | Qon hajmi birdan ~20 % oşirilganda yangi muvozanat nuqtasi qanday böladi?
++ Yurak çiqarişi 2,5–3× oşadi, öng bölmaça bosimi ~+8 mm sim. ust.
+- Yurak çiqarişi özgarmaydi, öng bölmaça bosimi 16 mm sim. ust.
+- Yurak çiqarişi 20 % oşadi, öng bölmaça bosimi 0
+- Yurak çiqarişi kamayadi, öng bölmaça bosimi oşadi
+E Psf 7 dan 16 ga oşadi va qarşilik kamayadi; venoz qaytiş egri çiziği öngga suriladi va yurak egri çiziği bilan B nuqtada kesişadi. 10–40 daqiqada kompensator jarayonlar çiqarişni normaga qaytaradi.
+
+Q o113 h | Töliq spinal anesteziyada nima yuz beradi?
++ Psf ~4 mm sim. ust. gaça, yurak samaradorligi ~80 % gaça tuşadi; çiqariş normaning ~60 % i
+- Psf 17 gaça oşadi, çiqariş 2× oşadi
+- Psf özgarmaydi, faqat yurak uriş tezligi kamayadi
+- Çiqariş özgarmaydi, öng bölmaça bosimi oşadi
+E Simpatik tizim blokadasi tomirlar va yurakni bösaştiradi: Psf 7 dan ~4 ga tuşadi, nasos samaradorligi ~80 %, muvozanat A dan B ga — çiqariş normaning ~60 % i.
+
+Q o134 e | Fik usulida O₂ söriliş 200 ml/daq, arterial qon 200 ml O₂/L, aralaş venoz qon 160 ml O₂/L bölsa, yurak çiqarişi qança?
++ 5 L/daq
+- 1,25 L/daq
+- 4 L/daq
+- 8 L/daq
+E Har litr qon 200 − 160 = 40 ml O₂ oladi; 200 / 40 = 5 L/daq.
 
 @ch21
-Q u5 m | Juda oğir maşqda skelet muşagi qon oqimi qançaga oşadi?
-+ 25–50 marta (100–200 ml/min/100 g)
-- 2 marta
-- 5 marta
-- 1000 marta
-E Tinç holatda 3–4 ml/min/100 g; juda oğir maşqda 25–50 marta oşadi.
+Q o3 e | Tinç holatda skelet muskuli qon oqimi örtaça qança?
++ 3–4 ml/daq/100 g
+- 30–40 ml/daq/100 g
+- 70 ml/daq/100 g
+- 100–200 ml/daq/100 g
+E Tinç holatda 3–4 ml/daq/100 g; çiniqqan sportçida oğir maşqda 25–50 marta oşib 100–200 ml/daq/100 g ga yetadi.
 
-Q u5 h | Maşq paytida muşak qon oqimining asosiy nazorat omili nima?
-+ O₂ ning kamayişi (töğridan-töğri va vazodilatatorlar orqali)
-- Simpatik vazokonstriktorlar
+Q o7 e | Ritmik maşqda muskul qisqarişi paytida uning qon oqimi nima uçun kamayadi?
++ Qisqargan muskul tomirlarni siqadi
+- Simpatik nervlar arteriolalarni toraytiradi
+- Arterial bosim tuşadi
+- Kapillyarlar yopiladi, çunki O₂ ortiqça
+E Qisqariş paytida tomirlar mexanik siqiladi; qisqarişlar orasida oqim keskin oşadi. Tetanik qisqarişda oqim deyarli töxtaşi mumkin.
+
+Q o20 m | Oğir maşqda qondagi adrenalin muskul tomirlariga odatda qanday ta’sir qiladi?
++ Biroz kengaytiradi, çunki asosan β-retseptorlarni qözğatadi
+- Kuçli toraytiradi, çunki asosan α-retseptorlarni qözğatadi
+- Ta’sir qilmaydi
+- Faqat venalarni kengaytiradi
+E Noradrenalin asosan α (toraytiruvçi) retseptorlarga, adrenalin esa köproq β (kengaytiruvçi) retseptorlarga ta’sir qiladi.
+
+Q o28 m | Qaysi holatda maşq paytida arterial bosim eng köp oşadi?
++ Taranglik içida faqat oz muskul bilan işlaganda (masalan, narvonda turib şipga mix qoqiş)
+- Yuguriş paytida
+- Suzuş paytida
+- Tinç yurganda
+E Oz muskulda tomirlar kengayadi, qolgan joyda simpatik torayiş ustun — örtaça bosim 170 mm sim. ust. gaça. Butun tana maşqida keng vazodilatatsiya tufayli bosim atigi 20–40 mm oşadi.
+
+Q o35 h | Oğir maşqda örtaça tizimli töldiriş bosimi (Psf) qançagaça oşişi mumkin va bunga nima sabab?
++ 7 dan ~30 mm sim. ust. gaça — simpatik venokonstriksiya va qorin hamda boşqa muskullarning tomirlarni siqişi
+- 7 dan 9 gaça — faqat qon hajmi oşişi
+- 7 dan 14 gaça — faqat yurak kuçayişi
+- Özgarmaydi — faqat qarşilik kamayadi
+E Simpatik qözğaliş siğim tomirlarini qisqartiradi, taranglaşgan muskullar içki tomirlarni siqadi — Psf ~30 gaça kötariladi. Bundan taşqari venoz qaytişga qarşilik kamayadi.
+
+Q o52 e | Tinç holatda normal koronar qon oqimi qança?
++ ~225 ml/daq (70 ml/daq/100 g) — yurak çiqarişining 4–5 %
+- ~1000 ml/daq — yurak çiqarişining 20 %
+- ~50 ml/daq — yurak çiqarişining 1 %
+- ~500 ml/daq — yurak çiqarişining 10 %
+E Koronar oqim 70 ml/daq/100 g, ya’ni ~225 ml/daq; maşqda faqat 3–4 marta oşadi, yurak işi esa 6–9 marta.
+
+Q o55 m | Çap qorinça kapillyarlarida koronar qon oqimi yurak siklida qanday özgaradi?
++ Sistolada keskin kamayadi, diastolada oşadi
+- Sistolada oşadi, diastolada kamayadi
+- Butun sikl davomida bir xil
+- Faqat bölmaçalar sistolasida oşadi
+E Sistolada çap qorinça muskuli devor içidagi tomirlarni siqadi; diastolada siqiş yöqoladi va qon tez oqadi. Öng qorinçada bu farq kiçik.
+
+Q o64 m | Koronar arteriolalarni kengaytiruvçi asosiy metabolik omil sifatida qaysi modda körsatiladi?
++ Adenozin — kislorod kam bölganda ATF parçalanişidan hosil böladi
+- Noradrenalin
 - Angiotenzin II
 - Vazopressin
-E O₂ kamayişi tomirni bevosita böşaştiradi va vazodilatatorlarni (adenozin, K⁺, sut kislotasi, CO₂) çiqartiradi.
+E O₂ kamaysa ATF AMF ga, söng adenozinga parçalanadi; adenozin töqimaga çiqib arteriolalarni kengaytiradi. K⁺, H⁺, CO₂, prostaglandinlar, NO ham ta’sir qiladi.
 
-Q u9 m | Maşq paytida qaysi tomirlar simpatik torayişdan saqlanadi?
-+ Koronar va miya tomirlari
-- Buyrak va içak tomirlari
-- Teri tomirlari
-- Taloq tomirlari
-E Koronar va miya tomirlarining vazokonstriktor innervatsiyasi kuçsiz, şuning uçun ular torayişdan saqlanadi.
+Q o78 h | Oğir koronar işemiya 30 daqiqadan uzoq davom etsa hujayra ölimiga olib keluvçi asosiy sabablardan biri nima?
++ Adenin asosining yarmi yöqoladi, uni qayta sintez qiliş soatiga atigi ~2 %
+- Kaliy ionlari hujayraga köp kiradi
+- Yoğ kislotalari ortiqça oksidlanadi
+- Glyukoza juda köp töplanadi
+E 30 daqiqalik oğir işemiyada adenin asosining ~yarmi adenozin şaklida hujayradan çiqib ketadi; uni qayta sintez qiliş juda sekin (~2 %/soat).
 
-Q u11 m | Butun tana maşqida (yuguriş, suziş) arterial bosim odatda qançaga kötariladi?
-+ 20–40 mm Hg
-- 100 mm Hg
-- Umuman özgarmaydi
-- 5 mm Hg ga pasayadi
-E Köp muşak kengaygani uçun bosim faqat 20–40 mm Hg kötariladi; kam muşak işlab tarang turganda 170 mm Hg gaça çiqişi mumkin.
+Q o92 m | Yirik koronar arteriya birdan tiqilganda kollateral oqim qanday tiklanadi?
++ Avval sust, 2–3-kunda 2 baravar oşadi, ~1 oyda deyarli normaga yetadi
+- Bir neça daqiqada töliq normaga qaytadi
+- Hec qaçon tiklanmaydi
+- Faqat bir yildan keyin tiklanadi
+E Mayda anastomozlar soniyalarda kengayadi, lekin ehtiyojning yarmidan kam oqim beradi; 8–24 soat deyarli özgarmaydi, keyin oşib 2–3-kunda 2×, ~1 oyda normaga yaqin.
+
+Q o104 m | Nima uçun infarkt köpinça avval subendokardda boşlanadi?
++ Subendokard köp O₂ sarflaydi va uning tomirlari sistolada eng kuçli siqiladi
+- Subendokardda koronar arteriyalar yöq
+- Subendokard bölmalar içidagi qondan oziqlanadi
+- Epikard köproq kislorod sarflaydi
+E Subendokardning kislorod ehtiyoji yuqori, tomirlari esa sistolada qattiq siqiladi — şuning uçun zarar avval şu yerda boşlanib epikard tomon tarqaladi.
+
+Q o115 h | Infarktdan keyin fibrillyatsiyaga moyillikni oşiruvçi omil EMAS qaysi?
++ Hujayradan taşqari kaliy konsentratsiyasining kamayişi
+- Işemik sohadan normal sohaga oqadigan şikastlaniş toki
+- Kuçli simpatik reflekslar
+- Qorinça kengayişi va impuls yölining uzayişi
+E Işemiyada hujayra kaliy yöqotadi va hujayradan taşqari K⁺ OŞADI — bu qözğaluvçanlikni oşiradi. Qolgan uç omil ham fibrillyatsiyaga moyillik tuğdiradi.
+
+Q o137 e | Stenokardiya oğriği nima uçun çap qöl va yelkaga tarqaladi?
++ Embrionda yurak va qöllar böyin sohasidan rivojlanib, oğriq tolalarini bir xil orqa miya segmentlaridan oladi
+- Koronar arteriyalar qölga ham qon beradi
+- Yurak çap tomonda joylaşgan
+- Adaşgan nerv qölga boradi
+E Yurak va qöllar bir xil orqa miya segmentlaridan sezuvçi tolalar oladi, şuning uçun yurak oğriği şu sohalarga aks etadi.
 
 @ch22
-Q u1 e | Yurak yetişmovçiligining eng köp uçraydigan sababi nima?
-+ Koronar işemiya tufayli miokard qisqaruvçanligining pasayişi
-- B vitamini tanqisligi
-- Yurakka taşqi bosim
-- Tuğma klapan nuqsoni
-E Eng köp sabab — koronar işemiya; boşqa sabablari: klapan nuqsonlari, taşqi bosim, B vitamini tanqisligi, birlamçi muşak kasalligi.
+Q o6 m | Örtaça oğir infarktdan keyingi birinçi soniyalarda (B nuqta) yurak çiqarişi va öng bölmaça bosimi qanday?
++ ~2 L/daq va +4 mm sim. ust.
+- ~5 L/daq va 0 mm sim. ust.
+- ~4,2 L/daq va +5 mm sim. ust.
+- ~0 L/daq va +13 mm sim. ust.
+E Yurak egri çiziği keskin tuşadi, venoz qaytiş egri çiziği hali özgarmagan: çiqariş ~normaning beşdan ikkisi, qon öng bölmaçada töplanadi.
 
-Q u12 m | Ötkir yurak yetişmovçiligidan keyin simpatik reflekslar qança vaqtda töliq kuçiga çiqadi?
-+ ~30 s içida
-- ~1 hafta
-- ~5–7 hafta
-- ~24 soat
-E Reflekslar ~30 s da töliq işlaydi, yurak çiqarişi egri çiziği ~2 marta kötariladi, Psf 7 dan 12–14 mm Hg ga oşadi.
+Q o9 m | Simpatik kompensatsiya şikastlangan yurakka qanday yordam beradi?
++ Qolgan muskulni kuçaytiradi va venalarni toraytirib Psf ni 12–14 mm sim. ust. gaça oşiradi
+- Faqat yurak urişini sekinlaştiradi
+- Buyrakda suyuqlik çiqarilişini oşiradi
+- Periferik tomirlarni kengaytirib bosimni tuşiradi
+E Simpatik qözğaliş yurak egri çiziğini ~2× kötaradi va venoz qaytişni oşiradi; C nuqtada çiqariş 4,2 L/daq, öng bölmaça bosimi +5. Reflekslar ~30 soniyada maksimal böladi.
 
-Q u14 m | Kompensatsiyalangan yurak yetişmovçiligida örtaça suyuqlik uşlanişining foydasi nimada?
-+ Psf oşib, venoz qaytiş köpayadi va tinç holatda yurak çiqarişi deyarli normal saqlanadi
-- Yurakning maksimal nasos qobiliyati normaga qaytadi
-- Arterial bosim keskin pasayadi
-- Yurak uriş tezligi kamayadi
-E Örtaça suyuqlik uşlanişi Psf ni oşiradi va venoz qaytişga qarşilikni kamaytiradi; nasos 40–50% ga tuşsa ham tinç holatda çiqariş normal böladi.
+Q o18 m | Yurak yetişmovçiligida mötadil suyuqlik uşlaniş nima uçun foydali?
++ Psf ni oşirib va venalarni kengaytirib (qarşilikni kamaytirib) venoz qaytişni oşiradi
+- Yurak qisqariş kuçini töğridan-töğri oşiradi
+- Periferik qarşilikni oşirib bosimni kötaradi
+- Öpka şişining oldini oladi
+E Qon hajmi oşişi venoz qaytiş bosim gradiyentini oşiradi va venoz qarşilikni kamaytiradi; yurak 40–50 % gaça zaiflaşsa ham tinç holatda çiqariş deyarli normal böladi.
 
-Q u20 h | Dekompensatsiyalangan yurak yetişmovçiligining tipik belgilari qaysilar?
-+ Öpka şişi, nam xirillaşlar va hansiraş
-- Bradikardiya va gipertoniya
-- Gematokritning keskin oşişi
-- Siydikning köpayişi
-E Suyuqlik uzluksiz uşlanib ayovsiz doira hosil böladi; şiş, ayniqsa öpka şişi, rales va dispnoe paydo böladi.
+Q o29 h | Kompensatsiyalangan yurak yetişmovçiligining (D nuqta) xususiyati qaysi?
++ Yurak çiqarişi normal (5 L/daq), lekin öng bölmaça bosimi yuqori (~+6) va yurak zaxirasi kamaygan
+- Yurak çiqarişi 2 L/daq, öng bölmaça bosimi normal
+- Yurak egri çiziği platosi normal holga qaytgan
+- Suyuqlik uşlaniş tinimsiz davom etadi
+E Qisman tiklangan yurak platosi normaning yarmidan kam; oşgan öng bölmaça bosimi tinç holatda çiqarişni normal uşlab turadi, lekin oğir maşqda yetişmovçilik belgilari qaytadi.
+
+Q o44 h | Dekompensatsiyalangan yurak yetişmovçiligining asosiy sababi nima?
++ Yurak çiqarişi buyrak normal suyuqlik muvozanati uçun zarur kritik darajaga (~5 L/daq) yetmaydi
+- Simpatik reflekslar umuman işlamaydi
+- Buyraklar ortiqça siydik çiqaradi
+- Psf normadan past bölib qoladi
+E Çiqariş 5 L/daq dan past ekan, suyuqlik uşlanaveradi, Psf va öng bölmaça bosimi oşib boradi; oxiri yurak çözilib, şişib, egrining pasayuvçi qismiga ötadi.
+
+Q o60 m | Digitalis zaif yurak qisqarişini qanday kuçaytiradi?
++ Na⁺–K⁺-ATFazani tormozlab, Na⁺–Ca²⁺ almaşinuvini sekinlaştiradi — hujayra içida Ca²⁺ oşadi
+- β-adrenoretseptorlarni qözğatadi
+- Kaliy kanallarini oçadi
+- Sarkoplazmatik retikulumdan Ca²⁺ çiqişini bloklaydi
+E Hujayra içida Na⁺ töplanib Na⁺–Ca²⁺ almaşinuvçi susayadi; qöşimça kalsiy zaif muskulning qisqariş kuçini 50–100 % gaça oşirişi mumkin.
+
+Q o69 e | Çap yurak yetişmovçiligida öpka şişi qaçon boşlanadi?
++ Öpka kapillyar bosimi plazma onkotik bosimidan (~28 mm sim. ust.) oşganda
+- Öpka kapillyar bosimi 7 mm sim. ust. ga yetganda
+- Öng bölmaça bosimi 0 ga tuşganda
+- Arterial bosim 45 mm sim. ust. dan pastga tuşganda
+E Kapillyar bosimi ~28 mm sim. ust. dan oşsa suyuqlik interstitsiya va alveolalarga sizadi; oğir ötkir holatda 20–30 daqiqada ölimga olib kelişi mumkin.
+
+Q o76 h | Yirik koronar tomiri tiqilgan yurakda yurak yomonlaşişining yovuz doirasi qaysi koronar arterial bosimda boşlanadi?
++ 80–90 mm sim. ust. dan pastda
+- 45 mm sim. ust. dan pastda
+- 20 mm sim. ust. dan pastda
+- 120 mm sim. ust. dan pastda
+E Soğlom yurakda bosim ~45 dan tuşgandagina yomonlaşiş boşlanadi; tiqilgan tomirli yurakda esa 80–90 dan pastda — şuning uçun infarktda hatto qisqa gipotenziyadan saqlaniş kerak.
+
+Q o83 m | Nima uçun oğir ötkir yurak yetişmovçiligi darhol periferik şiş bermaydi?
++ Aorta bosimi tuşib, periferik kapillyar bosimi 17 dan ~13 mm sim. ust. ga pasayadi
+- Buyraklar darhol köp siydik çiqaradi
+- Kapillyar devori ötkazuvçanligi kamayadi
+- Plazma onkotik bosimi keskin tuşadi
+E Çiqariş nolga yaqinlaşganda aorta va öng bölmaça bosimlari ~13 mm sim. ust. da tenglaşadi; kapillyar bosimi oşmaydi, kamayadi. Periferik şiş keyin — buyrak suyuqlik uşlanişidan boşlanadi.
+
+Q o91 e | Yurak yetişmovçiligi taşxisi va suyuqlik holatini kuzatiş uçun qaysi gormon ölçanadi?
++ BNP (miya natriyuretik peptidi)
+- Aldosteron
+- Renin
+- Adrenalin
+E BNP qorinçalar devori çözilganda ajraladi, yarim yemiriliş davri ANP nikidan uzun va qonda oson ölçanadi.
+
+Q o102 e | Soğlom yoş odamda yurak zaxirasi qança?
++ 300–400 %
+- 50–100 %
+- 500–600 %
+- 0 %
+E Oğir maşqda yurak çiqarişi ~5 marta, ya’ni normadan 400 % ortiq oşadi. Sportçilarda 500–600 %, oğir yetişmovçilikda zaxira yöq.
+
+Q o110 m | Haydaş fraksiyasi saqlangan yurak yetişmovçiligi (HFpEF) uçun qaysi ta’rif töğri?
++ HF normal, lekin qalinlaşgan qattiq qorinça yaxşi tölmaydi va haydalgan qon tanaga yetmaydi
+- HF 40 % dan past, qorinça kengaygan
+- Faqat öng qorinça zaiflaşgan
+- Yurak çiqarişi juda yuqori, qarşilik past
+E HFpEF da diastolik disfunksiya: konsentrik gipertrofiya, fibroz, sekin böşaşiş. Hozir yetişmovçiligi bor bemorlarning 50 % dan köpida HF normal.
+
+Q o117 h | Beri-beri da yurak zaif bölsa ham yurak çiqarişi nima uçun normadan ~65 % yuqori?
++ Psf suyuqlik uşlanişidan 11 gaça oşgan va periferik vazodilatatsiya venoz qaytiş egri çiziğini yuqoriga burgan
+- Yurak egri çiziği normadan yuqori kötarilgan
+- Simpatik tizim töliq bloklangan
+- Qon hajmi kamaygan
+E Venoz qaytiş egri çiziği öngga surilgan va yuqoriga burilgan; past yurak egri çiziği bilan C nuqtada (öng bölmaça bosimi 9) kesişadi.
 
 @ch23
-Q u3 e | Birinçi yurak toni (I ton, "lub") qaçon hosil böladi?
-+ Sistola boşida A-V klapanlar yopilganda
-- Sistola oxirida yarimoysimon klapanlar yopilganda
-- Klapanlar oçilganda
-- Diastola örtasida
-E I ton A-V klapanlar (trikuspidal va mitral) yopilişidan, II ton yarimoysimon klapanlar yopilişidan hosil böladi.
+Q o6 e | Birinçi yurak toni nima bilan boğliq?
++ Sistola boşida AV (mitral va uç tavaqali) klapanlarning yopilişi
+- Sistola oxirida aorta va öpka klapanlarining yopilişi
+- Diastolada AV klapanlarning oçilişi
+- Bölmaçalar qisqarişi
+E Qorinçalar qisqarganda qon AV klapanlarni yopadi, xordalar börtişni töxtatadi va klapanlar, qon hamda devorlar tebranadi. II ton — yarimoysimon klapanlar yopilişi.
 
-Q u3 m | Mitral klapanni eşitiş nuqtasi qayerda?
-+ Yurak çöqqisida
-- Töş suyagining öng çetida, 2-qovurğa oraliğida
-- Öng qorinça ustida
-- Böyinda
-E Eşitiş nuqtalari tovuş tarqaladigan yönalişda: mitral — çöqqida, trikuspidal — öng qorinça ustida, aorta va öpka — tegişli arteriyalar böylab yuqorida.
+Q o12 m | Nima uçun II ton I tondan qisqa va yuqori çastotali?
++ Yarimoysimon klapanlar va arteriya devorlari tarangroq va elastikroq
+- II ton bölmaçalar qisqarişidan hosil böladi
+- II tonda qon oqimi tezligi kamroq
+- II ton faqat öng yurakdan çiqadi
+E Tarang yarimoysimon klapanlar qisqaroq tebranadi (~0,11 s, I ton ~0,14 s); tebranuvçi kamera — tarang arteriya devorlari.
 
-Q u6 m | Revmatik klapan kasalligi qaysi mikroorganizm bilan boğliq?
-+ A guruh gemolitik streptokokk
-- Stafilokokk
-- Pnevmokokk
-- Içak tayoqçasi
-E Streptokokk oqsillariga qarşi antitanalar tananing öz oqsillariga hujum qiladi; eng köp mitral, keyin aorta klapani zararlanadi.
+Q o19 m | Katta yoşdagi odamda uçinçi yurak tonining eşitilişi odatda nimani bildiradi?
++ Sistolik yurak yetişmovçiligini
+- Normal holatni
+- Aorta stenozini
+- Bölmaçalar fibrillyatsiyasini
+E III ton bolalar va yoşlarda normal bölişi mumkin, katta yoşda esa odatda sistolik yurak yetişmovçiligi belgisi.
 
-Q u1 m | Klapan stenozi va regurgitatsiyasida eşitiladigan şovqin (murmur) nima sababdan paydo böladi?
-+ Turbulent qon oqimidan
-- Klapanlarning oçilişidan
-- Laminar oqim tezlaşganidan
-- Perikard işqalanişidan
-E Stenoz ham, regurgitatsiya ham turbulent oqim hosil qiladi va u şovqin sifatida eşitiladi.
+Q o25 m | Mitral klapanni eşitiş nuqtasi qayerda?
++ 5-qovurğa oraliği, örta ömrov çiziği — yurak çöqqisi
+- 2-qovurğa oraliği, töş suyağining öngida
+- 2-qovurğa oraliği, töş suyağining çapida
+- Töş suyağining pastki çap çeti
+E Nuqtalar klapan ustida emas, tovuş tarqaliş yönalişida: mitral tovuş çap qorinça orqali çöqqiga yetadi.
+
+Q o33 m | Revmatizmda qaysi klapan eng köp şikastlanadi va nima uçun?
++ Mitral — işlaş jarayonida eng köp mexanik zörlanişga uçraydi
+- Öpka klapani — bosim eng past
+- Uç tavaqali — eng katta klapan
+- Hammasi bir xil şikastlanadi
+E Mitral klapan eng köp, aorta klapani ikkinçi; öng yurak klapanlariga past bosim ta’sir qilgani uçun kam zararlanadi.
+
+Q o57 e | Qaysi ikki nuqsonda şovqin faqat sistolada eşitiladi?
++ Aorta stenozi va mitral regurgitatsiya
+- Aorta regurgitatsiyasi va mitral stenoz
+- Aorta stenozi va mitral stenoz
+- Mitral regurgitatsiya va aorta regurgitatsiyasi
+E Sistolik: aorta stenozi (eng baland), mitral regurgitatsiya. Diastolik: aorta regurgitatsiyasi, mitral stenoz (eng kuçsiz).
+
+Q o54 h | Mitral stenoz şovqini nima uçun kuçsiz va past çastotali, diastola boşida esa eşitilmasligi mumkin?
++ Çap bölmaça bosimi kamdan-kam 30 mm sim. ust. dan oşadi; diastola boşida qorinça deyarli böş va devorlari böşaşgan
+- Mitral klapan juda kiçik
+- Qon sistolada orqaga oqadi
+- Şovqin faqat öng yurakda hosil böladi
+E Katta bosim farqi hosil bölmaydi; qorinça qisman tölib çözilgaçgina qon tebrana boşlaydi va past guldiraydigan şovqin paydo böladi.
+
+Q o62 m | Aorta regurgitatsiyasida çap qorinçada qanday gipertrofiya rivojlanadi?
++ Ekssentrik — böşliq kattalaşadi (hajm yuklamasi)
+- Konsentrik — devor qalinlaşib böşliq kiçrayadi
+- Gipertrofiya rivojlanmaydi
+- Faqat öng qorinça gipertrofiyasi
+E Qaytgan qonni siğdiriş uçun böşliq kattalaşadi; zarb hajmi 250 ml gaça, lekin 75 % i qaytadi. Stenozda — konsentrik gipertrofiya (bosim 400 gaça).
+
+Q o71 h | Mitral stenozning keçki bosqiçlarida köpinça qanday ritm buziliş rivojlanadi va nima uçun?
++ Bölmaçalar fibrillyatsiyasi — kengaygan çap bölmaçada impuls yöli uzayib aylanma harakat yuzaga keladi
+- Qorinçalar fibrillyatsiyasi — kaliy oşişi tufayli
+- Töliq AV blokada — klapan halqasi ohaklanadi
+- Sinus bradikardiyasi — vagus qözğalişi
+E Yuqori bosim çap bölmaçani kattalaştiradi, impuls masofasi uzayadi va re-entry uçun şaroit paydo böladi.
+
+Q o86 m | Tuğilgandan keyin arterial yölak orqali oqim yönalişi nima uçun özgaradi?
++ Öpka qarşiligi va bosimi tuşadi, platsenta oqimi töxtab aorta bosimi oşadi — qon aortadan öpka arteriyasiga oqadi
+- Aorta bosimi tuşadi, öpka bosimi oşadi
+- Yölak darhol töliq yopiladi
+- Öpka arteriyasi qisqaradi
+E Homilada öpka bosimi yuqori, aorta bosimi past — qon öpka arteriyasidan aortaga. Tuğilgaç teskari; yuqori kislorod yölak muskulini qisqartirib odatda bir neça kunda yopadi.
+
+Q o86 h | Oçiq arterial yölakli bolada nima uçun sianoz faqat keyinroq paydo böladi?
++ Şunt çapdan öngga — aorta qoni öpkadan qayta ötadi; sianoz yurak zaiflaşganda yoki öpka turğun bölganda boşlanadi
+- Şunt öngdan çapga, lekin juda kiçik
+- Gemoglobin miqdori juda yuqori
+- Platsenta kislorod berişni davom ettiradi
+E Aorta qonining yarmi–uçdan ikkisi öpkadan qayta ötadi; erta davrda arterial qon hatto normadan yaxşiroq kislorodlangan.
+
+Q o97 m | Fallo tetradasiga KIRMAYDIGAN belgi qaysi?
++ Oçiq arterial yölak
+- Aortaning tösiq ustida "ötirib qolişi"
+- Öpka arteriyasi stenozi
+- Öng qorinça gipertrofiyasi
+E Tört belgi: aorta tösiq ustida, öpka stenozi, qorinçalararo tösiq nuqsoni, öng qorinça gipertrofiyasi. Venoz qonning 75 % gaçasi aortaga ötib sianoz beradi.
+
+Q o103 h | Eyzenmenger sindromi nima?
++ Öpka gipertenziyasi tufayli tösiq nuqsonidagi çapdan öngga şuntning öngdan çapga burilişi
+- Aorta koarktatsiyasi va gipertenziya
+- Mitral stenozda öpka şişi
+- Fallo tetradasining jarrohlik asorati
+E Uzoq ortiqça öpka oqimi öpka tomirlarini qalinlaştiradi; öng tomondagi bosim çapdan oşsa şunt teskari burilib sianoz paydo böladi.
 
 @ch24
-Q u1 e | Şok deb nimaga aytiladi?
-+ Butun tanada qon oqimining töqimalar şikastlanadigan darajada yetişmasligi
-- Faqat arterial bosimning 90 mm Hg dan pastga tuşişi
-- Yurak urişining töxtaşi
-- Qon hajmining 10% ga kamayişi
-E Şokda hujayralarga O₂ va ozuqa yetmaydi; şok bir marta boşlansa özini özi kuçaytiradi.
+Q o10 e | Yurak tamponadasi va öpka arteriyasi emboliyasi qaysi şok turiga kiradi?
++ Obstruktiv şok
+- Gipovolemik şok
+- Distributiv şok
+- Kardiogen şok
+E Obstruktiv şokda qon oqimiga mexanik tösiq bor. Gipovolemik — hajm kamayişi, kardiogen — nasos zaifligi, distributiv — tomirlar kengayişi.
 
-Q u9 m | Simpatik reflekslar bölganda odam 30 daqiqada qon hajmining qança qismini yöqotişiga çidaşi mumkin?
-+ 30–40%
-- 5%
-- 15–20%
-- 60–70%
-E Reflekslarsiz 15–20% yöqotişda ölim keladi, reflekslar bilan 30–40% ga çidaş mumkin — çidamlilik ~2 baravar oşadi.
-
-Q u9 m | Şokda yurak va miya qon oqimi qaçongaça normal saqlanadi?
-+ Örtaça arterial bosim ~70 mm Hg dan pastga tuşmagunça
-- Bosim 120 mm Hg dan pastga tuşmagunça
-- Faqat qon yöqotiş 5% dan kam bölganda
-- Umuman saqlanmaydi
-E Bu a’zolarda simpatik torayiş kuçsiz va autoregulyatsiya yaxşi, şuning uçun bosim ~70 mm Hg gaça ular himoyalangan.
-
-Q u5 h | Nima uçun arterial bosim şok uçun işonçli körsatkiç emas?
-+ Kuçli reflekslar tufayli oğir şokda ham bosim deyarli normal bölişi mumkin
-- Şokda bosim doimo 0 ga teng
-- Bosim faqat kardiogen şokda özgaradi
+Q o14 m | Nima uçun arterial bosim şok oğirligining işonçli ölçovi emas?
++ Kuçli nerv reflekslari oğir şokda ham bosimni deyarli normal uşlab turişi mumkin
+- Şokda bosim hec qaçon özgarmaydi
 - Bosimni şokda ölçab bölmaydi
-E Reflekslar asosan qarşilikni oşirib bosimni uşlab turadi, töqimalar esa bu paytda yetarli qon olmasligi mumkin.
+- Bosim faqat yurak çiqarişiga boğliq
+E Reflekslar asosan periferik qarşilikni oşirib bosimni saqlaydi; aksinça, bosim yarmigaça tuşsa ham perfuziya normal bölişi mumkin.
+
+Q o25 m | Taxminan 30 daqiqada umumiy qon hajmining qança foizi yöqotilganda yurak çiqarişi va arterial bosim nolga yaqinlaşadi?
++ 40–45 %
+- 10 %
+- 20 %
+- 70 %
+E ~10 % gaça deyarli ta’sir yöq; keyin avval çiqariş, keyin bosim tuşadi; 40–45 % da ikkalasi nolga yaqin.
+
+Q o25 h | Simpatik reflekslar bölmasa va bölsa, 30 daqiqada qança qon yöqotişga çidaş mumkin?
++ Reflekslarsiz 15–20 %, reflekslar bilan 30–40 %
+- Reflekslarsiz 30–40 %, reflekslar bilan 60 %
+- Ikkala holatda ham 10 %
+- Reflekslarsiz 5 %, reflekslar bilan 50 %
+E Arteriolalar va venalar torayişi, yurak faolligi oşişi çidaş mumkin bölgan qon yöqotişni ~2 baravar oşiradi.
+
+Q o31 m | Qon yöqotişda arterial bosim egri çiziğidagi ~50 mm sim. ust. dagi ikkinçi plato nimadan hosil böladi?
++ MNT işemik javobidan — miya işemiyasida simpatik tizimning haddan taşqari qözğalişi
+- Baroretseptorlarning moslaşişidan
+- Buyrak–suyuqlik tizimidan
+- Kapillyarlardan suyuqlik çiqişidan
+E Miya kislorod kamligi yoki CO₂ töplanişini seza boşlaganda MNT işemik javobi — simpatik reflekslarning "oxirgi mudofaa çiziği".
+
+Q o35 m | Örtaça arterial bosim qançadan pastga tuşmasa, yurak va miya qon oqimi deyarli normal saqlanadi?
++ ~70 mm sim. ust.
+- ~100 mm sim. ust.
+- ~45 mm sim. ust.
+- ~30 mm sim. ust.
+E Bu tomirlar simpatik torayişga kam beriladi va autoregulyatsiyasi yaxşi; boşqa sohalarda oqim normaning 1/3–1/4 igaça kamayişi mumkin.
+
+Q o37 h | Tajribada itlar bosimi qaysi darajadan pastga tuşmasa, ular oxiri tiklangan?
++ 45 mm sim. ust.
+- 70 mm sim. ust.
+- 30 mm sim. ust.
+- 90 mm sim. ust.
+E I–III guruhlar (≥45) tiklangan, IV–VI guruhlar (<45) soatlab yaşab bölsa ham nobud bölgan — kritik çegaradan oşiş şokni progressiv qiladi.
+
+Q o42 m | Qon ketişdan keyin qaysi kompensator mexanizm eng tez (30 soniya–bir neça daqiqada) maksimal işlaydi?
++ Simpatik reflekslar va buyrak usti bezi katexolaminlari
+- Angiotenzin va vazopressin
+- Interstitsiya va içakdan suyuqlik söriliş
+- Çanqoq va tuz iştahasi
+E Angiotenzin, vazopressin, teskari stress-relaksatsiya 10–60 daqiqa; qon hajmini suyuqlik söriliş va içiş bilan tiklaş 1–48 soat.
+
+Q o48 h | Progressiv şokda vazomotor markaz qaçon susayadi?
++ Miyaga qon oqimi juda kamayganda; töliq töxtaşda 4–8 daqiqada kuçli razryad, 10–15 daqiqada butunlay nofaol
+- Şok boşlanişi bilan darhol
+- Faqat bosim 90 mm sim. ust. dan tuşganda
+- Hec qaçon susaymaydi
+E Bosim 30 mm sim. ust. dan yuqori ekan, vazomotor markaz erta bosqiçda odatda işdan çiqmaydi.
+
+Q o48 m | Şokda endotoksin qayerdan ajraladi?
++ Içakdagi ölgan gramm-manfiy bakteriyalardan
+- Jigar hujayralaridan
+- Semiz hujayralardan
+- Buyrak usti bezidan
+E Içakka qon oqimi kamayişi endotoksin hosil bölişi va sörilişini oşiradi; u hujayra metabolizmini oşiradi va yurak depressiyasi beradi.
+
+Q o67 h | Qaytmas şokning eng muhim sabablaridan biri nima?
++ Hujayralarda kreatinfosfat va ATF zaxiralarining tugaşi; adenozin qayta sintezi soatiga ~2 %
+- Qon hajmining ortiqça oşişi
+- Arterial bosimning haddan taşqari oşişi
+- Kaliy hujayraga köp kirişi
+E Adenozin siydik kislotasiga aylanadi va hujayraga qaytmaydi; yuqori energiyali fosfatlar zaxirasini tiklaş juda qiyin.
+
+Q o85 m | Anafilaktik şokda gistamin qanday ta’sir qiladi?
++ Venalar va arteriolalarni kengaytiradi, kapillyar ötkazuvçanligini oşiradi
+- Tomirlarni kuçli toraytiradi
+- Yurak qisqariş kuçini oşiradi
+- Qon hajmini oşiradi
+E Venoz qaytiş keskin kamayadi, bosim tuşadi, suyuqlik va oqsil töqimalarga çiqadi — ölim bir neça daqiqada bölişi mumkin.
+
+Q o104 m | Simpatomimetik dorilar qaysi şok turida deyarli foyda bermaydi va nima uçun?
++ Gemorragik şokda — simpatik tizim reflekslar bilan allaqaçon maksimal faol
+- Neyrogen şokda — simpatik tizim yöq
+- Anafilaktik şokda — gistamin bloklanadi
+- Hamma şoklarda bir xil foyda beradi
+E Neyrogen şokda ular yetişmayotgan simpatik ta’sir örnini bosadi, anafilaktik şokda gistaminga qarşi turadi (adrenalin hayotni saqlaydi).
+
+Q o116 e | Qon aylanişining qança vaqtdan ortiq töliq töxtaşi bemorlarning yarmidan köpida miyani doimiy şikastlaydi?
++ 5–8 daqiqa
+- 30 soniya
+- 1–2 daqiqa
+- 30 daqiqa
+E 10–15 daqiqa deyarli doim aqliy qobiliyatni yöq qiladi; tajribada tomir içi ivişining oldi olinsa miya 30 daqiqagaça çidagan.

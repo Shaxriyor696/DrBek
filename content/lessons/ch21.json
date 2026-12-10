@@ -2,26 +2,18 @@
  "id": "ch21",
  "topicId": "04",
  "order": 8,
- "titleUz": "Jismoniy maşqda muşak qon oqimi va yurak çiqarişi; koronar qon aylaniş va yurak işemik kasalligi",
+ "titleUz": "Jismoniy maşqda muskul qon oqimi va yurak çiqarişi; koronar qon aylaniş va yurak işemik kasalligi",
  "titleOriginal": "Muscle Blood Flow and Cardiac Output During Exercise; the Coronary Circulation and Ischemic Heart Disease",
- "subtitle": "*Muscle Blood Flow and Cardiac Output During Exercise; the Coronary Circulation and Ischemic Heart Disease* (IV bo‘lim, PDF 250–260)",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (21), Boron (24), Costanzo (4), Ganong (33)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 21,
   "unit": "IV",
-  "pdfPages": [
-   250,
-   260
-  ],
-  "printedPages": [
-   245,
-   255
-  ],
-  "notesFile": "guyton-notes/ch21-muscle-blood-flow-and-cardiac-output-during-exercise-the-cor.md",
-  "summaryFile": "guyton-notes/summaries/ch21.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (21), Boron (24), Costanzo (4), Ganong (33)"
  },
  "pdfPages": [
   250,
@@ -33,2791 +25,1877 @@
  ],
  "outline": [
   {
-   "level": 1,
-   "title": "Blood Flow Regulation in Skeletal Muscle at Rest and During Exercise",
-   "pdfPage": 250,
-   "printedPage": "245",
-   "id": "ch21-h-blood-flow-regulation-in-skeletal-muscle-at-rest-and-during-"
+   "level": 2,
+   "title": "Kiriş",
+   "id": "ch21-kiris"
   },
   {
    "level": 2,
-   "title": "Skeletal Muscle Blood Flow Rate",
-   "pdfPage": 250,
-   "printedPage": "245",
-   "id": "ch21-h-skeletal-muscle-blood-flow-rate"
+   "title": "Skelet muskuli qon oqimi",
+   "id": "ch21-skelet-muskuli-qon-oqimi"
   },
   {
    "level": 3,
-   "title": "Blood Flow During Muscle Contractions",
-   "pdfPage": 250,
-   "printedPage": "245",
-   "id": "ch21-h-blood-flow-during-muscle-contractions"
+   "title": "Qisqariş paytida oqim kamayadi",
+   "id": "ch21-qisqaris-paytida-oqim-kamayadi"
   },
   {
    "level": 3,
-   "title": "Increased Blood Flow in Muscle Capillaries During Exercise. During rest, some muscle capillaries have little or no flowing blood...",
-   "pdfPage": 250,
-   "printedPage": "245",
-   "id": "ch21-h-increased-blood-flow-in-muscle-capillaries-during-exercise-d"
+   "title": "Uyquda turgan kapillyarlar oçiladi",
+   "id": "ch21-uyquda-turgan-kapillyarlar-oc-iladi"
   },
   {
    "level": 2,
-   "title": "Control of Skeletal Muscle Blood Flow",
-   "pdfPage": 250,
-   "printedPage": "245",
-   "id": "ch21-h-control-of-skeletal-muscle-blood-flow"
+   "title": "Muskul qon oqimining boşqarilişi",
+   "id": "ch21-muskul-qon-oqimining-bos-qarilis-i"
   },
   {
    "level": 3,
-   "title": "Decreased Oxygen in Muscle Greatly Enhances Flow",
-   "pdfPage": 250,
-   "printedPage": "245",
-   "id": "ch21-h-decreased-oxygen-in-muscle-greatly-enhances-flow"
+   "title": "Mahalliy kimyoviy omillar — asosiy",
+   "id": "ch21-mahalliy-kimyoviy-omillar-asosiy"
   },
   {
    "level": 3,
-   "title": "Nervous Control of Muscle Blood Flow",
-   "pdfPage": 251,
-   "printedPage": "246",
-   "id": "ch21-h-nervous-control-of-muscle-blood-flow"
+   "title": "Simpatik nervlar",
+   "id": "ch21-simpatik-nervlar"
   },
   {
    "level": 2,
-   "title": "CIRCULATORY READJUSTMENTS DURING EXERCISE",
-   "pdfPage": 251,
-   "printedPage": "246",
-   "id": "ch21-h-circulatory-readjustments-during-exercise"
+   "title": "Maşqda qon aylanişining qayta moslaşişi",
+   "id": "ch21-mas-qda-qon-aylanis-ining-qayta-moslas-is-i"
   },
   {
    "level": 3,
-   "title": "Effects of Sympathetic Activation",
-   "pdfPage": 251,
-   "printedPage": "246",
-   "id": "ch21-h-effects-of-sympathetic-activation"
+   "title": "Simpatik faollaşiş",
+   "id": "ch21-simpatik-faollas-is"
   },
   {
    "level": 3,
-   "title": "Sympathetic Stimulation May Increase Arterial Pressure During Exercise",
-   "pdfPage": 251,
-   "printedPage": "246",
-   "id": "ch21-h-sympathetic-stimulation-may-increase-arterial-pressure-durin"
-  },
-  {
-   "level": 4,
-   "title": "Why Is Increased Arterial Pressure During Exercise Important?",
-   "pdfPage": 252,
-   "printedPage": "247",
-   "id": "ch21-h-why-is-increased-arterial-pressure-during-exercise-important"
-  },
-  {
-   "level": 3,
-   "title": "Importance of Increased Cardiac Output During Exercise",
-   "pdfPage": 252,
-   "printedPage": "247",
-   "id": "ch21-h-importance-of-increased-cardiac-output-during-exercise"
-  },
-  {
-   "level": 4,
-   "title": "Graphic Analysis of Changes in Cardiac Output During Heavy Exercise",
-   "pdfPage": 252,
-   "printedPage": "247",
-   "id": "ch21-h-graphic-analysis-of-changes-in-cardiac-output-during-heavy-e"
-  },
-  {
-   "level": 1,
-   "title": "Coronary Circulation",
-   "pdfPage": 253,
-   "printedPage": "248",
-   "id": "ch21-h-coronary-circulation"
+   "title": "Arterial bosimning oşişi",
+   "id": "ch21-arterial-bosimning-os-is-i"
   },
   {
    "level": 2,
-   "title": "PHYSIOLOGIC ANATOMY OF THE CORONARY BLOOD SUPPLY",
-   "pdfPage": 253,
-   "printedPage": "248",
-   "id": "ch21-h-physiologic-anatomy-of-the-coronary-blood-supply"
+   "title": "Maşqda yurak çiqarişi",
+   "id": "ch21-mas-qda-yurak-c-iqaris-i"
+  },
+  {
+   "level": 3,
+   "title": "Ikki egri çiziq bilan tahlil",
+   "id": "ch21-ikki-egri-c-iziq-bilan-tahlil"
   },
   {
    "level": 2,
-   "title": "NORMAL CORONARY BLOOD FLOWAVERAGES 5% OF CARDIAC OUTPUT",
-   "pdfPage": 253,
-   "printedPage": "248",
-   "id": "ch21-h-normal-coronary-blood-flowaverages-5-of-cardiac-output"
+   "title": "Koronar qon aylaniş",
+   "id": "ch21-koronar-qon-aylanis"
   },
   {
    "level": 3,
-   "title": "Cardiac Muscle Compression Causes Phasic Changes in Coronary Blood Flow During Systole and Diastole",
-   "pdfPage": 253,
-   "printedPage": "248",
-   "id": "ch21-h-cardiac-muscle-compression-causes-phasic-changes-in-coronary"
+   "title": "Fiziologik anatomiya",
+   "id": "ch21-fiziologik-anatomiya"
   },
   {
    "level": 3,
-   "title": "Epicardial Versus Subendocardial Coronary Blood Flow—Effect of Intramyocardial Pressure",
-   "pdfPage": 254,
-   "printedPage": "249",
-   "id": "ch21-h-epicardial-versus-subendocardial-coronary-blood-flow-effect-"
+   "title": "Normal koronar qon oqimi",
+   "id": "ch21-normal-koronar-qon-oqimi"
+  },
+  {
+   "level": 3,
+   "title": "Sistola va diastolada koronar oqim",
+   "id": "ch21-sistola-va-diastolada-koronar-oqim"
+  },
+  {
+   "level": 3,
+   "title": "Turli çuqurlikdagi tomirlar",
+   "id": "ch21-turli-c-uqurlikdagi-tomirlar"
   },
   {
    "level": 2,
-   "title": "CONTROL OF CORONARY BLOOD FLOW",
-   "pdfPage": 254,
-   "printedPage": "249",
-   "id": "ch21-h-control-of-coronary-blood-flow"
+   "title": "Koronar qon oqimining boşqarilişi",
+   "id": "ch21-koronar-qon-oqimining-bos-qarilis-i"
   },
   {
    "level": 3,
-   "title": "Local Muscle Metabolism Is the Primary Controller of Coronary Flow",
-   "pdfPage": 254,
-   "printedPage": "249",
-   "id": "ch21-h-local-muscle-metabolism-is-the-primary-controller-of-coronar"
-  },
-  {
-   "level": 4,
-   "title": "Oxygen Demand Is a Major Factor in Local Coronary Blood Flow Regulation",
-   "pdfPage": 254,
-   "printedPage": "249",
-   "id": "ch21-h-oxygen-demand-is-a-major-factor-in-local-coronary-blood-flow"
+   "title": "Mahalliy metabolizm — asosiy boşqaruvçi",
+   "id": "ch21-mahalliy-metabolizm-asosiy-bos-qaruvc-i"
   },
   {
    "level": 3,
-   "title": "Nervous Control of Coronary Blood Flow",
-   "pdfPage": 254,
-   "printedPage": "249",
-   "id": "ch21-h-nervous-control-of-coronary-blood-flow"
-  },
-  {
-   "level": 4,
-   "title": "Direct Effects of Nervous Stimuli on Coronary Vasculature",
-   "pdfPage": 255,
-   "printedPage": "250",
-   "id": "ch21-h-direct-effects-of-nervous-stimuli-on-coronary-vasculature"
+   "title": "Nerv boşqaruvi",
+   "id": "ch21-nerv-bos-qaruvi"
   },
   {
    "level": 2,
-   "title": "SPECIAL FEATURES OF CARDIAC MUSCLE METABOLISM",
-   "pdfPage": 255,
-   "printedPage": "250",
-   "id": "ch21-h-special-features-of-cardiac-muscle-metabolism"
+   "title": "Yurak muskuli metabolizmining xususiyatlari",
+   "id": "ch21-yurak-muskuli-metabolizmining-xususiyatlari"
   },
   {
    "level": 2,
-   "title": "ISCHEMIC HEART DISEASE",
-   "pdfPage": 255,
-   "printedPage": "250",
-   "id": "ch21-h-ischemic-heart-disease"
+   "title": "Yurak işemik kasalligi",
+   "id": "ch21-yurak-is-emik-kasalligi"
   },
   {
    "level": 3,
-   "title": "Atherosclerosis Is a Major Cause of Ischemic Heart Disease",
-   "pdfPage": 255,
-   "printedPage": "250",
-   "id": "ch21-h-atherosclerosis-is-a-major-cause-of-ischemic-heart-disease"
+   "title": "Ateroskleroz",
+   "id": "ch21-ateroskleroz"
   },
   {
    "level": 3,
-   "title": "Acute Coronary Artery Occlusion",
-   "pdfPage": 256,
-   "printedPage": "251",
-   "id": "ch21-h-acute-coronary-artery-occlusion"
-  },
-  {
-   "level": 4,
-   "title": "Lifesaving Value of Collateral Circulation in the Heart",
-   "pdfPage": 256,
-   "printedPage": "251",
-   "id": "ch21-h-lifesaving-value-of-collateral-circulation-in-the-heart"
+   "title": "Ötkir koronar okklyuziya",
+   "id": "ch21-o-tkir-koronar-okklyuziya"
   },
   {
    "level": 3,
-   "title": "Myocardial Infarction",
-   "pdfPage": 256,
-   "printedPage": "251",
-   "id": "ch21-h-myocardial-infarction"
-  },
-  {
-   "level": 4,
-   "title": "Subendocardial Infarction",
-   "pdfPage": 257,
-   "printedPage": "252",
-   "id": "ch21-h-subendocardial-infarction"
+   "title": "Kollateral qon aylaniş",
+   "id": "ch21-kollateral-qon-aylanis"
   },
   {
    "level": 2,
-   "title": "CAUSES OF DEATH AFTER ACUTE CORONARY OCCLUSION",
-   "pdfPage": 257,
-   "printedPage": "252",
-   "id": "ch21-h-causes-of-death-after-acute-coronary-occlusion"
+   "title": "Miokard infarkti",
+   "id": "ch21-miokard-infarkti"
   },
   {
    "level": 3,
-   "title": "Decreased Cardiac Output—Systolic Stretch and Cardiac Shock",
-   "pdfPage": 257,
-   "printedPage": "252",
-   "id": "ch21-h-decreased-cardiac-output-systolic-stretch-and-cardiac-shock"
-  },
-  {
-   "level": 3,
-   "title": "Damming of Blood in the Body’s Venous System",
-   "pdfPage": 257,
-   "printedPage": "252",
-   "id": "ch21-h-damming-of-blood-in-the-bodys-venous-system"
-  },
-  {
-   "level": 3,
-   "title": "Fibrillation of the Ventricles After Myocardial Infarction",
-   "pdfPage": 257,
-   "printedPage": "252",
-   "id": "ch21-h-fibrillation-of-the-ventricles-after-myocardial-infarction"
-  },
-  {
-   "level": 3,
-   "title": "Rupture of Infarcted Area",
-   "pdfPage": 258,
-   "printedPage": "253",
-   "id": "ch21-h-rupture-of-infarcted-area"
+   "title": "Subendokardial infarkt",
+   "id": "ch21-subendokardial-infarkt"
   },
   {
    "level": 2,
-   "title": "STAGES OF RECOVERY FROM ACUTE MYOCARDIAL INFARCTION",
-   "pdfPage": 258,
-   "printedPage": "253",
-   "id": "ch21-h-stages-of-recovery-from-acute-myocardial-infarction"
+   "title": "Ötkir koronar okklyuziyadan keyin ölim sabablari",
+   "id": "ch21-o-tkir-koronar-okklyuziyadan-keyin-o-lim-sabablari"
   },
   {
    "level": 3,
-   "title": "Replacement of Dead Muscle by Scar Tissue",
-   "pdfPage": 258,
-   "printedPage": "253",
-   "id": "ch21-h-replacement-of-dead-muscle-by-scar-tissue"
+   "title": "Yurak çiqarişining kamayişi va sistolik çöziliş",
+   "id": "ch21-yurak-c-iqaris-ining-kamayis-i-va-sistolik-c-o-zilis"
   },
   {
    "level": 3,
-   "title": "Value of Rest in Treating Myocardial Infarction",
-   "pdfPage": 259,
-   "printedPage": "254",
-   "id": "ch21-h-value-of-rest-in-treating-myocardial-infarction"
+   "title": "Qonning turib qolişi va öpka şişi",
+   "id": "ch21-qonning-turib-qolis-i-va-o-pka-s-is-i"
+  },
+  {
+   "level": 3,
+   "title": "Fibrillyatsiya",
+   "id": "ch21-fibrillyatsiya"
+  },
+  {
+   "level": 3,
+   "title": "Yurak yorilişi",
+   "id": "ch21-yurak-yorilis-i"
   },
   {
    "level": 2,
-   "title": "HEART FUNCTION AFTER RECOVERY FROM MYOCARDIAL INFARCTION",
-   "pdfPage": 259,
-   "printedPage": "254",
-   "id": "ch21-h-heart-function-after-recovery-from-myocardial-infarction"
+   "title": "Ötkir miokard infarktidan tiklaniş",
+   "id": "ch21-o-tkir-miokard-infarktidan-tiklanis"
+  },
+  {
+   "level": 3,
+   "title": "Tinçlik nima uçun muhim: koronar \"ögirlik\"",
+   "id": "ch21-tinc-lik-nima-uc-un-muhim-koronar-o-girlik"
+  },
+  {
+   "level": 3,
+   "title": "Tiklangandan keyingi yurak faoliyati",
+   "id": "ch21-tiklangandan-keyingi-yurak-faoliyati"
   },
   {
    "level": 2,
-   "title": "PAIN IN CORONARY HEART DISEASE",
-   "pdfPage": 259,
-   "printedPage": "254",
-   "id": "ch21-h-pain-in-coronary-heart-disease"
+   "title": "Koronar kasallikda oğriq: stenokardiya",
+   "id": "ch21-koronar-kasallikda-og-riq-stenokardiya"
   },
   {
    "level": 3,
-   "title": "Angina Pectoris (Cardiac Pain)",
-   "pdfPage": 259,
-   "printedPage": "254",
-   "id": "ch21-h-angina-pectoris-cardiac-pain"
+   "title": "Dori bilan davolaş",
+   "id": "ch21-dori-bilan-davolas"
   },
   {
    "level": 3,
-   "title": "Drug Treatment",
-   "pdfPage": 259,
-   "printedPage": "254",
-   "id": "ch21-h-drug-treatment"
+   "title": "Jarrohlik va kateter usullari",
+   "id": "ch21-jarrohlik-va-kateter-usullari"
   },
   {
    "level": 2,
-   "title": "SURGICAL TREATMENT OF CORONARYARTERY DISEASE",
-   "pdfPage": 260,
-   "printedPage": "255",
-   "id": "ch21-h-surgical-treatment-of-coronaryartery-disease"
+   "title": "Xulosa",
+   "id": "ch21-xulosa"
   },
   {
-   "level": 3,
-   "title": "Aortic-Coronary Bypass Surgery",
-   "pdfPage": 260,
-   "printedPage": "255",
-   "id": "ch21-h-aortic-coronary-bypass-surgery"
-  },
-  {
-   "level": 3,
-   "title": "Coronary Angioplasty",
-   "pdfPage": 260,
-   "printedPage": "255",
-   "id": "ch21-h-coronary-angioplasty"
+   "level": 2,
+   "title": "Özingizni tekşiring",
+   "id": "ch21-o-zingizni-teks-iring"
   }
  ],
  "objectives": [
-  "Skelet mushagidagi qon oqimi",
-  "Mashqda qon aylanishining moslashuvi",
-  "Koronar qon aylanish",
-  "Yurak ishemik kasalligi",
-  "Koronar og‘riq"
+  "Skelet muskuli qon oqimining tinç holatda va maşqdagi qiymatlarini va uni boşqaruvçi omillarni biliş",
+  "Maşqda qon aylanişining uç asosiy özgarişini (simpatik faollaşiş, bosim oşişi, yurak çiqarişi oşişi) tuşuntiriş",
+  "Oğir maşqda yurak çiqarişining oşişini ikki egri çiziq yordamida tahlil qiliş",
+  "Koronar arteriyalar anatomiyasini, normal koronar qon oqimini va uning sistola–diastoladagi özgarişini biliş",
+  "Koronar qon oqimining metabolik va nerv boşqaruvini tuşuntiriş",
+  "Ateroskleroz, ötkir koronar okklyuziya, miokard infarkti va undan keyingi ölim sabablarini tuşuntiriş",
+  "Infarktdan tiklaniş bosqiçlarini, stenokardiya mexanizmini va davolaş usullarini biliş"
  ],
  "blocks": {
   "simple": [
    {
     "type": "heading",
     "level": 2,
-    "text": "Asosiy ğoya",
-    "id": "ch21-s-0-asosiy-goya",
-    "bid": "ch21-u0"
+    "text": "Muskul qon oqimi",
+    "id": "ch21-muskul-qon-oqimi",
+    "bid": "ch21-s0"
    },
    {
     "type": "paragraph",
-    "text": "Oğir jismoniy maşq qon aylanişiga tuşadigan eng katta yuklardan biri. Yurak çiqarişi maşq qilmaydigan odamda 4–5 marta, sportçida 6–7 marta oşişi kerak. Muşak va yurak (koronar) qon oqimi asosan **mahalliy metabolik nazorat** bilan boşqariladi.",
-    "bid": "ch21-u1"
+    "text": "Tinç holatda muskulga 3–4 ml/daq/100 g qon keladi, oğir maşqda 25–50 marta köp. Har qisqarişda tomirlar siqilib oqim kamayadi, orada oşadi.",
+    "bid": "ch21-s1"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch21-01",
+    "bid": "ch21-s2"
    },
    {
     "type": "paragraph",
-    "text": "Bob ikki qismdan iborat:",
-    "bid": "ch21-u2"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "maşqdagi umumiy qon aylaniş özgarişlari;",
-      "depth": 0
-     },
-     {
-      "text": "koronar fiziologiya, infarkt va stenokardiya.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch21-u3"
+    "text": "Oqimni asosan mahalliy moddalar oşiradi: kislorod kamayişi, adenozin, kaliy, sut kislotasi, CO₂.",
+    "bid": "ch21-s3"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Skelet muşagidagi qon oqimi",
-    "id": "ch21-s-4-skelet-mushagidagi-qon-oqimi",
-    "bid": "ch21-u4"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Tinç holatda 3–4 ml/min/100 g.",
-      "depth": 0
-     },
-     {
-      "text": "Juda oğir maşqda 25–50 marta oşib, 100–200 ml/min/100 g ga yetadi. Çidamlilik sportçilarining son muşagida 400 ml/min/100 g gaça qayd etilgan.",
-      "depth": 0
-     },
-     {
-      "text": "Har bir qisqarişda tomirlar siqiladi, şuning uçun oqim qisqariş vaqtida kamayadi. Uzluksiz tetanik qisqarişda oqim deyarli töxtaydi va muşak tez çarçaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Maşqda barça “uxlab yotgan” kapillyarlar oçiladi. Diffuziya masofasi qisqaradi, kapillyar yuzasi 2–3 marta kattalaşadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Nazorat:**",
-      "depth": 0
-     },
-     {
-      "text": "Asosiy omil — **O₂ ning kamayişi**. U tomirni bevosita böşaştiradi va vazodilatatorlar ajralişiga sabab böladi.",
-      "depth": 1
-     },
-     {
-      "text": "Adenozin ham iştirok etadi, lekin u yolğiz yetarli emas va ~2 soatdan keyin ta’siri yöqoladi.",
-      "depth": 1
-     },
-     {
-      "text": "Undan keyin K⁺, ATP, sut kislotasi va CO₂ oqimni uşlab turadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Nerv nazorati:**",
-      "depth": 0
-     },
-     {
-      "text": "Simpatik vazokonstriktorlar (noradrenalin) tinç muşak oqimini 1/2–1/3 gaça kamaytira oladi. Bu şok va stressda bosimni uşlab turiş uçun muhim.",
-      "depth": 1
-     },
-     {
-      "text": "Buyrak usti bezi mağizidan çiqqan noradrenalin tomirni toraytiradi. Adrenalin esa β-retseptorlar orqali biroz kengaytiradi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch21-u5"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Maşqda qon aylanişining moslaşuvi",
-    "id": "ch21-s-6-mashqda-qon-aylanishining-moslashuvi",
-    "bid": "ch21-u6"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "1. Simpatik faollaşuv",
-    "id": "ch21-s-7-1-simpatik-faollashuv",
-    "bid": "ch21-u7"
+    "text": "Maşqda qon aylaniş",
+    "id": "ch21-mas-qda-qon-aylanis",
+    "bid": "ch21-s4"
    },
    {
     "type": "paragraph",
-    "text": "Maşq boşlanişi bilan miya muşaklarga signal yuboradi va bir vaqtda vazomotor markazni ham qözğatadi. Vagus tormozlanadi. Natijalari:",
-    "bid": "ch21-u8"
+    "text": "Simpatik tizim yurakni kuçaytiradi, muskul bölmagan sohalar tomirlarini toraytiradi va venalarni qisqartiradi. Bosim 20–80 mm sim. ust. oşadi, yurak çiqarişi 4–7 marta oşadi.",
+    "bid": "ch21-s5"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Yurak:** uriş tezligi va qisqariş kuçi oşadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Arteriolalar:** faol muşaklardan taşqari hammasi torayadi. Muşaklar boşqa a’zolardan ~2 l/min qonni “qarzga” oladi.",
-      "depth": 0
-     },
-     {
-      "text": "Koronar va miya tomirlari bu torayişdan saqlanadi, çunki ularning vazokonstriktor innervatsiyasi kuçsiz.",
-      "depth": 1
-     },
-     {
-      "text": "**Venalar va siğimli tomirlar:** kuçli qisqaradi, örtaça sistemik töliş bosimi (Psf) oşadi va venoz qaytiş köpayadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch21-u9"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "2. Arterial bosimning kötarilişi",
-    "id": "ch21-s-10-2-arterial-bosimning-kotarilishi",
-    "bid": "ch21-u10"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Odatda 20–80 mm Hg ga kötariladi.",
-      "depth": 0
-     },
-     {
-      "text": "Kam muşak işlab, vaziyat taranglaşgan bölsa (masalan, narvonda turib shiftga mix qoqiş), bosim 170 mm Hg gaça çiqişi mumkin.",
-      "depth": 0
-     },
-     {
-      "text": "Butun tana maşqida (yuguriş, suziş) faqat 20–40 mm Hg kötariladi, çunki köp muşak kengaygan böladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Nega muhim:**",
-      "depth": 0
-     },
-     {
-      "text": "Bosim kötarilmasa, maksimal stimulyatsiyada muşak oqimi atigi ~8 marta oşadi.",
-      "depth": 1
-     },
-     {
-      "text": "Haqiqiy maşqda butun tana muşaklaridagi oqim tinç holatdagi ~1 l/min dan **>20 l/min** gaça oşadi.",
-      "depth": 1
-     },
-     {
-      "text": "Bosim 30% kötarilsa, oqim 30% köpayadi. Bundan taşqari bosim tomirlarni çözadi. Vazodilatatorlar bilan birga bu oqimni >20 marta oşiradi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch21-u11"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "3. Yurak çiqarişining oşişi",
-    "id": "ch21-s-12-3-yurak-chiqarishining-oshishi",
-    "bid": "ch21-u12"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Yurak çiqarişi muşak kuçi bilan bir qatorda iş qobiliyati çegarasini belgilaydi. Marafonda rekord qöyadiganlar odatda yurak çiqarişini eng köp oşira oladiganlardir.",
-      "depth": 0
-     },
-     {
-      "text": "**Grafik tahlil (A nuqtadan B ga):**",
-      "depth": 0
-     },
-     {
-      "text": "**Yurak çiqarişi egri çiziği kötariladi.** Simpatik ta’sir uriş tezligini 170–190/min gaça, qisqariş kuçini 2 martagaça oşiradi. Busiz yurak çiqarişi normal yurak platosi bilan çeklanardi (~2,5 marta). Aslida maşq qilmaganda ~4 marta, marafonçida 7 marta oşadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Venoz qaytiş egri çiziği kötariladi.** Normal egri çiziq platosi atigi ~6 l/min. Ikki özgariş uni oşiradi:",
-      "depth": 1
-     },
-     {
-      "text": "Psf 7 dan **30 mm Hg** gaça kötariladi. Sabablari: simpatik venokonstriksiya va qorin hamda boşqa muşaklarning tomirlarni siqişi.",
-      "depth": 2
-     },
-     {
-      "text": "Faol muşak tomirlari kengaygani uçun venoz qaytişga qarşilik kamayadi va egri çiziq yuqoriga buriladi.",
-      "depth": 2
-     },
-     {
-      "text": "Öng bölmaça bosimi atigi ~1,5 mm Hg kötariladi. Kuçli yurakda hatto pasayişi mumkin. Zaif yurakda örtaça maşq ham uni keskin oşiradi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch21-u13"
+    "type": "figure",
+    "imageId": "r-ch21-02",
+    "bid": "ch21-s6"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Koronar qon aylaniş",
-    "id": "ch21-s-14-koronar-qon-aylanish",
-    "bid": "ch21-u14"
+    "text": "Koronar arteriyalar",
+    "id": "ch21-koronar-arteriyalar",
+    "bid": "ch21-s7"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Ğarb mamlakatlarida ölimning ~1/3 qismi koronar arteriya kasalligidan.",
-      "depth": 0
-     },
-     {
-      "text": "**Anatomiya:**",
-      "depth": 0
-     },
-     {
-      "text": "Asosiy koronar arteriyalar yurak yuzasida joylaşgan, mayda tarmoqlari muşak içiga kiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Yurak böşliğidagi qondan faqat endokardning içki 0,1 mm qatlami oziqlanadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Çap koronar arteriya** çap qorinçaning old va çap yon qismini ta’minlaydi (oldingi tuşuvçi va aylanma tarmoqlar).",
-      "depth": 1
-     },
-     {
-      "text": "**Öng koronar arteriya** öng qorinçaning köp qismini, 80–90% odamda çap qorinçaning orqa qismini ham ta’minlaydi.",
-      "depth": 1
-     },
-     {
-      "text": "**Venoz qaytiş:**",
-      "depth": 1
-     },
-     {
-      "text": "Çap qorinça qoni **koronar sinus** orqali qaytadi (umumiy koronar oqimning ~75%).",
-      "depth": 2
-     },
-     {
-      "text": "Öng qorinça qoni oldingi yurak venalari orqali töğridan-töğri öng bölmaçaga quyiladi.",
-      "depth": 2
-     },
-     {
-      "text": "Ozgina qism **Tebeziy venalari** orqali yurakning barça kameralariga quyiladi.",
-      "depth": 2
-     },
-     {
-      "text": "**Normal oqim:**",
-      "depth": 0
-     },
-     {
-      "text": "Tinç holatda 70 ml/min/100 g (~225 ml/min), ya’ni yurak çiqarişining 4–5%.",
-      "depth": 1
-     },
-     {
-      "text": "Oğir maşqda yurak işi 6–9 marta oşadi, koronar oqim esa faqat 3–4 marta. Farqni yurakning energiyadan foydalaniş samaradorligi oşişi qoplaydi.",
-      "depth": 1
-     },
-     {
-      "text": "**Fazali oqim:**",
-      "depth": 0
-     },
-     {
-      "text": "Çap qorinçada koronar oqim **sistolada kamayadi** (muşak tomirlarni siqadi) va **diastolada oşadi**. Bu tananing boşqa joylaridagi oqimga teskari.",
-      "depth": 1
-     },
-     {
-      "text": "Öng qorinçada bu farq qisman, çunki uning qisqarişi kuçsizroq.",
-      "depth": 1
-     },
-     {
-      "text": "**Epikardial va subendokardial oqim:**",
-      "depth": 0
-     },
-     {
-      "text": "Epikardial arteriyalardan muşak içi arteriyalari çiqadi, endokard ostida esa subendokardial çigal bor.",
-      "depth": 1
-     },
-     {
-      "text": "Sistolada subendokardial qatlam eng köp siqiladi. Normada ortiqça tomirlar buni qoplaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Şu sababli işemiya birinçi navbatda **subendokardni** zararlaydi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch21-u15"
+    "type": "paragraph",
+    "text": "Çap koronar arteriya — oldingi qorinçalararo va aylanma şoxlar; öng koronar arteriya — öng qorinça va orqa qism. Koronar oqim ~225 ml/daq (yurak çiqarişining 4–5 %).",
+    "bid": "ch21-s8"
    },
    {
-    "type": "heading",
-    "level": 3,
-    "text": "Koronar oqim nazorati",
-    "id": "ch21-s-16-koronar-oqim-nazorati",
-    "bid": "ch21-u16"
+    "type": "figure",
+    "imageId": "r-ch21-03",
+    "bid": "ch21-s9"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Asosiy omil — O₂ ehtiyoji.**",
-      "depth": 0
-     },
-     {
-      "text": "Tinç holatda ham koronar arterial qondagi O₂ ning ~70% i olinadi. Qöşimça O₂ faqat oqim oşişi hisobiga keladi.",
-      "depth": 1
-     },
-     {
-      "text": "O₂ kamaysa ATP → AMP → **adenozin** hosil böladi va arteriolalar kengayadi. Adenozin keyin hujayraga qayta sörilib, yana ATP ga aylanadi.",
-      "depth": 1
-     },
-     {
-      "text": "Boşqa vazodilatatorlar: adenozin fosfatlari, K⁺, H⁺, CO₂, prostaglandinlar, NO. Adenozin blokatorlari kengayişni töliq töxtata olmaydi.",
-      "depth": 1
-     },
-     {
-      "text": "**Nerv ta’siri:**",
-      "depth": 0
-     },
-     {
-      "text": "**Bilvosita ta’sir asosiy.** Simpatik qözğaliş yurak işini oşiradi, metabolizm köpayadi va koronar tomirlar kengayadi. Vagus yurakni sekinlatadi, O₂ iste’moli kamayadi va tomirlar bilvosita torayadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Bevosita ta’sir:**",
-      "depth": 1
-     },
-     {
-      "text": "Atsetilxolin koronar tomirlarni kengaytiradi, lekin vagus tolalari kam.",
-      "depth": 2
-     },
-     {
-      "text": "Simpatik ta’sir epikardial tomirlarda α-retseptorlar köpligi sababli toraytiradi. Muşak içi tomirlarida β-retseptorlar köp, ular kengaytiradi.",
-      "depth": 2
-     },
-     {
-      "text": "Ba’zi odamlarda α-ta’sir haddan taşqari kuçli bölib, **vazospastik işemiya** va stenokardiyaga olib keladi.",
-      "depth": 2
-     },
-     {
-      "text": "Metabolik nazorat nerv ta’sirini soniyalar içida yengib ketadi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch21-u17"
+    "type": "paragraph",
+    "text": "Çap qorinçada qon sistolada kam, diastolada köp oqadi — muskul tomirlarni siqadi. Subendokard eng zaif.",
+    "bid": "ch21-s10"
    },
    {
-    "type": "heading",
-    "level": 3,
-    "text": "Yurak metabolizmi",
-    "id": "ch21-s-18-yurak-metabolizmi",
-    "bid": "ch21-u18"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Tinç holatda energiyaning ~70% i **yoğ kislotalaridan** olinadi.",
-      "depth": 0
-     },
-     {
-      "text": "Işemiyada anaerob glikoliz işlaydi: glyukoza köp sarflanadi va sut kislotasi töplanadi. Bu oğriq sabablaridan biri.",
-      "depth": 0
-     },
-     {
-      "text": "Oğir işemiyada ATP → ADP → AMP → adenozin hosil bölib, hujayradan çiqib ketadi.",
-      "depth": 0
-     },
-     {
-      "text": "30 daqiqada adenin asosining yarmi yöqolişi mumkin. Qayta sintezi atigi ~2%/soat.",
-      "depth": 1
-     },
-     {
-      "text": "Şuning uçun işemiya ≥30 daqiqa davom etsa, qon oqimini tiklaş hujayralarni qutqarişga keç bölişi mumkin.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch21-u19"
+    "type": "figure",
+    "imageId": "r-ch21-04",
+    "bid": "ch21-s11"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Yurak işemik kasalligi",
-    "id": "ch21-s-20-yurak-ishemik-kasalligi",
-    "bid": "ch21-u20"
+    "text": "Koronar oqimni kim boşqaradi?",
+    "id": "ch21-koronar-oqimni-kim-bos-qaradi",
+    "bid": "ch21-s12"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yurak qondagi kislorodning ~70 % ini oladi, şuning uçun qöşimça kislorod faqat oqim oşişi bilan keladi. Faollik oşsa adenozin ajralib tomirlar kengayadi.",
+    "bid": "ch21-s13"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch21-06",
+    "bid": "ch21-s14"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Infarkt",
+    "id": "ch21-infarkt",
+    "bid": "ch21-s15"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aterosklerotik pilakça ustida tromb hosil bölsa arteriya tiqiladi. Qon kelmagan muskul bir neça soatda nobud böladi — bu miokard infarkti.",
+    "bid": "ch21-s16"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch21-07",
+    "bid": "ch21-s17"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ölim sabablari: yurak çiqarişi kamayişi, öpka şişi, fibrillyatsiya, yurak yorilişi.",
+    "bid": "ch21-s18"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Tiklaniş",
+    "id": "ch21-tiklanis",
+    "bid": "ch21-s19"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ölik markaz çandiqqa aylanadi, atrofdagi işemik soha kollaterallar hisobiga tiklanadi, soğlom qismlar gipertrofiyalanadi.",
+    "bid": "ch21-s20"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch21-09",
+    "bid": "ch21-s21"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Stenokardiya",
+    "id": "ch21-stenokardiya",
+    "bid": "ch21-s22"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yurak yuklamasi koronar oqimdan oşsa töş ortida oğriq paydo böladi, çap qöl va yelkaga tarqaladi. Nitroglitserin, β-blokatorlar, şuntlaş, angioplastika va stentlar bilan davolanadi.",
+    "bid": "ch21-s23"
+   }
+  ],
+  "full": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kiriş",
+    "id": "ch21-kiris",
+    "bid": "ch21-o0"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu bobda ikki maxsus qon aylaniş körib çiqiladi: **skelet muskullari** qon oqimi va yurakning özini ta’minlaydigan **koronar** qon oqimi. Ikkalasida ham qon oqimini asosan **mahalliy metabolik ehtiyoj** boşqaradi: muskul qança köp işlasa, uning arteriolalari şunça kengayadi.",
+    "bid": "ch21-o1"
+   },
+   {
+    "type": "paragraph",
+    "text": "Şu bilan birga uç amaliy mavzuga töxtalamiz: maşqda yurak çiqarişining boşqarilişi, yurak xurujining (infarktning) xususiyatlari va stenokardiya oğriği.",
+    "bid": "ch21-o2"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Skelet muskuli qon oqimi",
+    "id": "ch21-skelet-muskuli-qon-oqimi",
+    "bid": "ch21-o3"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oğir jismoniy maşq — qon aylaniş tizimi uçun eng katta sinovlardan biri: tanada skelet muskullari massasi juda katta va ularning hammasi köp qon talab qiladi. Maşqda yurak çiqarişi oddiy odamda normadan **4–5 marta**, yaxşi çiniqqan sportçida **6–7 marta** oşişi kerak.",
+    "bid": "ch21-o4"
+   },
+   {
+    "type": "paragraph",
+    "text": "Raqamlar:",
+    "bid": "ch21-o5"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Ğarbda eng köp uçraydigan ölim sababi. AQŞda 65 yoşdan oşganlarning ~35% i şundan öladi.",
+      "text": "**Tinç holatda** muskul qon oqimi örtaça **3–4 ml/daq/100 g**.",
       "depth": 0
      },
      {
-      "text": "**Ateroskleroz:**",
+      "text": "Çiniqqan sportçida **eng oğir maşqda** u **25–50 marta** oşib, **100–200 ml/daq/100 g** ga yetadi.",
       "depth": 0
      },
      {
-      "text": "Xavf omillari: genetik moyillik, semizlik, kam harakat, gipertoniya, endoteliy şikasti.",
-      "depth": 1
-     },
-     {
-      "text": "Endoteliy ostida xolesterin töplanadi, söng fibroz va kalsinoz rivojlanib, blyaşka hosil böladi (69-bob).",
-      "depth": 1
-     },
-     {
-      "text": "Köpinça yirik koronar arteriyalarning birinçi bir neça santimetrida joylaşadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Ötkir okklyuziya** deyarli faqat aterosklerozi bor odamda böladi:",
+      "text": "Çidamlilik sportçilarining son muskullarida **400 ml/daq/100 g** gaça çöqqi qayd etilgan.",
       "depth": 0
-     },
-     {
-      "text": "**Tromb:** blyaşka yorilib, qon bilan töğridan-töğri aloqaga keladi. Unga trombotsitlar yopişadi, fibrin çökadi, eritrotsitlar uşlanib qoladi. Uzilib, pastroqdagi tarmoqni yopsa, bu **koronar emboliya**.",
-      "depth": 1
-     },
-     {
-      "text": "**Spazm:** blyaşka çetlari tomir devorini ta’sirlaydi yoki nerv reflekslari işga tuşadi. Ikkilamçi tromb paydo bölişi mumkin.",
-      "depth": 1
-     },
-     {
-      "text": "**Kollateral qon aylaniş:**",
-      "depth": 0
-     },
-     {
-      "text": "Normal yurakda yirik arteriyalar orasida tutaşuvlar deyarli yöq, lekin 20–250 µm li mayda anastomozlar bor.",
-      "depth": 1
-     },
-     {
-      "text": "Okklyuziyada ular soniyalar içida kengayadi, ammo ehtiyojning yarmidan kamini beradi.",
-      "depth": 1
-     },
-     {
-      "text": "8–24 soat deyarli özgarmaydi. 2–3-kunga kelib oqim 2 marta oşadi, ~1 oyda deyarli normaga yetadi.",
-      "depth": 1
-     },
-     {
-      "text": "Sekin rivojlanayotgan aterosklerozda kollaterallar birga ösadi, şuning uçun ötkir epizod bölmasligi mumkin. Lekin oxir-oqibat yetişmaydi, bu keksalarda yurak yetişmovçiligining keng tarqalgan sababi.",
-      "depth": 1
      }
     ],
-    "bid": "ch21-u21"
+    "bid": "ch21-o6"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "Miokard infarkti",
-    "id": "ch21-s-22-miokard-infarkti",
-    "bid": "ch21-u22"
+    "text": "Qisqariş paytida oqim kamayadi",
+    "id": "ch21-qisqaris-paytida-oqim-kamayadi",
+    "bid": "ch21-o7"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Okklyuziyadan keyin oqim bölmagan yoki juda kam bölgan soha infarktga uçraydi.",
-      "depth": 0
-     },
-     {
-      "text": "Avval soha turğun qon bilan töladi, gemoglobin töliq deoksigenlanadi va töqima kökimtir-jigarrang tusga kiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Keyin tomirlar ötkazuvçan bölib, şiş paydo böladi va hujayralar bökadi. Bir neça soatda hujayralar öladi.",
-      "depth": 1
-     },
-     {
-      "text": "**O₂ ehtiyoji:**",
-      "depth": 0
-     },
-     {
-      "text": "Muşak tirik qolişi uçun 1,3 ml O₂/100 g/min kerak. Normada çap qorinçaga 8 ml/100 g/min keladi.",
-      "depth": 1
-     },
-     {
-      "text": "Demak, tinç holatdagi oqimning 15–30% i saqlansa, muşak ölmaydi.",
-      "depth": 1
-     },
-     {
-      "text": "**Subendokardial infarkt:** subendokard köproq O₂ iste’mol qiladi va köproq siqiladi. Şuning uçun şikast subendokarddan boşlanib, epikardga qarab tarqaladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch21-u23"
+    "type": "paragraph",
+    "text": "Boldir muskulining kuçli ritmik qisqarişida oqim har qisqarişda **pasayadi**, qisqarişlar orasida esa keskin **oşadi**. Maşq tugaganidan keyin oqim bir neça soniya yuqori turadi, söng bir neça daqiqada normaga qaytadi.",
+    "bid": "ch21-o8"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qisqariş paytidagi kamayişning sababi — qisqargan muskulning **tomirlarni siqişi**. Kuçli **tetanik** qisqarişda tomirlar uzoq siqiladi va oqim deyarli töxtaşi mumkin — bu qisqarişning tez zaiflaşişiga olib keladi.",
+    "bid": "ch21-o9"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch21-01",
+    "bid": "ch21-o10"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "Infarktdan keyingi ölim sabablari",
-    "id": "ch21-s-24-infarktdan-keyingi-olim-sabablari",
-    "bid": "ch21-u24"
+    "text": "Uyquda turgan kapillyarlar oçiladi",
+    "id": "ch21-uyquda-turgan-kapillyarlar-oc-iladi",
+    "bid": "ch21-o11"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tinç holatda ba’zi muskul kapillyarlarida qon deyarli oqmaydi. Oğir maşqda **barça kapillyarlar oçiladi**. Bu kislorod va ozuqa moddalarning kapillyardan muskul tolasigaça diffuziya masofasini qisqartiradi va diffuziya yuzasini **2–3 marta** oşiradi.",
+    "bid": "ch21-o12"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Muskul qon oqimining boşqarilişi",
+    "id": "ch21-muskul-qon-oqimining-bos-qarilis-i",
+    "bid": "ch21-o13"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Mahalliy kimyoviy omillar — asosiy",
+    "id": "ch21-mahalliy-kimyoviy-omillar-asosiy",
+    "bid": "ch21-o14"
+   },
+   {
+    "type": "paragraph",
+    "text": "Maşqda muskul qon oqimining katta oşişini asosan muskul arteriolalariga töğridan-töğri ta’sir qilib ularni kengaytiradigan **mahalliy kimyoviy moddalar** keltirib çiqaradi.",
+    "bid": "ch21-o15"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eng muhim ta’sirlardan biri — muskul töqimasida **kislorod kamayişi**. Işlayotgan muskul kislorodni tez sarflaydi, töqima suyuqliğida uning konsentratsiyasi tuşadi. Bu arteriolalarni ikki yöl bilan kengaytiradi: past kislorodda tomir devori özi böşaşadi, kislorod yetişmovçiligi esa vazodilatator moddalar ajralişiga sabab böladi.",
+    "bid": "ch21-o16"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Adenozin** muhim vazodilatator bölişi mumkin, lekin tajribalarda muskul arteriyasiga köp adenozin yuborilganda ham oqim oğir maşqdagidek oşmagan va kengayiş **~2 soatdan** ortiq saqlanmagan. Tomirlar adenozinga sezgirligini yöqotgandan keyin ham maşq davom etsa, boşqa omillar oqimni yuqori uşlab turadi:",
+    "bid": "ch21-o17"
    },
    {
     "type": "list",
     "ordered": true,
     "items": [
      {
-      "text": "**Yurak çiqarişining kamayişi.** “Sistolik çöziliş” yuz beradi: işlamayotgan qism sistolada taşqariga börtadi va kuç bekorga sarflanadi.",
+      "text": "kaliy ionlari;",
       "depth": 0
      },
      {
-      "text": "Çap qorinçaning >40% i infarkt bölsa, deyarli doim kardiogen şok rivojlanadi. Şokda ölim >70%.",
-      "depth": 1
-     },
-     {
-      "text": "**Venoz turğunlik va öpka şişi.** Dastlabki soatlarda kam böladi. Bir neça kundan keyin buyrak qon oqimi kamayadi, suyuqlik uşlanadi va tösatdan ötkir öpka şişi rivojlanişi mumkin (22-bob).",
+      "text": "ATF;",
       "depth": 0
      },
      {
-      "text": "**Qorinçalar fibrillyatsiyasi.**",
+      "text": "sut kislotasi;",
       "depth": 0
      },
      {
-      "text": "Ikki xavfli davr: dastlabki ~10 daqiqa va ~1 soatdan keyin boşlanib bir neça soat davom etadigan davr.",
-      "depth": 1
-     },
-     {
-      "text": "Sabablari:",
-      "depth": 1
-     },
-     {
-      "text": "Işemik muşakdan K⁺ çiqadi va hujayradan taşqari K⁺ oşadi, bu qözğaluvçanlikni kuçaytiradi.",
-      "depth": 2
-     },
-     {
-      "text": "**Şikastlaniş toki** paydo böladi (12-bob).",
-      "depth": 2
-     },
-     {
-      "text": "Kuçli simpatik reflekslar.",
-      "depth": 2
-     },
-     {
-      "text": "Qorinça kengayadi, impuls yöli uzayadi va **qayta kiriş (re-entry)** uçun şaroit yaratiladi (13-bob).",
-      "depth": 2
-     },
-     {
-      "text": "**Yurak yorilişi.**",
+      "text": "karbonat angidrid (CO₂).",
       "depth": 0
-     },
-     {
-      "text": "Birinçi kunda xavf kam. Bir neça kundan keyin ölik muşak yemiriladi, devor yupqalaşadi va sistolik çöziliş kuçayadi.",
-      "depth": 1
-     },
-     {
-      "text": "Yorilsa, **yurak tamponadasi** rivojlanadi va ölim keladi.",
-      "depth": 1
-     },
-     {
-      "text": "Kuzatiş uçun exokardiografiya, MRT yoki KT qöllanadi.",
-      "depth": 1
      }
     ],
-    "bid": "ch21-u25"
+    "bid": "ch21-o18"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bularning har biri qança uluş qöşişi hali aniq emas (17-bob).",
+    "bid": "ch21-o19"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "Tiklaniş bosqiçlari",
-    "id": "ch21-s-26-tiklanish-bosqichlari",
-    "bid": "ch21-u26"
+    "text": "Simpatik nervlar",
+    "id": "ch21-simpatik-nervlar",
+    "bid": "ch21-o20"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mahalliy mexanizmlardan taşqari skelet muskullari **simpatik vazokonstriktor** nervlar bilan ta’minlangan (ba’zi hayvonlarda simpatik vazodilatator nervlar ham bor).",
+    "bid": "ch21-o21"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Kiçik işemiya:** hujayralar ölmasligi mumkin, faqat vaqtinça işlamay qoladi.",
+      "text": "Vazokonstriktor tolalar uçida **noradrenalin** ajraladi. Maksimal faollaşganda tinç turgan muskul qon oqimi normaning **yarmi–uçdan biri** gaça kamayişi mumkin. Bu qon aylaniş şokida va boşqa stress holatlarida bosim tuşişini yumşatiş uçun muhim.",
       "depth": 0
      },
      {
-      "text": "**Katta işemiya:** uç zona hosil böladi.",
+      "text": "Oğir maşqda ikkala **buyrak usti bezi mağzi** qonga köproq noradrenalin va undan ham köp **adrenalin** ajratadi. Qondagi noradrenalin muskul tomirlarini toraytiradi. Adrenalin esa köpinça **biroz kengaytiradi**, çunki u köproq **β-adrenoretseptorlarni** (kengaytiruvçi) qözğatadi; noradrenalin asosan **α-retseptorlarni** (toraytiruvçi) qözğatadi.",
       "depth": 0
-     },
-     {
-      "text": "Markazda hujayralar 1–3 soatda öladi.",
-      "depth": 1
-     },
-     {
-      "text": "Atrofida işlamaydigan zona: qisqarmaydi va impuls ötkazmaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Eng çetda kuçsiz qisqaradigan zona.",
-      "depth": 1
-     },
-     {
-      "text": "Keyingi kunlarda çetdagi ba’zi tolalar ham öladi. Kollaterallar ösgani sari işlamayotgan muşak tiklanadi. Bir neça kundan 3 haftagaça har bir tola yo tiklanadi, yo öladi.",
-      "depth": 0
-     },
-     {
-      "text": "Ölik joy fibroz töqima bilan almaşinadi. Çandiq oylar–1 yil içida kiçrayadi. Soğlom qismlar gipertrofiyalanib, yöqotilgan muşakni qisman qoplaydi.",
-      "depth": 0
-     },
-     {
-      "text": "**Dam oliş muhim.** Zöriqişda normal sohalar tomirlari kengayadi va qonni işemik sohadan “öğirlaydi” (**koronar öğirlik sindromi**). Şuning uçun infarktdan keyin töliq tana tinçligi kerak.",
-      "depth": 0
-     },
-     {
-      "text": "**Tiklangandan keyin:**",
-      "depth": 0
-     },
-     {
-      "text": "Yurak odatda töliq tiklanmaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Normal yurakning zaxirasi 300–400% (tinç holatdagidan şunça köp hayday oladi).",
-      "depth": 1
-     },
-     {
-      "text": "Zaxira 100% gaça kamaysa ham kundalik faoliyat mumkin, lekin oğir maşq mumkin emas.",
-      "depth": 1
      }
     ],
-    "bid": "ch21-u27"
+    "bid": "ch21-o22"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Koronar oğriq",
-    "id": "ch21-s-28-koronar-ogriq",
-    "bid": "ch21-u28"
+    "text": "Maşqda qon aylanişining qayta moslaşişi",
+    "id": "ch21-mas-qda-qon-aylanis-ining-qayta-moslas-is-i",
+    "bid": "ch21-o23"
+   },
+   {
+    "type": "paragraph",
+    "text": "Muskullarga ulkan qon oqimini yetkaziş uçun maşqda uç asosiy özgariş zarur: (1) köp töqimalarda **simpatik faollaşiş**, (2) **arterial bosimning oşişi**, (3) **yurak çiqarişining oşişi**.",
+    "bid": "ch21-o24"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Simpatik faollaşiş",
+    "id": "ch21-simpatik-faollas-is",
+    "bid": "ch21-o25"
+   },
+   {
+    "type": "paragraph",
+    "text": "Maşq boşlanişi bilan miyadan signallar nafaqat muskullarga, balki **vazomotor markazga** ham boradi va köp töqimalarda simpatik razryad boşlanadi; bir vaqtda yurakka parasimpatik signallar susayadi. Uç natija:",
+    "bid": "ch21-o26"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Yurak** simpatik qözğaliş va parasimpatik tormozdan \"ozod bölişi\" tufayli tezroq va kuçliroq uradi.",
+      "depth": 0
+     },
+     {
+      "text": "Periferiyaning köp **arteriolalari kuçli torayadi** — faqat işlayotgan muskullardagi arteriolalar mahalliy vazodilatatorlar tufayli kengayadi. Şunday qilib muskulsiz sohalar qon oqimi vaqtinça kamayib, muskullarga qon \"qarz beradi\" — bu muskullarga **2 L/daq** gaça qöşimça qon. Hayot uçun yugurayotgan odamda tezlikning ozgina oşişi ham hal qiluvçi bölişi mumkin. **Koronar** va **miya** tomirlari bu torayişdan deyarli xoli, çunki ularning vazokonstriktor innervatsiyasi kuçsiz — yurak va miya maşq uçun muskullar kabi zarur.",
+      "depth": 0
+     },
+     {
+      "text": "**Venalar** va boşqa siğim tomirlari devori kuçli qisqarib, **örtaça tizimli töldiriş bosimini** keskin oşiradi. 20-bobda körganimizdek, bu venoz qaytiş va yurak çiqarişini oşiruvçi eng muhim omillardan biri.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o27"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Arterial bosimning oşişi",
+    "id": "ch21-arterial-bosimning-os-is-i",
+    "bid": "ch21-o28"
+   },
+   {
+    "type": "paragraph",
+    "text": "Simpatik qözğaliş maşqda deyarli doim arterial bosimni oşiradi. Buning sabablari: miya va işlayotgan muskullardan (jumladan yurakdan) taşqari köp töqimalarda arteriola va mayda arteriyalar torayişi, yurak haydaşining kuçayişi, venalar qisqarişi hisobiga örtaça töldiriş bosimining katta oşişi.",
+    "bid": "ch21-o29"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bosim oşişi şaroitga qarab **20 dan 80 mm sim. ust.** gaça böladi:",
+    "bid": "ch21-o30"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Sababi:** işemiyada sut kislotasi, gistamin, kininlar va proteolitik fermentlar hosil böladi va yetarli darajada olib ketilmaydi. Ular oğriq nerv uçlarini qözğatadi.",
+      "text": "Odam **taranglik içida faqat oz muskul** bilan işlasa (masalan, narvonda turib şipga mix qoqsa), simpatik javob baribir yuz beradi. Bir neça işlayotgan muskulda tomirlar kengayadi, boşqa joylarda esa asosan torayadi — örtaça arterial bosim **170 mm sim. ust.** gaça çiqişi mumkin.",
       "depth": 0
      },
      {
-      "text": "**Stenokardiya (angina pectoris):**",
+      "text": "**Butun tana bilan** maşqda (yuguriş, suzuş) bosim köpinça atigi **20–40 mm sim. ust.** oşadi, çunki juda katta muskul massasida tomirlar bir vaqtda kengayadi.",
       "depth": 0
-     },
-     {
-      "text": "Oğriq töş suyagining yuqori qismi ostida seziladi.",
-      "depth": 1
-     },
-     {
-      "text": "Köpinça çap qöl va yelkaga, böyin va yuz yon tomoniga **uzatiladi**. Sababi: embrionda yurak va qöllar böyin sohasidan rivojlanadi, şuning uçun bir xil orqa miya segmentlaridan innervatsiya oladi.",
-      "depth": 1
-     },
-     {
-      "text": "Qözğatuvçilar: jismoniy zöriqiş, hayajon, sovuq havo, töq qorin.",
-      "depth": 1
-     },
-     {
-      "text": "Odatda bir neça daqiqa davom etadi. Issiq, bosuvçi, siquvçi xarakterda bölib, bemorni töxtaşga majbur qiladi.",
-      "depth": 1
-     },
-     {
-      "text": "**Dori bilan davolaş:**",
-      "depth": 0
-     },
-     {
-      "text": "Xurujda: nitrogliserin va boşqa nitratlar (tez ta’sir qiladi).",
-      "depth": 1
-     },
-     {
-      "text": "Surunkali stabil stenokardiyada: ACE ingibitorlari, ARB, kalsiy kanal blokatorlari, ranolazin.",
-      "depth": 1
-     },
-     {
-      "text": "**Beta-blokatorlar** (propranolol): stress va maşqda yurakning O₂ ehtiyojini kamaytiradi, xurujlar soni va oğirligi kamayadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Jarrohlik:**",
-      "depth": 0
-     },
-     {
-      "text": "**Aorta–koronar şuntlaş (CABG):** qöl yoki oyoqdan teri osti venasi olinadi va aortadan blokadadan keyingi koronar arteriyaga ulanadi. Odatda 1–5 ta shunt qöyiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Köpçilikda oğriq yöqoladi.",
-      "depth": 2
-     },
-     {
-      "text": "Yurak oldindan oğir şikastlanmagan bölsa, umr davomiyligi normal bölişi mumkin.",
-      "depth": 2
-     },
-     {
-      "text": "**Koronar angioplastika:**",
-      "depth": 1
-     },
-     {
-      "text": "~1 mm li ballonli kateter toraygan joyga kiritiladi va yuqori bosim bilan şişiriladi. Oqim 3–4 marta oşadi.",
-      "depth": 2
-     },
-     {
-      "text": "Bemorlarning >75% i kamida bir neça yil simptomsiz yuradi.",
-      "depth": 2
-     },
-     {
-      "text": "**Stent** (zanglamas pölat tör) tomirni oçiq uşlab turadi. Bir neça haftada ustini endoteliy qoplaydi.",
-      "depth": 2
-     },
-     {
-      "text": "**Restenoz** 25–40% bemorda, köpinça 6 oy içida böladi. Sababi stent ostida çandiq töqima ösişi. Dori çiqaruvçi stentlar buni kamaytiradi.",
-      "depth": 2
-     },
-     {
-      "text": "Lazer usuli ham sinovda.",
-      "depth": 2
      }
     ],
-    "bid": "ch21-u29"
+    "bid": "ch21-o31"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nima uçun bosim oşişi muhim? Laboratoriyada muskul maksimal qözğatilib, lekin arterial bosim oşişiga yöl qöyilmasa, muskul qon oqimi kamdan-kam **8 marta**dan köp oşadi. Holbuki marafonçilarda butun tana muskullari qon oqimi tinç holatdagi **~1 L/daq** dan maksimal faollikda **20 L/daq** dan ortiqqa yetadi. Farq — bosim oşişida. Masalan, bosim 30 % oşsa, qonni muskul tomirlari orqali itaruvçi kuç ham 30 % oşadi. Bundan taşqari yuqori bosim tomir devorlarini çözib kengaytiradi — mahalliy vazodilatatorlar bilan birga bu muskul oqimini normadan **20 marta**dan ortiq oşirişi mumkin.",
+    "bid": "ch21-o32"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch21-s-30-bogliqlik",
-    "bid": "ch21-u30"
+    "text": "Maşqda yurak çiqarişi",
+    "id": "ch21-mas-qda-yurak-c-iqaris-i",
+    "bid": "ch21-o33"
+   },
+   {
+    "type": "paragraph",
+    "text": "Maşqda yurak çiqarişi maşq darajasiga taxminan proporsional oşadi. Muskullarga kislorod va ozuqa yetkaziş uçun yurak çiqarişini oşiriş qobiliyati **muskullar kuçi kabi muhim** — u uzoq muskul işining çegarasini belgilaydi. Masalan, yurak çiqarişini eng köp oşira oladigan marafonçilar odatda rekord natijalar körsatadi.",
+    "bid": "ch21-o34"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ikki egri çiziq bilan tahlil",
+    "id": "ch21-ikki-egri-c-iziq-bilan-tahlil",
+    "bid": "ch21-o35"
+   },
+   {
+    "type": "paragraph",
+    "text": "Normal yurak çiqarişi va venoz qaytiş egri çiziqlari **A nuqtada** kesişadi (5 L/daq, 0 mm sim. ust.); oğir maşqda yangi muvozanat — **B nuqta**. Bunga ikkala egrining ham katta özgarişi kerak.",
+    "bid": "ch21-o36"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Yurak çiqarişi egri çiziği** deyarli faqat yurakning simpatik qözğalişi hisobiga kötariladi:",
+    "bid": "ch21-o37"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**12-bob:** şikastlaniş toki va infarkt EKG si.",
+      "text": "yurak urişi **170–190 / daq** gaça tezlaşadi;",
       "depth": 0
      },
      {
-      "text": "**13-bob:** fibrillyatsiya va re-entry.",
-      "depth": 0
-     },
-     {
-      "text": "**17-bob:** mahalliy nazorat va adenozin.",
-      "depth": 0
-     },
-     {
-      "text": "**18-bob:** simpatik nazorat.",
-      "depth": 0
-     },
-     {
-      "text": "**20-bob:** yurak çiqarişi va venoz qaytiş grafigi.",
-      "depth": 0
-     },
-     {
-      "text": "**22-bob:** yurak yetişmovçiligi.",
-      "depth": 0
-     },
-     {
-      "text": "**48-bob:** uzatilgan oğriq.",
-      "depth": 0
-     },
-     {
-      "text": "**61-bob:** α va β retseptorlar.",
-      "depth": 0
-     },
-     {
-      "text": "**69-bob:** ateroskleroz.",
-      "depth": 0
-     },
-     {
-      "text": "**85-bob:** sport fiziologiyasi.",
+      "text": "qisqariş kuçi **2 baravar** gaça oşadi.",
       "depth": 0
      }
     ],
-    "bid": "ch21-u31"
+    "bid": "ch21-o38"
+   },
+   {
+    "type": "paragraph",
+    "text": "Busiz yurak çiqarişi faqat normal yurak platosigaça — taxminan **2,5 marta** oşa olardi. Holbuki çiniqmagan yuguruvçida u odatda **4 marta**, ba’zi marafonçilarda **7 marta** oşadi.",
+    "bid": "ch21-o39"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Venoz qaytiş egri çiziği** ham özgarişi şart: normal egrining yuqori platosi atigi **~6 L/daq**, özgarmasa yurak çiqarişi deyarli oşmas edi. Ikki özgariş yuz beradi:",
+    "bid": "ch21-o40"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Örtaça tizimli töldiriş bosimi oşadi.** Simpatik qözğaliş venalar va siğim tomirlarini qisqartiradi; bundan taşqari qorin va boşqa skelet muskullarining taranglaşişi içki tomirlarni siqadi. Maksimal maşqda bu ikkisi birga Psf ni normal **7 dan 30 mm sim. ust.** gaça kötarişi mumkin.",
+      "depth": 0
+     },
+     {
+      "text": "**Egri yuqoriga buriladi.** Işlayotgan muskulning deyarli barça tomirlarida qarşilik kamayadi — **venoz qaytişga qarşilik** ham kamayadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o41"
+   },
+   {
+    "type": "paragraph",
+    "text": "Natijada yangi muvozanatda yurak çiqarişi **~20 L/daq** dan oşadi, öng bölmaça bosimi esa atigi **1,5 mm sim. ust.** ga oşadi. Kuçli yurakli odamda oğir maşqda öng bölmaça bosimi hatto normadan **pasayişi** mumkin. Aksinça, yuragi zaif bemorda hatto örtaça maşq ham öng bölmaça bosimini keskin oşiradi.",
+    "bid": "ch21-o42"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch21-02",
+    "bid": "ch21-o43"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Klinik nuqtalar",
-    "id": "ch21-s-32-klinik-nuqtalar",
-    "bid": "ch21-u32"
+    "text": "Koronar qon aylaniş",
+    "id": "ch21-koronar-qon-aylanis",
+    "bid": "ch21-o44"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ğarbning sanoati rivojlangan mamlakatlarida barça ölimlarning taxminan **uçdan biri** koronar arteriyalar kasalligidan; köp keksa odamlarda koronar qon aylanişi qaysidir darajada buzilgan. Şuning uçun koronar qon aylanişining normal va patologik fiziologiyasi tibbiyotdagi eng muhim mavzulardan biri.",
+    "bid": "ch21-o45"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Fiziologik anatomiya",
+    "id": "ch21-fiziologik-anatomiya",
+    "bid": "ch21-o46"
+   },
+   {
+    "type": "paragraph",
+    "text": "Asosiy koronar arteriyalar yurak **yuzasida** yotadi, ulardan kiçikroq arteriyalar yurak muskuli içiga kiradi. Yurak oziqlanişini deyarli töliq şu arteriyalar ta’minlaydi. Bölmalar içidagi qondan faqat endokardning eng içki **0,1 mm** qatlami sezilarli oziqlanadi — bu juda kam.",
+    "bid": "ch21-o47"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Ötkir koronar sindrom: blyaşka yorilişi, tromb, okklyuziya.",
+      "text": "**Çap koronar arteriya** asosan çap qorinçaning old va çap yon qismlarini ta’minlaydi. U **oldingi qorinçalararo** va **aylanma (sirkumfleks)** şoxlarga bölinadi.",
       "depth": 0
      },
      {
-      "text": "Infarktdan keyingi asoratlar: aritmiya (ayniqsa birinçi soatlarda), kardiogen şok, öpka şişi, yoriliş va tamponada.",
-      "depth": 0
-     },
-     {
-      "text": "Subendokardial işemiya: EKG da ST depressiyasi.",
-      "depth": 0
-     },
-     {
-      "text": "Vazospastik (Prinzmetal tipidagi) stenokardiya.",
-      "depth": 0
-     },
-     {
-      "text": "Stenokardiya davosi: nitratlar, β-blokatorlar, CABG, angioplastika va stent.",
-      "depth": 0
-     },
-     {
-      "text": "“Vaqt — miokard”: 30 daqiqadan keyin hujayralar qaytmas darajada şikastlanadi.",
+      "text": "**Öng koronar arteriya** öng qorinçaning köp qismini, odamlarning **80–90 %** ida esa çap qorinçaning orqa qismini ham ta’minlaydi.",
       "depth": 0
      }
     ],
-    "bid": "ch21-u33"
-   }
-  ],
-  "full": [
-   {
-    "type": "paragraph",
-    "text": "In this chapter we consider the following: (1) blood flow to the skeletal muscles; and (2) coronary artery blood flow to the heart. Regulation of each of these types of blood flow is achieved mainly by local control of vascular resis tance in response to muscle tissue metabolic needs.",
-    "pdfPage": 250,
-    "bid": "ch21-f0"
+    "bid": "ch21-o48"
    },
    {
     "type": "paragraph",
-    "text": "We also discuss the physiology of related subjects, including the following: (1) cardiac output control during exercise; (2) characteristics of heart attacks; and (3) the pain of angina pectoris.",
-    "pdfPage": 250,
-    "bid": "ch21-f1"
+    "text": "Venoz qon:",
+    "bid": "ch21-o49"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Çap qorinça muskulidan venoz qonning köp qismi **koronar sinus** orqali öng bölmaçaga qaytadi — bu umumiy koronar oqimning **~75 %** i.",
+      "depth": 0
+     },
+     {
+      "text": "Öng qorinça muskulidan venoz qon asosan mayda **old yurak venalari** orqali töğridan-töğri öng bölmaçaga quyiladi.",
+      "depth": 0
+     },
+     {
+      "text": "Juda oz qism mitti **Tebeziy venalari** orqali yurakning barça bölmalariga töğridan-töğri tuşadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o50"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch21-03",
+    "bid": "ch21-o51"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Normal koronar qon oqimi",
+    "id": "ch21-normal-koronar-qon-oqimi",
+    "bid": "ch21-o52"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tinç holatda koronar oqim örtaça **70 ml/daq/100 g yurak** yoki **~225 ml/daq** — umumiy yurak çiqarişining **4–5 %** i.",
+    "bid": "ch21-o53"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oğir maşqda yoş odam yuragi çiqarişini **4–7 marta** oşiradi va qonni normadan yuqori bosimga qarşi haydaydi; yurak işi **6–9 marta** oşadi. Koronar oqim esa atigi **3–4 marta** oşadi. Demak, sarflanadigan energiyaning koronar oqimga nisbati oşadi — yurak energiyadan **samaraliroq** foydalanib, qon ta’minotining nisbiy kamligini qoplaydi.",
+    "bid": "ch21-o54"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Sistola va diastolada koronar oqim",
+    "id": "ch21-sistola-va-diastolada-koronar-oqim",
+    "bid": "ch21-o55"
+   },
+   {
+    "type": "paragraph",
+    "text": "Çap qorinça kapillyarlarida qon oqimi **sistolada keskin kamayadi** — tananing boşqa tomirlaridagiga teskari. Sababi: sistolik qisqarişda çap qorinça muskuli devor içidagi tomirlarni kuçli siqadi. **Diastolada** muskul böşaşadi, kapillyarlarni boşqa siqmaydi va qon butun diastola davomida tez oqadi.",
+    "bid": "ch21-o56"
+   },
+   {
+    "type": "paragraph",
+    "text": "Öng qorinça kapillyarlarida ham oqim yurak sikli bilan özgaradi, lekin öng qorinça muskuli ançagina kuçsiz qisqargani uçun bu teskari özgariş **faqat qisman**.",
+    "bid": "ch21-o57"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Turli çuqurlikdagi tomirlar",
+    "id": "ch21-turli-c-uqurlikdagi-tomirlar",
+    "bid": "ch21-o58"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yurak devorida koronar tomirlar alohida tartibda joylaşgan:",
+    "bid": "ch21-o59"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Taşqi yuzada — muskulning köp qismini ta’minlaydigan **epikardial koronar arteriyalar**.",
+      "depth": 0
+     },
+     {
+      "text": "Ulardan çiqqan kiçik **muskul içi arteriyalari** devor içiga kiradi.",
+      "depth": 0
+     },
+     {
+      "text": "Endokard ostida — **subendokardial arteriyalar çigali**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o60"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sistolada çap qorinça subendokardial çigalida oqim kamayadi, çunki muskul içi tomirlari qattiq siqiladi. Normal holatda bu kamayişni subendokardial çigalning qöşimça tomirlari qoplaydi. Bu farqning işemiyadagi ahamiyatini quyida körib çiqamiz.",
+    "bid": "ch21-o61"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch21-04",
+    "bid": "ch21-o62"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "BLOOD FLOW REGULATION IN SKELETAL MUSCLE AT REST AND DURING EXERCISE",
-    "pdfPage": 250,
-    "id": "ch21-h-blood-flow-regulation-in-skeletal-muscle-at-rest-and-during-",
-    "bid": "ch21-f2"
-   },
-   {
-    "type": "paragraph",
-    "text": "Strenuous exercise is one of the most stressful conditions that the normal circulatory system faces because there is such a large mass of skeletal muscle in the body, all of it requiring large amounts of blood flow. Also, the cardiac output often must increase to four to five times normal in the nonathlete or to six to seven times normal in the well-trained athlete to satisfy the metabolic needs of the exercising muscles.",
-    "pdfPage": 250,
-    "bid": "ch21-f3"
+    "text": "Koronar qon oqimining boşqarilişi",
+    "id": "ch21-koronar-qon-oqimining-bos-qarilis-i",
+    "bid": "ch21-o63"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "SKELETAL MUSCLE BLOOD FLOW RATE",
-    "pdfPage": 250,
-    "id": "ch21-h-skeletal-muscle-blood-flow-rate",
-    "bid": "ch21-f4"
+    "text": "Mahalliy metabolizm — asosiy boşqaruvçi",
+    "id": "ch21-mahalliy-metabolizm-asosiy-bos-qaruvc-i",
+    "bid": "ch21-o64"
    },
    {
     "type": "paragraph",
-    "text": "During rest, skeletal muscle blood flow averages 3 to 4 ml/ min/100 g of muscle. During extreme exercise in the wellconditioned athlete, this blood flow can increase 25- to 50-fold, rising to 100 to 200 ml/min/100 g of muscle. Peak blood flows as high as 400 ml/min/100 g of muscle have been reported for thigh muscles of endurance-trained athletes.",
-    "pdfPage": 250,
-    "bid": "ch21-f5"
+    "text": "Koronar oqim asosan yurak muskulining ozuqa ehtiyojiga javoban **mahalliy arteriolalar kengayişi** bilan boşqariladi: yurak qisqarişi kuçaysa koronar oqim oşadi, yurak faolligi kamaysa — kamayadi. Bu boşqa töqimalarda, ayniqsa skelet muskulida körganimizga öxşaydi.",
+    "bid": "ch21-o65"
    },
    {
     "type": "paragraph",
-    "text": "**Figure 21-1** shows a record of blood flow changes in a calf muscle of a leg during strong rhythmic muscular exercise. Note that the flow increases and decreases with each muscle con traction. At the end of the contractions, the blood flow remains high for a few seconds but then returns to normal during the next few minutes.",
-    "pdfPage": 250,
-    "lead": "Blood Flow During Muscle Contractions.",
-    "anchor": "ch21-h-blood-flow-during-muscle-contractions",
-    "bid": "ch21-f6"
+    "text": "Koronar oqim deyarli aynan miokardning **kislorod ehtiyojiga** proporsional boşqariladi. Normal holatda koronar arterial qondagi kislorodning **~70 %** i yurak muskulidan ötayotganda olinadi. Qonda kislorod kam qolgani uçun, koronar oqim oşmasa yurakka qöşimça kislorod berib bölmaydi. Baxtimizga, koronar oqim yurakning qöşimça kislorod sarfiga deyarli töğri proporsional oşadi.",
+    "bid": "ch21-o66"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kislorod sarfi oşişi koronar tomirlarni aniq qanday kengaytirişi hali töliq ma’lum emas. Asosiy faraz:",
+    "bid": "ch21-o67"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Yurakda kislorod kamaysa, muskul hujayralaridan **vazodilatator moddalar** ajraladi.",
+      "depth": 0
+     },
+     {
+      "text": "Eng kuçlilaridan biri — **adenozin**. Kislorod juda kam bölganda hujayra ATF ining katta qismi **AMF** ga parçalanadi; uning bir qismi yana parçalanib adenozin ajratadi, u töqima suyuqliğiga çiqib koronar arteriolalarni kengaytiradi. Ta’sirdan keyin adenozinning köp qismi yana hujayraga qayta söriladi va ATF hosil qilişga işlatiladi.",
+      "depth": 0
+     },
+     {
+      "text": "Boşqa vazodilatatorlar: adenozin fosfat birikmalari, **K⁺**, **H⁺**, **CO₂**, prostaglandinlar, **azot oksidi (NO)**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o68"
+   },
+   {
+    "type": "paragraph",
+    "text": "Adenozin ta’sirini bloklovçi dorilar faol yurakdagi koronar kengayişni töliq töxtata olmaydi; skelet muskulida adenozin uzoq yuborilsa kengayiş faqat **1–3 soat** saqlanadi. Demak, boşqa mexanizmlar ham muhim.",
+    "bid": "ch21-o69"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Nerv boşqaruvi",
+    "id": "ch21-nerv-bos-qaruvi",
+    "bid": "ch21-o70"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vegetativ nervlar koronar oqimga **töğridan-töğri** va **bilvosita** ta’sir qiladi. Töğridan-töğri ta’sir — mediatorlarning (adaşgan nervdan **atsetilxolin**, simpatik nervlardan **noradrenalin**) tomirlarga ta’siri. Bilvosita ta’sir — yurak faolligi özgarişi orqali.",
+    "bid": "ch21-o71"
+   },
+   {
+    "type": "paragraph",
+    "text": "Normal boşqaruvda **bilvosita ta’sirlar ança muhimroq** va ular köpinça töğridan-töğri ta’sirlarga teskari:",
+    "bid": "ch21-o72"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Simpatik qözğaliş** yurak urişi va kontraktilligini, demak metabolizmini oşiradi; oşgan metabolizm mahalliy mexanizmlarni işga tuşirib koronar tomirlarni kengaytiradi.",
+      "depth": 0
+     },
+     {
+      "text": "**Vagus qözğalişi** yurakni sekinlaştiradi va kontraktillikni biroz pasaytiradi; kislorod sarfi kamayib, koronar tomirlar bilvosita torayadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o73"
+   },
+   {
+    "type": "paragraph",
+    "text": "Töğridan-töğri ta’sirlar:",
+    "bid": "ch21-o74"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Parasimpatik tolalar qorinça koronar tomirlarida kam, lekin atsetilxolin koronar arteriyalarni töğridan-töğri **kengaytiradi**.",
+      "depth": 0
+     },
+     {
+      "text": "Simpatik innervatsiya ança keng. Koronar tomirlarda ikkala retseptor bor: **α** (toraytiruvçi) va **β** (kengaytiruvçi). **Epikardial** tomirlarda α-retseptorlar, **muskul içi** arteriyalarida β-retseptorlar köproq. Şuning uçun simpatik qözğaliş umuman biroz toraytirişi yoki kengaytirişi mumkin, lekin odatda — toraytiradi. Ba’zi odamlarda α-toraytiruvçi ta’sir haddan taşqari kuçli: kuçli simpatik qözğaliş paytida ularda **vazospastik miokard işemiyasi** va stenokardiya oğriği yuz beradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o75"
+   },
+   {
+    "type": "paragraph",
+    "text": "Baribir miokard qon oqimining asosiy boşqaruvçisi — **metabolik omillar**, ayniqsa kislorod sarfi. Nerv ta’siri koronar oqimni kamaytirsa, metabolik boşqaruv odatda bir neça **soniya** içida uni yengib ketadi.",
+    "bid": "ch21-o76"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-21-01",
-    "bid": "ch21-f7"
-   },
-   {
-    "type": "paragraph",
-    "text": "The cause of the lower flow during the muscle contrac tion phase of exercise is compression of the blood vessels by the contracted muscle. During strong tetanic contrac tion, which causes sustained compression of the blood vessels, the blood flow can be almost stopped, but this also causes rapid weakening of the contraction.",
-    "pdfPage": 250,
-    "bid": "ch21-f8"
-   },
-   {
-    "type": "paragraph",
-    "text": "During rest, some muscle capillaries have lit tle or no flowing blood, but during strenuous exercise, all the capillaries open. This opening of dormant capillaries diminishes the distance that oxygen and other nutrients must diffuse from the capillaries to the contracting mus cle fibers; it sometimes contributes a twofold to threefold increased capillary surface area through which oxygen and nutrients can diffuse from the blood to the tissues.",
-    "pdfPage": 250,
-    "lead": "Increased Blood Flow in Muscle Capillaries During Exercise.",
-    "bid": "ch21-f9"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "CONTROL OF SKELETAL MUSCLE BLOOD FLOW",
-    "pdfPage": 250,
-    "id": "ch21-h-control-of-skeletal-muscle-blood-flow",
-    "bid": "ch21-f10"
-   },
-   {
-    "type": "paragraph",
-    "text": "The large increase in muscle blood flow that occurs dur ing skeletal muscle activity is caused mainly by chemicals released locally that act directly on the muscle arterioles to cause dilation. One of the most important chemical ef fects is reduction of the oxygen level in the muscle tissues. When muscles are active, they use oxygen rapidly, thereby decreasing the oxygen concentration in the tissue fluids. This in turn causes local arteriolar vasodilation because low oxygen levels cause the blood vessels to relax and because oxygen deficiency causes release of vasodilator substances. Adenosine may be an important vasodilator substance, but experiments have shown that even large amounts of adenosine infused directly into a muscle ar tery cannot increase blood flow to the same extent as dur ing intense exercise, and it cannot sustain vasodilation in skeletal muscle for more than about 2 hours.",
-    "pdfPage": 250,
-    "lead": "Decreased Oxygen in Muscle Greatly Enhances Flow.",
-    "pdfPageEnd": 251,
-    "anchor": "ch21-h-decreased-oxygen-in-muscle-greatly-enhances-flow",
-    "bid": "ch21-f11"
-   },
-   {
-    "type": "paragraph",
-    "text": "Fortunately, even after the muscle blood vessels have become insensitive to the vasodilator effects of adenosine, other vasodilator factors continue to maintain increased capillary blood flow as long as the exercise continues. These factors include the following: (1) potassium ions; (2) adenosine triphosphate (ATP); (3) lactic acid; and (4) carbon dioxide. We still do not know quantitatively how much of a role each of these factors plays in increasing muscle blood flow during muscle activity; this subject was discussed in additional detail in Chapter 17.",
-    "pdfPage": 251,
-    "bid": "ch21-f12"
-   },
-   {
-    "type": "paragraph",
-    "text": "In addition to local tissue vasodilator mechanisms, skeletal muscles are provided with sympathetic vasoconstrictor nerves and, in some species of animals, sympathetic vasodilator nerves as well.",
-    "pdfPage": 251,
-    "lead": "Nervous Control of Muscle Blood Flow.",
-    "anchor": "ch21-h-nervous-control-of-muscle-blood-flow",
-    "bid": "ch21-f13"
-   },
-   {
-    "type": "paragraph",
-    "text": "The sympathetic vasoconstrictor nerve fibers secrete norepinephrine at their nerve endings. When maxi mally activated, this mechanism can decrease blood flow through resting muscles to as little as one-half to one-third normal. This vasoconstriction is of physiologic importance in attenuating decreases of arterial pressure in circulatory shock and during other periods of stress, when it may even be necessary to increase blood pressure.",
-    "pdfPage": 251,
-    "bid": "ch21-f14"
-   },
-   {
-    "type": "paragraph",
-    "text": "In addition to the norepinephrine secreted at the sym pathetic vasoconstrictor nerve endings, the medullae of the two adrenal glands also secrete increased amounts of norepinephrine plus even more epinephrine into the circulating blood during strenuous exercise. The circulat ing norepinephrine acts on the muscle vessels to cause a vasoconstrictor effect similar to that caused by direct sympathetic nerve stimulation. The epinephrine, how ever, often has a slight vasodilator effect because epi nephrine excites more of the beta-adrenergic receptors of the vessels, which are vasodilator receptors, in con trast to the alpha vasoconstrictor receptors excited espe cially by norepinephrine. These receptors are discussed in Chapter 61.",
-    "pdfPage": 251,
-    "bid": "ch21-f15"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "CIRCULATORY READJUSTMENTS DURING EXERCISE",
-    "pdfPage": 251,
-    "id": "ch21-h-circulatory-readjustments-during-exercise",
-    "bid": "ch21-f16"
-   },
-   {
-    "type": "paragraph",
-    "text": "Three major effects occur during exercise that are essential for the circulatory system to supply the tre mendous blood flow required by the muscles: (1) sym pathetic nervous system activation in many tissues with consequent stimulatory effects on the circulation; (2) increase in arterial pressure; and (3) increase in cardiac output.",
-    "pdfPage": 251,
-    "bid": "ch21-f17"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Effects of Sympathetic Activation",
-    "pdfPage": 251,
-    "id": "ch21-h-effects-of-sympathetic-activation",
-    "bid": "ch21-f18"
-   },
-   {
-    "type": "paragraph",
-    "text": "At the onset of exercise, signals are transmitted not only from the brain to the muscles to cause muscle contrac tion but also into the vasomotor center to initiate sympathetic discharge in many other tissues. Simultaneously, the parasympathetic signals to the heart are attenuated. Therefore, three major circulatory effects result: 1. \u0007The heart is stimulated to a greatly increased heart rate and increased pumping strength as a result of the sympathetic drive to the heart plus release of the heart from normal parasympathetic inhibition. 2. \u0007Many of the arterioles of the peripheral circulation are strongly contracted, except for the arterioles in the active muscles, which are strongly vasodilated by the local vasodilator effects in the muscles, as noted earlier. Thus, the heart is stimulated to sup ply the increased blood flow required by the mus cles, while at the same time blood flow through most nonmuscular areas of the body is temporarily reduced, thereby “lending” blood supply to the mus cles. This process accounts for as much as 2 L/min of extra blood flow to the muscles, which is ex ceedingly important when considering a person running for his or her life, when even a fractional increase in running speed may make the difference between life and death. Two of the peripheral circu latory systems, the coronary and cerebral systems, are spared this vasoconstrictor effect because both these circulatory areas have poor vasoconstrictor innervation—fortunately so, because both the heart and brain are as essential to exercise as the skeletal muscles. 3. \u0007The muscle walls of the veins and other capacita tive areas of the circulation are contracted pow erfully, which greatly increases the mean systemic filling pressure. As we learned in Chapter 20, this effect is one of the most important factors in pro moting the increase in venous return of blood to the heart and, therefore, in increasing the cardiac output.",
-    "pdfPage": 251,
-    "bid": "ch21-f19"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Sympathetic Stimulation May Increase Arterial Pressure During Exercise",
-    "pdfPage": 251,
-    "id": "ch21-h-sympathetic-stimulation-may-increase-arterial-pressure-durin",
-    "bid": "ch21-f20"
-   },
-   {
-    "type": "paragraph",
-    "text": "An important effect of increased sympathetic stimula tion in exercise is to increase the arterial pressure. This increased arterial pressure results from multiple stimula tory effects, including the following: (1) vasoconstriction of the arterioles and small arteries in most tissues of the body except the brain and active muscles, including the heart; (2) increased pumping activity by the heart; and (3) a great increase in mean systemic filling pressure caused mainly by venous contraction. These effects, working together, almost always increase the arterial pressure dur ing exercise. This increase can be as little as 20 mm Hg or as much as 80 mm Hg, depending on the conditions under which the exercise is performed. When a person performs exercise under tense conditions but uses only a few muscles, the sympathetic nervous response still occurs. In the few active muscles, vasodilation occurs, but elsewhere in the body the effect is mainly vasoconstric tion, often increasing the mean arterial pressure to as high as 170 mm Hg. Such a condition might occur in a person standing on a ladder and nailing with a hammer on the ceiling above. The tenseness of the situation is obvious.",
-    "pdfPage": 251,
-    "pdfPageEnd": 252,
-    "bid": "ch21-f21"
-   },
-   {
-    "type": "paragraph",
-    "text": "Conversely, when a person performs massive whole-body exercise, such as running or swimming, the increase in arte rial pressure is often only 20 to 40 mm Hg. This lack of a large increase in pressure results from the extreme vasodilation that occurs simultaneously in large masses of active muscle.",
-    "pdfPage": 252,
-    "bid": "ch21-f22"
-   },
-   {
-    "type": "paragraph",
-    "text": "When muscles are stimulated maximally in a laboratory experiment, but without allowing the arte rial pressure to rise, muscle blood flow seldom rises more than about eightfold. Yet, we know from studies of mara thon runners that muscle blood flow can increase from as little as 1 L/min for the whole body during rest to more than 20 L/min during maximal activity. Therefore, it is clear that muscle blood flow can increase much more than that which occurs in this simple laboratory experiment. What is the difference? Mainly, the arterial pressure rises during normal exercise. Let us assume, for example, that the arterial pressure rises by 30% during heavy exercise. This 30% increase causes 30% more force to push blood through the muscle tissue vessels. However, this is not the only important effect—the extra pressure also stretches the walls of the vessels, and this effect, along with the lo cally released vasodilators and higher blood pressure, may increase muscle total flow to more than 20 times normal.",
-    "pdfPage": 252,
-    "lead": "Why Is Increased Arterial Pressure During Exercise Important?",
-    "anchor": "ch21-h-why-is-increased-arterial-pressure-during-exercise-important",
-    "bid": "ch21-f23"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Importance of Increased Cardiac Output During Exercise",
-    "pdfPage": 252,
-    "id": "ch21-h-importance-of-increased-cardiac-output-during-exercise",
-    "bid": "ch21-f24"
-   },
-   {
-    "type": "paragraph",
-    "text": "Many different physiologic effects occur at the same time during exercise to increase cardiac output approximately in proportion to the degree of exercise. In fact, the abil ity of the circulatory system to provide increased cardiac output for delivery of oxygen and other nutrients to the muscles during exercise is equally as important as the strength of the muscles themselves in setting the limit for continued muscle work. For example, marathon runners who can increase their cardiac outputs the most are gen erally the ones who have record-breaking running times.",
-    "pdfPage": 252,
-    "bid": "ch21-f25"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 21-2** shows a graphic analysis of the large increase in cardiac output that occurs during heavy exercise. The cardiac output and venous return curves crossing at point A represent the normal circulation, and the curves crossing at point B represent heavy exercise. Note that the great increase in cardiac output requires significant changes in both the cardiac output curve and the venous return curve, as follows.",
-    "pdfPage": 252,
-    "lead": "Graphic Analysis of Changes in Cardiac Output During Heavy Exercise.",
-    "anchor": "ch21-h-graphic-analysis-of-changes-in-cardiac-output-during-heavy-e",
-    "bid": "ch21-f26"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-21-02",
-    "bid": "ch21-f27"
-   },
-   {
-    "type": "paragraph",
-    "text": "The increased level of the cardiac output curve is easy to understand. It results almost entirely from sympathetic stimulation of the heart, which causes the following: (1) increased heart rate, up to as high as 170 to 190 beats/ min; and (2) increased strength of contraction of the heart to as much as twice normal. Without this increased level of cardiac function, the increase in cardiac output would be limited to the plateau level of the normal heart, which would be a maximum increase of cardiac output of only about 2.5-fold rather than the 4-fold increase that can commonly be achieved by the untrained runner and the 7-fold increase that can be achieved in some marathon runners.",
-    "pdfPage": 252,
-    "bid": "ch21-f28"
-   },
-   {
-    "type": "paragraph",
-    "text": "Now study the venous return curves. If no change occurred from the normal venous return curve, the car diac output could hardly rise at all in exercise because the upper plateau level of the normal venous return curve is only 6 L/min. Yet, two important changes do occur: 1. \u0007The mean systemic filling pressure rises at the on set of heavy exercise. This effect results partly from the sympathetic stimulation that contracts the veins and other capacitative parts of the circulation. In addition, tensing of the abdominal and other skel etal muscles of the body compresses many of the internal vessels, thus providing more compression of the entire capacitative vascular system and caus ing a still greater increase in the mean systemic fill ing pressure. During maximal exercise, these two effects together can increase the mean systemic fill ing pressure from a normal level of 7 mm Hg to as high as 30 mm Hg. 2. \u0007The slope of the venous return curve rotates up ward. This upward rotation is caused by decreased resistance in virtually all the blood vessels in active muscle tissue, which also causes resistance to ve nous return to decrease, thus increasing the upward slope of the venous return curve. Therefore, the combination of increased mean sys temic filling pressure and decreased resistance to venous return raises the entire level of the venous return curve.",
-    "pdfPage": 252,
-    "bid": "ch21-f29"
-   },
-   {
-    "type": "paragraph",
-    "text": "In response to the changes in both the venous return curve and cardiac output curve, the new equilibrium point in **Figure 21-2** for cardiac output and right atrial pressure is now point B, in contrast to the normal level at point A. Note especially that the right atrial pressure has hardly changed, having risen only 1.5 mm Hg. In fact, in a person with a strong heart, the right atrial pressure often falls below normal during very heavy exercise because of the greatly increased sympathetic stimulation of the heart. In contrast, even a moderate level of exercise may cause marked increases in right atrial pressure in patients with weakened hearts.",
-    "pdfPage": 253,
-    "bid": "ch21-f30"
+    "imageId": "r-ch21-06",
+    "bid": "ch21-o77"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "CORONARY CIRCULATION",
-    "pdfPage": 253,
-    "id": "ch21-h-coronary-circulation",
-    "bid": "ch21-f31"
+    "text": "Yurak muskuli metabolizmining xususiyatlari",
+    "id": "ch21-yurak-muskuli-metabolizmining-xususiyatlari",
+    "bid": "ch21-o78"
    },
    {
     "type": "paragraph",
-    "text": "About one-third of all deaths in industrialized countries of the Western world result from coronary artery disease, and most older adults have at least some impairment of the coronary artery circulation. For this reason, under standing normal and pathological physiology of the coro nary circulation is one of the most important subjects in medicine.",
-    "pdfPage": 253,
-    "bid": "ch21-f32"
+    "text": "Hujayra metabolizmining umumiy qoidalari yurakka ham tegişli, lekin miqdoriy farqlar bor:",
+    "bid": "ch21-o79"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Tinç holatda yurak energiyasining **~70 %** ini **yoğ kislotalardan** oladi — uglevodlardan köproq.",
+      "depth": 0
+     },
+     {
+      "text": "Anaerob yoki işemik şaroitda yurak **anaerob glikoliz**ga ötadi: bunda köp glyukoza sarflanadi va töqimada köp **sut kislotasi** hosil böladi — bu işemiyadagi yurak oğriğining sabablaridan biri bölsa kerak.",
+      "depth": 0
+     },
+     {
+      "text": "Ozuqadan ajralgan energiyaning **95 %** dan köpi mitoxondriyalarda **ATF** hosil qilişga ketadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o80"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oğir koronar işemiyada ATF avval **ADF**, keyin **AMF** va **adenozin**ga parçalanadi. Hujayra membranasi adenozinni biroz ötkazgani uçun uning köp qismi qonga çiqib ketadi. Adenozin koronar arteriolalarni kengaytiradi, lekin uning yöqolişi jiddiy oqibatga olib keladi:",
+    "bid": "ch21-o81"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Oğir işemiyaning atigi **30 daqiqasida** zararlangan hujayralar **adenin asosining taxminan yarmini** yöqotişi mumkin.",
+      "depth": 0
+     },
+     {
+      "text": "Yangi adenin sintezi soatiga atigi **2 %** tezlikda böladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o82"
+   },
+   {
+    "type": "paragraph",
+    "text": "Şuning uçun oğir işemiya **30 daqiqa** va undan köp davom etsa, uni bartaraf qiliş hujayralar ölimining oldini oliş uçun keç bölişi mumkin. Bu miokard işemiyasida hujayra ölimining asosiy sabablaridan biri.",
+    "bid": "ch21-o83"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Yurak işemik kasalligi",
+    "id": "ch21-yurak-is-emik-kasalligi",
+    "bid": "ch21-o84"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ğarb mamlakatlarida eng köp uçraydigan ölim sababi — yetarsiz koronar qon oqimidan kelib çiqadigan **yurak işemik kasalligi**. AQŞda 65 yoş va undan katta odamlarning **~35 %** i şundan vafot etadi. Ba’zi ölimlar ötkir koronar okklyuziya yoki yurak fibrillyatsiyasidan **tösatdan**, boşqalari esa yurak nasosining asta-sekin zaiflaşişi tufayli haftalar–yillar davomida yuz beradi. Bu bobda ötkir koronar okklyuziya va miokard infarktini, 22-bobda esa surunkali yurak yetişmovçiligini körib çiqamiz.",
+    "bid": "ch21-o85"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "PHYSIOLOGIC ANATOMY OF THE CORONARY BLOOD SUPPLY",
-    "pdfPage": 253,
-    "id": "ch21-h-physiologic-anatomy-of-the-coronary-blood-supply",
-    "bid": "ch21-f33"
+    "text": "Ateroskleroz",
+    "id": "ch21-ateroskleroz",
+    "bid": "ch21-o86"
    },
    {
     "type": "paragraph",
-    "text": "**Figure 21-3** shows the heart and its coronary blood sup ply. Note that the main coronary arteries lie on the surface of the heart, and smaller arteries then penetrate from the surface into the cardiac muscle mass. It is almost entirely through these arteries that the heart receives its nutri tive blood supply. Only the inner one-tenth millimeter of the endocardial surface can obtain significant nutrition directly from the blood inside the cardiac chambers, so this source of muscle nutrition is minuscule.",
-    "pdfPage": 253,
-    "bid": "ch21-f34"
+    "text": "Koronar oqim kamayişining köp uçraydigan sababi — **ateroskleroz**. Unga genetik moyilligi bor, ortiqça vaznli yoki semiz va kam harakat qiladigan, yuqori qon bosimli va koronar tomirlar endoteliysi şikastlangan odamlarda arteriyalarning köp joyida endoteliy ostiga asta-sekin köp **xolesterin** töplanadi. Bu joylarga fibroz töqima ösib kiradi, köpinça ohaklanadi. Natijada tomir böşliğiga börtib çiqadigan va oqimni qisman yoki töliq töşadigan **aterosklerotik pilakça** hosil böladi. Pilakçalar köpinça yirik koronar arteriyalarning **birinçi bir neça santimetrida** joylaşadi.",
+    "bid": "ch21-o87"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ötkir koronar okklyuziya",
+    "id": "ch21-o-tkir-koronar-okklyuziya",
+    "bid": "ch21-o88"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ötkir okklyuziya deyarli doim allaqaçon aterosklerozi bor odamda yuz beradi; normal koronar tomirlarda deyarli uçramaydi. Ikki asosiy sabab:",
+    "bid": "ch21-o89"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Tromb.** Pilakça endoteliyni yorib qon bilan bevosita tegişganda, uning notekis yuzasiga trombotsitlar yopişadi, fibrin çökadi, eritrotsitlar uşlanib qoladi va laxta tomirni töliq bekitgunça ösadi. Ba’zan laxta uzilib, koronar daraxtning periferik şoxiga oqib borib uni tiqadi — bu **koronar emboliya**.",
+      "depth": 0
+     },
+     {
+      "text": "**Spazm.** Köp klinitsistlar koronar arteriyaning mahalliy muskul spazmi ham bölişi mumkin deb hisoblaydi — pilakça qirralari silliq muskulni ta’sirlantirişi yoki mahalliy nerv reflekslari sababli. Spazm keyin **ikkilamçi tromboz**ga olib kelişi mumkin.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o90"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-21-03",
-    "bid": "ch21-f35"
-   },
-   {
-    "type": "paragraph",
-    "text": "The _left coronary artery_ supplies mainly the anterior and left lateral portions of the left ventricle, whereas the _right coronary artery_ supplies most of the right ventricle, as well as the posterior part of the left ventricle in 80% to 90% of people.",
-    "pdfPage": 253,
-    "bid": "ch21-f36"
-   },
-   {
-    "type": "paragraph",
-    "text": "Most of the coronary venous blood flow from the left ventricular muscle returns to the right atrium of the heart by way of the _coronary sinus_, which is about 75% of the total coronary blood flow. On the other hand, most of the coronary venous blood from the right ventricu lar muscle returns through small _anterior cardiac veins_ that flow directly into the right atrium, not by way of the coronary sinus. A very small amount of coronary venous blood also flows back into the heart through very minute _thebesian veins_, which empty directly into all chambers of the heart.",
-    "pdfPage": 253,
-    "bid": "ch21-f37"
+    "imageId": "r-ch21-07",
+    "bid": "ch21-o91"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "NORMAL CORONARY BLOOD FLOW AVERAGES 5% OF CARDIAC OUTPUT",
-    "pdfPage": 253,
-    "id": "ch21-h-normal-coronary-blood-flow-averages-5-of-cardiac-output",
-    "bid": "ch21-f38"
+    "text": "Kollateral qon aylaniş",
+    "id": "ch21-kollateral-qon-aylanis",
+    "bid": "ch21-o92"
    },
    {
     "type": "paragraph",
-    "text": "The normal coronary blood flow in the resting person averages 70 ml/min/100 g of heart weight, or about 225 ml/min, which is about 4% to 5% of the total cardiac output.",
-    "pdfPage": 253,
-    "bid": "ch21-f39"
+    "text": "Sekin rivojlanadigan torayiş yoki tösatdan okklyuziyaning zarari köp jihatdan allaqaçon rivojlangan yoki okklyuziyadan keyin bir neça daqiqada oçiladigan **kollateral qon aylaniş**ga boğliq. Normal yurakda yirik koronar arteriyalar orasida katta tutaşmalar deyarli yöq, lekin diametri **20–250 mkm** li mayda arteriyalar orasida köp **anastomozlar** bor.",
+    "bid": "ch21-o93"
    },
    {
     "type": "paragraph",
-    "text": "During strenuous exercise, the heart in the young adult increases its cardiac output fourfold to sevenfold, and it pumps this blood against a higher than normal arterial pressure. Consequently, the work output of the heart under severe conditions may increase 6-fold to 9-fold. At the same time, the coronary blood flow increases 3-fold to 4-fold to supply the extra nutrients needed by the heart. This increase is not as much as the increase in workload, which means that the ratio of energy expendi ture by the heart to coronary blood flow increases. Thus, the efficiency of cardiac utilization of energy increases to make up for the relative deficiency of coronary blood supply.",
-    "pdfPage": 253,
-    "bid": "ch21-f40"
+    "text": "Yirik koronar arteriya birdan tiqilsa:",
+    "bid": "ch21-o94"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "mayda anastomozlar bir neça **soniyada** kengaya boşlaydi, lekin ulardan ötadigan oqim odatda ular endi ta’minlaşi kerak bölgan muskulni tirik saqlaş uçun zarur miqdorning **yarmidan kam**;",
+      "depth": 0
+     },
+     {
+      "text": "keyingi **8–24 soat** davomida kollaterallar deyarli kattalaşmaydi;",
+      "depth": 0
+     },
+     {
+      "text": "söng oqim oşa boşlaydi, **2–3-kunga** kelib 2 baravar böladi va köpinça **~1 oyda** normal yoki deyarli normal darajaga yetadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o95"
    },
    {
     "type": "paragraph",
-    "text": "**Figure 21-4** shows the changes in blood flow through the nutrient capillaries of the left ventricular coronary system in ml/min in the heart during systole and dias tole, as extrapolated from studies in experimental ani mals. Note from this diagram that the coronary capil lary blood flow in the left ventricle muscle falls to a low value during systole, which is opposite to flow in vascular beds elsewhere in the body. The reason for this phenom enon is strong compression of the intramuscular blood vessels by the left ventricular muscle during systolic con traction.",
-    "pdfPage": 253,
-    "lead": "Cardiac Muscle Compression Causes Phasic Changes in Coronary Blood Flow During Systole and Diastole.",
-    "pdfPageEnd": 254,
-    "anchor": "ch21-h-cardiac-muscle-compression-causes-phasic-changes-in-coronary",
-    "bid": "ch21-f41"
+    "text": "Şuning uçun zararlangan soha juda katta bölmasa, köp bemorlar deyarli töliq tiklanadi.",
+    "bid": "ch21-o96"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ateroskleroz yillar davomida **sekin** rivojlansa, kollaterallar ham bir vaqtda ösadi va odam ötkir xurujni umuman sezmasligi mumkin. Lekin oxir-oqibat skleroz kollaterallar ham qoplay olmaydigan darajaga yetadi, ba’zan kollaterallarning özida ham ateroskleroz rivojlanadi. Şunda yurak hatto normal ehtiyojni ham ta’minlay olmaydi — bu keksalarda yurak yetişmovçiligining eng köp uçraydigan sabablaridan biri.",
+    "bid": "ch21-o97"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-21-04",
-    "bid": "ch21-f42"
+    "imageId": "r-ch21-05",
+    "bid": "ch21-o98"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Miokard infarkti",
+    "id": "ch21-miokard-infarkti",
+    "bid": "ch21-o99"
    },
    {
     "type": "paragraph",
-    "text": "During diastole, the cardiac muscle relaxes and no lon ger obstructs blood flow through the left ventricular mus cle capillaries, so blood flows rapidly during all of diastole.",
-    "pdfPage": 254,
-    "bid": "ch21-f43"
+    "text": "Ötkir okklyuziyadan söng tiqilgan joydan keyingi tomirlarda oqim töxtaydi — faqat atrofdagi tomirlardan oz kollateral oqim qoladi. Qon oqimi nol yoki yurak muskulini işlatiş uçun yetmaydigan darajada kam bölgan soha **infarktlangan** deyiladi, jarayonning özi — **miokard infarkti**.",
+    "bid": "ch21-o100"
    },
    {
     "type": "paragraph",
-    "text": "Blood flow through the coronary capillaries of the right ventricle also undergoes phasic changes during the cardiac cycle but, because the force of contraction of the right ventricular muscle is far less than that of the left ventricular muscle, the inverse phasic changes are only partial, in contrast to those in the left ventricular muscle.",
-    "pdfPage": 254,
-    "bid": "ch21-f44"
+    "text": "Infarktdan keyin:",
+    "bid": "ch21-o101"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Kollateral qon oz-ozdan sohaga sizib kiradi, mahalliy tomirlar kengayadi va soha **turğun qon** bilan töliq tölib qoladi.",
+      "depth": 0
+     },
+     {
+      "text": "Muskul tolalari qondagi oxirgi kislorodni ham sarflaydi, gemoglobin töliq dezoksigenlanadi — soha **kökiş-jigarrang** tusga kiradi, tomirlar oqim yöq bölsa ham tölib körinadi.",
+      "depth": 0
+     },
+     {
+      "text": "Keyinroq tomir devorlari juda ötkazuvçan bölib suyuqlik sizadi, töqima şişadi, hujayra metabolizmi kamaygani uçun muskul hujayralari börtadi.",
+      "depth": 0
+     },
+     {
+      "text": "Deyarli qon kelmasa, bir neça **soat** içida muskul hujayralari nobud böladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o102"
    },
    {
     "type": "paragraph",
-    "text": "**Figure 215** demonstrates the special arrangement of the coronary vessels at different depths in the heart muscle, showing on the outer surface _epicardial coronary arteries_ which supply most of the muscle. Smaller intramuscular arteries derived from the epicardial arteries penetrate the mus cle, supplying the needed nutrients. Lying immediately beneath the endocardium is a plexus of _subendocardial arteries_. During systole, blood flow through the subendo cardial plexus of the left ventricle, where the intramuscu lar coronary vessels are compressed greatly by ventricular muscle contraction, tends to be reduced. However, the extra vessels of the subendocardial plexus normally com pensate for this reduction. Later in the chapter, we explain how this peculiar difference between blood flow in the epicardial and subendocardial arteries plays an important role in certain types of coronary ischemia.",
-    "pdfPage": 254,
-    "lead": "Epicardial Versus Subendocardial Coronary Blood Flow—Effect of Intramyocardial Pressure.",
-    "anchor": "ch21-h-epicardial-versus-subendocardial-coronary-blood-flow-effect-",
-    "bid": "ch21-f45"
+    "text": "Yurak muskuli tirik qoliş uçun **~1,3 ml O₂/100 g/daq** talab qiladi, tinç turgan çap qorinçaga esa normada **~8 ml O₂/100 g/daq** yetkaziladi. Demak, tinç holatdagi koronar oqimning hatto **15–30 %** i saqlansa ham muskul ölmaydi. Kollateral oqim deyarli yöq bölgan katta infarkt markazida esa muskul nobud böladi.",
+    "bid": "ch21-o103"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "CONTROL OF CORONARY BLOOD FLOW",
-    "pdfPage": 254,
-    "id": "ch21-h-control-of-coronary-blood-flow",
-    "bid": "ch21-f46"
+    "text": "Subendokardial infarkt",
+    "id": "ch21-subendokardial-infarkt",
+    "bid": "ch21-o104"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yurak taşqi qatlamlarida infarkt belgisi bölmasa ham, **subendokardial** muskul köpinça infarktlanadi. Sababi: subendokard köproq kislorod sarflaydi va sistolik qisqarişda bu yerdagi tomirlar eng qattiq siqilgani uçun qonni qiyinroq oladi. Şuning uçun yurakning istalgan sohasida qon oqimi buzilsa, zarar odatda **avval subendokardda** boşlanib, keyin epikard tomon tarqaladi.",
+    "bid": "ch21-o105"
    },
    {
     "type": "heading",
-    "level": 4,
-    "text": "Local Muscle Metabolism Is the Primary Controller of Coronary Flow",
-    "pdfPage": 254,
-    "id": "ch21-h-local-muscle-metabolism-is-the-primary-controller-of-coronar",
-    "bid": "ch21-f47"
+    "level": 2,
+    "text": "Ötkir koronar okklyuziyadan keyin ölim sabablari",
+    "id": "ch21-o-tkir-koronar-okklyuziyadan-keyin-o-lim-sabablari",
+    "bid": "ch21-o106"
    },
    {
     "type": "paragraph",
-    "text": "Blood flow through the coronary system is regulated mostly by local arteriolar vasodilation in response to the nutritional needs of cardiac muscle. That is, whenever the vigor of cardiac contraction is increased, the rate of coronary blood flow also increases. Conversely, decreased heart activity is accompanied by decreased coronary flow. This local regulation of coronary blood flow is similar to that which occurs in many other tissues of the body, espe cially in the skeletal muscles.",
-    "pdfPage": 254,
-    "bid": "ch21-f48"
-   },
-   {
-    "type": "paragraph",
-    "text": "Blood flow in the coronary ar teries usually is regulated almost exactly in proportion to the need of the cardiac musculature for oxygen. Normally, about 70% of the oxygen in the coronary arterial blood is removed as the blood flows through the heart muscle. Because not much oxygen is left, little additional oxy gen can be supplied to the heart musculature unless the coronary blood flow increases. Fortunately, the coronary blood flow increases almost in direct proportion to any additional metabolic consumption of oxygen by the heart.",
-    "pdfPage": 254,
-    "lead": "Oxygen Demand Is a Major Factor in Local Coronary Blood Flow Regulation.",
-    "anchor": "ch21-h-oxygen-demand-is-a-major-factor-in-local-coronary-blood-flow",
-    "bid": "ch21-f49"
-   },
-   {
-    "type": "paragraph",
-    "text": "The exact means whereby increased oxygen consump tion causes coronary dilation has not been determined. Many researchers have speculated that a decrease in oxy gen concentration in the heart causes vasodilator sub stances to be released from the muscle cells and that these substances dilate the arterioles. A substance with great vasodilator propensity is adenosine. In the presence of very low concentrations of oxygen in the muscle cells, a large proportion of the cell’s ATP degrades to adenosine monophosphate (AMP). Small portions of this substance are then further degraded and release adenosine to the tissue fluids of the heart muscle, with a resultant increase in local coronary blood flow. After adenosine causes vaso dilation, much of it is reabsorbed into the cardiac cells to be reused for production of ATP.",
-    "pdfPage": 254,
-    "bid": "ch21-f50"
-   },
-   {
-    "type": "paragraph",
-    "text": "Adenosine is not the only vasodilator product that has been identified; others include adenosine phosphate compounds, potassium ions, hydrogen ions, carbon diox ide, prostaglandins, and nitric oxide. The mechanisms of coronary vasodilation during increased cardiac activity have not been fully explained by adenosine. Pharmaco logic agents that block or partially block the vasodilator effect of adenosine do not completely prevent coronary vasodilation caused by increased heart muscle activity. Studies in skeletal muscle have also shown that the con tinued infusion of adenosine maintains vascular dilation for only 1 to 3 hours, yet muscle activity still dilates the local blood vessels, even when the adenosine can no lon ger dilate them. Therefore, the other vasodilator mecha nisms listed earlier should be remembered.",
-    "pdfPage": 254,
-    "bid": "ch21-f51"
+    "text": "Ötkir miokard infarktidan keyin eng köp uçraydigan ölim sabablari: (1) yurak çiqarişining kamayişi; (2) qonning öpka tomirlarida turib qolişi va öpka şişi; (3) yurak fibrillyatsiyasi; (4) ba’zan yurak yorilişi.",
+    "bid": "ch21-o107"
    },
    {
     "type": "heading",
-    "level": 4,
-    "text": "Nervous Control of Coronary Blood Flow",
-    "pdfPage": 254,
-    "id": "ch21-h-nervous-control-of-coronary-blood-flow",
-    "bid": "ch21-f52"
+    "level": 3,
+    "text": "Yurak çiqarişining kamayişi va sistolik çöziliş",
+    "id": "ch21-yurak-c-iqaris-ining-kamayis-i-va-sistolik-c-o-zilis",
+    "bid": "ch21-o108"
    },
    {
     "type": "paragraph",
-    "text": "Stimulation of the autonomic nerves to the heart can affect coronary blood flow directly and indirectly. The direct effects result from action of the nervous transmit ter substances acetylcholine from the vagus nerves and norepinephrine from the sympathetic nerves on the coro nary vessels. The indirect effects result from secondary changes in coronary blood flow caused by increased or decreased activity of the heart.",
-    "pdfPage": 254,
-    "bid": "ch21-f53"
-   },
-   {
-    "type": "paragraph",
-    "text": "The indirect effects, which are mostly opposite to the direct effects, play a far more important role in the normal control of coronary blood flow. Thus, sympathetic stimu lation, which releases norepinephrine from the sympa thetic nerves and epinephrine, as well as norepinephrine from the adrenal medullae, increases both heart rate and heart contractility and increases the rate of metabolism of the heart. In turn, the increased metabolism of the heart sets off local blood flow regulatory mechanisms for dilat ing the coronary vessels and blood flow increases approx imately in proportion to the metabolic needs of the heart muscle. In contrast, vagal stimulation, with its release of acetylcholine, slows the heart and has a slightly depressive effect on heart contractility. These effects decrease car diac oxygen consumption and, therefore, indirectly con strict the coronary arteries.",
-    "pdfPage": 254,
-    "pdfPageEnd": 255,
-    "bid": "ch21-f54"
+    "text": "Ba’zi tolalar işlamasa, boşqalari esa kuçsiz qisqarsa, qorinçaning haydaş qobiliyati mutanosib pasayadi. Lekin u köpinça kutilganidan ham köproq pasayadi — **sistolik çöziliş** tufayli: qorinçaning normal qismlari qisqarganda işemik qism (ölgan yoki şunçaki işlamayotgan) qisqariş örniga qorinça içidagi bosim ta’sirida **taşqariga börtadi**. Natijada qorinça haydaş kuçining katta qismi şu börtişga sarflanadi.",
+    "bid": "ch21-o109"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-21-05",
-    "bid": "ch21-f55"
+    "imageId": "r-ch21-08",
+    "bid": "ch21-o110"
    },
    {
     "type": "paragraph",
-    "text": "The distribution of parasympathetic (vagal) nerve fibers to the ventricular coronary system is not very great. However, the acetylcholine released by parasympa thetic stimulation has a direct effect to dilate the coronary arteries.",
-    "pdfPage": 255,
-    "lead": "Direct Effects of Nervous Stimuli on Coronary Vasculature.",
-    "anchor": "ch21-h-direct-effects-of-nervous-stimuli-on-coronary-vasculature",
-    "bid": "ch21-f56"
-   },
-   {
-    "type": "paragraph",
-    "text": "Much more extensive sympathetic innervation of the coronary vessels occurs. In Chapter 61, we see that the sympathetic transmitter substances norepinephrine and epinephrine can have vascular constrictor or vascular dilator effects, depending on the presence or absence of constrictor or dilator receptors in the blood vessel walls. The constrictor receptors are called _alpha receptors_, and the dilator receptors are called _beta receptors_. Both alpha and beta receptors exist in the coronary vessels. In gen eral, the epicardial coronary vessels have a preponderance of alpha receptors, whereas the intramuscular arteries may have a preponderance of beta receptors. Therefore, sympathetic stimulation can, at least theoretically, cause slight overall coronary constriction or dilation, but usu ally constriction. In some people, the alpha vasoconstric tor effects seem to be disproportionately severe, and these people can have vasospastic myocardial ischemia during periods of excess sympathetic drive, often with resultant anginal pain.",
-    "pdfPage": 255,
-    "bid": "ch21-f57"
-   },
-   {
-    "type": "paragraph",
-    "text": "Metabolic factors, especially myocardial oxygen con sumption, are the major controllers of myocardial blood flow. Whenever the direct effects of nervous stimulation reduce coronary blood flow, the metabolic control of cor onary flow usually overrides the direct coronary nervous effects within seconds.",
-    "pdfPage": 255,
-    "bid": "ch21-f58"
+    "text": "Yurak periferik arteriyalarga yetarli qon hayday olmasa, periferik işemiyadan yurak yetişmovçiligi va töqimalar ölimi boşlanadi. Bu holat **koronar şok**, **kardiogen şok** yoki **past yurak çiqarişi yetişmovçiligi** deyiladi (22-bob). Çap qorinçaning **40 %** dan köpi infarktlansa, kardiogen şok deyarli doim rivojlanadi; şok boşlangaç bemorlarning **70 %** dan köpi vafot etadi.",
+    "bid": "ch21-o111"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "SPECIAL FEATURES OF CARDIAC MUSCLE METABOLISM",
-    "pdfPage": 255,
-    "id": "ch21-h-special-features-of-cardiac-muscle-metabolism",
-    "bid": "ch21-f59"
+    "text": "Qonning turib qolişi va öpka şişi",
+    "id": "ch21-qonning-turib-qolis-i-va-o-pka-s-is-i",
+    "bid": "ch21-o112"
    },
    {
     "type": "paragraph",
-    "text": "The basic principles of cellular metabolism, discussed in Chapters 68 through 73, apply to cardiac muscle the same as for other tissues, but some quantitative differ ences exist. Most importantly, under resting conditions, cardiac muscle normally consumes more fatty acids than carbohydrates to supply its energy (≈ 70% of the energy is derived from fatty acids). However, as is also true of other tissues, under anaerobic or ischemic conditions, cardiac metabolism must call on anaerobic glycolysis mechanisms for energy. However, glycolysis consumes large quantities of the blood glucose and, at the same time, forms large amounts of lactic acid in the cardiac tissue. This is prob ably one of the causes of cardiac pain in cardiac ischemic conditions, as discussed later in this chapter.",
-    "pdfPage": 255,
-    "bid": "ch21-f60"
+    "text": "Yurak qonni oldinga haydamasa, u bölmaçalarda va öpka yoki katta doira tomirlarida töplanadi, kapillyar bosimi — ayniqsa öpkada — oşadi.",
+    "bid": "ch21-o113"
    },
    {
     "type": "paragraph",
-    "text": "As is true in other tissues, more than 95% of the meta bolic energy liberated from foods is used to form ATP in the mitochondria. This ATP in turn acts as the conveyer of energy for cardiac muscular contraction and other cel lular functions. In severe coronary ischemia, the ATP degrades first to adenosine diphosphate and then to AMP and adenosine. Because the cardiac muscle cell membrane is slightly permeable to adenosine, much of this agent can diffuse from the muscle cells into the circulating blood.",
-    "pdfPage": 255,
-    "bid": "ch21-f61"
-   },
-   {
-    "type": "paragraph",
-    "text": "The released adenosine is believed to be one of the substances that causes dilation of the coronary arterioles during coronary hypoxia, as discussed earlier. However, loss of adenosine also has a serious cellular consequence. Within as little as 30 minutes of severe coronary ischemia, as occurs after a myocardial infarct, about half of the adenine base can be lost from the affected cardiac mus cle cells. Furthermore, this loss can be replaced by new synthesis of adenine at a rate of only 2%/hour. Therefore, once a serious bout of coronary ischemia has persisted for 30 minutes or longer, relief of the ischemia may be too late to prevent injury and death of the cardiac cells. This is almost certainly one of the major causes of cardiac cel lular death during myocardial ischemia.",
-    "pdfPage": 255,
-    "bid": "ch21-f62"
+    "text": "Infarktdan keyingi dastlabki soatlarda venalardagi turğunlik odatda katta muammo tuğdirmaydi. Belgilar **bir neça kundan keyin** paydo böladi: kamaygan yurak çiqarişi buyrak qon oqimini kamaytiradi, buyraklar yetarli siydik çiqara olmaydi (22-bob). Qon hajmi asta-sekin köpayib, turğunlik belgilari kuçayadi. Şuning uçun dastlabki kunlarda ahvoli yaxşidek körinadigan köp bemorlarda birdan **ötkir öpka şişi** rivojlanadi va ular köpinça birinçi öpka belgilaridan keyin bir neça soatda vafot etadi.",
+    "bid": "ch21-o114"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "ISCHEMIC HEART DISEASE",
-    "pdfPage": 255,
-    "id": "ch21-h-ischemic-heart-disease",
-    "bid": "ch21-f63"
+    "text": "Fibrillyatsiya",
+    "id": "ch21-fibrillyatsiya",
+    "bid": "ch21-o115"
    },
    {
     "type": "paragraph",
-    "text": "The most common cause of death in the Western coun tries is ischemic heart disease, which results from insuf ficient coronary blood flow. About 35% of people in the United States aged 65 years and older die of this cause. Some deaths occur suddenly as a result of acute coronary occlusion or fibrillation of the heart, whereas other deaths occur slowly over a period of weeks to years as a result of progressive weakening of the heart pumping process. In this chapter, we discuss acute coronary ischemia caused by acute coronary occlusion and myocardial infarction. In Chapter 22, we discuss congestive heart failure, which is frequently caused by slowly increasing coronary ischemia and weakening of the cardiac muscle.",
-    "pdfPage": 255,
-    "bid": "ch21-f64"
+    "text": "Koronar okklyuziyadan vafot etganlarning köpida ölim tösatdan **qorinçalar fibrillyatsiyasi**dan yuz beradi. Fibrillyatsiya xavfi ayniqsa katta infarktdan keyin yuqori, lekin kiçik okklyuziyadan keyin ham bölişi mumkin. Surunkali koronar yetişmovçiligi bor ba’zi bemorlar ötkir infarktsiz ham fibrillyatsiyadan tösatdan vafot etadi.",
+    "bid": "ch21-o116"
    },
    {
     "type": "paragraph",
-    "text": "A frequent cause of diminished coronary blood flow is atherosclerosis. The atherosclerotic process is dis cussed in connection with lipid metabolism in Chapter 69. Briefly, in people who have a genetic predisposition to atherosclerosis, who are overweight or obese and have a sedentary lifestyle, or who have high blood pressure and damage to the endothelial cells of the coronary blood ves sels, large quantities of cholesterol gradually become de posited beneath the endothelium at many points in arter ies throughout the body. Gradually, these areas of deposit are invaded by fibrous tissue and frequently become calci fied. The net result is the development of atherosclerotic plaques, which actually protrude into the vessel lumens and block or partially block blood flow. A common site for development of atherosclerotic plaques is the first few centimeters of the major coronary arteries.",
-    "pdfPage": 255,
-    "lead": "Atherosclerosis Is a Major Cause of Ischemic Heart Disease.",
-    "pdfPageEnd": 256,
-    "anchor": "ch21-h-atherosclerosis-is-a-major-cause-of-ischemic-heart-disease",
-    "bid": "ch21-f65"
+    "text": "Ikki xavfli davr bor:",
+    "bid": "ch21-o117"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "infarktdan keyingi **birinçi 10 daqiqa**;",
+      "depth": 0
+     },
+     {
+      "text": "qisqa nisbiy xavfsiz davrdan söng, taxminan **1 soatdan** boşlanib yana bir neça soat davom etadigan ikkinçi qözğaluvçanlik davri.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o118"
+   },
+   {
+    "type": "paragraph",
+    "text": "Fibrillyatsiya bir neça kundan keyin ham bölişi mumkin, lekin ehtimoli kamroq.",
+    "bid": "ch21-o119"
+   },
+   {
+    "type": "paragraph",
+    "text": "Fibrillyatsiyaga moyillikni kamida tört omil oşiradi:",
+    "bid": "ch21-o120"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Kaliy yöqotiş.** Ötkir işemiyada muskul kaliyni tez yöqotadi va hujayra atrofidagi suyuqlikda K⁺ konsentratsiyasi oşadi. Tajribalarda koronar tomirlarga kaliy yuborilganda yurak muskuli qözğaluvçanligi oşib, fibrillyatsiya ehtimoli kötarilgan.",
+      "depth": 0
+     },
+     {
+      "text": "**Şikastlaniş toki.** Işemik muskul urişdan keyin membranasini töliq repolyarizatsiya qila olmaydi, uning taşqi yuzasi normal sohalarga nisbatan manfiy qoladi. Işemik sohadan normal sohaga tok oqib, patologik impulslar tuğdirişi mumkin (12-bob).",
+      "depth": 0
+     },
+     {
+      "text": "**Kuçli simpatik reflekslar.** Katta infarktda yurak arteriyalarga yetarli qon haydamaydi, bosim tuşadi va kuçli simpatik reflekslar boşlanadi — ular ham miokard qözğaluvçanligini oşiradi.",
+      "depth": 0
+     },
+     {
+      "text": "**Qorinça kengayişi.** Infarktdan zaiflaşgan qorinça haddan taşqari kengayadi: impuls ötkaziş yöli uzayadi va infarkt atrofida patologik ötkaziş yöllari paydo böladi. Bu **aylanma harakat** (re-entry) uçun şaroit yaratadi (13-bob).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o121"
    },
    {
     "type": "heading",
-    "level": 4,
-    "text": "Acute Coronary Artery Occlusion",
-    "pdfPage": 256,
-    "id": "ch21-h-acute-coronary-artery-occlusion",
-    "bid": "ch21-f66"
+    "level": 3,
+    "text": "Yurak yorilişi",
+    "id": "ch21-yurak-yorilis-i",
+    "bid": "ch21-o122"
    },
    {
     "type": "paragraph",
-    "text": "Acute occlusion of a coronary artery usually occurs in a person who already has underlying atherosclerotic coro nary heart disease but almost never occurs in a person with a normal coronary circulation. Acute occlusion can have various causes, two of which are the following: 1. \u0007The atherosclerotic plaque can cause a local blood clot called a _thrombus_ that occludes the artery. The thrombus usually occurs where the arteriosclerotic plaque has broken through the endothelium, thus coming into direct contact with the flowing blood. Because the plaque presents an unsmooth surface, blood platelets adhere to it, fibrin is deposited, and red blood cells become trapped to form a blood clot that grows until it occludes the vessel. Occasionally, the clot breaks away from its attachment on the ath erosclerotic plaque and flows to a more peripheral branch of the coronary arterial tree, where it blocks the artery at that point. A thrombus that flows along the artery in this way and occludes the vessel more distally is called a _coronary embolus._ 2. \u0007Many clinicians believe that local muscular spasm of a coronary artery also can occur. The spasm might result from direct irritation of the smooth muscle of the arterial wall by the edges of an arterioscle rotic plaque, or it might result from local nervous reflexes that cause excess coronary vascular wall contraction. The spasm may then lead to _secondary thrombosis_ of the vessel.",
-    "pdfPage": 256,
-    "bid": "ch21-f67"
+    "text": "Birinçi kunlarda işemik qismning yorilişi xavfi kam. Bir neça kundan keyin ölgan tolalar parçalana boşlaydi, devor juda yupqa bölib çöziladi. Har qisqarişda ölgan qism taşqariga tobora köproq börtadi va oxiri yurak yoriladi. Oğir infarkt kuzatuvida exokardiografiya, MRT yoki KT bilan sistolik çöziliş kuçayayotgani tekşiriladi.",
+    "bid": "ch21-o123"
    },
    {
     "type": "paragraph",
-    "text": "The degree of damage to the heart muscle caused by slowly developing atherosclerotic constriction of the coronary arteries or by sudden coronary occlusion is determined to a great extent by the degree of collateral circulation that has already developed or that can open within minutes after the occlusion. In a normal heart, almost no large communications exist among the larger coronary arteries. However, many anastomoses do exist among the smaller arteries of 20 to 250 micrometers in diameter, as shown in **Figure 21-6**.",
-    "pdfPage": 256,
-    "lead": "Lifesaving Value of Collateral Circulation in the Heart.",
-    "anchor": "ch21-h-lifesaving-value-of-collateral-circulation-in-the-heart",
-    "bid": "ch21-f68"
+    "text": "Qorinça yorilsa, qon perikard böşliğiga quyilib tez **yurak tamponadasi**ni keltirib çiqaradi: yurak taşqaridan siqiladi, qon öng bölmaçaga kira olmaydi va bemor yurak çiqarişining birdan kamayişidan vafot etadi.",
+    "bid": "ch21-o124"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ötkir miokard infarktidan tiklaniş",
+    "id": "ch21-o-tkir-miokard-infarktidan-tiklanis",
+    "bid": "ch21-o125"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Kiçik işemiya sohasida** muskul hujayralari deyarli ölmasligi mumkin, lekin muskulning bir qismi yetarli oziqlanmagani uçun vaqtinça işlamay qoladi.",
+    "bid": "ch21-o126"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Katta işemiya sohasida**:",
+    "bid": "ch21-o127"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Qon ta’minoti töliq töxtagan markazdagi tolalar **1–3 soat** içida tez nobud böladi.",
+      "depth": 0
+     },
+     {
+      "text": "Uning atrofida — qisqarmaydigan va odatda impuls ötkazmaydigan **işlamaydigan soha**.",
+      "depth": 0
+     },
+     {
+      "text": "Uning atrofida aylana böylab — yengil işemiya tufayli kuçsiz qisqarayotgan soha.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o128"
+   },
+   {
+    "type": "paragraph",
+    "text": "Katta infarktdan keyingi tiklaniş bosqiçlari:",
+    "bid": "ch21-o129"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Okklyuziyadan keyin tez orada işemik soha markazidagi tolalar ölib ketadi.",
+      "depth": 0
+     },
+     {
+      "text": "Keyingi kunlarda ölgan soha **kattalaşadi**, çunki çetdagi köp tolalar uzoq işemiyaga çiday olmaydi.",
+      "depth": 0
+     },
+     {
+      "text": "Bir vaqtda infarkt çetini ta’minlaydigan kollateral arteriyalar kattalaşadi va işlamayotgan muskulning köp qismi **tiklanadi**. Bir neça kundan 3 haftagaça işlamayotgan muskulning köpi yo qayta işlay boşlaydi, yo ölib ketadi.",
+      "depth": 0
+     },
+     {
+      "text": "Ölgan tolalar orasida **fibroz töqima** ösadi — işemiya fibroblastlar ösişini rağbatlantiradi. Ölgan muskul asta-sekin fibroz töqima bilan almaşadi.",
+      "depth": 0
+     },
+     {
+      "text": "Fibroz töqima doimiy qisqariş va sörilişga moyil, şuning uçun **çandiq** bir neça oydan bir yilgaça kiçrayişi mumkin.",
+      "depth": 0
+     },
+     {
+      "text": "Nihoyat yurakning soğlom qismlari asta-sekin **gipertrofiyalanib**, yöqolgan muskulni qisman qoplaydi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o130"
+   },
+   {
+    "type": "paragraph",
+    "text": "Infarkt oğirligiga qarab yurak bir neça oyda qisman yoki deyarli töliq tiklanadi.",
+    "bid": "ch21-o131"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-21-06",
-    "bid": "ch21-f69"
-   },
-   {
-    "type": "paragraph",
-    "text": "When a sudden occlusion occurs in one of the larger coronary arteries, the small anastomoses begin to dilate within seconds. However, the blood flow through these minute collaterals is usually less than half of that needed to keep most of the cardiac muscle alive that they now supply. The diameters of the collateral vessels do not enlarge much more for the next 8 to 24 hours. Then, however, collateral flow begins to increase, doubling by the second or third day and often reaching normal or almost normal coronary flow within about 1 month. Because of these developing collateral channels, many patients recover almost completely from various degrees of coronary occlusion when the area of muscle involved is not too large.",
-    "pdfPage": 256,
-    "bid": "ch21-f70"
-   },
-   {
-    "type": "paragraph",
-    "text": "When atherosclerosis constricts the coronary arteries slowly over a period of many years, rather than suddenly, collateral vessels can develop at the same time, while the atherosclerosis becomes more and more severe. Therefore, the person may never experience an acute episode of car diac dysfunction. Eventually, however, the sclerotic process develops beyond the limits of even the collateral blood sup ply to provide the needed blood flow, and sometimes, the collateral blood vessels themselves develop atherosclerosis. When this occurs, the heart muscle becomes severely lim ited in its work output, and the heart cannot pump even normally required amounts of blood flow. This is one of the most common causes of cardiac failure in older people.",
-    "pdfPage": 256,
-    "bid": "ch21-f71"
-   },
-   {
-    "type": "paragraph",
-    "text": "Immediately after an acute coronary occlusion, blood flow ceases in the coronary vessels beyond the occlusion, except for small amounts of collateral flow from sur rounding vessels. The area of muscle that has zero flow or so little flow that it cannot sustain cardiac muscle func tion is said to be _infarcted_. The overall process is called a _myocardial infarction_.",
-    "pdfPage": 256,
-    "bid": "ch21-f72"
-   },
-   {
-    "type": "paragraph",
-    "text": "Soon after the onset of the infarction, small amounts of collateral blood begin to infiltrate the infarcted area, which, combined with progressive dilation of local blood vessels, causes the area to become overfilled with stag nant blood. Simultaneously the muscle fibers use the last bits of the oxygen in the blood, causing the hemoglobin to become totally deoxygenated. Therefore, the infarcted area takes on a bluish-brown hue, and the blood vessels of the area appear to be engorged, despite lack of blood flow. In later stages, the vessel walls become highly permeable and leak fluid, the local muscle tissue becomes edema tous, and the cardiac muscle cells begin to swell because of diminished cellular metabolism. Within a few hours of almost no blood supply, the cardiac muscle cells die.",
-    "pdfPage": 256,
-    "pdfPageEnd": 257,
-    "bid": "ch21-f73"
-   },
-   {
-    "type": "paragraph",
-    "text": "Cardiac muscle requires about 1.3 ml of oxygen/100 g of muscle tissue/min just to remain alive. In compari son, about 8 ml oxygen/100 g are delivered to the normal resting left ventricle each minute. Therefore, if there is even 15% to 30% of normal resting coronary blood flow, the muscle will not die. In the central portion of a large infarct, however, where there is almost no collateral blood flow, the muscle does die.",
-    "pdfPage": 257,
-    "bid": "ch21-f74"
-   },
-   {
-    "type": "paragraph",
-    "text": "The subendocardial mus cle frequently becomes infarcted, even when there is no evidence of infarction in the outer surface portions of the heart. This occurs because the subendocardial muscle has a higher oxygen consumption and extra difficulty obtain ing adequate blood flow because the blood vessels in the subendocardium are intensely compressed by systolic contraction of the heart, as explained earlier. Therefore, any condition that compromises blood flow to any area of the heart usually causes damage first in the subendocardi al regions, and the damage then spreads outward toward the epicardium.",
-    "pdfPage": 257,
-    "lead": "Subendocardial Infarction.",
-    "anchor": "ch21-h-subendocardial-infarction",
-    "bid": "ch21-f75"
+    "imageId": "r-ch21-09",
+    "bid": "ch21-o132"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "CAUSES OF DEATH AFTER ACUTE CORONARY OCCLUSION",
-    "pdfPage": 257,
-    "id": "ch21-h-causes-of-death-after-acute-coronary-occlusion",
-    "bid": "ch21-f76"
+    "text": "Tinçlik nima uçun muhim: koronar \"ögirlik\"",
+    "id": "ch21-tinc-lik-nima-uc-un-muhim-koronar-o-girlik",
+    "bid": "ch21-o133"
    },
    {
     "type": "paragraph",
-    "text": "The most common causes of death after acute myocardial infarction are the following: (1) decreased cardiac output; (2) damming of blood in the pulmonary blood vessels and then death resulting from pulmonary edema; (3) fibril lation of the heart; and, occasionally (4) rupture of the heart.",
-    "pdfPage": 257,
-    "bid": "ch21-f77"
-   },
-   {
-    "type": "paragraph",
-    "text": "When some of the cardiac muscle fibers are not functioning and others are too weak to contract with great force, the overall pumping ability of the affected ventricle is proportionately depressed. The overall pump ing strength of the infarcted heart is often decreased more than one might expect because of a phenomenon called _systolic stretch_, shown in **Figure 21-7**. That is, when the normal portions of the ventricular muscle contract, the is chemic portion of the muscle, whether it is dead or simply nonfunctional, instead of contracting is forced outward by the pressure that develops inside the ventricle. Therefore, much of the pumping force of the ventricle is dissipated by bulging of the area of nonfunctional cardiac muscle.",
-    "pdfPage": 257,
-    "lead": "Decreased Cardiac Output—Systolic Stretch and Cardiac Shock.",
-    "anchor": "ch21-h-decreased-cardiac-output-systolic-stretch-and-cardiac-shock",
-    "bid": "ch21-f78"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-21-07",
-    "bid": "ch21-f79"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the heart becomes incapable of contracting with sufficient force to pump enough blood into the peripheral arterial tree, cardiac failure and death of peripheral tissues ensue as a result of peripheral ischemia. This condition, called _coronary shock, cardiogenic shock, cardiac shock,_ or _low cardiac output failure,_ is discussed more fully in the next chapter. Cardiac shock almost always occurs when more than 40% of the left ventricle is infarcted, and death occurs in more than 70% of patients once cardiac shock develops.",
-    "pdfPage": 257,
-    "bid": "ch21-f80"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the heart is not pumping blood forward, it must be damming blood in the atria and in the blood vessels of the lungs or in the systemic circulation. This leads to increased capillary pressures, particularly in the lungs.",
-    "pdfPage": 257,
-    "lead": "Damming of Blood in the Body’s Venous System.",
-    "anchor": "ch21-h-damming-of-blood-in-the-bodys-venous-system",
-    "bid": "ch21-f81"
-   },
-   {
-    "type": "paragraph",
-    "text": "Damming of blood in the veins often causes little dif ficulty during the first few hours after a myocardial infarc tion. Instead, symptoms develop a few days later because the acutely diminished cardiac output leads to diminished blood flow to the kidneys. Then, for reasons discussed in Chapter 22, the kidneys fail to excrete enough urine. This adds progressively to the total blood volume and, there fore, leads to congestive symptoms. Consequently, many patients who seemingly are getting along well during the first few days after the onset of heart failure will suddenly experience acute pulmonary edema and often will die within a few hours after the appearance of the initial pul monary symptoms.",
-    "pdfPage": 257,
-    "bid": "ch21-f82"
-   },
-   {
-    "type": "paragraph",
-    "text": "In many people who die of coronary occlusion, death occurs because of sudden ventricular fibrillation. The tendency for fibrillation to develop is especially great after a large infarction, but fibrillation can sometimes occur after small occlusions as well. Some patients with chronic coronary insufficiency die suddenly of fibrillation without having any acute infarction.",
-    "pdfPage": 257,
-    "lead": "Fibrillation of the Ventricles After Myocardial Infarction.",
-    "anchor": "ch21-h-fibrillation-of-the-ventricles-after-myocardial-infarction",
-    "bid": "ch21-f83"
-   },
-   {
-    "type": "paragraph",
-    "text": "Fibrillation is most likely to occur during two espe cially dangerous periods after coronary infarction. The first period is during the first 10 minutes after the infarc tion occurs. Then, there is a short period of relative safety, followed by a second period of cardiac irritability begin ning 1 hour or so later and lasting for another few hours. Fibrillation can also occur many days after the infarct but is less likely to occur then.",
-    "pdfPage": 258,
-    "bid": "ch21-f84"
-   },
-   {
-    "type": "paragraph",
-    "text": "At least four factors are involved in the tendency for the heart to fibrillate, as follows: 1. \u0007Acute loss of blood supply to the cardiac muscle causes rapid depletion of potassium from the ischem ic musculature. This also increases the potassium concentration in the extracellular fluids surrounding the cardiac muscle fibers. Experiments in which po tassium has been injected into the coronary system have demonstrated that an elevated extracellular po tassium concentration increases the irritability of the cardiac musculature and, therefore, its likelihood of fibrillating. 2. \u0007Ischemia of the muscle causes an _injury current_, described in Chapter 12 in relation to electrocar diograms in patients with acute myocardial infarc tion. That is, the ischemic musculature often cannot completely repolarize its membranes after a heart beat, and thus the external surface of this muscle remains negative with respect to normal cardiac muscle membrane potential elsewhere in the heart. Therefore, electric current flows from this ischemic area of the heart to the normal area and can elicit abnormal impulses, which can cause fibrillation. 3. \u0007Powerful sympathetic reflexes often develop after massive infarction, principally because the heart does not pump an adequate volume of blood into the arterial tree, which leads to reduced blood pres sure. The sympathetic stimulation also increases ir ritability of the cardiac muscle and thereby predis poses to fibrillation. 4. \u0007Cardiac muscle weakness caused by the myocardial infarction often causes the ventricle to dilate exces sively. This excessive dilation increases the pathway length for impulse conduction in the heart and frequently causes abnormal conduction pathways all the way around the infarcted area of the cardi ac muscle. Both of these effects predispose to the development of _circus movements_ because, as dis cussed in Chapter 13, excess prolongation of con duction pathways in the ventricles allows impulses to re-enter muscle that is already recovering from refractoriness, thereby initiating a circus movement cycle of new excitation and resulting in continua tion of the process.",
-    "pdfPage": 258,
-    "bid": "ch21-f85"
-   },
-   {
-    "type": "paragraph",
-    "text": "During the first day or so after an acute infarct, there is little danger of rupture of the ischemic portion of the heart, but a few days later, the dead muscle fibers begin to degenerate, and the heart wall becomes stretched very thin. When this happens, the dead muscle bulges outward to a severe degree with each heart contraction, and this systolic stretch becomes great er and greater until finally the heart ruptures. One of the methods used to assess the progress of severe myocardial infarction is to record by cardiac imaging, with echocar diography, magnetic resonance imaging (MRI), or com puted tomography (CT), whether the degree of systolic stretch is worsening.",
-    "pdfPage": 258,
-    "lead": "Rupture of Infarcted Area.",
-    "anchor": "ch21-h-rupture-of-infarcted-area",
-    "bid": "ch21-f86"
-   },
-   {
-    "type": "paragraph",
-    "text": "When a ventricle does rupture, loss of blood into the pericardial space causes rapid development of _car diac tamponade_—that is, compression of the heart from the outside by blood collecting in the pericardial cavity. Because of this compression of the heart, blood cannot flow into the right atrium, and the patient dies of suddenly decreased cardiac output.",
-    "pdfPage": 258,
-    "bid": "ch21-f87"
+    "text": "Hujayralar ölimi darajasini işemiya darajasi va yurak yuklamasi belgilaydi. Maşq, kuçli hayajon yoki çarçoqda yuklama oşib, yurak köproq kislorod talab qiladi. Bundan taşqari, işemik sohani ta’minlaydigan anastomozlar özining odatdagi sohasini ham ta’minlaşi kerak. Yurak juda faol bölganda soğlom muskul tomirlari keskin kengayadi va koronar qonning köp qismi soğlom töqimaga oqib ketadi — işemik sohaga mayda anastomozlar orqali kam qon qoladi. Bu **koronar ögirlik sindromi** deyiladi. Şuning uçun infarkt davolanişida tiklaniş davrida **töliq jismoniy tinçlik** muhim.",
+    "bid": "ch21-o134"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "STAGES OF RECOVERY FROM ACUTE MYOCARDIAL INFARCTION",
-    "pdfPage": 258,
-    "id": "ch21-h-stages-of-recovery-from-acute-myocardial-infarction",
-    "bid": "ch21-f88"
+    "text": "Tiklangandan keyingi yurak faoliyati",
+    "id": "ch21-tiklangandan-keyingi-yurak-faoliyati",
+    "bid": "ch21-o135"
    },
    {
     "type": "paragraph",
-    "text": "The upper left part of **Figure 21-8** shows the effects of acute coronary occlusion in a patient with a small area of muscle ischemia; to the right is shown a heart with a large area of ischemia. When the area of ischemia is small, little or no death of the muscle cells may occur, but part of the muscle often does become temporarily nonfunctional because of inadequate nutrition to support muscle contraction.",
-    "pdfPage": 258,
-    "bid": "ch21-f89"
+    "text": "Katta infarktdan keyin yurak ba’zan deyarli töliq tiklanadi, lekin köpinça uning haydaş qobiliyati umrbod pasaygan qoladi. Bu odam albatta nogiron yoki tinç holatda yurak çiqarişi kam degani emas: normal yurak tinç holatdagi ehtiyojdan **300–400 %** köp qon hayday oladi — bu **yurak zaxirasi**. Zaxira hatto **100 %** gaça kamaysa ham odam kundalik işlarni bajaradi, faqat oğir maşq yurakni haddan taşqari yuklaydi.",
+    "bid": "ch21-o136"
    },
    {
-    "type": "figure",
-    "imageId": "gh14-fig-21-08",
-    "bid": "ch21-f90"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the area of ischemia is large, some of the muscle fibers in the center of the area die rapidly, within 1 to 3 hours, where there is total cessation of coronary blood supply. Immediately around the dead area is a nonfunc tional area, with failure of contraction and usually failure of impulse conduction. Then, extending circumferentially around the nonfunctional area, is an area that is still con tracting but only weakly because of mild ischemia.",
-    "pdfPage": 258,
-    "bid": "ch21-f91"
+    "type": "heading",
+    "level": 2,
+    "text": "Koronar kasallikda oğriq: stenokardiya",
+    "id": "ch21-koronar-kasallikda-og-riq-stenokardiya",
+    "bid": "ch21-o137"
    },
    {
     "type": "paragraph",
-    "text": "In the lower part of **Figure 21-8**, the various stages of recovery after a large myocardial infarction are shown. Shortly af ter the occlusion, the muscle fibers in the center of the ischemic area die. Then, during the ensuing days, this area of dead fibers enlarges because many of the marginal fibers finally succumb to the prolonged ischemia. At the same time, because of the enlargement of collateral arte rial channels supplying the outer rim of the infarcted area, much of the nonfunctional muscle recovers. After a few days to 3 weeks, most of the nonfunctional muscle be comes functional again or dies. In the meantime, fibrous tissue begins developing among the dead fibers because ischemia can stimulate growth of fibroblasts and pro mote development of greater than normal quantities of fibrous tissue. Therefore, the dead muscle tissue is gradu ally replaced by fibrous tissue. Then, because it is a general property of fibrous tissue to undergo progressive contrac tion and dissolution, the fibrous scar may grow smaller over a period of several months to a year.",
-    "pdfPage": 258,
-    "lead": "Replacement of Dead Muscle by Scar Tissue.",
-    "pdfPageEnd": 259,
-    "anchor": "ch21-h-replacement-of-dead-muscle-by-scar-tissue",
-    "bid": "ch21-f92"
+    "text": "Odatda odam yuragini \"sezmaydi\", lekin işemik yurak muskuli köpinça oğriq — ba’zan juda kuçli oğriq beradi. Uning aniq sababi noma’lum. Taxmin qilinişiça, işemik muskuldan **sut kislotasi** kabi kislotali moddalar yoki **gistamin**, **kininlar**, hujayra proteolitik fermentlari ajraladi; sekin koronar oqim ularni tez olib keta olmaydi. Ularning yuqori konsentratsiyasi yurak muskulidagi oğriq nerv uçlarini qözğatadi, impulslar sezuvçi afferent tolalar orqali MNT ga boradi.",
+    "bid": "ch21-o138"
    },
    {
     "type": "paragraph",
-    "text": "Finally, the normal areas of the heart gradually hyper trophy to compensate, at least partially, for the lost dead cardiac musculature. By these means, the heart recov ers partially or almost completely within a few months, depending on the severity of the infarction and cardiac tissue death.",
-    "pdfPage": 259,
-    "bid": "ch21-f93"
+    "text": "Koronar arteriyalari asta-sekin torayayotgan köp odamlarda yurak yuklamasi mavjud koronar oqimga nisbatan haddan oşganda **stenokardiya** (angina pectoris) paydo böladi:",
+    "bid": "ch21-o139"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Oğriq odatda töş suyağining yuqori qismi ostida, yurak ustida seziladi.",
+      "depth": 0
+     },
+     {
+      "text": "U köpinça tananing uzoq yuza sohalariga — asosan **çap qöl** va **çap yelka**ga, şuningdek **böyin** va hatto **yuzning bir tomoni**ga tarqaladi. Sababi: embrionda yurak ham, qöllar ham böyin sohasidan rivojlanadi, şuning uçun ular oğriq tolalarini orqa miyaning bir xil segmentlaridan oladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o140"
    },
    {
     "type": "paragraph",
-    "text": "The degree of cardiac cellular death is determined by the de gree of ischemia and workload on the heart muscle. When the workload is greatly increased, such as during exercise, in severe emotional strain, or as a result of fatigue, the heart needs increased oxygen and other nutrients for sustaining its life. Furthermore, anastomotic blood ves sels that supply blood to ischemic areas of the heart must also still supply the areas of the heart that they normally supply. When the heart becomes excessively active, the vessels of the normal musculature become greatly di lated. This dilation allows most of the blood flowing into the coronary vessels to flow through the normal muscle tissue, thus leaving little blood to flow through the small anastomotic channels into the ischemic area. As a result, the ischemic condition worsens, a condition called the _coronary steal syndrome_. Consequently, an important fac tor in the treatment of a patient with myocardial infarc tion is observance of absolute body rest during the recov ery process.",
-    "pdfPage": 259,
-    "lead": "Value of Rest in Treating Myocardial Infarction.",
-    "anchor": "ch21-h-value-of-rest-in-treating-myocardial-infarction",
-    "bid": "ch21-f94"
+    "text": "Surunkali stenokardiyali köp odamlar maşqda yoki yurak metabolizmini oşiruvçi, yoxud simpatik signallar bilan koronar tomirlarni vaqtinça toraytiruvçi hayajonda oğriq sezadi. Sovuq va töla oşqozon ham yurak yuklamasini oşirib oğriqni kuçaytiradi. Oğriq odatda bir neça **daqiqa** davom etadi; ba’zi bemorlarda işemiya şunça oğir va uzoqki, oğriq doimiy böladi. Oğriq köpinça **kuydiruvçi, bosuvçi, siquvçi** deb tasvirlanadi va bemorni barça keraksiz harakatni töxtatişga majbur qiladi.",
+    "bid": "ch21-o141"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "HEART FUNCTION AFTER RECOVERY FROM MYOCARDIAL INFARCTION",
-    "pdfPage": 259,
-    "id": "ch21-h-heart-function-after-recovery-from-myocardial-infarction",
-    "bid": "ch21-f95"
+    "text": "Dori bilan davolaş",
+    "id": "ch21-dori-bilan-davolas",
+    "bid": "ch21-o142"
    },
    {
-    "type": "paragraph",
-    "text": "Occasionally, a heart that has recovered from a large myocardial infarction returns almost to full functional capability, but more frequently, its pumping capability is permanently decreased below that of a healthy heart. This does not mean that the person is necessarily a car diac invalid or that the resting cardiac output is depressed below normal because the normal heart is capable of pumping 300% to 400% more blood per minute than the body requires during rest—that is, a normal person has a",
-    "pdfPage": 259,
-    "bid": "ch21-f96"
-   },
-   {
-    "type": "paragraph",
-    "text": "_cardiac reserve_ of 300% to 400%. Even when the cardiac reserve is reduced to as little as 100%, the person can still perform most normal daily activities but not strenuous exercise, which would overload the heart.",
-    "pdfPage": 259,
-    "bid": "ch21-f97"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "PAIN IN CORONARY HEART DISEASE",
-    "pdfPage": 259,
-    "id": "ch21-h-pain-in-coronary-heart-disease",
-    "bid": "ch21-f98"
-   },
-   {
-    "type": "paragraph",
-    "text": "Normally, a person cannot “feel” the heart, but isch emic cardiac muscle often does cause a pain sensation that is sometimes severe. Exactly what causes this pain is not known, but it is believed that ischemia causes the muscle to release acidic substances such as lactic acid or other pain-promoting products, such as his tamine, kinins, or cellular proteolytic enzymes, which are not removed rapidly enough by the slowly moving coronary blood flow. The high concentrations of these abnormal products then stimulate pain nerve endings in the cardiac muscle, sending pain impulses through sensory afferent nerve fibers into the central nervous system.",
-    "pdfPage": 259,
-    "bid": "ch21-f99"
-   },
-   {
-    "type": "paragraph",
-    "text": "In most people who sustain progressive constriction of their coronary arter ies, cardiac pain, called _angina pectoris,_ begins to appear whenever the load on the heart becomes too great in re lation to the available coronary blood flow. This pain is usually felt beneath the upper sternum over the heart. In addition, the pain is often referred to distant surface areas of the body, usually to the left arm and left shoulder but also frequently to the neck and even to the side of the face. The reason for this distribution of pain is that during embryonic life, the heart originates in the neck, as do the arms. Therefore, both the heart and these surface areas of the body receive pain nerve fibers from the same spinal cord segments.",
-    "pdfPage": 259,
-    "lead": "Angina Pectoris (Cardiac Pain).",
-    "anchor": "ch21-h-angina-pectoris-cardiac-pain",
-    "bid": "ch21-f100"
-   },
-   {
-    "type": "paragraph",
-    "text": "Most people who have chronic angina pectoris feel pain when they exercise or when they experience emo tions that increase metabolism of the heart or temporar ily constrict the coronary vessels because of sympathetic vasoconstrictor nerve signals. Anginal pain is also exac erbated by cold temperatures or by having a full stom ach, both of which increase the workload of the heart. The pain usually lasts for only a few minutes. However, some patients have such severe and lasting ischemia that the pain is present all the time. The pain is frequently described as hot, pressing, and constricting and is of such quality that it usually makes the patient stop all unneces sary body activity.",
-    "pdfPage": 259,
-    "bid": "ch21-f101"
-   },
-   {
-    "type": "paragraph",
-    "text": "Several vasodilator drugs, when ad ministered during an acute anginal attack, can often provide immediate relief from the pain. Commonly used short-acting vasodilators are _nitroglycerin_ and other _ni trate drugs_. Other drugs, such as angiotensin-converting enzyme inhibitors, angiotensin receptor blockers, calci um channel blockers, and _ranolazine_, may be beneficial in treating chronic stable angina pectoris.",
-    "pdfPage": 259,
-    "lead": "Drug Treatment.",
-    "anchor": "ch21-h-drug-treatment",
-    "bid": "ch21-f102"
-   },
-   {
-    "type": "paragraph",
-    "text": "Another class of drugs used for the prolonged treat ment of angina pectoris is the _beta blockers_, such as _pro pranolol_. These drugs block sympathetic beta-adrenergic receptors, which prevents sympathetic enhancement of heart rate and cardiac metabolism during exercise or emotional episodes. Therefore, therapy with a beta blocker decreases the need of the heart for extra meta bolic oxygen during stressful conditions. For obvious rea sons, this therapy can also reduce the number of anginal attacks, as well as their severity.",
-    "pdfPage": 260,
-    "bid": "ch21-f103"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Ötkir xurujda qisqa ta’sirli vazodilatatorlar — **nitroglitserin** va boşqa **nitratlar** oğriqni tez qoldiradi.",
+      "depth": 0
+     },
+     {
+      "text": "Surunkali barqaror stenokardiyada AAF ingibitorlari, angiotenzin retseptorlari blokatorlari, kalsiy kanallari blokatorlari va **ranolazin** foydali bölişi mumkin.",
+      "depth": 0
+     },
+     {
+      "text": "Uzoq davolaşda **β-blokatorlar** (masalan, **propranolol**) işlatiladi: ular simpatik β-adrenoretseptorlarni bloklab, maşq yoki hayajonda yurak urişi va metabolizmining oşişiga yöl qöymaydi. Natijada stress paytida yurakning qöşimça kislorodga ehtiyoji kamayadi, xurujlar soni va oğirligi kamayadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o143"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "SURGICAL TREATMENT OF CORONARY ARTERY DISEASE",
-    "pdfPage": 260,
-    "id": "ch21-h-surgical-treatment-of-coronary-artery-disease",
-    "bid": "ch21-f104"
+    "text": "Jarrohlik va kateter usullari",
+    "id": "ch21-jarrohlik-va-kateter-usullari",
+    "bid": "ch21-o144"
    },
    {
     "type": "paragraph",
-    "text": "In many patients with coronary ischemia, the constricted areas of the coronary arteries are located at only a few discrete points blocked by atherosclerotic disease, and the coronary vessels elsewhere are normal or almost normal. In the 1960s, a surgical pro cedure called _aortic-coronary bypass_ or _coronary artery by pass grafting_ (CABG) was developed, in which a section of a subcutaneous vein is removed from an arm or leg and then grafted from the root of the aorta to the side of a peripheral coronary artery beyond the atherosclerotic blockage point. One to five such grafts are usually performed, each of which supplies a peripheral coronary artery beyond a block.",
-    "pdfPage": 260,
-    "lead": "Aortic-Coronary Bypass Surgery.",
-    "anchor": "ch21-h-aortic-coronary-bypass-surgery",
-    "bid": "ch21-f105"
+    "text": "Köp bemorlarda koronar arteriyalar faqat bir neça çeklangan joyda torayadi, qolgan qismi normal yoki deyarli normal.",
+    "bid": "ch21-o145"
    },
    {
     "type": "paragraph",
-    "text": "Anginal pain is relieved in most patients after coro nary bypass surgery. Also, in patients whose hearts have not become too severely damaged before the operation, the coronary bypass procedure may provide the patient with normal life expectancy. If the heart has already been severely damaged, however, the bypass procedure may be of little value.",
-    "pdfPage": 260,
-    "bid": "ch21-f106"
+    "text": "**Aortokoronar şuntlaş** (1960-yillardan): qöl yoki oyoqdan teri osti venasining bir böligi olinib, aorta ildizidan tiqilgan joydan keyingi koronar arteriya yoniga tikiladi. Odatda **1–5** ta şunt qöyiladi. Köp bemorlarda stenokardiya yöqoladi; operatsiyadan oldin yuragi juda şikastlanmagan bemorlarda umr davomiyligi normal bölişi mumkin. Yurak allaqaçon oğir şikastlangan bölsa, şuntlaşning foydasi kam.",
+    "bid": "ch21-o146"
    },
    {
     "type": "paragraph",
-    "text": "Since the 1980s, a procedure has been used to open partially blocked coronary vessels be fore they become totally occluded. This procedure, called _coronary artery angioplasty,_ is performed as follows. A small balloon-tipped catheter, about 1 millimeter in diam eter, is passed under radiographic guidance into the coro nary system and pushed through the partially occluded artery until the balloon portion of the catheter straddles the partially occluded point. The balloon is then inflated with high pressure, which stretches the diseased artery markedly. After this procedure is performed, the blood flow through the vessel often increases 3-fold to 4-fold, and more than 75% of patients who undergo the proce dure are relieved of the coronary ischemic symptoms for at least several years, although many of the patients still eventually require coronary bypass surgery.",
-    "pdfPage": 260,
-    "lead": "Coronary Angioplasty.",
-    "anchor": "ch21-h-coronary-angioplasty",
-    "bid": "ch21-f107"
+    "text": "**Koronar angioplastika** (1980-yillardan) — qisman tiqilgan tomirlarni töliq bekilişidan oldin oçiş: diametri **~1 mm** li uçida ballon bölgan kateter rentgen nazoratida koronar tizimga kiritiladi va ballon toraygan joyga keltiriladi. Ballon yuqori bosim bilan şişirilib, kasal arteriyani kuçli kengaytiradi. Söng tomirdan oqim köpinça **3–4 marta** oşadi va bemorlarning **75 %** dan köpida işemiya belgilari kamida bir neça yil yöqoladi; lekin köplari baribir keyinroq şuntlaşga muhtoj böladi.",
+    "bid": "ch21-o147"
    },
    {
     "type": "paragraph",
-    "text": "Small stainless steel mesh tubes called _stents_ are sometimes placed inside a coronary artery dilated by angioplasty to hold the artery open, thus preventing its restenosis. Within a few weeks after the stent is placed in the coronary artery, the endothelium usually grows over the metal surface of the stent, allowing blood to flow smoothly through the stent. However, reclosure",
-    "pdfPage": 260,
-    "bid": "ch21-f108"
+    "text": "**Stentlar** — zanglamaydigan pöllatdan mayda tör naylar; angioplastikadan keyin arteriyani oçiq uşlab turiş uçun qöyiladi. Bir neça hafta içida endoteliy stent yuzasini qoplaydi. Lekin bemorlarning **25–40 %** ida, köpinça **6 oy** içida, tomir qayta torayadi (**restenoz**) — sababi yangi endoteliy ostida çandiq töqimaning ortiqça ösişi. **Dori çiqaruvçi stentlar** buning oldini olişga yordam beradi. Tajribada lazer kabi yangi usullar ham sinalmoqda: kateter uçidan yuborilgan lazer nuri pilakçani arteriya devorining qolgan qismini deyarli şikastlamay eritadi.",
+    "bid": "ch21-o148"
    },
    {
-    "type": "paragraph",
-    "text": "(restenosis) of the blocked coronary artery occurs in about 25% to 40% of patients treated with angioplasty, often within 6 months of the initial procedure. Resteno sis is usually due to the excessive formation of scar tissue that develops underneath the healthy new endothelium that has grown over the stent. Stents that slowly release drugs (drug-eluting stents) may help prevent the exces sive growth of scar tissue.",
-    "pdfPage": 260,
-    "bid": "ch21-f109"
+    "type": "heading",
+    "level": 2,
+    "text": "Xulosa",
+    "id": "ch21-xulosa",
+    "bid": "ch21-o149"
    },
    {
-    "type": "paragraph",
-    "text": "Newer procedures for opening atherosclerotic coro nary arteries are constantly in experimental development. One of these procedures uses a laser beam from the tip of a coronary artery catheter aimed at the atherosclerotic lesion. The laser literally dissolves the lesion without sub stantially damaging the remainder of the arterial wall.",
-    "pdfPage": 260,
-    "bid": "ch21-f110"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Tinç holatda muskul qon oqimi 3–4 ml/daq/100 g; oğir maşqda 25–50 marta oşadi. Qisqariş paytida tomirlar siqilib oqim kamayadi.",
+      "depth": 0
+     },
+     {
+      "text": "Muskul oqimini asosan mahalliy omillar (O₂ kamayişi, adenozin, K⁺, ATF, sut kislotasi, CO₂) boşqaradi; simpatik nervlar uni kamaytira oladi.",
+      "depth": 0
+     },
+     {
+      "text": "Maşqda: simpatik faollaşiş (yurak kuçayadi, muskulsiz sohalar tomirlari torayadi, venalar qisqaradi), bosim 20–80 mm sim. ust. oşadi, yurak çiqarişi 4–7 marta oşadi.",
+      "depth": 0
+     },
+     {
+      "text": "Ikki egri tahlili: yurak egri çiziği kötariladi, Psf 30 gaça oşadi, venoz qaytişga qarşilik kamayadi; öng bölmaça bosimi deyarli özgarmaydi.",
+      "depth": 0
+     },
+     {
+      "text": "Koronar oqim ~225 ml/daq (yurak çiqarişining 4–5 %); çap qorinçada sistolada kamayadi, diastolada oşadi; subendokard eng zaif.",
+      "depth": 0
+     },
+     {
+      "text": "Koronar oqimni asosan metabolizm (O₂ sarfi, adenozin) boşqaradi; nervlarning bilvosita ta’siri töğridan-töğri ta’siridan muhimroq.",
+      "depth": 0
+     },
+     {
+      "text": "Ateroskleroz, tromb yoki spazm ötkir okklyuziyaga olib keladi; kollaterallar ~1 oyda tiklanadi.",
+      "depth": 0
+     },
+     {
+      "text": "Infarktdan keyingi ölim sabablari: kam yurak çiqarişi (sistolik çöziliş, kardiogen şok), öpka şişi, fibrillyatsiya, yurak yorilişi.",
+      "depth": 0
+     },
+     {
+      "text": "Stenokardiya — işemik muskul metabolitlari oğriği; nitratlar, β-blokatorlar, şuntlaş, angioplastika va stentlar bilan davolanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o150"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Özingizni tekşiring",
+    "id": "ch21-o-zingizni-teks-iring",
+    "bid": "ch21-o151"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Tinç holatda va oğir maşqda skelet muskuli qon oqimi qança?",
+      "depth": 0
+     },
+     {
+      "text": "Ritmik maşqda qisqariş paytida muskul qon oqimi nima uçun kamayadi?",
+      "depth": 0
+     },
+     {
+      "text": "Muskul qon oqimini oşiruvçi mahalliy omillarni sanab bering.",
+      "depth": 0
+     },
+     {
+      "text": "Adrenalin va noradrenalin muskul tomirlariga qanday farqli ta’sir qiladi va nima uçun?",
+      "depth": 0
+     },
+     {
+      "text": "Maşqda koronar va miya tomirlari simpatik torayişdan nima uçun deyarli xoli?",
+      "depth": 0
+     },
+     {
+      "text": "Nima uçun oz muskul bilan taranglikda işlaganda bosim butun tana maşqidagidan köp oşadi?",
+      "depth": 0
+     },
+     {
+      "text": "Oğir maşqda venoz qaytiş egri çiziği qanday özgaradi?",
+      "depth": 0
+     },
+     {
+      "text": "Normal koronar qon oqimi qança va u yurak çiqarişining neça foizi?",
+      "depth": 0
+     },
+     {
+      "text": "Çap qorinçada koronar oqim nima uçun sistolada kamayadi?",
+      "depth": 0
+     },
+     {
+      "text": "Adenozin koronar oqimni qanday oşiradi?",
+      "depth": 0
+     },
+     {
+      "text": "Simpatik qözğalişning koronar tomirlarga töğridan-töğri va bilvosita ta’siri qanday?",
+      "depth": 0
+     },
+     {
+      "text": "Nima uçun 30 daqiqadan uzoq işemiya hujayralarni qaytmas şikastlaydi?",
+      "depth": 0
+     },
+     {
+      "text": "Kollateral qon oqimi okklyuziyadan keyin qanday tiklanadi?",
+      "depth": 0
+     },
+     {
+      "text": "Infarktdan keyin fibrillyatsiyaga moyillik oşişining tört sababini ayting.",
+      "depth": 0
+     },
+     {
+      "text": "Stenokardiya oğriği nima uçun çap qöl va yelkaga tarqaladi?",
+      "depth": 0
+     }
+    ],
+    "bid": "ch21-o152"
    }
   ]
  },
  "glossary": [
   {
-   "id": "ch21-t-mahalliy-metabolik-nazorat",
-   "termUz": "mahalliy metabolik nazorat",
-   "original": null,
-   "contextUz": "Muşak va yurak (koronar) qon oqimi asosan mahalliy metabolik nazorat bilan boşqariladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-tetanik-qisqaris",
+   "termUz": "tetanik qisqariş",
+   "original": "tetanic contraction",
+   "contextUz": "Muskulning uzluksiz kuçli qisqarişi."
   },
   {
-   "id": "ch21-t-nazorat",
-   "termUz": "Nazorat",
-   "original": null,
-   "contextUz": "Nazorat: Asosiy omil — O₂ ning kamayişi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-o-ning-kamayishi",
-   "termUz": "O₂ ning kamayişi",
-   "original": null,
-   "contextUz": "Nazorat: Asosiy omil — O₂ ning kamayişi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-nerv-nazorati",
-   "termUz": "Nerv nazorati",
-   "original": null,
-   "contextUz": "Nerv nazorati: Simpatik vazokonstriktorlar (noradrenalin) tinç muşak oqimini 1/2–1/3 gaça kamaytira oladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-yurak",
-   "termUz": "Yurak",
-   "original": null,
-   "contextUz": "Yurak: uriş tezligi va qisqariş kuçi oşadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-arteriolalar",
-   "termUz": "Arteriolalar",
-   "original": null,
-   "contextUz": "Arteriolalar: faol muşaklardan taşqari hammasi torayadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-venalar-va-sigimli-tomirlar",
-   "termUz": "Venalar va siğimli tomirlar",
-   "original": null,
-   "contextUz": "Venalar va siğimli tomirlar: kuçli qisqaradi, örtaça sistemik töliş bosimi (Psf) oşadi va venoz qaytiş köpayadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-nega-muhim",
-   "termUz": "Nega muhim",
-   "original": null,
-   "contextUz": "Nega muhim: Bosim kötarilmasa, maksimal stimulyatsiyada muşak oqimi atigi ~8 marta oşadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-20-l-min",
-   "termUz": ">20 l/min",
-   "original": null,
-   "contextUz": "Haqiqiy maşqda butun tana muşaklaridagi oqim tinç holatdagi ~1 l/min dan >20 l/min gaça oşadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-grafik-tahlil-a-nuqtadan-b-ga",
-   "termUz": "Grafik tahlil (A nuqtadan B ga)",
-   "original": null,
-   "contextUz": "Grafik tahlil (A nuqtadan B ga): Yurak çiqarişi egri çiziği kötariladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-yurak-chiqarishi-egri-chizigi-kotariladi",
-   "termUz": "Yurak çiqarişi egri çiziği kötariladi.",
-   "original": null,
-   "contextUz": "Grafik tahlil (A nuqtadan B ga): Yurak çiqarişi egri çiziği kötariladi. Simpatik ta’sir uriş tezligini 170–190/min gaça, qisqariş kuçini 2 martagaça oşiradi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-venoz-qaytish-egri-chizigi-kotariladi",
-   "termUz": "Venoz qaytiş egri çiziği kötariladi.",
-   "original": null,
-   "contextUz": "Venoz qaytiş egri çiziği kötariladi. Normal egri çiziq platosi atigi ~6 l/min.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-30-mm-hg",
-   "termUz": "30 mm Hg",
-   "original": null,
-   "contextUz": "Ikki özgariş uni oşiradi: Psf 7 dan 30 mm Hg gaça kötariladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-anatomiya",
-   "termUz": "Anatomiya",
-   "original": null,
-   "contextUz": "Anatomiya: Asosiy koronar arteriyalar yurak yuzasida joylaşgan, mayda tarmoqlari muşak içiga kiradi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-chap-koronar-arteriya",
-   "termUz": "Çap koronar arteriya",
-   "original": null,
-   "contextUz": "Çap koronar arteriya çap qorinçaning old va çap yon qismini ta’minlaydi (oldingi tuşuvçi va aylanma tarmoqlar).",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-ong-koronar-arteriya",
-   "termUz": "Öng koronar arteriya",
-   "original": null,
-   "contextUz": "Öng koronar arteriya öng qorinçaning köp qismini, 80–90% odamda çap qorinçaning orqa qismini ham ta’minlaydi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-venoz-qaytish",
-   "termUz": "Venoz qaytiş",
-   "original": null,
-   "contextUz": "Venoz qaytiş: Çap qorinça qoni koronar sinus orqali qaytadi (umumiy koronar oqimning ~75%).",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-koronar-sinus",
-   "termUz": "koronar sinus",
-   "original": null,
-   "contextUz": "Venoz qaytiş: Çap qorinça qoni koronar sinus orqali qaytadi (umumiy koronar oqimning ~75%).",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-tebeziy-venalari",
-   "termUz": "Tebeziy venalari",
-   "original": null,
-   "contextUz": "Ozgina qism Tebeziy venalari orqali yurakning barça kameralariga quyiladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-normal-oqim",
-   "termUz": "Normal oqim",
-   "original": null,
-   "contextUz": "Normal oqim: Tinç holatda 70 ml/min/100 g (~225 ml/min), ya’ni yurak çiqarişining 4–5%.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-fazali-oqim",
-   "termUz": "Fazali oqim",
-   "original": null,
-   "contextUz": "Fazali oqim: Çap qorinçada koronar oqim sistolada kamayadi (muşak tomirlarni siqadi) va diastolada oşadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-sistolada-kamayadi",
-   "termUz": "sistolada kamayadi",
-   "original": "mushak tomirlarni siqadi",
-   "contextUz": "Fazali oqim: Çap qorinçada koronar oqim sistolada kamayadi (muşak tomirlarni siqadi) va diastolada oşadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-diastolada-oshadi",
-   "termUz": "diastolada oşadi",
-   "original": null,
-   "contextUz": "Fazali oqim: Çap qorinçada koronar oqim sistolada kamayadi (muşak tomirlarni siqadi) va diastolada oşadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-epikardial-va-subendokardial-oqim",
-   "termUz": "Epikardial va subendokardial oqim",
-   "original": null,
-   "contextUz": "Epikardial va subendokardial oqim: Epikardial arteriyalardan muşak içi arteriyalari çiqadi, endokard ostida esa subendokardial çigal bor.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-subendokardni",
-   "termUz": "subendokardni",
-   "original": null,
-   "contextUz": "Şu sababli işemiya birinçi navbatda subendokardni zararlaydi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-asosiy-omil-o-ehtiyoji",
-   "termUz": "Asosiy omil — O₂ ehtiyoji.",
-   "original": null,
-   "contextUz": "Asosiy omil — O₂ ehtiyoji. Tinç holatda ham koronar arterial qondagi O₂ ning ~70% i olinadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-vazodilatator",
+   "termUz": "vazodilatator",
+   "original": "vasodilator",
+   "contextUz": "Tomirlarni kengaytiruvçi modda."
   },
   {
    "id": "ch21-t-adenozin",
    "termUz": "adenozin",
-   "original": null,
-   "contextUz": "O₂ kamaysa ATP → AMP → adenozin hosil böladi va arteriolalar kengayadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "adenosine",
+   "contextUz": "ATF parçalanişidan hosil böladigan kuçli mahalliy vazodilatator."
   },
   {
-   "id": "ch21-t-nerv-tasiri",
-   "termUz": "Nerv ta’siri",
-   "original": null,
-   "contextUz": "Nerv ta’siri: Bilvosita ta’sir asosiy.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-simpatik-vazokonstriktor-nervlar",
+   "termUz": "simpatik vazokonstriktor nervlar",
+   "original": "sympathetic vasoconstrictor nerves",
+   "contextUz": "Noradrenalin ajratib tomirlarni toraytiruvçi nerv tolalari."
   },
   {
-   "id": "ch21-t-bilvosita-tasir-asosiy",
-   "termUz": "Bilvosita ta’sir asosiy.",
-   "original": null,
-   "contextUz": "Nerv ta’siri: Bilvosita ta’sir asosiy. Simpatik qözğaliş yurak işini oşiradi, metabolizm köpayadi va koronar tomirlar kengayadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-α-adrenoretseptor",
+   "termUz": "α-adrenoretseptor",
+   "original": "alpha-adrenergic receptor",
+   "contextUz": "Tomirlarni toraytiruvçi adrenoretseptor."
   },
   {
-   "id": "ch21-t-bevosita-tasir",
-   "termUz": "Bevosita ta’sir",
-   "original": null,
-   "contextUz": "Bevosita ta’sir: Atsetilxolin koronar tomirlarni kengaytiradi, lekin vagus tolalari kam.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-β-adrenoretseptor",
+   "termUz": "β-adrenoretseptor",
+   "original": "beta-adrenergic receptor",
+   "contextUz": "Tomirlarni kengaytiruvçi (yurakda qözğatuvçi) adrenoretseptor."
   },
   {
-   "id": "ch21-t-vazospastik-ishemiya",
-   "termUz": "vazospastik işemiya",
-   "original": null,
-   "contextUz": "Ba’zi odamlarda α-ta’sir haddan taşqari kuçli bölib, vazospastik işemiya va stenokardiyaga olib keladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-vazomotor-markaz",
+   "termUz": "vazomotor markaz",
+   "original": "vasomotor center",
+   "contextUz": "Simpatik tonusni boşqaruvçi uzunçoq miya markazi."
   },
   {
-   "id": "ch21-t-yog-kislotalaridan",
-   "termUz": "yoğ kislotalaridan",
-   "original": null,
-   "contextUz": "Tinç holatda energiyaning ~70% i yoğ kislotalaridan olinadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-koronar-qon-aylanis",
+   "termUz": "koronar qon aylaniş",
+   "original": "coronary circulation",
+   "contextUz": "Yurak muskulini qon bilan ta’minlaydigan tomirlar tizimi."
+  },
+  {
+   "id": "ch21-t-c-ap-koronar-arteriya",
+   "termUz": "çap koronar arteriya",
+   "original": "left coronary artery",
+   "contextUz": "Çap qorinçaning old va yon qismlarini ta’minlovçi arteriya."
+  },
+  {
+   "id": "ch21-t-oldingi-qorinc-alararo-arteriya",
+   "termUz": "oldingi qorinçalararo arteriya",
+   "original": "left anterior descending artery",
+   "contextUz": "Çap koronar arteriyaning old egatda yotuvçi şoxi."
+  },
+  {
+   "id": "ch21-t-aylanma-arteriya",
+   "termUz": "aylanma arteriya",
+   "original": "circumflex artery",
+   "contextUz": "Çap koronar arteriyaning toj egati böylab boruvçi şoxi."
+  },
+  {
+   "id": "ch21-t-o-ng-koronar-arteriya",
+   "termUz": "öng koronar arteriya",
+   "original": "right coronary artery",
+   "contextUz": "Öng qorinça va çap qorinça orqa qismini ta’minlovçi arteriya."
+  },
+  {
+   "id": "ch21-t-koronar-sinus",
+   "termUz": "koronar sinus",
+   "original": "coronary sinus",
+   "contextUz": "Yurak venalarini yiğib öng bölmaçaga quyuvçi vena."
+  },
+  {
+   "id": "ch21-t-old-yurak-venalari",
+   "termUz": "old yurak venalari",
+   "original": "anterior cardiac veins",
+   "contextUz": "Öng qorinçadan qonni töğridan-töğri öng bölmaçaga olib boruvçi venalar."
+  },
+  {
+   "id": "ch21-t-tebeziy-venalari",
+   "termUz": "Tebeziy venalari",
+   "original": "thebesian veins",
+   "contextUz": "Yurak bölmalariga töğridan-töğri oçiladigan mitti venalar."
+  },
+  {
+   "id": "ch21-t-epikardial-arteriyalar",
+   "termUz": "epikardial arteriyalar",
+   "original": "epicardial arteries",
+   "contextUz": "Yurak yuzasida yotuvçi koronar arteriyalar."
+  },
+  {
+   "id": "ch21-t-subendokardial-c-igal",
+   "termUz": "subendokardial çigal",
+   "original": "subendocardial plexus",
+   "contextUz": "Endokard ostidagi arteriyalar töri."
+  },
+  {
+   "id": "ch21-t-yog-kislotalari",
+   "termUz": "yoğ kislotalari",
+   "original": "fatty acids",
+   "contextUz": "Tinç holatda yurak energiyasining asosiy manbai."
+  },
+  {
+   "id": "ch21-t-anaerob-glikoliz",
+   "termUz": "anaerob glikoliz",
+   "original": "anaerobic glycolysis",
+   "contextUz": "Kislorodsiz glyukoza parçalanişi; sut kislotasi hosil qiladi."
+  },
+  {
+   "id": "ch21-t-yurak-is-emik-kasalligi",
+   "termUz": "yurak işemik kasalligi",
+   "original": "ischemic heart disease",
+   "contextUz": "Koronar qon oqimi yetarsizligidan kelib çiqadigan kasallik."
   },
   {
    "id": "ch21-t-ateroskleroz",
-   "termUz": "Ateroskleroz",
-   "original": null,
-   "contextUz": "Ateroskleroz: Xavf omillari: genetik moyillik, semizlik, kam harakat, gipertoniya, endoteliy şikasti.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "ateroskleroz",
+   "original": "atherosclerosis",
+   "contextUz": "Arteriya devorida xolesterin va fibroz töqima töplanişi."
   },
   {
-   "id": "ch21-t-otkir-okklyuziya",
-   "termUz": "Ötkir okklyuziya",
-   "original": null,
-   "contextUz": "Ötkir okklyuziya deyarli faqat aterosklerozi bor odamda böladi: Tromb: blyaşka yorilib, qon bilan töğridan-töğri aloqaga keladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-aterosklerotik-pilakc-a",
+   "termUz": "aterosklerotik pilakça",
+   "original": "atherosclerotic plaque",
+   "contextUz": "Tomir böşliğiga börtib çiqqan lipid va fibroz töqima töplami."
   },
   {
    "id": "ch21-t-tromb",
-   "termUz": "Tromb",
-   "original": null,
-   "contextUz": "Ötkir okklyuziya deyarli faqat aterosklerozi bor odamda böladi: Tromb: blyaşka yorilib, qon bilan töğridan-töğri aloqaga keladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "tromb",
+   "original": "thrombus",
+   "contextUz": "Tomir içida hosil bölgan qon laxtasi."
   },
   {
    "id": "ch21-t-koronar-emboliya",
    "termUz": "koronar emboliya",
-   "original": null,
-   "contextUz": "Uzilib, pastroqdagi tarmoqni yopsa, bu koronar emboliya.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "coronary embolus",
+   "contextUz": "Uzilgan laxtaning periferik koronar şoxni tiqişi."
   },
   {
-   "id": "ch21-t-spazm",
-   "termUz": "Spazm",
-   "original": null,
-   "contextUz": "Spazm: blyaşka çetlari tomir devorini ta’sirlaydi yoki nerv reflekslari işga tuşadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-kollateral-qon-aylanis",
+   "termUz": "kollateral qon aylaniş",
+   "original": "collateral circulation",
+   "contextUz": "Tiqilgan arteriyani aylanib öta oladigan qöşimça tomirlar orqali oqim."
   },
   {
-   "id": "ch21-t-kollateral-qon-aylanish",
-   "termUz": "Kollateral qon aylaniş",
-   "original": null,
-   "contextUz": "Kollateral qon aylaniş: Normal yurakda yirik arteriyalar orasida tutaşuvlar deyarli yöq, lekin 20–250 µm li mayda anastomozlar bor.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-o-ehtiyoji",
-   "termUz": "O₂ ehtiyoji",
-   "original": null,
-   "contextUz": "O₂ ehtiyoji: Muşak tirik qolişi uçun 1,3 ml O₂/100 g/min kerak.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-miokard-infarkti",
+   "termUz": "miokard infarkti",
+   "original": "myocardial infarction",
+   "contextUz": "Qon kelmasligidan yurak muskuli qismining nobud bölişi."
   },
   {
    "id": "ch21-t-subendokardial-infarkt",
-   "termUz": "Subendokardial infarkt",
-   "original": null,
-   "contextUz": "Subendokardial infarkt: subendokard köproq O₂ iste’mol qiladi va köproq siqiladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "subendokardial infarkt",
+   "original": "subendocardial infarction",
+   "contextUz": "Faqat endokard ostidagi muskul qatlamining infarkti."
   },
   {
-   "id": "ch21-t-yurak-chiqarishining-kamayishi",
-   "termUz": "Yurak çiqarişining kamayişi.",
-   "original": null,
-   "contextUz": "Yurak çiqarişining kamayişi. “Sistolik çöziliş” yuz beradi: işlamayotgan qism sistolada taşqariga börtadi va kuç bekorga sarflanadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-sistolik-c-o-zilis",
+   "termUz": "sistolik çöziliş",
+   "original": "systolic stretch",
+   "contextUz": "Sistolada işemik sohaning taşqariga börtişi."
   },
   {
-   "id": "ch21-t-venoz-turgunlik-va-opka-shishi",
-   "termUz": "Venoz turğunlik va öpka şişi.",
-   "original": null,
-   "contextUz": "Venoz turğunlik va öpka şişi. Dastlabki soatlarda kam böladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-kardiogen-s-ok",
+   "termUz": "kardiogen şok",
+   "original": "cardiogenic shock",
+   "contextUz": "Yurak çiqarişi keskin kamayib töqimalar ta’minlanmay qoladigan holat."
   },
   {
-   "id": "ch21-t-qorinchalar-fibrillyatsiyasi",
-   "termUz": "Qorinçalar fibrillyatsiyasi.",
-   "original": null,
-   "contextUz": "Qorinçalar fibrillyatsiyasi. Ikki xavfli davr: dastlabki ~10 daqiqa va ~1 soatdan keyin boşlanib bir neça soat davom etadigan davr.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-s-ikastlanis-toki",
+   "termUz": "şikastlaniş toki",
+   "original": "injury current",
+   "contextUz": "Işemik va normal miokard orasida oqadigan patologik tok."
   },
   {
-   "id": "ch21-t-shikastlanish-toki",
-   "termUz": "Şikastlaniş toki",
-   "original": null,
-   "contextUz": "Şikastlaniş toki paydo böladi (12-bob).",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-koronar-o-girlik-sindromi",
+   "termUz": "koronar ögirlik sindromi",
+   "original": "coronary steal syndrome",
+   "contextUz": "Soğlom tomirlar kengayib işemik sohadan qonni \"tortib olişi\"."
   },
   {
-   "id": "ch21-t-qayta-kirish-re-entry",
-   "termUz": "qayta kiriş (re-entry)",
-   "original": null,
-   "contextUz": "Qorinça kengayadi, impuls yöli uzayadi va qayta kiriş (re-entry) uçun şaroit yaratiladi (13-bob).",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-yurak-zaxirasi",
+   "termUz": "yurak zaxirasi",
+   "original": "cardiac reserve",
+   "contextUz": "Yurak çiqarişining tinç holatdan qança oşa olişi (normal 300–400 %)."
   },
   {
-   "id": "ch21-t-yurak-yorilishi",
-   "termUz": "Yurak yorilişi.",
-   "original": null,
-   "contextUz": "Yurak yorilişi. Birinçi kunda xavf kam.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-stenokardiya",
+   "termUz": "stenokardiya",
+   "original": "angina pectoris",
+   "contextUz": "Yurak işemiyasidan töş ortidagi siquvçi oğriq."
   },
   {
-   "id": "ch21-t-yurak-tamponadasi",
-   "termUz": "yurak tamponadasi",
-   "original": null,
-   "contextUz": "Yorilsa, yurak tamponadasi rivojlanadi va ölim keladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-nitroglitserin",
+   "termUz": "nitroglitserin",
+   "original": "nitroglycerin",
+   "contextUz": "Stenokardiya xurujida işlatiladigan qisqa ta’sirli vazodilatator."
   },
   {
-   "id": "ch21-t-kichik-ishemiya",
-   "termUz": "Kiçik işemiya",
-   "original": null,
-   "contextUz": "Kiçik işemiya: hujayralar ölmasligi mumkin, faqat vaqtinça işlamay qoladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-β-blokator",
+   "termUz": "β-blokator",
+   "original": "beta blocker",
+   "contextUz": "β-adrenoretseptorlarni bloklab yurakning kislorod ehtiyojini kamaytiruvçi dori."
   },
   {
-   "id": "ch21-t-katta-ishemiya",
-   "termUz": "Katta işemiya",
-   "original": null,
-   "contextUz": "Katta işemiya: uç zona hosil böladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-dam-olish-muhim",
-   "termUz": "Dam oliş muhim.",
-   "original": null,
-   "contextUz": "Dam oliş muhim. Zöriqişda normal sohalar tomirlari kengayadi va qonni işemik sohadan “öğirlaydi” (koronar öğirlik sindromi).",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-koronar-ogirlik-sindromi",
-   "termUz": "koronar öğirlik sindromi",
-   "original": null,
-   "contextUz": " Zöriqişda normal sohalar tomirlari kengayadi va qonni işemik sohadan “öğirlaydi” (koronar öğirlik sindromi).",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-tiklangandan-keyin",
-   "termUz": "Tiklangandan keyin",
-   "original": null,
-   "contextUz": "Tiklangandan keyin: Yurak odatda töliq tiklanmaydi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-sababi",
-   "termUz": "Sababi",
-   "original": null,
-   "contextUz": "Sababi: işemiyada sut kislotasi, gistamin, kininlar va proteolitik fermentlar hosil böladi va yetarli darajada olib ketilmaydi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-stenokardiya-angina-pectoris",
-   "termUz": "Stenokardiya (angina pectoris)",
-   "original": null,
-   "contextUz": "Stenokardiya (angina pectoris): Oğriq töş suyagining yuqori qismi ostida seziladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-uzatiladi",
-   "termUz": "uzatiladi",
-   "original": null,
-   "contextUz": "Köpinça çap qöl va yelkaga, böyin va yuz yon tomoniga uzatiladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-dori-bilan-davolash",
-   "termUz": "Dori bilan davolaş",
-   "original": null,
-   "contextUz": "Dori bilan davolaş: Xurujda: nitrogliserin va boşqa nitratlar (tez ta’sir qiladi).",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-beta-blokatorlar",
-   "termUz": "Beta-blokatorlar",
-   "original": "propranolol",
-   "contextUz": "Beta-blokatorlar (propranolol): stress va maşqda yurakning O₂ ehtiyojini kamaytiradi, xurujlar soni va oğirligi kamayadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-jarrohlik",
-   "termUz": "Jarrohlik",
-   "original": null,
-   "contextUz": "Jarrohlik: Aorta–koronar şuntlaş (CABG): qöl yoki oyoqdan teri osti venasi olinadi va aortadan blokadadan keyingi koronar arteriyaga ulanadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch21-t-aorta-koronar-shuntlash-cabg",
-   "termUz": "Aorta–koronar şuntlaş (CABG)",
-   "original": null,
-   "contextUz": "Jarrohlik: Aorta–koronar şuntlaş (CABG): qöl yoki oyoqdan teri osti venasi olinadi va aortadan blokadadan keyingi koronar arteriyaga ulanadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch21-t-aortokoronar-s-untlas",
+   "termUz": "aortokoronar şuntlaş",
+   "original": "coronary artery bypass grafting",
+   "contextUz": "Tiqilgan joyni aylanib öta oladigan vena şuntini tikiş."
   },
   {
    "id": "ch21-t-koronar-angioplastika",
-   "termUz": "Koronar angioplastika",
-   "original": null,
-   "contextUz": "Koronar angioplastika: ~1 mm li ballonli kateter toraygan joyga kiritiladi va yuqori bosim bilan şişiriladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "koronar angioplastika",
+   "original": "coronary angioplasty",
+   "contextUz": "Toraygan arteriyani ballonli kateter bilan kengaytiriş."
   },
   {
    "id": "ch21-t-stent",
-   "termUz": "Stent",
-   "original": "zanglamas po‘lat to‘r",
-   "contextUz": "Stent (zanglamas pölat tör) tomirni oçiq uşlab turadi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "stent",
+   "original": "stent",
+   "contextUz": "Arteriyani oçiq uşlab turuvçi metall tör nay."
   },
   {
    "id": "ch21-t-restenoz",
-   "termUz": "Restenoz",
-   "original": null,
-   "contextUz": "Restenoz 25–40% bemorda, köpinça 6 oy içida böladi.",
-   "lessonId": "ch21",
-   "topicId": "04",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "restenoz",
+   "original": "restenosis",
+   "contextUz": "Davolangan arteriyaning qayta torayişi."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 255,
-   "printedPage": "250",
-   "text": "The constrictor receptors are called alpha receptors, and the dilator receptors are called beta receptors"
-  },
-  {
-   "pdfPage": 256,
-   "printedPage": "251",
-   "text": "A thrombus that flows along the artery in this way and occludes the vessel more distally is called a coronary embolus. 2.\t\u0007Many clinicians believe that local muscular spasm of a coronary artery also can occur"
-  },
-  {
-   "pdfPage": 256,
-   "printedPage": "251",
-   "text": "The overall process is called a myocardial infarction"
-  },
-  {
-   "pdfPage": 259,
-   "printedPage": "254",
-   "text": "As a result, the ischemic condition worsens, a condition called the coronary steal syndrome"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 250,
-   "printedPage": "245",
-   "text": "SKELETAL MUSCLE BLOOD FLOW RATE During rest, skeletal muscle blood flow averages 3 to 4 ml/ min/100 g of muscle"
-  },
-  {
-   "pdfPage": 250,
-   "printedPage": "245",
-   "text": "During extreme exercise in the well- conditioned athlete, this blood flow can increase 25-to 50-fold, rising to 100 to 200 ml/min/100 g of muscle"
-  },
-  {
-   "pdfPage": 250,
-   "printedPage": "245",
-   "text": "Peak blood flows as high as 400 ml/min/100 g of muscle have been reported for thigh muscles of endurance-trained athletes"
-  },
-  {
-   "pdfPage": 250,
-   "printedPage": "245",
-   "text": "This in turn causes local arteriolar vasodilation because Blood flow (×100 ml/min) In this chapter we consider the following: (1) blood flow to the skeletal muscles; and (2) coronary artery blood flow to the heart"
-  },
-  {
-   "pdfPage": 251,
-   "printedPage": "246",
-   "text": "Adenosine may be an important vasodilator substance, but experiments have shown that even large amounts of adenosine infused directly into a muscle artery cannot increase blood flow to the same extent as during intense exercise, and it cannot sustain vasodilation in skeletal muscle for more than about 2 hours"
-  },
-  {
-   "pdfPage": 251,
-   "printedPage": "246",
-   "text": "This process accounts for as much as 2 L/min of extra blood flow to the muscles, which is exceedingly important when considering a person running for his or her life, when even a fractional increase in running speed may make the difference between life and death"
-  },
-  {
-   "pdfPage": 251,
-   "printedPage": "246",
-   "text": "This increase can be as little as 20 mm Hg or as much as 80 mm Hg, depending on the conditions"
-  },
-  {
-   "pdfPage": 252,
-   "printedPage": "247",
-   "text": "Yet, we know from studies of marathon runners that muscle blood flow can increase from as little as 1 L/min for the whole body during rest to more than 20 L/min during maximal activity"
-  },
-  {
-   "pdfPage": 252,
-   "printedPage": "247",
-   "text": "Let us assume, for example, that the arterial pressure rises by 30% during heavy exercise"
-  },
-  {
-   "pdfPage": 252,
-   "printedPage": "247",
-   "text": "This 30% increase causes 30% more force to push blood through the muscle tissue vessels"
-  },
-  {
-   "pdfPage": 252,
-   "printedPage": "247",
-   "text": "However, this is not the only important effect—the extra pressure also stretches the walls of the vessels, and this effect, along with the locally released vasodilators and higher blood pressure, may increase muscle total flow to more than 20 times normal"
-  },
-  {
-   "pdfPage": 252,
-   "printedPage": "247",
-   "text": "In the few active muscles, vasodilation occurs, but elsewhere in the body the effect is mainly vasoconstriction, often increasing the mean arterial pressure to as high as 170 mm Hg"
-  },
-  {
-   "pdfPage": 252,
-   "printedPage": "247",
-   "text": "Conversely, when a person performs massive whole-body exercise, such as running or swimming, the increase in arterial pressure is often only 20 to 40 mm Hg"
-  },
-  {
-   "pdfPage": 252,
-   "printedPage": "247",
-   "text": "It results almost entirely from sympathetic stimulation of the heart, which causes the following: (1) increased heart rate, up to as high as 170 to 190 beats/ min; and (2) increased strength of contraction of the heart to as much as twice normal"
-  },
-  {
-   "pdfPage": 252,
-   "printedPage": "247",
-   "text": "Without this increased level of cardiac function, the increase in cardiac output would be limited to the plateau level of the normal heart, which would be a maximum increase of cardiac output of only about 2.5-fold rather than the 4-fold increase that can commonly be achieved by the untrained runner and the 7-fold increase that can be achieved in some marathon runners"
-  },
-  {
-   "pdfPage": 252,
-   "printedPage": "247",
-   "text": "If no change occurred from the normal venous return curve, the cardiac output could hardly rise at all in exercise because the upper plateau level of the normal venous return curve is only 6 L/min"
-  },
-  {
-   "pdfPage": 252,
-   "printedPage": "247",
-   "text": "During maximal exercise, these two effects together can increase the mean systemic filling pressure from a normal level of 7 mm Hg to as high as 30 mm Hg. 2.\t\u0007The slope of the venous return curve rotates upward"
-  },
-  {
-   "pdfPage": 253,
-   "printedPage": "248",
-   "text": "In response to the changes in both the venous return curve and cardiac output curve, the new equilibrium point in Figure 21-2 for cardiac output and right atrial pressure is now point B, in contrast to the normal level at point A. Note especially that the right atrial pressure has hardly changed, having risen only 1.5 mm Hg"
-  },
-  {
-   "pdfPage": 253,
-   "printedPage": "248",
-   "text": "The left coronary artery supplies mainly the anterior and left lateral portions of the left ventricle, whereas the right coronary artery supplies most of the right ventricle, as well as the posterior part of the left ventricle in 80% to 90% of people. 262 Most of the coronary venous blood flow from the left ventricular muscle returns to the right atrium of the heart by way of the coronary sinus, which is about 75% of the total coronary blood flow"
-  },
-  {
-   "pdfPage": 253,
-   "printedPage": "248",
-   "text": "NORMAL CORONARY BLOOD FLOW AVERAGES 5% OF CARDIAC OUTPUT The normal coronary blood flow in the resting person averages 70 ml/min/100 g of heart weight, or about 225 ml/min, which is about 4% to 5% of the total cardiac output"
-  },
-  {
-   "pdfPage": 253,
-   "printedPage": "248",
-   "text": "Consequently, the work output of the heart under severe conditions may increase 6-fold to 9-fold"
-  },
-  {
-   "pdfPage": 253,
-   "printedPage": "248",
-   "text": "At the same time, the coronary blood flow increases 3-fold to 4-fold to supply the extra nutrients needed by the heart"
-  },
-  {
-   "pdfPage": 254,
-   "printedPage": "249",
-   "text": "Normally, about 70% of the oxygen in the coronary arterial blood is removed as the blood flows through the heart muscle"
-  },
-  {
-   "pdfPage": 254,
-   "printedPage": "249",
-   "text": "Studies in skeletal muscle have also shown that the continued infusion of adenosine maintains vascular dilation for only 1 to 3 hours, yet muscle activity still dilates the local blood vessels, even when the adenosine can no longer dilate them"
-  },
-  {
-   "pdfPage": 255,
-   "printedPage": "250",
-   "text": "Most importantly, under resting conditions, cardiac muscle normally consumes more fatty acids than carbohydrates to supply its energy (≈ 70% of the energy is derived from fatty acids)"
-  },
-  {
-   "pdfPage": 255,
-   "printedPage": "250",
-   "text": "As is true in other tissues, more than 95% of the metabolic energy liberated from foods is used to form ATP in the mitochondria"
-  },
-  {
-   "pdfPage": 255,
-   "printedPage": "250",
-   "text": "Within as little as 30 minutes of severe coronary ischemia, as occurs after a myocardial infarct, about half of the adenine base can be lost from the affected cardiac muscle cells"
-  },
-  {
-   "pdfPage": 255,
-   "printedPage": "250",
-   "text": "Furthermore, this loss can be replaced by new synthesis of adenine at a rate of only 2%/hour"
-  },
-  {
-   "pdfPage": 255,
-   "printedPage": "250",
-   "text": "Therefore, once a serious bout of coronary ischemia has persisted for 30 minutes or longer, relief of the ischemia may be too late to prevent injury and death of the cardiac cells"
-  },
-  {
-   "pdfPage": 255,
-   "printedPage": "250",
-   "text": "About 35% of people in the United States aged 65 years and older die of this cause"
-  },
-  {
-   "pdfPage": 256,
-   "printedPage": "251",
-   "text": "However, many anastomoses do exist among the smaller arteries of 20 to 250 micrometers in diameter, as shown in Figure 21-6"
-  },
-  {
-   "pdfPage": 256,
-   "printedPage": "251",
-   "text": "The diameters of the collateral vessels do not enlarge much more for the next 8 to 24 hours"
-  },
-  {
-   "pdfPage": 257,
-   "printedPage": "252",
-   "text": "Cardiac muscle requires about 1.3 ml of oxygen/100 g of muscle tissue/min just to remain alive"
-  },
-  {
-   "pdfPage": 257,
-   "printedPage": "252",
-   "text": "In comparison, about 8 ml oxygen/100 g are delivered to the normal resting left ventricle each minute"
-  },
-  {
-   "pdfPage": 257,
-   "printedPage": "252",
-   "text": "Therefore, if there is even 15% to 30% of normal resting coronary blood flow, the muscle will not die"
-  },
-  {
-   "pdfPage": 257,
-   "printedPage": "252",
-   "text": "Systolic stretch in an area of ischemic cardiac muscle. more than 40% of the left ventricle is infarcted, and death occurs in more than 70% of patients once cardiac shock develops"
-  },
-  {
-   "pdfPage": 258,
-   "printedPage": "253",
-   "text": "When the area of ischemia is large, some of the muscle fibers in the center of the area die rapidly, within 1 to 3 hours, where there is total cessation of coronary blood supply"
-  },
-  {
-   "pdfPage": 258,
-   "printedPage": "253",
-   "text": "The first period is during the first 10 minutes after the infarction occurs"
-  },
-  {
-   "pdfPage": 259,
-   "printedPage": "254",
-   "text": "This does not mean that the person is necessarily a cardiac invalid or that the resting cardiac output is depressed below normal because the normal heart is capable of pumping 300% to 400% more blood per minute than the body requires during rest—that is, a normal person has a 268 cardiac reserve of 300% to 400%"
-  },
-  {
-   "pdfPage": 259,
-   "printedPage": "254",
-   "text": "Even when the cardiac reserve is reduced to as little as 100%, the person can still perform most normal daily activities but not strenuous exercise, which would overload the heart"
-  },
-  {
-   "pdfPage": 260,
-   "printedPage": "255",
-   "text": "After this procedure is performed, the blood flow through the vessel often increases 3-fold to 4-fold, and more than 75% of patients who undergo the procedure are relieved of the coronary ischemic symptoms for at least several years, although many of the patients still eventually require coronary bypass surgery"
-  },
-  {
-   "pdfPage": 260,
-   "printedPage": "255",
-   "text": "However, reclosure (restenosis) of the blocked coronary artery occurs in about 25% to 40% of patients treated with angioplasty, often within 6 months of the initial procedure"
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-21-01",
-  "gh14-fig-21-02",
-  "gh14-fig-21-03",
-  "gh14-fig-21-04",
-  "gh14-fig-21-05",
-  "gh14-fig-21-06",
-  "gh14-fig-21-07",
-  "gh14-fig-21-08"
+  "r-ch21-01",
+  "r-ch21-02",
+  "r-ch21-03",
+  "r-ch21-04",
+  "r-ch21-06",
+  "r-ch21-07",
+  "r-ch21-05",
+  "r-ch21-08",
+  "r-ch21-09"
  ],
- "estMinutes": 40,
+ "estMinutes": 23,
  "counts": {
-  "figures": 8,
-  "figuresIncluded": 8,
-  "terms": 62,
-  "words": 7904,
-  "unplacedInSummary": 8
+  "figures": 9,
+  "figuresIncluded": 9,
+  "terms": 39,
+  "words": 4104,
+  "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T14:08:26+00:00"
+ "importedAt": "2026-11-14T14:08:26+00:00",
+ "own": true
 }
