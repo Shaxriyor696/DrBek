@@ -1,890 +1,2608 @@
 {
- "origin": "Claude (DrStudy sessiyasi) — kitobning özbekça izohlari (Guyton & Hall, 14-naşr) asosida, 2026-11-17. Ekspert tekşiruvi kerak.",
+ "origin": "Claude (iMedu sessiyasi) — iMedu’ning öz matni (Guyton, Netter, Costanzo, Boron asosida) böyiça, 2026-12-09. Ekspert tekşiruvi kerak.",
  "questions": [
   {
    "id": "q05-c25-01",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch25",
-   "stem": "70 kg odamda tana umumiy suvi taxminan qança?",
+   "stem": "Kattalarda kunlik suv kirişining asosiy manbai nima?",
    "options": [
     {
      "id": "q05-c25-01-a",
-     "text": "~28 L (~40%)"
+     "text": "Teri orqali sörilgan suv"
     },
     {
      "id": "q05-c25-01-b",
-     "text": "~42 L (tana vaznining ~60%)"
+     "text": "Içilgan suyuqlik va ovqat tarkibidagi suv (~2100 ml)"
     },
     {
      "id": "q05-c25-01-c",
-     "text": "~14 L (~20%)"
+     "text": "Uğlevodlar oksidlanişidan hosil bölgan suv"
     },
     {
      "id": "q05-c25-01-d",
-     "text": "~5 L (~7%)"
+     "text": "Nafas bilan kirgan suv buği"
     }
    ],
    "answerOptionId": "q05-c25-01-b",
-   "explanation": "TBW ~42 L: ICF ~28 L (40%), ECF ~14 L (20%).",
+   "explanation": "Kuniga ~2300 ml suv kiradi: ~2100 ml içilgan suyuqlik va ovqat bilan, ~200 ml almaşinuv (oksidlaniş) jarayonida hosil böladi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch25",
     "topicId": "05",
-    "blockId": "ch25-u6",
-    "printedPage": 286,
-    "pdfPage": 291,
-    "basis": "summary_uz"
+    "blockId": "ch25-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c25-02",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch25",
-   "stem": "Hujayradan taşqari suyuqlikning qança qismini plazma taşkil qiladi?",
+   "stem": "Sezilmaydigan suv yöqotiş (teri va nafas orqali) kuniga taxminan qança?",
    "options": [
     {
      "id": "q05-c25-02-a",
-     "text": "~1/10 qismi"
+     "text": "~3000 ml"
     },
     {
      "id": "q05-c25-02-b",
-     "text": "~1/2 qismi"
+     "text": "~1500 ml"
     },
     {
      "id": "q05-c25-02-c",
-     "text": "~1/4 qismi (~3 L)"
+     "text": "~700 ml"
     },
     {
      "id": "q05-c25-02-d",
-     "text": "~3/4 qismi (~11 L)"
+     "text": "~100 ml"
     }
    ],
    "answerOptionId": "q05-c25-02-c",
-   "explanation": "ECF ~14 L: interstitsial ~11 L (3/4), plazma ~3 L (1/4).",
+   "explanation": "Teri orqali diffuziya (~300–400 ml) va nafas yöllari orqali buğlaniş (~300–400 ml) birgalikda ~700 ml. Bu yöqotiş ongli boşqarilmaydi; kuyişda keskin oşadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch25",
     "topicId": "05",
-    "blockId": "ch25-u6",
-    "printedPage": 286,
-    "pdfPage": 291,
-    "basis": "summary_uz"
+    "blockId": "ch25-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c25-03",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch25",
-   "stem": "Kuyişda teri orqali suv buğlanişi nima uçun keskin oşadi?",
+   "stem": "70 kg odamda tana umumiy suvi taxminan qança?",
    "options": [
     {
      "id": "q05-c25-03-a",
-     "text": "Plazma onkotik bosimi oşadi"
+     "text": "~28 L (~40 %)"
     },
     {
      "id": "q05-c25-03-b",
-     "text": "Muguzsimon qatlam (tösiq) yöqoladi va buğlaniş ~10 marta oşadi"
+     "text": "~42 L (tana vaznining ~60 %)"
     },
     {
      "id": "q05-c25-03-c",
-     "text": "Ter bezlari faollaşadi"
+     "text": "~14 L (~20 %)"
     },
     {
      "id": "q05-c25-03-d",
-     "text": "Buyrak suvni çiqarişni töxtatadi"
+     "text": "~5 L (~7 %)"
     }
    ],
    "answerOptionId": "q05-c25-03-b",
-   "explanation": "Normal holda sezilmas buğlanişni muguzsimon qatlam çeklaydi; kuyişda bu tösiq yöqolib, yöqotiş 3–5 L/kun ga yetadi.",
-   "difficulty": "medium",
+   "explanation": "Umumiy suv ~42 L: hujayra içi ~28 L (vaznning ~40 %), hujayradan taşqari ~14 L (~20 %). Yoş va yoğ töqima oşgan sari suv ulişi kamayadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch25",
     "topicId": "05",
-    "blockId": "ch25-u4",
-    "printedPage": 286,
-    "pdfPage": 291,
-    "basis": "summary_uz"
+    "blockId": "ch25-o21",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c25-04",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch25",
-   "stem": "Hujayra içida (ICF) qaysi kation eng köp?",
+   "stem": "Hujayradan taşqari suyuqlikning eng katta qismi qaysi?",
    "options": [
     {
      "id": "q05-c25-04-a",
-     "text": "Ca²⁺"
+     "text": "Hujayralararo potensial böşliqlar suyuqligi"
     },
     {
      "id": "q05-c25-04-b",
-     "text": "Mg²⁺ (~140 mEq/L)"
+     "text": "Limfa"
     },
     {
      "id": "q05-c25-04-c",
-     "text": "Na⁺ (~142 mEq/L)"
+     "text": "Plazma (~3 L)"
     },
     {
      "id": "q05-c25-04-d",
-     "text": "K⁺ (~140 mEq/L)"
+     "text": "Interstitsial suyuqlik (~11 L)"
     }
    ],
    "answerOptionId": "q05-c25-04-d",
-   "explanation": "Plazmada Na⁺ 142, ICF da 14 mEq/L; K⁺ esa plazmada 4,2, ICF da 140 mEq/L.",
+   "explanation": "Hujayradan taşqari ~14 L ning ~3/4 qismi (~11 L) interstitsial suyuqlik, ~1/4 qismi (~3 L) plazma.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch25",
     "topicId": "05",
-    "blockId": "ch25-u9",
-    "printedPage": 286,
-    "pdfPage": 291,
-    "basis": "summary_uz"
+    "blockId": "ch25-o27",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c25-05",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch25",
-   "stem": "Şişga qarşi normal \"xavfsizlik omillari\"ning jami qiymati taxminan qança?",
+   "stem": "Plazma va interstitsial suyuqlik tarkibidagi asosiy farq nima?",
    "options": [
     {
      "id": "q05-c25-05-a",
-     "text": "~100 mm Hg"
+     "text": "Plazma osmolyarligi interstitsiyanikidan 2 baravar yuqori"
     },
     {
      "id": "q05-c25-05-b",
-     "text": "~2 mm Hg"
+     "text": "Plazmada natriy, interstitsiyada kaliy köp"
     },
     {
      "id": "q05-c25-05-c",
-     "text": "~50 mm Hg"
+     "text": "Interstitsiyada glyukoza bölmaydi"
     },
     {
      "id": "q05-c25-05-d",
-     "text": "~17 mm Hg"
+     "text": "Plazmada oqsil köp, interstitsiyada kam"
     }
    ],
    "answerOptionId": "q05-c25-05-d",
-   "explanation": "Bobda şişga qarşi uçta xavfsizlik omili keltirilgan, ularning jami ~17 mm Hg.",
-   "difficulty": "hard",
+   "explanation": "Kapillyar devori ionlar uçun yaxşi ötkazuvçan, oqsillar uçun esa deyarli ötkazmaydi. Şuning uçun ion tarkibi öxşaş, oqsil esa asosan plazmada qoladi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch25",
     "topicId": "05",
-    "blockId": "ch25-u1",
-    "printedPage": 286,
-    "pdfPage": 291,
-    "basis": "summary_uz"
+    "blockId": "ch25-o38",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c25-06",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch25",
+   "stem": "Hujayra içi suyuqligida qaysi kation eng köp?",
+   "options": [
+    {
+     "id": "q05-c25-06-a",
+     "text": "Natriy"
+    },
+    {
+     "id": "q05-c25-06-b",
+     "text": "Kaliy"
+    },
+    {
+     "id": "q05-c25-06-c",
+     "text": "Kalsiy"
+    },
+    {
+     "id": "q05-c25-06-d",
+     "text": "Vodorod"
+    }
+   ],
+   "answerOptionId": "q05-c25-06-b",
+   "explanation": "Hujayra içida K⁺, Mg²⁺ va fosfat köp; hujayradan taşqarida Na⁺, Cl⁻ va HCO₃⁻ köp.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch25",
+    "topicId": "05",
+    "blockId": "ch25-o42",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c25-07",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch25",
+   "stem": "Hujayradan taşqari suyuqlik hajmini ölçaş uçun qaysi indikator mos?",
+   "options": [
+    {
+     "id": "q05-c25-07-a",
+     "text": "Inulin (yoki radioaktiv natriy)"
+    },
+    {
+     "id": "q05-c25-07-b",
+     "text": "Oğir suv (D₂O)"
+    },
+    {
+     "id": "q05-c25-07-c",
+     "text": "Antipirin"
+    },
+    {
+     "id": "q05-c25-07-d",
+     "text": "Evans köki"
+    }
+   ],
+   "answerOptionId": "q05-c25-07-a",
+   "explanation": "Inulin, saxaroza, radioaktiv Na⁺ kapillyardan ötib, interstitsiyaga tarqaladi, lekin hujayraga kirmaydi. D₂O va antipirin umumiy suvni, Evans köki va radioaktiv albumin plazma hajmini ölçaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch25",
+    "topicId": "05",
+    "blockId": "ch25-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c25-08",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch25",
+   "stem": "Hujayra içi suyuqligi hajmini qanday aniqlaş mumkin?",
+   "options": [
+    {
+     "id": "q05-c25-08-a",
+     "text": "Faqat plazma hajmini ölçab"
+    },
+    {
+     "id": "q05-c25-08-b",
+     "text": "Hujayraga kiradigan maxsus böyoq bilan bevosita"
+    },
+    {
+     "id": "q05-c25-08-c",
+     "text": "Umumiy suvdan hujayradan taşqari suyuqlik hajmini ayiriş orqali"
+    },
+    {
+     "id": "q05-c25-08-d",
+     "text": "Gematokritni 2 ga köpaytirib"
+    }
+   ],
+   "answerOptionId": "q05-c25-08-c",
+   "explanation": "Hujayra içi suyuqligini bevosita ölçaydigan indikator yöq: umumiy suv (D₂O) − hujayradan taşqari suyuqlik (inulin). Interstitsial suyuqlik ham şunday hisoblanadi: hujayradan taşqari − plazma.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch25",
+    "topicId": "05",
+    "blockId": "ch25-o57",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c25-09",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch25",
+   "stem": "Hujayradan taşqari suyuqlikka izotonik NaCl eritmasi quyilsa nima böladi?",
+   "options": [
+    {
+     "id": "q05-c25-09-a",
+     "text": "Hujayralar burişadi"
+    },
+    {
+     "id": "q05-c25-09-b",
+     "text": "Hujayralar şişadi"
+    },
+    {
+     "id": "q05-c25-09-c",
+     "text": "Faqat hujayradan taşqari hajm oşadi, osmolyarlik özgarmaydi"
+    },
+    {
+     "id": "q05-c25-09-d",
+     "text": "Hujayra içi va taşqarisi hajmi teng oşadi"
+    }
+   ],
+   "answerOptionId": "q05-c25-09-c",
+   "explanation": "Izotonik eritma osmolyarlikni özgartirmaydi, şuning uçun suv hujayra membranasi orqali harakat qilmaydi. NaCl hujayradan taşqarida qoladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch25",
+    "topicId": "05",
+    "blockId": "ch25-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c25-10",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch25",
+   "stem": "Gipertonik NaCl eritmasi tomirga quyilganda qaysi özgariş töğri?",
+   "options": [
+    {
+     "id": "q05-c25-10-a",
+     "text": "Hujayradan taşqari hajm oşadi, hujayra içi hajm kamayadi, ikkala bölim osmolyarligi oşadi"
+    },
+    {
+     "id": "q05-c25-10-b",
+     "text": "Faqat hujayra içi hajm oşadi"
+    },
+    {
+     "id": "q05-c25-10-c",
+     "text": "Ikkala bölim hajmi oşadi, osmolyarlik özgarmaydi"
+    },
+    {
+     "id": "q05-c25-10-d",
+     "text": "Hujayradan taşqari osmolyarlik oşadi, hujayra içiniki kamayadi"
+    }
+   ],
+   "answerOptionId": "q05-c25-10-a",
+   "explanation": "Ortiqça NaCl hujayradan taşqarida qolib, osmolyarlikni oşiradi; suv hujayradan çiqadi. Yangi muvozanatda ikkala bölim osmolyarligi teng va yuqori.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch25",
+    "topicId": "05",
+    "blockId": "ch25-o81",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c25-11",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch25",
+   "stem": "Plazma natriyi keskin kamayganda (oğir giponatriyemiya) qaysi a’zo ayniqsa zararlanadi va nima uçun?",
+   "options": [
+    {
+     "id": "q05-c25-11-a",
+     "text": "Jigar — glikogen yemiriladi"
+    },
+    {
+     "id": "q05-c25-11-b",
+     "text": "Yurak — hujayralar burişadi"
+    },
+    {
+     "id": "q05-c25-11-c",
+     "text": "Buyrak — natriy töplanadi"
+    },
+    {
+     "id": "q05-c25-11-d",
+     "text": "Miya — hujayralar şişadi, boş suyagi esa kengaya olmaydi"
+    }
+   ],
+   "answerOptionId": "q05-c25-11-d",
+   "explanation": "Hujayradan taşqari osmolyarlik pasaysa, suv hujayralarga kiradi. Miya hujayralari şişişi boş, köngil aynişi, tutqanoq va komaga olib keladi. Surunkali holatni juda tez tuzatiş esa osmotik demiyelinizatsiyaga olib kelişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch25",
+    "topicId": "05",
+    "blockId": "ch25-o99",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c25-12",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch25",
+   "stem": "Hujayradan taşqari şişning umumiy sababi nima?",
+   "options": [
+    {
+     "id": "q05-c25-12-a",
+     "text": "Plazma natriyining kamayişi"
+    },
+    {
+     "id": "q05-c25-12-b",
+     "text": "Hujayralarning yalliğlaniş tufayli şişişi"
+    },
+    {
+     "id": "q05-c25-12-c",
+     "text": "Hujayra membranasining Na⁺–K⁺ nasosi işdan çiqişi"
+    },
+    {
+     "id": "q05-c25-12-d",
+     "text": "Kapillyardan suyuqlik filtratsiyasi oşişi yoki limfa oqimi buzilişi"
+    }
+   ],
+   "answerOptionId": "q05-c25-12-d",
+   "explanation": "Hujayradan taşqari şiş interstitsiyada suyuqlik töplanişi: kapillyar bosim oşişi, plazma oqsillari kamayişi, kapillyar ötkazuvçanligi oşişi yoki limfa tösilişi. Hujayra içi şişi esa nasos buzilişi va yalliğlaniş bilan bağliq.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch25",
+    "topicId": "05",
+    "blockId": "ch25-o121",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c25-13",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch25",
+   "stem": "Şişga qarşi uç himoya omilining umumiy \"zaxirasi\" taxminan qança?",
+   "options": [
+    {
+     "id": "q05-c25-13-a",
+     "text": "~40 mm sim. ust."
+    },
+    {
+     "id": "q05-c25-13-b",
+     "text": "~17 mm sim. ust."
+    },
+    {
+     "id": "q05-c25-13-c",
+     "text": "~100 mm sim. ust."
+    },
+    {
+     "id": "q05-c25-13-d",
+     "text": "~3 mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q05-c25-13-b",
+   "explanation": "Manfiy interstitsial bosim sohasida töqimaning past çöziluvçanligi (~3), limfa oqimi oşişi (~7) va interstitsial oqsil yuvilişi (~7) — jami ~17 mm sim. ust. Kapillyar bosimi şunça oşmagunça şiş deyarli rivojlanmaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch25",
+    "topicId": "05",
+    "blockId": "ch25-o162",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c26-01",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch26",
-   "stem": "Buyrak orqali moddaning ekskretsiyasi qanday hisoblanadi?",
+   "stem": "Qaysi vazifa buyraklarga xos EMAS?",
    "options": [
     {
      "id": "q05-c26-01-a",
-     "text": "Filtratsiya + Reabsorbsiya − Sekretsiya"
+     "text": "Eritropoetin ajratiş"
     },
     {
      "id": "q05-c26-01-b",
-     "text": "Filtratsiya − Reabsorbsiya + Sekretsiya"
+     "text": "Insulin ajratiş"
     },
     {
      "id": "q05-c26-01-c",
-     "text": "Faqat filtratsiya"
+     "text": "D vitaminini faol şaklga aylantiriş"
     },
     {
      "id": "q05-c26-01-d",
-     "text": "Reabsorbsiya − Sekretsiya"
+     "text": "Glyukoneogenez"
     }
    ],
    "answerOptionId": "q05-c26-01-b",
-   "explanation": "Siydik tarkibi uçta jarayon yiğindisidan iborat: filtratsiya, reabsorbsiya (ayiriladi) va sekretsiya (qöşiladi).",
+   "explanation": "Buyraklar çiqindilarni çiqaradi, suv–elektrolit, bosim va kislota–asos muvozanatini boşqaradi, eritropoetin ajratadi, faol D vitamini (kalsitriol) hosil qiladi va uzoq oçlikda glyukoza sintez qiladi. Insulin — oşqozon osti bezi gormoni.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch26",
     "topicId": "05",
-    "blockId": "ch26-u2",
-    "printedPage": 302,
-    "pdfPage": 307,
-    "basis": "summary_uz"
+    "blockId": "ch26-o1",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c26-02",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch26",
-   "stem": "Qondagi eritropoetinning deyarli hammasini qaysi a’zo işlab çiqaradi?",
+   "stem": "Buyraklar kislorod kamayişiga qanday javob beradi?",
    "options": [
     {
      "id": "q05-c26-02-a",
-     "text": "Taloq"
+     "text": "Siydikni köpaytiradi"
     },
     {
      "id": "q05-c26-02-b",
-     "text": "Jigar"
+     "text": "Renin ajratişni töxtatadi"
     },
     {
      "id": "q05-c26-02-c",
-     "text": "Buyrak"
+     "text": "Eritropoetin ajratib, eritrotsitlar hosil bölişini kuçaytiradi"
     },
     {
      "id": "q05-c26-02-d",
-     "text": "Suyak iligi"
+     "text": "Kalsitriol hosil qiladi"
     }
    ],
    "answerOptionId": "q05-c26-02-c",
-   "explanation": "Asosiy stimul gipoksiya; oğir buyrak kasalligi yoki gemodializda oğir anemiya rivojlanadi.",
+   "explanation": "Eritropoetinning ~90 % i buyraklarda hosil böladi. Gipoksiya uni oşiradi. Oğir buyrak kasalligida anemiya şu sababli rivojlanadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch26",
     "topicId": "05",
-    "blockId": "ch26-u4",
-    "printedPage": 302,
-    "pdfPage": 307,
-    "basis": "summary_uz"
+    "blockId": "ch26-o20",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c26-03",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch26",
-   "stem": "Vitamin D ning faol şakli (kalsitriol) hosil bölişi uçun buyrakda qaysi pozitsiyada gidroksillanadi?",
+   "stem": "Buyraklarga keladigan qon oqimi yurak çiqarişining taxminan qança qismi?",
    "options": [
     {
      "id": "q05-c26-03-a",
-     "text": "3-pozitsiyada"
+     "text": "~2 %"
     },
     {
      "id": "q05-c26-03-b",
-     "text": "1-pozitsiyada (1,25-(OH)₂D₃)"
+     "text": "~22 % (~1100 ml/daq)"
     },
     {
      "id": "q05-c26-03-c",
-     "text": "7-pozitsiyada"
+     "text": "~50 %"
     },
     {
      "id": "q05-c26-03-d",
-     "text": "25-pozitsiyada"
+     "text": "~5 %"
     }
    ],
    "answerOptionId": "q05-c26-03-b",
-   "explanation": "Buyrak vitamin D ni 1-pozitsiyada gidroksillab 1,25-(OH)₂D₃ hosil qiladi; u suyak va içakda Ca²⁺ uçun zarur.",
+   "explanation": "Buyraklar tana vaznining ~0,4 % i bölsa ham yurak çiqarişining ~22 % ini oladi — bu filtratsiya uçun kerak, kislorod ehtiyoji uçun emas.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch26",
     "topicId": "05",
-    "blockId": "ch26-u4",
-    "printedPage": 302,
-    "pdfPage": 307,
-    "basis": "summary_uz"
+    "blockId": "ch26-o35",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c26-04",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch26",
-   "stem": "Buyrak qon aylanişining noyob xususiyati nima?",
+   "stem": "Buyrak qon aylanişining özgaça xususiyati nima?",
    "options": [
     {
      "id": "q05-c26-04-a",
-     "text": "Ikkita kapillyar töri (glomerulyar va peritubulyar) ketma-ket joylaşgan"
+     "text": "Ikki kapillyar törining ketma-ket joylaşişi — koptokça va peritubulyar kapillyarlar"
     },
     {
      "id": "q05-c26-04-b",
-     "text": "Buyrakda kapillyarlar umuman yöq"
+     "text": "Venalarning bevosita kanalçalarga oçilişi"
     },
     {
      "id": "q05-c26-04-c",
-     "text": "Glomerulyar kapillyarlarda bosim eng past"
+     "text": "Arteriolalar yöqligi"
     },
     {
      "id": "q05-c26-04-d",
-     "text": "Buyrak venalari arteriyalarga perpendikulyar boradi"
+     "text": "Kapillyarlarning faqat mağizda bölişi"
     }
    ],
    "answerOptionId": "q05-c26-04-a",
-   "explanation": "Afferent arteriola → glomerulyar kapillyarlar → efferent arteriola → peritubulyar kapillyarlar; glomerulyar bosim ~60 mm Hg.",
+   "explanation": "Olib keluvçi arteriola → koptokça kapillyarlari (yuqori bosim, filtratsiya) → olib ketuvçi arteriola → peritubulyar kapillyarlar (past bosim, qayta söriliş).",
    "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch26",
     "topicId": "05",
-    "blockId": "ch26-u10",
-    "printedPage": 302,
-    "pdfPage": 307,
-    "basis": "summary_uz"
+    "blockId": "ch26-o35",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c26-05",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch26",
+   "stem": "Har bir odam buyragida taxminan neçta nefron bor?",
+   "options": [
+    {
+     "id": "q05-c26-05-a",
+     "text": "~100 000"
+    },
+    {
+     "id": "q05-c26-05-b",
+     "text": "~100 million"
+    },
+    {
+     "id": "q05-c26-05-c",
+     "text": "~1 million"
+    },
+    {
+     "id": "q05-c26-05-d",
+     "text": "~10 000"
+    }
+   ],
+   "answerOptionId": "q05-c26-05-c",
+   "explanation": "Har bir buyrakda ~800 000–1 000 000 nefron. Yangi nefron hosil bölmaydi; 40 yoşdan keyin har 10 yilda ~10 % kamayadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch26",
+    "topicId": "05",
+    "blockId": "ch26-o44",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c26-06",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch26",
+   "stem": "Yukstamedullyar nefronlarning özgaça xususiyati nima?",
+   "options": [
+    {
+     "id": "q05-c26-06-a",
+     "text": "Ular nefronlarning ~90 % ini taşkil qiladi"
+    },
+    {
+     "id": "q05-c26-06-b",
+     "text": "Uzun Henle qovuzloği mağiz içkarisiga kiradi va töğri tomirlar bilan ta’minlanadi"
+    },
+    {
+     "id": "q05-c26-06-c",
+     "text": "Ularda Henle qovuzloği bölmaydi"
+    },
+    {
+     "id": "q05-c26-06-d",
+     "text": "Ular pöstloqning taşqi qismida joylaşadi"
+    }
+   ],
+   "answerOptionId": "q05-c26-06-b",
+   "explanation": "Nefronlarning ~20–30 % i yukstamedullyar: uzun qovuzloqlar va töğri tomirlar (vasa recta) siydikni konsentrlaşda muhim.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch26",
+    "topicId": "05",
+    "blockId": "ch26-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c26-07",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch26",
+   "stem": "Siydik pufagining qisqarişini (detruzor) asosan qaysi nervlar ta’minlaydi?",
+   "options": [
+    {
+     "id": "q05-c26-07-a",
+     "text": "Gipogastral simpatik tolalar"
+    },
+    {
+     "id": "q05-c26-07-b",
+     "text": "Tos nervlaridagi parasimpatik tolalar"
+    },
+    {
+     "id": "q05-c26-07-c",
+     "text": "Pudendal nerv orqali somatik tolalar"
+    },
+    {
+     "id": "q05-c26-07-d",
+     "text": "Adaşgan nerv"
+    }
+   ],
+   "answerOptionId": "q05-c26-07-b",
+   "explanation": "Tos nervlari orqali sezuvçi va parasimpatik harakat tolalari keladi. Pudendal nerv taşqi (ixtiyoriy) sfinkterni, simpatik tolalar asosan qon tomirlarni boşqaradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch26",
+    "topicId": "05",
+    "blockId": "ch26-o73",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c26-08",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch26",
+   "stem": "Sistometrogrammada pufak bosimi keskin oşa boşlaydigan hajm taxminan qança?",
+   "options": [
+    {
+     "id": "q05-c26-08-a",
+     "text": "~1000 ml dan keyin"
+    },
+    {
+     "id": "q05-c26-08-b",
+     "text": "~30–50 ml dan keyin"
+    },
+    {
+     "id": "q05-c26-08-c",
+     "text": "~300–400 ml dan oşganda"
+    },
+    {
+     "id": "q05-c26-08-d",
+     "text": "~100 ml dan keyin"
+    }
+   ],
+   "answerOptionId": "q05-c26-08-c",
+   "explanation": "Dastlabki 30–50 ml da bosim 5–10 sm suv ust. gaça oşadi, keyin 200–300 ml gaça deyarli özgarmaydi; 300–400 ml dan keyin bosim tez oşadi va siyiş qisqarişlari kuçayadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch26",
+    "topicId": "05",
+    "blockId": "ch26-o81",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c26-09",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch26",
+   "stem": "Siyiş refleksi qanday tabiatga ega?",
+   "options": [
+    {
+     "id": "q05-c26-09-a",
+     "text": "Özini kuçaytiruvçi — pufak qisqarişi retseptorlarni yana faollaştiradi"
+    },
+    {
+     "id": "q05-c26-09-b",
+     "text": "Manfiy teskari aloqa — pufak qisqarsa, refleks töxtaydi"
+    },
+    {
+     "id": "q05-c26-09-c",
+     "text": "Faqat ixtiyoriy — miyasiz yuz bermaydi"
+    },
+    {
+     "id": "q05-c26-09-d",
+     "text": "Faqat simpatik — taşqi sfinkterni bevosita oçadi"
+    }
+   ],
+   "answerOptionId": "q05-c26-09-a",
+   "explanation": "Taranglik retseptorlari → orqa miya sakral qismi → parasimpatik tolalar → detruzor qisqarişi → yana köp signal. Refleks yetarli kuçli bölsa, taşqi sfinkter ham bösaşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch26",
+    "topicId": "05",
+    "blockId": "ch26-o85",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c26-10",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch26",
+   "stem": "Orqa miyaning sakral qismidan yuqorida şikastlangan bemorda pufak qanday işlaydi?",
+   "options": [
+    {
+     "id": "q05-c26-10-a",
+     "text": "Avtomatik — siyiş refleksi saqlanadi, lekin miya nazorati yöq"
+    },
+    {
+     "id": "q05-c26-10-b",
+     "text": "Atonik — pufak qisqarmaydi, tölib toşadi"
+    },
+    {
+     "id": "q05-c26-10-c",
+     "text": "Normal — bemor siyişni ixtiyoriy boşqaradi"
+    },
+    {
+     "id": "q05-c26-10-d",
+     "text": "Doimiy qisqarib, bitta tomçi ham yiğilmaydi"
+    }
+   ],
+   "answerOptionId": "q05-c26-10-a",
+   "explanation": "Sakral reflektor yoy butun, şuning uçun pufak tölganda özi böşaydi. Sezuvçi tolalar şikastlansa (masalan, tabes dorsalis) — atonik pufak.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch26",
+    "topicId": "05",
+    "blockId": "ch26-o99",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c26-11",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch26",
+   "stem": "Siydik çiqariş tezligi qaysi formula bilan ifodalanadi?",
+   "options": [
+    {
+     "id": "q05-c26-11-a",
+     "text": "Filtratsiya + qayta söriliş − sekretsiya"
+    },
+    {
+     "id": "q05-c26-11-b",
+     "text": "Sekretsiya × filtratsiya"
+    },
+    {
+     "id": "q05-c26-11-c",
+     "text": "Qayta söriliş − filtratsiya"
+    },
+    {
+     "id": "q05-c26-11-d",
+     "text": "Filtratsiya − qayta söriliş + sekretsiya"
+    }
+   ],
+   "answerOptionId": "q05-c26-11-d",
+   "explanation": "Siydikka çiqqan miqdor = koptokçada filtrlangan − kanalçalardan qonga qayta sörilgan + qondan kanalçaga sekretsiya qilingan.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch26",
+    "topicId": "05",
+    "blockId": "ch26-o103",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c26-12",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch26",
+   "stem": "Glyukoza buyrakda qanday \"işlanadi\"?",
+   "options": [
+    {
+     "id": "q05-c26-12-a",
+     "text": "Filtrlanadi va qisman sekretsiya qilinadi"
+    },
+    {
+     "id": "q05-c26-12-b",
+     "text": "Filtrlanmaydi"
+    },
+    {
+     "id": "q05-c26-12-c",
+     "text": "Faqat filtrlanadi, sörilmaydi"
+    },
+    {
+     "id": "q05-c26-12-d",
+     "text": "Filtrlanadi va normal holatda töliq qayta söriladi"
+    }
+   ],
+   "answerOptionId": "q05-c26-12-d",
+   "explanation": "Glyukoza va aminokislotalar töliq söriladi; kreatinin faqat filtrlanadi; elektrolitlar qisman söriladi; organik kislotalar (PAG) filtrlanadi va sekretsiya qilinadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch26",
+    "topicId": "05",
+    "blockId": "ch26-o109",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c26-13",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch26",
+   "stem": "Nima uçun buyrak kuniga ~180 L filtrlab, ularning köp qismini qayta söradi?",
+   "options": [
+    {
+     "id": "q05-c26-13-a",
+     "text": "Plazma oqsillarini saqlaş uçun"
+    },
+    {
+     "id": "q05-c26-13-b",
+     "text": "Çiqindilar tez çiqadi va butun plazma kuniga ~60 marta \"tozalanadi\""
+    },
+    {
+     "id": "q05-c26-13-c",
+     "text": "Filtratsiyani boşqariş mumkin bölmagani uçun"
+    },
+    {
+     "id": "q05-c26-13-d",
+     "text": "Kanalçalar energiya tejaşi uçun"
+    }
+   ],
+   "answerOptionId": "q05-c26-13-b",
+   "explanation": "Yuqori KFT çiqindilarning tez çiqarilişiga va tana suyuqliklarini aniq boşqarişga imkon beradi: ~3 L plazma kuniga ~60 marta filtrlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch26",
+    "topicId": "05",
+    "blockId": "ch26-o117",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c27-01",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch27",
-   "stem": "Normal koptokçalar filtratsiyasi tezligi (GFR) qança?",
+   "stem": "Normal KFT taxminan qança?",
    "options": [
     {
      "id": "q05-c27-01-a",
-     "text": "~125 ml/min (180 L/kun)"
+     "text": "~125 ml/daq (~180 L/kun)"
     },
     {
      "id": "q05-c27-01-b",
-     "text": "~1100 ml/min"
+     "text": "~650 ml/daq"
     },
     {
      "id": "q05-c27-01-c",
-     "text": "~625 ml/min"
+     "text": "~1,5 ml/daq"
     },
     {
      "id": "q05-c27-01-d",
-     "text": "~1 ml/min"
+     "text": "~1100 ml/daq"
     }
    ],
    "answerOptionId": "q05-c27-01-a",
-   "explanation": "GFR ≈ 125 ml/min; buyrak plazma oqimi ≈ 625 ml/min; filtratsiya fraksiyasi ≈ 0,2.",
+   "explanation": "KFT ~125 ml/daq. Kuniga ~180 L filtrat hosil böladi, siydik esa ~1–1,5 L.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch27",
     "topicId": "05",
-    "blockId": "ch27-u5",
-    "printedPage": 312,
-    "pdfPage": 317,
-    "basis": "summary_uz"
+    "blockId": "ch27-o1",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c27-02",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch27",
-   "stem": "Albumin filtrlanmasligining asosiy sababi nima?",
+   "stem": "Filtratsiya fraksiyasi taxminan qança?",
    "options": [
     {
      "id": "q05-c27-02-a",
-     "text": "Filtratsiya tösiğining manfiy zaryadi"
+     "text": "~0,2 (buyrak plazma oqimining ~20 % i)"
     },
     {
      "id": "q05-c27-02-b",
-     "text": "Albuminning ölçami teşiklardan juda katta"
+     "text": "~0,02"
     },
     {
      "id": "q05-c27-02-c",
-     "text": "Albumin kapillyarda parçalanadi"
+     "text": "~0,5"
     },
     {
      "id": "q05-c27-02-d",
-     "text": "Podotsitlar albuminni faol qayta söradi"
+     "text": "~0,9"
     }
    ],
    "answerOptionId": "q05-c27-02-a",
-   "explanation": "Albumin diametri ~6 nm, teşiklar ~8 nm; uni asosan tösiqning manfiy zaryadi uşlab qoladi.",
+   "explanation": "Filtratsiya fraksiyasi = KFT / buyrak plazma oqimi ≈ 125/650 ≈ 0,2.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch27",
     "topicId": "05",
-    "blockId": "ch27-u10",
-    "printedPage": 312,
-    "pdfPage": 317,
-    "basis": "summary_uz"
+    "blockId": "ch27-o6",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c27-03",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch27",
-   "stem": "Glomerulyar kapillyarlarda sof filtratsiya bosimi taxminan qança?",
+   "stem": "Albumin nima uçun koptokçada deyarli filtrlanmaydi?",
    "options": [
     {
      "id": "q05-c27-03-a",
-     "text": "+60 mm Hg"
+     "text": "Albumin musbat zaryadli bölgani uçun"
     },
     {
      "id": "q05-c27-03-b",
-     "text": "0 mm Hg"
+     "text": "Albumin peritubulyar kapillyarlardan qayta söriladi"
     },
     {
      "id": "q05-c27-03-c",
-     "text": "+32 mm Hg"
+     "text": "Albumin koptokçada parçalanadi"
     },
     {
      "id": "q05-c27-03-d",
-     "text": "+10 mm Hg"
+     "text": "Molekulasi kattaligi va membrananing manfiy zaryadi tufayli"
     }
    ],
    "answerOptionId": "q05-c27-03-d",
-   "explanation": "P_G 60 − P_B 18 − π_G 32 + π_B 0 = +10 mm Hg.",
+   "explanation": "Albumin diametri (~6 nm) teşiklarga yaqin, ammo manfiy zaryadli bazal membrana va podotsitlar uni itaradi; filtrlaniş koeffitsiyenti ~0,005.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch27",
     "topicId": "05",
-    "blockId": "ch27-u14",
-    "printedPage": 312,
-    "pdfPage": 317,
-    "basis": "summary_uz"
+    "blockId": "ch27-o20",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c27-04",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch27",
-   "stem": "Buyrak GFR ni autoregulyatsiya qiladigan mexanizmlar qaysilar?",
+   "stem": "Normal şaroitda koptokçadagi sof filtratsiya bosimi taxminan qança?",
    "options": [
     {
      "id": "q05-c27-04-a",
-     "text": "Baroreseptor refleksi"
+     "text": "~0 mm sim. ust."
     },
     {
      "id": "q05-c27-04-b",
-     "text": "Tubuloglomerulyar feedback (macula densa) va miogen mexanizm"
+     "text": "~10 mm sim. ust."
     },
     {
      "id": "q05-c27-04-c",
-     "text": "Faqat ADH"
+     "text": "~32 mm sim. ust."
     },
     {
      "id": "q05-c27-04-d",
-     "text": "Faqat simpatik nervlar"
+     "text": "~60 mm sim. ust."
     }
    ],
    "answerOptionId": "q05-c27-04-b",
-   "explanation": "Buyrak GFR va qon oqimini tubuloglomerulyar feedback hamda miogen mexanizm orqali özi boşqaradi.",
-   "difficulty": "medium",
+   "explanation": "Koptokça gidrostatik bosimi ~60 − Bouman kapsulasi bosimi ~18 − koptokça kolloid-osmotik bosimi ~32 = ~10 mm sim. ust.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch27",
     "topicId": "05",
-    "blockId": "ch27-u3",
-    "printedPage": 312,
-    "pdfPage": 317,
-    "basis": "summary_uz"
+    "blockId": "ch27-o28",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c27-05",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch27",
-   "stem": "Minimal özgarişli nefropatiyada proteinuriya sababi nima?",
+   "stem": "Siydik nayi toş bilan tösilganda KFT qanday özgaradi va nima uçun?",
    "options": [
     {
      "id": "q05-c27-05-a",
-     "text": "Podotsit oyoqçalarining yassilanişi (effacement) va manfiy zaryadning yöqolişi"
+     "text": "Kamayadi — Bouman kapsulasi bosimi oşadi"
     },
     {
      "id": "q05-c27-05-b",
-     "text": "Glomerulyar bosimning keskin oşişi"
+     "text": "Özgarmaydi — autoregulyatsiya tufayli"
     },
     {
      "id": "q05-c27-05-c",
-     "text": "Bazal membrananing qalinlaşişi"
+     "text": "Oşadi — koptokça bosimi oşadi"
     },
     {
      "id": "q05-c27-05-d",
-     "text": "Kanalçalarda oqsil sekretsiyasi"
+     "text": "Kamayadi — kolloid-osmotik bosim kamayadi"
     }
    ],
    "answerOptionId": "q05-c27-05-a",
-   "explanation": "Elektron mikroskopda podotsit oyoqçalari yassilangan; ehtimoliy sababi immun mexanizm, natijada albuminuriya.",
-   "difficulty": "hard",
+   "explanation": "Tösiliş kanalça va Bouman kapsulasida bosimni oşiradi, sof filtratsiya bosimi kamayadi. Uzoq tösiliş buyrakni şikastlaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch27",
     "topicId": "05",
-    "blockId": "ch27-u10",
-    "printedPage": 312,
-    "pdfPage": 317,
-    "basis": "summary_uz"
+    "blockId": "ch27-o43",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c27-06",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch27",
+   "stem": "Filtratsiya fraksiyasi oşsa, koptokça kolloid-osmotik bosimiga nima böladi?",
+   "options": [
+    {
+     "id": "q05-c27-06-a",
+     "text": "Kamayadi va KFT ni oşiradi"
+    },
+    {
+     "id": "q05-c27-06-b",
+     "text": "Özgarmaydi"
+    },
+    {
+     "id": "q05-c27-06-c",
+     "text": "Oşadi va KFT ni çeklaydi"
+    },
+    {
+     "id": "q05-c27-06-d",
+     "text": "Faqat Bouman kapsulasida oşadi"
+    }
+   ],
+   "answerOptionId": "q05-c27-06-c",
+   "explanation": "Köp suyuqlik filtrlansa, kapillyarda qolgan plazma oqsillari konsentrlanadi — kolloid-osmotik bosim oşadi. Plazma oqimining kamayişi ham şu ta’sirni beradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch27",
+    "topicId": "05",
+    "blockId": "ch27-o46",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c27-07",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch27",
+   "stem": "Olib ketuvçi arteriolaning kuçli toraşi KFT ga qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q05-c27-07-a",
+     "text": "Doimo KFT ni keskin oşiradi"
+    },
+    {
+     "id": "q05-c27-07-b",
+     "text": "Doimo KFT ni kamaytiradi"
+    },
+    {
+     "id": "q05-c27-07-c",
+     "text": "Ikki fazali: dastlab ozgina oşadi, kuçli torayişda esa kamayadi"
+    },
+    {
+     "id": "q05-c27-07-d",
+     "text": "KFT ga ta’sir qilmaydi"
+    }
+   ],
+   "answerOptionId": "q05-c27-07-c",
+   "explanation": "Ötkaziş qarşiligi oşişi koptokça bosimini oşiradi, lekin oqim kamayib, kolloid-osmotik bosim keskin oşadi; kuçli torayişda bu ustunlik qilib, KFT kamayadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch27",
+    "topicId": "05",
+    "blockId": "ch27-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c27-08",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch27",
+   "stem": "Buyrakda kislorod iste’moli nimaga bağliq?",
+   "options": [
+    {
+     "id": "q05-c27-08-a",
+     "text": "Eritropoetin sinteziga"
+    },
+    {
+     "id": "q05-c27-08-b",
+     "text": "Asosan kanalçalarda natriy qayta sörilişiga"
+    },
+    {
+     "id": "q05-c27-08-c",
+     "text": "Siydik pufagi qisqarişiga"
+    },
+    {
+     "id": "q05-c27-08-d",
+     "text": "Asosan koptokçada filtratsiyaga"
+    }
+   ],
+   "answerOptionId": "q05-c27-08-b",
+   "explanation": "Kislorodning köp qismi faol Na⁺ tasişga sarflanadi. KFT va filtrlangan natriy kamaysa, kislorod iste’moli ham kamayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch27",
+    "topicId": "05",
+    "blockId": "ch27-o66",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c27-09",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch27",
+   "stem": "Buyrak mağizi buyrak qon oqimining qança qismini oladi?",
+   "options": [
+    {
+     "id": "q05-c27-09-a",
+     "text": "~1–2 %"
+    },
+    {
+     "id": "q05-c27-09-b",
+     "text": "~90 %"
+    },
+    {
+     "id": "q05-c27-09-c",
+     "text": "~50 %"
+    },
+    {
+     "id": "q05-c27-09-d",
+     "text": "~20 %"
+    }
+   ],
+   "answerOptionId": "q05-c27-09-a",
+   "explanation": "Mağizni töğri tomirlar (vasa recta) ta’minlaydi; past oqim mağiz giperosmolyarligini saqlaş uçun muhim.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch27",
+    "topicId": "05",
+    "blockId": "ch27-o76",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c27-10",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch27",
+   "stem": "Kuçli simpatik faollik (masalan, qon ketiş) KFT ga qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q05-c27-10-a",
+     "text": "Faqat olib ketuvçi arteriolani kengaytiradi"
+    },
+    {
+     "id": "q05-c27-10-b",
+     "text": "KFT ni oşiradi"
+    },
+    {
+     "id": "q05-c27-10-c",
+     "text": "KFT ga ta’sir qilmaydi"
+    },
+    {
+     "id": "q05-c27-10-d",
+     "text": "Buyrak arteriolalarini toraytirib, KFT va qon oqimini kamaytiradi"
+    }
+   ],
+   "answerOptionId": "q05-c27-10-d",
+   "explanation": "Yengil–örtaça simpatik stimul kam ta’sir qiladi, ammo kuçli faollik (qon ketiş, işemiya) KFT ni keskin kamaytiradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch27",
+    "topicId": "05",
+    "blockId": "ch27-o80",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c27-11",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch27",
+   "stem": "Angiotenzin II asosan qaysi arteriolani toraytiradi va buning natijasi nima?",
+   "options": [
+    {
+     "id": "q05-c27-11-a",
+     "text": "Olib keluvçi arteriolani — KFT keskin kamayadi"
+    },
+    {
+     "id": "q05-c27-11-b",
+     "text": "Olib ketuvçi arteriolani — KFT saqlanadi, peritubulyar kapillyar bosimi pasayadi"
+    },
+    {
+     "id": "q05-c27-11-c",
+     "text": "Heç qaysini — faqat aldosteron orqali ta’sir qiladi"
+    },
+    {
+     "id": "q05-c27-11-d",
+     "text": "Ikkalasini teng — qon oqimi özgarmaydi"
+    }
+   ],
+   "answerOptionId": "q05-c27-11-b",
+   "explanation": "Olib keluvçi arteriola angiotenzin II dan köpinça himoyalangan. Olib ketuvçi toraysa, past bosim yoki hajm kamayişida KFT saqlanadi va natriy hamda suv qayta sörilişi oşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch27",
+    "topicId": "05",
+    "blockId": "ch27-o83",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c27-12",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch27",
+   "stem": "KFT ning autoregulyatsiyasi qaysi arterial bosim oraliğida işlaydi?",
+   "options": [
+    {
+     "id": "q05-c27-12-a",
+     "text": "~0–75 mm sim. ust."
+    },
+    {
+     "id": "q05-c27-12-b",
+     "text": "~75–160 mm sim. ust."
+    },
+    {
+     "id": "q05-c27-12-c",
+     "text": "~20–50 mm sim. ust."
+    },
+    {
+     "id": "q05-c27-12-d",
+     "text": "~160–250 mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q05-c27-12-b",
+   "explanation": "Bu oraliqda arterial bosim özgarsa ham KFT va buyrak qon oqimi nisbatan doimiy qoladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch27",
+    "topicId": "05",
+    "blockId": "ch27-o93",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c27-13",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch27",
+   "stem": "Ziç doğ (macula densa) hujayralari NaCl kamayişini sezganda nima yuz beradi?",
+   "options": [
+    {
+     "id": "q05-c27-13-a",
+     "text": "Olib keluvçi arteriola kengayadi va renin ajralişi oşadi"
+    },
+    {
+     "id": "q05-c27-13-b",
+     "text": "ADG ajralişi kamayadi"
+    },
+    {
+     "id": "q05-c27-13-c",
+     "text": "Renin ajralişi kamayadi"
+    },
+    {
+     "id": "q05-c27-13-d",
+     "text": "Olib keluvçi arteriola torayadi"
+    }
+   ],
+   "answerOptionId": "q05-c27-13-a",
+   "explanation": "Kanalça–koptokça teskari aloqasi: NaCl kam yetib kelsa, olib keluvçi qarşilik kamayadi (KFT ↑), renin → angiotenzin II olib ketuvçi arteriolani toraytiradi (KFT ↑).",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch27",
+    "topicId": "05",
+    "blockId": "ch27-o103",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c27-14",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch27",
+   "stem": "Köp oqsilli ovqat KFT ni nima uçun oşiradi?",
+   "options": [
+    {
+     "id": "q05-c27-14-a",
+     "text": "Oqsil kolloid-osmotik bosimni kamaytiradi"
+    },
+    {
+     "id": "q05-c27-14-b",
+     "text": "Oqsillar koptokça membranasini kengaytiradi"
+    },
+    {
+     "id": "q05-c27-14-c",
+     "text": "Oqsil simpatik tizimni bloklaydi"
+    },
+    {
+     "id": "q05-c27-14-d",
+     "text": "Proksimal kanalçada aminokislotalar bilan Na⁺ köp sörilib, ziç doğga kam NaCl yetadi"
+    }
+   ],
+   "answerOptionId": "q05-c27-14-d",
+   "explanation": "Aminokislota–natriy kotransporti oşadi, ziç doğga NaCl kam yetadi va kanalça–koptokça teskari aloqasi KFT ni ~20–30 % oşiradi. Qandli diabetdagi giperglikemiyada ham şunday.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch27",
+    "topicId": "05",
+    "blockId": "ch27-o116",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c28-01",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch28",
-   "stem": "Filtrlangan glyukozaning qança qismi normal holda qayta söriladi?",
+   "stem": "Kuniga filtrlangan natriyning qança qismi qayta söriladi?",
    "options": [
     {
      "id": "q05-c28-01-a",
-     "text": "100%"
+     "text": "~99 % dan köp"
     },
     {
      "id": "q05-c28-01-b",
-     "text": "99,4%"
+     "text": "~80 %"
     },
     {
      "id": "q05-c28-01-c",
-     "text": "0%"
+     "text": "~10 %"
     },
     {
      "id": "q05-c28-01-d",
-     "text": "50%"
+     "text": "~50 %"
     }
    ],
    "answerOptionId": "q05-c28-01-a",
-   "explanation": "Glyukoza töliq (180 g/kun) qayta söriladi; moçevina 50%, kreatinin esa umuman sörilmaydi.",
+   "explanation": "Kuniga ~25 000 mEq natriy filtrlanadi va faqat ~150 mEq çiqariladi — söriliş juda katta va aniq boşqariladi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch28",
     "topicId": "05",
-    "blockId": "ch28-u3",
-    "printedPage": 324,
-    "pdfPage": 329,
-    "basis": "summary_uz"
+    "blockId": "ch28-o1",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c28-02",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch28",
-   "stem": "Proksimal kanalçada filtrlangan glyukozaning ~90% ini qaysi taşuvçi söradi?",
+   "stem": "Kanalça hujayralarida natriy qayta sörilişining asosiy harakatlantiruvçi kuçi nima?",
    "options": [
     {
      "id": "q05-c28-02-a",
-     "text": "SGLT2"
+     "text": "Bazolateral membranadagi Na⁺–K⁺-ATFaza"
     },
     {
      "id": "q05-c28-02-b",
-     "text": "GLUT4"
+     "text": "Suvning osmotik oqimi"
     },
     {
      "id": "q05-c28-02-c",
-     "text": "SGLT1"
+     "text": "Lyumen membranasidagi Na⁺–K⁺-ATFaza"
     },
     {
      "id": "q05-c28-02-d",
-     "text": "NKCC2"
+     "text": "Kalsiy nasosi"
     }
    ],
    "answerOptionId": "q05-c28-02-a",
-   "explanation": "SGLT2 S1 segmentida ~90%, SGLT1 keyingi segmentlarda qolgan 10% ni söradi; glyukoza bazolateraldan GLUT2/GLUT1 orqali çiqadi.",
+   "explanation": "Bazolateral Na⁺–K⁺-ATFaza hujayra içi Na⁺ ni past saqlaydi va manfiy potensial hosil qiladi — Na⁺ lyumendan hujayraga gradiyent böyiça kiradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch28",
     "topicId": "05",
-    "blockId": "ch28-u7",
-    "printedPage": 324,
-    "pdfPage": 329,
-    "basis": "summary_uz"
+    "blockId": "ch28-o16",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c28-03",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch28",
-   "stem": "Plazma glyukozasi qançadan oşganda siydikda glyukoza paydo böladi (ostona)?",
+   "stem": "Proksimal kanalçada glyukoza qanday söriladi?",
    "options": [
     {
      "id": "q05-c28-03-a",
-     "text": "~90 mg/dl"
+     "text": "Birlamçi faol transport orqali"
     },
     {
      "id": "q05-c28-03-b",
-     "text": "~200 mg/dl"
+     "text": "Natriy bilan ikkilamçi faol kotransport (SGLT) orqali"
     },
     {
      "id": "q05-c28-03-c",
-     "text": "~375 mg/dl"
+     "text": "Pinotsitoz orqali"
     },
     {
      "id": "q05-c28-03-d",
-     "text": "~1000 mg/dl"
+     "text": "Oddiy diffuziya orqali"
     }
    ],
    "answerOptionId": "q05-c28-03-b",
-   "explanation": "Ostona ~200 mg/dl; glyukoza Tm ≈ 375 mg/min. Ostona Tm dan oldin keladi, çunki nefronlarning Tm lari har xil.",
+   "explanation": "SGLT2 (va SGLT1) natriy gradiyenti energiyasidan foydalanadi; bazolateral membranada glyukoza GLUT orqali çiqadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch28",
     "topicId": "05",
-    "blockId": "ch28-u9",
-    "printedPage": 324,
-    "pdfPage": 329,
-    "basis": "summary_uz"
+    "blockId": "ch28-o25",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c28-04",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch28",
-   "stem": "Buyrak kanalçalaridagi deyarli barça transportning energiya manbai nima?",
+   "stem": "Glyukoza uçun transport maksimumi va böşağa farqi nima uçun mavjud?",
    "options": [
     {
      "id": "q05-c28-04-a",
-     "text": "Apikal H⁺-ATPaza"
+     "text": "Glyukoza qisman sekretsiya qilinadi"
     },
     {
      "id": "q05-c28-04-b",
-     "text": "Akvaporinlar"
+     "text": "Böşağa — bu faqat diabet belgisi"
     },
     {
      "id": "q05-c28-04-c",
-     "text": "Bazolateral Na⁺-K⁺ ATPaza"
+     "text": "Barça nefronlarning Tm i bir xil emas — ba’zilari ertaroq töyinadi"
     },
     {
      "id": "q05-c28-04-d",
-     "text": "Glyukoza taşuvçilari"
+     "text": "Glyukoza Henle qovuzloğida söriladi"
     }
    ],
    "answerOptionId": "q05-c28-04-c",
-   "explanation": "Na⁺-K⁺ ATPaza hujayra içida past Na⁺ hosil qiladi; şu gradient ikkilamçi faol transportni harakatlantiradi.",
+   "explanation": "Glyukoza Tm ~375 mg/daq, lekin siydikda glyukoza filtrlangan miqdor ~200 mg/daq (plazma ~200 mg/100 ml) bölgandayoq paydo böladi — nefronlar orasidagi farq tufayli.",
    "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch28",
     "topicId": "05",
-    "blockId": "ch28-u7",
-    "printedPage": 324,
-    "pdfPage": 329,
-    "basis": "summary_uz"
+    "blockId": "ch28-o35",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c28-05",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch28",
+   "stem": "Moçevinaning filtrlangan miqdorining taxminan qança qismi qayta söriladi?",
+   "options": [
+    {
+     "id": "q05-c28-05-a",
+     "text": "~10 %"
+    },
+    {
+     "id": "q05-c28-05-b",
+     "text": "~50 %"
+    },
+    {
+     "id": "q05-c28-05-c",
+     "text": "~0 %"
+    },
+    {
+     "id": "q05-c28-05-d",
+     "text": "~100 %"
+    }
+   ],
+   "answerOptionId": "q05-c28-05-b",
+   "explanation": "Suv sörilib moçevina konsentratsiyasi oşadi va u passiv söriladi; kreatinin esa deyarli sörilmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch28",
+    "topicId": "05",
+    "blockId": "ch28-o55",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c28-06",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch28",
+   "stem": "Filtrlangan natriy va suvning eng köp qismi qayerda söriladi?",
+   "options": [
+    {
+     "id": "q05-c28-06-a",
+     "text": "Distal kanalçada"
+    },
+    {
+     "id": "q05-c28-06-b",
+     "text": "Yiğuvçi naylarda"
+    },
+    {
+     "id": "q05-c28-06-c",
+     "text": "Henle qovuzloğida"
+    },
+    {
+     "id": "q05-c28-06-d",
+     "text": "Proksimal kanalçada (~65 %)"
+    }
+   ],
+   "answerOptionId": "q05-c28-06-d",
+   "explanation": "Proksimal kanalça mitoxondriyalarga boy, köp mikrovorsinkali; Na⁺, suv, glyukoza, aminokislotalar va HCO₃⁻ ning köp qismi şu yerda söriladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch28",
+    "topicId": "05",
+    "blockId": "ch28-o60",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c28-07",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch28",
+   "stem": "Henle qalin kötariluvçi qismining muhim xususiyati nima?",
+   "options": [
+    {
+     "id": "q05-c28-07-a",
+     "text": "ADG ta’sirida suv söradi"
+    },
+    {
+     "id": "q05-c28-07-b",
+     "text": "Suvni köp söradi, natriyni sörmaydi"
+    },
+    {
+     "id": "q05-c28-07-c",
+     "text": "Faqat kaliy sekretsiya qiladi"
+    },
+    {
+     "id": "q05-c28-07-d",
+     "text": "Natriyni faol söradi, lekin suv uçun deyarli ötkazmaydi"
+    }
+   ],
+   "answerOptionId": "q05-c28-07-d",
+   "explanation": "Na⁺–K⁺–2Cl⁻ kotransporti (NKCC2) filtrlangan NaCl ning ~25 % ini söradi; suv qolgani uçun kanalça suyuqligi suyultiriladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch28",
+    "topicId": "05",
+    "blockId": "ch28-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c28-08",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch28",
+   "stem": "Pöstloq yiğuvçi kanalçasining asosiy hujayralari nima qiladi?",
+   "options": [
+    {
+     "id": "q05-c28-08-a",
+     "text": "Glyukozani söradi"
+    },
+    {
+     "id": "q05-c28-08-b",
+     "text": "Natriy sörib, kaliy sekretsiya qiladi (aldosteron ta’sirida)"
+    },
+    {
+     "id": "q05-c28-08-c",
+     "text": "Aminokislotalarni söradi"
+    },
+    {
+     "id": "q05-c28-08-d",
+     "text": "Vodorod sekretsiya qilib, bikarbonat söradi"
+    }
+   ],
+   "answerOptionId": "q05-c28-08-b",
+   "explanation": "Asosiy hujayralar ENaC orqali Na⁺ ni söradi va ROMK orqali K⁺ ni çiqaradi. Oraliq hujayralar (A turi) H⁺ sekretsiya qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch28",
+    "topicId": "05",
+    "blockId": "ch28-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c28-09",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch28",
+   "stem": "Koptokça–kanalça muvozanati nimani anglatadi?",
+   "options": [
+    {
+     "id": "q05-c28-09-a",
+     "text": "Söriliş KFT ga bağliq emas"
+    },
+    {
+     "id": "q05-c28-09-b",
+     "text": "Faqat sekretsiya KFT ga bağliq"
+    },
+    {
+     "id": "q05-c28-09-c",
+     "text": "KFT oşsa, söriliş kamayadi"
+    },
+    {
+     "id": "q05-c28-09-d",
+     "text": "KFT oşsa, proksimal kanalçada söriliş ham taxminan proporsional oşadi"
+    }
+   ],
+   "answerOptionId": "q05-c28-09-d",
+   "explanation": "Bu mexanizm KFT özgarganda distal qismlarga keladigan yuklamani nisbatan barqaror saqlaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch28",
+    "topicId": "05",
+    "blockId": "ch28-o103",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c28-10",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch28",
+   "stem": "Peritubulyar kapillyarda kolloid-osmotik bosim oşsa, qayta söriliş qanday özgaradi?",
+   "options": [
+    {
+     "id": "q05-c28-10-a",
+     "text": "Özgarmaydi"
+    },
+    {
+     "id": "q05-c28-10-b",
+     "text": "Oşadi"
+    },
+    {
+     "id": "q05-c28-10-c",
+     "text": "Faqat kaliy uçun kamayadi"
+    },
+    {
+     "id": "q05-c28-10-d",
+     "text": "Kamayadi"
+    }
+   ],
+   "answerOptionId": "q05-c28-10-b",
+   "explanation": "Peritubulyar kapillyarga suyuqlik kirişini belgilovçi kuçlar: past gidrostatik va yuqori kolloid-osmotik bosim sörilişni kuçaytiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch28",
+    "topicId": "05",
+    "blockId": "ch28-o107",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c28-11",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch28",
+   "stem": "Qaysi gormon natriy sörilişini kamaytiradi?",
+   "options": [
+    {
+     "id": "q05-c28-11-a",
+     "text": "Bölmaçalar natriyuretik peptidi"
+    },
+    {
+     "id": "q05-c28-11-b",
+     "text": "Aldosteron"
+    },
+    {
+     "id": "q05-c28-11-c",
+     "text": "Angiotenzin II"
+    },
+    {
+     "id": "q05-c28-11-d",
+     "text": "Antidiuretik gormon"
+    }
+   ],
+   "answerOptionId": "q05-c28-11-a",
+   "explanation": "Natriyuretik peptid bölmaça devori çözilganda ajraladi va natriy hamda suv çiqarilişini oşiradi; qolganlari sörilişni oşiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch28",
+    "topicId": "05",
+    "blockId": "ch28-o127",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c28-12",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch28",
+   "stem": "KFT ni ölçaş uçun eng aniq modda qaysi?",
+   "options": [
+    {
+     "id": "q05-c28-12-a",
+     "text": "Paraaminogippur kislota"
+    },
+    {
+     "id": "q05-c28-12-b",
+     "text": "Inulin"
+    },
+    {
+     "id": "q05-c28-12-c",
+     "text": "Albumin"
+    },
+    {
+     "id": "q05-c28-12-d",
+     "text": "Glyukoza"
+    }
+   ],
+   "answerOptionId": "q05-c28-12-b",
+   "explanation": "Inulin erkin filtrlanadi, sörilmaydi va sekretsiya qilinmaydi — klirensi KFT ga teng (C = U × V / P).",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch28",
+    "topicId": "05",
+    "blockId": "ch28-o151",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c28-13",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch28",
+   "stem": "KFT 2 baravar kamaysa, barqaror holatda plazma kreatinini qanday özgaradi?",
+   "options": [
+    {
+     "id": "q05-c28-13-a",
+     "text": "Taxminan 2 baravar oşadi"
+    },
+    {
+     "id": "q05-c28-13-b",
+     "text": "Özgarmaydi"
+    },
+    {
+     "id": "q05-c28-13-c",
+     "text": "Taxminan 2 baravar kamayadi"
+    },
+    {
+     "id": "q05-c28-13-d",
+     "text": "4 baravar oşadi"
+    }
+   ],
+   "answerOptionId": "q05-c28-13-a",
+   "explanation": "Kreatinin hosil böliş tezligi doimiy; çiqariş = KFT × plazma kreatinini. KFT kamaysa, çiqariş yana hosil bölişga teng bölgunça kreatinin töplanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch28",
+    "topicId": "05",
+    "blockId": "ch28-o157",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c28-14",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch28",
+   "stem": "PAG klirensi nimani baholaydi?",
+   "options": [
+    {
+     "id": "q05-c28-14-a",
+     "text": "Filtratsiya fraksiyasini bevosita"
+    },
+    {
+     "id": "q05-c28-14-b",
+     "text": "KFT ni"
+    },
+    {
+     "id": "q05-c28-14-c",
+     "text": "Buyrak plazma oqimini"
+    },
+    {
+     "id": "q05-c28-14-d",
+     "text": "Natriy sörilişini"
+    }
+   ],
+   "answerOptionId": "q05-c28-14-c",
+   "explanation": "PAG filtrlanadi va sekretsiya qilinadi — buyrakdan ötgan plazmaning ~90 % idan tozalanadi. Uning klirensi samarali buyrak plazma oqimiga (~585 ml/daq) teng.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch28",
+    "topicId": "05",
+    "blockId": "ch28-o165",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c29-01",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch29",
-   "stem": "Buyrakda siydikni konsentratsiyalaşda asosiy gormon qaysi?",
+   "stem": "Buyrak siydik osmolyarligini qanday oraliqda özgartira oladi?",
    "options": [
     {
      "id": "q05-c29-01-a",
-     "text": "ADH (antidiuretik gormon)"
+     "text": "~50 dan ~1200–1400 mOsm/L gaça"
     },
     {
      "id": "q05-c29-01-b",
-     "text": "Paratgormon"
+     "text": "~500 dan ~5000 mOsm/L gaça"
     },
     {
      "id": "q05-c29-01-c",
-     "text": "Aldosteron"
+     "text": "~280 dan ~300 mOsm/L gaça"
     },
     {
      "id": "q05-c29-01-d",
-     "text": "Angiotenzin II"
+     "text": "~0 dan ~300 mOsm/L gaça"
     }
    ],
    "answerOptionId": "q05-c29-01-a",
-   "explanation": "Konsentrlangan siydik uçun yuqori ADH va giperosmotik medulla interstitsiyi kerak.",
+   "explanation": "Suv köp bölsa siydik ~50 mOsm/L gaça suyultiriladi, suv yetişmasa ~1200–1400 mOsm/L gaça konsentrlanadi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch29",
     "topicId": "05",
-    "blockId": "ch29-u1",
-    "printedPage": 346,
-    "pdfPage": 351,
-    "basis": "summary_uz"
+    "blockId": "ch29-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c29-02",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch29",
-   "stem": "Henle qovuzloğining qalin kötariluvçi qismining xususiyati nima?",
+   "stem": "ADG ning buyrakdagi asosiy ta’siri nima?",
    "options": [
     {
      "id": "q05-c29-02-a",
-     "text": "Faqat suvni ötkazadi"
+     "text": "Proksimal kanalçada natriy sörilişini oşiradi"
     },
     {
      "id": "q05-c29-02-b",
-     "text": "Na⁺, K⁺, Cl⁻ ni söradi, lekin ADH bölsa ham suvni ötkazmaydi"
+     "text": "Distal kanalça oxiri va yiğuvçi naylarda suv ötkazuvçanligini oşiradi"
     },
     {
      "id": "q05-c29-02-c",
-     "text": "ADH ta’sirida suvni söradi"
+     "text": "Henle qovuzloğida NKCC2 ni bloklaydi"
     },
     {
      "id": "q05-c29-02-d",
-     "text": "Moçevinani faol sekretsiya qiladi"
+     "text": "KFT ni keskin oşiradi"
     }
    ],
    "answerOptionId": "q05-c29-02-b",
-   "explanation": "Şu sababli erta distal kanalçaga doimo gipoosmotik (~100 mOsm/L) suyuqlik yetadi.",
+   "explanation": "ADG V2 retseptorlar orqali akvaporin-2 kanallarini lyumen membranasiga joylaştiradi. ADG bölmasa, bu qismlar suvni deyarli ötkazmaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch29",
     "topicId": "05",
-    "blockId": "ch29-u3",
-    "printedPage": 346,
-    "pdfPage": 351,
-    "basis": "summary_uz"
+    "blockId": "ch29-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c29-03",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch29",
-   "stem": "Nima uçun dengiz suvini içiş suvsizlanişni kuçaytiradi?",
+   "stem": "Suyultirilgan siydik hosil bölişida suyuqlik qayerda eng suyuq böladi?",
    "options": [
     {
      "id": "q05-c29-03-a",
-     "text": "Dengiz suvidagi tuz ter bilan çiqadi"
+     "text": "Bouman kapsulasida"
     },
     {
      "id": "q05-c29-03-b",
-     "text": "1 L dengiz suvidagi tuzni çiqariş uçun ~1,5 L siydik kerak böladi"
+     "text": "Distal kanalça boşida (~100 mOsm/L)"
     },
     {
      "id": "q05-c29-03-c",
-     "text": "Dengiz suvi umuman sörilmaydi"
+     "text": "Proksimal kanalça oxirida"
     },
     {
      "id": "q05-c29-03-d",
-     "text": "Dengiz suvi ADH ni bostiradi"
+     "text": "Henle tuşuvçi qismining uçida"
     }
    ],
    "answerOptionId": "q05-c29-03-b",
-   "explanation": "Buyrak NaCl ni ~600 mOsm/L gaça konsentrlay oladi; 1200 mOsm NaCl uçun 2 L siydik kerak — har litrda 0,5 L suv yöqotiladi.",
-   "difficulty": "hard",
+   "explanation": "Qalin kötariluvçi qism va distal kanalça boşi NaCl sörib, suvni sörmaydi. ADG bölmasa suyultiriş yiğuvçi naylarda davom etadi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch29",
     "topicId": "05",
-    "blockId": "ch29-u6",
-    "printedPage": 346,
-    "pdfPage": 351,
-    "basis": "summary_uz"
+    "blockId": "ch29-o13",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c29-04",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch29",
-   "stem": "Kunlik majburiy siydik hajmi taxminan qança?",
+   "stem": "Kuniga 600 mOsm modda çiqarilişi kerak va maksimal konsentratsiya 1200 mOsm/L bölsa, majburiy siydik hajmi qança?",
    "options": [
     {
      "id": "q05-c29-04-a",
-     "text": "~5 L"
+     "text": "5 L/kun"
     },
     {
      "id": "q05-c29-04-b",
-     "text": "~0,1 L"
+     "text": "0,05 L/kun"
     },
     {
      "id": "q05-c29-04-c",
-     "text": "~0,5 L"
+     "text": "0,5 L/kun"
     },
     {
      "id": "q05-c29-04-d",
-     "text": "~2 L"
+     "text": "1,5 L/kun"
     }
    ],
    "answerOptionId": "q05-c29-04-c",
-   "explanation": "Kuniga ~600 mOsm modda çiqarilişi kerak; maksimal konsentratsiya 1200 mOsm/L bölsa, 600/1200 = 0,5 L.",
-   "difficulty": "medium",
+   "explanation": "Majburiy hajm = çiqarilişi kerak moddalar / maksimal siydik osmolyarligi = 600 / 1200 = 0,5 L/kun.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch29",
     "topicId": "05",
-    "blockId": "ch29-u6",
-    "printedPage": 346,
-    "pdfPage": 351,
-    "basis": "summary_uz"
+    "blockId": "ch29-o25",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-05",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Nima uçun dengiz suvi içiş suvsizlantiradi?",
+   "options": [
+    {
+     "id": "q05-c29-05-a",
+     "text": "Dengiz suvi ADG ni bloklaydi"
+    },
+    {
+     "id": "q05-c29-05-b",
+     "text": "Undagi tuzni çiqariş uçun içilgandan köp siydik kerak"
+    },
+    {
+     "id": "q05-c29-05-c",
+     "text": "Dengiz suvi içakda sörilmaydi"
+    },
+    {
+     "id": "q05-c29-05-d",
+     "text": "Dengiz suvida kaliy köp"
+    }
+   ],
+   "answerOptionId": "q05-c29-05-b",
+   "explanation": "Dengiz suvining osmolyarligi buyrakning maksimal konsentrlaş qobiliyatidan yuqori: tuzni çiqariş uçun ketadigan suv içilgandan köp bölib, sof suv yöqotiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o29",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-06",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Siydik soliştirma oğirligi va osmolyarlik orasida qanday bağliqlik bor?",
+   "options": [
+    {
+     "id": "q05-c29-06-a",
+     "text": "Soliştirma oğirlik osmolyarlikka teskari proporsional"
+    },
+    {
+     "id": "q05-c29-06-b",
+     "text": "Ular bir-biriga bağliq emas"
+    },
+    {
+     "id": "q05-c29-06-c",
+     "text": "Har ~35–40 mOsm/L oşganda soliştirma oğirlik ~0,001 ga oşadi"
+    },
+    {
+     "id": "q05-c29-06-d",
+     "text": "Soliştirma oğirlik faqat oqsilga bağliq"
+    }
+   ],
+   "answerOptionId": "q05-c29-06-c",
+   "explanation": "Odatda 1,002–1,028. Glyukoza yoki rentgen kontrast moddalari kabi yirik molekulalar soliştirma oğirlikni osmolyarlikdan köp oşiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-07",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Konsentrlangan siydik hosil bölişi uçun qaysi ikki şart zarur?",
+   "options": [
+    {
+     "id": "q05-c29-07-a",
+     "text": "Yuqori KFT va past ADG"
+    },
+    {
+     "id": "q05-c29-07-b",
+     "text": "Past ADG va gipoosmotik mağiz"
+    },
+    {
+     "id": "q05-c29-07-c",
+     "text": "Yuqori ADG va giperosmotik buyrak mağizi"
+    },
+    {
+     "id": "q05-c29-07-d",
+     "text": "Yuqori aldosteron va past KFT"
+    }
+   ],
+   "answerOptionId": "q05-c29-07-c",
+   "explanation": "ADG yiğuvçi naylarni suvga ötkazuvçan qiladi, mağizning yuqori osmolyarligi esa suvni osmos bilan tortib oladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-08",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Henle qovuzloğining tuşuvçi qismi qanday xususiyatga ega?",
+   "options": [
+    {
+     "id": "q05-c29-08-a",
+     "text": "Suvni ötkazmaydi, NaCl ni faol söradi"
+    },
+    {
+     "id": "q05-c29-08-b",
+     "text": "Suv va NaCl ni teng ötkazmaydi"
+    },
+    {
+     "id": "q05-c29-08-c",
+     "text": "Faqat moçevinani faol söradi"
+    },
+    {
+     "id": "q05-c29-08-d",
+     "text": "Suvni yaxşi ötkazadi, NaCl ni kam ötkazadi"
+    }
+   ],
+   "answerOptionId": "q05-c29-08-d",
+   "explanation": "Tuşuvçi qismda suv mağiz interstitsiyasiga çiqadi va kanalça suyuqligi konsentrlanadi; kötariluvçi qism suvni ötkazmaydi, NaCl ni söradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o44",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-09",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Qalin kötariluvçi qism kanalça suyuqligi va interstitsiya orasida qança osmotik farq hosil qila oladi?",
+   "options": [
+    {
+     "id": "q05-c29-09-a",
+     "text": "~200 mOsm/L"
+    },
+    {
+     "id": "q05-c29-09-b",
+     "text": "~20 mOsm/L"
+    },
+    {
+     "id": "q05-c29-09-c",
+     "text": "~1200 mOsm/L"
+    },
+    {
+     "id": "q05-c29-09-d",
+     "text": "~2000 mOsm/L"
+    }
+   ],
+   "answerOptionId": "q05-c29-09-a",
+   "explanation": "Har bir nuqtada ~200 mOsm/L gradiyent. Qarama-qarşi oqim bu kiçik farqni qovuzloq böylab köpaytirib, mağiz içkarisida ~1200–1400 mOsm/L hosil qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-10",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Moçevina mağiz interstitsiyasi osmolyarligiga taxminan qança hissa qöşadi?",
+   "options": [
+    {
+     "id": "q05-c29-10-a",
+     "text": "~5 %"
+    },
+    {
+     "id": "q05-c29-10-b",
+     "text": "~90 %"
+    },
+    {
+     "id": "q05-c29-10-c",
+     "text": "Hissa qöşmaydi"
+    },
+    {
+     "id": "q05-c29-10-d",
+     "text": "~40–50 %"
+    }
+   ],
+   "answerOptionId": "q05-c29-10-d",
+   "explanation": "ADG ta’sirida mağiz yiğuvçi nayidan moçevina (UT-A1, UT-A3 orqali) interstitsiyaga ötib, uning osmolyarligini oşiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-11",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Töğri tomirlar (vasa recta) mağiz giperosmolyarligini qanday saqlaydi?",
+   "options": [
+    {
+     "id": "q05-c29-11-a",
+     "text": "Suvni mağizga haydab"
+    },
+    {
+     "id": "q05-c29-11-b",
+     "text": "Qarama-qarşi oqim almaşinuvçisi sifatida — moddalarni mağizdan olib ketmaydi"
+    },
+    {
+     "id": "q05-c29-11-c",
+     "text": "Mağizga köp qon olib kelib"
+    },
+    {
+     "id": "q05-c29-11-d",
+     "text": "Faol NaCl tasiş orqali"
+    }
+   ],
+   "answerOptionId": "q05-c29-11-b",
+   "explanation": "U-şaklidagi tomirlar va past qon oqimi (~1–2 %) tufayli tuz va moçevina pastga tuşuvçi va yuqoriga kötariluvçi qismlar orasida aylanadi va olib ketilmaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-12",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Erkin suv klirensi manfiy bölsa, bu nimani bildiradi?",
+   "options": [
+    {
+     "id": "q05-c29-12-a",
+     "text": "Siydik suyultirilgan"
+    },
+    {
+     "id": "q05-c29-12-b",
+     "text": "Siydik konsentrlangan — buyrak suvni tejayapti"
+    },
+    {
+     "id": "q05-c29-12-c",
+     "text": "ADG yöq"
+    },
+    {
+     "id": "q05-c29-12-d",
+     "text": "KFT nolga teng"
+    }
+   ],
+   "answerOptionId": "q05-c29-12-b",
+   "explanation": "C(H₂O) = V − C(osm). Manfiy qiymat osmolyar klirens siydik hajmidan katta, ya’ni siydik plazmadan konsentrlangan ekanini körsatadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o81",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-13",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Markaziy va nefrogen qandsiz diabetni qanday farqlaş mumkin?",
+   "options": [
+    {
+     "id": "q05-c29-13-a",
+     "text": "Glyukoza ölçab"
+    },
+    {
+     "id": "q05-c29-13-b",
+     "text": "Desmopressin (ADG analogi) berib — markaziyda siydik konsentrlanadi"
+    },
+    {
+     "id": "q05-c29-13-c",
+     "text": "Siydikda oqsil topib"
+    },
+    {
+     "id": "q05-c29-13-d",
+     "text": "Kreatinin klirensi bilan"
+    }
+   ],
+   "answerOptionId": "q05-c29-13-b",
+   "explanation": "Markaziy qandsiz diabetda ADG hosil bölmaydi, desmopressin yordam beradi. Nefrogen şaklda buyrak ADG ga javob bermaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o94",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-14",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Plazma osmolyarligini natriy orqali qanday taxminan hisoblaş mumkin?",
+   "options": [
+    {
+     "id": "q05-c29-14-a",
+     "text": "Osmolyarlik ≈ 10 × Na⁺"
+    },
+    {
+     "id": "q05-c29-14-b",
+     "text": "Osmolyarlik ≈ Na⁺ + 10"
+    },
+    {
+     "id": "q05-c29-14-c",
+     "text": "Osmolyarlik ≈ 2,1 × plazma Na⁺"
+    },
+    {
+     "id": "q05-c29-14-d",
+     "text": "Osmolyarlik ≈ Na⁺ / 2"
+    }
+   ],
+   "answerOptionId": "q05-c29-14-c",
+   "explanation": "Na⁺ va unga bağliq anionlar (Cl⁻, HCO₃⁻) hujayradan taşqari osmolyarlikning ~94 % ini taşkil qiladi: 142 × 2,1 ≈ 298 mOsm/L.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o105",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-15",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "ADG qayerda hosil böladi?",
+   "options": [
+    {
+     "id": "q05-c29-15-a",
+     "text": "Buyrak usti bezi pöstloğida"
+    },
+    {
+     "id": "q05-c29-15-b",
+     "text": "Gipofizning old bölagida"
+    },
+    {
+     "id": "q05-c29-15-c",
+     "text": "Gipotalamusning supraoptik va paraventrikulyar yadrolarida"
+    },
+    {
+     "id": "q05-c29-15-d",
+     "text": "Buyrak yukstaglomerulyar hujayralarida"
+    }
+   ],
+   "answerOptionId": "q05-c29-15-c",
+   "explanation": "ADG gipotalamusda hosil bölib, aksonlar orqali gipofizning orqa bölagiga taşiladi va qonga şu yerdan ajraladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o119",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-16",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Qon hajmi yoki bosim qança kamayganda ADG sekretsiyasi sezilarli oşa boşlaydi?",
+   "options": [
+    {
+     "id": "q05-c29-16-a",
+     "text": "~10 % dan köp kamayganda"
+    },
+    {
+     "id": "q05-c29-16-b",
+     "text": "~50 % kamayganda"
+    },
+    {
+     "id": "q05-c29-16-c",
+     "text": "Hajm kamayişi ADG ga ta’sir qilmaydi"
+    },
+    {
+     "id": "q05-c29-16-d",
+     "text": "~1 % kamayganda"
+    }
+   ],
+   "answerOptionId": "q05-c29-16-a",
+   "explanation": "Osmolyarlikning ~1 % özgarişi ADG ni özgartiradi; hajm va bosim uçun sezgirlik pastroq, lekin kuçli kamayişda ADG juda yuqori böladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o124",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c29-17",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch29",
+   "stem": "Nima uçun aldosteron yetişmovçiligi yoki ortiqçaligi plazma natriy konsentratsiyasini kam özgartiradi?",
+   "options": [
+    {
+     "id": "q05-c29-17-a",
+     "text": "Aldosteron natriyga ta’sir qilmaydi"
+    },
+    {
+     "id": "q05-c29-17-b",
+     "text": "Natriy faqat proksimal kanalçada boşqariladi"
+    },
+    {
+     "id": "q05-c29-17-c",
+     "text": "Aldosteron faqat kaliyga ta’sir qiladi"
+    },
+    {
+     "id": "q05-c29-17-d",
+     "text": "Natriy bilan birga suv ham uşlanadi yoki yöqotiladi, ADG va çanqoq tizimi konsentratsiyani saqlaydi"
+    }
+   ],
+   "answerOptionId": "q05-c29-17-d",
+   "explanation": "Aldosteron hujayradan taşqari natriy miqdori va hajmga ta’sir qiladi. Natriy konsentratsiyasini asosan osmoretseptor–ADG va çanqoq tizimi saqlaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch29",
+    "topicId": "05",
+    "blockId": "ch29-o153",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c30-01",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch30",
-   "stem": "Tanadagi K⁺ ning qança qismi hujayra içida joylaşgan?",
+   "stem": "Tanadagi kaliyning qança qismi hujayralar içida?",
    "options": [
     {
      "id": "q05-c30-01-a",
-     "text": "~50%"
+     "text": "~50 %"
     },
     {
      "id": "q05-c30-01-b",
-     "text": "~2%"
+     "text": "~10 %"
     },
     {
      "id": "q05-c30-01-c",
-     "text": "~75%"
+     "text": "~2 %"
     },
     {
      "id": "q05-c30-01-d",
-     "text": ">98%"
+     "text": "~98 %"
     }
    ],
    "answerOptionId": "q05-c30-01-d",
-   "explanation": "ICF: 140 × 28 L = 3920 mEq; ECF: 4,2 × 14 L = 59 mEq.",
-   "difficulty": "medium",
+   "explanation": "Hujayradan taşqari kaliy normada ~4,2 mEq/L. Hujayra içi va taşqarisi orasida kiçik siljiş ham plazma kaliyini keskin özgartiradi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch30",
     "topicId": "05",
-    "blockId": "ch30-u4",
-    "printedPage": 363,
-    "pdfPage": 368,
-    "basis": "summary_uz"
+    "blockId": "ch30-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c30-02",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch30",
-   "stem": "Qaysi omil K⁺ ni hujayra içiga kiritadi?",
+   "stem": "Qaysi omil kaliyni hujayralarga kirgizadi (plazma K⁺ ni kamaytiradi)?",
    "options": [
     {
      "id": "q05-c30-02-a",
-     "text": "Atsidoz"
+     "text": "Insulin yetişmovçiligi"
     },
     {
      "id": "q05-c30-02-b",
@@ -892,45 +2610,43 @@
     },
     {
      "id": "q05-c30-02-c",
-     "text": "Hujayra lizisi"
+     "text": "Hujayralarning yemirilişi"
     },
     {
      "id": "q05-c30-02-d",
-     "text": "β-blokada"
+     "text": "Metabolik atsidoz"
     }
    ],
    "answerOptionId": "q05-c30-02-b",
-   "explanation": "Insulin, aldosteron, β₂-adrenergik stimulyatsiya va alkaloz K⁺ ni hujayraga kiritadi; şuning uçun giperkaliemiyada insulin beriladi.",
+   "explanation": "Insulin, aldosteron va β-adrenergik stimul Na⁺–K⁺-ATFazani faollaştirib, K⁺ ni hujayralarga kirgizadi. Atsidoz, hujayra yemirilişi, kuçli jismoniy ziçiş va giperosmolyarlik K⁺ ni hujayradan çiqaradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch30",
     "topicId": "05",
-    "blockId": "ch30-u7",
-    "printedPage": 363,
-    "pdfPage": 368,
-    "basis": "summary_uz"
+    "blockId": "ch30-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c30-03",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch30",
-   "stem": "K⁺ ekskretsiyasining kundalik özgarişi asosan qaysi segmentda boşqariladi?",
+   "stem": "Kaliy çiqarilişining kunlik özgarişlari asosan qayerda boşqariladi?",
    "options": [
     {
      "id": "q05-c30-03-a",
-     "text": "Glomerulada"
+     "text": "Henle tuşuvçi qismida"
     },
     {
      "id": "q05-c30-03-b",
-     "text": "Keç distal va kortikal yiğuvçi kanalçalarning asosiy hujayralarida"
+     "text": "Distal kanalça oxiri va pöstloq yiğuvçi kanalçasida (sekretsiya)"
     },
     {
      "id": "q05-c30-03-c",
-     "text": "Henle qovuzloğining ingiçka qismida"
+     "text": "Koptokçada"
     },
     {
      "id": "q05-c30-03-d",
@@ -938,223 +2654,607 @@
     }
    ],
    "answerOptionId": "q05-c30-03-b",
-   "explanation": "Proksimal kanalça 65%, Henle qovuzloği 25–30% ni söradi; kunlik özgariş asosiy hujayralardagi sekretsiya bilan belgilanadi.",
-   "difficulty": "hard",
+   "explanation": "Filtrlangan kaliyning köp qismi proksimal kanalça va Henle qovuzloğida söriladi; çiqarilişni asosan asosiy hujayralardagi sekretsiya özgarişi belgilaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch30",
     "topicId": "05",
-    "blockId": "ch30-u11",
-    "printedPage": 363,
-    "pdfPage": 368,
-    "basis": "summary_uz"
+    "blockId": "ch30-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c30-04",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch30",
-   "stem": "Conn sindromida (birlamçi giperaldosteronizm) qanday elektrolit buzilişi kuzatiladi?",
+   "stem": "Qaysi omil kaliy sekretsiyasini kamaytiradi?",
    "options": [
     {
      "id": "q05-c30-04-a",
-     "text": "Giperkaliemiya"
+     "text": "Plazma kaliyining oşişi"
     },
     {
      "id": "q05-c30-04-b",
-     "text": "Gipernatriyemiya bölmaydi, faqat gipokalsiyemiya"
+     "text": "Distal kanalça oqimining oşişi"
     },
     {
      "id": "q05-c30-04-c",
-     "text": "Giperkalsiyemiya"
+     "text": "Aldosteron oşişi"
     },
     {
      "id": "q05-c30-04-d",
-     "text": "Gipokaliemiya"
+     "text": "Ötkir atsidoz"
     }
    ],
    "answerOptionId": "q05-c30-04-d",
-   "explanation": "Ortiqça aldosteron K⁺ sekretsiyasini kuçaytiradi — gipokaliemiya; Addison kasalligida esa giperkaliemiya.",
-   "difficulty": "medium",
+   "explanation": "Ötkir atsidozda H⁺ Na⁺–K⁺-ATFazani susaytiradi va hujayra içi kaliy kamayadi — sekretsiya kamayadi. Plazma K⁺, aldosteron va kanalça oqimi oşişi sekretsiyani kuçaytiradi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch30",
     "topicId": "05",
-    "blockId": "ch30-u8",
-    "printedPage": 363,
-    "pdfPage": 368,
-    "basis": "summary_uz"
+    "blockId": "ch30-o25",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-05",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Plazma kalsiyining qança qismi ionlaşgan (biologik faol) holatda?",
+   "options": [
+    {
+     "id": "q05-c30-05-a",
+     "text": "~10 %"
+    },
+    {
+     "id": "q05-c30-05-b",
+     "text": "~100 %"
+    },
+    {
+     "id": "q05-c30-05-c",
+     "text": "~50 %"
+    },
+    {
+     "id": "q05-c30-05-d",
+     "text": "~90 %"
+    }
+   ],
+   "answerOptionId": "q05-c30-05-c",
+   "explanation": "~40 % i oqsillarga (asosan albumin), ~10 % i anionlar bilan birikkan. Faqat ionlaşgan qism filtrlanadi va fiziologik ta’sir qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o50",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-06",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Paratgormon buyrakda kalsiy va fosfatga qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q05-c30-06-a",
+     "text": "Kalsiy sörilişini oşiradi, fosfat sörilişini kamaytiradi"
+    },
+    {
+     "id": "q05-c30-06-b",
+     "text": "Kalsiy çiqarilişini oşiradi"
+    },
+    {
+     "id": "q05-c30-06-c",
+     "text": "Ikkalasining sörilişini oşiradi"
+    },
+    {
+     "id": "q05-c30-06-d",
+     "text": "Ikkalasining sörilişini kamaytiradi"
+    }
+   ],
+   "answerOptionId": "q05-c30-06-a",
+   "explanation": "PTG Henle qalin kötariluvçi qismi va distal kanalçada kalsiy sörilişini kuçaytiradi, proksimal kanalçada fosfat sörilişini kamaytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o63",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-07",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Fosfat çiqarilişi buyrakda asosan qanday boşqariladi?",
+   "options": [
+    {
+     "id": "q05-c30-07-a",
+     "text": "Faqat ADG orqali"
+    },
+    {
+     "id": "q05-c30-07-b",
+     "text": "Transport maksimumi orqali — undan oşgan fosfat siydikka çiqadi"
+    },
+    {
+     "id": "q05-c30-07-c",
+     "text": "Faqat sekretsiya orqali"
+    },
+    {
+     "id": "q05-c30-07-d",
+     "text": "Fosfat filtrlanmaydi"
+    }
+   ],
+   "answerOptionId": "q05-c30-07-b",
+   "explanation": "Proksimal kanalçada fosfat Tm ~0,1 mmol/daq. Filtrlangan miqdor undan oşsa ortiqçasi çiqariladi; PTG Tm ni kamaytiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o78",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-08",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Filtrlangan magniyning köp qismi qayerda söriladi?",
+   "options": [
+    {
+     "id": "q05-c30-08-a",
+     "text": "Yiğuvçi naylarda"
+    },
+    {
+     "id": "q05-c30-08-b",
+     "text": "Proksimal kanalçada (~90 %)"
+    },
+    {
+     "id": "q05-c30-08-c",
+     "text": "Koptokçada"
+    },
+    {
+     "id": "q05-c30-08-d",
+     "text": "Henle qalin kötariluvçi qismida (~65 %)"
+    }
+   ],
+   "answerOptionId": "q05-c30-08-d",
+   "explanation": "Proksimal kanalça ~25 %, qalin kötariluvçi qism ~65 %, distal qismlar ~5 % söradi. Magniyning yarmidan köpi suyaklarda.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o89",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-09",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Barqaror holatda natriy çiqarilişi nimaga teng?",
+   "options": [
+    {
+     "id": "q05-c30-09-a",
+     "text": "Doimo 150 mEq/kun ga"
+    },
+    {
+     "id": "q05-c30-09-b",
+     "text": "Natriy iste’moliga"
+    },
+    {
+     "id": "q05-c30-09-c",
+     "text": "KFT ga"
+    },
+    {
+     "id": "q05-c30-09-d",
+     "text": "Kaliy çiqarilişiga"
+    }
+   ],
+   "answerOptionId": "q05-c30-09-b",
+   "explanation": "Buyrak natriy çiqarilişini iste’molga moslaydi; iste’mol özgarganda yangi muvozanatga 2–3 kunda erişiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o100",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-10",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Bosim natriurezi nima?",
+   "options": [
+    {
+     "id": "q05-c30-10-a",
+     "text": "Bosim pasayganda natriy çiqarilişining oşişi"
+    },
+    {
+     "id": "q05-c30-10-b",
+     "text": "Natriyning bosimga ta’sir qilmasligi"
+    },
+    {
+     "id": "q05-c30-10-c",
+     "text": "Natriy iste’moli oşganda bosimning pasayişi"
+    },
+    {
+     "id": "q05-c30-10-d",
+     "text": "Arterial bosim oşganda natriy çiqarilişining oşişi"
+    }
+   ],
+   "answerOptionId": "q05-c30-10-d",
+   "explanation": "Bosim oşsa buyrak natriy va suvni köp çiqaradi; bu hujayradan taşqari hajm va bosimni uzoq muddatda boşqaruvçi asosiy teskari aloqa.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o110",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-11",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Natriy uşlaydigan eng kuçli gormonlardan biri qaysi?",
+   "options": [
+    {
+     "id": "q05-c30-11-a",
+     "text": "Angiotenzin II"
+    },
+    {
+     "id": "q05-c30-11-b",
+     "text": "Bölmaçalar natriyuretik peptidi"
+    },
+    {
+     "id": "q05-c30-11-c",
+     "text": "Insulin"
+    },
+    {
+     "id": "q05-c30-11-d",
+     "text": "Dofamin"
+    }
+   ],
+   "answerOptionId": "q05-c30-11-a",
+   "explanation": "Angiotenzin II proksimal kanalçada bevosita Na⁺ sörilişini oşiradi, aldosteron ajralişini kuçaytiradi va olib ketuvçi arteriolani toraytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o142",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-12",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Bölmaçalar natriyuretik peptidi qaçon ajraladi?",
+   "options": [
+    {
+     "id": "q05-c30-12-a",
+     "text": "Plazma kaliyi kamayganda"
+    },
+    {
+     "id": "q05-c30-12-b",
+     "text": "Uyqu paytida"
+    },
+    {
+     "id": "q05-c30-12-c",
+     "text": "Bölmaçalar devori çözilganda (qon hajmi oşganda)"
+    },
+    {
+     "id": "q05-c30-12-d",
+     "text": "Qon hajmi kamayganda"
+    }
+   ],
+   "answerOptionId": "q05-c30-12-c",
+   "explanation": "Natriyuretik peptid KFT ni bir oz oşiradi, yiğuvçi naylarda natriy sörilişini kamaytiradi va renin hamda aldosteronni susaytiradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o161",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-13",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Yurak yetişmovçiligida hujayradan taşqari hajm nima uçun oşadi?",
+   "options": [
+    {
+     "id": "q05-c30-13-a",
+     "text": "Buyrak qon oqimi oşadi"
+    },
+    {
+     "id": "q05-c30-13-b",
+     "text": "Yurak çiqarişi va bosim kamayişi buyrakda natriy va suv uşlanişini kuçaytiradi"
+    },
+    {
+     "id": "q05-c30-13-c",
+     "text": "Kapillyar bosim kamayadi"
+    },
+    {
+     "id": "q05-c30-13-d",
+     "text": "Natriyuretik peptid yöq"
+    }
+   ],
+   "answerOptionId": "q05-c30-13-b",
+   "explanation": "Bosim pasayişi, simpatik faollik, renin–angiotenzin–aldosteron va ADG natriy hamda suvni uşlaydi. Qon hajmi oşadi, bu yurak çiqarişini qisman tiklaydi, lekin şiş rivojlanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o172",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-14",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Nefrotik sindromda qon hajmi normal yoki kam bölsa ham nima uçun şiş rivojlanadi?",
+   "options": [
+    {
+     "id": "q05-c30-14-a",
+     "text": "Buyrak köp natriy çiqaradi"
+    },
+    {
+     "id": "q05-c30-14-b",
+     "text": "Limfa oqimi oşadi"
+    },
+    {
+     "id": "q05-c30-14-c",
+     "text": "Kapillyar bosim keskin oşadi"
+    },
+    {
+     "id": "q05-c30-14-d",
+     "text": "Plazma oqsillari kamayib, kolloid-osmotik bosim pasayadi va suyuqlik interstitsiyaga çiqadi"
+    }
+   ],
+   "answerOptionId": "q05-c30-14-d",
+   "explanation": "Plazmadan interstitsiyaga suyuqlik çiqişi qon hajmini kamaytiradi; buyrak natriy va suvni uşlaydi, ular ham interstitsiyaga ötadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o182",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c30-15",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch30",
+   "stem": "Jigar sirrozida şiş va astsit rivojlanişining sababi nima?",
+   "options": [
+    {
+     "id": "q05-c30-15-a",
+     "text": "Buyrak natriy çiqarilişining oşişi"
+    },
+    {
+     "id": "q05-c30-15-b",
+     "text": "Faqat yurak yetişmovçiligi"
+    },
+    {
+     "id": "q05-c30-15-c",
+     "text": "Albumin sintezi kamayişi va darvoza venasi bosimining oşişi"
+    },
+    {
+     "id": "q05-c30-15-d",
+     "text": "Kapillyar ötkazuvçanligining kamayişi"
+    }
+   ],
+   "answerOptionId": "q05-c30-15-c",
+   "explanation": "Jigar kam albumin hosil qiladi; fibroz darvoza venasi orqali oqimni qiyinlaştiradi va qorin böşliğiga suyuqlik çiqadi. Buyrak esa natriy va suvni uşlaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch30",
+    "topicId": "05",
+    "blockId": "ch30-o185",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c31-01",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch31",
-   "stem": "Arterial qonning normal pH qiymati qança?",
+   "stem": "Normal arterial qon pH i qança?",
    "options": [
     {
      "id": "q05-c31-01-a",
-     "text": "6,10"
+     "text": "~7,8"
     },
     {
      "id": "q05-c31-01-b",
-     "text": "7,80"
+     "text": "~6,8"
     },
     {
      "id": "q05-c31-01-c",
-     "text": "7,00"
+     "text": "~7,0"
     },
     {
      "id": "q05-c31-01-d",
-     "text": "7,40"
+     "text": "~7,4"
     }
    ],
    "answerOptionId": "q05-c31-01-d",
-   "explanation": "Normal H⁺ 40 nEq/L, bu pH 7,4 ga töğri keladi; venoz qon ~7,35.",
+   "explanation": "Normal H⁺ konsentratsiyasi ~40 nEq/L (pH 7,4). Venoz qon va interstitsial suyuqlik pH i ~7,35. Hayot bilan mos çegaralar taxminan 6,8–8,0.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch31",
     "topicId": "05",
-    "blockId": "ch31-u5",
-    "printedPage": 382,
-    "pdfPage": 387,
-    "basis": "summary_uz"
+    "blockId": "ch31-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c31-02",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch31",
-   "stem": "Kislota-asos muvozanatini eng kuçli, lekin eng sekin boşqaradigan tizim qaysi?",
+   "stem": "Kislota–asos buzilişiga qarşi qaysi himoya eng tez işlaydi?",
    "options": [
     {
      "id": "q05-c31-02-a",
-     "text": "Jigar"
+     "text": "Suyaklar"
     },
     {
      "id": "q05-c31-02-b",
-     "text": "Kimyoviy buferlar"
+     "text": "Buyraklar"
     },
     {
      "id": "q05-c31-02-c",
-     "text": "Buyrak"
+     "text": "Kimyoviy buferlar (soniyalar içida)"
     },
     {
      "id": "q05-c31-02-d",
-     "text": "Nafas"
+     "text": "Nafas tizimi"
     }
    ],
    "answerOptionId": "q05-c31-02-c",
-   "explanation": "Buferlar soniyalarda, nafas daqiqalarda, buyrak esa soatlar-kunlarda işlaydi va eng kuçli tizim hisoblanadi.",
+   "explanation": "Buferlar soniyalarda, nafas tizimi daqiqalarda, buyraklar soatlar va kunlarda işlaydi; lekin buyraklar eng kuçli va töliq tuzatuvçi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch31",
     "topicId": "05",
-    "blockId": "ch31-u2",
-    "printedPage": 382,
-    "pdfPage": 387,
-    "basis": "summary_uz"
+    "blockId": "ch31-o19",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c31-03",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch31",
-   "stem": "Bikarbonat bufer tizimi uçun Henderson–Hasselbalç tenglamasidagi pK qiymati qança?",
+   "stem": "Bikarbonat bufer tizimining pK i qança?",
    "options": [
     {
      "id": "q05-c31-03-a",
-     "text": "6,8"
+     "text": "~6,8"
     },
     {
      "id": "q05-c31-03-b",
-     "text": "4,5"
+     "text": "~9,2"
     },
     {
      "id": "q05-c31-03-c",
-     "text": "6,1"
+     "text": "~6,1"
     },
     {
      "id": "q05-c31-03-d",
-     "text": "7,4"
+     "text": "~7,4"
     }
    ],
    "answerOptionId": "q05-c31-03-c",
-   "explanation": "pH = 6,1 + log(HCO₃⁻ / 0,03·Pco₂); normal holatda HCO₃⁻ : CO₂ ≈ 20 : 1.",
+   "explanation": "pK 7,4 dan uzoq bölsa ham, bu tizim eng muhim hujayradan taşqari bufer: ikkala qismi (HCO₃⁻ ni buyrak, CO₂ ni öpka) mustaqil boşqariladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch31",
     "topicId": "05",
-    "blockId": "ch31-u12",
-    "printedPage": 382,
-    "pdfPage": 387,
-    "basis": "summary_uz"
+    "blockId": "ch31-o27",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c31-04",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch31",
-   "stem": "Bikarbonat buferi nima uçun ECF ning eng kuçli buferi hisoblanadi?",
+   "stem": "Henderson–Hasselbalx tenglamasiga köra pH 7,4 bölganda HCO₃⁻ / eritilgan CO₂ nisbati qança?",
    "options": [
     {
      "id": "q05-c31-04-a",
-     "text": "Uning konsentratsiyasi boşqa buferlardan 100 marta köp"
+     "text": "~1 : 20"
     },
     {
      "id": "q05-c31-04-b",
-     "text": "U faqat hujayra içida işlaydi"
+     "text": "~10 : 1"
     },
     {
      "id": "q05-c31-04-c",
-     "text": "Ikkala komponenti alohida boşqariladi: HCO₃⁻ ni buyrak, CO₂ ni öpka boşqaradi"
+     "text": "~20 : 1"
     },
     {
      "id": "q05-c31-04-d",
-     "text": "Uning pK qiymati 7,4 ga juda yaqin"
+     "text": "~1 : 1"
     }
    ],
    "answerOptionId": "q05-c31-04-c",
-   "explanation": "pK (6,1) pH dan uzoq bölsa ham, komponentlarning mustaqil boşqarilişi uni eng kuçli bufer qiladi.",
+   "explanation": "pH = 6,1 + log(HCO₃⁻ / 0,03 × PCO₂) = 6,1 + log(24 / 1,2) = 6,1 + log 20 ≈ 7,4.",
    "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch31",
     "topicId": "05",
-    "blockId": "ch31-u12",
-    "printedPage": 382,
-    "pdfPage": 387,
-    "basis": "summary_uz"
+    "blockId": "ch31-o35",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c31-05",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch31",
-   "stem": "Fosfat bufer tizimi qayerda eng muhim ahamiyatga ega?",
+   "stem": "Fosfat bufer tizimi qayerda ayniqsa muhim?",
    "options": [
     {
      "id": "q05-c31-05-a",
-     "text": "Me’da şirasida"
+     "text": "Öpka alveolalarida"
     },
     {
      "id": "q05-c31-05-b",
-     "text": "Orqa miya suyuqligida"
+     "text": "Me’da suyuqligida"
     },
     {
      "id": "q05-c31-05-c",
@@ -1166,168 +3266,1454 @@
     }
    ],
    "answerOptionId": "q05-c31-05-d",
-   "explanation": "ECF da fosfat konsentratsiyasi bikarbonatning atigi ~8% i; kanalça suyuqligi va ICF da u konsentrlangan va pK (6,8) pH ga yaqin.",
+   "explanation": "pK ~6,8 (fiziologik pH ga yaqin). Plazmada konsentratsiyasi kam, lekin kanalçalarda konsentrlanadi va hujayra içida köp.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch31",
     "topicId": "05",
-    "blockId": "ch31-u15",
-    "printedPage": 382,
-    "pdfPage": 387,
-    "basis": "summary_uz"
+    "blockId": "ch31-o49",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c31-06",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch31",
+   "stem": "Alveolyar ventilyatsiya 2 baravar oşsa, pH qanday özgaradi?",
+   "options": [
+    {
+     "id": "q05-c31-06-a",
+     "text": "Taxminan 0,23 ga oşadi"
+    },
+    {
+     "id": "q05-c31-06-b",
+     "text": "Taxminan 0,23 ga kamayadi"
+    },
+    {
+     "id": "q05-c31-06-c",
+     "text": "Taxminan 1,0 ga oşadi"
+    },
+    {
+     "id": "q05-c31-06-d",
+     "text": "Özgarmaydi"
+    }
+   ],
+   "answerOptionId": "q05-c31-06-a",
+   "explanation": "Ventilyatsiya oşişi PCO₂ ni kamaytiradi va pH ni oşiradi (~7,63). Ventilyatsiya normaning 1/4 iga kamaysa, pH ~0,45 ga kamayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch31",
+    "topicId": "05",
+    "blockId": "ch31-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c31-07",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch31",
+   "stem": "Nafas tizimi kislota–asos buzilişini qança samaradorlikda tuzatadi?",
+   "options": [
+    {
+     "id": "q05-c31-07-a",
+     "text": "~5 %"
+    },
+    {
+     "id": "q05-c31-07-b",
+     "text": "~50–75 % — töliq emas"
+    },
+    {
+     "id": "q05-c31-07-c",
+     "text": "~100 %"
+    },
+    {
+     "id": "q05-c31-07-d",
+     "text": "~200 %"
+    }
+   ],
+   "answerOptionId": "q05-c31-07-b",
+   "explanation": "Nafas tizimi teskari aloqa kuçaytiriş koeffitsiyenti ~1–3: buzilişni tez kamaytiradi, lekin töliq tuzatmaydi. Töliq tuzatiş buyrakka bağliq.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch31",
+    "topicId": "05",
+    "blockId": "ch31-o75",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c31-08",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch31",
+   "stem": "Buyraklar kuniga taxminan qança HCO₃⁻ filtrlaydi?",
+   "options": [
+    {
+     "id": "q05-c31-08-a",
+     "text": "~500 mEq"
+    },
+    {
+     "id": "q05-c31-08-b",
+     "text": "~80 mEq"
+    },
+    {
+     "id": "q05-c31-08-c",
+     "text": "~24 mEq"
+    },
+    {
+     "id": "q05-c31-08-d",
+     "text": "~4320 mEq"
+    }
+   ],
+   "answerOptionId": "q05-c31-08-d",
+   "explanation": "180 L/kun × 24 mEq/L ≈ 4320 mEq. Deyarli hammasi qayta söriladi; buning uçun ~4380 mEq/kun H⁺ sekretsiya qilinadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch31",
+    "topicId": "05",
+    "blockId": "ch31-o90",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c31-09",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch31",
+   "stem": "Filtrlangan HCO₃⁻ proksimal kanalçada qanday söriladi?",
+   "options": [
+    {
+     "id": "q05-c31-09-a",
+     "text": "HCO₃⁻ lyumen membranasidan bevosita kotransport bilan"
+    },
+    {
+     "id": "q05-c31-09-b",
+     "text": "Pinotsitoz bilan"
+    },
+    {
+     "id": "q05-c31-09-c",
+     "text": "Sekretsiya qilingan H⁺ bilan birikib H₂CO₃ → CO₂ + H₂O, CO₂ hujayrada qayta HCO₃⁻ ga aylanadi"
+    },
+    {
+     "id": "q05-c31-09-d",
+     "text": "Passiv diffuziya bilan"
+    }
+   ],
+   "answerOptionId": "q05-c31-09-c",
+   "explanation": "Lyumenda karboangidraza H₂CO₃ ni CO₂ va suvga ajratadi; CO₂ hujayraga kiradi va yana HCO₃⁻ hosil qiladi, u bazolateral membrana orqali qonga ötadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch31",
+    "topicId": "05",
+    "blockId": "ch31-o101",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c31-10",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch31",
+   "stem": "Ammiak bufer tizimining asosiy afzalligi nima?",
+   "options": [
+    {
+     "id": "q05-c31-10-a",
+     "text": "U faqat alkalozda işlaydi"
+    },
+    {
+     "id": "q05-c31-10-b",
+     "text": "Uning miqdori doimo bir xil"
+    },
+    {
+     "id": "q05-c31-10-c",
+     "text": "Surunkali atsidozda glutamin almaşinuvi keskin oşib, köp \"yangi\" HCO₃⁻ hosil qiladi"
+    },
+    {
+     "id": "q05-c31-10-d",
+     "text": "U öpkada işlaydi"
+    }
+   ],
+   "answerOptionId": "q05-c31-10-c",
+   "explanation": "Glutamin → 2 NH₄⁺ + 2 HCO₃⁻. Surunkali atsidozda ammoniy çiqarilişi kuniga ~500 mEq gaça oşişi mumkin — buyrak atsidozni tuzatişining asosiy yöli.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch31",
+    "topicId": "05",
+    "blockId": "ch31-o126",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c31-11",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch31",
+   "stem": "Buyrakda sof kislota çiqarilişi qanday hisoblanadi?",
+   "options": [
+    {
+     "id": "q05-c31-11-a",
+     "text": "NH₄⁺ çiqarilişi + titrlanadigan kislota − HCO₃⁻ çiqarilişi"
+    },
+    {
+     "id": "q05-c31-11-b",
+     "text": "Faqat titrlanadigan kislota"
+    },
+    {
+     "id": "q05-c31-11-c",
+     "text": "Siydik pH × siydik hajmi"
+    },
+    {
+     "id": "q05-c31-11-d",
+     "text": "Filtrlangan HCO₃⁻ − sekretsiya qilingan H⁺"
+    }
+   ],
+   "answerOptionId": "q05-c31-11-a",
+   "explanation": "Titrlanadigan kislota siydikni pH 7,4 gaça NaOH bilan titrlab ölçanadi; u asosan fosfat buferini aks ettiradi. Ammoniy alohida ölçanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch31",
+    "topicId": "05",
+    "blockId": "ch31-o134",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c31-12",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch31",
+   "stem": "Diareya qanday kislota–asos buzilişiga olib keladi?",
+   "options": [
+    {
+     "id": "q05-c31-12-a",
+     "text": "Metabolik atsidoz"
+    },
+    {
+     "id": "q05-c31-12-b",
+     "text": "Respirator atsidoz"
+    },
+    {
+     "id": "q05-c31-12-c",
+     "text": "Metabolik alkaloz"
+    },
+    {
+     "id": "q05-c31-12-d",
+     "text": "Respirator alkaloz"
+    }
+   ],
+   "answerOptionId": "q05-c31-12-a",
+   "explanation": "Içak sekretlarida HCO₃⁻ köp; uning yöqotilişi metabolik atsidoz beradi. Me’da suyuqligi (HCl) yöqotilişi — qusiş — metabolik alkaloz beradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch31",
+    "topicId": "05",
+    "blockId": "ch31-o169",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c31-13",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch31",
+   "stem": "Uzoq qusiş qanday buzilişga olib keladi?",
+   "options": [
+    {
+     "id": "q05-c31-13-a",
+     "text": "Metabolik atsidoz"
+    },
+    {
+     "id": "q05-c31-13-b",
+     "text": "Respirator atsidoz"
+    },
+    {
+     "id": "q05-c31-13-c",
+     "text": "Buziliş bölmaydi"
+    },
+    {
+     "id": "q05-c31-13-d",
+     "text": "Metabolik alkaloz"
+    }
+   ],
+   "answerOptionId": "q05-c31-13-d",
+   "explanation": "Me’da HCl yöqotiladi, hujayradan taşqari HCO₃⁻ oşadi. Kompensatsiya — ventilyatsiya kamayişi va PCO₂ ning bir oz oşişi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch31",
+    "topicId": "05",
+    "blockId": "ch31-o178",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c31-14",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch31",
+   "stem": "Qaysi holatda anion oraliği oşgan metabolik atsidoz böladi?",
+   "options": [
+    {
+     "id": "q05-c31-14-a",
+     "text": "Diabetik ketoatsidoz"
+    },
+    {
+     "id": "q05-c31-14-b",
+     "text": "Karboangidraza ingibitorlari"
+    },
+    {
+     "id": "q05-c31-14-c",
+     "text": "Diareya"
+    },
+    {
+     "id": "q05-c31-14-d",
+     "text": "Buyrak kanalçalari atsidozi"
+    }
+   ],
+   "answerOptionId": "q05-c31-14-a",
+   "explanation": "Anion oraliği = Na⁺ − (Cl⁻ + HCO₃⁻) (~8–16 mEq/L). Ketokislotalar, laktat, salitsilat, metanol, buyrak yetişmovçiligida ölçanmagan anionlar oşadi. Diareya va kanalça atsidozida HCO₃⁻ örnini Cl⁻ egallaydi — oraliq normal.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch31",
+    "topicId": "05",
+    "blockId": "ch31-o200",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c32-01",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch32",
-   "stem": "Eng kuçli diuretiklar guruhi qaysi va ular qayerga ta’sir qiladi?",
+   "stem": "Köp diuretiklarning asosiy ta’sir mexanizmi nima?",
    "options": [
     {
      "id": "q05-c32-01-a",
-     "text": "Tiazidlar — proksimal kanalçada"
+     "text": "KFT ni keskin oşiriş"
     },
     {
      "id": "q05-c32-01-b",
-     "text": "Spironolakton — glomerulada"
+     "text": "ADG ajralişini oşiriş"
     },
     {
      "id": "q05-c32-01-c",
-     "text": "Atsetazolamid — yiğuvçi nayçada"
+     "text": "Kaliy sekretsiyasini töxtatiş"
     },
     {
      "id": "q05-c32-01-d",
-     "text": "Qovuzloq diuretiklari (furosemid) — qalin kötariluvçi tirsakdagi NKCC2 ni bloklaydi"
+     "text": "Kanalçalarda natriy qayta sörilişini kamaytiriş"
     }
    ],
    "answerOptionId": "q05-c32-01-d",
-   "explanation": "Furosemid NKCC2 ni bloklaydi; filtratning 20–30% i siydikka ötişi mumkin.",
-   "difficulty": "medium",
+   "explanation": "Natriy sörilişi kamaysa natriurez va diurez böladi: kanalçada qolgan natriy osmotik ta’sir qilib suv sörilişini kamaytiradi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch32",
     "topicId": "05",
-    "blockId": "ch32-u5",
-    "printedPage": 400,
-    "pdfPage": 405,
-    "basis": "summary_uz"
+    "blockId": "ch32-o1",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c32-02",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch32",
-   "stem": "Qaysi diuretiklar K⁺ tejovçi hisoblanadi?",
+   "stem": "Nima uçun diuretik ta’siri bir neça kunda susayadi?",
    "options": [
     {
      "id": "q05-c32-02-a",
-     "text": "Gidroxlorotiazid va xlortalidon"
+     "text": "Diuretik siydik bilan tez çiqib ketadi"
     },
     {
      "id": "q05-c32-02-b",
-     "text": "Spironolakton, eplerenon, amilorid, triamteren"
+     "text": "Hajm kamayişi bosim va KFT ni pasaytirib, renin–angiotenzin tizimini faollaştiradi"
     },
     {
      "id": "q05-c32-02-c",
-     "text": "Furosemid va bumetanid"
+     "text": "Buyrak diuretikni parçalay boşlaydi"
     },
     {
      "id": "q05-c32-02-d",
-     "text": "Mannitol"
+     "text": "Natriy iste’moli avtomatik kamayadi"
     }
    ],
    "answerOptionId": "q05-c32-02-b",
-   "explanation": "Mineralokortikoid antagonistlari va ENaC blokatorlari yiğuvçi kanalçada K⁺ sekretsiyasini kamaytiradi.",
+   "explanation": "Kompensatsiyadan keyin çiqariş yana iste’molga teng böladi, lekin hujayradan taşqari hajm va bosim pastroq darajada qoladi — davo maqsadi aynan şu.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch32",
     "topicId": "05",
-    "blockId": "ch32-u5",
-    "printedPage": 400,
-    "pdfPage": 405,
-    "basis": "summary_uz"
+    "blockId": "ch32-o4",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c32-03",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch32",
-   "stem": "Karboangidraza ingibitori atsetazolamid qanday nojöya kislota-asos holatini keltirib çiqaradi?",
+   "stem": "Nazoratsiz qandli diabetda poliuriya nima uçun rivojlanadi?",
    "options": [
     {
      "id": "q05-c32-03-a",
-     "text": "Atsidoz (HCO₃⁻ yöqotiladi)"
+     "text": "Sörilmagan glyukoza kanalçada osmotik diuretik bölib işlaydi"
     },
     {
      "id": "q05-c32-03-b",
-     "text": "Heç qanday özgariş bermaydi"
+     "text": "Glyukoza Henle qovuzloğini şikastlaydi"
     },
     {
      "id": "q05-c32-03-c",
-     "text": "Alkaloz"
+     "text": "Insulin ADG ni bloklaydi"
     },
     {
      "id": "q05-c32-03-d",
-     "text": "Respirator alkaloz"
+     "text": "Glyukoza KFT ni kamaytiradi"
     }
    ],
    "answerOptionId": "q05-c32-03-a",
-   "explanation": "Atsetazolamid H⁺ sekretsiyasi va HCO₃⁻ reabsorbsiyasini tormozlaydi; HCO₃⁻ siydik bilan yöqolib atsidoz rivojlanadi.",
-   "difficulty": "hard",
+   "explanation": "Plazma glyukozasi ~250 mg/100 ml dan oşsa, filtrlangan glyukoza transport maksimumidan oşadi va siydikka suv tortadi; suvsizlaniş çanqoq va polidipsiyaga olib keladi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch32",
     "topicId": "05",
-    "blockId": "ch32-u5",
-    "printedPage": 400,
-    "pdfPage": 405,
-    "basis": "summary_uz"
+    "blockId": "ch32-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q05-c32-04",
-   "version": 1,
+   "version": 2,
    "topicId": "05",
    "lessonId": "ch32",
-   "stem": "Nima uçun buyrak prerenal işemiyaga nisbatan bardoşli?",
+   "stem": "Petla diuretiklari (furosemid) qayerda va qanday ta’sir qiladi?",
    "options": [
     {
      "id": "q05-c32-04-a",
-     "text": "GFR tuşganda filtrlangan NaCl kamayadi, uni sörişga sarflanadigan O₂ ham kamayadi"
+     "text": "Henle qalin kötariluvçi qismida Na⁺–K⁺–2Cl⁻ kotransportyorini bloklaydi"
     },
     {
      "id": "q05-c32-04-b",
-     "text": "Buyrakda O₂ zaxirasi bor"
+     "text": "Yiğuvçi kanalçada natriy kanallarini bloklaydi"
     },
     {
      "id": "q05-c32-04-c",
-     "text": "Işemiyada buyrak qon oqimi oşadi"
+     "text": "Proksimal kanalçada karboangidrazani töxtatadi"
     },
     {
      "id": "q05-c32-04-d",
-     "text": "Buyrak umuman O₂ sarflamaydi"
+     "text": "Distal kanalça boşida Na⁺–Cl⁻ kotransportyorini bloklaydi"
     }
    ],
    "answerOptionId": "q05-c32-04-a",
-   "explanation": "Buyrak O₂ ning asosiy qismini NaCl reabsorbsiyasiga sarflaydi; GFR tuşsa O₂ sarfi ham pasayadi.",
+   "explanation": "Petla diuretiklari eng kuçli: filtratning 20–30 % i siydikka ötişi mumkin.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch32",
     "topicId": "05",
-    "blockId": "ch32-u12",
-    "printedPage": 400,
-    "pdfPage": 405,
-    "basis": "summary_uz"
+    "blockId": "ch32-o15",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-05",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Petla diuretiklari nima uçun siydikni konsentrlaş qobiliyatini ham buzadi?",
+   "options": [
+    {
+     "id": "q05-c32-05-a",
+     "text": "Ular moçevina sintezini töxtatadi"
+    },
+    {
+     "id": "q05-c32-05-b",
+     "text": "Ular ADG retseptorlarini bloklaydi"
+    },
+    {
+     "id": "q05-c32-05-c",
+     "text": "Mağiz interstitsiyasiga ionlar sörilmay, qarama-qarşi oqim mexanizmi buziladi va mağiz osmolyarligi kamayadi"
+    },
+    {
+     "id": "q05-c32-05-d",
+     "text": "Ular KFT ni nolga tuşiradi"
+    }
+   ],
+   "answerOptionId": "q05-c32-05-c",
+   "explanation": "Mağiz osmolyarligi kamaysa, ADG bölsa ham yiğuvçi naylardan suv kam söriladi. Qovuzloqda NaCl sörilmagani uçun suyultiriş ham buziladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o16",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-06",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Tiazid diuretiklari qayerda ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q05-c32-06-a",
+     "text": "Proksimal kanalçada"
+    },
+    {
+     "id": "q05-c32-06-b",
+     "text": "Koptokçada"
+    },
+    {
+     "id": "q05-c32-06-c",
+     "text": "Distal kanalça boşida Na⁺–Cl⁻ kotransportyorini bloklab"
+    },
+    {
+     "id": "q05-c32-06-d",
+     "text": "Henle qalin kötariluvçi qismida"
+    }
+   ],
+   "answerOptionId": "q05-c32-06-c",
+   "explanation": "Tiazidlar filtratning köpi bilan 5–10 % ini siydikka ötkazadi — petla diuretiklaridan kuçsizroq.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-07",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Atsetazolamid qanday nojöya kislota–asos ta’siri beradi?",
+   "options": [
+    {
+     "id": "q05-c32-07-a",
+     "text": "Siydik bilan HCO₃⁻ yöqotiş tufayli atsidoz"
+    },
+    {
+     "id": "q05-c32-07-b",
+     "text": "Respirator atsidoz"
+    },
+    {
+     "id": "q05-c32-07-c",
+     "text": "Alkaloz"
+    },
+    {
+     "id": "q05-c32-07-d",
+     "text": "Heç qanday ta’sir bermaydi"
+    }
+   ],
+   "answerOptionId": "q05-c32-07-a",
+   "explanation": "Karboangidraza ingibitori proksimal kanalçada H⁺ sekretsiyasi va HCO₃⁻ sörilişini kamaytiradi; Na⁺/H⁺ almaşinuvi orqali natriy sörilişi ham kamayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-08",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Spironolakton nima uçun \"kaliyni saqlovçi\" diuretik deyiladi?",
+   "options": [
+    {
+     "id": "q05-c32-08-a",
+     "text": "Aldosteron retseptorlarini bloklab, yiğuvçi kanalçalarda kaliy sekretsiyasini kamaytiradi"
+    },
+    {
+     "id": "q05-c32-08-b",
+     "text": "Kaliyni proksimal kanalçada faol söradi"
+    },
+    {
+     "id": "q05-c32-08-c",
+     "text": "Natriyni köp çiqarib, kaliyni ham köp çiqaradi"
+    },
+    {
+     "id": "q05-c32-08-d",
+     "text": "ENaC ni faollaştiradi"
+    }
+   ],
+   "answerOptionId": "q05-c32-08-a",
+   "explanation": "Spironolakton va eplerenon aldosteron bilan raqobatlaşadi; natriy sörilişi va kaliy sekretsiyasi kamayadi. Ortiqça dozada giperkaliyemiya bölişi mumkin.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-09",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Amilorid spironolaktondan qanday farq qiladi?",
+   "options": [
+    {
+     "id": "q05-c32-09-a",
+     "text": "Aldosteron retseptoriga emas, lyumen membranasidagi natriy kanallariga (ENaC) bevosita ta’sir qiladi"
+    },
+    {
+     "id": "q05-c32-09-b",
+     "text": "U karboangidrazani töxtatadi"
+    },
+    {
+     "id": "q05-c32-09-c",
+     "text": "U kaliy yöqotişga olib keladi"
+    },
+    {
+     "id": "q05-c32-09-d",
+     "text": "U Henle qovuzloğida ta’sir qiladi"
+    }
+   ],
+   "answerOptionId": "q05-c32-09-a",
+   "explanation": "Natriy kirişi kamaysa Na⁺–K⁺-ATFaza faolligi kamayadi, hujayraga kaliy kam kiradi va sekretsiya pasayadi — natija spironolaktonga öxşaş.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-10",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Buyrak toşi bilan ikkala siydik nayi tösilişi qaysi turdagi ötkir buyrak şikastlanişi?",
+   "options": [
+    {
+     "id": "q05-c32-10-a",
+     "text": "Intrarenal"
+    },
+    {
+     "id": "q05-c32-10-b",
+     "text": "Postrenal"
+    },
+    {
+     "id": "q05-c32-10-c",
+     "text": "Surunkali buyrak kasalligi"
+    },
+    {
+     "id": "q05-c32-10-d",
+     "text": "Prerenal"
+    }
+   ],
+   "answerOptionId": "q05-c32-10-b",
+   "explanation": "Prerenal — buyrakka qon kam keladi; intrarenal — buyrak töqimasi şikastlanadi; postrenal — siydik yöli tösiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o37",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-11",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Nima uçun buyrak qon oqimining kamayişiga (normaning 20–25 % igaça) hujayralar jiddiy şikastlanmasdan çiday oladi?",
+   "options": [
+    {
+     "id": "q05-c32-11-a",
+     "text": "Buyrak anaerob energiyadan foydalanadi"
+    },
+    {
+     "id": "q05-c32-11-b",
+     "text": "Qon oqimi kamayganda KFT oşadi"
+    },
+    {
+     "id": "q05-c32-11-c",
+     "text": "KFT va natriy sörilişi kamayib, kislorod iste’moli ham pasayadi"
+    },
+    {
+     "id": "q05-c32-11-d",
+     "text": "Buyrakda kislorod zaxirasi bor"
+    }
+   ],
+   "answerOptionId": "q05-c32-11-c",
+   "explanation": "Buyrakning kislorodi asosan NaCl sörilişiga sarflanadi. Oqim bazal ehtiyojdan pastga tuşsa va bir neça soat davom etsa, prerenal şikast intrarenal kanalça nekroziga ötadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o42",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-12",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Ötkir glomerulonefrit köpinça qaysi infeksiyadan keyin rivojlanadi?",
+   "options": [
+    {
+     "id": "q05-c32-12-a",
+     "text": "Virusli gepatitdan bir yil keyin"
+    },
+    {
+     "id": "q05-c32-12-b",
+     "text": "Içak tayoqçasi bilan siydik yöli infeksiyasidan darhol keyin"
+    },
+    {
+     "id": "q05-c32-12-c",
+     "text": "A guruh beta-gemolitik streptokokk infeksiyasidan 1–3 hafta keyin"
+    },
+    {
+     "id": "q05-c32-12-d",
+     "text": "Sil infeksiyasidan keyin"
+    }
+   ],
+   "answerOptionId": "q05-c32-12-c",
+   "explanation": "Buyrakni bakteriyaning özi emas, koptokça bazal membranasida tutilgan antigen–antitelo komplekslari va yalliğlaniş şikastlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-13",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Zaharlar tufayli kanalça nekrozida kanalça qaçon tiklanişi mumkin?",
+   "options": [
+    {
+     "id": "q05-c32-13-a",
+     "text": "24 soat içida"
+    },
+    {
+     "id": "q05-c32-13-b",
+     "text": "Bazal membrana butun qolsa, ~10–20 kunda"
+    },
+    {
+     "id": "q05-c32-13-c",
+     "text": "Heç qaçon"
+    },
+    {
+     "id": "q05-c32-13-d",
+     "text": "Faqat buyrak köçirib ötkazilgandan keyin"
+    }
+   ],
+   "answerOptionId": "q05-c32-13-b",
+   "explanation": "Yangi epiteliy hujayralari butun qolgan bazal membrana böylab ösadi. Sabablar: simob, qörğoşin, uglerod tetraxlorid, etilenglikol, sisplatin va boşqalar.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o53",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-14",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Ötkir buyrak şikastlanişida qaysi elektrolit buzilişi ayniqsa tez ölimga olib kelişi mumkin?",
+   "options": [
+    {
+     "id": "q05-c32-14-a",
+     "text": "Gipernatriyemiya"
+    },
+    {
+     "id": "q05-c32-14-b",
+     "text": "Gipermagniyemiya"
+    },
+    {
+     "id": "q05-c32-14-c",
+     "text": "Gipokalsiyemiya"
+    },
+    {
+     "id": "q05-c32-14-d",
+     "text": "Giperkaliyemiya (plazma K⁺ > ~8 mEq/L)"
+    }
+   ],
+   "answerOptionId": "q05-c32-14-d",
+   "explanation": "Kaliy uşlanişi yurak ritmini buzadi. Atsidoz ham xavfli va giperkaliyemiyani kuçaytiradi. Töliq anuriyada dializsiz bemor 8–14 kunda nobud böladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o63",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-15",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Surunkali buyrak kasalligining jiddiy klinik belgilari odatda qaçon paydo böladi?",
+   "options": [
+    {
+     "id": "q05-c32-15-a",
+     "text": "Nefronlar ~30 % kamayganda"
+    },
+    {
+     "id": "q05-c32-15-b",
+     "text": "Faqat nefronlar 100 % yöqolganda"
+    },
+    {
+     "id": "q05-c32-15-c",
+     "text": "Işlaydigan nefronlar normadan ~70–75 % kamayganda"
+    },
+    {
+     "id": "q05-c32-15-d",
+     "text": "Nefronlar ~10 % kamayganda"
+    }
+   ],
+   "answerOptionId": "q05-c32-15-c",
+   "explanation": "Qolgan nefronlar moslaşadi: elektrolitlar va suyuqlik hajmi işlaydigan nefronlar normaning 20–25 % igaça kamaygunça nisbatan normal saqlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o66",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-16",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "SBK ning \"yovuz doirasi\" qanday işlaydi?",
+   "options": [
+    {
+     "id": "q05-c32-16-a",
+     "text": "Kreatinin oşadi → nefronlar köpayadi"
+    },
+    {
+     "id": "q05-c32-16-b",
+     "text": "Nefronlar kamayadi → qolganlarida bosim va oqim oşadi → skleroz → nefronlar yana kamayadi"
+    },
+    {
+     "id": "q05-c32-16-c",
+     "text": "Nefronlar kamayadi → KFT oşadi → buyrak tiklanadi"
+    },
+    {
+     "id": "q05-c32-16-d",
+     "text": "Bosim pasayadi → nefronlar ösadi"
+    }
+   ],
+   "answerOptionId": "q05-c32-16-b",
+   "explanation": "Moslaşuv (gipertrofiya, koptokça bosimi oşişi) yillar davomida qolgan koptokçalarni şikastlaydi. Bosimni pasaytiriş, ayniqsa AAF ingibitorlari yoki angiotenzin II retseptor antagonistlari, jarayonni sekinlaştiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o70",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-17",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Buyrak kasalligining oxirgi bosqiçining ikki asosiy sababi qaysilar?",
+   "options": [
+    {
+     "id": "q05-c32-17-a",
+     "text": "Qandli diabet va gipertenziya"
+    },
+    {
+     "id": "q05-c32-17-b",
+     "text": "Pielonefrit va sil"
+    },
+    {
+     "id": "q05-c32-17-c",
+     "text": "Glomerulonefrit va buyrak toşlari"
+    },
+    {
+     "id": "q05-c32-17-d",
+     "text": "Polikistoz va amiloidoz"
+    }
+   ],
+   "answerOptionId": "q05-c32-17-a",
+   "explanation": "Diabet (~45 %) va gipertenziya (~27 %) birgalikda 70 % dan köp. Ikkalasi uçun ham ortiqça vazn muhim xavf omili.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o76",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-18",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "40 yoşdan keyin işlaydigan nefronlar soni qanday özgaradi?",
+   "options": [
+    {
+     "id": "q05-c32-18-a",
+     "text": "Özgarmaydi"
+    },
+    {
+     "id": "q05-c32-18-b",
+     "text": "Har 10 yilda ~10 % kamayadi"
+    },
+    {
+     "id": "q05-c32-18-c",
+     "text": "Har 10 yilda ~10 % köpayadi"
+    },
+    {
+     "id": "q05-c32-18-d",
+     "text": "Har yili ~10 % kamayadi"
+    }
+   ],
+   "answerOptionId": "q05-c32-18-b",
+   "explanation": "Nefroskleroz va glomeruloskleroz tufayli. 80 yoşgaça söğlom odamda ham buyrak plazma oqimi va KFT 40–50 % kamayişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o84",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-19",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Nima uçun pielonefrit erta bosqiçda siydikni konsentrlaş qobiliyatini buzadi?",
+   "options": [
+    {
+     "id": "q05-c32-19-a",
+     "text": "Infeksiya avval buyrak mağizini zararlaydi, qarama-qarşi oqim mexanizmi buziladi"
+    },
+    {
+     "id": "q05-c32-19-b",
+     "text": "U koptokçalarni birinçi bölib yemiradi"
+    },
+    {
+     "id": "q05-c32-19-c",
+     "text": "U ADG sintezini töxtatadi"
+    },
+    {
+     "id": "q05-c32-19-d",
+     "text": "U faqat qovuqni zararlaydi"
+    }
+   ],
+   "answerOptionId": "q05-c32-19-a",
+   "explanation": "Bakteriyalar (köpinça içak tayoqçasi) siydik yöllaridan yuqoriga kötariladi; qovuq–siydik nayi reflyuksi bunga yordam beradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o92",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-20",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Minimal özgarişli nefrotik sindromda oğir şiş nima uçun rivojlanadi?",
+   "options": [
+    {
+     "id": "q05-c32-20-a",
+     "text": "Buyrak natriyni köp çiqaradi"
+    },
+    {
+     "id": "q05-c32-20-b",
+     "text": "Kapillyar gidrostatik bosimi keskin oşadi"
+    },
+    {
+     "id": "q05-c32-20-c",
+     "text": "Limfa tomirlari tösiladi"
+    },
+    {
+     "id": "q05-c32-20-d",
+     "text": "Siydik bilan köp oqsil yöqotilib, plazma kolloid-osmotik bosimi keskin pasayadi"
+    }
+   ],
+   "answerOptionId": "q05-c32-20-d",
+   "explanation": "Bolalarda kuniga 40 g gaça oqsil yöqotilişi mumkin; plazma oqsili 2 g/100 ml dan kamayadi, kolloid-osmotik bosim ~28 dan <10 mm sim. ust. gaça tuşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o97",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-21",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "SBK da qaysi moddaning plazma konsentratsiyasi KFT kamayişiga deyarli proporsional oşadi?",
+   "options": [
+    {
+     "id": "q05-c32-21-a",
+     "text": "Kreatinin"
+    },
+    {
+     "id": "q05-c32-21-b",
+     "text": "Natriy"
+    },
+    {
+     "id": "q05-c32-21-c",
+     "text": "Fosfat (KFT 30 % dan yuqori bölganda)"
+    },
+    {
+     "id": "q05-c32-21-d",
+     "text": "Xlor"
+    }
+   ],
+   "answerOptionId": "q05-c32-21-a",
+   "explanation": "Kreatinin va moçevina asosan filtratsiya bilan çiqariladi va faol sörilmaydi. Fosfat, urat va H⁺ KFT 20–30 % gaça kamaygunça normal; Na⁺ va Cl⁻ deyarli oxirigaça normal.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o101",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-22",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Nefronlar 75 % yöqolganda har bir qolgan nefron normadagiga nisbatan qança natriy va suv çiqarişi kerak?",
+   "options": [
+    {
+     "id": "q05-c32-22-a",
+     "text": "~4 baravar köp"
+    },
+    {
+     "id": "q05-c32-22-b",
+     "text": "~2 baravar köp"
+    },
+    {
+     "id": "q05-c32-22-c",
+     "text": "~10 baravar köp"
+    },
+    {
+     "id": "q05-c32-22-d",
+     "text": "Normadagidek"
+    }
+   ],
+   "answerOptionId": "q05-c32-22-a",
+   "explanation": "Umumiy çiqariş özgarmaydi (masalan, 1,5 ml/daq), nefronlar esa 2 000 000 dan 500 000 gaça kamaygan: har biriga 0,75 örniga 3,0 nl/daq.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o104",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-23",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Izostenuriya nima?",
+   "options": [
+    {
+     "id": "q05-c32-23-a",
+     "text": "Siydik osmolyarligining 1200 mOsm/L dan oşişi"
+    },
+    {
+     "id": "q05-c32-23-b",
+     "text": "Siydik çiqişining töxtaşi"
+    },
+    {
+     "id": "q05-c32-23-c",
+     "text": "Siydikda oqsil paydo bölişi"
+    },
+    {
+     "id": "q05-c32-23-d",
+     "text": "Siydik osmolyarligi ~300 mOsm/L da qotib qoladi — buyrak siydikni na konsentrlay, na suyultira oladi"
+    }
+   ],
+   "answerOptionId": "q05-c32-23-d",
+   "explanation": "Qolgan nefronlarda kanalça oqimi tez bölgani uçun mağiz giperosmolyarligi saqlanmaydi. Konsentrlaş suyultirişdan köproq buziladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o108",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-24",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "SBK da anemiyaning asosiy sababi nima?",
+   "options": [
+    {
+     "id": "q05-c32-24-a",
+     "text": "Buyrakda eritropoetin kam hosil bölişi"
+    },
+    {
+     "id": "q05-c32-24-b",
+     "text": "Eritrotsitlarning siydik bilan yöqotilişi"
+    },
+    {
+     "id": "q05-c32-24-c",
+     "text": "Temir yetişmovçiligi"
+    },
+    {
+     "id": "q05-c32-24-d",
+     "text": "B₁₂ vitamini yetişmovçiligi"
+    }
+   ],
+   "answerOptionId": "q05-c32-24-a",
+   "explanation": "Rekombinant eritropoetin 1989-yildan beri bu anemiyani davolaşda işlatiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o115",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-25",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "SBK da osteomalyatsiyaning ikki asosiy mexanizmi qaysi?",
+   "options": [
+    {
+     "id": "q05-c32-25-a",
+     "text": "Faol D vitamini kamayişi va fosfat oşişi tufayli ikkilamçi giperparatireoz"
+    },
+    {
+     "id": "q05-c32-25-b",
+     "text": "Faqat kalsiy iste’molining kamligi"
+    },
+    {
+     "id": "q05-c32-25-c",
+     "text": "Ösiş gormoni kamayişi va estrogen oşişi"
+    },
+    {
+     "id": "q05-c32-25-d",
+     "text": "Kalsiyning siydik bilan köp yöqotilişi va kalsitonin oşişi"
+    }
+   ],
+   "answerOptionId": "q05-c32-25-a",
+   "explanation": "Buyrak 1,25-digidroksixolekalsiferol kam hosil qiladi — içakda kalsiy kam söriladi. Fosfat oşib ionlaşgan kalsiyni kamaytiradi, PTG oşadi va suyaklardan kalsiy çiqadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o124",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-26",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Qaysi buyrak şikasti odatda gipertenziyaga olib keladi?",
+   "options": [
+    {
+     "id": "q05-c32-26-a",
+     "text": "KFT ni kamaytiruvçi yoki kanalçalarda natriy sörilişini oşiruvçi şikast"
+    },
+    {
+     "id": "q05-c32-26-b",
+     "text": "Faqat siydik pufagi şikasti"
+    },
+    {
+     "id": "q05-c32-26-c",
+     "text": "Kanalçalarda kaliy sekretsiyasi oşişi"
+    },
+    {
+     "id": "q05-c32-26-d",
+     "text": "Natriy çiqarilişini oşiruvçi şikast"
+    }
+   ],
+   "answerOptionId": "q05-c32-26-a",
+   "explanation": "Buyrak arteriyasi stenozi, K_f kamayişi (surunkali glomerulonefrit), ortiqça aldosteron. Gipertenziya rivojlangandan keyin bosim natriurezi orqali natriy çiqarilişi normaga qaytadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o131",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-27",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Liddl sindromining özgaça belgisi nima?",
+   "options": [
+    {
+     "id": "q05-c32-27-a",
+     "text": "ENaC ning ortiqça faolligi: gipertenziya va alkaloz, lekin renin va aldosteron past"
+    },
+    {
+     "id": "q05-c32-27-b",
+     "text": "NCC nuqsoni: yengil tuz yöqotiş"
+    },
+    {
+     "id": "q05-c32-27-c",
+     "text": "ADG ga javob yöqligi"
+    },
+    {
+     "id": "q05-c32-27-d",
+     "text": "NKCC2 nuqsoni: gipokaliyemiya, past bosim, yuqori renin"
+    }
+   ],
+   "answerOptionId": "q05-c32-27-a",
+   "explanation": "Autosom-dominant. Amilorid ENaC ni bloklab davolaydi. Barter (NKCC2, ROMK yoki Cl⁻ kanali) va Gitelman (NCC) sindromlarida tuz yöqotiladi va renin–aldosteron yuqori.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o153",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-28",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Fankoni sindromi nima?",
+   "options": [
+    {
+     "id": "q05-c32-28-a",
+     "text": "Faqat glyukoza sörilmasligi"
+    },
+    {
+     "id": "q05-c32-28-b",
+     "text": "Asosan proksimal kanalçada aminokislotalar, glyukoza, fosfat va HCO₃⁻ ning umumiy söriliş nuqsoni"
+    },
+    {
+     "id": "q05-c32-28-c",
+     "text": "Faqat sistin sörilmasligi"
+    },
+    {
+     "id": "q05-c32-28-d",
+     "text": "Distal kanalçada natriy sörilişining oşişi"
+    }
+   ],
+   "answerOptionId": "q05-c32-28-b",
+   "explanation": "Natriy bikarbonat yöqotiliş metabolik atsidoz beradi; kaliy çiqarilişi oşadi; ba’zan nefrogen qandsiz diabet ham bor.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o154",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-29",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Gemodializda modda ötiş tezligi nimalarga bağliq?",
+   "options": [
+    {
+     "id": "q05-c32-29-a",
+     "text": "Faqat dializ eritmasi harorati"
+    },
+    {
+     "id": "q05-c32-29-b",
+     "text": "Faqat plazma oqsillari miqdori"
+    },
+    {
+     "id": "q05-c32-29-c",
+     "text": "Konsentratsiya gradiyenti, membrana ötkazuvçanligi, yuza va tegib turiş vaqti"
+    },
+    {
+     "id": "q05-c32-29-d",
+     "text": "Faqat qon bosimi"
+    }
+   ],
+   "answerOptionId": "q05-c32-29-c",
+   "explanation": "Gradiyent dializ boşida eng katta. Qon va eritma oqimini oşirib, gradiyent kamayişini sekinlaştiriş mumkin; qon ivimasligi uçun geparin qöşiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o162",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-30",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Nima uçun dializ eritmasida moçevina, kreatinin va fosfat bölmaydi?",
+   "options": [
+    {
+     "id": "q05-c32-30-a",
+     "text": "Ular membranani teşib qöyadi"
+    },
+    {
+     "id": "q05-c32-30-b",
+     "text": "Bu moddalar uremik qondan eritmaga köp miqdorda diffuziyalanişi uçun"
+    },
+    {
+     "id": "q05-c32-30-c",
+     "text": "Ular eritmada parçalanadi"
+    },
+    {
+     "id": "q05-c32-30-d",
+     "text": "Ular qonga kirişi kerak"
+    }
+   ],
+   "answerOptionId": "q05-c32-30-b",
+   "explanation": "Gradiyent maksimal böladi. Na⁺ esa normaga yaqin (~133 mEq/L), K⁺ past (~1 mEq/L) — ortiqça kaliy çiqariladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o169",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q05-c32-31",
+   "version": 2,
+   "topicId": "05",
+   "lessonId": "ch32",
+   "stem": "Sun’iy buyrakning moçevina klirensi normal buyraklardan yuqori bölsa ham, nima uçun u buyrakni töliq almaştira olmaydi?",
+   "options": [
+    {
+     "id": "q05-c32-31-a",
+     "text": "U suvni çiqara olmaydi"
+    },
+    {
+     "id": "q05-c32-31-b",
+     "text": "U faqat oqsillarni çiqaradi"
+    },
+    {
+     "id": "q05-c32-31-c",
+     "text": "Uning moçevina klirensi atigi 5 ml/daq"
+    },
+    {
+     "id": "q05-c32-31-d",
+     "text": "Haftasiga ~3 marta, 4–6 soat işlaydi va eritropoetin ajratmaydi"
+    }
+   ],
+   "answerOptionId": "q05-c32-31-d",
+   "explanation": "Sun’iy buyrak moçevina klirensi 100–225 ml/daq (normal buyraklar ~70 ml/daq), lekin umumiy vaqt çeklangan va buyrakning endokrin vazifalari bajarilmaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch32",
+    "topicId": "05",
+    "blockId": "ch32-o170",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   }

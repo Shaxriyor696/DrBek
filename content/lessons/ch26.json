@@ -2,26 +2,18 @@
  "id": "ch26",
  "topicId": "05",
  "order": 2,
- "titleUz": "Siydik tizimi: funksional anatomiya va buyrakda siydik hosil bölişi",
+ "titleUz": "Siydik ajratiş tizimi; buyrak funksiyalari, siydik hosil böliş va siyiş",
  "titleOriginal": "The Urinary System: Functional Anatomy and Urine Formation by the Kidneys",
- "subtitle": "*The Urinary System: Functional Anatomy and Urine Formation by the Kidneys* — V bo‘lim, PDF 307–316",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (26), Boron (33), Costanzo (6), Netter (17)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 26,
   "unit": "V",
-  "pdfPages": [
-   307,
-   316
-  ],
-  "printedPages": [
-   302,
-   311
-  ],
-  "notesFile": "guyton-notes/ch26-the-urinary-system-functional-anatomy-and-urine-formation-by.md",
-  "summaryFile": "guyton-notes/summaries/ch26.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (26), Boron (33), Costanzo (6), Netter (17)"
  },
  "pdfPages": [
   307,
@@ -33,2059 +25,1618 @@
  ],
  "outline": [
   {
-   "level": 1,
-   "title": "Multiple Functions of the Kidneys",
-   "pdfPage": 307,
-   "printedPage": "302",
-   "id": "ch26-h-multiple-functions-of-the-kidneys"
-  },
-  {
    "level": 2,
-   "title": "Excretion of Metabolic Waste Products, Foreign Chemicals, Drugs, and Hormone Metabolites",
-   "pdfPage": 307,
-   "printedPage": "302",
-   "id": "ch26-h-excretion-of-metabolic-waste-products-foreign-chemicals-drug"
-  },
-  {
-   "level": 2,
-   "title": "Regulation of Water and Electrolyte Balances",
-   "pdfPage": 307,
-   "printedPage": "302",
-   "id": "ch26-h-regulation-of-water-and-electrolyte-balances"
-  },
-  {
-   "level": 2,
-   "title": "Regulation of Arterial Pressure",
-   "pdfPage": 308,
-   "printedPage": "303",
-   "id": "ch26-h-regulation-of-arterial-pressure"
-  },
-  {
-   "level": 2,
-   "title": "Regulation of Acid–Base Balance",
-   "pdfPage": 308,
-   "printedPage": "303",
-   "id": "ch26-h-regulation-of-acid-base-balance"
-  },
-  {
-   "level": 2,
-   "title": "Regulation of Erythrocyte Production",
-   "pdfPage": 308,
-   "printedPage": "303",
-   "id": "ch26-h-regulation-of-erythrocyte-production"
-  },
-  {
-   "level": 2,
-   "title": "Regulation of 1,25-Dihydroxyvitamin D3 Production",
-   "pdfPage": 308,
-   "printedPage": "303",
-   "id": "ch26-h-regulation-of-1-25-dihydroxyvitamin-d3-production"
-  },
-  {
-   "level": 2,
-   "title": "Glucose Synthesis",
-   "pdfPage": 308,
-   "printedPage": "303",
-   "id": "ch26-h-glucose-synthesis"
-  },
-  {
-   "level": 1,
-   "title": "PHYSIOLOGIC ANATOMY OF THE KIDNEYS",
-   "pdfPage": 308,
-   "printedPage": "303",
-   "id": "ch26-h-physiologic-anatomy-of-the-kidneys"
-  },
-  {
-   "level": 2,
-   "title": "General Organization of the Kidneys and Urinary Tract",
-   "pdfPage": 308,
-   "printedPage": "303",
-   "id": "ch26-h-general-organization-of-the-kidneys-and-urinary-tract"
-  },
-  {
-   "level": 2,
-   "title": "Renal Blood Supply",
-   "pdfPage": 309,
-   "printedPage": "304",
-   "id": "ch26-h-renal-blood-supply"
-  },
-  {
-   "level": 2,
-   "title": "THE NEPHRON IS THE FUNCTIONAL UNIT OF THE KIDNEY",
-   "pdfPage": 309,
-   "printedPage": "304",
-   "id": "ch26-h-the-nephron-is-the-functional-unit-of-the-kidney"
+   "title": "Buyraklarning köp qirrali vazifalari",
+   "id": "ch26-buyraklarning-ko-p-qirrali-vazifalari"
   },
   {
    "level": 3,
-   "title": "Regional Differences in Nephron Structure: Cortical and Juxtamedullary Nephrons",
-   "pdfPage": 310,
-   "printedPage": "305",
-   "id": "ch26-h-regional-differences-in-nephron-structure-cortical-and-juxta"
-  },
-  {
-   "level": 1,
-   "title": "Micturition",
-   "pdfPage": 310,
-   "printedPage": "305",
-   "id": "ch26-h-micturition"
-  },
-  {
-   "level": 2,
-   "title": "PHYSIOLOGIC ANATOMY OF THE BLADDER",
-   "pdfPage": 311,
-   "printedPage": "306",
-   "id": "ch26-h-physiologic-anatomy-of-the-bladder"
+   "title": "Çiqindilar va begona moddalarni çiqariş",
+   "id": "ch26-c-iqindilar-va-begona-moddalarni-c-iqaris"
   },
   {
    "level": 3,
-   "title": "Innervation of the Bladder",
-   "pdfPage": 312,
-   "printedPage": "307",
-   "id": "ch26-h-innervation-of-the-bladder"
-  },
-  {
-   "level": 2,
-   "title": "URINE TRANSPORT FROM THE KIDNEYS THROUGH THE URETERS AND INTO THE BLADDER",
-   "pdfPage": 313,
-   "printedPage": "308",
-   "id": "ch26-h-urine-transport-from-the-kidneys-through-the-ureters-and-int"
+   "title": "Suv va elektrolitlar muvozanati",
+   "id": "ch26-suv-va-elektrolitlar-muvozanati"
   },
   {
    "level": 3,
-   "title": "Pain Sensation in the Ureters and the Ureterorenal Reflex",
-   "pdfPage": 313,
-   "printedPage": "308",
-   "id": "ch26-h-pain-sensation-in-the-ureters-and-the-ureterorenal-reflex"
-  },
-  {
-   "level": 2,
-   "title": "Micturition Reflex",
-   "pdfPage": 313,
-   "printedPage": "308",
-   "id": "ch26-h-micturition-reflex"
+   "title": "Arterial bosimni boşqariş",
+   "id": "ch26-arterial-bosimni-bos-qaris"
   },
   {
    "level": 3,
-   "title": "Facilitation or Inhibition of Micturition by the Brain",
-   "pdfPage": 314,
-   "printedPage": "309",
-   "id": "ch26-h-facilitation-or-inhibition-of-micturition-by-the-brain"
-  },
-  {
-   "level": 1,
-   "title": "Urine Formation Results from Glomerular Filtration, Tubular Reabsorption, and Tubular Secretion",
-   "pdfPage": 315,
-   "printedPage": "310",
-   "id": "ch26-h-urine-formation-results-from-glomerular-filtration-tubular-r"
-  },
-  {
-   "level": 2,
-   "title": "FILTRATION, REABSORPTION, AND SECRETION OF DIFFERENT SUBSTANCES",
-   "pdfPage": 316,
-   "printedPage": "311",
-   "id": "ch26-h-filtration-reabsorption-and-secretion-of-different-substance"
+   "title": "Kislota–asos muvozanati",
+   "id": "ch26-kislota-asos-muvozanati"
   },
   {
    "level": 3,
-   "title": "Why Are Large Amounts of Solutes Filtered and Then Reabsorbed by the Kidneys?",
-   "pdfPage": 316,
-   "printedPage": "311",
-   "id": "ch26-h-why-are-large-amounts-of-solutes-filtered-and-then-reabsorbe"
+   "title": "Eritrotsitlar hosil bölişini boşqariş",
+   "id": "ch26-eritrotsitlar-hosil-bo-lis-ini-bos-qaris"
+  },
+  {
+   "level": 3,
+   "title": "D vitaminining faol şakli",
+   "id": "ch26-d-vitaminining-faol-s-akli"
+  },
+  {
+   "level": 3,
+   "title": "Glyukoneogenez",
+   "id": "ch26-glyukoneogenez"
+  },
+  {
+   "level": 3,
+   "title": "Buyrak yetişmovçiligi",
+   "id": "ch26-buyrak-yetis-movc-iligi"
+  },
+  {
+   "level": 2,
+   "title": "Buyraklarning fiziologik anatomiyasi",
+   "id": "ch26-buyraklarning-fiziologik-anatomiyasi"
+  },
+  {
+   "level": 3,
+   "title": "Buyrak va siydik yöllarining umumiy tuzilişi",
+   "id": "ch26-buyrak-va-siydik-yo-llarining-umumiy-tuzilis-i"
+  },
+  {
+   "level": 3,
+   "title": "Buyrak qon aylanişi",
+   "id": "ch26-buyrak-qon-aylanis-i"
+  },
+  {
+   "level": 2,
+   "title": "Nefron — buyrakning funksional birligi",
+   "id": "ch26-nefron-buyrakning-funksional-birligi"
+  },
+  {
+   "level": 3,
+   "title": "Koptokça",
+   "id": "ch26-koptokc-a"
+  },
+  {
+   "level": 3,
+   "title": "Kanalçaning qismlari",
+   "id": "ch26-kanalc-aning-qismlari"
+  },
+  {
+   "level": 3,
+   "title": "Pöstloq va yukstamedullyar nefronlar",
+   "id": "ch26-po-stloq-va-yukstamedullyar-nefronlar"
+  },
+  {
+   "level": 2,
+   "title": "Siyiş (miktsiya)",
+   "id": "ch26-siyis-miktsiya"
+  },
+  {
+   "level": 3,
+   "title": "Siydik pufagining fiziologik anatomiyasi",
+   "id": "ch26-siydik-pufagining-fiziologik-anatomiyasi"
+  },
+  {
+   "level": 3,
+   "title": "Pufak innervatsiyasi",
+   "id": "ch26-pufak-innervatsiyasi"
+  },
+  {
+   "level": 3,
+   "title": "Siydikning buyrakdan pufakka taşilişi",
+   "id": "ch26-siydikning-buyrakdan-pufakka-tas-ilis-i"
+  },
+  {
+   "level": 3,
+   "title": "Pufak tölişi va detruzor tonusi: sistometrogramma",
+   "id": "ch26-pufak-to-lis-i-va-detruzor-tonusi-sistometrogramma"
+  },
+  {
+   "level": 3,
+   "title": "Siyiş refleksi",
+   "id": "ch26-siyis-refleksi"
+  },
+  {
+   "level": 3,
+   "title": "Siyişni miya boşqaradi",
+   "id": "ch26-siyis-ni-miya-bos-qaradi"
+  },
+  {
+   "level": 3,
+   "title": "Siyişning buzilişlari",
+   "id": "ch26-siyis-ning-buzilis-lari"
+  },
+  {
+   "level": 2,
+   "title": "Siydik hosil böliş: filtratsiya, reabsorbsiya va sekretsiya",
+   "id": "ch26-siydik-hosil-bo-lis-filtratsiya-reabsorbsiya-va-sekretsiya"
+  },
+  {
+   "level": 3,
+   "title": "Tört xil modda: buyrak ularni qanday \"işlaydi\"",
+   "id": "ch26-to-rt-xil-modda-buyrak-ularni-qanday-is-laydi"
+  },
+  {
+   "level": 3,
+   "title": "Turli moddalarning filtratsiyasi, reabsorbsiyasi va sekretsiyasi",
+   "id": "ch26-turli-moddalarning-filtratsiyasi-reabsorbsiyasi-va-sekretsiy"
+  },
+  {
+   "level": 3,
+   "title": "Nima uçun köp filtrlab, keyin köp qayta söriladi?",
+   "id": "ch26-nima-uc-un-ko-p-filtrlab-keyin-ko-p-qayta-so-riladi"
+  },
+  {
+   "level": 2,
+   "title": "Xulosa",
+   "id": "ch26-xulosa"
+  },
+  {
+   "level": 2,
+   "title": "Özingizni tekşiring",
+   "id": "ch26-o-zingizni-teks-iring"
   }
  ],
  "objectives": [
-  "Buyrakning vazifalari (8 ta)",
-  "Anatomiya",
-  "Siydik chiqarish (mikturitsiya)",
-  "Siydik hosil bo‘lishining to‘rt modeli (Fig. 26-10)"
+  "Buyraklarning asosiy gomeostatik funksiyalarini sanab beriş",
+  "Suv va elektrolitlar kiriş va çiqişi muvozanatining buyrak orqali saqlanişini tuşuntiriş",
+  "Buyrak va siydik yöllarining tuzilişini, buyrak qon aylanişining özgaçaligini biliş",
+  "Nefron qismlarini, pöstloq va yukstamedullyar nefronlar farqini biliş",
+  "Siydik pufagining tuzilişi va innervatsiyasini, siyiş refleksini tuşuntiriş",
+  "Sistometrogrammani va siyişning buzilişlarini izohlaş",
+  "Siydik hosil bölişining uç jarayonini (filtratsiya, reabsorbsiya, sekretsiya) va ekskretsiya formulasini biliş"
  ],
  "blocks": {
   "simple": [
    {
     "type": "heading",
     "level": 2,
-    "text": "Asosiy ğoya",
-    "id": "ch26-s-0-asosiy-goya",
-    "bid": "ch26-u0"
+    "text": "Buyrak nima qiladi?",
+    "id": "ch26-buyrak-nima-qiladi",
+    "bid": "ch26-s0"
    },
    {
     "type": "paragraph",
-    "text": "Buyrak plazmani filtrlaydi, keyin filtratdan moddalarni tananing ehtiyojiga qarab har xil tezlikda qayta söradi yoki qöşadi. Natijada keraksiz moddalar siydik bilan çiqadi, keraklilari qonga qaytadi. Siydikning tarkibi uçta jarayon yiğindisi:",
-    "bid": "ch26-u1"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Ekskretsiya = Filtratsiya − Reabsorbsiya + Sekretsiya**",
-    "bid": "ch26-u2"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Buyrakning vazifalari (8 ta)",
-    "id": "ch26-s-3-buyrakning-vazifalari-8-ta",
-    "bid": "ch26-u3"
-   },
-   {
-    "type": "list",
-    "ordered": true,
-    "items": [
-     {
-      "text": "Metabolizm çiqindilari va begona moddalarni çiqariş:",
-      "depth": 0
-     },
-     {
-      "text": "moçevina (aminokislotalardan);",
-      "depth": 1
-     },
-     {
-      "text": "kreatinin (muşak kreatinidan);",
-      "depth": 1
-     },
-     {
-      "text": "siydik kislotasi (nuklein kislotalardan);",
-      "depth": 1
-     },
-     {
-      "text": "gemoglobin parçalaniş mahsulotlari (bilirubin);",
-      "depth": 1
-     },
-     {
-      "text": "gormon metabolitlari;",
-      "depth": 1
-     },
-     {
-      "text": "toksinlar, dorilar, pestitsidlar, oziq-ovqat qöşimçalari.",
-      "depth": 1
-     },
-     {
-      "text": "Suv va elektrolitlar balansi. Kirim çiqimga aniq teng bölişi kerak.",
-      "depth": 0
-     },
-     {
-      "text": "Na⁺ iste’moli 30 dan 300 mEq/kunga (10 marta) oşirilsa, buyrak 2–3 kunda çiqarişni ~300 mEq/kunga yetkazadi. Bu oraliqda ozgina Na⁺ töplanadi, ECF biroz kengayadi va gormonal signallar çiqarişni oşiradi (Fig. 26-1).",
-      "depth": 1
-     },
-     {
-      "text": "Na⁺ iste’moli 1500 mEq/kunga (normaning >10 barobari) kötarilsa yoki 10 mEq/kunga (<0.1) tuşsa ham, ECF va plazma Na⁺ deyarli özgarmaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Osmolyarlik va elektrolit konsentratsiyalarini boşqariş.",
-      "depth": 0
-     },
-     {
-      "text": "Arterial bosimni boşqariş:",
-      "depth": 0
-     },
-     {
-      "text": "uzoq muddatda Na⁺ va suv çiqariş orqali (19-bob);",
-      "depth": 1
-     },
-     {
-      "text": "qisqa muddatda renin va angiotenzin II orqali.",
-      "depth": 1
-     },
-     {
-      "text": "Kislota–asos muvozanati. Oqsil metabolizmidan hosil böladigan sulfat va fosfat kislotalarini faqat buyrak çiqara oladi (31-bob).",
-      "depth": 0
-     },
-     {
-      "text": "Eritropoez. Asosiy stimul gipoksiya; qondagi eritropoetinning deyarli hammasini buyrak işlab çiqaradi. Oğir buyrak kasalligida yoki gemodializda oğir anemiya rivojlanadi (33-bob).",
-      "depth": 0
-     },
-     {
-      "text": "Gormonlar sekretsiyasi va metabolizmi:",
-      "depth": 0
-     },
-     {
-      "text": "**1,25-(OH)₂D₃ (kalsitriol)**: vitamin D 1-pozitsiyada gidroksillanadi; suyakka Ca²⁺ çökişi va içakda Ca²⁺ sörilişi uçun zarur (80-bob);",
-      "depth": 1
-     },
-     {
-      "text": "renin;",
-      "depth": 1
-     },
-     {
-      "text": "eritropoetin.",
-      "depth": 1
-     },
-     {
-      "text": "**Glyukoneogenez**: uzoq oçlikda buyrakning qonga glyukoza qöşiş quvvati jigarnikiga teng keladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch26-u4"
+    "text": "Buyraklar çiqindilar va dorilarni çiqaradi, suv va tuzlar muvozanatini, arterial bosimni va kislotalilikni boşqaradi. Ular eritropoetin (eritrotsitlar uçun) va D vitaminining faol şaklini hosil qiladi, oçlikda glyukoza sintez qiladi.",
+    "bid": "ch26-s1"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-26-01",
-    "bid": "ch26-u5"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Töliq buyrak yetişmovçiligida K⁺, kislotalar va suyuqlik töplanadi. Gemodializsiz bir neça kunda ölim yuz beradi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch26-u6"
+    "imageId": "r-ch26-01",
+    "bid": "ch26-s2"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Anatomiya",
-    "id": "ch26-s-7-anatomiya",
-    "bid": "ch26-u7"
+    "text": "Tuzilişi",
+    "id": "ch26-tuzilis-i",
+    "bid": "ch26-s3"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Joylaşuvi va tuzilişi**:",
-      "depth": 0
-     },
-     {
-      "text": "Buyraklar qorin orqa devorida, peritoneumdan taşqarida joylaşgan. Har biri ~150 g, muşt kattaligida.",
-      "depth": 1
-     },
-     {
-      "text": "Hilum orqali arteriya, vena, limfa tomirlari, nervlar va siydik yöli (ureter) ötadi. Taşqarisini fibroz kapsula öraydi.",
-      "depth": 1
-     },
-     {
-      "text": "Pöstloq (cortex) va mağiz (medulla) qismlari bor. Mağiz 8–10 piramidaga bölinadi; piramidaning uçi sörğiç (papilla) bölib, buyrak jomiga (pelvis) oçiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Siydik yönalişi: kiçik kosaçalar → katta kosaçalar → jom → ureter. Bu devorlardagi qisqaruvçi elementlar siydikni qovuqqa haydaydi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch26-u8"
+    "type": "paragraph",
+    "text": "Buyrak ~150 g, pöstloq va mağizdan iborat. Qon oqimi juda katta — yurak çiqarişining ~22 %. Qon avval koptokça kapillyarlarida filtrlanadi, keyin kanalçalarni öraydigan peritubulyar kapillyarlarga ötadi.",
+    "bid": "ch26-s4"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch26-02",
+    "bid": "ch26-s5"
    },
    {
     "type": "heading",
-    "level": 3,
-    "text": "Qon ta’minoti",
-    "id": "ch26-s-9-qon-taminoti",
-    "bid": "ch26-u9"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Buyrak qon oqimi **~1100 ml/min**, ya’ni yurak çiqarişining **~22%** i.",
-      "depth": 0
-     },
-     {
-      "text": "Arteriyalar yöli: buyrak arteriyasi → interlobar → arkuat → interlobulyar (radial) → **afferent arteriola** → **glomerulyar kapillyarlar** → **efferent arteriola** → **peritubulyar kapillyarlar** → venalar. Venalar arteriyalarga parallel yönalişda boradi.",
-      "depth": 0
-     },
-     {
-      "text": "**Noyob xususiyat**: ikki kapillyar töri ketma-ket joylaşgan.",
-      "depth": 0
-     },
-     {
-      "text": "Glomerulyar kapillyarlarda bosim **~60 mm Hg**, bu tez filtratsiyani ta’minlaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Peritubulyar kapillyarlarda bosim **~13 mm Hg**, bu tez reabsorbsiyani ta’minlaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Afferent va efferent arteriolalar qarşiligini özgartirib, buyrak ikkala bosimni, demak filtratsiya va reabsorbsiyani ham boşqaradi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch26-u10"
-   },
-   {
-    "type": "heading",
-    "level": 3,
+    "level": 2,
     "text": "Nefron",
-    "id": "ch26-s-11-nefron",
-    "bid": "ch26-u11"
+    "id": "ch26-nefron",
+    "bid": "ch26-s6"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Har bir buyrakda **800,000–1,000,000 nefron** bor. **Yangi nefron hosil bölmaydi.** 40 yoşdan keyin har 10 yilda ~10% kamayadi, şuning uçun 80 yoşda 40 yoşdagidan ~40% kam nefron qoladi. Qolgan nefronlar moslaşadi (32-bob).",
-      "depth": 0
-     },
-     {
-      "text": "**Tarkibi**:",
-      "depth": 0
-     },
-     {
-      "text": "Glomerulus: yuqori bosimli kapillyar çigal, Bowman kapsulasi içida.",
-      "depth": 1
-     },
-     {
-      "text": "Proksimal kanalça (cortex).",
-      "depth": 1
-     },
-     {
-      "text": "Henle qovuzloği: tuşuvçi tirsak va kötariluvçi tirsakning pastki qismi yupqa segmentni taşkil qiladi; kötariluvçi tirsakning qalin segmenti.",
-      "depth": 1
-     },
-     {
-      "text": "**Macula densa**: qalin segment oxiridagi maxsus hujayralar plakçasi, nefron nazoratida muhim (27-bob).",
-      "depth": 1
-     },
-     {
-      "text": "Distal kanalça (cortex).",
-      "depth": 1
-     },
-     {
-      "text": "Birlaştiruvçi kanalça va kortikal yiğuvçi kanalça.",
-      "depth": 1
-     },
-     {
-      "text": "Yiğuvçi nayça. 8–10 ta kortikal nayça birlaşib, medullar yiğuvçi nayçaga aylanadi.",
-      "depth": 1
-     },
-     {
-      "text": "Har bir buyrakda ~250 ta yirik yiğuvçi nayça (Bellini nayçasi) bor, har biri ~4000 nefrondan siydik yiğadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Nefron turlari**:",
-      "depth": 0
-     },
-     {
-      "text": "**Kortikal nefronlar**: glomerullari taşqi pöstloqda, qovuzloqlari qisqa. Peritubulyar kapillyarlar bilan öralgan.",
-      "depth": 1
-     },
-     {
-      "text": "**Yukstamedullyar nefronlar** (20–30%): glomerullari medulla yonida, qovuzloqlari uzun (ba’zan papilla uçigaça yetadi). Uzun efferent arteriolalari **vasa recta** hosil qiladi; ular qovuzloqlar bilan yonma-yon tuşib, qaytib çiqadi. Siydikni konsentratsiyalaşda zarur (29-bob).",
-      "depth": 1
-     }
-    ],
-    "bid": "ch26-u12"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Siydik çiqariş (mikturitsiya)",
-    "id": "ch26-s-13-siydik-chiqarish-mikturitsiya",
-    "bid": "ch26-u13"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "Qovuq anatomiyasi",
-    "id": "ch26-s-14-qovuq-anatomiyasi",
-    "bid": "ch26-u14"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Tana qismi**: siydik şu yerda yiğiladi. **Böyin qismi** (orqa uretra) 2–3 sm uzunlikda.",
-      "depth": 0
-     },
-     {
-      "text": "**Detruzor** (silliq muşak): qisqarganda bosim **40–60 mm Hg** gaça kötariladi. Muşak hujayralari elektrik jihatdan boğlangan, şuning uçun AP butun qovuqqa tarqaladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Trigon**: orqa devordagi silliq şilliq qavatli uçburçak soha. Ureterlar uning yuqori burçaklariga kiradi; ular detruzor içidan qiya ötib, şilliq ostida yana 1–2 sm yuradi.",
-      "depth": 0
-     },
-     {
-      "text": "**Içki sfinkter**: böyindagi detruzor va elastik töqima. Tonusi tufayli bosim çegaradan oşmagunça böyin böş turadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Taşqi sfinkter**: urogenital diafragmadagi **ixtiyoriy skelet muşagi**.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch26-u15"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "Innervatsiya",
-    "id": "ch26-s-16-innervatsiya",
-    "bid": "ch26-u16"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Pelvik nervlar (S2–S3)**:",
-      "depth": 0
-     },
-     {
-      "text": "sezuvçi tolalar çözilişni sezadi; orqa uretradan keladigan signallar ayniqsa kuçli;",
-      "depth": 1
-     },
-     {
-      "text": "parasimpatik harakat tolalari qovuq devoridagi gangliylar orqali detruzorni qisqartiradi.",
-      "depth": 1
-     },
-     {
-      "text": "**Pudendal nerv**: somatik tolalar taşqi sfinkterni boşqaradi.",
-      "depth": 0
-     },
-     {
-      "text": "**Gipogastrik nervlar (simpatik, L2)**: asosan qon tomirlariga ta’sir qiladi, qisqarişga deyarli aloqasi yöq. Ular orqali ötadigan sezuvçi tolalar töliqlik va oğriq hissini beradi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch26-u17"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "Ureter",
-    "id": "ch26-s-18-ureter",
-    "bid": "ch26-u18"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Uzunligi 25–35 sm. Kosaçalar çözilganda pacemaker faolligi oşadi va peristaltika boşlanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Parasimpatik stimulyatsiya peristaltikani kuçaytiradi, simpatik stimulyatsiya susaytiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Ureterning qovuq devoridan qiya ötişi reflyuksni oldini oladi. Bu yöl qisqa bölsa **vezikoureteral reflyuks** yuz beradi: ureter kengayadi, kosaça va mağiz şikastlanadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Ureterorenal refleks**: toş ureterni tösganda kuçli spazm va oğriq paydo böladi. Simpatik refleks buyrak arteriolalarini toraytirib, şu buyrakdan siydik çiqişini kamaytiradi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch26-u19"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "Sistometrogramma (Fig. 26-8)",
-    "id": "ch26-s-20-sistometrogramma-fig-26-8",
-    "bid": "ch26-u20"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Böş qovuqda bosim 0. 30–50 ml siydikda bosim 5–10 sm H₂O ga kötariladi.",
-      "depth": 0
-     },
-     {
-      "text": "Keyingi 200–300 ml qöşilganda bosim deyarli özgarmaydi (devor tonusi).",
-      "depth": 0
-     },
-     {
-      "text": "300–400 ml dan oşgaç bosim tez kötariladi.",
-      "depth": 0
-     },
-     {
-      "text": "Bularning ustiga **mikturitsiya tölqinlari** qöşiladi: bir neça soniyadan bir daqiqagaça davom etib, bosimni bir neça sm dan >100 sm H₂O gaça oşiradi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch26-u21"
+    "type": "paragraph",
+    "text": "Har buyrakda ~1 million nefron. Nefron = koptokça + kanalça (proksimal kanalça, Henle qovuzloği, distal kanalça, yiğuvçi nay). Yangi nefron hosil bölmaydi.",
+    "bid": "ch26-s7"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-26-08",
-    "bid": "ch26-u22"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "Mikturitsiya refleksi",
-    "id": "ch26-s-23-mikturitsiya-refleksi",
-    "bid": "ch26-u23"
-   },
-   {
-    "type": "list",
-    "ordered": true,
-    "items": [
-     {
-      "text": "Qovuq devori va ayniqsa orqa uretradagi çöziliş retseptorlari işga tuşadi. Signal pelvik nervlar orqali sakral orqa miyaga boradi va parasimpatik tolalar orqali detruzorga qaytadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Öz-özini kuçaytiradi**: qisqariş yana çöziliş signallarini oşiradi. Keyin bir neça soniya–1 daqiqada “çarçaydi” va qovuq böşaşadi. Bitta sikl uç bosqiçdan iborat: tez kötariliş, uşlanib turiş, bazal tonusga qaytiş.",
-      "depth": 0
-     },
-     {
-      "text": "Refleks qovuqni böşata olmasa, bir neça daqiqadan 1 soatgaça tormozlanadi. Qovuq tölgan sari reflekslar tez-tez va kuçliroq böladi.",
-      "depth": 0
-     },
-     {
-      "text": "Refleks yetarli kuçga yetsa, pudendal nerv orqali taşqi sfinkterni tormozlaydi. Bu tormozlaniş ixtiyoriy qisqarişdan kuçli bölsa, siydik çiqadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Boş miya nazorati**:",
-      "depth": 0
-     },
-     {
-      "text": "Köprik (pons) markazlari ham faollaştiruvçi, ham tormozlovçi.",
-      "depth": 1
-     },
-     {
-      "text": "Pöstloq markazlari asosan tormozlovçi, lekin faollaştirişi ham mumkin.",
-      "depth": 1
-     },
-     {
-      "text": "Vazifalari: (1) refleksni qisman tormozlab turiş; (2) taşqi sfinkterni qisib, siydik çiqişini keçiktiriş; (3) kerak bölganda sakral markazni faollaştirib, sfinkterni tormozlaş.",
-      "depth": 1
-     },
-     {
-      "text": "**Ixtiyoriy siydik çiqariş**: qorin muşaklari qisqaradi, siydik böyin va orqa uretraga kiradi, çöziliş refleksni işga tuşiradi. Qovuqda odatda 5–10 ml dan kam siydik qoladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch26-u24"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "Mikturitsiya buzilişlari",
-    "id": "ch26-s-25-mikturitsiya-buzilishlari",
-    "bid": "ch26-u25"
-   },
-   {
-    "type": "table",
-    "header": [
-     "Holat",
-     "Sabab",
-     "Natija"
-    ],
-    "rows": [
-     [
-      "**Atonik qovuq**",
-      "sezuvchi tolalar yo‘qolishi: sakral sohaning ezilish jarohati, **tabes dorsalis** (sifilis; “tabetik qovuq”)",
-      "refleks yo‘q; qovuq to‘lib, tomchilab oqadi (overflow incontinence)"
-     ],
-     [
-      "**Avtomatik qovuq**",
-      "sakral segmentlardan yuqorida orqa miya shikastlanishi",
-      "dastlab spinal shok (kunlar–haftalar), shu davrda kateterizatsiya kerak. Keyin refleks qaytadi va qovuq ogohlantirmasdan davriy bo‘shaydi"
-     ],
-     [
-      "**Tormozlanmagan neyrogen qovuq**",
-      "orqa miya yoki miya ustunining qisman shikastlanishi; tormozlovchi signallar yo‘qoladi",
-      "ozgina siydik ham refleksni qo‘zg‘atadi; tez-tez, nazoratsiz siydik chiqishi"
-     ]
-    ],
-    "bid": "ch26-u26"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Siydik hosil bölişining tört modeli (Fig. 26-10)",
-    "id": "ch26-s-27-siydik-hosil-bolishining-tort-modeli-fig-26-10",
-    "bid": "ch26-u27"
-   },
-   {
-    "type": "table",
-    "header": [
-     "Model",
-     "Misol"
-    ],
-    "rows": [
-     [
-      "A: faqat filtratsiya, ekskretsiya = filtratsiya",
-      "kreatinin"
-     ],
-     [
-      "B: filtratsiya + qisman reabsorbsiya",
-      "Na⁺, Cl⁻"
-     ],
-     [
-      "C: filtratsiya + to‘liq reabsorbsiya",
-      "glyukoza, aminokislotalar"
-     ],
-     [
-      "D: filtratsiya + sekretsiya",
-      "organik kislota va asoslar, dorilar"
-     ]
-    ],
-    "bid": "ch26-u28"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Reabsorbsiya miqdor jihatidan sekretsiyadan muhimroq. Lekin K⁺ va H⁺ çiqarilişini sekretsiya belgilaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Moçevina, kreatinin, siydik kislotasi va uratlar kam reabsorbsiyalanadi, şuning uçun köp çiqariladi. Na⁺, Cl⁻ va HCO₃⁻ deyarli töliq qayta söriladi.",
-      "depth": 0
-     },
-     {
-      "text": "Filtratsiya va reabsorbsiya hajmlari ekskretsiyadan juda katta. **GFR 10% oşsa** (180 dan 198 L/kunga) va reabsorbsiya özgarmasa, siydik **13 marta** köpayadi (1.5 dan 19.5 L/kunga). Amalda GFR va reabsorbsiya muvofiqlaşgan holda özgaradi.",
-      "depth": 0
-     },
-     {
-      "text": "**Nega köp filtrlanadi?**",
-      "depth": 0
-     },
-     {
-      "text": "Kam reabsorbsiyalanadigan çiqindilar tez çiqib ketadi.",
-      "depth": 1
-     },
-     {
-      "text": "Plazma ~3 L, GFR ~180 L/kun, ya’ni plazma kuniga **~60 marta** filtrlanadi. Şu tufayli suyuqlik hajmi va tarkibi aniq va tez boşqariladi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch26-u29"
+    "imageId": "r-ch26-03",
+    "bid": "ch26-s8"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-26-10",
-    "bid": "ch26-u30"
+    "imageId": "r-ch26-04",
+    "bid": "ch26-s9"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch26-s-31-bogliqlik",
-    "bid": "ch26-u31"
+    "text": "Siyiş",
+    "id": "ch26-siyis",
+    "bid": "ch26-s10"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**19-bob**: buyrak va uzoq muddatli arterial bosim.",
-      "depth": 0
-     },
-     {
-      "text": "**27-bob**: GFR va qon oqimi, macula densa.",
-      "depth": 0
-     },
-     {
-      "text": "**28-bob**: reabsorbsiya va sekretsiya.",
-      "depth": 0
-     },
-     {
-      "text": "**29-bob**: siydikni konsentratsiyalaş, vasa recta.",
-      "depth": 0
-     },
-     {
-      "text": "**31-bob**: kislota–asos.",
-      "depth": 0
-     },
-     {
-      "text": "**32-bob**: buyrak kasalliklari, nefronlarning yöqolişi.",
-      "depth": 0
-     },
-     {
-      "text": "**33-bob**: eritropoetin.",
-      "depth": 0
-     },
-     {
-      "text": "**80-bob**: kalsitriol.",
-      "depth": 0
-     },
-     {
-      "text": "**Asab tizimi boblari (55, 61)**: spinal şok, avtonom reflekslar.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch26-u32"
+    "type": "paragraph",
+    "text": "Pufak tölganda devor çöziladi va orqa miyaning siyiş refleksi detruzorni qisqartiradi. Ixtiyoriy taşqi sfinkter va miya markazlari siyiş vaqtini boşqaradi.",
+    "bid": "ch26-s11"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch26-05",
+    "bid": "ch26-s12"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch26-06",
+    "bid": "ch26-s13"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Klinik nuqtalar",
-    "id": "ch26-s-33-klinik-nuqtalar",
-    "bid": "ch26-u33"
+    "text": "Siydik qanday hosil böladi?",
+    "id": "ch26-siydik-qanday-hosil-bo-ladi",
+    "bid": "ch26-s14"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Buyrak yetişmovçiligi: anemiya (eritropoetin), Ca va D vitamini buzilişi, K⁺ va kislota töplanişi, dializga ehtiyoj.",
-      "depth": 0
-     },
-     {
-      "text": "Yoşga boğliq nefron yöqolişi.",
-      "depth": 0
-     },
-     {
-      "text": "Vezikoureteral reflyuks.",
-      "depth": 0
-     },
-     {
-      "text": "Ureter toşi: buyrak sançiği va ureterorenal refleks.",
-      "depth": 0
-     },
-     {
-      "text": "Neyrogen qovuq turlari: atonik (tabes dorsalis), avtomatik (spinal jarohat), tormozlanmagan.",
-      "depth": 0
-     },
-     {
-      "text": "Spinal şok davrida kateterizatsiya.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch26-u34"
+    "type": "paragraph",
+    "text": "Uç jarayon: filtratsiya (qondan kanalçaga), reabsorbsiya (kanalçadan qonga), sekretsiya (qondan kanalçaga qöşimça). Ekskretsiya = filtratsiya − reabsorbsiya + sekretsiya.",
+    "bid": "ch26-s15"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch26-07",
+    "bid": "ch26-s16"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch26-08",
+    "bid": "ch26-s17"
    }
   ],
   "full": [
    {
     "type": "heading",
     "level": 2,
-    "text": "MULTIPLE FUNCTIONS OF THE KIDNEYS",
-    "pdfPage": 307,
-    "id": "ch26-h-multiple-functions-of-the-kidneys",
-    "bid": "ch26-f0"
+    "text": "Buyraklarning köp qirrali vazifalari",
+    "id": "ch26-buyraklarning-ko-p-qirrali-vazifalari",
+    "bid": "ch26-o0"
    },
    {
     "type": "paragraph",
-    "text": "Most people are familiar with one important function of the kidneys—to rid the body of waste materials that are ingested or produced by metabolism. A second func tion that is especially critical is to control the volume and electrolyte composition of the body fluids. For water and virtually all electrolytes in the body, the balance between intake (due to ingestion or metabolic production) and output (due to excretion or metabolic consumption) is maintained largely by the kidneys. This regulatory func tion of the kidneys maintains the stable internal envi ronment necessary for the cells to perform their various activities.",
-    "pdfPage": 307,
-    "bid": "ch26-f1"
+    "text": "Köpçilik buyraklarni faqat tanadagi çiqindilarni çiqaruvçi a’zo deb biladi. Bu muhim vazifa, lekin ikkinçi, ayniqsa hayotiy vazifa — **tana suyuqliklarining hajmi va elektrolit tarkibini boşqariş**. Suv va deyarli barça elektrolitlar uçun kiriş (içiş, ovqat, metabolizm) bilan çiqiş (ekskretsiya, metabolik sarf) orasidagi muvozanatni asosan buyraklar saqlaydi. Bu boşqaruv hujayralar normal işlaşi uçun zarur barqaror içki muhitni ta’minlaydi.",
+    "bid": "ch26-o1"
    },
    {
     "type": "paragraph",
-    "text": "The kidneys perform their most critical functions by filtering the plasma and removing substances from the filtrate at variable rates, depending on the needs of the body. Ultimately, the kidneys clear unwanted substances from the filtrate (and therefore from the blood) by excret ing them in the urine while returning substances that are needed back to the blood.",
-    "pdfPage": 307,
-    "bid": "ch26-f2"
+    "text": "Buyraklar buni quyidagiça bajaradi: **plazmani filtrlaydi**, keyin filtratdan moddalarni tananing ehtiyojiga qarab turli tezlikda oladi. Keraksiz moddalar siydik bilan çiqariladi, keraklilari qonga qaytariladi.",
+    "bid": "ch26-o2"
    },
    {
     "type": "paragraph",
-    "text": "Although this chapter and the next few chapters focus mainly on the control of renal excretion of water, elec trolytes, and metabolic waste products, the kidneys serve many important homeostatic functions, including the following: • \u0007Excretion of metabolic waste products and foreign chemicals • \u0007Regulation of water and electrolyte balances • \u0007Regulation of body fluid osmolality and electrolyte concentrations • \u0007Regulation of arterial pressure • \u0007Regulation of acid-base balance • \u0007Regulation of erythrocyte production • \u0007Secretion, metabolism, and excretion of hormones • \u0007Gluconeogenesis",
-    "pdfPage": 307,
-    "bid": "ch26-f3"
+    "text": "Buyrakning asosiy gomeostatik funksiyalari:",
+    "bid": "ch26-o3"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Metabolizm çiqindilari va begona kimyoviy moddalarni çiqariş.",
+      "depth": 0
+     },
+     {
+      "text": "Suv va elektrolitlar muvozanatini boşqariş.",
+      "depth": 0
+     },
+     {
+      "text": "Tana suyuqliklari osmolyalligi va elektrolitlar konsentratsiyasini boşqariş.",
+      "depth": 0
+     },
+     {
+      "text": "Arterial bosimni boşqariş.",
+      "depth": 0
+     },
+     {
+      "text": "Kislota–asos muvozanatini boşqariş.",
+      "depth": 0
+     },
+     {
+      "text": "Eritrotsitlar hosil bölişini boşqariş.",
+      "depth": 0
+     },
+     {
+      "text": "Gormonlar sekretsiyasi, metabolizmi va çiqarilişi.",
+      "depth": 0
+     },
+     {
+      "text": "Glyukoneogenez.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o4"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Çiqindilar va begona moddalarni çiqariş",
+    "id": "ch26-c-iqindilar-va-begona-moddalarni-c-iqaris",
+    "bid": "ch26-o5"
    },
    {
     "type": "paragraph",
-    "text": "The kidneys are the primary means for eliminating most of the waste products of metabolism that are no longer needed by the body. These products include _urea_ (from the metabolism of amino acids), _creatinine_ (from muscle creatine), _uric acid_ (from nucleic acids), _end products of hemoglobin breakdown_ (e.g., bilirubin), and _metabolites of various hormones_. These waste products must be elimi nated from the body as rapidly as they are produced. The kidneys also eliminate most toxins and other foreign sub stances that are produced by the body or ingested, such as pesticides, drugs, and food additives.",
-    "pdfPage": 307,
-    "lead": "Excretion of Metabolic Waste Products, Foreign Chemicals, Drugs, and Hormone Metabolites.",
-    "anchor": "ch26-h-excretion-of-metabolic-waste-products-foreign-chemicals-drug",
-    "bid": "ch26-f4"
+    "text": "Buyraklar tanaga endi kerak bölmagan metabolizm mahsulotlarining asosiy çiqariş yöli:",
+    "bid": "ch26-o6"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**moçevina** — aminokislotalar almaşinuvidan;",
+      "depth": 0
+     },
+     {
+      "text": "**kreatinin** — muskuldagi kreatindan;",
+      "depth": 0
+     },
+     {
+      "text": "**siydik kislotasi** — nuklein kislotalardan;",
+      "depth": 0
+     },
+     {
+      "text": "**gemoglobin parçalaniş mahsulotlari** (masalan, bilirubin);",
+      "depth": 0
+     },
+     {
+      "text": "turli **gormonlarning metabolitlari**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o7"
    },
    {
     "type": "paragraph",
-    "text": "For maintenance of homeostasis, excretion of water and elec trolytes must match intake precisely. If intake exceeds excretion, the amount of that substance in the body will increase. If intake is less than excretion, the amount of that substance in the body will decrease. Although tem porary (or cyclic) imbalances of water and electrolytes may occur in various physiological and pathophysiologi cal conditions associated with altered intake or renal ex cretion, the maintenance of life depends on restoration of water and electrolyte balance.",
-    "pdfPage": 307,
-    "lead": "Regulation of Water and Electrolyte Balances.",
-    "anchor": "ch26-h-regulation-of-water-and-electrolyte-balances",
-    "bid": "ch26-f5"
+    "text": "Bu moddalar qança tez hosil bölsa, şunça tez çiqarilişi kerak. Buyraklar tana özi hosil qilgan yoki taşqaridan kirgan köp toksin va begona moddalarni — **pestitsidlar, dorilar, oziq-ovqat qöşimçalari**ni ham çiqaradi.",
+    "bid": "ch26-o8"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Suv va elektrolitlar muvozanati",
+    "id": "ch26-suv-va-elektrolitlar-muvozanati",
+    "bid": "ch26-o9"
    },
    {
     "type": "paragraph",
-    "text": "Intake of water and many electrolytes is usually gov erned by a person’s eating and drinking habits, requir ing the kidneys to adjust their excretion rates to match the intakes of various substances. **Figure 26-1** shows the response of the kidneys to a sudden 10-fold increase in sodium intake from a low level of 30 mEq/day to a high level of 300 mEq/day. Within 2 to 3 days after raising the sodium intake, renal excretion also increases to about 300 mEq/day so that the balance between intake and output is rapidly re-established. However, during the 2 to 3 days of renal adaptation to the high sodium intake, there is a modest accumulation of sodium that raises extracellular fluid volume slightly and triggers hormonal changes and other compensatory responses that signal the kidneys to increase their sodium excretion.",
-    "pdfPage": 307,
-    "bid": "ch26-f6"
+    "text": "Gomeostaz uçun suv va elektrolitlar çiqişi kirişga **aniq teng** bölişi kerak. Kiriş çiqişdan köp bölsa, moddaning tanadagi miqdori oşadi; kam bölsa — kamayadi. Turli holatlarda vaqtinçalik nomutanosiblik bölişi mumkin, lekin hayot muvozanatning tiklanişiga bağliq.",
+    "bid": "ch26-o10"
+   },
+   {
+    "type": "paragraph",
+    "text": "Suv va köp elektrolitlarning kirişi odamning ovqatlaniş va içiş odatlariga bağliq. Buyraklar esa çiqarişni şunga moslaşi kerak.",
+    "bid": "ch26-o11"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-26-01",
-    "bid": "ch26-f7"
+    "imageId": "r-ch26-01",
+    "bid": "ch26-o12"
    },
    {
     "type": "paragraph",
-    "text": "The capability of the kidneys to alter sodium excre tion in response to changes in sodium intake is tremen dous. Experimental studies have shown that in many people, sodium intake can be increased to 1500 mEq/day (more than 10 times normal) or decreased to 10 mEq/ day (<0.1 of normal), with relatively small changes in extracellular fluid volume or plasma sodium concentra tion. This phenomenon is also true for water and for most other electrolytes, such as chloride, potassium, calcium, hydrogen, magnesium, and phosphate ions. In the next few chapters, we discuss the specific mechanisms that permit the kidneys to perform these amazing feats of homeostasis.",
-    "pdfPage": 307,
-    "pdfPageEnd": 308,
-    "bid": "ch26-f8"
+    "text": "Natriy iste’moli birdan **30 dan 300 mEq/kun** gaça (10 baravar) oşirilsa, **2–3 kun** içida siydik bilan çiqariş ham **~300 mEq/kun** gaça kötariladi va muvozanat tez tiklanadi. Bu moslaşiş davrida ozgina natriy töplanadi, hujayradan taşqari suyuqlik hajmi biroz oşadi. Aynan şu özgariş gormonal va boşqa kompensator javoblarni işga tuşirib, buyraklarga natriyni köproq çiqariş signalini beradi.",
+    "bid": "ch26-o13"
    },
    {
     "type": "paragraph",
-    "text": "As discussed in Chapter 19, the kidneys play a dominant role in longterm regulation of arterial pressure by excreting variable amounts of sodium and water. The kidneys also contrib ute to short-term arterial pressure regulation by secret ing hormones and vasoactive factors or substances (e.g., _renin_) that lead to the formation of vasoactive products (e.g., angiotensin II).",
-    "pdfPage": 308,
-    "lead": "Regulation of Arterial Pressure.",
-    "anchor": "ch26-h-regulation-of-arterial-pressure",
-    "bid": "ch26-f9"
+    "text": "Buyraklarning bu qobiliyati juda katta. Köp odamlarda natriy iste’molini **1500 mEq/kun** gaça (normadan 10 baravardan köp) oşiriş yoki **10 mEq/kun** gaça (normaning 0,1 qismidan kam) kamaytiriş mumkin — hujayradan taşqari suyuqlik hajmi yoki plazma natriysi juda kam özgaradi. Bu suv va köp boşqa elektrolitlar — xlorid, kaliy, kalsiy, vodorod, magniy, fosfat ionlari uçun ham töğri.",
+    "bid": "ch26-o14"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Arterial bosimni boşqariş",
+    "id": "ch26-arterial-bosimni-bos-qaris",
+    "bid": "ch26-o15"
    },
    {
     "type": "paragraph",
-    "text": "The kidneys con tribute to acid–base regulation, along with the lungs and body fluid buffers, by excreting acids and by regulating the body fluid buffer stores. The kidneys are the only means of eliminating certain types of acids from the body, such as sulfuric acid and phosphoric acid, which are generated by the metabolism of proteins.",
-    "pdfPage": 308,
-    "lead": "Regulation of Acid–Base Balance.",
-    "anchor": "ch26-h-regulation-of-acid-base-balance",
-    "bid": "ch26-f10"
+    "text": "19-bobda aytilganidek, buyraklar natriy va suvni turli miqdorda çiqarib, **uzoq muddatli** arterial bosim boşqaruvida hal qiluvçi rol öynaydi. Ular **qisqa muddatli** boşqaruvga ham qatnaşadi: **renin** kabi tomirlarga ta’sir qiluvçi moddalar ajratadi, ulardan **angiotenzin II** kabi faol mahsulotlar hosil böladi.",
+    "bid": "ch26-o16"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Kislota–asos muvozanati",
+    "id": "ch26-kislota-asos-muvozanati",
+    "bid": "ch26-o17"
    },
    {
     "type": "paragraph",
-    "text": "The kidneys se crete _erythropoietin_, which stimulates production of red blood cells by _hematopoietic stem cells_ in the bone mar row, as discussed in Chapter 33. One important stimulus for erythropoietin secretion by the kidneys is _hypoxia_. The kidneys normally account for almost all the eryth ropoietin secreted into the circulation. In people with severe kidney disease or who have had their kidneys removed and have been placed on hemodialysis, severe anemia develops as a result of decreased erythropoietin production.",
-    "pdfPage": 308,
-    "lead": "Regulation of Erythrocyte Production.",
-    "anchor": "ch26-h-regulation-of-erythrocyte-production",
-    "bid": "ch26-f11"
+    "text": "Buyraklar öpkalar va tana suyuqliklari buferlari bilan birga kislota–asos muvozanatini boşqaradi: kislotalarni çiqaradi va bufer zaxiralarini boşqaradi. Oqsillar almaşinuvida hosil böladigan **sulfat va fosfat kislotalari** kabi ba’zi kislotalarni tanadan **faqat buyraklar** çiqara oladi.",
+    "bid": "ch26-o18"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Eritrotsitlar hosil bölişini boşqariş",
+    "id": "ch26-eritrotsitlar-hosil-bo-lis-ini-bos-qaris",
+    "bid": "ch26-o19"
    },
    {
     "type": "paragraph",
-    "text": "The kidneys produce 1,25-dihydroxyvitamin D3 (_calci triol_), the active form of vitamin D, by hydroxylating this vitamin at the “number 1” position. Calcitriol is essential for normal calcium deposition in bone and calcium re absorption by the gastrointestinal tract. As discussed in Chapter 80, calcitriol plays an important role in calcium and phosphate regulation.",
-    "pdfPage": 308,
-    "lead": "Regulation of 1,25-Dihydroxyvitamin D3 Production.",
-    "anchor": "ch26-h-regulation-of-1-25-dihydroxyvitamin-d3-production",
-    "bid": "ch26-f12"
+    "text": "Buyraklar **eritropoetin** ajratadi — u suyak iligidagi qon hosil qiluvçi ildiz hujayralardan eritrotsitlar hosil bölişini ruğbatlantiradi (33-bob). Eritropoetin ajralişining muhim stimuli — **gipoksiya**. Qonga çiqadigan eritropoetinning deyarli hammasini buyraklar işlab çiqaradi. Şuning uçun oğir buyrak kasalligida yoki buyraklari olib taşlanib gemodializda turgan bemorlarda **oğir anemiya** rivojlanadi.",
+    "bid": "ch26-o20"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "D vitaminining faol şakli",
+    "id": "ch26-d-vitaminining-faol-s-akli",
+    "bid": "ch26-o21"
    },
    {
     "type": "paragraph",
-    "text": "The kidneys synthesize glucose from amino acids and other precursors during prolonged fast ing, a process referred to as _gluconeogenesis_. The kidneys’ capacity to add glucose to the blood during prolonged pe riods of fasting rivals that of the liver.",
-    "pdfPage": 308,
-    "lead": "Glucose Synthesis.",
-    "anchor": "ch26-h-glucose-synthesis",
-    "bid": "ch26-f13"
+    "text": "Buyraklar D vitaminini **1-holatda gidroksillab**, uning faol şakli **1,25-digidroksivitamin D₃ (kalsitriol)** ni hosil qiladi. Kalsitriol suyakda kalsiyning normal töplanişi va içakda kalsiy sörilişi uçun zarur; kalsiy va fosfat boşqaruvida muhim (80-bob).",
+    "bid": "ch26-o22"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Glyukoneogenez",
+    "id": "ch26-glyukoneogenez",
+    "bid": "ch26-o23"
    },
    {
     "type": "paragraph",
-    "text": "With chronic kidney disease or acute failure of the kidneys, these homeostatic functions are disrupted, and severe abnormalities of body fluid volumes and composi tion rapidly occur. With complete renal failure, enough potassium, acids, fluid, and other substances accumulate in the body to cause death within a few days unless clinical interventions such as hemodialysis are initiated to restore, at least partially, the body fluid and electrolyte balances.",
-    "pdfPage": 308,
-    "bid": "ch26-f14"
+    "text": "Uzoq oçlikda buyraklar aminokislotalar va boşqa moddalardan **glyukoza sintez** qiladi. Uzoq oç qolganda ularning qonga glyukoza qöşiş qobiliyati **jigarnikiga teng** keladi.",
+    "bid": "ch26-o24"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Buyrak yetişmovçiligi",
+    "id": "ch26-buyrak-yetis-movc-iligi",
+    "bid": "ch26-o25"
+   },
+   {
+    "type": "paragraph",
+    "text": "Surunkali buyrak kasalligi yoki ötkir buyrak yetişmovçiligida bu funksiyalar buziladi va suyuqliklar hajmi hamda tarkibida tez oğir özgarişlar paydo böladi. Buyraklar butunlay işlamay qolsa, tanada şunça köp **kaliy, kislotalar, suyuqlik** va boşqa moddalar töplanadiki, **gemodializ** kabi davo boşlanmasa, **bir neça kun** içida ölim yuz beradi.",
+    "bid": "ch26-o26"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "PHYSIOLOGIC ANATOMY OF THE KIDNEYS",
-    "pdfPage": 308,
-    "id": "ch26-h-physiologic-anatomy-of-the-kidneys",
-    "bid": "ch26-f15"
+    "text": "Buyraklarning fiziologik anatomiyasi",
+    "id": "ch26-buyraklarning-fiziologik-anatomiyasi",
+    "bid": "ch26-o27"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "GENERAL ORGANIZATION OF THE KIDNEYS AND URINARY TRACT",
-    "pdfPage": 308,
-    "id": "ch26-h-general-organization-of-the-kidneys-and-urinary-tract",
-    "bid": "ch26-f16"
+    "text": "Buyrak va siydik yöllarining umumiy tuzilişi",
+    "id": "ch26-buyrak-va-siydik-yo-llarining-umumiy-tuzilis-i",
+    "bid": "ch26-o28"
    },
    {
     "type": "paragraph",
-    "text": "The two kidneys lie on the posterior wall of the abdo men, outside the peritoneal cavity (**Figure 26-2**). Each kidney of the adult human weighs about 150 grams and is about the size of a clenched fist. The medial side of each kidney contains an indented region called the _hilum_ through which pass the renal artery and vein, lymphatics, nerve supply, and ureter, which carries the final urine from the kidney to the bladder, where it is stored until the bladder is emptied. The kidney is sur rounded by a tough fibrous _capsule_ that protects its deli cate inner structures.",
-    "pdfPage": 308,
-    "bid": "ch26-f17"
+    "text": "Ikkala buyrak **qorinning orqa devorida, qorin pardasi böşliğidan taşqarida** joylaşgan. Katta yoşli odamning har bir buyragi **~150 g**, kattaligi taxminan siqilgan muştçaday.",
+    "bid": "ch26-o29"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-26-02",
-    "bid": "ch26-f18"
+    "imageId": "r-ch26-02",
+    "bid": "ch26-o30"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Buyrakning içki (medial) tomonida **darvoza** (hilus) bor — undan buyrak arteriyasi va venasi, limfa tomirlari, nervlar va **siydik nayi** ötadi. Siydik nayi tayyor siydikni **siydik pufagi**ga olib boradi, u yerda siydik pufak böşagunça saqlanadi.",
+      "depth": 0
+     },
+     {
+      "text": "Buyrakni mustahkam fibroz **kapsula** öraydi va nozik içki tuzilmalarni himoya qiladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o31"
    },
    {
     "type": "paragraph",
-    "text": "If the kidney is bisected from top to bottom, the two major regions that can be visualized are the outer _cortex_ and the inner _medulla_ regions. The medulla is divided into 8 to 10 cone-shaped masses of tissue called _renal pyramids._ The base of each pyramid originates at the border between the cortex and medulla and terminates in the _papilla_, which projects into the space of the _renal pelvis_, a funnel-shaped continuation of the upper end of the ureter. The outer border of the pelvis is divided into open-ended pouches called _major calyces_ that extend downward and divide into _minor calyces_, which collect urine from the tubules of each papilla. The walls of the calyces, pelvis, and ureter contain contractile elements that propel the urine toward the _bladder_, where urine is stored until it is emptied by _micturition_, discussed later in this chapter.",
-    "pdfPage": 308,
-    "bid": "ch26-f19"
+    "text": "Buyrak yuqoridan pastga kesilsa, ikki asosiy soha körinadi: taşqi **pöstloq** va içki **mağiz**.",
+    "bid": "ch26-o32"
    },
    {
-    "type": "paragraph",
-    "text": "Blood flow to the two kidneys is normally about 22% of the cardiac output, or 1100 ml/min. The renal artery enters the kidney through the hilum and then branches progressively to form the _interlobar arteries, arcuate arteries, interlobular arteries_ (also called _radial arteries_), and _afferent arterioles,_ which lead to the _glomerular capillaries_, where large amounts of fluid and solutes (except the plasma proteins) are filtered to begin urine formation (**Figure 26-3**). The distal ends of the capillaries of each glomerulus coalesce to form the _efferent arteriole_, which leads to a second capillary network, the _peri tubular capillaries_, that surrounds the renal tubules.",
-    "pdfPage": 309,
-    "bid": "ch26-f20"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-26-03",
-    "bid": "ch26-f21"
-   },
-   {
-    "type": "paragraph",
-    "text": "The renal circulation is unique in having two capillary beds, the glomerular and peritubular capillaries, which are arranged in series and are separated by the efferent arterioles. These arterioles help regulate the hydrostatic pressure in both sets of capillaries. High hydrostatic pressure in the glo merular capillaries (≈60 mm Hg) causes rapid fluid filtration, whereas a much lower hydrostatic pressure in the peritubular capillaries (≈13 mm Hg) permits rapid fluid reabsorption. By adjusting the resistance of the afferent and efferent arterioles, the kidneys can regulate the hydrostatic pressure in the glo merular and the peritubular capillaries, thereby changing the rate of glomerular filtration, tubular reabsorption, or both in response to the body’s homeostatic demands.",
-    "pdfPage": 309,
-    "bid": "ch26-f22"
-   },
-   {
-    "type": "paragraph",
-    "text": "The peritubular capillaries empty into the vessels of the venous system, which run parallel to the arteriolar ves sels. The blood vessels of the venous system progressively form the _interlobular vein, arcuate vein, interlobar vein,_ and _renal vein,_ which leaves the kidney beside the renal artery and ureter.",
-    "pdfPage": 309,
-    "bid": "ch26-f23"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Mağiz **8–10** ta konussimon **buyrak piramidasi**ga bölinadi. Har bir piramidaning asosi pöstloq va mağiz çegarasida, uçi esa **sörğiç (papilla)** bölib, **buyrak jomi** böşliğiga çiqib turadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Jom** — siydik nayi yuqori uçining voronkasimon kengaygan davomi. Uning taşqi çeti **katta kosaçalar**ga bölinadi, ular **kiçik kosaçalar**ga ajraladi; kiçik kosaçalar har bir sörğiçdagi kanalçalardan siydikni yiğadi.",
+      "depth": 0
+     },
+     {
+      "text": "Kosaçalar, jom va siydik nayi devorida qisqaruvçi elementlar bor — ular siydikni pufakka itaradi. Siydik pufakda **siyiş (miktsiya)** bilan böşagunça saqlanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o33"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "THE NEPHRON IS THE FUNCTIONAL UNIT OF THE KIDNEY",
-    "pdfPage": 309,
-    "id": "ch26-h-the-nephron-is-the-functional-unit-of-the-kidney",
-    "bid": "ch26-f24"
+    "text": "Buyrak qon aylanişi",
+    "id": "ch26-buyrak-qon-aylanis-i",
+    "bid": "ch26-o34"
    },
    {
     "type": "paragraph",
-    "text": "Each human kidney contains about 800,000 to 1,000,000 _nephrons_, each of which is capable of forming urine.",
-    "pdfPage": 309,
-    "bid": "ch26-f25"
+    "text": "Ikkala buyrakka keladigan qon oqimi **yurak çiqarişining ~22 %** i, ya’ni **~1100 ml/daq**. Buyrakning vazni tananing atigi ~0,4 % i ekanini hisobga olsak, bu juda katta oqim.",
+    "bid": "ch26-o35"
    },
    {
     "type": "paragraph",
-    "text": "The kidney cannot regenerate new nephrons. Therefore, with renal injury, disease, or normal aging, the number of nephrons gradually decreases. After age 40 years, the number of functioning nephrons usually decreases about 10% every 10 years; thus, at age 80 years, many people have 40% fewer functioning nephrons than they did at age 40 years. This loss is not life-threatening because adaptive changes in the remaining nephrons allow them to excrete the proper amounts of water, electrolytes, and waste products, as discussed in Chapter 32.",
-    "pdfPage": 309,
-    "bid": "ch26-f26"
+    "text": "Buyrak arteriyasi darvozadan kirib, ketma-ket tarmoqlanadi:",
+    "bid": "ch26-o36"
    },
    {
     "type": "paragraph",
-    "text": "Each nephron contains (1) a tuft of glomerular capil laries called the _glomerulus_, through which large amounts of fluid are filtered from the blood, and (2) a long _tubule_ in which the filtered fluid is converted into urine on its way to the pelvis of the kidney (see **Figure 26**-3).",
-    "pdfPage": 309,
-    "bid": "ch26-f27"
+    "text": "**buyrak arteriyasi → bölaklararo arteriyalar → yoysimon arteriyalar → bölakçalararo (radial) arteriyalar → olib keluvçi arteriolalar → koptokça kapillyarlari**",
+    "bid": "ch26-o37"
    },
    {
     "type": "paragraph",
-    "text": "The glomerulus contains a network of branching and anastomosing glomerular capillaries that, compared with other capillaries, have high hydrostatic pressure (≈60 mm Hg). The glomerular capillaries are covered by epithelial cells, and the total glomerulus is encased in _Bowman’s capsule_.",
-    "pdfPage": 309,
-    "bid": "ch26-f28"
+    "text": "Koptokça kapillyarlarida plazmadan (oqsillardan taşqari) köp suyuqlik va erigan moddalar filtrlanadi — siydik hosil böliş şu yerda boşlanadi. Har bir koptokça kapillyarlarining oxirlari birlaşib **olib ketuvçi arteriola**ni hosil qiladi, u ikkinçi kapillyar törga — kanalçalarni öraydigan **peritubulyar kapillyarlar**ga olib boradi.",
+    "bid": "ch26-o38"
    },
    {
     "type": "paragraph",
-    "text": "Fluid filtered from the glomerular capillaries flows into Bowman’s capsule and then into the _proximal tubule_, which lies in the cortex of the kidney (**Figure 26**-4). From the proximal tubule, fluid flows into the _loop of Henle_, which dips into the renal medulla. Each loop consists of a _descending_ and an _ascending limb_. The walls of the descending limb and lower end of the ascending limb are very thin and therefore are called the _thin segment of the loop of Henle_. After the ascending limb of the loop returns partway back to the cortex, its wall becomes much thicker; this segment is referred to as the _thick segment of the ascending limb_.",
-    "pdfPage": 309,
-    "bid": "ch26-f29"
+    "text": "**Buyrak qon aylanişining özgaçaligi** — **ikkita kapillyar töri ketma-ket** joylaşgan: koptokça va peritubulyar kapillyarlar, ularni olib ketuvçi arteriola ajratadi. Bu arteriolalar ikkala törda gidrostatik bosimni boşqaradi:",
+    "bid": "ch26-o39"
    },
    {
-    "type": "figure",
-    "imageId": "gh14-fig-26-04",
-    "bid": "ch26-f30"
-   },
-   {
-    "type": "paragraph",
-    "text": "At the end of the thick ascending limb is a short segment that has in its wall a plaque of specialized epithelial cells, known as the _macula densa_. As dis cussed later, the macula densa plays an important role in controlling nephron function. Beyond the macula densa, fluid enters the _distal tubule_, which, like the proximal tubule, lies in the renal cortex. The distal tubule is followed by the _connecting tubule_ and _corti cal collecting tubule_, which lead to the _cortical collect ing duct_. The initial parts of 8 to 10 cortical collecting ducts join to form a single, larger collecting duct that runs downward into the medulla and becomes the _medullary collecting duct_. The collecting ducts merge to form progressively larger ducts that eventually empty into the renal pelvis through the tips of the _renal papillae_. In each kidney, there are about 250 of these very large collecting ducts, each of which collects urine from about 4000 nephrons.",
-    "pdfPage": 309,
-    "pdfPageEnd": 310,
-    "bid": "ch26-f31"
-   },
-   {
-    "type": "paragraph",
-    "text": "Although each nephron has all the components described earlier, there are some differences, depending on how deep the nephron lies within the kidney mass. The nephrons that have glomeruli located in the outer cortex are called _cortical nephrons_; they have short loops of Henle that penetrate only a short distance into the medulla (**Figure 26**-5).",
-    "pdfPage": 310,
-    "lead": "Regional Differences in Nephron Structure: Cortical and Juxtamedullary Nephrons.",
-    "anchor": "ch26-h-regional-differences-in-nephron-structure-cortical-and-juxta",
-    "bid": "ch26-f32"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-26-05",
-    "bid": "ch26-f33"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**koptokça kapillyarlarida** bosim yuqori (**~60 mm sim. ust.**) — suyuqlik tez **filtrlanadi**;",
+      "depth": 0
+     },
+     {
+      "text": "**peritubulyar kapillyarlarda** bosim ança past (**~13 mm sim. ust.**) — suyuqlik tez **qayta sörilib** qonga qaytadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o40"
    },
    {
     "type": "paragraph",
-    "text": "About 20% to 30% of the nephrons have glomeruli that lie deep in the renal cortex near the medulla and are called _juxtamedullary nephrons_. These nephrons have long loops of Henle that dip deeply into the medulla, in some cases all the way to the tips of the renal papillae.",
-    "pdfPage": 310,
-    "bid": "ch26-f34"
+    "text": "Olib keluvçi va olib ketuvçi arteriolalar qarşiligini özgartirib, buyraklar ikkala kapillyar törda bosimni va şu bilan koptokçalar filtratsiyasi, kanalçalarda qayta söriliş yoki ikkalasining tezligini tana ehtiyojiga moslaydi.",
+    "bid": "ch26-o41"
    },
    {
     "type": "paragraph",
-    "text": "The vascular structures supplying the juxtamedullary nephrons also differ from those supplying the cortical nephrons. For the cortical nephrons, the entire tubular system is surrounded by an extensive network of peritu bular capillaries. For the juxtamedullary nephrons, long efferent arterioles extend from the glomeruli down into the outer medulla and then divide into specialized peri tubular capillaries called _vasa recta_, which extend down ward into the medulla, lying side by side with the loops of Henle. Like the loops of Henle, the vasa recta return toward the cortex and empty into the cortical veins. This specialized network of capillaries in the medulla plays an essential role in the formation of a concentrated urine, discussed in Chapter 29.",
-    "pdfPage": 310,
-    "bid": "ch26-f35"
+    "text": "Peritubulyar kapillyarlar arteriyalarga parallel ketadigan venalarga quyiladi: **bölakçalararo vena → yoysimon vena → bölaklararo vena → buyrak venasi**. Buyrak venasi buyrakdan arteriya va siydik nayi yonidan çiqadi.",
+    "bid": "ch26-o42"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "MICTURITION",
-    "pdfPage": 310,
-    "id": "ch26-h-micturition",
-    "bid": "ch26-f36"
+    "text": "Nefron — buyrakning funksional birligi",
+    "id": "ch26-nefron-buyrakning-funksional-birligi",
+    "bid": "ch26-o43"
    },
    {
     "type": "paragraph",
-    "text": "Micturition is the process whereby the urinary bladder empties when it becomes filled. This process involves two main steps. First, the bladder fills progressively until the tension in its walls rises above a threshold level. This tension elicits the second step, which is a nervous reflex called the _micturition reflex_ that empties the bladder or, if this fails, at least causes a conscious desire to urinate. Although the micturition reflex is an autonomic spinal cord reflex, it can also be inhibited or facilitated by cen ters in the cerebral cortex or brain stem.",
-    "pdfPage": 310,
-    "pdfPageEnd": 311,
-    "bid": "ch26-f37"
+    "text": "Har bir buyrakda **800 000 – 1 000 000** ta **nefron** bor; har biri mustaqil siydik hosil qila oladi.",
+    "bid": "ch26-o44"
+   },
+   {
+    "type": "paragraph",
+    "text": "Buyrak yangi nefron hosil qila olmaydi. Şuning uçun şikastlaniş, kasallik yoki oddiy qariş bilan nefronlar soni asta-sekin kamayadi. **40 yoşdan keyin** işlaydigan nefronlar soni odatda har **10 yilda ~10 %** kamayadi; **80 yoşda** köp odamlarda 40 yoşdagidan **~40 %** kam nefron qoladi. Bu hayot uçun xavfli emas: qolgan nefronlar moslaşib, suv, elektrolitlar va çiqindilarni kerakli miqdorda çiqaraveradi (32-bob).",
+    "bid": "ch26-o45"
+   },
+   {
+    "type": "paragraph",
+    "text": "Har bir nefron ikki asosiy qismdan iborat:",
+    "bid": "ch26-o46"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Koptokça** (glomerula) — kapillyarlar tutami, undan qondan köp suyuqlik filtrlanadi.",
+      "depth": 0
+     },
+     {
+      "text": "Uzun **kanalça** — filtrat buyrak jomiga borgunça unda siydikka aylanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o47"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "PHYSIOLOGIC ANATOMY OF THE BLADDER",
-    "pdfPage": 311,
-    "id": "ch26-h-physiologic-anatomy-of-the-bladder",
-    "bid": "ch26-f38"
+    "text": "Koptokça",
+    "id": "ch26-koptokc-a",
+    "bid": "ch26-o48"
    },
    {
     "type": "paragraph",
-    "text": "The urinary bladder, shown in **Figure 26**-6, is a smooth muscle chamber composed of two main parts: (1) the _body_, which is the major part of the bladder in which urine collects; and (2) the _neck_, which is a funnel-shaped exten sion of the body, passing inferiorly and anteriorly into the urogenital triangle and connecting with the urethra. The lower part of the bladder neck is also called the _posterior urethra_ because of its relationship to the urethra.",
-    "pdfPage": 311,
-    "bid": "ch26-f39"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-26-06",
-    "bid": "ch26-f40"
-   },
-   {
-    "type": "paragraph",
-    "text": "The smooth muscle of the bladder is called the _detru sor muscle_. Its muscle fibers extend in all directions and, when contracted, can increase the pressure in the blad der to 40 to 60 mm Hg. Thus, _contraction of the detrusor muscle is a major step in emptying the bladder_. Smooth muscle cells of the detrusor muscle fuse with one another so that low-resistance electrical pathways exist from one muscle cell to the other. Therefore, an action potential can spread throughout the detrusor muscle, from one muscle cell to the next, to cause contraction of the entire bladder at once.",
-    "pdfPage": 311,
-    "bid": "ch26-f41"
-   },
-   {
-    "type": "paragraph",
-    "text": "On the posterior wall of the bladder, lying immedi ately above the bladder neck, is a small triangular area called the _trigone_. At the lowermost apex of the trigone, the bladder neck opens into the _posterior urethra_, and the two ureters enter the bladder at the uppermost angles of the trigone. The trigone can be identified by the fact that its _mucosa_, the inner lining of the bladder, is smooth, in contrast to the remaining bladder mucosa, which is folded to form _rugae_.",
-    "pdfPage": 311,
-    "bid": "ch26-f42"
-   },
-   {
-    "type": "paragraph",
-    "text": "Each ureter, as it enters the bladder, courses obliquely through the detrusor muscle and then passes another 1 to 2 centimeters beneath the bladder mucosa before empty ing into the bladder.",
-    "pdfPage": 311,
-    "bid": "ch26-f43"
-   },
-   {
-    "type": "paragraph",
-    "text": "The bladder neck (posterior urethra) is 2 to 3 centi meters long, and its wall is composed of detrusor muscle interlaced with a large amount of elastic tissue. The mus cle in this area is called the _internal sphincter._ Its natu ral tone normally keeps the bladder neck and posterior urethra empty of urine and, therefore, prevents emptying of the bladder until the pressure in the main part of the bladder rises above a critical threshold.",
-    "pdfPage": 311,
-    "bid": "ch26-f44"
-   },
-   {
-    "type": "paragraph",
-    "text": "Beyond the posterior urethra, the urethra passes through the _urogenital diaphragm_, which contains a layer of muscle called the _external sphincter_ of the bladder. This muscle is a voluntary skeletal muscle, in contrast to the muscle of the bladder body and bladder neck, which is entirely smooth muscle. The external sphincter muscle is under voluntary control of the nervous system and can be used to consciously prevent urination, even when invol untary controls are attempting to empty the bladder.",
-    "pdfPage": 311,
-    "pdfPageEnd": 312,
-    "bid": "ch26-f45"
-   },
-   {
-    "type": "paragraph",
-    "text": "The principal nerve sup ply of the bladder is via the _pelvic nerves,_ which connect with the spinal cord through the _sacral plexus_, mainly connecting with cord segments S2 and S3 (**Figure 26**-7). Coursing through the pelvic nerves are both _sensory nerve fibers_ and _motor nerve fibers_. The sensory fibers detect the degree of stretch in the bladder wall. Stretch signals from the posterior urethra are especially strong and are mainly responsible for initiating the reflexes that cause bladder emptying.",
-    "pdfPage": 312,
-    "lead": "Innervation of the Bladder.",
-    "anchor": "ch26-h-innervation-of-the-bladder",
-    "bid": "ch26-f46"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-26-07",
-    "bid": "ch26-f47"
-   },
-   {
-    "type": "paragraph",
-    "text": "The motor nerves transmitted in the pelvic nerves are _parasympathetic fibers_. These fibers terminate on gan glion cells located in the wall of the bladder. Short post ganglionic nerves then innervate the detrusor muscle.",
-    "pdfPage": 312,
-    "bid": "ch26-f48"
-   },
-   {
-    "type": "paragraph",
-    "text": "In addition to the pelvic nerves, two other types of innervation are important in bladder function. Most important are the _skeletal motor fibers_ transmit ted through the _pudendal nerve_ to the external blad der sphincter. These fibers are _somatic nerve fibers_ that innervate and control the voluntary skeletal muscle of the sphincter. Also, the bladder receives _sympathetic innerva tion_ from the sympathetic chain through the _hypogastric nerves_, connecting mainly with the L2 segment of the spi nal cord. These sympathetic fibers stimulate mainly the blood vessels and have little to do with bladder contrac tion. Some sensory nerve fibers also pass via the sympa thetic nerves and may be important in the sensation of fullness and, in some cases, pain.",
-    "pdfPage": 312,
-    "pdfPageEnd": 313,
-    "bid": "ch26-f49"
+    "text": "Koptokça bir-biri bilan tarmoqlanib qöşiluvçi kapillyarlar töridan iborat. Boşqa kapillyarlardan farqli ravişda unda gidrostatik bosim **yuqori (~60 mm sim. ust.)**. Koptokça kapillyarlari epiteliy hujayralari bilan qoplangan va butun koptokça **Bouman kapsulasi** içida joylaşgan.",
+    "bid": "ch26-o49"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "URINE TRANSPORT FROM THE KIDNEYS THROUGH THE URETERS AND INTO THE BLADDER",
-    "pdfPage": 313,
-    "id": "ch26-h-urine-transport-from-the-kidneys-through-the-ureters-and-int",
-    "bid": "ch26-f50"
-   },
-   {
-    "type": "paragraph",
-    "text": "Urine that is expelled from the bladder has essentially the same composition as fluid flowing out of the collecting ducts. There are no significant changes in the composi tion of urine as it flows through the renal calyces and ure ters to the bladder.",
-    "pdfPage": 313,
-    "bid": "ch26-f51"
-   },
-   {
-    "type": "paragraph",
-    "text": "Urine flowing from the collecting ducts into the renal calyces stretches the calyces and increases their inherent _pacemaker activity_, which in turn initiates peristaltic con tractions that spread to the renal pelvis and then down ward along the length of the ureter, thereby forcing urine from the renal pelvis toward the bladder. In adults, the ureters are normally 25 to 35 centimeters (10–14 inches) long.",
-    "pdfPage": 313,
-    "bid": "ch26-f52"
-   },
-   {
-    "type": "paragraph",
-    "text": "The walls of the ureters contain smooth muscle and are innervated by sympathetic and parasympathetic nerves, as well as by an intramural plexus of neurons and nerve fibers that extends along the entire length of the ureters. As with other visceral smooth muscle, _peristaltic contrac tions in the ureter are enhanced by parasympathetic stim ulation and inhibited by sympathetic stimulation._",
-    "pdfPage": 313,
-    "bid": "ch26-f53"
-   },
-   {
-    "type": "paragraph",
-    "text": "The ureters enter the bladder through the _detrusor muscle_ in the trigone region of the bladder, as shown in **Figure 26**-6. Normally, the ureters course obliquely for several centimeters through the bladder wall. The normal tone of the detrusor muscle in the bladder wall tends to compress the ureter, thereby preventing backflow (reflux) of urine from the bladder when pressure builds up in the bladder during micturition or bladder compression. Each peristaltic wave along the ureter increases the pres sure within the ureter so that the region passing through the bladder wall opens and allows urine to flow into the bladder.",
-    "pdfPage": 313,
-    "bid": "ch26-f54"
-   },
-   {
-    "type": "paragraph",
-    "text": "In some people, the distance that the ureter courses through the bladder wall is less than normal, and thus con traction of the bladder during micturition does not always lead to complete occlusion of the ureter. As a result, some of the urine in the bladder is propelled backward into the ureter, a condition called _vesicoureteral reflux_. Such reflux can lead to enlargement of the ureters and, if severe, can increase the pressure in the renal calyces and structures of the renal medulla, causing damage to these regions.",
-    "pdfPage": 313,
-    "bid": "ch26-f55"
-   },
-   {
-    "type": "paragraph",
-    "text": "The ureters are extensively supplied with pain nerve fibers. When a ureter becomes blocked (e.g., by a ureteral stone), intense reflex constriction occurs, which is associated with severe pain. Also, the pain impulses cause a sympathetic reflex back to the kidney to constrict the renal arterioles, thereby decreasing urine output from the kidney. This effect is called the _ureterorenal reflex_ and is important for attenuating flow of fluid into the pelvis of a kidney with a blocked ureter.",
-    "pdfPage": 313,
-    "lead": "Pain Sensation in the Ureters and the Ureterorenal Reflex.",
-    "anchor": "ch26-h-pain-sensation-in-the-ureters-and-the-ureterorenal-reflex",
-    "bid": "ch26-f56"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 26**-8 shows the approximate changes in intra vesicular pressure as the bladder fills with urine. When there is no urine in the bladder, the intravesicular pres sure is about 0, but by the time 30 to 50 milliliters of urine have collected, the pressure rises to 5 to 10 centim eters of water. Additional urine—200 to 300 milliliters— can collect with only a small additional rise in pressure; this constant level of pressure is caused by intrinsic tone of the bladder wall. Beyond 300 to 400 milliliters, collec tion of more urine in the bladder causes the pressure to rise rapidly.",
-    "pdfPage": 313,
-    "boxed": true,
-    "bid": "ch26-f57"
+    "text": "Kanalçaning qismlari",
+    "id": "ch26-kanalc-aning-qismlari",
+    "bid": "ch26-o50"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-26-08",
-    "bid": "ch26-f58"
+    "imageId": "r-ch26-03",
+    "bid": "ch26-o51"
    },
    {
     "type": "paragraph",
-    "text": "Superimposed on the tonic pressure changes during fill ing of the bladder are periodic acute increases in pressure that last from a few seconds to more than 1 minute. The pressure peaks may rise only a few centimeters of water or may rise to more than 100 centimeters of water. These pres sure peaks are called _micturition waves_ in the cystometro gram and are caused by the micturition reflex.",
-    "pdfPage": 313,
-    "boxed": true,
-    "bid": "ch26-f59"
+    "text": "Filtrat koptokça kapillyarlaridan Bouman kapsulasiga, keyin quyidagi yöl bilan oqadi:",
+    "bid": "ch26-o52"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Proksimal kanalça** — buyrak pöstloğida.",
+      "depth": 0
+     },
+     {
+      "text": "**Henle qovuzloği** — mağizga tuşadi. Unda **tuşuvçi** va **kötariluvçi** tarmoq bor. Tuşuvçi tarmoq va kötariluvçi tarmoqning pastki qismi devori juda yupqa — **ingiçka qism**. Kötariluvçi tarmoq pöstloqqa qisman qaytgaç devori qalinlaşadi — **qalin kötariluvçi qism**.",
+      "depth": 0
+     },
+     {
+      "text": "**Ziç doğ** (macula densa) — qalin kötariluvçi qism oxiridagi qisqa joy; devorida maxsus epiteliy hujayralari plastinkasi bor. U nefron işini boşqarişda muhim rol öynaydi (27-bob).",
+      "depth": 0
+     },
+     {
+      "text": "**Distal kanalça** — proksimal kanalça kabi pöstloqda.",
+      "depth": 0
+     },
+     {
+      "text": "**Birlaştiruvçi kanalça** va **pöstloq yiğuvçi kanalçasi**, ular **pöstloq yiğuvçi nayi**ga olib boradi.",
+      "depth": 0
+     },
+     {
+      "text": "**8–10** ta pöstloq yiğuvçi nayining boşlanğiç qismlari qöşilib, mağizga tuşadigan bitta katta nayni hosil qiladi — **mağiz yiğuvçi nayi**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o53"
    },
    {
     "type": "paragraph",
-    "text": "Referring again to **Figure 26**-8, one can see that as the bladder fills, many superimposed _micturition contractions_ begin to appear, as shown by the dashed spikes. These are the result of a stretch reflex initiated by _sensory stretch receptors_ in the bladder wall, especially by the receptors in the posterior urethra when this area begins to fill with urine at the higher bladder pressures. Sensory signals from the bladder stretch receptors are conducted to the sacral segments of the cord through the _pelvic nerves_ and then reflexively back again to the bladder through the _parasympathetic nerve fibers_ by way of these same nerves.",
-    "pdfPage": 313,
-    "pdfPageEnd": 314,
-    "bid": "ch26-f60"
+    "text": "Yiğuvçi naylar ketma-ket qöşilib kattalaşadi va oxiri buyrak **sörğiçlari uçidan jomga** quyiladi. Har bir buyrakda şunday **~250** ta juda katta yiğuvçi nay bor; har biri **~4000** nefrondan siydik yiğadi.",
+    "bid": "ch26-o54"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Pöstloq va yukstamedullyar nefronlar",
+    "id": "ch26-po-stloq-va-yukstamedullyar-nefronlar",
+    "bid": "ch26-o55"
    },
    {
     "type": "paragraph",
-    "text": "When the bladder is only partially filled, these mic turition contractions usually relax spontaneously after a fraction of a minute, the detrusor muscles stop contract ing, and pressure falls back to the baseline. As the bladder continues to fill, the micturition reflexes become more frequent and cause greater contractions of the detrusor muscle.",
-    "pdfPage": 314,
-    "bid": "ch26-f61"
+    "text": "Barça nefronlar bir xil qismlardan iborat, lekin buyrakda qança çuqur joylaşganiga qarab farq qiladi.",
+    "bid": "ch26-o56"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch26-04",
+    "bid": "ch26-o57"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Pöstloq nefronlari** (~70–80 %) — koptokçasi pöstloqning taşqi qismida; Henle qovuzloği **qisqa**, mağizga ozgina kiradi. Butun kanalça tizimini keng **peritubulyar kapillyarlar töri** öraydi.",
+      "depth": 0
+     },
+     {
+      "text": "**Yukstamedullyar nefronlar** (~20–30 %) — koptokçasi pöstloqning çuqur qismida, mağizga yaqin. Henle qovuzloği **uzun**, mağizga çuqur, ba’zan sörğiç uçigaça kiradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o58"
    },
    {
     "type": "paragraph",
-    "text": "Once a micturition reflex begins, it is self-regenerative. That is, initial contraction of the bladder activates the stretch receptors to cause a greater increase in sensory impulses from the bladder and posterior urethra, which causes a further increase in reflex contraction of the bladder; thus, the cycle is repeated again and again until the bladder has reached a strong degree of contraction. Then, after a few seconds to more than a minute, the selfregenerative reflex begins to fatigue, and the regenerative cycle of the micturition reflex ceases, permitting the blad der to relax.",
-    "pdfPage": 314,
-    "bid": "ch26-f62"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, the micturition reflex is a single complete cycle of the following: (1) progressive and rapid increase of pressure; (2) a period of sustained pressure; and (3) return of the pressure to the basal tone of the bladder. Once a micturition reflex has occurred but has not succeeded in emptying the bladder, the nervous elements of this reflex usually remain in an inhibited state for a few minutes to 1 hour or more before another micturition reflex occurs. As the bladder becomes filled more and more, micturition reflexes occur more and more often and powerfully.",
-    "pdfPage": 314,
-    "bid": "ch26-f63"
-   },
-   {
-    "type": "paragraph",
-    "text": "Once the micturition reflex becomes powerful enough, it causes another reflex, which passes through the _puden dal nerves_ to the _external sphincter_ to inhibit it. If this inhibition is more potent in the brain than the voluntary constrictor signals to the external sphincter, urination will occur. If not, urination will not occur until the bladder fills still further, and the micturition reflex becomes more powerful.",
-    "pdfPage": 314,
-    "bid": "ch26-f64"
-   },
-   {
-    "type": "paragraph",
-    "text": "The micturition reflex is an autonomic spinal cord re flex, but it can be inhibited or facilitated by centers in the brain. These centers include the following: (1) strong _fa cilitative_ and _inhibitory centers in the brain stem, located mainly in the pons;_ and (2) several _centers located in the cerebral cortex_ that are mainly inhibitory but can become excitatory.",
-    "pdfPage": 314,
-    "lead": "Facilitation or Inhibition of Micturition by the Brain.",
-    "anchor": "ch26-h-facilitation-or-inhibition-of-micturition-by-the-brain",
-    "bid": "ch26-f65"
-   },
-   {
-    "type": "paragraph",
-    "text": "The micturition reflex is the basic cause of micturition, but the higher centers normally exert final control of mic turition, as follows: 1. \u0007The higher centers keep the micturition reflex par tially inhibited, except when micturition is desired. 2. \u0007The higher centers can prevent micturition, even if the micturition reflex occurs, by tonic contraction of the external bladder sphincter until a convenient time presents itself. 3. \u0007When it is time to urinate, the cortical centers can fa cilitate the sacral micturition centers to help initiate a micturition reflex and, at the same time, inhibit the external urinary sphincter so that urination can occur. _Voluntary urination_ is usually initiated in the follow ing way. First, a person voluntarily contracts the abdomi nal muscles, which increases pressure in the bladder and allows extra urine to enter the bladder neck and posterior urethra under pressure, thus stretching their walls. This action stimulates the stretch receptors, which excites the micturition reflex and simultaneously inhibits the external urethral sphincter. Ordinarily, all the urine will be emptied, with rarely more than 5 to 10 milliliters left in the bladder.",
-    "pdfPage": 314,
-    "bid": "ch26-f66"
-   },
-   {
-    "type": "paragraph",
-    "text": "",
-    "pdfPage": 314,
-    "lead": "Abnormalities of Micturition",
-    "bid": "ch26-f67"
-   },
-   {
-    "type": "paragraph",
-    "text": "Micturition reflex contraction cannot occur if the sensory nerve fibers from the bladder to the spinal cord are destroyed, thereby preventing transmis sion of stretch signals from the bladder. When this happens, a person loses bladder control, despite intact efferent fibers from the cord to the bladder and despite intact neurogenic connections within the brain. Instead of emptying periodi cally, the bladder fills to capacity and overflows a few drops at a time through the urethra. This occurrence is called _over flow incontinence_.",
-    "pdfPage": 314,
-    "lead": "Atonic Bladder and Incontinence Caused by Destruction of Sensory Nerve Fibers.",
-    "boxed": true,
-    "bid": "ch26-f68"
-   },
-   {
-    "type": "paragraph",
-    "text": "A common cause of atonic bladder is crush injury to the sacral region of the spinal cord. Certain diseases can also cause damage to the dorsal root nerve fibers that enter the spinal cord. For example, syphilis can cause constric tive fibrosis around the dorsal root nerve fibers, destroying them. This condition is called _tabes dorsalis,_ and the result ing bladder condition is called _tabetic bladder_.",
-    "pdfPage": 314,
-    "boxed": true,
-    "bid": "ch26-f69"
-   },
-   {
-    "type": "paragraph",
-    "text": "If the spinal cord is damaged above the sacral region but the sacral cord segments are still intact, typical micturition reflexes can still occur. However, they are no longer controlled by the brain. During the first few days to several weeks after the damage to the cord has occurred, the micturition reflexes are suppressed because of the state of spinal shock caused by the sudden loss of facilita tive impulses from the brain stem and cerebrum. However, if the bladder is emptied periodically by catheterization to pre vent bladder injury caused by overstretching of the bladder, the excitability of the micturition reflex gradually increases until typical micturition reflexes return; then, periodic (but unannounced) bladder emptying occurs.",
-    "pdfPage": 314,
-    "lead": "Automatic Bladder Caused by Spinal Cord Damage Above the Sacral Region.",
-    "boxed": true,
-    "bid": "ch26-f70"
-   },
-   {
-    "type": "paragraph",
-    "text": "Another abnormality of micturition is the so-called _uninhibited neurogenic blad der,_ which results in frequent and relatively uncontrolled micturition. This condition derives from partial damage in the spinal cord or the brain stem that interrupts most of the inhibitory signals. Therefore, facilitative impulses pass ing continually down the cord keep the sacral centers so excitable that even a small quantity of urine elicits an un controllable micturition reflex, thereby promoting frequent urination.",
-    "pdfPage": 314,
-    "lead": "Uninhibited Neurogenic Bladder Caused by Lack of Inhibitory Signals From the Brain.",
-    "boxed": true,
-    "bid": "ch26-f71"
+    "text": "Yukstamedullyar nefronlarning qon tomirlari ham farq qiladi: uzun olib ketuvçi arteriolalar koptokçadan mağizning taşqi qismigaça tuşadi va maxsus peritubulyar kapillyarlar — **töğri tomirlar (vasa recta)**ga bölinadi. Ular Henle qovuzloqlari bilan yonma-yon mağizga tuşadi va qovuzloqlar kabi pöstloqqa qaytib, pöstloq venalariga quyiladi. Bu maxsus kapillyar töri **konsentrlangan siydik** hosil bölişida hal qiluvçi rol öynaydi (29-bob).",
+    "bid": "ch26-o59"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "URINE FORMATION RESULTS FROM GLOMERULAR FILTRATION, TUBULAR REABSORPTION, AND TUBULAR SECRETION",
-    "pdfPage": 315,
-    "id": "ch26-h-urine-formation-results-from-glomerular-filtration-tubular-r",
-    "bid": "ch26-f72"
+    "text": "Siyiş (miktsiya)",
+    "id": "ch26-siyis-miktsiya",
+    "bid": "ch26-o60"
    },
    {
     "type": "paragraph",
-    "text": "The rates at which different substances are excreted in the urine represent the sum of three renal processes, shown in **Figure 26**-9: (1) glomerular filtration of substances in the blood; (2) reabsorption of substances from the renal tubules into the blood; and (3) secretion of substances from the blood into the renal tubules as follows:",
-    "pdfPage": 315,
-    "bid": "ch26-f73"
+    "text": "**Siyiş** — tölgan siydik pufagining böşalişi. U ikki bosqiçdan iborat:",
+    "bid": "ch26-o61"
    },
    {
-    "type": "figure",
-    "imageId": "gh14-fig-26-09",
-    "bid": "ch26-f74"
-   },
-   {
-    "type": "paragraph",
-    "text": "Urine formation begins when a large amount of fluid that is virtually free of protein is filtered from the glomer ular capillaries into Bowman’s capsule. Most substances in the plasma, except for proteins, are freely filtered, so their concentration in the glomerular filtrate in Bow man’s capsule is almost the same as in the plasma. As fil tered fluid leaves Bowman’s capsule and passes through the tubules, it is modified by reabsorption of water and specific solutes back into the blood or by secretion of other substances from the peritubular capillaries into the tubules.",
-    "pdfPage": 315,
-    "bid": "ch26-f75"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 26-**10 shows the renal handling of four hypo thetical substances. The substance shown in panel A is freely filtered by the glomerular capillaries but is neither reabsorbed nor secreted. Therefore, its excretion rate is equal to the rate at which it was filtered. Certain waste products in the body, such as creatinine, are handled by the kidneys in this manner, allowing excretion of essen tially all that is filtered.",
-    "pdfPage": 315,
-    "bid": "ch26-f76"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-26-10",
-    "bid": "ch26-f77"
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Pufak asta-sekin töladi va devoridagi taranglik **bösağa** darajasidan oşadi.",
+      "depth": 0
+     },
+     {
+      "text": "Bu taranglik **siyiş refleksi** deb ataladigan nerv refleksini uyğotadi. U pufakni böşatadi, böşata olmasa — hec bölmaganda ongli **siyiş istağini** keltirib çiqaradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o62"
    },
    {
     "type": "paragraph",
-    "text": "In panel B, the substance is freely filtered but is also partly reabsorbed from the tubules back into the blood. Therefore, the rate of urinary excretion is less than the rate of filtration at the glomerular capillaries. In this case, the excretion rate is calculated as the filtration rate minus the reabsorption rate. This pattern is typical for many of the electrolytes of the body, such as sodium and chloride ions.",
-    "pdfPage": 315,
-    "bid": "ch26-f78"
-   },
-   {
-    "type": "paragraph",
-    "text": "In panel C, the substance is freely filtered at the glo merular capillaries but is not excreted into the urine because all the filtered substance is reabsorbed from the tubules back into the blood. This pattern occurs for some of the nutritional substances in the blood, such as amino acids and glucose, allowing them to be conserved in the body fluids.",
-    "pdfPage": 315,
-    "bid": "ch26-f79"
-   },
-   {
-    "type": "paragraph",
-    "text": "The substance in panel D is freely filtered at the glomer ular capillaries and is not reabsorbed, but additional quan tities of this substance are secreted from the peritubular capillary blood into the renal tubules. This pattern often occurs for organic acids and bases, permitting them to be cleared from the blood rapidly and excreted in large amounts in the urine. The excretion rate in this case is calculated as filtration rate plus tubular secretion rate.",
-    "pdfPage": 315,
-    "pdfPageEnd": 316,
-    "bid": "ch26-f80"
-   },
-   {
-    "type": "paragraph",
-    "text": "For each substance in the plasma, a particular combi nation of filtration, reabsorption, and secretion occurs. The rate at which the substance is excreted in the urine depends on the relative rates of these three basic renal processes.",
-    "pdfPage": 316,
-    "bid": "ch26-f81"
+    "text": "Siyiş refleksi — orqa miyaning avtonom refleksi, lekin uni boş miya pöstloği va miya stvolidagi markazlar susaytirişi yoki kuçaytirişi mumkin.",
+    "bid": "ch26-o63"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "FILTRATION, REABSORPTION, AND SECRETION OF DIFFERENT SUBSTANCES",
-    "pdfPage": 316,
-    "id": "ch26-h-filtration-reabsorption-and-secretion-of-different-substance",
-    "bid": "ch26-f82"
+    "text": "Siydik pufagining fiziologik anatomiyasi",
+    "id": "ch26-siydik-pufagining-fiziologik-anatomiyasi",
+    "bid": "ch26-o64"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch26-05",
+    "bid": "ch26-o65"
    },
    {
     "type": "paragraph",
-    "text": "In general, tubular reabsorption is quantitatively more important than tubular secretion in the formation of urine, but secretion plays an important role in determin ing the amounts of potassium and hydrogen ions and a few other substances that are excreted in the urine. Most substances that must be cleared from the blood, especially the end products of metabolism, such as urea, creatinine, uric acid, and urates, are poorly reabsorbed and are there fore excreted in large amounts in the urine. Certain for eign substances and drugs are also poorly reabsorbed but, in addition, are secreted from the blood into the tubules, so their excretion rates are high. Conversely, electrolytes, such as sodium ions, chloride ions, and bicarbonate ions, are highly reabsorbed, so only small amounts appear in the urine. Certain nutritional substances, such as amino acids and glucose, are completely reabsorbed from the tubules and do not appear in the urine, even though large amounts are filtered by the glomerular capillaries.",
-    "pdfPage": 316,
-    "bid": "ch26-f83"
+    "text": "Siydik pufagi — silliq muskulli kamera, ikki asosiy qismdan iborat:",
+    "bid": "ch26-o66"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Tana** — pufakning asosiy qismi, siydik şu yerda yiğiladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Böyin** — tananing voronkasimon davomi; pastga va oldinga sidik-jinsiy uçburçakka ötib, uretraga ulanadi. Böyinning pastki qismi **orqa uretra** deb ham ataladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o67"
    },
    {
     "type": "paragraph",
-    "text": "Each of the processes—glomerular filtration, tubular reabsorption, and tubular secretion—is regulated accord ing to the needs of the body. For example, when there is excess sodium in the body, the rate at which sodium is filtered usually increases slightly, and a smaller fraction of the filtered sodium is reabsorbed, causing increased uri nary excretion of sodium.",
-    "pdfPage": 316,
-    "bid": "ch26-f84"
+    "text": "**Detruzor muskuli.** Pufakning silliq muskuli; tolalari har tomonga yönalgan. Qisqarganda pufak içidagi bosimni **40–60 mm sim. ust.** gaça oşiradi. Demak, **detruzor qisqarişi pufakni böşatişning asosiy bosqiçi**. Uning hujayralari bir-biri bilan qöşilgan va ular orasida kam qarşilikli elektr yöllari bor. Şuning uçun harakat potensiali butun detruzor böylab tarqalib, butun pufakni birdan qisqartiradi.",
+    "bid": "ch26-o68"
    },
    {
     "type": "paragraph",
-    "text": "For most substances, the rates of filtration and reab sorption are extremely large relative to the rates of excretion. Therefore, even slight changes of filtration or reabsorption can lead to relatively large changes in renal excretion. For example, an increase in the glomerular fil tration rate (GFR) of only 10% (from 180 to 198 L/day) would raise the urine volume by 13-fold (from 1.5 to 19.5 L/day) if tubular reabsorption remained constant. In real ity, changes in glomerular filtration and tubular reabsorp tion usually act in a coordinated manner to produce the necessary changes in renal excretion.",
-    "pdfPage": 316,
-    "bid": "ch26-f85"
+    "text": "**Uçburçak (trigon).** Pufakning orqa devorida, böyindan sal yuqorida kiçik uçburçak soha bor. Uning pastki uçida pufak böyni orqa uretraga oçiladi, yuqori ikki burçagiga esa ikki siydik nayi kiradi. Trigon şilliq qavati **silliq** — pufakning qolgan şilliq qavati esa **burmalar** hosil qiladi. Har bir siydik nayi pufakka kirişda detruzor orqali qiya ötadi va pufakka oçilişidan oldin şilliq qavat ostida yana **1–2 sm** yuradi.",
+    "bid": "ch26-o69"
    },
    {
     "type": "paragraph",
-    "text": "One might question the wisdom of filtering such large amounts of water and sol utes and then reabsorbing most of these substances. One advantage of a high GFR is that it allows the kidneys to re move waste products rapidly from the body that depend mainly on glomerular filtration for their excretion. Most waste products are poorly reabsorbed by the tubules and, therefore, depend on a high GFR for effective removal from the body.",
-    "pdfPage": 316,
-    "lead": "Why Are Large Amounts of Solutes Filtered and Then Reabsorbed by the Kidneys?",
-    "anchor": "ch26-h-why-are-large-amounts-of-solutes-filtered-and-then-reabsorbe",
-    "bid": "ch26-f86"
+    "text": "**Içki sfinkter.** Pufak böyni (orqa uretra) **2–3 sm** uzunlikda, devori köp elastik töqima bilan aralaş detruzordan iborat. Bu muskul **içki sfinkter** deyiladi. Uning tabiiy tonusi pufak böyni va orqa uretrani siydikdan böş tutadi va pufakning asosiy qismidagi bosim kritik bösağadan oşmagunça böşalişga yöl qöymaydi.",
+    "bid": "ch26-o70"
    },
    {
     "type": "paragraph",
-    "text": "A second advantage of a high GFR is that it allows all the body fluids to be filtered and processed by the kidneys many times each day. Because the entire plasma volume is only about 3 liters, whereas the GFR is about 180 L/ day, the entire plasma can be filtered and processed about 60 times each day. This high GFR allows the kidneys to control the volume and composition of the body fluids precisely and rapidly.",
-    "pdfPage": 316,
-    "bid": "ch26-f87"
+    "text": "**Taşqi sfinkter.** Orqa uretradan keyin uretra **sidik-jinsiy diafragma** orqali ötadi; unda **taşqi sfinkter** muskul qatlami bor. U — **ixtiyoriy skelet muskuli** (pufak tanasi va böyni esa butunlay silliq muskul). Nerv tizimi uni ongli boşqaradi: ixtiyorsiz mexanizmlar pufakni böşatişga intilganda ham siyişni ongli ravişda töxtatiş mumkin.",
+    "bid": "ch26-o71"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Pufak innervatsiyasi",
+    "id": "ch26-pufak-innervatsiyasi",
+    "bid": "ch26-o72"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Tos nervlari** — asosiy nerv taminoti. **Dumğaza çigali** orqali asosan orqa miyaning **S2 va S3** segmentlariga ulanadi. Ularda **sezuvçi** va **harakatlantiruvçi** tolalar bor:",
+      "depth": 0
+     },
+     {
+      "text": "sezuvçi tolalar pufak devorining **çöziliş** darajasini sezadi; ayniqsa orqa uretradan keladigan çöziliş signallari kuçli va pufak böşalişini boşlovçi reflekslarga asosan şular sabab böladi;",
+      "depth": 1
+     },
+     {
+      "text": "harakatlantiruvçi tolalar — **parasimpatik**; ular pufak devoridagi ganglion hujayralarida tugaydi, qisqa postganglionar nervlar esa detruzorni innervatsiya qiladi.",
+      "depth": 1
+     },
+     {
+      "text": "**Pudendal nerv** — **somatik** skelet muskul tolalari; ixtiyoriy **taşqi sfinkter**ni boşqaradi.",
+      "depth": 0
+     },
+     {
+      "text": "**Gipogastral nervlar** — simpatik zanjirdan keladi, asosan orqa miyaning **L2** segmentiga ulanadi. Ular asosan **qon tomirlarni** qözğatadi va pufak qisqarişiga deyarli ta’sir qilmaydi. Simpatik nervlar orqali ötadigan ba’zi sezuvçi tolalar tölganlik hissi va ba’zan oğriq uçun muhim bölişi mumkin.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o73"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Siydikning buyrakdan pufakka taşilişi",
+    "id": "ch26-siydikning-buyrakdan-pufakka-tas-ilis-i",
+    "bid": "ch26-o74"
+   },
+   {
+    "type": "paragraph",
+    "text": "Pufakdan çiqadigan siydik tarkibi yiğuvçi naylardan çiqqan suyuqlik bilan deyarli bir xil — kosaçalar va siydik naylaridan ötişda sezilarli özgarmaydi.",
+    "bid": "ch26-o75"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Yiğuvçi naylardan kosaçalarga kelgan siydik ularni çözadi va kosaçalarning özidagi **ritm boşlovçi (peysmeyker) faolligini** oşiradi. Bu **peristaltik qisqarişlar**ni boşlaydi; ular jomga, keyin siydik nayi böylab pastga tarqalib, siydikni pufakka itaradi.",
+      "depth": 0
+     },
+     {
+      "text": "Katta yoşlilarda siydik nayi **25–35 sm** uzunlikda.",
+      "depth": 0
+     },
+     {
+      "text": "Siydik nayi devorida silliq muskul bor; u simpatik va parasimpatik nervlar hamda butun uzunlik böylab ketgan **devor içi nerv çigali** bilan innervatsiya qilinadi. Boşqa içki a’zolar silliq muskuli kabi **parasimpatik stimulyatsiya peristaltikani kuçaytiradi, simpatik stimulyatsiya susaytiradi**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o76"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Qayta oqişdan himoya.** Siydik naylari pufakka trigon sohasida detruzor orqali bir neça santimetr **qiya** ötib kiradi. Detruzorning normal tonusi siydik nayini siqib turadi va siyiş yoki pufak siqilişida bosim oşganda siydikning **orqaga oqişiga** yöl qöymaydi. Siydik nayi böylab har bir peristaltik tölqin nay içidagi bosimni oşiradi — pufak devoridan ötadigan qismi oçiladi va siydik pufakka tuşadi.",
+    "bid": "ch26-o77"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zi odamlarda siydik nayining pufak devoridan ötadigan qismi qisqa böladi va siyişda nay töliq yopilmaydi. Natijada siydikning bir qismi orqaga, siydik nayiga itariladi — **pufak–siydik nayi refluksi**. Bu siydik naylarini kengaytirişi, oğir hollarda kosaçalar va mağizda bosimni oşirib, ularni şikastlaşi mumkin.",
+    "bid": "ch26-o78"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Siydik nayi–buyrak refleksi.** Siydik naylarida oğriq tolalari köp. Nay tösilsa (masalan, **toş** bilan), u kuçli reflektor qisqaradi va **qattiq oğriq** böladi. Oğriq impulslari buyrakka simpatik refleks qaytarib, buyrak arteriolalarini toraytiradi va şu buyrakdan siydik çiqişini kamaytiradi. Bu refleks tösilgan siydik nayli buyrak jomiga suyuqlik oqişini kamaytirişda muhim.",
+    "bid": "ch26-o79"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Pufak tölişi va detruzor tonusi: sistometrogramma",
+    "id": "ch26-pufak-to-lis-i-va-detruzor-tonusi-sistometrogramma",
+    "bid": "ch26-o80"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch26-06",
+    "bid": "ch26-o81"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Pufakda siydik yöq bölganda içki bosim **~0**.",
+      "depth": 0
+     },
+     {
+      "text": "**30–50 ml** yiğilganda **5–10 sm suv ust.** gaça kötariladi.",
+      "depth": 0
+     },
+     {
+      "text": "Yana **200–300 ml** gaça siydik bosimni deyarli oşirmasdan yiğiladi — bu **plato** pufak devorining **içki tonusi** hisobiga.",
+      "depth": 0
+     },
+     {
+      "text": "**300–400 ml** dan keyin har qöşilgan siydik bosimni **tez oşiradi**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o82"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tölişdagi tonik özgarişlar ustiga **vaqti-vaqti bilan ötkir bosim çöqqilari** qöşiladi; ular bir neça soniyadan bir daqiqadan köpgaça davom etadi. Çöqqilar bir neça sm suv ust. dan **100 sm suv ust.** dan ortiqqaça kötarilişi mumkin. Bular sistometrogrammadagi **siyiş tölqinlari** bölib, **siyiş refleksi**dan kelib çiqadi.",
+    "bid": "ch26-o83"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Siyiş refleksi",
+    "id": "ch26-siyis-refleksi",
+    "bid": "ch26-o84"
+   },
+   {
+    "type": "paragraph",
+    "text": "Pufak tölgan sari köp **siyiş qisqarişlari** paydo böladi. Ular pufak devoridagi, ayniqsa yuqori bosimda siydik tuşa boşlagan **orqa uretradagi çöziliş retseptorlari** boşlaydigan **çöziliş refleksi** natijasidir. Sezgi signallari **tos nervlari** orqali orqa miyaning dumğaza segmentlariga boradi va xuddi şu nervlardagi **parasimpatik tolalar** orqali pufakka qaytadi.",
+    "bid": "ch26-o85"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Pufak qisman tölganda bu qisqarişlar odatda bir daqiqadan kam vaqtda özi böşaşadi, detruzor qisqarmay qöyadi va bosim boşlanğiç darajaga tuşadi.",
+      "depth": 0
+     },
+     {
+      "text": "Pufak töla borgan sari refleks **tez-tez** va **kuçliroq** böladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o86"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Refleks özini özi kuçaytiradi.** Pufakning boşlanğiç qisqarişi çöziliş retseptorlarini qözğatib, pufak va orqa uretradan sezgi impulslarini köpaytiradi; bu qisqarişni yanada kuçaytiradi va tsikl pufak kuçli qisqargunça takrorlanadi. Bir neça soniyadan bir daqiqadan köpgaça vaqtdan keyin refleks \"çarçaydi\", tsikl töxtaydi va pufak böşaşadi.",
+    "bid": "ch26-o87"
+   },
+   {
+    "type": "paragraph",
+    "text": "Demak, siyiş refleksi bitta töliq tsikl:",
+    "bid": "ch26-o88"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "bosimning progressiv va tez oşişi;",
+      "depth": 0
+     },
+     {
+      "text": "bosimning saqlanib turiş davri;",
+      "depth": 0
+     },
+     {
+      "text": "bosimning pufakning asosiy tonusiga qaytişi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o89"
+   },
+   {
+    "type": "paragraph",
+    "text": "Refleks pufakni böşata olmagan bölsa, uning nerv elementlari keyingi refleksgaça odatda **bir neça daqiqadan 1 soatgaça yoki köproq** susaygan holatda turadi. Pufak töla borgan sari refleks tez-tez va kuçli böladi.",
+    "bid": "ch26-o90"
+   },
+   {
+    "type": "paragraph",
+    "text": "Refleks yetarliça kuçli bölganda u **pudendal nervlar** orqali **taşqi sfinkter**ni susaytiruvçi ikkinçi refleksni uyğotadi. Agar bu susaytiriş miyadan taşqi sfinkterga keladigan ixtiyoriy qisqartiruvçi signallardan kuçli bölsa, siyiş böladi. Aks holda pufak yanada tölib, refleks kuçaymagunça siyiş bölmaydi.",
+    "bid": "ch26-o91"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Siyişni miya boşqaradi",
+    "id": "ch26-siyis-ni-miya-bos-qaradi",
+    "bid": "ch26-o92"
+   },
+   {
+    "type": "paragraph",
+    "text": "Siyiş refleksi orqa miyaning avtonom refleksi, lekin miyadagi markazlar uni boşqaradi:",
+    "bid": "ch26-o93"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**miya stvolidagi** (asosan **Varoliy köprigidagi**) kuçli kuçaytiruvçi va susaytiruvçi markazlar;",
+      "depth": 0
+     },
+     {
+      "text": "**boş miya pöstloğidagi** asosan susaytiruvçi, lekin qözğatuvçiga aylana oladigan markazlar.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o94"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yuqori markazlar siyişni quyidagiça boşqaradi:",
+    "bid": "ch26-o95"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Siyiş xohlanmaganda refleksni qisman susaytirib turadi.",
+      "depth": 0
+     },
+     {
+      "text": "Refleks paydo bölganda ham, qulay vaqt kelgunça **taşqi sfinkterni tonik qisqartirib** siyişga yöl qöymaydi.",
+      "depth": 0
+     },
+     {
+      "text": "Siyiş vaqti kelganda pöstloq markazlari dumğaza siyiş markazlarini kuçaytirib refleksni boşlaşga yordam beradi va bir vaqtda taşqi sfinkterni susaytiradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o96"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Ixtiyoriy siyiş** odatda şunday boşlanadi: odam ixtiyoriy **qorin muskullarini qisqartiradi** — pufak bosimi oşadi, qöşimça siydik bosim ostida pufak böyni va orqa uretraga kirib, ularning devorini çözadi. Bu çöziliş retseptorlarini qözğatib siyiş refleksini boşlaydi va bir vaqtda taşqi sfinkterni susaytiradi. Odatda siydik töliq çiqadi; pufakda kamdan-kam **5–10 ml** dan köp qoladi.",
+    "bid": "ch26-o97"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Siyişning buzilişlari",
+    "id": "ch26-siyis-ning-buzilis-lari",
+    "bid": "ch26-o98"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Atonik pufak va toşib ketiş inkontinensiyasi.** Pufakdan orqa miyaga keladigan **sezuvçi tolalar** yemirilsa, çöziliş signallari yetib bormaydi va siyiş refleksi bölmaydi. Orqa miyadan pufakka boradigan harakatlantiruvçi tolalar va miya bilan aloqalar butun bölsa ham, odam pufakni boşqara olmaydi. Pufak vaqti-vaqti bilan böşaliş örniga töliq töladi va uretradan bir neça tomçidan **toşib** turadi — **toşib ketiş inkontinensiyasi**. Köp uçraydigan sabab — orqa miyaning dumğaza qismining **ezilişi**. Ba’zi kasalliklar ham orqa miyaga kiradigan orqa ildiz tolalarini zararlaydi: masalan, **zaxm** orqa ildizlar atrofida siquvçi fibroz hosil qilib ularni yemirişi mumkin — **orqa sutun quruqşoği (tabes dorsalis)**, pufak esa **tabetik pufak** deyiladi.",
+    "bid": "ch26-o99"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Dumğaza qismidan yuqori orqa miya şikastlanişi.** Dumğaza segmentlari butun bölsa, odatdagi siyiş reflekslari saqlanadi, lekin endi **miya ularni boşqarmaydi**. Şikastlanişdan keyingi bir neça kundan bir neça haftagaça miya stvoli va boş miyadan keladigan kuçaytiruvçi impulslar birdan yöqolgani sababli (**spinal şok**) refleks susaygan böladi. Pufak haddan taşqari çözilib şikastlanmasligi uçun vaqti-vaqti bilan **kateter** bilan böşatilsa, refleks qözğaluvçanligi asta-sekin oşadi va odatdagi reflekslar qaytadi. Şundan keyin pufak vaqti-vaqti bilan, lekin **oldindan sezdirmasdan** böşaladi.",
+    "bid": "ch26-o100"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Susaytirilmagan neyrogen pufak.** Orqa miya yoki miya stvolining **qisman** şikastlanişi susaytiruvçi signallarning köp qismini uzadi. Orqa miya böylab doimo tuşib turadigan kuçaytiruvçi impulslar dumğaza markazlarini şunça qözğaluvçan qiladiki, ozgina siydik ham **nazoratsiz** siyiş refleksini uyğotadi — odam **tez-tez siyadi**.",
+    "bid": "ch26-o101"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Siydik hosil böliş: filtratsiya, reabsorbsiya va sekretsiya",
+    "id": "ch26-siydik-hosil-bo-lis-filtratsiya-reabsorbsiya-va-sekretsiya",
+    "bid": "ch26-o102"
+   },
+   {
+    "type": "paragraph",
+    "text": "Har bir moddaning siydik bilan çiqiş tezligi uç buyrak jarayonining yiğindisi:",
+    "bid": "ch26-o103"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Qondagi moddalarning **koptokçalarda filtrlanişi**.",
+      "depth": 0
+     },
+     {
+      "text": "Moddalarning kanalçalardan qonga **qayta sörilişi (reabsorbsiya)**.",
+      "depth": 0
+     },
+     {
+      "text": "Moddalarning qondan kanalçalarga **sekretsiyasi**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o104"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Ekskretsiya tezligi = Filtratsiya tezligi − Reabsorbsiya tezligi + Sekretsiya tezligi**",
+    "bid": "ch26-o105"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch26-07",
+    "bid": "ch26-o106"
+   },
+   {
+    "type": "paragraph",
+    "text": "Siydik hosil böliş koptokça kapillyarlaridan Bouman kapsulasiga **deyarli oqsilsiz** köp suyuqlik filtrlanişi bilan boşlanadi. Plazmadagi oqsillardan taşqari köp moddalar **erkin filtrlanadi** — ularning Bouman kapsulasidagi konsentratsiyasi plazmadagiga deyarli teng. Filtrat kapsuladan çiqib kanalçalar böylab ötganda özgaradi: suv va ba’zi moddalar qonga **qayta sörilad**i, boşqalari peritubulyar kapillyarlardan kanalçaga **sekretsiya** qilinadi.",
+    "bid": "ch26-o107"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Tört xil modda: buyrak ularni qanday \"işlaydi\"",
+    "id": "ch26-to-rt-xil-modda-buyrak-ularni-qanday-is-laydi",
+    "bid": "ch26-o108"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch26-08",
+    "bid": "ch26-o109"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**A — faqat filtrlanadi.** Koptokçada erkin filtrlanadi, lekin na qayta söriladi, na sekretsiya qilinadi. Ekskretsiya filtratsiya tezligiga teng. **Kreatinin** kabi ba’zi çiqindilar şunday — filtrlangan deyarli hammasi çiqariladi.",
+      "depth": 0
+     },
+     {
+      "text": "**B — qisman qayta söriladi.** Erkin filtrlanadi, bir qismi kanalçadan qonga qaytadi. Ekskretsiya = filtratsiya − reabsorbsiya. Bu **natriy, xlorid** kabi köp elektrolitlarga xos.",
+      "depth": 0
+     },
+     {
+      "text": "**C — töliq qayta söriladi.** Erkin filtrlanadi, lekin hammasi qonga qaytadi va siydikda bölmaydi. **Aminokislotalar va glyukoza** kabi ozuqa moddalar şunday saqlanadi.",
+      "depth": 0
+     },
+     {
+      "text": "**D — sekretsiya qilinadi.** Erkin filtrlanadi, qayta sörilmaydi, ustiga peritubulyar kapillyarlardan kanalçaga qöşimça miqdor sekretsiya qilinadi. Ekskretsiya = filtratsiya + sekretsiya. Bu köpinça **organik kislotalar va asoslar**ga xos — ular qondan tez tozalanadi va siydik bilan köp çiqariladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o110"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plazmadagi har bir modda uçun filtratsiya, reabsorbsiya va sekretsiyaning özgaça birikmasi bor. Moddaning siydik bilan çiqiş tezligi şu uç jarayonning nisbiy tezligiga bağliq.",
+    "bid": "ch26-o111"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Turli moddalarning filtratsiyasi, reabsorbsiyasi va sekretsiyasi",
+    "id": "ch26-turli-moddalarning-filtratsiyasi-reabsorbsiyasi-va-sekretsiy",
+    "bid": "ch26-o112"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Siydik hosil bölişida **reabsorbsiya** odatda miqdor jihatdan **sekretsiyadan muhimroq**. Lekin sekretsiya **kaliy va vodorod ionlari** hamda ba’zi boşqa moddalarning çiqarilişini belgilaşda muhim.",
+      "depth": 0
+     },
+     {
+      "text": "Qondan tozalaniş kerak bölgan moddalar, ayniqsa metabolizm oxirgi mahsulotlari — **moçevina, kreatinin, siydik kislotasi va uratlar** — kam qayta söriladi va siydik bilan köp çiqadi.",
+      "depth": 0
+     },
+     {
+      "text": "Ba’zi **begona moddalar va dorilar** ham kam qayta söriladi, ustiga qondan kanalçaga sekretsiya qilinadi — şuning uçun tez çiqariladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Natriy, xlorid va bikarbonat** kabi elektrolitlar juda köp qayta söriladi — siydikda ozgina böladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Aminokislotalar va glyukoza** koptokçada köp filtrlansa ham töliq qayta söriladi va siydikda bölmaydi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o113"
+   },
+   {
+    "type": "paragraph",
+    "text": "Uçala jarayon tananing ehtiyojiga qarab boşqariladi. Masalan, tanada natriy ortiqça bölsa, natriy filtratsiyasi odatda biroz oşadi va filtrlangan natriyning kamroq ulusi qayta söriladi — natijada siydik bilan köproq natriy çiqadi.",
+    "bid": "ch26-o114"
+   },
+   {
+    "type": "paragraph",
+    "text": "Köpçilik moddalar uçun filtratsiya va reabsorbsiya tezligi ekskretsiyaga nisbatan **juda katta**. Şuning uçun ularning ozgina özgarişi ham ekskretsiyani keskin özgartiradi. Masalan, reabsorbsiya özgarmasa, **koptokçalar filtratsiyasi tezligi (KFT)** bor-yöği **10 %** (180 dan 198 L/kun gaça) oşsa, siydik hajmi **13 baravar** (1,5 dan 19,5 L/kun gaça) oşardi. Aslida filtratsiya va reabsorbsiya özgarişlari odatda **muvofiqlaşgan** holda kerakli ekskretsiyani ta’minlaydi.",
+    "bid": "ch26-o115"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Nima uçun köp filtrlab, keyin köp qayta söriladi?",
+    "id": "ch26-nima-uc-un-ko-p-filtrlab-keyin-ko-p-qayta-so-riladi",
+    "bid": "ch26-o116"
+   },
+   {
+    "type": "paragraph",
+    "text": "Şunça köp suv va moddani filtrlab, keyin köp qismini qayta sörişning ma’nosi nimada?",
+    "bid": "ch26-o117"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Çiqindilarni tez çiqariş.** Yuqori KFT ekskretsiyasi asosan filtratsiyaga bağliq bölgan çiqindilarni tanadan tez olib taşlaydi. Köp çiqindilar kanalçalarda kam qayta söriladi, şuning uçun ularni samarali çiqariş uçun KFT yuqori bölişi kerak.",
+      "depth": 0
+     },
+     {
+      "text": "**Tana suyuqliklarini kuniga köp marta qayta işlaş.** Butun plazma hajmi atigi **~3 L**, KFT esa **~180 L/kun**. Demak, buyraklar butun plazmani kuniga **~60 marta** filtrlab qayta işlaydi. Bu tana suyuqliklari hajmi va tarkibini **aniq va tez** boşqariş imkonini beradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o118"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Xulosa",
+    "id": "ch26-xulosa",
+    "bid": "ch26-o119"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Buyraklar çiqindilar (moçevina, kreatinin, siydik kislotasi, bilirubin, gormon metabolitlari) va begona moddalarni çiqaradi; suv, elektrolitlar, osmolyallik, arterial bosim va kislota–asos muvozanatini boşqaradi; eritropoetin va kalsitriol hosil qiladi; oçlikda glyukoneogenez qiladi.",
+      "depth": 0
+     },
+     {
+      "text": "Natriy iste’moli 10 baravar oşsa, çiqariş 2–3 kunda unga tenglaşadi; iste’mol 10 dan 1500 mEq/kun gaça özgarganda ham hujayradan taşqari hajm kam özgaradi.",
+      "depth": 0
+     },
+     {
+      "text": "Buyrak ~150 g; qon oqimi ~1100 ml/daq (yurak çiqarişining 22 %). Pöstloq va mağiz (8–10 piramida), kosaçalar, jom.",
+      "depth": 0
+     },
+     {
+      "text": "Ketma-ket ikki kapillyar töri: koptokça (~60 mm sim. ust., filtratsiya) va peritubulyar (~13 mm sim. ust., reabsorbsiya); ular orasida olib ketuvçi arteriola.",
+      "depth": 0
+     },
+     {
+      "text": "Har buyrakda 0,8–1 million nefron; 40 yoşdan keyin har 10 yilda ~10 % kamayadi. Nefron: koptokça + kanalça (proksimal, Henle qovuzloği, ziç doğ, distal, birlaştiruvçi, yiğuvçi naylar). ~250 katta yiğuvçi nayning har biri ~4000 nefrondan siydik yiğadi.",
+      "depth": 0
+     },
+     {
+      "text": "Pöstloq nefronlari (70–80 %) — qisqa qovuzloq, peritubulyar kapillyarlar; yukstamedullyar (20–30 %) — uzun qovuzloq va töğri tomirlar.",
+      "depth": 0
+     },
+     {
+      "text": "Pufak: detruzor (40–60 mm sim. ust. gaça bosim), trigon, içki sfinkter (silliq), taşqi sfinkter (skelet, pudendal nerv). Tos nervlari (S2–S3) — sezgi va parasimpatik qisqartiriş; gipogastral (L2) — asosan tomirlar.",
+      "depth": 0
+     },
+     {
+      "text": "Sistometrogramma: 30–50 ml da 5–10 sm suv ust., 200–300 ml gaça plato, 300–400 ml dan keyin keskin oşiş; siyiş tölqinlari.",
+      "depth": 0
+     },
+     {
+      "text": "Siyiş refleksi özini kuçaytiradi; miya stvoli va pöstloq uni boşqaradi. Buzilişlar: atonik pufak (toşib ketiş), spinal şikastlaniş, susaytirilmagan neyrogen pufak.",
+      "depth": 0
+     },
+     {
+      "text": "Ekskretsiya = filtratsiya − reabsorbsiya + sekretsiya. KFT ~180 L/kun, plazma kuniga ~60 marta filtrlanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o120"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Özingizni tekşiring",
+    "id": "ch26-o-zingizni-teks-iring",
+    "bid": "ch26-o121"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Buyraklarning sakkizta asosiy funksiyasini sanab bering.",
+      "depth": 0
+     },
+     {
+      "text": "Buyraklar qaysi metabolizm çiqindilarini çiqaradi va ular qayerdan hosil böladi?",
+      "depth": 0
+     },
+     {
+      "text": "Natriy iste’moli birdan 10 baravar oşsa, buyraklar qanday javob beradi?",
+      "depth": 0
+     },
+     {
+      "text": "Nima uçun buyrak kasalligida anemiya rivojlanadi?",
+      "depth": 0
+     },
+     {
+      "text": "Buyrak qon aylanişida qon arteriyadan kapillyarlargaça qanday yöl bilan boradi?",
+      "depth": 0
+     },
+     {
+      "text": "Buyrakdagi ikki kapillyar törining bosimi va vazifasi qanday farq qiladi?",
+      "depth": 0
+     },
+     {
+      "text": "Nefronning qismlarini tartib bilan ayting.",
+      "depth": 0
+     },
+     {
+      "text": "Pöstloq va yukstamedullyar nefronlar qanday farqlanadi?",
+      "depth": 0
+     },
+     {
+      "text": "Yoş bilan nefronlar soni qanday özgaradi?",
+      "depth": 0
+     },
+     {
+      "text": "Detruzor muskuli, içki va taşqi sfinkterlarning tuzilişi va boşqarilişi qanday?",
+      "depth": 0
+     },
+     {
+      "text": "Siydik pufagini qaysi nervlar innervatsiya qiladi va ularning vazifasi nima?",
+      "depth": 0
+     },
+     {
+      "text": "Nima uçun siyişda siydik siydik nayiga qaytmaydi?",
+      "depth": 0
+     },
+     {
+      "text": "Sistometrogrammada pufak tölgan sari bosim qanday özgaradi?",
+      "depth": 0
+     },
+     {
+      "text": "Siyiş refleksining tsiklini tasvirlang.",
+      "depth": 0
+     },
+     {
+      "text": "Ixtiyoriy siyiş qanday boşlanadi?",
+      "depth": 0
+     },
+     {
+      "text": "Atonik pufak va susaytirilmagan neyrogen pufak qanday farqlanadi?",
+      "depth": 0
+     },
+     {
+      "text": "Ekskretsiya tezligi qaysi uç jarayonga bağliq? Formulasini yozing.",
+      "depth": 0
+     },
+     {
+      "text": "Kreatinin, natriy, glyukoza va PAG buyrakda qanday \"işlanadi\"?",
+      "depth": 0
+     },
+     {
+      "text": "Nima uçun yuqori KFT foydali?",
+      "depth": 0
+     }
+    ],
+    "bid": "ch26-o122"
    }
   ]
  },
  "glossary": [
   {
-   "id": "ch26-t-ekskretsiya-filtratsiya-reabsorbsiya-sekretsiya",
-   "termUz": "Ekskretsiya = Filtratsiya − Reabsorbsiya + Sekretsiya",
-   "original": null,
-   "contextUz": "Ekskretsiya = Filtratsiya − Reabsorbsiya + Sekretsiya",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-nefron",
+   "termUz": "nefron",
+   "original": "nephron",
+   "contextUz": "Buyrakning siydik hosil qiluvçi funksional birligi."
   },
   {
-   "id": "ch26-t-1-25-oh-d-kalsitriol",
-   "termUz": "1,25-(OH)₂D₃ (kalsitriol)",
-   "original": null,
-   "contextUz": "Gormonlar sekretsiyasi va metabolizmi: 1,25-(OH)₂D₃ (kalsitriol): vitamin D 1-pozitsiyada gidroksillanadi; suyakka Ca²⁺ çökişi va içakda Ca²⁺ sörilişi uçun zarur (80-bob); renin; eritropoetin.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-koptokc-a",
+   "termUz": "koptokça",
+   "original": "glomerulus",
+   "contextUz": "Bouman kapsulasi içidagi kapillyarlar tutami."
   },
   {
-   "id": "ch26-t-glyukoneogenez",
-   "termUz": "Glyukoneogenez",
-   "original": null,
-   "contextUz": "Glyukoneogenez: uzoq oçlikda buyrakning qonga glyukoza qöşiş quvvati jigarnikiga teng keladi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-bouman-kapsulasi",
+   "termUz": "Bouman kapsulasi",
+   "original": "Bowman's capsule",
+   "contextUz": "Koptokçani öraydigan, filtratni yiğuvçi kapsula."
   },
   {
-   "id": "ch26-t-joylashuvi-va-tuzilishi",
-   "termUz": "Joylaşuvi va tuzilişi",
-   "original": null,
-   "contextUz": "Joylaşuvi va tuzilişi: Buyraklar qorin orqa devorida, peritoneumdan taşqarida joylaşgan.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-proksimal-kanalc-a",
+   "termUz": "proksimal kanalça",
+   "original": "proximal tubule",
+   "contextUz": "Bouman kapsulasidan keyingi pöstloqdagi kanalça."
   },
   {
-   "id": "ch26-t-1100-ml-min",
-   "termUz": "~1100 ml/min",
-   "original": null,
-   "contextUz": "Buyrak qon oqimi ~1100 ml/min, ya’ni yurak çiqarişining ~22% i.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-henle-qovuzlog-i",
+   "termUz": "Henle qovuzloği",
+   "original": "loop of Henle",
+   "contextUz": "Mağizga tuşib qaytadigan U şaklidagi kanalça qismi."
   },
   {
-   "id": "ch26-t-22",
-   "termUz": "~22%",
-   "original": null,
-   "contextUz": "Buyrak qon oqimi ~1100 ml/min, ya’ni yurak çiqarişining ~22% i.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-zic-dog",
+   "termUz": "ziç doğ",
+   "original": "macula densa",
+   "contextUz": "Qalin kötariluvçi qism oxiridagi maxsus hujayralar plastinkasi."
   },
   {
-   "id": "ch26-t-afferent-arteriola",
-   "termUz": "afferent arteriola",
-   "original": null,
-   "contextUz": "Arteriyalar yöli: buyrak arteriyasi → interlobar → arkuat → interlobulyar (radial) → afferent arteriola → glomerulyar kapillyarlar → efferent arteriola → peritubulyar kapillyarlar → venalar.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-distal-kanalc-a",
+   "termUz": "distal kanalça",
+   "original": "distal tubule",
+   "contextUz": "Ziç doğdan keyingi pöstloqdagi kanalça."
   },
   {
-   "id": "ch26-t-glomerulyar-kapillyarlar",
-   "termUz": "glomerulyar kapillyarlar",
-   "original": null,
-   "contextUz": "Arteriyalar yöli: buyrak arteriyasi → interlobar → arkuat → interlobulyar (radial) → afferent arteriola → glomerulyar kapillyarlar → efferent arteriola → peritubulyar kapillyarlar → venalar.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-yig-uvc-i-nay",
+   "termUz": "yiğuvçi nay",
+   "original": "collecting duct",
+   "contextUz": "Bir neça nefrondan siydikni yiğib jomga olib boruvçi nay."
   },
   {
-   "id": "ch26-t-efferent-arteriola",
-   "termUz": "efferent arteriola",
-   "original": null,
-   "contextUz": "Arteriyalar yöli: buyrak arteriyasi → interlobar → arkuat → interlobulyar (radial) → afferent arteriola → glomerulyar kapillyarlar → efferent arteriola → peritubulyar kapillyarlar → venalar.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-po-stloq",
+   "termUz": "pöstloq",
+   "original": "cortex",
+   "contextUz": "Buyrakning taşqi qatlami."
+  },
+  {
+   "id": "ch26-t-mag-iz",
+   "termUz": "mağiz",
+   "original": "medulla",
+   "contextUz": "Buyrakning piramidalardan iborat içki qismi."
+  },
+  {
+   "id": "ch26-t-buyrak-jomi",
+   "termUz": "buyrak jomi",
+   "original": "renal pelvis",
+   "contextUz": "Siydik nayining voronkasimon yuqori kengaygan qismi."
+  },
+  {
+   "id": "ch26-t-kosac-a",
+   "termUz": "kosaça",
+   "original": "calyx",
+   "contextUz": "Sörğiçlardan siydik yiğuvçi jom tarmoği."
+  },
+  {
+   "id": "ch26-t-olib-keluvc-i-arteriola",
+   "termUz": "olib keluvçi arteriola",
+   "original": "afferent arteriole",
+   "contextUz": "Koptokçaga qon olib keluvçi arteriola."
+  },
+  {
+   "id": "ch26-t-olib-ketuvc-i-arteriola",
+   "termUz": "olib ketuvçi arteriola",
+   "original": "efferent arteriole",
+   "contextUz": "Koptokçadan qon olib ketuvçi arteriola."
   },
   {
    "id": "ch26-t-peritubulyar-kapillyarlar",
    "termUz": "peritubulyar kapillyarlar",
-   "original": null,
-   "contextUz": "Arteriyalar yöli: buyrak arteriyasi → interlobar → arkuat → interlobulyar (radial) → afferent arteriola → glomerulyar kapillyarlar → efferent arteriola → peritubulyar kapillyarlar → venalar.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "peritubular capillaries",
+   "contextUz": "Kanalçalarni öraydigan ikkinçi kapillyar töri."
   },
   {
-   "id": "ch26-t-noyob-xususiyat",
-   "termUz": "Noyob xususiyat",
-   "original": null,
-   "contextUz": "Noyob xususiyat: ikki kapillyar töri ketma-ket joylaşgan.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-to-g-ri-tomirlar",
+   "termUz": "töğri tomirlar",
+   "original": "vasa recta",
+   "contextUz": "Yukstamedullyar nefronlarning mağizga tuşuvçi maxsus kapillyarlari."
   },
   {
-   "id": "ch26-t-60-mm-hg",
-   "termUz": "~60 mm Hg",
-   "original": null,
-   "contextUz": "Glomerulyar kapillyarlarda bosim ~60 mm Hg, bu tez filtratsiyani ta’minlaydi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-yukstamedullyar-nefron",
+   "termUz": "yukstamedullyar nefron",
+   "original": "juxtamedullary nephron",
+   "contextUz": "Koptokçasi mağizga yaqin, qovuzloği uzun nefron."
   },
   {
-   "id": "ch26-t-13-mm-hg",
-   "termUz": "~13 mm Hg",
-   "original": null,
-   "contextUz": "Peritubulyar kapillyarlarda bosim ~13 mm Hg, bu tez reabsorbsiyani ta’minlaydi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-eritropoetin",
+   "termUz": "eritropoetin",
+   "original": "erythropoietin",
+   "contextUz": "Eritrotsitlar hosil bölişini ruğbatlantiruvçi buyrak gormoni."
   },
   {
-   "id": "ch26-t-800-000-1-000-000-nefron",
-   "termUz": "800,000–1,000,000 nefron",
-   "original": null,
-   "contextUz": "Har bir buyrakda 800,000–1,000,000 nefron bor.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-kalsitriol",
+   "termUz": "kalsitriol",
+   "original": "calcitriol",
+   "contextUz": "D vitaminining faol şakli (1,25-digidroksivitamin D₃)."
   },
   {
-   "id": "ch26-t-yangi-nefron-hosil-bolmaydi",
-   "termUz": "Yangi nefron hosil bölmaydi.",
-   "original": null,
-   "contextUz": "Yangi nefron hosil bölmaydi. 40 yoşdan keyin har 10 yilda ~10% kamayadi, şuning uçun 80 yoşda 40 yoşdagidan ~40% kam nefron qoladi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-glyukoneogenez",
+   "termUz": "glyukoneogenez",
+   "original": "gluconeogenesis",
+   "contextUz": "Uglevod bölmagan moddalardan glyukoza sintezi."
   },
   {
-   "id": "ch26-t-tarkibi",
-   "termUz": "Tarkibi",
-   "original": null,
-   "contextUz": "Tarkibi: Glomerulus: yuqori bosimli kapillyar çigal, Bowman kapsulasi içida.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-macula-densa",
-   "termUz": "Macula densa",
-   "original": null,
-   "contextUz": "Macula densa: qalin segment oxiridagi maxsus hujayralar plakçasi, nefron nazoratida muhim (27-bob).",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-nefron-turlari",
-   "termUz": "Nefron turlari",
-   "original": null,
-   "contextUz": "Nefron turlari: Kortikal nefronlar: glomerullari taşqi pöstloqda, qovuzloqlari qisqa.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-kortikal-nefronlar",
-   "termUz": "Kortikal nefronlar",
-   "original": null,
-   "contextUz": "Nefron turlari: Kortikal nefronlar: glomerullari taşqi pöstloqda, qovuzloqlari qisqa.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-yukstamedullyar-nefronlar",
-   "termUz": "Yukstamedullyar nefronlar",
-   "original": "20–30%",
-   "contextUz": "Yukstamedullyar nefronlar (20–30%): glomerullari medulla yonida, qovuzloqlari uzun (ba’zan papilla uçigaça yetadi).",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-vasa-recta",
-   "termUz": "vasa recta",
-   "original": null,
-   "contextUz": "Uzun efferent arteriolalari vasa recta hosil qiladi; ular qovuzloqlar bilan yonma-yon tuşib, qaytib çiqadi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-tana-qismi",
-   "termUz": "Tana qismi",
-   "original": null,
-   "contextUz": "Tana qismi: siydik şu yerda yiğiladi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-boyin-qismi",
-   "termUz": "Böyin qismi",
-   "original": "orqa uretra",
-   "contextUz": "Böyin qismi (orqa uretra) 2–3 sm uzunlikda.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-siyis",
+   "termUz": "siyiş",
+   "original": "micturition",
+   "contextUz": "Siydik pufagining böşalişi."
   },
   {
    "id": "ch26-t-detruzor",
-   "termUz": "Detruzor",
-   "original": "silliq mushak",
-   "contextUz": "Detruzor (silliq muşak): qisqarganda bosim 40–60 mm Hg gaça kötariladi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-40-60-mm-hg",
-   "termUz": "40–60 mm Hg",
-   "original": null,
-   "contextUz": "Detruzor (silliq muşak): qisqarganda bosim 40–60 mm Hg gaça kötariladi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "detruzor",
+   "original": "detrusor muscle",
+   "contextUz": "Siydik pufagi devorining silliq muskuli."
   },
   {
    "id": "ch26-t-trigon",
-   "termUz": "Trigon",
-   "original": null,
-   "contextUz": "Trigon: orqa devordagi silliq şilliq qavatli uçburçak soha.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "trigon",
+   "original": "trigone",
+   "contextUz": "Pufak orqa devoridagi silliq uçburçak soha."
   },
   {
-   "id": "ch26-t-ichki-sfinkter",
-   "termUz": "Içki sfinkter",
-   "original": null,
-   "contextUz": "Içki sfinkter: böyindagi detruzor va elastik töqima.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-tas-qi-sfinkter",
+   "termUz": "taşqi sfinkter",
+   "original": "external sphincter",
+   "contextUz": "Uretradagi ixtiyoriy skelet muskul sfinkteri."
   },
   {
-   "id": "ch26-t-tashqi-sfinkter",
-   "termUz": "Taşqi sfinkter",
-   "original": null,
-   "contextUz": "Taşqi sfinkter: urogenital diafragmadagi ixtiyoriy skelet muşagi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-sistometrogramma",
+   "termUz": "sistometrogramma",
+   "original": "cystometrogram",
+   "contextUz": "Pufak hajmi va bosimi orasidagi boğliqlik egri çiziği."
   },
   {
-   "id": "ch26-t-ixtiyoriy-skelet-mushagi",
-   "termUz": "ixtiyoriy skelet muşagi",
-   "original": null,
-   "contextUz": "Taşqi sfinkter: urogenital diafragmadagi ixtiyoriy skelet muşagi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-siyis-refleksi",
+   "termUz": "siyiş refleksi",
+   "original": "micturition reflex",
+   "contextUz": "Pufak çözilganda detruzorni qisqartiruvçi orqa miya refleksi."
   },
   {
-   "id": "ch26-t-pelvik-nervlar-s2-s3",
-   "termUz": "Pelvik nervlar (S2–S3)",
-   "original": null,
-   "contextUz": "Pelvik nervlar (S2–S3): sezuvçi tolalar çözilişni sezadi; orqa uretradan keladigan signallar ayniqsa kuçli; parasimpatik harakat tolalari qovuq devoridagi gangliylar orqali detruzorni qisqartiradi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-pufak-siydik-nayi-refluksi",
+   "termUz": "pufak–siydik nayi refluksi",
+   "original": "vesicoureteral reflux",
+   "contextUz": "Siydikning pufakdan siydik nayiga qaytişi."
   },
   {
-   "id": "ch26-t-pudendal-nerv",
-   "termUz": "Pudendal nerv",
-   "original": null,
-   "contextUz": "Pudendal nerv: somatik tolalar taşqi sfinkterni boşqaradi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-siydik-nayi-buyrak-refleksi",
+   "termUz": "siydik nayi–buyrak refleksi",
+   "original": "ureterorenal reflex",
+   "contextUz": "Siydik nayi tösilganda buyrak arteriolalarining torayişi."
   },
   {
-   "id": "ch26-t-gipogastrik-nervlar-simpatik-l2",
-   "termUz": "Gipogastrik nervlar (simpatik, L2)",
-   "original": null,
-   "contextUz": "Gipogastrik nervlar (simpatik, L2): asosan qon tomirlariga ta’sir qiladi, qisqarişga deyarli aloqasi yöq.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-tos-ib-ketis-inkontinensiyasi",
+   "termUz": "toşib ketiş inkontinensiyasi",
+   "original": "overflow incontinence",
+   "contextUz": "Tölgan pufakdan siydikning tomçilab oqişi."
   },
   {
-   "id": "ch26-t-vezikoureteral-reflyuks",
-   "termUz": "vezikoureteral reflyuks",
-   "original": null,
-   "contextUz": "Bu yöl qisqa bölsa vezikoureteral reflyuks yuz beradi: ureter kengayadi, kosaça va mağiz şikastlanadi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-filtratsiya",
+   "termUz": "filtratsiya",
+   "original": "filtration",
+   "contextUz": "Koptokçadan Bouman kapsulasiga suyuqlik ötişi."
   },
   {
-   "id": "ch26-t-ureterorenal-refleks",
-   "termUz": "Ureterorenal refleks",
-   "original": null,
-   "contextUz": "Ureterorenal refleks: toş ureterni tösganda kuçli spazm va oğriq paydo böladi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-reabsorbsiya",
+   "termUz": "reabsorbsiya",
+   "original": "reabsorption",
+   "contextUz": "Moddalarning kanalçadan qonga qaytişi."
   },
   {
-   "id": "ch26-t-mikturitsiya-tolqinlari",
-   "termUz": "mikturitsiya tölqinlari",
-   "original": null,
-   "contextUz": "Bularning ustiga mikturitsiya tölqinlari qöşiladi: bir neça soniyadan bir daqiqagaça davom etib, bosimni bir neça sm dan >100 sm H₂O gaça oşiradi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-sekretsiya",
+   "termUz": "sekretsiya",
+   "original": "secretion",
+   "contextUz": "Moddalarning qondan kanalçaga ajralişi."
   },
   {
-   "id": "ch26-t-oz-ozini-kuchaytiradi",
-   "termUz": "Öz-özini kuçaytiradi",
-   "original": null,
-   "contextUz": "Öz-özini kuçaytiradi: qisqariş yana çöziliş signallarini oşiradi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-ekskretsiya",
+   "termUz": "ekskretsiya",
+   "original": "excretion",
+   "contextUz": "Moddalarning siydik bilan çiqarilişi."
   },
   {
-   "id": "ch26-t-bosh-miya-nazorati",
-   "termUz": "Boş miya nazorati",
-   "original": null,
-   "contextUz": "Boş miya nazorati: Köprik (pons) markazlari ham faollaştiruvçi, ham tormozlovçi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-ixtiyoriy-siydik-chiqarish",
-   "termUz": "Ixtiyoriy siydik çiqariş",
-   "original": null,
-   "contextUz": "Ixtiyoriy siydik çiqariş: qorin muşaklari qisqaradi, siydik böyin va orqa uretraga kiradi, çöziliş refleksni işga tuşiradi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-atonik-qovuq",
-   "termUz": "Atonik qovuq",
-   "original": null,
-   "contextUz": "Holat Sabab Natija Atonik qovuq sezuvçi tolalar yöqolişi: sakral sohaning eziliş jarohati, tabes dorsalis (sifilis; “tabetik qovuq”) refleks yöq; qovuq tölib, tomçilab oqadi (overflow incontinence) Avtomatik qovuq sakral segmentlardan yuqorida orqa miya şikastlanişi dastlab spinal şok (kunlar–haftalar), şu davrda kateterizatsiya kerak.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-tabes-dorsalis",
-   "termUz": "tabes dorsalis",
-   "original": "sifilis; “tabetik qovuq”",
-   "contextUz": "Holat Sabab Natija Atonik qovuq sezuvçi tolalar yöqolişi: sakral sohaning eziliş jarohati, tabes dorsalis (sifilis; “tabetik qovuq”) refleks yöq; qovuq tölib, tomçilab oqadi (overflow incontinence) Avtomatik qovuq sakral segmentlardan yuqorida orqa miya şikastlanişi dastlab spinal şok (kunlar–haftalar), şu davrda kateterizatsiya kerak.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-avtomatik-qovuq",
-   "termUz": "Avtomatik qovuq",
-   "original": null,
-   "contextUz": "Holat Sabab Natija Atonik qovuq sezuvçi tolalar yöqolişi: sakral sohaning eziliş jarohati, tabes dorsalis (sifilis; “tabetik qovuq”) refleks yöq; qovuq tölib, tomçilab oqadi (overflow incontinence) Avtomatik qovuq sakral segmentlardan yuqorida orqa miya şikastlanişi dastlab spinal şok (kunlar–haftalar), şu davrda kateterizatsiya kerak.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-tormozlanmagan-neyrogen-qovuq",
-   "termUz": "Tormozlanmagan neyrogen qovuq",
-   "original": null,
-   "contextUz": "Keyin refleks qaytadi va qovuq ogohlantirmasdan davriy böşaydi Tormozlanmagan neyrogen qovuq orqa miya yoki miya ustunining qisman şikastlanişi; tormozlovçi signallar yöqoladi ozgina siydik ham refleksni qözğatadi; tez-tez, nazoratsiz siydik çiqişi",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-gfr-10-oshsa",
-   "termUz": "GFR 10% oşsa",
-   "original": "180 dan 198 L/kunga",
-   "contextUz": "GFR 10% oşsa (180 dan 198 L/kunga) va reabsorbsiya özgarmasa, siydik 13 marta köpayadi (1.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-13-marta",
-   "termUz": "13 marta",
-   "original": null,
-   "contextUz": "GFR 10% oşsa (180 dan 198 L/kunga) va reabsorbsiya özgarmasa, siydik 13 marta köpayadi (1.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-nega-kop-filtrlanadi",
-   "termUz": "Nega köp filtrlanadi?",
-   "original": null,
-   "contextUz": "Nega köp filtrlanadi? Kam reabsorbsiyalanadigan çiqindilar tez çiqib ketadi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-60-marta",
-   "termUz": "~60 marta",
-   "original": null,
-   "contextUz": "Plazma ~3 L, GFR ~180 L/kun, ya’ni plazma kuniga ~60 marta filtrlanadi.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch26-t-asab-tizimi-boblari-55-61",
-   "termUz": "Asab tizimi boblari (55, 61)",
-   "original": null,
-   "contextUz": "Asab tizimi boblari (55, 61): spinal şok, avtonom reflekslar.",
-   "lessonId": "ch26",
-   "topicId": "05",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch26-t-koptokc-alar-filtratsiyasi-tezligi-kft",
+   "termUz": "koptokçalar filtratsiyasi tezligi (KFT)",
+   "original": "glomerular filtration rate (GFR)",
+   "contextUz": "Bir daqiqada koptokçalarda filtrlanadigan suyuqlik hajmi."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 308,
-   "printedPage": "303",
-   "text": "As discussed in Chapter 80, calcitriol plays an important role in calcium and phosphate regulation. amino acids and other precursors during prolonged fasting, a process referred to as gluconeogenesis"
-  },
-  {
-   "pdfPage": 308,
-   "printedPage": "303",
-   "text": "The medial side of each kidney contains an indented region called the hilum through which pass the renal artery and vein, lymphatics, nerve supply, and ureter, which carries the final urine from the kidney to the bladder, where it is stored until the bladder is emptied"
-  },
-  {
-   "pdfPage": 309,
-   "printedPage": "304",
-   "text": "Each nephron contains (1) a tuft of glomerular capillaries called the glomerulus, through which large amounts of fluid are filtered from the blood, and (2) a long tubule in which the filtered fluid is converted into urine on its way to the pelvis of the kidney (see Figure 26-3)"
-  },
-  {
-   "pdfPage": 309,
-   "printedPage": "304",
-   "text": "The walls of the descending limb and lower end of the ascending limb are very thin and therefore are called the thin segment of the loop of Henle"
-  },
-  {
-   "pdfPage": 309,
-   "printedPage": "304",
-   "text": "After the ascending limb of the loop returns partway back to the cortex, its wall becomes much thicker; this segment is referred to as the thick segment of the ascending limb"
-  },
-  {
-   "pdfPage": 310,
-   "printedPage": "305",
-   "text": "The nephrons that have glomeruli located in the outer cortex are called cortical nephrons; they have short loops of Henle that penetrate only a short distance into the medulla (Figure 26-5)"
-  },
-  {
-   "pdfPage": 310,
-   "printedPage": "305",
-   "text": "About 20% to 30% of the nephrons have glomeruli that lie deep in the renal cortex near the medulla and are called juxtamedullary nephrons"
-  },
-  {
-   "pdfPage": 310,
-   "printedPage": "305",
-   "text": "This tension elicits the second step, which is a nervous reflex called the micturition reflex that empties the bladder or,"
-  },
-  {
-   "pdfPage": 311,
-   "printedPage": "306",
-   "text": "The lower part of the bladder neck is also called the posterior urethra because of its relationship to the urethra"
-  },
-  {
-   "pdfPage": 311,
-   "printedPage": "306",
-   "text": "The smooth muscle of the bladder is called the detrusor muscle"
-  },
-  {
-   "pdfPage": 311,
-   "printedPage": "306",
-   "text": "On the posterior wall of the bladder, lying immediately above the bladder neck, is a small triangular area called the trigone"
-  },
-  {
-   "pdfPage": 311,
-   "printedPage": "306",
-   "text": "The muscle in this area is called the internal sphincter"
-  },
-  {
-   "pdfPage": 311,
-   "printedPage": "306",
-   "text": "Beyond the posterior urethra, the urethra passes through the urogenital diaphragm, which contains a layer of muscle called the external sphincter of the bladder"
-  },
-  {
-   "pdfPage": 313,
-   "printedPage": "308",
-   "text": "This effect is called the ureterorenal reflex and is important for attenuating flow of fluid into the pelvis of a kidney with a blocked ureter"
-  },
-  {
-   "pdfPage": 313,
-   "printedPage": "308",
-   "text": "These pressure peaks are called micturition waves in the cystometrogram and are caused by the micturition reflex"
-  },
-  {
-   "pdfPage": 314,
-   "printedPage": "309",
-   "text": "This occurrence is called overflow incontinence"
-  },
-  {
-   "pdfPage": 314,
-   "printedPage": "309",
-   "text": "This condition is called tabes dorsalis, and the resulting bladder condition is called tabetic bladder"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 307,
-   "printedPage": "302",
-   "text": "Figure 26-1 shows the response of the kidneys to a sudden 10-fold increase in sodium intake from a low level of 30 mEq/day to a high level of 300 mEq/day"
-  },
-  {
-   "pdfPage": 307,
-   "printedPage": "302",
-   "text": "Within 2 to 3 days after raising the sodium intake, renal excretion also increases to about 300 mEq/day so that the balance between intake and output is rapidly re-established"
-  },
-  {
-   "pdfPage": 307,
-   "printedPage": "302",
-   "text": "However, during the 2 to 3 days of renal adaptation to the high sodium intake, there is a modest accumulation of sodium that raises extracellular fluid volume slightly and triggers hormonal changes and other compensatory responses that signal the kidneys to increase their sodium excretion"
-  },
-  {
-   "pdfPage": 307,
-   "printedPage": "302",
-   "text": "Experimental studies have shown that in many people, sodium intake can be increased to 1500 mEq/day (more than 10 times normal) or decreased to 10 mEq/ day (<0.1 of normal), with relatively small changes in extracellular fluid volume or plasma sodium concentration"
-  },
-  {
-   "pdfPage": 308,
-   "printedPage": "303",
-   "text": "Effect of increasing sodium intake 10-fold (from 30 to 300 mEq/day) on urinary sodium excretion and extracellular fluid volume"
-  },
-  {
-   "pdfPage": 308,
-   "printedPage": "303",
-   "text": "Each kidney of the adult human weighs about 150 grams and is about the size of a clenched fist"
-  },
-  {
-   "pdfPage": 309,
-   "printedPage": "304",
-   "text": "Chapter 26 The Urinary System: Functional Anatomy and Urine Formation by the Kidneys Nephron (enlarged) Minor calyx Major calyx UNIT V Papilla Renal cortex Kidney Renal pelvis Ureter Renal medulla Renal pyramid Bladder Urethra Ureter RENAL BLOOD SUPPLY Blood flow to the two kidneys is normally about 22% of the cardiac output, or 1100 ml/min"
-  },
-  {
-   "pdfPage": 309,
-   "printedPage": "304",
-   "text": "High hydrostatic pressure in the glomerular capillaries (≈60 mm Hg) causes rapid fluid filtration, whereas a much lower hydrostatic pressure in the peritubular capillaries (≈13 mm Hg) permits rapid fluid reabsorption"
-  },
-  {
-   "pdfPage": 309,
-   "printedPage": "304",
-   "text": "After age 40 years, the number of functioning nephrons usually decreases about 10% every 10 years; thus, at age 80 years, many people have 40% fewer functioning nephrons than they did at age 40 years"
-  },
-  {
-   "pdfPage": 309,
-   "printedPage": "304",
-   "text": "The glomerulus contains a network of branching and anastomosing glomerular capillaries that, compared with other capillaries, have high hydrostatic pressure (≈60 mm Hg)"
-  },
-  {
-   "pdfPage": 310,
-   "printedPage": "305",
-   "text": "About 20% to 30% of the nephrons have glomeruli that lie deep in the renal cortex near the medulla and are called juxtamedullary nephrons"
-  },
-  {
-   "pdfPage": 311,
-   "printedPage": "306",
-   "text": "Its muscle fibers extend in all directions and, when contracted, can increase the pressure in the bladder to 40 to 60 mm Hg"
-  },
-  {
-   "pdfPage": 316,
-   "printedPage": "311",
-   "text": "For example, an increase in the glomerular filtration rate (GFR) of only 10% (from 180 to 198 L/day) would raise the urine volume by 13-fold (from 1.5 to 19.5 L/day) if tubular reabsorption remained constant"
-  },
-  {
-   "pdfPage": 316,
-   "printedPage": "311",
-   "text": "Because the entire plasma volume is only about 3 liters, whereas the GFR is about 180 L/ day, the entire plasma can be filtered and processed about 60 times each day"
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-26-01",
-  "gh14-fig-26-02",
-  "gh14-fig-26-03",
-  "gh14-fig-26-04",
-  "gh14-fig-26-05",
-  "gh14-fig-26-06",
-  "gh14-fig-26-07",
-  "gh14-fig-26-08",
-  "gh14-fig-26-09",
-  "gh14-fig-26-10"
+  "r-ch26-01",
+  "r-ch26-02",
+  "r-ch26-03",
+  "r-ch26-04",
+  "r-ch26-05",
+  "r-ch26-06",
+  "r-ch26-07",
+  "r-ch26-08"
  ],
- "estMinutes": 28,
+ "estMinutes": 20,
  "counts": {
-  "figures": 10,
-  "figuresIncluded": 10,
-  "terms": 47,
-  "words": 5509,
-  "unplacedInSummary": 7
+  "figures": 8,
+  "figuresIncluded": 8,
+  "terms": 34,
+  "words": 3537,
+  "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T14:08:26+00:00"
+ "importedAt": "2026-11-14T14:08:26+00:00",
+ "own": true
 }
