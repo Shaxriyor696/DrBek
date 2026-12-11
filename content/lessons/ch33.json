@@ -2,26 +2,18 @@
  "id": "ch33",
  "topicId": "06",
  "order": 1,
- "titleUz": "Eritrotsitlar, anemiya va politsitemiya",
+ "titleUz": "Eritrotsitlar, kamqonlik va politsitemiya",
  "titleOriginal": "Red Blood Cells, Anemia, and Polycythemia",
- "subtitle": "*Red Blood Cells, Anemia, and Polycythemia* — VI bo‘lim, PDF 420–428",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (33), Boron (18), Ganong (31), Netter (8)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 33,
   "unit": "VI",
-  "pdfPages": [
-   420,
-   428
-  ],
-  "printedPages": [
-   415,
-   423
-  ],
-  "notesFile": "guyton-notes/ch33-red-blood-cells-anemia-and-polycythemia.md",
-  "summaryFile": "guyton-notes/summaries/ch33.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (33), Boron (18), Ganong (31), Netter (8)"
  },
  "pdfPages": [
   420,
@@ -33,2977 +25,1686 @@
  ],
  "outline": [
   {
-   "level": 1,
-   "title": "Red Blood Cells (Erythrocytes)",
-   "pdfPage": 420,
-   "printedPage": "415",
-   "id": "ch33-h-red-blood-cells-erythrocytes"
-  },
-  {
    "level": 2,
-   "title": "Shape and Size of Red Blood Cells",
-   "pdfPage": 420,
-   "printedPage": "415",
-   "id": "ch33-h-shape-and-size-of-red-blood-cells"
-  },
-  {
-   "level": 2,
-   "title": "Concentration of Red Blood Cells in the Blood",
-   "pdfPage": 420,
-   "printedPage": "415",
-   "id": "ch33-h-concentration-of-red-blood-cells-in-the-blood"
-  },
-  {
-   "level": 2,
-   "title": "Quantity of Hemoglobin in the Cells",
-   "pdfPage": 420,
-   "printedPage": "415",
-   "id": "ch33-h-quantity-of-hemoglobin-in-the-cells"
-  },
-  {
-   "level": 2,
-   "title": "PRODUCTION OF RED BLOOD CELLS",
-   "pdfPage": 420,
-   "printedPage": "415",
-   "id": "ch33-h-production-of-red-blood-cells"
+   "title": "Eritrotsitlar va ularning vazifalari",
+   "id": "ch33-eritrotsitlar-va-ularning-vazifalari"
   },
   {
    "level": 3,
-   "title": "Areas of the Body That Produce Red Blood Cells",
-   "pdfPage": 420,
-   "printedPage": "415",
-   "id": "ch33-h-areas-of-the-body-that-produce-red-blood-cells"
+   "title": "Şakli va ölçamlari",
+   "id": "ch33-s-akli-va-o-lc-amlari"
   },
   {
    "level": 3,
-   "title": "Genesis of Blood Cells",
-   "pdfPage": 421,
-   "printedPage": "416",
-   "id": "ch33-h-genesis-of-blood-cells"
+   "title": "Normal körsatkiçlar",
+   "id": "ch33-normal-ko-rsatkic-lar"
   },
   {
-   "level": 4,
-   "title": "Multipotential Hematopoietic Stem Cells, Growth Inducers, and Differentiation Inducers",
-   "pdfPage": 421,
-   "printedPage": "416",
-   "id": "ch33-h-multipotential-hematopoietic-stem-cells-growth-inducers-and-"
+   "level": 2,
+   "title": "Qon hujayralari qayerda hosil böladi",
+   "id": "ch33-qon-hujayralari-qayerda-hosil-bo-ladi"
   },
   {
    "level": 3,
-   "title": "Stages of Differentiation of Red Blood Cells",
-   "pdfPage": 422,
-   "printedPage": "417",
-   "id": "ch33-h-stages-of-differentiation-of-red-blood-cells"
+   "title": "Gemopoez: bitta özak hujayradan hammasi",
+   "id": "ch33-gemopoez-bitta-o-zak-hujayradan-hammasi"
   },
   {
    "level": 3,
-   "title": "Erythropoietin Regulates Red Blood Cell Production",
-   "pdfPage": 422,
-   "printedPage": "417",
-   "id": "ch33-h-erythropoietin-regulates-red-blood-cell-production"
+   "title": "Ösiş va differensiatsiya omillari",
+   "id": "ch33-o-sis-va-differensiatsiya-omillari"
   },
   {
-   "level": 4,
-   "title": "Tissue Oxygenation—Essential Regulator of Red Blood Cell Production",
-   "pdfPage": 423,
-   "printedPage": "418",
-   "id": "ch33-h-tissue-oxygenation-essential-regulator-of-red-blood-cell-pro"
+   "level": 2,
+   "title": "Eritrotsit yetiliş bosqiçlari",
+   "id": "ch33-eritrotsit-yetilis-bosqic-lari"
   },
   {
-   "level": 4,
-   "title": "Hypoxia Increases Formation of Erythropoietin Which Stimulates Red Blood Cell Production",
-   "pdfPage": 423,
-   "printedPage": "418",
-   "id": "ch33-h-hypoxia-increases-formation-of-erythropoietin-which-stimulat"
-  },
-  {
-   "level": 4,
-   "title": "Erythropoietin Is Formed Mainly in the Kidneys",
-   "pdfPage": 423,
-   "printedPage": "418",
-   "id": "ch33-h-erythropoietin-is-formed-mainly-in-the-kidneys"
-  },
-  {
-   "level": 4,
-   "title": "Erythropoietin Stimulates Production of Proerythroblasts From Hematopoietic Stem Cells",
-   "pdfPage": 423,
-   "printedPage": "418",
-   "id": "ch33-h-erythropoietin-stimulates-production-of-proerythroblasts-fro"
+   "level": 2,
+   "title": "Eritropoetin eritrotsitlar sonini boşqaradi",
+   "id": "ch33-eritropoetin-eritrotsitlar-sonini-bos-qaradi"
   },
   {
    "level": 3,
-   "title": "Maturation of Red Blood Cells Requires Vitamin B12 (Cyanocobalamin) and Folic Acid",
-   "pdfPage": 424,
-   "printedPage": "419",
-   "id": "ch33-h-maturation-of-red-blood-cells-requires-vitamin-b12-cyanocoba"
-  },
-  {
-   "level": 4,
-   "title": "Maturation Failure Anemia Caused by Poor Absorption of Vitamin B12 From the Gastrointestinal Tract—Pernicious Anemia",
-   "pdfPage": 424,
-   "printedPage": "419",
-   "id": "ch33-h-maturation-failure-anemia-caused-by-poor-absorption-of-vitam"
-  },
-  {
-   "level": 4,
-   "title": "Maturation Failure Anemia Caused by Folic Acid (Pteroylglutamic Acid) Deficiency",
-   "pdfPage": 424,
-   "printedPage": "419",
-   "id": "ch33-h-maturation-failure-anemia-caused-by-folic-acid-pteroylglutam"
-  },
-  {
-   "level": 2,
-   "title": "HEMOGLOBIN FORMATION",
-   "pdfPage": 424,
-   "printedPage": "419",
-   "id": "ch33-h-hemoglobin-formation"
+   "title": "Eritropoetin — buyrak gormoni",
+   "id": "ch33-eritropoetin-buyrak-gormoni"
   },
   {
    "level": 3,
-   "title": "Hemoglobin Combines Reversibly With Oxygen",
-   "pdfPage": 425,
-   "printedPage": "420",
-   "id": "ch33-h-hemoglobin-combines-reversibly-with-oxygen"
+   "title": "Eritropoetin qanday ta’sir qiladi",
+   "id": "ch33-eritropoetin-qanday-ta-sir-qiladi"
   },
   {
    "level": 2,
-   "title": "IRON METABOLISM",
-   "pdfPage": 425,
-   "printedPage": "420",
-   "id": "ch33-h-iron-metabolism"
+   "title": "Yetiliş uçun B₁₂ vitamini va foliy kislota kerak",
+   "id": "ch33-yetilis-uc-un-b12-vitamini-va-foliy-kislota-kerak"
   },
   {
    "level": 3,
-   "title": "Transport and Storage of Iron",
-   "pdfPage": 425,
-   "printedPage": "420",
-   "id": "ch33-h-transport-and-storage-of-iron"
+   "title": "Pernitsioz anemiya: B₁₂ sörilmaydi",
+   "id": "ch33-pernitsioz-anemiya-b12-so-rilmaydi"
+  },
+  {
+   "level": 2,
+   "title": "Gemoglobin hosil bölişi",
+   "id": "ch33-gemoglobin-hosil-bo-lis-i"
   },
   {
    "level": 3,
-   "title": "Daily Loss of Iron",
-   "pdfPage": 426,
-   "printedPage": "421",
-   "id": "ch33-h-daily-loss-of-iron"
+   "title": "Öroqsimon hujayrali kamqonlik",
+   "id": "ch33-o-roqsimon-hujayrali-kamqonlik"
+  },
+  {
+   "level": 2,
+   "title": "Temir almaşinuvi",
+   "id": "ch33-temir-almas-inuvi"
   },
   {
    "level": 3,
-   "title": "Absorption of Iron From the Intestinal Tract",
-   "pdfPage": 426,
-   "printedPage": "421",
-   "id": "ch33-h-absorption-of-iron-from-the-intestinal-tract"
-  },
-  {
-   "level": 4,
-   "title": "Regulation of Total Body Iron by Controlling Absorption Rate",
-   "pdfPage": 426,
-   "printedPage": "421",
-   "id": "ch33-h-regulation-of-total-body-iron-by-controlling-absorption-rate"
-  },
-  {
-   "level": 2,
-   "title": "LIFE SPAN OF RED BLOOD CELLS IS ABOUT 120 DAYS",
-   "pdfPage": 426,
-   "printedPage": "421",
-   "id": "ch33-h-life-span-of-red-blood-cells-is-about-120-days"
+   "title": "Taşiliş va zaxira",
+   "id": "ch33-tas-ilis-va-zaxira"
   },
   {
    "level": 3,
-   "title": "Destruction of Hemoglobin by Macrophages",
-   "pdfPage": 426,
-   "printedPage": "421",
-   "id": "ch33-h-destruction-of-hemoglobin-by-macrophages"
-  },
-  {
-   "level": 1,
-   "title": "Anemias",
-   "pdfPage": 427,
-   "printedPage": "422",
-   "id": "ch33-h-anemias"
+   "title": "Içakda temir sörilişi",
+   "id": "ch33-ic-akda-temir-so-rilis-i"
   },
   {
    "level": 2,
-   "title": "Blood Loss Anemia",
-   "pdfPage": 427,
-   "printedPage": "422",
-   "id": "ch33-h-blood-loss-anemia"
+   "title": "Eritrotsitlar qanday parçalanadi",
+   "id": "ch33-eritrotsitlar-qanday-parc-alanadi"
   },
   {
    "level": 2,
-   "title": "Aplastic Anemia Due to Bone Marrow Dysfunction",
-   "pdfPage": 427,
-   "printedPage": "422",
-   "id": "ch33-h-aplastic-anemia-due-to-bone-marrow-dysfunction"
+   "title": "Kamqonliklar",
+   "id": "ch33-kamqonliklar"
+  },
+  {
+   "level": 3,
+   "title": "Qon yöqotişdan keyingi kamqonlik",
+   "id": "ch33-qon-yo-qotis-dan-keyingi-kamqonlik"
+  },
+  {
+   "level": 3,
+   "title": "Aplastik kamqonlik",
+   "id": "ch33-aplastik-kamqonlik"
+  },
+  {
+   "level": 3,
+   "title": "Megaloblastik kamqonlik",
+   "id": "ch33-megaloblastik-kamqonlik"
+  },
+  {
+   "level": 3,
+   "title": "Gemolitik kamqonliklar",
+   "id": "ch33-gemolitik-kamqonliklar"
   },
   {
    "level": 2,
-   "title": "Megaloblastic Anemia",
-   "pdfPage": 427,
-   "printedPage": "422",
-   "id": "ch33-h-megaloblastic-anemia"
+   "title": "Kamqonlikning qon aylanişiga ta’siri",
+   "id": "ch33-kamqonlikning-qon-aylanis-iga-ta-siri"
   },
   {
    "level": 2,
-   "title": "Hemolytic Anemia",
-   "pdfPage": 427,
-   "printedPage": "422",
-   "id": "ch33-h-hemolytic-anemia"
+   "title": "Politsitemiya",
+   "id": "ch33-politsitemiya"
   },
   {
-   "level": 2,
-   "title": "EFFECTS OF ANEMIA ON CIRCULATORY SYSTEM FUNCTION",
-   "pdfPage": 427,
-   "printedPage": "422",
-   "id": "ch33-h-effects-of-anemia-on-circulatory-system-function"
-  },
-  {
-   "level": 1,
-   "title": "Polycythemia",
-   "pdfPage": 428,
-   "printedPage": "423",
-   "id": "ch33-h-polycythemia"
-  },
-  {
-   "level": 2,
-   "title": "Secondary Polycythemia",
-   "pdfPage": 428,
-   "printedPage": "423",
-   "id": "ch33-h-secondary-polycythemia"
-  },
-  {
-   "level": 2,
-   "title": "Polycythemia Vera (Erythremia)",
-   "pdfPage": 428,
-   "printedPage": "423",
-   "id": "ch33-h-polycythemia-vera-erythremia"
-  },
-  {
-   "level": 2,
-   "title": "EFFECT OF POLYCYTHEMIA ON FUNCTION OF THE CIRCULATORY SYSTEM",
-   "pdfPage": 428,
-   "printedPage": "423",
-   "id": "ch33-h-effect-of-polycythemia-on-function-of-the-circulatory-system"
+   "level": 3,
+   "title": "Politsitemiyaning qon aylanişiga ta’siri",
+   "id": "ch33-politsitemiyaning-qon-aylanis-iga-ta-siri"
   }
  ],
  "objectives": [
-  "Eritrotsitlar: tuzilish va raqamlar",
-  "Eritropoez",
-  "Gemoglobin hosil bo‘lishi (Fig. 33-5, 33-6)",
-  "Temir almashinuvi (Fig. 33-7)",
-  "Eritrotsitning umri: ~120 kun",
-  "Anemiyalar",
-  "Politsitemiya"
+  "Eritrotsitning tuzilişi, vazifalari va normal körsatkiçlarini biliş",
+  "Qon hujayralari qayerda va qanday hosil bölişini (gemopoez) tuşuntiriş",
+  "Eritrotsit yetiliş bosqiçlarini va retikulotsit ahamiyatini biliş",
+  "Eritropoetin eritrotsit hosil bölişini qanday boşqarişini tuşuntiriş",
+  "B₁₂ vitamini va foliy kislotaning ahamiyatini va pernitsioz anemiya mexanizmini tuşuntiriş",
+  "Gemoglobin tuzilişi, sintezi va temir almaşinuvini biliş",
+  "Eritrotsit qanday parçalanişini va bilirubin hosil bölişini tuşuntiriş",
+  "Kamqonlik turlarini va kamqonlik hamda politsitemiyaning qon aylanişiga ta’sirini tuşuntiriş"
  ],
  "blocks": {
   "simple": [
    {
     "type": "heading",
     "level": 2,
-    "text": "Asosiy ğoya",
-    "id": "ch33-s-0-asosiy-goya",
-    "bid": "ch33-u0"
+    "text": "Eritrotsit nima qiladi",
+    "id": "ch33-eritrotsit-nima-qiladi",
+    "bid": "ch33-s0"
    },
    {
     "type": "paragraph",
-    "text": "Eritrotsitlarning asosiy vazifasi gemoglobinni taşiş, gemoglobin esa O₂ ni taşiydi. Ularning soni töqimalarning **kislorod bilan ta’minlanişiga** qarab boşqariladi. Mexanizm: gipoksiya → buyrakda HIF-1 → **eritropoetin** → suyak iligida proeritroblastlar köpayadi. Eritrotsit yetilişi uçun **B₁₂** va **folat** kerak (DNK sintezi), gemoglobin hosil bölişi uçun **temir**. Eritrotsitning umri ~120 kun. Anemiya yurak çiqarişini oşiradi; politsitemiya qon yopişqoqligini oşiradi.",
-    "bid": "ch33-u1"
+    "text": "Eritrotsit — yadrosiz, ikki tomoni botiq disk. U gemoglobin taşiydi, gemoglobin esa kislorodni öpkadan töqimaga olib boradi. Normada erkaklarda eritrotsitlar ~5,2 mln/mkl, ayollarda ~4,7 mln/mkl; gemoglobin 15 va 14 g/dl; gematokrit 40–45 %.",
+    "bid": "ch33-s1"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Eritrotsitlar: tuziliş va raqamlar",
-    "id": "ch33-s-2-eritrotsitlar-tuzilish-va-raqamlar",
-    "bid": "ch33-u2"
+    "text": "Qayerda hosil böladi",
+    "id": "ch33-qayerda-hosil-bo-ladi",
+    "bid": "ch33-s2"
+   },
+   {
+    "type": "paragraph",
+    "text": "Homilada — sariqlik xaltaçasi, keyin jigar va taloq, oxirida suyak iligi. Katta odamda — umurtqa, töş, qovurğa va yonboş suyagi iligi. Hamma qon hujayralari bitta pluripotent özak hujayradan çiqadi.",
+    "bid": "ch33-s3"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-02",
+    "bid": "ch33-s4"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Yetiliş",
+    "id": "ch33-yetilis",
+    "bid": "ch33-s5"
+   },
+   {
+    "type": "paragraph",
+    "text": "Proeritroblast → eritroblastlar → yadro çiqariladi → retikulotsit (qonda 1–2 kun) → eritrotsit. Retikulotsitlar normada 1 % dan kam.",
+    "bid": "ch33-s6"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-03",
+    "bid": "ch33-s7"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Eritropoetin",
+    "id": "ch33-eritropoetin",
+    "bid": "ch33-s8"
+   },
+   {
+    "type": "paragraph",
+    "text": "Töqimada kislorod kamaysa, buyrak eritropoetin ajratadi (90 %). U iligda eritrotsit hosil bölişini oşiradi. Yangi hujayralar ~5 kundan keyin çiqadi. Buyrak kasalligida eritropoetin kam — kamqonlik böladi.",
+    "bid": "ch33-s9"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-04",
+    "bid": "ch33-s10"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "B₁₂ va foliy kislota",
+    "id": "ch33-b12-va-foliy-kislota",
+    "bid": "ch33-s11"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ikkalasi DNK uçun kerak. Yetişmasa, katta va mört hujayralar (makrotsitlar) hosil böladi. B₁₂ sörilişi uçun me’dadagi içki omil kerak; u bölmasa — pernitsioz anemiya.",
+    "bid": "ch33-s12"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Gemoglobin va temir",
+    "id": "ch33-gemoglobin-va-temir",
+    "bid": "ch33-s13"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gemoglobin = 4 zanjir, har birida temirli gem. Bitta gemoglobin 4 ta O₂ taşiydi. Tanada 4–5 g temir bor, ulardan ~65 % gemoglobinda. Temir qonda transferrin bilan taşiladi, ferritin holida saqlanadi. Tana temirni asosan içakdan sörilişni özgartirib boşqaradi.",
+    "bid": "ch33-s14"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-06",
+    "bid": "ch33-s15"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Eritrotsit parçalanişi",
+    "id": "ch33-eritrotsit-parc-alanis-i",
+    "bid": "ch33-s16"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritrotsit ~120 kun yaşaydi, keyin taloqda yoriladi. Makrofaglar temirni qayta işlatadi, gemdan bilirubin hosil qiladi.",
+    "bid": "ch33-s17"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-07",
+    "bid": "ch33-s18"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kamqonlik turlari",
+    "id": "ch33-kamqonlik-turlari",
+    "bid": "ch33-s19"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Hb erkin holda plazmada aylanganda har ötişda ~3% i kapillyar va glomerula orqali çiqib ketardi. Şuning uçun u hujayra içida turadi.",
+      "text": "Qon yöqotiş: surunkali bölsa — temir tanqisligi, kiçik va oqiş hujayralar.",
       "depth": 0
      },
      {
-      "text": "**Qöşimça vazifalari**:",
+      "text": "Aplastik: ilik işlamaydi.",
       "depth": 0
      },
      {
-      "text": "köp **karboangidraza** saqlaydi: CO₂ + H₂O reaksiyasini bir neça ming marta tezlaştiradi va CO₂ ni HCO₃⁻ holida taşişga imkon beradi;",
-      "depth": 1
-     },
-     {
-      "text": "Hb yaxşi bufer, şuning uçun butun qonning buferlaş quvvatining köp qismi eritrotsitlarga töğri keladi.",
-      "depth": 1
-     },
-     {
-      "text": "**Şakli**: ikki tomoni botiq disk. Diametri ~7.8 µm, qalinligi 2.5 µm (markazda ≤1 µm), hajmi 90–95 µm³. Membranasi ortiqça, şuning uçun deformatsiyalansa ham yorilmaydi.",
+      "text": "Megaloblastik: B₁₂ yoki foliy kislota yetişmaydi.",
       "depth": 0
      },
      {
-      "text": "**Soni**: erkaklarda **5,200,000 ± 300,000/mm³**, ayollarda **4,700,000 ± 300,000/mm³**. Baland toğlarda köproq.",
+      "text": "Gemolitik: hujayralar tez yoriladi (sferotsitoz, öroqsimon hujayra, Rh mos kelmasligi).",
       "depth": 0
-     },
-     {
-      "text": "**Hb konsentratsiyasi**:",
-      "depth": 0
-     },
-     {
-      "text": "hujayra içida ≤**34 g/100 ml** (metabolik çegara);",
-      "depth": 1
-     },
-     {
-      "text": "Hct normal 40–45% bölganda qonda erkaklarda **15 g/dl**, ayollarda **14 g/dl**;",
-      "depth": 1
-     },
-     {
-      "text": "1 g Hb **1.34 ml O₂** biriktiradi, ya’ni 100 ml qon erkaklarda ~**20 ml**, ayollarda ~19 ml O₂ taşiydi (41-bob).",
-      "depth": 1
      }
     ],
-    "bid": "ch33-u3"
+    "bid": "ch33-s20"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kamqonlikda qon suyuq bölgani uçun yurak çiqarişi oşadi; zöriqişda yurak yetişmovçiligi boşlanişi mumkin.",
+    "bid": "ch33-s21"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Eritropoez",
-    "id": "ch33-s-4-eritropoez",
-    "bid": "ch33-u4"
+    "text": "Politsitemiya",
+    "id": "ch33-politsitemiya",
+    "bid": "ch33-s22"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritrotsitlar haddan taşqari köp. Ikkilamçi — baland toğ yoki yurak–öpka kasalligida. Haqiqiy politsitemiya — ilikdagi genetik özgariş; gematokrit 60–70 %, qon juda quyuq, tromboz xavfi yuqori.",
+    "bid": "ch33-s23"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-08",
+    "bid": "ch33-s24"
+   }
+  ],
+  "full": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Eritrotsitlar va ularning vazifalari",
+    "id": "ch33-eritrotsitlar-va-ularning-vazifalari",
+    "bid": "ch33-o0"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qonning eng köp hujayralari — **eritrotsitlar** (qizil qon tanaçalari). Ularning asosiy vazifasi — **gemoglobinni** taşiş, gemoglobin esa kislorodni öpkadan töqimalarga yetkazadi.",
+    "bid": "ch33-o1"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nima uçun gemoglobin plazmada erkin holda emas, hujayra içida yuradi? Ba’zi umurtqasiz hayvonlarda gemoglobin haqiqatan ham suyuqlikda erkin aylanadi. Lekin odam plazmasida erkin gemoglobin har gal kapillyarlardan ötganda taxminan **3 %** i kapillyar devori orqali töqimaga yoki buyrak koptokçasi orqali siydikka sizib ketadi. Gemoglobin hujayra içida bölganda bu yöqotiş bölmaydi. Bundan taşqari, eritrotsit içida gemoglobin plazma oqsillaridan bir neça barobar ziçroq — bu ham uni kapillyardan çiqib ketişdan saqlaydi.",
+    "bid": "ch33-o2"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritrotsitning yana ikki muhim vazifasi bor:",
+    "bid": "ch33-o3"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Joylari (Fig. 33-1)**:",
+      "text": "**Karboangidraza.** Eritrotsitda bu ferment köp. U CO₂ va suvdan karbonat kislota hosil bölişini **bir neça ming barobar** tezlaştiradi. Şu tufayli qon töqimalardan öpkaga juda köp CO₂ ni **bikarbonat (HCO₃⁻)** şaklida taşiy oladi.",
       "depth": 0
      },
      {
-      "text": "erta embrion davrida sariqlik xaltasi (yadroli primitiv eritrotsitlar);",
-      "depth": 1
-     },
-     {
-      "text": "homiladorlikning örta trimestrida **jigar**, qisman taloq va limfa tugunlari;",
-      "depth": 1
-     },
-     {
-      "text": "oxirgi oyda va tuğilgandan keyin faqat **suyak iligi**;",
-      "depth": 1
-     },
-     {
-      "text": "~5 yoşgaça deyarli barça suyaklar işlaydi; **~20 yoşdan keyin** uzun suyaklar iliği yoğga aylanadi (yelka va katta boldir suyagining proksimal qismidan taşqari);",
-      "depth": 1
-     },
-     {
-      "text": "kattalarda asosan pardasimon suyaklarda: umurtqalar, töş suyagi, qovurğalar, yonboş suyagi. Yoş ötgan sari ular ham kamroq işlaydi.",
-      "depth": 1
-     },
-     {
-      "text": "**Gemopoetik özak hujayralar (Fig. 33-2)**:",
+      "text": "**Bufer.** Gemoglobin — kuçli kislota–asos buferi. Butun qonning bufer quvvatining katta qismi eritrotsitlarga töğri keladi.",
       "depth": 0
-     },
-     {
-      "text": "**multipotent gemopoetik özak hujayra** (MHSC) barça qon hujayralarini beradi. Bir qismi özgarmay zaxira sifatida qoladi, yoş bilan kamayadi;",
-      "depth": 1
-     },
-     {
-      "text": "**yönalgan özak hujayralar**: CFU-E (eritrotsitlar), CFU-GM (granulotsitlar va monotsitlar), CFU-M (megakariotsitlar va trombotsitlar), limfoid özak hujayra (T va B limfotsitlar);",
-      "depth": 1
-     },
-     {
-      "text": "**ösiş induktorlari** (kamida 4 ta; **IL-3** deyarli barça yönalgan hujayralarga ta’sir qiladi) va **differensiatsiya induktorlari**. Ular ilikdan taşqaridagi omillar bilan boşqariladi: gipoksiya, infeksiya.",
-      "depth": 1
-     },
-     {
-      "text": "**Bosqiçlar (Fig. 33-3)**:",
-      "depth": 0
-     },
-     {
-      "text": "proeritroblast (CFU-E dan);",
-      "depth": 1
-     },
-     {
-      "text": "bazofil eritroblast;",
-      "depth": 1
-     },
-     {
-      "text": "**polixromatofil eritroblast**: Hb ilk bor şu bosqiçda paydo böladi;",
-      "depth": 1
-     },
-     {
-      "text": "ortoxromatik eritroblast: yadro kiçrayadi va çiqariladi, endoplazmatik retikulum söriladi;",
-      "depth": 1
-     },
-     {
-      "text": "**retikulotsit**: Golgi va mitoxondriya qoldiqlari bor; diapedez bilan qonga çiqadi va 1–2 kunda yetiladi. Normal holda eritrotsitlarning <1% i;",
-      "depth": 1
-     },
-     {
-      "text": "eritrotsit.",
-      "depth": 1
      }
     ],
-    "bid": "ch33-u5"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-33-01",
-    "bid": "ch33-u6"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-33-02",
-    "bid": "ch33-u7"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-33-03",
-    "bid": "ch33-u8"
+    "bid": "ch33-o4"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "Eritropoetin (Fig. 33-4)",
-    "id": "ch33-s-9-eritropoetin-fig-33-4",
-    "bid": "ch33-u9"
+    "text": "Şakli va ölçamlari",
+    "id": "ch33-s-akli-va-o-lc-amlari",
+    "bid": "ch33-o5"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Asosiy regulyator** qondagi eritrotsit konsentratsiyasi emas, **töqimalarning oksigenatsiyasi** (ehtiyojga nisbatan).",
-      "depth": 0
-     },
-     {
-      "text": "O₂ yetkazilişini kamaytiruvçi omillar: qon hajmi kamligi, anemiya, Hb kamligi, qon oqimi yomonligi, öpka kasalliklari. Qon ketiş, rentgen terapiyasidan keyin ilik qisman yöqolişi, baland toğ, surunkali yurak yetişmovçiligi eritropoezni oşiradi.",
-      "depth": 0
-     },
-     {
-      "text": "**Eritropoetin**:",
-      "depth": 0
-     },
-     {
-      "text": "glikoprotein, MW ~34,000. Usiz gipoksiya eritropoezni deyarli oşirmaydi;",
-      "depth": 1
-     },
-     {
-      "text": "**~90%** buyrakda (pöstloq va taşqi mağizdagi kanalçalar atrofidagi fibroblastsimon interstitsial hujayralar, ehtimol epiteliy ham), qolgani asosan **jigarda** hosil böladi;",
-      "depth": 1
-     },
-     {
-      "text": "**mexanizm**: buyrak gipoksiyasi → **HIF-1** köpayadi → eritropoetin genidagi gipoksiyaga javob elementiga boğlanadi → mRNK → sintez;",
-      "depth": 1
-     },
-     {
-      "text": "buyrakdan taşqaridagi gipoksiya ham ta’sir qiladi; noradrenalin, adrenalin va prostaglandinlar ham rağbatlantiradi;",
-      "depth": 1
-     },
-     {
-      "text": "ikkala buyrak yöq bölsa, oğir anemiya: jigar ehtiyojning faqat 1/3–1/2 qismini qoplaydi.",
-      "depth": 1
-     },
-     {
-      "text": "**Vaqt jadvali**: gipoksiyadan bir neça daqiqa–soatda boşlanadi, **24 soatda** maksimumga yetadi. Yangi eritrotsitlar **~5 kundan keyin** körinadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Ta’siri**: (1) özak hujayralardan proeritroblastlar hosil bölişini rağbatlantiradi; (2) bosqiçlardan tezroq ötkazadi.",
-      "depth": 0
-     },
-     {
-      "text": "Usiz eritrotsitlar juda kam hosil böladi. Köp eritropoetin va yetarli temir bilan işlab çiqariş **≥10 marta** oşadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch33-u10"
+    "type": "paragraph",
+    "text": "Normal eritrotsit — **ikki tomoni botiq disk**. Örtaça diametri **~7,8 mkm**, eng qalin joyida **~2,5 mkm**, markazida **1 mkm** va undan yupqa. Hajmi **90–95 fL** (mkm³).",
+    "bid": "ch33-o6"
    },
    {
-    "type": "figure",
-    "imageId": "gh14-fig-33-04",
-    "bid": "ch33-u11"
+    "type": "paragraph",
+    "text": "Eritrotsit kapillyardan siqilib ötganda şaklini juda kuçli özgartiradi — u deyarli istalgan şaklga kira oladigan \"xaltaça\"ga öxşaydi. Bunga sabab: membranasi içidagi moddaga nisbatan **ortiqça köp**. Şuning uçun şakli özgarganda membrana deyarli çözilmaydi va hujayra yorilmaydi. Ikki tomoni botiq şakl yuzaning hajmga nisbatini ham oşiradi — gazlar almaşinuvi uçun qulay.",
+    "bid": "ch33-o7"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritrotsitda **yadro, mitoxondriya va endoplazmatik tör yöq**. Energiyani faqat **glikoliz** beradi: glyukozaning taxminan 90 % i glikolizga, 10 % i pentoza yöliga ketadi. Pentoza yöli **NADPH** hosil qiladi, NADPH esa glutationni tiklab hujayrani oksidlaniş zararidan saqlaydi. Glikolizning yon mahsuloti **2,3-difosfoglitserat (2,3-DFG)** gemoglobinning kislorodga moyilligini pasaytiradi (bu nafas böliminda körib çiqiladi).",
+    "bid": "ch33-o8"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "B₁₂ va folat: yetiliş omillari",
-    "id": "ch33-s-12-b-va-folat-yetilish-omillari",
-    "bid": "ch33-u12"
+    "text": "Normal körsatkiçlar",
+    "id": "ch33-normal-ko-rsatkic-lar",
+    "bid": "ch33-o9"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Ikkalasi ham **timidin trifosfat** va DNK sintezi uçun zarur. Yetişmasa:",
-      "depth": 0
-     },
-     {
-      "text": "yadro yetilişi va böliniş buziladi;",
-      "depth": 1
-     },
-     {
-      "text": "yirik, oval, membranasi böş **makrotsitlar** hosil böladi;",
-      "depth": 1
-     },
-     {
-      "text": "ular O₂ ni normal taşiydi, lekin mört, umri normaning **1/2–1/3** qismi.",
-      "depth": 1
-     },
-     {
-      "text": "**Pernitsioz anemiya** (me’da şilliq qavati atrofiyasi):",
-      "depth": 0
-     },
-     {
-      "text": "me’da **parietal hujayralari** **içki omil** (intrinsic factor, glikoprotein) ajratadi;",
-      "depth": 1
-     },
-     {
-      "text": "söriliş yöli: içki omil B₁₂ ga boğlanib uni hazmdan himoya qiladi → **yonboş içak** çötkasimon hoşiyasidagi retseptorlarga boğlanadi → pinotsitoz;",
-      "depth": 1
-     },
-     {
-      "text": "B₁₂ jigarda saqlanadi. Kunlik ehtiyoj **1–3 µg**, zaxira ~1000 baravar köp, şuning uçun söriliş buzilgandan keyin anemiya **3–4 yilda** rivojlanadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Folat** (pteroilglutamat kislotasi): yaşil sabzavotlar, mevalar, göşt (ayniqsa jigar). Pişirişda oson parçalanadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Spru** (ingiçka içak kasalligi) ham folat, ham B₁₂ sörilişini buzadi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch33-u13"
+    "type": "paragraph",
+    "text": "Eritrotsitlar soni soğlom erkaklarda örtaça **5,2 mln/mkl** (±0,3 mln), ayollarda **4,7 mln/mkl** (±0,3 mln). Baland toğda yaşovçilarda bu son köproq.",
+    "bid": "ch33-o10"
    },
    {
-    "type": "heading",
-    "level": 2,
-    "text": "Gemoglobin hosil bölişi (Fig. 33-5, 33-6)",
-    "id": "ch33-s-14-gemoglobin-hosil-bolishi-fig-33-5-33-6",
-    "bid": "ch33-u14"
+    "type": "paragraph",
+    "text": "Eritrotsit gemoglobinni hujayra suyuqliğida taxminan **34 g/dl** gaça töplay oladi. Bu — gemoglobin hosil qiluvçi mexanizmning metabolik çegarasi, undan oşmaydi. Soğlom odamda har bir hujayradagi gemoglobin deyarli şu çegarada böladi. Gemoglobin hosil bölişi buzilganda esa hujayradagi gemoglobin ança kamayadi, eritrotsit hajmi ham kiçrayadi.",
+    "bid": "ch33-o11"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Polixromatofil eritroblast bosqiçida boşlanib, retikulotsitda ham ~1 kun davom etadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Bosqiçlar**:",
-      "depth": 0
-     },
-     {
-      "text": "2 suksinil-KoA (Krebs siklidan) + 2 glitsin → pirrol.",
-      "depth": 1
-     },
-     {
-      "text": "4 pirrol → **protoporfirin IX**.",
-      "depth": 1
-     },
-     {
-      "text": "Protoporfirin IX + **Fe²⁺** → **gem**.",
-      "depth": 1
-     },
-     {
-      "text": "Gem + polipeptid (globin) → Hb zanjiri (α yoki β; MW ~16,000).",
-      "depth": 1
-     },
-     {
-      "text": "2α + 2β → **HbA** (MW **64,458**).",
-      "depth": 1
-     },
-     {
-      "text": "Zanjir turlari: α, β, γ, δ. 4 ta Fe atomi 4 molekula O₂ ni (8 ta O atomi) biriktiradi. Zanjir turi O₂ ga moyillikni belgilaydi.",
-      "depth": 0
-     },
-     {
-      "text": "**O₂ boğlanişi**: Fe ning musbat boğlariga emas, **koordinatsion boğiga** böş va qaytar boğlanadi. O₂ ion emas, **molekulyar** holda taşiladi va şu holda çiqariladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Öroqsimon hujayrali anemiya (HbS)**:",
-      "depth": 0
-     },
-     {
-      "text": "β-zanjirlarda **glutamat örniga valin**;",
-      "depth": 1
-     },
-     {
-      "text": "past O₂ da Hb uzunligi ~15 µm gaça kristallar hosil qiladi;",
-      "depth": 1
-     },
-     {
-      "text": "hujayra kapillyarlardan öta olmaydi, kristallarning uçlari membranani yirtadi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch33-u15"
+    "type": "paragraph",
+    "text": "**Gematokrit** — qon hajmining hujayralarga töğri keladigan ulusi; normada **40–45 %**. Gematokrit va har bir hujayradagi gemoglobin normal bölsa, butun qonda gemoglobin erkaklarda örtaça **15 g/dl**, ayollarda **14 g/dl** böladi.",
+    "bid": "ch33-o12"
    },
    {
-    "type": "figure",
-    "imageId": "gh14-fig-33-05",
-    "bid": "ch33-u16"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-33-06",
-    "bid": "ch33-u17"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Temir almaşinuvi (Fig. 33-7)",
-    "id": "ch33-s-18-temir-almashinuvi-fig-33-7",
-    "bid": "ch33-u18"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Umumiy temir 4–5 g**:",
-      "depth": 0
-     }
-    ],
-    "bid": "ch33-u19"
+    "type": "paragraph",
+    "text": "Bir gramm gemoglobin töliq toyinganda **1,34 ml** kislorod biriktiradi. Demak, har 100 ml qon gemoglobin hisobiga erkaklarda **~20 ml**, ayollarda **~19 ml** kislorod taşiy oladi.",
+    "bid": "ch33-o13"
    },
    {
     "type": "table",
     "header": [
-     "Şakli",
-     "Uluşi"
+     "Körsatkiç",
+     "Erkak",
+     "Ayol"
     ],
     "rows": [
+     [
+      "Eritrotsitlar",
+      "~5,2 mln/mkl",
+      "~4,7 mln/mkl"
+     ],
      [
       "Gemoglobin",
-      "~65%"
+      "~15–16 g/dl",
+      "~14 g/dl"
      ],
      [
-      "Mioglobin",
-      "~4%"
+      "Gematokrit",
+      "~45 %",
+      "~40 %"
      ],
      [
-      "Hujayra ichidagi oksidlanishda ishtirok etuvchi gem birikmalari (sitoxromlar, sitoxromoksidaza, peroksidaza, katalaza)",
-      "~1%"
+      "Örtaça hujayra hajmi (MCV)",
+      "87–90 fL",
+      "87–90 fL"
      ],
      [
-      "Plazmadagi transferrin",
-      "~0.1%"
+      "Bir hujayradagi gemoglobin (MCH)",
+      "~29–30 pg",
+      "~29–30 pg"
      ],
      [
-      "Zaxira (asosan ferritin; retikuloendotelial tizim va gepatotsitlar)",
-      "15–30%"
+      "Hujayradagi gemoglobin konsentratsiyasi (MCHC)",
+      "~34 g/dl",
+      "~34 g/dl"
+     ],
+     [
+      "Umri",
+      "~120 kun",
+      "~120 kun"
      ]
     ],
-    "bid": "ch33-u20"
+    "bid": "ch33-o14"
+   },
+   {
+    "type": "paragraph",
+    "text": "Turli darsliklarda raqamlar biroz farq qiladi (masalan, erkakda eritrotsitlar 4,5–5,4 mln/mkl), lekin tartibi bir xil. Uçta \"indeks\" oddiy hisoblanadi:",
+    "bid": "ch33-o15"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Transport**: içakdan sörilgan Fe plazmada β-globulin **apotransferrin** bilan birikib **transferrin** hosil qiladi. Fe böş boğlangan, şuning uçun istalgan hujayraga beriladi. Ortiqça Fe asosan gepatotsitlarda, kamroq ilikning retikuloendotelial hujayralarida töplanadi.",
+      "text": "**MCV** = gematokrit × 10 / eritrotsitlar soni (mln/mkl). MCV 95 fL dan katta bölsa — **makrotsit**, 80 fL dan kiçik bölsa — **mikrotsit**.",
       "depth": 0
      },
      {
-      "text": "**Zaxira**:",
+      "text": "**MCH** = gemoglobin (g/dl) × 10 / eritrotsitlar soni.",
       "depth": 0
      },
      {
-      "text": "hujayra içida **apoferritin** (MW ~460,000) bilan birikib **ferritin** hosil qiladi; tarkibidagi Fe miqdori özgaruvçan (“zaxira temir”);",
-      "depth": 1
-     },
-     {
-      "text": "zaxira tölib ketganda erimaydigan **gemosiderin** hosil böladi; mikroskopda yirik zarraçalar körinadi. Ferritinni faqat elektron mikroskopda köriş mumkin;",
-      "depth": 1
-     },
-     {
-      "text": "plazma Fe kamaysa, ferritindan oson ajraladi.",
-      "depth": 1
-     },
-     {
-      "text": "**Eritroblastlarga yetkaziş**: transferrin eritroblast membranasidagi retseptorlarga kuçli boğlanadi → endotsitoz → Fe bevosita **mitoxondriyaga** yetkaziladi (gem sintezi). Transferrin yetişmasa, oğir **gipoxrom anemiya**.",
-      "depth": 0
-     },
-     {
-      "text": "**Yöqotiş**: erkaklarda ~**0.6 mg/kun** (asosan najas bilan). Ayollarda hayz bilan birga ~**1.3 mg/kun**.",
-      "depth": 0
-     },
-     {
-      "text": "**Söriliş**:",
-      "depth": 0
-     },
-     {
-      "text": "jigar öt bilan **apotransferrin** ajratadi. U ön ikki barmoqli içakda erkin Fe va Hb, mioglobin (göşt) bilan birikadi;",
-      "depth": 1
-     },
-     {
-      "text": "transferrin epiteliy retseptorlariga boğlanadi va pinotsitoz bilan söriladi, keyin plazma transferrini sifatida qonga çiqadi;",
-      "depth": 1
-     },
-     {
-      "text": "söriliş **juda sekin**, kuniga bir neça mg.",
-      "depth": 1
-     },
-     {
-      "text": "**Boşqaruv söriliş orqali**: barça apoferritin tölganda söriliş keskin kamayadi; zaxira tugaganda ~**5 martadan** köproq tezlaşadi.",
+      "text": "**MCHC** = gemoglobin × 100 / gematokrit. Past MCHC — **gipoxromiya** (hujayra oqaroq).",
       "depth": 0
      }
     ],
-    "bid": "ch33-u21"
+    "bid": "ch33-o16"
+   },
+   {
+    "type": "paragraph",
+    "text": "Katta odam tanasida taxminan **3 × 10¹³** eritrotsit va **~900 g** gemoglobin bor. Har soatda taxminan **10¹⁰** eritrotsit parçalanadi va şunça yangisi hosil böladi.",
+    "bid": "ch33-o17"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Qon hujayralari qayerda hosil böladi",
+    "id": "ch33-qon-hujayralari-qayerda-hosil-bo-ladi",
+    "bid": "ch33-o18"
+   },
+   {
+    "type": "paragraph",
+    "text": "Embrion hayotining dastlabki haftalarida yadroli boşlanğiç eritrotsitlar **sariqlik xaltaçasida** hosil böladi. Homiladorlikning örta uç oyligida asosiy a’zo — **jigar**, kamroq **taloq** va **limfa tugunlari**. Homiladorlikning oxirgi oyidan boşlab va tuğilgandan keyin eritrotsitlar faqat **suyak iligida** hosil böladi.",
+    "bid": "ch33-o19"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-33-07",
-    "bid": "ch33-u22"
+    "imageId": "r-ch33-01",
+    "bid": "ch33-o20"
    },
    {
-    "type": "heading",
-    "level": 2,
-    "text": "Eritrotsitning umri: ~120 kun",
-    "id": "ch33-s-23-eritrotsitning-umri-120-kun",
-    "bid": "ch33-u23"
+    "type": "paragraph",
+    "text": "Taxminan **5 yoşgaça** deyarli hamma suyaklarning iligi faol. **20 yoşga** kelib uzun suyaklar (yelka va katta boldir suyagining yuqori uçidan taşqari) iligi yoğga aylanadi va eritrotsit işlab çiqarmaydi. Katta odamda eritrotsitlar asosan **umurtqalar, töş suyagi, qovurğalar va yonboş suyagi** iligida hosil böladi; bu suyaklarda ham yoş ötgan sari ilik kamroq mahsuldor böladi.",
+    "bid": "ch33-o21"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Yadrosi, mitoxondriyasi va endoplazmatik retikulumi yöq, lekin sitoplazma fermentlari glyukozadan ATP hosil qiladi. Bu fermentlar:",
-      "depth": 0
-     },
-     {
-      "text": "membrana elastikligini saqlaydi;",
-      "depth": 1
-     },
-     {
-      "text": "ion transportini ta’minlaydi;",
-      "depth": 1
-     },
-     {
-      "text": "Fe ni Fe²⁺ (ferro) holida uşlaydi;",
-      "depth": 1
-     },
-     {
-      "text": "oqsillarni oksidlanişdan himoya qiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Qariganda mörtlaşadi va tor joyda yoriladi, köpinça **taloq** qizil pulpasida: trabekulalar orasi **3 µm**, eritrotsit diametri ~8 µm. Splenektomiyadan keyin qonda eski va ğayritabiiy eritrotsitlar köpayadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Hb parçalanişi**:",
-      "depth": 0
-     },
-     {
-      "text": "makrofaglar fagotsitoz qiladi: jigarning **Kupffer hujayralari**, taloq va ilik makrofaglari;",
-      "depth": 1
-     },
-     {
-      "text": "Fe transferrin bilan ilikka yoki zaxiraga (ferritin) qaytadi;",
-      "depth": 1
-     },
-     {
-      "text": "porfirin **bilirubin**ga aylanadi va jigar orqali öt bilan çiqariladi (71-bob).",
-      "depth": 1
-     }
-    ],
-    "bid": "ch33-u24"
+    "type": "paragraph",
+    "text": "Suyak iligi — tananing eng katta a’zolaridan biri, hajmi jigarga yaqin. Qiziq tomoni: ilik hujayralarining taxminan **75 %** i leykotsitlar qatoriga, faqat **25 %** i eritrotsitlar qatoriga tegişli — holbuki qonda eritrotsitlar leykotsitlardan **500 barobardan ham köp**. Sababi — leykotsitlar qisqa yaşaydi, eritrotsitlar esa uzoq.",
+    "bid": "ch33-o22"
    },
    {
-    "type": "heading",
-    "level": 2,
-    "text": "Anemiyalar",
-    "id": "ch33-s-25-anemiyalar",
-    "bid": "ch33-u25"
-   },
-   {
-    "type": "table",
-    "header": [
-     "Tur",
-     "Mexanizm"
-    ],
-    "rows": [
-     [
-      "**Qon yo‘qotish anemiyasi**",
-      "o‘tkir qon ketishda plazma 1–3 kunda, eritrotsitlar **3–6 haftada** tiklanadi. Surunkali qon yo‘qotishda Fe yetishmaydi: **mikrotsitar gipoxrom** anemiya"
-     ],
-     [
-      "**Aplastik anemiya**",
-      "ilik ishlamaydi: yuqori dozali nurlanish, kimyoterapiya, toksik moddalar (insektitsidlar, benzin tarkibidagi **benzol**), autoimmun kasallik (SLE). ~yarmi idiopatik. Davosi: qon quyish yoki **ilik transplantatsiyasi**"
-     ],
-     [
-      "**Megaloblastik anemiya**",
-      "B₁₂, folat yoki ichki omil yetishmaydi: pernitsioz anemiya, **total gastrektomiya**, **spru**. Yirik, g‘alati shaklli, mo‘rt megaloblastlar"
-     ],
-     [
-      "**Gemolitik anemiya**",
-      "eritrotsitlar mo‘rt bo‘ladi, ko‘pincha irsiy sabab bilan; ishlab chiqarish normal yoki yuqori bo‘lsa ham"
-     ],
-     [
-      "– **Irsiy sferotsitoz**",
-      "kichik sharsimon hujayralar siqilishga chidamaydi va taloqda yoriladi"
-     ],
-     [
-      "– **O‘roqsimon hujayrali anemiya**",
-      "G‘arbiy Afrika va Amerika qora tanlilarining 0.3–1.0% ida. **Kriz**: past O₂ → o‘roqsimon shakl → gemoliz → yanada past O₂. Bir necha soatda keskin anemiya, ba’zan o‘lim"
-     ],
-     [
-      "– **Homila eritroblastozi**",
-      "Rh-manfiy onaning antitelolari Rh-musbat homila eritrotsitlarini yemiradi. Qonda ko‘p blast shakllari paydo bo‘ladi (36-bob)"
-     ]
-    ],
-    "bid": "ch33-u26"
+    "type": "paragraph",
+    "text": "Katta odamda ilik şikastlansa yoki fibrozga uçrasa, qon hujayralari yana jigar va taloqda hosil böla boşlaydi — **ilikdan taşqari qon yaratiş**.",
+    "bid": "ch33-o23"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "Anemiyaning qon aylanişiga ta’siri",
-    "id": "ch33-s-27-anemiyaning-qon-aylanishiga-tasiri",
-    "bid": "ch33-u27"
+    "text": "Gemopoez: bitta özak hujayradan hammasi",
+    "id": "ch33-gemopoez-bitta-o-zak-hujayradan-hammasi",
+    "bid": "ch33-o24"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qonning barça hujayralari suyak iligidagi bitta xil hujayradan — **pluripotent (köp qirrali) gemopoetik özak hujayradan** kelib çiqadi. Bu hujayra bölinganda bir qismi xuddi özidek qoladi va ilikda zaxira bölib turadi (soni yoş bilan biroz kamayadi). Qolganlari ma’lum yönalişga \"boğlanadi\" — ular **yönaltirilgan özak hujayralar** deyiladi. Taşqi körinişi özak hujayradan deyarli farq qilmasa ham, ular endi faqat bir yoki bir neça hujayra turini bera oladi.",
+    "bid": "ch33-o25"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-02",
+    "bid": "ch33-o26"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yönaltirilgan özak hujayralar laboratoriyada östirilsa, ma’lum hujayralar **koloniyasini** hosil qiladi. Şuning uçun ular **koloniya hosil qiluvçi birlik (KHB)** deb ataladi:",
+    "bid": "ch33-o27"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**KHB-E** — eritrotsitlar beradi;",
+      "depth": 0
+     },
+     {
+      "text": "**KHB-GM** — granulotsitlar va monotsitlar beradi;",
+      "depth": 0
+     },
+     {
+      "text": "megakariotsitlar, eozinofillar, limfotsitlar uçun ham alohida yönaltirilgan hujayralar bor.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o28"
+   },
+   {
+    "type": "paragraph",
+    "text": "Özak hujayralar osteoklastlar, jigarning Kupfer hujayralari, semiz hujayralar va dendrit hujayralarni ham beradi. Juda oz sonli özak hujayra butunlay yöq qilingan ilikni qayta tiklay oladi — **ilik köçirib ötkaziş** şunga asoslangan.",
+    "bid": "ch33-o29"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ösiş va differensiatsiya omillari",
+    "id": "ch33-o-sis-va-differensiatsiya-omillari",
+    "bid": "ch33-o30"
+   },
+   {
+    "type": "paragraph",
+    "text": "Özak hujayralarning ösişi va köpayişini bir neça oqsil — **ösiş induktorlari** boşqaradi. Ulardan biri — **interleykin-3 (IL-3)** — deyarli hamma yönaltirilgan özak hujayralarga ta’sir qiladi, boşqalari esa faqat ma’lum qatorlarga:",
+    "bid": "ch33-o31"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**GM-KSO** (granulotsit–monotsit koloniya stimullovçi omil) — neytrofil, eozinofil va monotsit qatorlari;",
+      "depth": 0
+     },
+     {
+      "text": "**G-KSO** — granulotsitlar;",
+      "depth": 0
+     },
+     {
+      "text": "**M-KSO** — monotsit–makrofaglar (osteoklastlar ham);",
+      "depth": 0
+     },
+     {
+      "text": "**IL-5** — eozinofillar;",
+      "depth": 0
+     },
+     {
+      "text": "**trombopoetin** — megakariotsitlar va trombotsitlar;",
+      "depth": 0
+     },
+     {
+      "text": "**eritropoetin** — eritrotsitlar.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o32"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ösiş omillari hujayralarni köpaytiradi, lekin ularni yetiltirmaydi. Yetiliş — boşqa oqsillar, **differensiatsiya induktorlari**ning işi: ular hujayrani yetuk hujayra tomon bir neça qadam olib boradi.",
+    "bid": "ch33-o33"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu omillarning hosil bölişini ilikdan taşqaridagi omillar boşqaradi. Masalan, uzoq vaqt kislorod yetişmasa eritrotsitlar keskin köpayadi; infeksiyalarda esa aynan şu infeksiyaga qarşi kerakli leykotsitlar köpayadi.",
+    "bid": "ch33-o34"
+   },
+   {
+    "type": "paragraph",
+    "text": "rekombinant G-KSO kimyoterapiyadan keyingi neytropeniyada, GM-KSO esa ilik köçirib ötkazilgandan keyin leykotsitlarni tezroq tiklaş uçun beriladi.",
+    "bid": "ch33-o35"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Eritrotsit yetiliş bosqiçlari",
+    "id": "ch33-eritrotsit-yetilis-bosqic-lari",
+    "bid": "ch33-o36"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritrotsitlar qatoriga tegişli ekanini aniq bilsa böladigan birinçi hujayra — **proeritroblast**. Kerakli stimul bölganda KHB-E dan köp proeritroblast hosil böladi va har biri bir neça marta bölinib köp eritrotsit beradi.",
+    "bid": "ch33-o37"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-03",
+    "bid": "ch33-o38"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bosqiçlar:",
+    "bid": "ch33-o39"
    },
    {
     "type": "list",
     "ordered": true,
     "items": [
      {
-      "text": "Qon yopişqoqligi ~3 dan **1.5** ga tuşadi (suvga nisbatan), periferik qarşilik kamayadi va venoz qaytiş oşadi.",
+      "text": "**Bazofil eritroblast** — asosiy böyoqlar bilan böyaladi (ribosomalar köp), gemoglobin hali kam.",
       "depth": 0
      },
      {
-      "text": "Gipoksiya tomirlarni kengaytiradi.",
+      "text": "**Polixromatofil eritroblast** — **gemoglobin birinçi marta paydo böladi**.",
       "depth": 0
      },
      {
-      "text": "**Yurak çiqarişi 3–4 martagaça** oşadi. Bu O₂ yetkazilişini qisman qoplaydi.",
+      "text": "**Ortoxromatik eritroblast** — hujayra gemoglobinga töladi (taxminan 34 %), yadro kiçrayib ziçlaşadi va oxiri hujayradan **çiqarib yuboriladi**. Endoplazmatik tör ham söriladi.",
       "depth": 0
      },
      {
-      "text": "**Jismoniy maşqda** yurak ortiqça işlay olmaydi: oğir töqima gipoksiyasi va **ötkir yurak yetişmovçiligi** xavfi.",
+      "text": "**Retikulotsit** — hujayrada hali oz miqdorda bazofil modda (Golji apparati, mitoxondriya va ribosomalar qoldiği) bor. Maxsus böyoqda u tör şaklida körinadi — nomi şundan. Retikulotsit iligdan qonga kapillyar devoridagi teşikçalardan siqilib ötadi — **diapedez**.",
+      "depth": 0
+     },
+     {
+      "text": "Qonda bu qoldiq **1–2 kun** içida yöqoladi va hujayra **yetuk eritrotsit**ga aylanadi.",
       "depth": 0
      }
     ],
-    "bid": "ch33-u28"
+    "bid": "ch33-o40"
+   },
+   {
+    "type": "paragraph",
+    "text": "Retikulotsitlar qisqa yaşagani uçun normada barça eritrotsitlarning **1 % dan biroz kami**ni taşkil qiladi.",
+    "bid": "ch33-o41"
+   },
+   {
+    "type": "paragraph",
+    "text": "retikulotsitlar soni — iligning qanday işlayotganining eng oddiy körsatkiçi. Qon yöqotişdan keyin yoki temir, B₁₂ bilan davolaş boşlanganda retikulotsitlar bir neça kunda köpayadi (\"retikulotsitar kriz\"). Kamqonlikda retikulotsitlar kam bölsa — ilik yetarli işlamayapti.",
+    "bid": "ch33-o42"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Eritropoetin eritrotsitlar sonini boşqaradi",
+    "id": "ch33-eritropoetin-eritrotsitlar-sonini-bos-qaradi",
+    "bid": "ch33-o43"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qondagi eritrotsitlarning umumiy massasi tor çegarada uşlab turiladi: (1) kislorodni töqimalarga yetkazişga yetarli bölsin, (2) lekin qon oqimini qiyinlaştiradigan darajada köp bölmasin.",
+    "bid": "ch33-o44"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Töqimalarga yetadigan kislorod kamaysa, eritrotsit hosil bölişi oşadi.** Misollar:",
+    "bid": "ch33-o45"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Qon yöqotiş va kamqonlik** — ilik köp eritrotsit işlab çiqara boşlaydi.",
+      "depth": 0
+     },
+     {
+      "text": "**Iligning bir qismi yöq qilinsa** (masalan, nurlaniş bilan) — qolgan ilik giperplaziyaga uçraydi.",
+      "depth": 0
+     },
+     {
+      "text": "**Baland toğ** — havoda kislorod kam. Bu holatda eritrotsitlar konsentratsiyasi emas, balki **töqimaga yetadigan kislorodning ehtiyojga nisbati** boşqaruvçi omil böladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Uzoq davom etgan yurak yetişmovçiligi va öpka kasalliklari** — töqima gipoksiyasi gematokritni va köpinça umumiy qon hajmini oşiradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o46"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-04",
+    "bid": "ch33-o47"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Eritropoetin — buyrak gormoni",
+    "id": "ch33-eritropoetin-buyrak-gormoni",
+    "bid": "ch33-o48"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kislorod kam bölganda eritrotsit hosil bölişini oşiradigan asosiy omil — qonda aylanadigan gormon **eritropoetin**. Bu molekula massasi taxminan **34 000** bölgan glikoprotein. Eritropoetin bölmasa, gipoksiya eritrotsit hosil bölişini deyarli oşirmaydi. Tizim işlasa, gipoksiya eritropoetinni keskin oşiradi, eritropoetin esa gipoksiya yöqolguniça eritrotsit hosil bölişini kuçaytiradi.",
+    "bid": "ch33-o49"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Eritropoetinning taxminan **90 %** i **buyrakda**, qolgani asosan **jigarda** hosil böladi.",
+      "depth": 0
+     },
+     {
+      "text": "Buyrakda uni asosan pöstloq va mağizning taşqi qismida kanalçalarni örab turgan **fibroblastga öxşaş interstitsial hujayralar** işlab çiqaradi deb hisoblanadi — buyrakning kislorod sarfi aynan şu yerda katta. Boşqa hujayralar ham qatnaşişi mumkin.",
+      "depth": 0
+     },
+     {
+      "text": "Buyrak töqimasida kislorod kamaysa **gipoksiyada induksiyalanuvçi omil-1 (HIF-1)** köpayadi. HIF-1 — transkripsiya omili: eritropoetin genidagi **gipoksiyaga javob elementi**ga birikadi va gen transkripsiyasini kuçaytiradi.",
+      "depth": 0
+     },
+     {
+      "text": "Ba’zan buyrakdan boşqa joydagi gipoksiya ham buyrak eritropoetinini oşiradi — demak, qöşimça sezuvçi bor. **Noradrenalin, adrenalin** va ba’zi **prostaglandinlar** eritropoetin hosil bölişini oşiradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o50"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ikkala buyrak olib taşlansa yoki kasallik bilan yemirilsa, odam **albatta kamqonlikka uçraydi**. Jigar va boşqa töqimalardagi 10 % eritropoetin kerakli eritrotsitlarning faqat **uçdan bir yoki yarmi**ni ta’minlay oladi.",
+    "bid": "ch33-o51"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Eritropoetin qanday ta’sir qiladi",
+    "id": "ch33-eritropoetin-qanday-ta-sir-qiladi",
+    "bid": "ch33-o52"
+   },
+   {
+    "type": "paragraph",
+    "text": "Odam kislorodi kam havoga tuşsa, eritropoetin **bir neça daqiqa–soat** içida hosil böla boşlaydi va **24 soatda** eng yuqori darajaga yetadi. Lekin yangi eritrotsitlar qonda taxminan **5 kundan keyin** paydo böladi. Bundan xulosa: eritropoetinning asosiy ta’siri — iligdagi özak hujayralardan **proeritroblastlar hosil bölişini** kuçaytiriş. Bundan taşqari, u eritroblastlarning bosqiçlardan **tezroq ötişini** ham ta’minlaydi.",
+    "bid": "ch33-o53"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayralar odam kam kislorodli muhitda turguniça yoki kislorod yetkaziş yana yetarli bölguniça tez hosil böladi. Keyin eritropoetin kerakli sonni saqlaydigan, lekin ortiqça hujayra bermaydigan darajaga tuşadi.",
+    "bid": "ch33-o54"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritropoetin bölmasa, ilik juda oz eritrotsit beradi. Eritropoetin köp bölsa va temir hamda boşqa kerakli moddalar yetarli bölsa, eritrotsit hosil bölişi normadan **10 barobar va undan köp** oşişi mumkin. Demak, bu boşqaruv juda kuçli.",
+    "bid": "ch33-o55"
+   },
+   {
+    "type": "paragraph",
+    "text": "surunkali buyrak kasalligida kamqonlikning asosiy sababi — eritropoetin yetişmovçiligi (32-bölim). Bunday bemorlarga **rekombinant eritropoetin** beriladi. Sportda eritropoetin dopingi taqiqlangan: gematokrit oşib, qon qovuşqoqlaşadi va tromboz xavfi tuğiladi.",
+    "bid": "ch33-o56"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Yetiliş uçun B₁₂ vitamini va foliy kislota kerak",
+    "id": "ch33-yetilis-uc-un-b12-vitamini-va-foliy-kislota-kerak",
+    "bid": "ch33-o57"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritropoetik hujayralar — tanadagi eng tez bölinadigan hujayralardan. Şuning uçun ularning yetilişiga ovqatlaniş kuçli ta’sir qiladi.",
+    "bid": "ch33-o58"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritrotsitlarning oxirgi yetilişi uçun ayniqsa ikki vitamin muhim: **B₁₂ vitamini (sianokobalamin)** va **foliy kislota**. Ikkalasi ham, har biri özgaça yöl bilan, **timidin trifosfat** hosil bölişi uçun kerak — bu DNK ning asosiy quriliş bloklaridan biri. Ular yetişmasa:",
+    "bid": "ch33-o59"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "DNK kam va notöğri hosil böladi, yadro yetilmaydi, hujayra bölinişi buziladi;",
+      "depth": 0
+     },
+     {
+      "text": "eritroblastlar tez köpaymaydi, oddiydan katta hujayralar — **makrotsitlar** hosil böladi;",
+      "depth": 0
+     },
+     {
+      "text": "makrotsitlar membranasi nozik, şakli köpinça notekis, oval;",
+      "depth": 0
+     },
+     {
+      "text": "ular kislorodni normal taşiydi, lekin mört bölgani uçun **umri normadan 2–3 barobar qisqa**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o60"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu holat **yetiliş buzilişi** deyiladi.",
+    "bid": "ch33-o61"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Pernitsioz anemiya: B₁₂ sörilmaydi",
+    "id": "ch33-pernitsioz-anemiya-b12-so-rilmaydi",
+    "bid": "ch33-o62"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yetiliş buzilişining köp uçraydigan sababi — B₁₂ vitamini ovqat yölidan sörilmasligi. **Pernitsioz anemiya**da me’da şilliq qavati **atrofiyaga** uçraydi va normal şira işlab çiqarmaydi. Me’da bezlarining **qoplovçi hujayralari** **içki omil** deb ataladigan glikoproteinni ajratadi. B₁₂ uning yordamida söriladi:",
+    "bid": "ch33-o63"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Içki omil B₁₂ bilan mahkam birikadi va uni hazm şiralaridan saqlaydi.",
+      "depth": 0
+     },
+     {
+      "text": "Şu holda kompleks **yonboş içak**dagi şilliq hujayralarning maxsus retseptorlariga birikadi.",
+      "depth": 0
+     },
+     {
+      "text": "Keyingi bir neça soatda B₁₂ içki omil bilan birga **pinotsitoz** yöli bilan qonga ötadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o64"
+   },
+   {
+    "type": "paragraph",
+    "text": "Içki omil bölmasa, B₁₂ sörilmaydi.",
+    "bid": "ch33-o65"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sörilgan B₁₂ avval **jigarda** köp miqdorda töplanadi va ilikka kerakli miqdorda asta-sekin beriladi. Normal yetiliş uçun kuniga atigi **1–3 mkg** B₁₂ kerak, jigar va boşqa töqimalardagi zaxira esa bundan **taxminan 1000 barobar** köp. Şuning uçun B₁₂ sörilmay qolgandan keyin kamqonlik odatda **3–4 yilda** rivojlanadi.",
+    "bid": "ch33-o66"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Foliy kislota** yaşil sabzavotlar, ba’zi mevalar va göştda (ayniqsa jigarda) böladi, lekin **pişirişda oson parçalanadi**. Içakda söriliş buzilganda (masalan, **sprue** kasalligida) foliy kislota ham, B₁₂ ham yomon söriladi.",
+    "bid": "ch33-o67"
+   },
+   {
+    "type": "paragraph",
+    "text": "B₁₂ yetişmovçiligida kamqonlikdan taşqari **nerv tizimi** ham zararlanadi (orqa miya ustunlari degeneratsiyasi). Faqat foliy kislota berilsa, qon manzarasi yaxşilanadi, lekin nerv zararlanişi davom etadi — şuning uçun megaloblastik anemiyada avval B₁₂ yetişmovçiligi istisno qilinadi.",
+    "bid": "ch33-o68"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Gemoglobin hosil bölişi",
+    "id": "ch33-gemoglobin-hosil-bo-lis-i",
+    "bid": "ch33-o69"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gemoglobin sintezi **polixromatofil eritroblastlarda** boşlanadi va **retikulotsit** bosqiçida ham davom etadi. Retikulotsit qonga çiqqandan keyin ham yana bir kunça oz miqdorda gemoglobin hosil qiladi.",
+    "bid": "ch33-o70"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-05",
+    "bid": "ch33-o71"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sintez bosqiçlari:",
+    "bid": "ch33-o72"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Krebs siklida hosil bölgan **suksinil-KoA** **glitsin** bilan birikib **pirrol** molekulasini hosil qiladi.",
+      "depth": 0
+     },
+     {
+      "text": "Törtta pirrol birikib **protoporfirin IX** ni beradi.",
+      "depth": 0
+     },
+     {
+      "text": "Protoporfirin IX **temir** bilan birikib **gem** hosil qiladi.",
+      "depth": 0
+     },
+     {
+      "text": "Har bir gem ribosomalarda sintezlangan uzun polipeptid — **globin** bilan birikib **gemoglobin zanjiri**ni hosil qiladi (massasi ~16 000).",
+      "depth": 0
+     },
+     {
+      "text": "Törtta zanjir böşgina birikib butun gemoglobin molekulasini beradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o73"
+   },
+   {
+    "type": "paragraph",
+    "text": "Zanjirlar aminokislota tarkibiga qarab bir neça xil böladi: **α, β, γ, δ** zanjirlar. Katta odamda eng köp uçraydigan **gemoglobin A** = **2 α + 2 β** zanjir (molekula massasi ~64 500). Boşqa turlar:",
+    "bid": "ch33-o74"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**HbA₂** (2 α + 2 δ) — katta odamda ~2,5 %;",
+      "depth": 0
+     },
+     {
+      "text": "**HbF** (homila gemoglobini, 2 α + 2 γ) — 2,3-DFG ni kuçsiz biriktiradi, şuning uçun kislorodga moyilligi yuqori; bu kislorodning onadan homilaga ötişini osonlaştiradi. Tuğilgandan keyin tez HbA bilan almaşadi;",
+      "depth": 0
+     },
+     {
+      "text": "**HbA1c** — β zanjirga glyukoza birikkan şakl; qandli diabetda oşadi va oxirgi 2–3 oydagi qand nazoratini körsatadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o75"
+   },
+   {
+    "type": "paragraph",
+    "text": "Har bir zanjirda bitta temirli **gem** bor. Demak, bitta gemoglobinda **4 ta temir atomi** va u **4 ta O₂ molekulasini** (8 ta kislorod atomini) taşiy oladi. Zanjir turi gemoglobinning kislorodga moyilligini belgilaydi.",
+    "bid": "ch33-o76"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gemoglobinning eng muhim xususiyati — kislorod bilan **böş va qaytar** birikiş. Kislorod temirning ikkita musbat valentligiga emas, balki **koordinatsion boğlaridan biriga** juda böş birikadi. Kislorod ion holiga ötmaydi — **molekula (O₂)** holida taşiladi va töqimada ham O₂ holida ajraladi. Buning uçun temir **ikki valentli (Fe²⁺)** bölişi kerak.",
+    "bid": "ch33-o77"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Oksidlovçi moddalar Fe²⁺ ni **Fe³⁺** ga aylantirsa, **metgemoglobin** hosil böladi — u kislorod taşimaydi, teri kökimtir körinadi. Eritrotsitdagi metgemoglobin reduktaza uni doimiy qaytarib turadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Is gazi (CO)** gemoglobinga kisloroddan bir neça yuz barobar kuçli birikadi va kislorodni siqib çiqaradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o78"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Öroqsimon hujayrali kamqonlik",
+    "id": "ch33-o-roqsimon-hujayrali-kamqonlik",
+    "bid": "ch33-o79"
+   },
+   {
+    "type": "paragraph",
+    "text": "Zanjirdagi bitta aminokislota özgarişi ham gemoglobin xossasini özgartiradi. **Öroqsimon hujayrali kamqonlik**da β zanjirlarning **6-örnida glutamin kislota örniga valin** turadi — bu **gemoglobin S (HbS)**. Kislorod kam bölganda HbS eritrotsit içida uzunligi **15 mkm** gaça yetadigan **kristallarga** aylanadi. Hujayra öroq şakliga kiradi, mayda kapillyarlardan öta olmaydi, kristallarning ötkir uçlari membranani yirtadi.",
+    "bid": "ch33-o80"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Temir almaşinuvi",
+    "id": "ch33-temir-almas-inuvi",
+    "bid": "ch33-o81"
+   },
+   {
+    "type": "paragraph",
+    "text": "Temir faqat gemoglobin uçun emas, **mioglobin, sitoxromlar, sitoxromoksidaza, peroksidaza va katalaza** uçun ham kerak. Tanadagi temir jami **4–5 g**:",
+    "bid": "ch33-o82"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Qayerda",
+     "Ulusi"
+    ],
+    "rows": [
+     [
+      "Gemoglobin",
+      "~65 %"
+     ],
+     [
+      "Mioglobin",
+      "~4 %"
+     ],
+     [
+      "Hujayra içi oksidlanişidagi gem birikmalari",
+      "~1 %"
+     ],
+     [
+      "Plazmada transferrin bilan",
+      "~0,1 %"
+     ],
+     [
+      "Zaxira (asosan ferritin) — jigar va makrofaglarda",
+      "15–30 %"
+     ]
+    ],
+    "bid": "ch33-o83"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-06",
+    "bid": "ch33-o84"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Taşiliş va zaxira",
+    "id": "ch33-tas-ilis-va-zaxira",
+    "bid": "ch33-o85"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Içakdan sörilgan temir plazmada darhol beta-globulin **apotransferrin** bilan birikib **transferrin** hosil qiladi. Transferrinda temir böş boğlangan, şuning uçun istalgan töqimaga oson beriladi. Bitta transferrin molekulasi 2 ta temir atomini taşiydi.",
+      "depth": 0
+     },
+     {
+      "text": "Hujayra sitoplazmasida temir asosan **apoferritin** oqsili bilan birikib **ferritin** hosil qiladi. Apoferritin juda katta (massasi ~460 000) va unga temir turli miqdorda birikadi. Ferritindagi temir — **zaxira temir**.",
+      "depth": 0
+     },
+     {
+      "text": "Zaxira oşib ketganda temirning bir qismi juda erimaydigan **gemosiderin** holida töplanadi. Gemosiderin oddiy mikroskopda yirik donaçalar bölib körinadi; ferritin zarralari esa faqat elektron mikroskopda körinadi.",
+      "depth": 0
+     },
+     {
+      "text": "Plazmada temir kamaysa, ferritindan oson ajralib transferrin bilan kerakli joyga boradi.",
+      "depth": 0
+     },
+     {
+      "text": "Transferrin **iligdagi eritroblastlar** membranasidagi retseptorlarga mahkam birikadi va temir bilan birga **endotsitoz** yöli bilan hujayraga kiradi. Temir töğridan töğri **mitoxondriyaga** — gem hosil böladigan joyga — yetkaziladi. Transferrin yetişmasa, temir eritroblastlarga yetmaydi va oğir **gipoxrom kamqonlik** rivojlanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o86"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritrotsitlar **~120 kun** yaşab parçalanganda, gemoglobin monotsit–makrofag hujayralari tomonidan yutiladi. Temir ajralib asosan ferritin havzasiga töplanadi va yangi gemoglobin uçun qayta işlatiladi. Şuning uçun tana temirini juda tejaydi.",
+    "bid": "ch33-o87"
+   },
+   {
+    "type": "paragraph",
+    "text": "Erkak kuniga örtaça **~0,6 mg** temir yöqotadi, asosan najas bilan. Qon ketganda yöqotiş oşadi. Ayolda hayz qoni hisobiga uzoq muddatdagi örtaça yöqotiş **~1,3 mg/kun**.",
+    "bid": "ch33-o88"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Içakda temir sörilişi",
+    "id": "ch33-ic-akda-temir-so-rilis-i",
+    "bid": "ch33-o89"
+   },
+   {
+    "type": "paragraph",
+    "text": "Temir ingiçka içakning hamma qismida söriladi, eng köp — **ön ikki barmoq içakda**. Içak hujayrasi temirni ikki xil oladi: göştdagi **gem temiri** alohida yöl bilan oson söriladi; ion holidagi temir esa avval **Fe²⁺** ga qaytarilib maxsus taşuvçi orqali hujayraga kiradi. Hujayradan qonga temir **ferroportin** orqali çiqadi va transferringa birikadi.",
+    "bid": "ch33-o90"
+   },
+   {
+    "type": "paragraph",
+    "text": "Söriliş **juda sekin** — kuniga köpi bilan **bir neça milligramm**. Ovqatda temir köp bölsa ham, uning faqat kiçik ulusi söriladi.",
+    "bid": "ch33-o91"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tana temiri asosan **söriliş tezligi** orqali boşqariladi:",
+    "bid": "ch33-o92"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Zaxira töla bölsa (apoferritin deyarli hammasi temir bilan band), söriliş keskin kamayadi.",
+      "depth": 0
+     },
+     {
+      "text": "Zaxira tugasa, söriliş **5 barobar va undan köp** oşişi mumkin.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o93"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu boşqaruvda jigar gormoni **gepsidin** markaziy örin tutadi: temir köp bölsa gepsidin oşib, ferroportinni parçalatadi va temirning içakdan qonga çiqişini kamaytiradi; temir kam bölsa yoki eritropoez kuçaysa gepsidin kamayadi.",
+    "bid": "ch33-o94"
+   },
+   {
+    "type": "paragraph",
+    "text": "**temir tanqisligi** — dunyodagi eng köp uçraydigan kamqonlik sababi. Ferritin past bölişi zaxira tugaganini körsatadi. Aksinça, ortiqça temir (gemoxromatoz yoki köp qon quyiş) jigar, yurak va me’da osti bezida töplanib ularni zararlaydi.",
+    "bid": "ch33-o95"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Eritrotsitlar qanday parçalanadi",
+    "id": "ch33-eritrotsitlar-qanday-parc-alanadi",
+    "bid": "ch33-o96"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritrotsit ilikdan qonga çiqqandan keyin örtaça **120 kun** aylanadi. Unda yadro, mitoxondriya va endoplazmatik tör bölmasa ham, sitoplazmasida glyukozani parçalab oz miqdorda ATF hosil qiluvçi **fermentlar** bor. Ular:",
+    "bid": "ch33-o97"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "membrananing egiluvçanligini saqlaydi;",
+      "depth": 0
+     },
+     {
+      "text": "ionlarning membrana orqali taşilişini saqlaydi;",
+      "depth": 0
+     },
+     {
+      "text": "gemoglobindagi temirni **Fe²⁺** holida uşlab turadi (Fe³⁺ ga ötkazmaydi);",
+      "depth": 0
+     },
+     {
+      "text": "hujayra oqsillarini oksidlanişdan saqlaydi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o98"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yadrosiz hujayra yangi ferment yasay olmaydi. Şuning uçun yoş ötgan sari metabolik tizimlar sustlaşadi va hujayra **mört** böla boradi.",
+    "bid": "ch33-o99"
+   },
+   {
+    "type": "paragraph",
+    "text": "Membrana mörtlaşgan eritrotsit qon aylanişining tor joyidan ötayotganda yoriladi. Köp eritrotsitlar **taloq**da halok böladi: taloqning qizil pulpasida trabekulalar orasidagi yöllar atigi **3 mkm** keng, eritrotsit diametri esa **~8 mkm**. Egiluvçan hujayra bu yöldan siqilib ötadi, mört hujayra esa yoriladi. Taloq olib taşlansa, qonda eski va notöğri şakldagi eritrotsitlar sezilarli köpayadi.",
+    "bid": "ch33-o100"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-07",
+    "bid": "ch33-o101"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yorilgan eritrotsitlardan çiqqan gemoglobinni deyarli darhol **makrofaglar** yutadi — ayniqsa jigarning **Kupfer hujayralari**, taloq va suyak iligi makrofaglari:",
+    "bid": "ch33-o102"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Globin** aminokislotalarga parçalanadi va qayta işlatiladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Temir** bir neça soat–kun içida qonga qaytariladi va transferrin bilan iligga (yangi eritrotsitlar uçun) yoki jigar va boşqa töqimalarga (ferritin holida zaxiraga) boradi.",
+      "depth": 0
+     },
+     {
+      "text": "**Gem** halqasi **gem oksigenaza** fermenti bilan oçiladi: avval yaşil **biliverdin** hosil böladi (bunda oz miqdorda CO ham ajraladi), keyin u sariq **bilirubin**ga aylanadi. Bilirubin qonga çiqadi, jigar uni uşlab **safro** bilan çiqaradi (jigar böliminda batafsil).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o103"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plazmaga tuşgan erkin gemoglobinni **gaptoglobin**, erkin gemni esa **gemopeksin** oqsili biriktirib oladi va jigarga olib boradi — bu temirning siydik bilan yöqolişining oldini oladi.",
+    "bid": "ch33-o104"
+   },
+   {
+    "type": "paragraph",
+    "text": "eritrotsitlar köp parçalansa (gemoliz), bilirubin jigar ulgura olmaydigan darajada köpayadi va **sariqlik** paydo böladi. Yangi tuğilgan çaqaloqlar sariqligida oq yoki kök nur bilan **fototerapiya** qilinadi: nur bilirubinni suvda eriydigan, tez çiqib ketadigan şaklga aylantiradi.",
+    "bid": "ch33-o105"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kamqonliklar",
+    "id": "ch33-kamqonliklar",
+    "bid": "ch33-o106"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Kamqonlik (anemiya)** — qonda gemoglobin yetişmasligi. Sababi eritrotsitlar kamligi yoki hujayralarda gemoglobin kamligi bölişi mumkin. Asosiy turlari:",
+    "bid": "ch33-o107"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Qon yöqotişdan keyingi kamqonlik",
+    "id": "ch33-qon-yo-qotis-dan-keyingi-kamqonlik",
+    "bid": "ch33-o108"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tez qon ketgandan keyin tana plazmaning suyuq qismini **1–3 kunda** tiklaydi, lekin bu eritrotsitlar konsentratsiyasini pasaytiradi. Yana qon ketmasa, eritrotsitlar konsentratsiyasi **3–6 haftada** normaga qaytadi.",
+    "bid": "ch33-o109"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Surunkali qon yöqotişda** (masalan, me’da–içak yoki hayz bilan uzoq qon ketiş) odam içakdan temirni yöqotiş tezligida söra olmaydi. Natijada normadan **kiçik** va **gemoglobini kam** hujayralar hosil böladi — **mikrotsitar gipoxrom kamqonlik**.",
+    "bid": "ch33-o110"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Aplastik kamqonlik",
+    "id": "ch33-aplastik-kamqonlik",
+    "bid": "ch33-o111"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Ilik aplaziyasi** — iligning işlamay qolişi. Sabablari:",
+    "bid": "ch33-o112"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "yuqori dozali **nurlaniş** yoki saraton **kimyoterapiyasi** özak hujayralarni şikastlaydi, bir neça haftadan keyin kamqonlik boşlanadi;",
+      "depth": 0
+     },
+     {
+      "text": "ba’zi zaharli moddalar (insektitsidlar, benzin tarkibidagi **benzol**);",
+      "depth": 0
+     },
+     {
+      "text": "**autoimmun kasalliklar** (masalan, qizil yuguruk) — immun tizim ilikdagi özak hujayralarga hujum qiladi;",
+      "depth": 0
+     },
+     {
+      "text": "holatlarning taxminan **yarmida** sabab topilmaydi — **idiopatik aplastik kamqonlik**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o113"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oğir aplastik kamqonlik davolanmasa ölim bilan tugaydi. Qon quyiş eritrotsitlarni vaqtinça oşiradi; tub davo — **ilik köçirib ötkaziş**.",
+    "bid": "ch33-o114"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Megaloblastik kamqonlik",
+    "id": "ch33-megaloblastik-kamqonlik",
+    "bid": "ch33-o115"
+   },
+   {
+    "type": "paragraph",
+    "text": "B₁₂, foliy kislota yoki içki omil yetişmasa, iligdagi eritroblastlar sekin köpayadi. Hosil bölgan eritrotsitlar **juda katta**, **ğaroyib şaklli** va membranasi nozik — ular **megaloblastlar** deyiladi va oson yoriladi. Sabablari:",
+    "bid": "ch33-o116"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "me’da şilliq qavati atrofiyasi (**pernitsioz anemiya**);",
+      "depth": 0
+     },
+     {
+      "text": "me’da töliq olib taşlanişi (**gastrektomiya**);",
+      "depth": 0
+     },
+     {
+      "text": "**içak sprue**si — foliy kislota, B₁₂ va boşqa B vitaminlari yomon söriladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o117"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Gemolitik kamqonliklar",
+    "id": "ch33-gemolitik-kamqonliklar",
+    "bid": "ch33-o118"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eritrotsitlarning köp xil (köpinça irsiy) nuqsonlari hujayrani mört qiladi va u kapillyarlardan, ayniqsa taloqdan ötganda yoriladi. Eritrotsitlar normal yoki hatto köp hosil bölsa ham, umri şunça qisqaradiki, ular hosil bölişdan tez parçalanadi va oğir kamqonlik rivojlanadi.",
+    "bid": "ch33-o119"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Irsiy sferotsitoz.** Eritrotsitlar juda kiçik va **şarsimon** — ikki tomoni botiq disk emas. Sababi — membrana skeleti oqsillari (**spektrin, ankirin, band 3**) nuqsoni. Bunday hujayrada ortiqça \"böş\" membrana yöq, şuning uçun siqiliş kuçiga çiday olmaydi va taloq pulpasidan ötayotganda oson yoriladi. Gipotonik eritmada ham normal hujayradan tezroq gemolizga uçraydi (osmotik mörtlik oşgan). Oğir holatda taloq olib taşlanadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Öroqsimon hujayrali kamqonlik.** Ğarbiy Afrika va Amerika qora tanlilarining **0,3–1,0 %** ida uçraydi. HbS kislorod kam bölganda kristallanadi, hujayrani öroq şakliga keltiradi va membranani şikastlaydi. Bemorlarda **öroqsimon hujayra krizi** deb ataladigan \"yovuz doira\" boşlanişi mumkin: töqimada kislorod kam → öroqlaniş → eritrotsitlar yoriladi va kapillyarlarni tiqadi → kislorod yanada kamayadi → yanada köp öroqlaniş. Jarayon bir neça soatda keskin kamqonlikka va ba’zan ölimga olib keladi. Geterozigotalik bezgakning oğir turiga nisbatan çidamlilik beradi — şuning uçun bu gen bezgak köp joylarda keng tarqalgan.",
+      "depth": 0
+     },
+     {
+      "text": "**Glyukoza-6-fosfat degidrogenaza (G6FDG) yetişmovçiligi.** Pentoza yöli ferment yetişmasa, NADPH kam hosil böladi va hujayra oksidlanişdan himoyalanmaydi. Ba’zi dorilar, infeksiyalar yoki dukkakli ovqatlardan keyin gemoliz boşlanadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Homila eritroblastozi.** Rh-manfiy onaning antitelolari Rh-musbat homila eritrotsitlariga hujum qiladi va ularni mört qiladi (36-bölim). Bola oğir kamqonlik bilan tuğiladi. Yöqolgan hujayralarni qoplaş uçun eritrotsitlar juda tez hosil bölgani sababli qonga köp yetilmagan **blast** şakllari çiqadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch33-o120"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kamqonlikning qon aylanişiga ta’siri",
+    "id": "ch33-kamqonlikning-qon-aylanis-iga-ta-siri",
+    "bid": "ch33-o121"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qon qovuşqoqligi asosan eritrotsitlar konsentratsiyasiga boğliq. Normal qon suvdan taxminan **3 barobar** qovuşqoq. Oğir kamqonlikda qovuşqoqlik **1,5 barobar**gaça tuşişi mumkin. Bu periferik tomirlarda oqimga qarşilikni kamaytiradi: töqimalardan oqib ötib yurakka qaytadigan qon normadan ança köpayadi va **yurak çiqarişi oşadi**.",
+    "bid": "ch33-o122"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bundan taşqari, kislorod kam yetgani uçun gipoksiya periferik tomirlarni kengaytiradi — bu venoz qaytişni va yurak çiqarişini yana oşiradi, ba’zan normadan **3–4 barobar**gaça. Demak, kamqonlikning asosiy oqibatlaridan biri — **yurak çiqarişi va yurak işining oşişi**.",
+    "bid": "ch33-o123"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch33-08",
+    "bid": "ch33-o124"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yurak çiqarişining oşişi kamqonlikni qisman kompensatsiya qiladi: har bir litr qon kam kislorod taşisa ham, qon tez oqgani uçun töqimalarga deyarli normal miqdorda kislorod yetadi. Lekin kamqonligi bor odam jismoniy mehnat qila boşlasa, yurak çiqarişini yanada oşira olmaydi — u allaqaçon köp işlayapti. Natijada zöriqişda töqimalar kuçli gipoksiyaga uçraydi va **ötkir yurak yetişmovçiligi** rivojlanişi mumkin.",
+    "bid": "ch33-o125"
+   },
+   {
+    "type": "paragraph",
+    "text": "kamqonligi bor bemorda tez çarçaş, hansiraş, yurak urişi tezlaşişi va yurak ustida \"anemik\" funksional şovqin — yurakning köp işlayotgani belgilari. Oğir kamqonlikda yurak kasalligi bor odamda stenokardiya yoki yurak yetişmovçiligi kuçayadi.",
+    "bid": "ch33-o126"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Politsitemiya",
-    "id": "ch33-s-29-politsitemiya",
-    "bid": "ch33-u29"
+    "id": "ch33-politsitemiya",
+    "bid": "ch33-o127"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Ikkilamçi politsitemiya.** Töqimalar kislorod yetişmasligidan gipoksiyaga uçrasa — nafas olinadigan havoda kislorod kam bölganda (baland toğ) yoki kislorod yetkaziş buzilganda (yurak yetişmovçiligi) — qon yaratuvçi a’zolar avtomatik ravişda ortiqça eritrotsitlar işlab çiqaradi. Bu **ikkilamçi politsitemiya**: eritrotsitlar **6–7 mln/mkl** gaça, ya’ni normadan ~30 % ga oşadi.",
+    "bid": "ch33-o128"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ikkilamçi politsitemiyaning bir turi — **fiziologik politsitemiya** — taxminan **4300–5200 m** balandlikda yaşovçilarda uçraydi. Ularda eritrotsitlar **6–7 mln/mkl**; bu kislorodi kam havoda ham uzoq va ança oğir işni bajariş imkonini beradi.",
+    "bid": "ch33-o129"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Haqiqiy politsitemiya (polycythemia vera).** Bu — qon hujayralarini beruvçi blast hujayralardagi **genetik özgariş** (köpinça JAK2 genida) natijasi. Blast hujayralar hujayralar yetarli bölganda ham eritrotsit işlab çiqarişni töxtatmaydi — xuddi ösma hujayrasi kabi. Odatda **leykotsitlar va trombotsitlar** ham köpayadi.",
+    "bid": "ch33-o130"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Ikkilamçi politsitemiya**: gipoksiya (baland toğ, yurak yetişmovçiligi). Eritrotsitlar **6–7 mln/mm³** (~30% ortiq).",
+      "text": "Eritrotsitlar **7–8 mln/mkl**, gematokrit **60–70 %** (normada 40–45 %).",
       "depth": 0
      },
      {
-      "text": "**Fiziologik** şakli: 14,000–17,000 fut (4300–5200 m) balandlikda yaşovçilarda; şunday şaroitda ham yuqori iş qobiliyatini saqlaşga imkon beradi.",
-      "depth": 1
-     },
-     {
-      "text": "**Haqiqiy politsitemiya (polycythemia vera, eritremiya)**:",
+      "text": "Umumiy qon hajmi ham oşadi, ba’zan normadan **2 barobar**gaça. Butun tomir tizimi qonga töladi.",
       "depth": 0
      },
      {
-      "text": "eritrotsitlar **7–8 mln/mm³**, Hct **60–70%**;",
-      "depth": 1
-     },
-     {
-      "text": "qon hujayralarini hosil qiluvçi blast hujayralardagi **genetik nuqson** tufayli hujayralar köp bölsa ham işlab çiqariş töxtamaydi (ösmaga öxşaş);",
-      "depth": 1
-     },
-     {
-      "text": "köpinça leykotsitlar va trombotsitlar ham köpayadi;",
-      "depth": 1
-     },
-     {
-      "text": "qon hajmi 2 martagaça oşadi, tomirlar tölib ketadi, yopişqoqlik 3 dan **10** gaça kötariladi, kapillyarlar tiqiladi.",
-      "depth": 1
-     },
-     {
-      "text": "**Qon aylanişiga ta’siri**:",
-      "depth": 0
-     },
-     {
-      "text": "yuqori yopişqoqlik venoz qaytişni kamaytiradi, katta qon hajmi esa oşiradi, şuning uçun yurak çiqarişi deyarli normal;",
-      "depth": 1
-     },
-     {
-      "text": "bosim köpinça normal, ~1/3 bemorda yuqori.",
-      "depth": 1
-     },
-     {
-      "text": "**Teri rangi**: subpapillyar venoz çigalda qon köp va sekin oqadi, şuning uçun köp Hb deoksigenlanadi. Teri qizğiş, **kökimtir (sianotik) tusli** böladi.",
+      "text": "Qon qovuşqoqligi suvdan 3 barobar örniga **10 barobar**gaça oşişi mumkin; köp kapillyarlar quyuq qon bilan tiqilib qoladi.",
       "depth": 0
      }
     ],
-    "bid": "ch33-u30"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch33-s-31-bogliqlik",
-    "bid": "ch33-u31"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**14-bob**: qon yopişqoqligi.",
-      "depth": 0
-     },
-     {
-      "text": "**20-bob**: venoz qaytiş va yurak çiqarişi.",
-      "depth": 0
-     },
-     {
-      "text": "**26, 32-boblar**: buyrak va eritropoetin, CKD da anemiya.",
-      "depth": 0
-     },
-     {
-      "text": "**31-bob**: Hb bufer sifatida.",
-      "depth": 0
-     },
-     {
-      "text": "**36-bob**: Rh omili.",
-      "depth": 0
-     },
-     {
-      "text": "**41-bob**: Hb va O₂ taşiş.",
-      "depth": 0
-     },
-     {
-      "text": "**44-bob**: baland toğga moslaşuv.",
-      "depth": 0
-     },
-     {
-      "text": "**65-bob**: içki omil.",
-      "depth": 0
-     },
-     {
-      "text": "**68-bob**: Krebs sikli.",
-      "depth": 0
-     },
-     {
-      "text": "**71-bob**: bilirubin.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch33-u32"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Klinik nuqtalar",
-    "id": "ch33-s-33-klinik-nuqtalar",
-    "bid": "ch33-u33"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Pernitsioz anemiya: içki omil yöq, B₁₂ sörilmaydi, 3–4 yilda megaloblastik anemiya. Gastrektomiyadan keyin ham.",
-      "depth": 0
-     },
-     {
-      "text": "Temir tanqisligi va surunkali qon yöqotiş: mikrotsitar gipoxrom anemiya; ayollarda Fe yöqotiş 1.3 mg/kun.",
-      "depth": 0
-     },
-     {
-      "text": "CKD va nefrektomiya: eritropoetin tanqisligi tufayli anemiya.",
-      "depth": 0
-     },
-     {
-      "text": "Öroqsimon hujayrali kriz.",
-      "depth": 0
-     },
-     {
-      "text": "Irsiy sferotsitoz va taloq.",
-      "depth": 0
-     },
-     {
-      "text": "Aplastik anemiya: nurlaniş, benzol, kimyoterapiya.",
-      "depth": 0
-     },
-     {
-      "text": "Rh bilan boğliq homila eritroblastozi.",
-      "depth": 0
-     },
-     {
-      "text": "Anemiyada jismoniy yuklama yurak yetişmovçiligini qözğatişi mumkin.",
-      "depth": 0
-     },
-     {
-      "text": "Haqiqiy politsitemiya: Hct 60–70%, yopişqoqlik ×10, sianotik qizğiş yuz.",
-      "depth": 0
-     },
-     {
-      "text": "Baland toğda fiziologik politsitemiya.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch33-u34"
-   }
-  ],
-  "full": [
-   {
-    "type": "paragraph",
-    "text": "In this chapter, we begin discussing the _blood cells_ and cells of the _macrophage system_ and _lymphatic system_. We first present the functions of red blood cells (RBCs), which are the most abundant cells of the blood and are necessary for the delivery of oxygen to the tissues.",
-    "pdfPage": 420,
-    "bid": "ch33-f0"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "RED BLOOD CELLS (ERYTHROCYTES)",
-    "pdfPage": 420,
-    "id": "ch33-h-red-blood-cells-erythrocytes",
-    "bid": "ch33-f1"
-   },
-   {
-    "type": "paragraph",
-    "text": "A major function of RBCs, also known as _erythrocytes_, is to transport _hemoglobin_, which, in turn, carries oxygen from the lungs to the tissues. In some animals, including many invertebrates, hemoglobin circulates as free protein in the circulatory fluids and is not enclosed in RBCs. When it is free in human plasma, about 3% of it leaks through the capillary membrane into the tissue spaces or through the glomerular membrane of the kidney into the glomerular filtrate each time the blood passes through the capillaries. Therefore, hemoglobin must remain inside RBCs to perform its functions in humans effectively.",
-    "pdfPage": 420,
-    "bid": "ch33-f2"
-   },
-   {
-    "type": "paragraph",
-    "text": "The RBCs have other functions besides transport of hemoglobin. For example, they contain a large quantity of _carbonic anhydrase_, an enzyme that catalyzes the reversible reaction between carbon dioxide (CO2) and water to form carbonic acid (H2CO3), increasing the rate of this reaction several thousandfold. The rapidity of this reaction makes it possible for the water of the blood to transport enormous quantities of CO2 in the form of bicarbonate ion (HCO3−) from the tissues to the lungs, where it is reconverted to CO2 and expelled into the atmosphere as a body waste product. The hemoglobin in the cells is an excellent _acid-base buffer_ (as is true of most proteins), so the RBCs are responsible for most of the acid-base buffering power of whole blood.",
-    "pdfPage": 420,
-    "bid": "ch33-f3"
-   },
-   {
-    "type": "paragraph",
-    "text": "Normal RBCs, shown in **Figure 33**-3, are biconcave discs having a mean diameter of about 7.8 micrometers and a thickness of 2.5 micrometers at the thickest point and 1 micrometer or less in the center. The average volume of the RBC is 90 to 95 cubic micrometers. The shapes of RBCs can change remarkably as the cells squeeze through capillaries. Actually, the RBC resembles a bag that can be deformed into almost any shape.",
-    "pdfPage": 420,
-    "lead": "Shape and Size of Red Blood Cells.",
-    "anchor": "ch33-h-shape-and-size-of-red-blood-cells",
-    "bid": "ch33-f4"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-33-03",
-    "bid": "ch33-f5"
-   },
-   {
-    "type": "paragraph",
-    "text": "Furthermore, because the normal cell has a great excess of cell membrane for the quantity of material inside, deformation does not stretch the membrane greatly and, consequently, does not rupture the cell, as would be the case with many other cells.",
-    "pdfPage": 420,
-    "bid": "ch33-f6"
-   },
-   {
-    "type": "paragraph",
-    "text": "In healthy men, the average number of RBCs per cubic millimeter is 5,200,000 (±300,000); in healthy women, it is 4,700,000 (±300,000). Persons living at high altitudes have greater numbers of RBCs, as discussed later.",
-    "pdfPage": 420,
-    "lead": "Concentration of Red Blood Cells in the Blood.",
-    "anchor": "ch33-h-concentration-of-red-blood-cells-in-the-blood",
-    "bid": "ch33-f7"
-   },
-   {
-    "type": "paragraph",
-    "text": "RBCs can concentrate hemoglobin in the cell fluid up to about 34 g/100 ml of cells. The concentration does not rise above this value because this is the metabolic limit of the cell’s hemoglobin-forming mechanism. Furthermore, in normal people, the percentage of hemoglobin is almost always near the maximum in each cell. However, when hemoglobin formation is deficient, the percentage of hemoglobin in the cells may fall considerably below this value, and the volume of the RBC may also decrease because of diminished hemoglobin to fill the cell.",
-    "pdfPage": 420,
-    "lead": "Quantity of Hemoglobin in the Cells.",
-    "anchor": "ch33-h-quantity-of-hemoglobin-in-the-cells",
-    "bid": "ch33-f8"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the hematocrit (the percentage of blood that is comprised of cells—normally, 40% to 45%) and the quantity of hemoglobin in each respective cell are normal, the whole blood of men contains an average of 15 g hemoglobin/100 ml; for women, it contains an average of 14 g hemoglobin/100 ml.",
-    "pdfPage": 420,
-    "bid": "ch33-f9"
-   },
-   {
-    "type": "paragraph",
-    "text": "As discussed in connection with blood transport of oxygen in Chapter 41, each gram of hemoglobin can combine with 1.34 ml of oxygen if the hemoglobin is 100% saturated. Therefore, in the average man, a maximum of about 20 milliliters of oxygen can be carried in combination with hemoglobin in each 100 milliliters of blood, and in woman 19 milliliters of oxygen can be carried.",
-    "pdfPage": 420,
-    "bid": "ch33-f10"
+    "bid": "ch33-o131"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "PRODUCTION OF RED BLOOD CELLS",
-    "pdfPage": 420,
-    "id": "ch33-h-production-of-red-blood-cells",
-    "bid": "ch33-f11"
+    "text": "Politsitemiyaning qon aylanişiga ta’siri",
+    "id": "ch33-politsitemiyaning-qon-aylanis-iga-ta-siri",
+    "bid": "ch33-o132"
    },
    {
     "type": "paragraph",
-    "text": "In the early weeks of embryonic life, primitive nucleated RBCs are produced in the _yolk sac_. During the middle trimester of gestation, the _liver_ is the main organ for RBC production but reasonable numbers are also produced in the _spleen_ and _lymph nodes_. Then, during the last month or so of gestation and after birth, RBCs are produced exclusively in the _bone marrow_.",
-    "pdfPage": 420,
-    "lead": "Areas of the Body That Produce Red Blood Cells.",
-    "pdfPageEnd": 421,
-    "anchor": "ch33-h-areas-of-the-body-that-produce-red-blood-cells",
-    "bid": "ch33-f12"
+    "text": "Qovuşqoqlik yuqori bölgani uçun periferik tomirlarda qon **sekin** oqadi. Qovuşqoqlik oşişi venoz qaytişni **kamaytiradi**; qon hajmining oşişi esa uni **oşiradi**. Bu ikki omil bir-birini taxminan muvozanatlaydi, şuning uçun politsitemiyada **yurak çiqarişi normaga yaqin** böladi.",
+    "bid": "ch33-o133"
    },
    {
     "type": "paragraph",
-    "text": "As illustrated in **Figure 33**-1, the marrow of essentially all bones produces RBCs until a person is about 5 years old. The marrow of the long bones, except for the proximal portions of the humeri and tibiae, becomes fatty and produces no more RBCs after about the age of 20 years. Beyond this age, most RBCs continue to be produced in the marrow of the membranous bones, such as the vertebrae, sternum, ribs, and ilia. Even in these bones, the marrow becomes less productive as age increases.",
-    "pdfPage": 421,
-    "bid": "ch33-f13"
+    "text": "Arterial bosim ham köpçilikda normal, lekin taxminan **uçdan birida oşgan**. Demak, bosimni boşqaruvçi mexanizmlar odatda periferik qarşilik oşişini kompensatsiya qila oladi, ma’lum çegaradan keyin esa gipertenziya rivojlanadi.",
+    "bid": "ch33-o134"
    },
    {
-    "type": "figure",
-    "imageId": "gh14-fig-33-01",
-    "bid": "ch33-f14"
-   },
-   {
-    "type": "paragraph",
-    "text": "The blood cells begin their lives in the bone marrow from a single type of cell called the _multipotential hematopoietic stem cell_, from which all the cells of the circulating blood are eventually derived. **Figure 33**-2 shows the successive divisions of the multipotential cells to form the different circulating blood cells. As these cells reproduce, a small portion of them remains exactly like the original multipotential cells and is retained in the bone marrow to maintain their supply, although their numbers diminish with age. Most of the reproduced cells, however, differentiate to form the other cell types, shown at the right in **Figure 33**-2. The intermediatestage cells are very much like the multipotential stem cells, even though they have already become committed to a particular line of cells; these are called _committed stem cells_.",
-    "pdfPage": 421,
-    "lead": "Multipotential Hematopoietic Stem Cells, Growth In-ducers, and Differentiation Inducers.",
-    "bid": "ch33-f15"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-33-02",
-    "bid": "ch33-f16"
-   },
-   {
-    "type": "paragraph",
-    "text": "The different committed stem cells, when grown in culture, will produce colonies of specific types of blood cells. A committed stem cell that produces erythrocytes is called a _colony-forming unit–erythrocyte_, and the abbreviation CFU-E is used to designate this type of stem cell. Likewise, colony-forming units that form granulocytes and monocytes have the designation CFU-GM, and so forth.",
-    "pdfPage": 421,
-    "bid": "ch33-f17"
-   },
-   {
-    "type": "paragraph",
-    "text": "Growth and reproduction of the different stem cells are controlled by multiple proteins called _growth inducers_.",
-    "pdfPage": 421,
-    "bid": "ch33-f18"
-   },
-   {
-    "type": "paragraph",
-    "text": "At least four major growth inducers have been described, each having different characteristics. One of these, _interleukin-3_, promotes growth and reproduction of virtually all the different types of committed stem cells, whereas the others induce growth of only specific types of cells.",
-    "pdfPage": 422,
-    "bid": "ch33-f19"
-   },
-   {
-    "type": "paragraph",
-    "text": "The growth inducers promote growth but not differentiation of the cells, which is the function of another set of proteins called _differentiation inducers_. Each of these differentiation inducers causes one type of committed stem cell to differentiate one or more steps toward a final adult blood cell.",
-    "pdfPage": 422,
-    "bid": "ch33-f20"
-   },
-   {
-    "type": "paragraph",
-    "text": "Formation of the growth inducers and differentiation inducers is controlled by factors outside the bone marrow. For example, in the case of RBCs, exposure of the blood to a low oxygen level for a long time causes growth induction, differentiation, and production of greatly increased numbers of RBCs, as discussed later in this chapter. In the case of some of the white blood cells, infectious diseases cause growth, differentiation, and eventual formation of specific types of white blood cells that are needed to combat each infection.",
-    "pdfPage": 422,
-    "bid": "ch33-f21"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Stages of Differentiation of Red Blood Cells",
-    "pdfPage": 422,
-    "id": "ch33-h-stages-of-differentiation-of-red-blood-cells",
-    "bid": "ch33-f22"
-   },
-   {
-    "type": "paragraph",
-    "text": "The first cell that can be identified as belonging to the RBC series is the _proerythroblast_, shown at the starting point in **Figure 33**-3. Under appropriate stimulation, large numbers of these cells are formed from the CFU-E stem cells.",
-    "pdfPage": 422,
-    "bid": "ch33-f23"
-   },
-   {
-    "type": "paragraph",
-    "text": "Once the proerythroblast has been formed, it divides multiple times, eventually forming many mature RBCs.",
-    "pdfPage": 422,
-    "bid": "ch33-f24"
-   },
-   {
-    "type": "paragraph",
-    "text": "The first-generation cells are called _basophil erythroblasts_ because they stain with basic dyes. Hemoglobin first appears in _polychromatophil erythroblasts_. In the succeeding generations, as shown in **Figure 33**-3, the cells become filled with hemoglobin to a concentration of about 34%, the nucleus condenses to a small size, and its final remnant is absorbed or extruded from the cell. At the same time, the endoplasmic reticulum is also reabsorbed. The cell at this stage is called a _reticulocyte_ because it still contains a small amount of basophilic material, consisting of remnants of the Golgi apparatus, mitochondria, and a few other cytoplasmic organelles. During this reticulocyte stage, the cells pass from the bone marrow into the blood capillaries by _diapedesis_ (squeezing through the pores of the capillary membrane).",
-    "pdfPage": 422,
-    "bid": "ch33-f25"
-   },
-   {
-    "type": "paragraph",
-    "text": "The remaining basophilic material in the reticulocyte normally disappears within 1 to 2 days, and the cell is then a _mature erythrocyte_. Because of the short life of the reticulocytes, their concentration among all the RBCs is normally slightly less than 1%.",
-    "pdfPage": 422,
-    "bid": "ch33-f26"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Erythropoietin Regulates Red Blood Cell Production",
-    "pdfPage": 422,
-    "id": "ch33-h-erythropoietin-regulates-red-blood-cell-production",
-    "bid": "ch33-f27"
-   },
-   {
-    "type": "paragraph",
-    "text": "The total mass of RBCs in the circulatory system is regulated within narrow limits, and thus (1) an adequate number of RBCs are always available to provide sufficient transport of oxygen from the lungs to the tissues, yet (2) the cells do not become so numerous that they impede blood flow. This control mechanism is diagrammed in **Figure 33**-4 and is described in the following sections.",
-    "pdfPage": 422,
-    "bid": "ch33-f28"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-33-04",
-    "bid": "ch33-f29"
-   },
-   {
-    "type": "paragraph",
-    "text": "Conditions that decrease the quantity of oxygen transported to the tissues ordinarily increase the rate of RBC production. Thus, when a person becomes extremely _anemic_ as a result of hemorrhage or any other condition, the bone marrow begins to produce large quantities of RBCs. Also, destruction of major portions of the bone marrow, especially by x-ray therapy, causes hyperplasia of the remaining bone marrow in an attempt to supply the body’s need for RBCs.",
-    "pdfPage": 423,
-    "lead": "Tissue Oxygenation—Essential Regulator of Red Blood Cell Production.",
-    "anchor": "ch33-h-tissue-oxygenation-essential-regulator-of-red-blood-cell-pro",
-    "bid": "ch33-f30"
-   },
-   {
-    "type": "paragraph",
-    "text": "At very _high altitudes_, where the quantity of oxygen in the air is greatly decreased, insufficient oxygen is transported to the tissues, and RBC production is greatly increased. In this case, it is not the concentration of RBCs in the blood that controls RBC production but the amount of oxygen transported to the tissues in relation to tissue demand for oxygen.",
-    "pdfPage": 423,
-    "bid": "ch33-f31"
-   },
-   {
-    "type": "paragraph",
-    "text": "Various diseases of the circulation that decrease tissue blood flow, particularly those that cause failure of oxygen absorption by the blood as it passes through the lungs, can also increase the rate of RBC production. This result is especially apparent in prolonged _cardiac failure_ and in many _lung diseases_ because the tissue hypoxia resulting from these conditions increases RBC production, with a resultant increase in hematocrit and, usually, total blood volume.",
-    "pdfPage": 423,
-    "bid": "ch33-f32"
-   },
-   {
-    "type": "paragraph",
-    "text": "The principal stimulus for RBC production in a low oxygen state is a circulating hormone called _erythropoietin_, a glycoprotein with a molecular weight of about 34,000. In the absence of erythropoietin, hypoxia has little or no effect to stimulate RBC production. However, when the erythropoietin system is functional, hypoxia causes a marked increase in erythropoietin production and the erythropoietin, in turn, enhances RBC production until the hypoxia is relieved.",
-    "pdfPage": 423,
-    "lead": "Hypoxia Increases Formation of Erythropoietin Which Stimulates Red Blood Cell Production.",
-    "anchor": "ch33-h-hypoxia-increases-formation-of-erythropoietin-which-stimulat",
-    "bid": "ch33-f33"
-   },
-   {
-    "type": "paragraph",
-    "text": "Normally, about 90% of all erythropoietin is formed in the kidneys, and the remainder is formed mainly in the liver. It is not known exactly where in the kidneys the erythropoietin is formed. Some studies have suggested that erythropoietin is secreted mainly by fibroblast-like interstitial cells surrounding the tubules in the cortex and outer medulla, where much of the kidney’s oxygen consumption occurs. It is likely that other cells, including the renal epithelial cells, also secrete erythropoietin in response to hypoxia.",
-    "pdfPage": 423,
-    "lead": "Erythropoietin Is Formed Mainly in the Kidneys.",
-    "anchor": "ch33-h-erythropoietin-is-formed-mainly-in-the-kidneys",
-    "bid": "ch33-f34"
-   },
-   {
-    "type": "paragraph",
-    "text": "Renal tissue hypoxia leads to increased tissue levels of _hypoxia-inducible factor-1_ (HIF-1), which serves as a transcription factor for a large number of hypoxiainducible genes, including the erythropoietin gene. HIF-1 binds to a _hypoxia response element_ in the erythropoietin gene, inducing transcription of messenger RNA and, ultimately, increased erythropoietin synthesis.",
-    "pdfPage": 423,
-    "bid": "ch33-f35"
-   },
-   {
-    "type": "paragraph",
-    "text": "At times, hypoxia in other parts of the body, but not in the kidneys, stimulates kidney erythropoietin secretion, which suggests that there might be some nonrenal sensor that sends an additional signal to the kidneys to produce this hormone. In particular, norepinephrine and epinephrine and several of the prostaglandins stimulate erythropoietin production.",
-    "pdfPage": 423,
-    "bid": "ch33-f36"
-   },
-   {
-    "type": "paragraph",
-    "text": "When both kidneys are removed from a person, or when the kidneys are destroyed by renal disease, the person invariably becomes very anemic. This is because the 10% of the normal erythropoietin formed in other tissues (mainly in the liver) is sufficient to cause only one third to half the RBC formation needed by the body.",
-    "pdfPage": 423,
-    "bid": "ch33-f37"
-   },
-   {
-    "type": "paragraph",
-    "text": "When an animal or person is placed in an atmosphere of low oxygen, erythropoietin begins to be formed within minutes to hours, and it reaches maximum production within 24 hours. Yet, almost no new RBCs appear in the circulating blood until about 5 days later. From this, as well as from other studies, it has been determined that the important effect of erythropoietin is to stimulate production of proerythroblasts from hematopoietic stem cells in the bone marrow. In addition, once the proerythroblasts are formed, the erythropoietin causes these cells to pass more rapidly through the different erythroblastic stages than they normally do, further speeding up the production of new RBCs. The rapid production of cells continues as long as the person remains in a low oxygen state or until enough RBCs have been produced to carry adequate amounts of oxygen to the tissues despite the low level of oxygen; at this time, the rate of erythropoietin production decreases to a level that will maintain the required number of RBCs but not an excess.",
-    "pdfPage": 423,
-    "lead": "Erythropoietin Stimulates Production of Proeryth-roblasts From Hematopoietic Stem Cells.",
-    "bid": "ch33-f38"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the absence of erythropoietin, few RBCs are formed by the bone marrow. At the other extreme, when large quantities of erythropoietin are formed, and if plenty of iron and other required nutrients are available, the rate of RBC production can rise to perhaps 10 or more times normal. Therefore, the erythropoietin mechanism for controlling RBC production is a powerful one.",
-    "pdfPage": 424,
-    "bid": "ch33-f39"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Maturation of Red Blood Cells Requires Vitamin B12 (Cyanocobalamin) and Folic Acid",
-    "pdfPage": 424,
-    "id": "ch33-h-maturation-of-red-blood-cells-requires-vitamin-b12-cyanocoba",
-    "bid": "ch33-f40"
-   },
-   {
-    "type": "paragraph",
-    "text": "Because of the continuing need to replenish RBCs, the erythropoietic cells of the bone marrow are among the most rapidly growing and reproducing cells in the entire body. Therefore, as would be expected, their maturation and rate of production are affected greatly by a person’s nutritional status.",
-    "pdfPage": 424,
-    "bid": "ch33-f41"
-   },
-   {
-    "type": "paragraph",
-    "text": "Especially important for final maturation of the RBCs are two vitamins, _vitamin B12_ and _folic acid_. Both these vitamins are essential for synthesis of DNA because each, in a different way, is required for formation of thymidine triphosphate, one of the essential building blocks of DNA. Therefore, lack of vitamin B12 or folic acid causes abnormal and diminished DNA and, consequently, failure of nuclear maturation and cell division. Furthermore, the erythroblastic cells of the bone marrow, in addition to failing to proliferate rapidly, produce mainly larger than normal RBCs called _macrocytes_, which have a flimsy membrane and are often irregular, large, and oval instead of the usual biconcave disc. These poorly formed cells, after entering the circulating blood, are capable of carrying oxygen normally, but their fragility causes them to have a short life, half to one-third normal. Therefore, deficiency of vitamin B12 or folic acid causes _maturation failure_ in the process of erythropoiesis.",
-    "pdfPage": 424,
-    "bid": "ch33-f42"
-   },
-   {
-    "type": "paragraph",
-    "text": "**12** From the Gastrointestinal Tract— Pernicious Anemia. A common cause of RBC maturation failure is failure to absorb vitamin B12 from the gastrointestinal tract. This situation often occurs in the disease _pernicious anemia_, in which the basic abnormality is an _atrophic gastric mucosa_ that fails to produce normal gastric secretions. The parietal cells of the gastric glands secrete a glycoprotein called _intrinsic factor_, which combines with vitamin B12 in food and makes the B12 available for absorption by the gut in the following way: 1. \u0007Intrinsic factor binds tightly with the vitamin B12. In this bound state, vitamin B12 is protected from digestion by the gastrointestinal secretions. 2. \u0007Still in the bound state, intrinsic factor binds to specific receptor sites on the brush border membranes of the mucosal cells in the ileum. 3. \u0007Vitamin B12 is then transported into the blood during the next few hours by the process of pinocytosis, carrying intrinsic factor and the vitamin together through the membrane.",
-    "pdfPage": 424,
-    "lead": "Maturation Failure Anemia Caused by Poor Absorp-tion of Vitamin B",
-    "bid": "ch33-f43"
-   },
-   {
-    "type": "paragraph",
-    "text": "Lack of intrinsic factor, therefore, decreases availability of vitamin B12 because of faulty absorption of the vitamin.",
-    "pdfPage": 424,
-    "bid": "ch33-f44"
-   },
-   {
-    "type": "paragraph",
-    "text": "Once vitamin B12 has been absorbed from the gastrointestinal tract, it is first stored in large quantities in the liver and then released slowly as needed by the bone marrow. The minimum amount of vitamin B12 required each day to maintain normal RBC maturation is only 1 to 3 micrograms, and the normal storage in the liver and other body tissues is about 1000 times this amount. Therefore, 3 to 4 years of defective vitamin B12 absorption are usually required to cause maturation failure anemia.",
-    "pdfPage": 424,
-    "bid": "ch33-f45"
-   },
-   {
-    "type": "paragraph",
-    "text": "Folic acid is a normal constituent of green vegetables, some fruits, and meats (especially liver). However, it is easily destroyed during cooking. Also, people with gastrointestinal absorption abnormalities, such as the frequently occurring small intestinal disease called _sprue_, often have serious difficulty absorbing both folic acid and vitamin B12. Therefore, in many cases of maturation failure, the cause is deficiency of intestinal absorption of folic acid and vitamin B12.",
-    "pdfPage": 424,
-    "lead": "Maturation Failure Anemia Caused by Folic Acid (Pteroylglutamic Acid) Deficiency.",
-    "anchor": "ch33-h-maturation-failure-anemia-caused-by-folic-acid-pteroylglutam",
-    "bid": "ch33-f46"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "HEMOGLOBIN FORMATION",
-    "pdfPage": 424,
-    "id": "ch33-h-hemoglobin-formation",
-    "bid": "ch33-f47"
-   },
-   {
-    "type": "paragraph",
-    "text": "The synthesis of hemoglobin begins in polychromatophil erythroblasts and continues even into the reticulocyte stage of the RBCs. Therefore, when reticulocytes leave the bone marrow and pass into the blood stream, they continue to form minute quantities of hemoglobin for another day or so until they become mature erythrocytes.",
-    "pdfPage": 424,
-    "bid": "ch33-f48"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 33**-5 shows the basic chemical steps in the formation of hemoglobin. First, succinyl-CoA, which is formed in the Krebs metabolic cycle (as explained in Chapter 68), binds with glycine to form a pyrrole molecule. In turn, four pyrroles combine to form protoporphyrin IX, which then combines with iron to form the _heme_ molecule. Finally, each heme molecule combines with a long polypeptide chain, a _globin_ synthesized by ribosomes, forming a subunit of hemoglobin called a _hemoglobin chain_ (**Figure 33**-6). Each chain has a molecular weight of about 16,000; four of these chains, in turn, bind together loosely to form the whole hemoglobin molecule.",
-    "pdfPage": 424,
-    "bid": "ch33-f49"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-33-05",
-    "bid": "ch33-f50"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-33-06",
-    "bid": "ch33-f51"
-   },
-   {
-    "type": "paragraph",
-    "text": "There are several slight variations in the different subunit hemoglobin chains, depending on the amino acid composition of the polypeptide portion. The different types of chains are designated as _α) chains, beta () chains, (γ) gamma chains,_ and _(δ) delta chains._ The most common form of hemoglobin in adults, _hemoglobin A_, is a combination of _two alpha chains_ and _two beta chains_. Hemoglobin A has a molecular weight of 64,458.",
-    "pdfPage": 424,
-    "pdfPageEnd": 425,
-    "bid": "ch33-f52"
-   },
-   {
-    "type": "paragraph",
-    "text": "Because each hemoglobin chain has a heme prosthetic group containing an atom of iron, and because there are four hemoglobin chains in each hemoglobin molecule, one finds four iron atoms in each hemoglobin molecule. Each of these can bind loosely with one molecule of oxygen, making a total of four molecules of oxygen (or eight oxygen atoms) that can be transported by each hemoglobin molecule.",
-    "pdfPage": 425,
-    "bid": "ch33-f53"
-   },
-   {
-    "type": "paragraph",
-    "text": "The types of hemoglobin chains in the hemoglobin molecule determine the binding affinity of the hemoglobin for oxygen. Abnormalities of the chains can alter the physical characteristics of the hemoglobin molecule as well. For example, in _sickle cell anemia_, the amino acid _valine_ is substituted for _glutamic acid_ at one point in each of the two beta chains. When this type of hemoglobin is exposed to low oxygen, it forms elongated crystals inside the RBCs that are sometimes 15 micrometers in length. These crystals make it almost impossible for the cells to pass through many small capillaries, and the spiked ends of the crystals are likely to rupture the cell membranes, leading to sickle cell anemia.",
-    "pdfPage": 425,
-    "bid": "ch33-f54"
-   },
-   {
-    "type": "paragraph",
-    "text": "The most important feature of the hemoglobin molecule is its ability to combine loosely and reversibly with oxygen. This ability is discussed in detail in Chapter 41 in relation to respiration because the primary function of hemoglobin in the body is to combine with oxygen in the lungs and then to release this oxygen readily in the peripheral tissue capillaries, where the gaseous tension of oxygen is much lower than in the lungs.",
-    "pdfPage": 425,
-    "lead": "Hemoglobin Combines Reversibly With Oxygen.",
-    "anchor": "ch33-h-hemoglobin-combines-reversibly-with-oxygen",
-    "bid": "ch33-f55"
-   },
-   {
-    "type": "paragraph",
-    "text": "Oxygen _does not_ combine with the two positive bonds of the iron in the hemoglobin molecule. Instead, it binds loosely with one of the so-called coordination bonds of the iron atom. This bond is extremely loose, so the combination is easily reversible. Furthermore, the oxygen does not become ionic oxygen but is carried as molecular oxygen (composed of two oxygen atoms) to the tissues, where, because of the loose, readily reversible combination, it is released into the tissue fluids still in the form of molecular oxygen rather than ionic oxygen.",
-    "pdfPage": 425,
-    "bid": "ch33-f56"
-   },
-   {
-    "type": "paragraph",
-    "text": "Because iron is important for the formation not only of hemoglobin but also of other essential elements in the body (e.g., _myoglobin, cytochromes, cytochrome oxidase, peroxidase,_ and _catalase_), it is important to understand the means whereby iron is used in the body. The total quantity of iron in the body averages 4 to 5 grams, about 65% of which is in the form of hemoglobin. About 4% is in the form of myoglobin, 1% is in the form of the various heme compounds that promote intracellular oxidation, 0.1% is combined with the protein transferrin in the blood plasma, and 15% to 30% is stored for later use, mainly in the reticuloendothelial system and liver parenchymal cells, principally in the form of ferritin.",
-    "pdfPage": 425,
-    "bid": "ch33-f57"
-   },
-   {
-    "type": "paragraph",
-    "text": "Transport, storage, and metabolism of iron in the body are diagrammed in **Figure 33**-7 and can be explained as follows. When iron is absorbed from the small intestine, it immediately combines in the blood plasma with a beta globulin, _apotransferrin,_ to form _transferrin,_ which is then transported in the plasma. The iron is loosely bound in the transferrin and, consequently, can be released to any tissue cell at any point in the body. Excess iron in the blood is deposited _especially_ in the liver hepatocytes and less in the reticuloendothelial cells of the bone marrow.",
-    "pdfPage": 425,
-    "lead": "Transport and Storage of Iron.",
-    "anchor": "ch33-h-transport-and-storage-of-iron",
-    "bid": "ch33-f58"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-33-07",
-    "bid": "ch33-f59"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the cell cytoplasm, iron combines mainly with a protein, _apoferritin,_ to form _ferritin_. Apoferritin has a molecular weight of about 460,000, and varying quantities of iron can combine in clusters of iron radicals with this large molecule; therefore, ferritin may contain only a small or a large amount of iron. This iron stored as ferritin is called _storage iron_.",
-    "pdfPage": 426,
-    "bid": "ch33-f60"
-   },
-   {
-    "type": "paragraph",
-    "text": "Smaller quantities of the iron in the storage pool are in an extremely insoluble form called _hemosiderin_. This is especially true when the total quantity of iron in the body is more than the apoferritin storage pool can accommodate. Hemosiderin collects in cells in the form of large clusters that can be observed microscopically as large particles. In contrast, ferritin particles are so small and dispersed that they usually can be seen in the cell cytoplasm only with an electron microscope.",
-    "pdfPage": 426,
-    "bid": "ch33-f61"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the quantity of iron in the plasma falls low, some of the iron in the ferritin storage pool is removed easily and transported in the form of transferrin in the plasma to the areas of the body where it is needed. A unique characteristic of the transferrin molecule is that it binds strongly with receptors in the cell membranes of erythroblasts in the bone marrow. Then, along with its bound iron, it is ingested into the erythroblasts by endocytosis. There the transferrin delivers the iron directly to the mitochondria, where heme is synthesized. In people who do not have adequate quantities of transferrin in their blood, failure to transport iron to the erythroblasts in this manner can cause severe _hypochromic anemia_ (i.e., RBCs that contain much less hemoglobin than normal).",
-    "pdfPage": 426,
-    "bid": "ch33-f62"
-   },
-   {
-    "type": "paragraph",
-    "text": "When RBCs have lived their life span of about 120 days and are destroyed, the hemoglobin released from the cells is ingested by monocyte-macrophage cells. There, iron is liberated and is stored mainly in the ferritin pool to be used as needed for the formation of new hemoglobin.",
-    "pdfPage": 426,
-    "bid": "ch33-f63"
-   },
-   {
-    "type": "paragraph",
-    "text": "An average man excretes about 0.6 mg of iron each day, mainly into the feces. Additional quantities of iron are lost when bleeding occurs. For a woman, additional menstrual loss of blood brings long-term iron loss to an average of about 1.3 mg/day.",
-    "pdfPage": 426,
-    "lead": "Daily Loss of Iron.",
-    "anchor": "ch33-h-daily-loss-of-iron",
-    "bid": "ch33-f64"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Absorption of Iron From the Intestinal Tract",
-    "pdfPage": 426,
-    "id": "ch33-h-absorption-of-iron-from-the-intestinal-tract",
-    "bid": "ch33-f65"
-   },
-   {
-    "type": "paragraph",
-    "text": "Iron is absorbed from all parts of the small intestine, mostly by the following mechanism. The liver secretes moderate amounts of _apotransferrin_ into the bile, which flows through the bile duct into the duodenum. Here, the apotransferrin binds with free iron and also with certain iron compounds, such as hemoglobin and myoglobin from meat, two of the most important sources of iron in the diet. This combination is called _transferrin_. In turn, it is attracted to and binds with receptors in the membranes of intestinal epithelial cells. Then, by pinocytosis, the transferrin molecule, carrying its iron store, is absorbed into the epithelial cells and later released into the blood capillaries beneath these cells in the form of _plasma transferrin_.",
-    "pdfPage": 426,
-    "bid": "ch33-f66"
-   },
-   {
-    "type": "paragraph",
-    "text": "Iron absorption from the intestines is extremely slow, at a maximum rate of only a few milligrams per day. This slow rate of absorption means that even when tremendous quantities of iron are present in the food, only small proportions can be absorbed.",
-    "pdfPage": 426,
-    "bid": "ch33-f67"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the body becomes saturated with iron so that essentially all apoferritin in the iron storage areas is already combined with iron, the rate of additional iron absorption from the intestinal tract markedly decreases. Conversely, when the iron stores become depleted, the rate of absorption can probably accelerate five or more times normal. Thus, total body iron is regulated mainly by altering the rate of absorption.",
-    "pdfPage": 426,
-    "lead": "Regulation of Total Body Iron by Controlling Absorp-tion Rate.",
-    "bid": "ch33-f68"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "LIFE SPAN OF RED BLOOD CELLS IS ABOUT 120 DAYS",
-    "pdfPage": 426,
-    "id": "ch33-h-life-span-of-red-blood-cells-is-about-120-days",
-    "bid": "ch33-f69"
-   },
-   {
-    "type": "paragraph",
-    "text": "When RBCs are delivered from the bone marrow into the circulatory system, they normally circulate an average of 120 days before being destroyed. Even though mature RBCs do not have a nucleus, mitochondria, or endoplasmic reticulum, they do have cytoplasmic enzymes that are capable of metabolizing glucose and forming small amounts of adenosine triphosphate. These enzymes also do the following: (1) maintain pliability of the cell membrane; (2) maintain membrane transport of ions; (3) keep the iron of the cells’ hemoglobin in the ferrous form rather than the ferric form; and (4) prevent oxidation of the proteins in the RBCs. Even so, the metabolic systems of old RBCs become progressively less active, and the cells become more and more fragile, presumably because their life processes wear out.",
-    "pdfPage": 426,
-    "bid": "ch33-f70"
-   },
-   {
-    "type": "paragraph",
-    "text": "Once the RBC membrane becomes fragile, the cell ruptures during passage through some tight spot of the circulation. Many of the RBCs self-destruct in the spleen, where they squeeze through the red pulp of the spleen. There, the spaces between the structural trabeculae of the red pulp, through which most of the cells must pass, are only 3 micrometers wide, in comparison with the 8-micrometer diameter of the RBC. When the spleen is removed, the number of old abnormal RBCs circulating in the blood increases considerably.",
-    "pdfPage": 426,
-    "bid": "ch33-f71"
-   },
-   {
-    "type": "paragraph",
-    "text": "When RBCs burst and release their hemoglobin, the hemoglobin is phagocytized almost immediately by macrophages in many parts of the body, but especially by the Kupffer cells of the liver and macrophages of the spleen and bone marrow. During the next few hours to days, the macrophages release iron from the hemoglobin and pass it back into the blood to be carried by transferrin either to the bone marrow for production of new RBCs or to the liver and other tissues for storage in the form of ferritin. The porphyrin portion of the hemoglobin molecule is converted by the macrophages, through a series of stages, into the bile pigment _bilirubin,_ which is released into the blood and later removed from the body by secretion through the liver into the bile. This process is discussed in relation to liver function in Chapter 71.",
-    "pdfPage": 426,
-    "lead": "Destruction of Hemoglobin by Macrophages.",
-    "anchor": "ch33-h-destruction-of-hemoglobin-by-macrophages",
-    "bid": "ch33-f72"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "ANEMIAS",
-    "pdfPage": 427,
-    "id": "ch33-h-anemias",
-    "bid": "ch33-f73"
-   },
-   {
-    "type": "paragraph",
-    "text": "Anemia means deficiency of hemoglobin in the blood, which can be caused by too few RBCs or too little hemoglobin in the cells. Some types of anemia and their physiological causes are described in the following sections.",
-    "pdfPage": 427,
-    "bid": "ch33-f74"
-   },
-   {
-    "type": "paragraph",
-    "text": "After rapid hemorrhage, the body replaces the fluid portion of the plasma in 1 to 3 days, but this response results in a low concentration of RBCs. If a second hemorrhage does not occur, the RBC concentration usually returns to normal within 3 to 6 weeks.",
-    "pdfPage": 427,
-    "lead": "Blood Loss Anemia.",
-    "anchor": "ch33-h-blood-loss-anemia",
-    "bid": "ch33-f75"
-   },
-   {
-    "type": "paragraph",
-    "text": "When chronic blood loss occurs, a person frequently cannot absorb enough iron from the intestines to form hemoglobin as rapidly as it is lost. RBCs that are much smaller than normal and have too little hemoglobin inside them are then produced, giving rise to _microcytic hypochromic anemia_, which is shown in **Figure 33**-3.",
-    "pdfPage": 427,
-    "bid": "ch33-f76"
-   },
-   {
-    "type": "paragraph",
-    "text": "Bone marrow aplasia means lack of functioning bone marrow. For example, exposure to high-dose radiation or chemotherapy for cancer treatment can damage stem cells of the bone marrow, followed in a few weeks by anemia. Likewise, high doses of certain toxic chemicals, such as insecticides or benzene in gasoline, may cause the same effect. In autoimmune disorders, such as lupus erythematosus, the immune system begins attacking healthy cells such as bone marrow stem cells, which may lead to aplastic anemia. In about half of aplastic anemia cases the cause is unknown, a condition called _idiopathic aplastic anemia_.",
-    "pdfPage": 427,
-    "lead": "Aplastic Anemia Due to Bone Marrow Dysfunction.",
-    "anchor": "ch33-h-aplastic-anemia-due-to-bone-marrow-dysfunction",
-    "bid": "ch33-f77"
-   },
-   {
-    "type": "paragraph",
-    "text": "People with severe aplastic anemia usually die unless they are treated with blood transfusions—which can temporarily increase the numbers of RBCs—or by bone marrow transplantation.",
-    "pdfPage": 427,
-    "bid": "ch33-f78"
-   },
-   {
-    "type": "paragraph",
-    "text": "Based on the earlier discussions of vitamin B12, folic acid, and intrinsic factor from the stomach mucosa, one can readily understand that loss of any one of these can lead to slow reproduction of erythroblasts in the bone marrow. As a result, the RBCs grow too large, with odd shapes, and are called _megaloblasts_. Thus, atrophy of the stomach mucosa, as occurs in _pernicious anemia_, or loss of the entire stomach after surgical total _gastrectomy_ can lead to megaloblastic anemia. Also, megaloblastic anemia often develops in patients who have _intestinal sprue_, in which folic acid, vitamin B12, and other vitamin B compounds are poorly absorbed. Because the erythroblasts in these states cannot proliferate rapidly enough to form normal numbers of RBCs, the RBCs that are formed are mostly oversized, have bizarre shapes, and have fragile membranes. These cells rupture easily, leaving the person in dire need of an adequate number of RBCs.",
-    "pdfPage": 427,
-    "lead": "Megaloblastic Anemia.",
-    "anchor": "ch33-h-megaloblastic-anemia",
-    "bid": "ch33-f79"
-   },
-   {
-    "type": "paragraph",
-    "text": "Different abnormalities of the RBCs, many of which are acquired through hereditary, make the cells fragile, so they rupture easily as they go through the capillaries, especially through the spleen. Even though the number of RBCs formed may be normal, or even much greater than normal in some hemolytic diseases, the life span of the fragile RBC is so short that the cells are destroyed faster than they can be formed, and serious anemia results.",
-    "pdfPage": 427,
-    "lead": "Hemolytic Anemia.",
-    "anchor": "ch33-h-hemolytic-anemia",
-    "bid": "ch33-f80"
-   },
-   {
-    "type": "paragraph",
-    "text": "In _hereditary spherocytosis_, the RBCs are very small and _spherical_ rather than being biconcave discs. These cells cannot withstand compression forces because they do not have the normal loose, baglike cell membrane structure of the biconcave discs. On passing through the splenic pulp and some other tight vascular beds, they are easily ruptured by even slight compression.",
-    "pdfPage": 427,
-    "bid": "ch33-f81"
-   },
-   {
-    "type": "paragraph",
-    "text": "In _sickle cell anemia_, which is present in 0.3% to 1.0% of West African and American blacks, the cells have an abnormal type of hemoglobin called _hemoglobin S_, containing faulty beta chains in the hemoglobin molecule, as explained earlier in this chapter. When this hemoglobin is exposed to low concentrations of oxygen, it precipitates into long crystals inside the RBC. These crystals elongate the cell and give it the appearance of a sickle rather than a biconcave disc. The precipitated hemoglobin also damages the cell membrane, so the cells become highly fragile, leading to serious anemia. Such patients frequently experience a vicious circle of events called a _sickle cell disease crisis_, in which low oxygen tension in the tissues causes sickling, which leads to ruptured RBCs, which causes a further decrease in oxygen tension and still more sickling and RBC destruction. Once the process starts, it progresses rapidly, eventuating in a serious decrease in RBCs within a few hours and, in some cases, death.",
-    "pdfPage": 427,
-    "bid": "ch33-f82"
-   },
-   {
-    "type": "paragraph",
-    "text": "In _erythroblastosis fetalis_, Rh-positive RBCs in the fetus are attacked by antibodies from an Rh-negative mother. These antibodies make the Rh-positive cells fragile, leading to rapid rupture and causing the child to be born with a serious case of anemia. This condition is discussed in Chapter 36 in relation to the Rh factor of blood. The extremely rapid formation of new RBCs to make up for the destroyed cells in erythroblastosis fetalis causes a large number of early _blast_ forms of RBCs to be released from the bone marrow into the blood.",
-    "pdfPage": 427,
-    "bid": "ch33-f83"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "EFFECTS OF ANEMIA ON CIRCULATORY SYSTEM FUNCTION",
-    "pdfPage": 427,
-    "id": "ch33-h-effects-of-anemia-on-circulatory-system-function",
-    "bid": "ch33-f84"
-   },
-   {
-    "type": "paragraph",
-    "text": "Chapter 14, depends largely on the blood concentration of RBCs. In persons with severe anemia, the blood viscosity normal value of about 3. This change decreases the resistance to blood flow in the peripheral blood vessels, so far greater than normal quantities of blood flow through the tissues and return to the heart, thereby greatly increasing cardiac output. Moreover, hypoxia resulting from diminished transport of oxygen by the blood causes the peripheral tissue blood vessels to dilate, allowing a further increase in the return of blood to the heart and increasing the cardiac output to a still higher level—sometimes three to four times normal. Thus, one of the major effects of anemia is greatly _increased cardiac output_, as well as _increased pumping workload on the heart_.",
-    "pdfPage": 427,
-    "bid": "ch33-f85"
-   },
-   {
-    "type": "paragraph",
-    "text": "The increased cardiac output in persons with anemia partially offsets the reduced oxygen-carrying effect of the anemia because, even though each unit quantity of blood carries only small quantities of oxygen, the rate of blood flow may be increased enough that almost normal quantities of oxygen are actually delivered to the tissues. However, when a person with anemia begins to exercise, the heart is not capable of pumping much greater quantities of blood than it is already pumping. Consequently, during exercise, which greatly increases tissue demand for oxygen, extreme tissue hypoxia results and _acute cardiac failure_ may ensue.",
-    "pdfPage": 428,
-    "bid": "ch33-f86"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "POLYCYTHEMIA",
-    "pdfPage": 428,
-    "id": "ch33-h-polycythemia",
-    "bid": "ch33-f87"
-   },
-   {
-    "type": "paragraph",
-    "text": "Whenever the tissues become hypoxic because of too little oxygen in the breathed air, such as at high altitudes, or because of failure of oxygen delivery to the tissues, such as in cardiac failure, the blood-forming organs automatically produce large quantities of extra RBCs. This condition is called _secondary polycythemia_, and the RBC count commonly rises to 6 to 7 million/mm3, about 30% above normal. A common type of secondary polycythemia, called _physiological polycythemia_, occurs in those who live at altitudes of 14,000 to 17,000 feet, where the atmospheric oxygen is very low. The blood count is generally 6 to 7 million/mm3, which allows these people to perform reasonably high levels of continuous work, even in a rarefied atmosphere.",
-    "pdfPage": 428,
-    "lead": "Secondary Polycythemia.",
-    "anchor": "ch33-h-secondary-polycythemia",
-    "bid": "ch33-f88"
-   },
-   {
-    "type": "paragraph",
-    "text": "In addition to physiological polycythemia, a pathological condition known as _polycythemia vera_ exists, in which the RBC count may be 7 to 8 million/mm3 and the hematocrit may be 60% to 70% instead of the normal 40% to 45%. Polycythemia vera is caused by a genetic aberration in the hemocytoblastic cells that produce the blood cells. The blast cells no longer stop producing RBCs when too many cells are already present. This causes excess production of RBCs in the same manner that a breast tumor causes excess production of a specific type of breast cell. It usually causes excess production of white blood cells and platelets as well.",
-    "pdfPage": 428,
-    "lead": "Polycythemia Vera (Erythremia).",
-    "anchor": "ch33-h-polycythemia-vera-erythremia",
-    "bid": "ch33-f89"
-   },
-   {
-    "type": "paragraph",
-    "text": "In polycythemia vera, not only does the hematocrit increase, but the total blood volume also increases, sometimes to almost twice normal. As a result, the entire vascular system becomes intensely engorged. Also, many blood capillaries become plugged by the viscous blood; the viscosity of the blood in polycythemia vera sometimes increases from the normal of 3 times the viscosity of water to 10 times that of water.",
-    "pdfPage": 428,
-    "bid": "ch33-f90"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "EFFECT OF POLYCYTHEMIA ON FUNCTION OF THE CIRCULATORY SYSTEM",
-    "pdfPage": 428,
-    "id": "ch33-h-effect-of-polycythemia-on-function-of-the-circulatory-system",
-    "bid": "ch33-f91"
-   },
-   {
-    "type": "paragraph",
-    "text": "Because of the greatly increased viscosity of blood in polycythemia, blood flow through the peripheral blood vessels is often very sluggish. In accordance with the factors that regulate return of blood to the heart, as discussed in Chapter 20, increasing blood viscosity _decreases_ the rate of venous return to the heart. Conversely, the blood volume is greatly increased in polycythemia, which tends to _increase_ venous return. Actually, the cardiac output in polycythemia is not far from normal because these two factors more or less neutralize each other.",
-    "pdfPage": 428,
-    "bid": "ch33-f92"
-   },
-   {
     "type": "paragraph",
-    "text": "The arterial pressure is also normal in most people with polycythemia, although in about one-third of them, the arterial pressure is elevated. This means that the blood pressure–regulating mechanisms can usually offset the tendency for increased blood viscosity to increase peripheral resistance and, thereby, increase arterial pressure. Beyond certain limits, however, these regulations fail, and hypertension develops.",
-    "pdfPage": 428,
-    "bid": "ch33-f93"
+    "text": "Teri rangi asosan teri ostidagi venoz çigaldagi qon miqdoriga boğliq. Haqiqiy politsitemiyada bu çigalda qon juda köp. Qon teri kapillyarlaridan sekin ötgani uçun normadan köp gemoglobin kislorodini berib qöyadi. Köp deoksigemoglobinning kök rangi oksigemoglobinning qizil rangini qisman yopadi. Şuning uçun bemorning yuzi **qizil**, terisi esa **kökimtir (sianotik)** tusda böladi.",
+    "bid": "ch33-o135"
    },
    {
     "type": "paragraph",
-    "text": "The color of the skin depends to a great extent on the quantity of blood in the skin subpapillary venous plexus. In polycythemia vera, the quantity of blood in this plexus is greatly increased. Furthermore, because blood passes sluggishly through the skin capillaries before entering the venous plexus, a larger than normal quantity of hemoglobin is deoxygenated. The blue color of all this deoxygenated hemoglobin masks the red color of the oxygenated hemoglobin. Therefore, a person with polycythemia vera ordinarily has a ruddy complexion, with a bluish (cyanotic) tint to the skin.",
-    "pdfPage": 428,
-    "bid": "ch33-f94"
+    "text": "haqiqiy politsitemiyada asosiy xavf — **tromboz** (insult, infarkt) va qon ketiş. Davolaşda qon olib turiş (flebotomiya) bilan gematokrit pasaytiriladi.",
+    "bid": "ch33-o136"
    }
   ]
  },
  "glossary": [
   {
-   "id": "ch33-t-kislorod-bilan-taminlanishiga",
-   "termUz": "kislorod bilan ta’minlanişiga",
-   "original": null,
-   "contextUz": "Ularning soni töqimalarning kislorod bilan ta’minlanişiga qarab boşqariladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-eritrotsit",
+   "termUz": "eritrotsit",
+   "original": "erythrocyte, red blood cell",
+   "contextUz": "Gemoglobin taşiydigan yadrosiz, ikki tomoni botiq qon hujayrasi."
   },
   {
-   "id": "ch33-t-eritropoetin",
-   "termUz": "eritropoetin",
-   "original": null,
-   "contextUz": "Mexanizm: gipoksiya → buyrakda HIF-1 → eritropoetin → suyak iligida proeritroblastlar köpayadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-gemoglobin",
+   "termUz": "gemoglobin",
+   "original": "hemoglobin",
+   "contextUz": "Eritrotsitdagi temirli oqsil; kislorodni biriktirib taşiydi."
   },
   {
-   "id": "ch33-t-b",
-   "termUz": "B₁₂",
-   "original": null,
-   "contextUz": "Eritrotsit yetilişi uçun B₁₂ va folat kerak (DNK sintezi), gemoglobin hosil bölişi uçun temir.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-folat",
-   "termUz": "folat",
-   "original": null,
-   "contextUz": "Eritrotsit yetilişi uçun B₁₂ va folat kerak (DNK sintezi), gemoglobin hosil bölişi uçun temir.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-temir",
-   "termUz": "temir",
-   "original": null,
-   "contextUz": "Eritrotsit yetilişi uçun B₁₂ va folat kerak (DNK sintezi), gemoglobin hosil bölişi uçun temir.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-qoshimcha-vazifalari",
-   "termUz": "Qöşimça vazifalari",
-   "original": null,
-   "contextUz": "Qöşimça vazifalari: köp karboangidraza saqlaydi: CO₂ + H₂O reaksiyasini bir neça ming marta tezlaştiradi va CO₂ ni HCO₃⁻ holida taşişga imkon beradi; Hb yaxşi bufer, şuning uçun butun qonning buferlaş quvvatining köp qismi eritrotsitlarga töğri keladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-gematokrit",
+   "termUz": "gematokrit",
+   "original": "hematocrit",
+   "contextUz": "Qon hajmining hujayralarga töğri keladigan ulusi (normada 40–45 %)."
   },
   {
    "id": "ch33-t-karboangidraza",
    "termUz": "karboangidraza",
-   "original": null,
-   "contextUz": "Qöşimça vazifalari: köp karboangidraza saqlaydi: CO₂ + H₂O reaksiyasini bir neça ming marta tezlaştiradi va CO₂ ni HCO₃⁻ holida taşişga imkon beradi; Hb yaxşi bufer, şuning uçun butun qonning buferlaş quvvatining köp qismi eritrotsitlarga töğri keladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "carbonic anhydrase",
+   "contextUz": "CO₂ va suvdan karbonat kislota hosil bölişini tezlaştiruvçi ferment."
   },
   {
-   "id": "ch33-t-shakli",
-   "termUz": "Şakli",
-   "original": null,
-   "contextUz": "Şakli: ikki tomoni botiq disk.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-gemopoez",
+   "termUz": "gemopoez",
+   "original": "hematopoiesis",
+   "contextUz": "Qon hujayralarining hosil böliş jarayoni."
   },
   {
-   "id": "ch33-t-soni",
-   "termUz": "Soni",
-   "original": null,
-   "contextUz": "Soni: erkaklarda 5,200,000 ± 300,000/mm³, ayollarda 4,700,000 ± 300,000/mm³.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-pluripotent-o-zak-hujayra",
+   "termUz": "pluripotent özak hujayra",
+   "original": "pluripotent hematopoietic stem cell",
+   "contextUz": "Barça qon hujayralarini bera oladigan ilik hujayrasi."
   },
   {
-   "id": "ch33-t-5-200-000-300-000-mm",
-   "termUz": "5,200,000 ± 300,000/mm³",
-   "original": null,
-   "contextUz": "Soni: erkaklarda 5,200,000 ± 300,000/mm³, ayollarda 4,700,000 ± 300,000/mm³.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-koloniya-hosil-qiluvc-i-birlik",
+   "termUz": "koloniya hosil qiluvçi birlik",
+   "original": "colony-forming unit (CFU)",
+   "contextUz": "Ma’lum qatorga yönaltirilgan özak hujayra (KHB-E, KHB-GM)."
   },
   {
-   "id": "ch33-t-4-700-000-300-000-mm",
-   "termUz": "4,700,000 ± 300,000/mm³",
-   "original": null,
-   "contextUz": "Soni: erkaklarda 5,200,000 ± 300,000/mm³, ayollarda 4,700,000 ± 300,000/mm³.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-interleykin-3",
+   "termUz": "interleykin-3",
+   "original": "interleukin-3",
+   "contextUz": "Deyarli barça yönaltirilgan özak hujayralarning ösişini kuçaytiruvçi omil."
   },
   {
-   "id": "ch33-t-hb-konsentratsiyasi",
-   "termUz": "Hb konsentratsiyasi",
-   "original": null,
-   "contextUz": "Hb konsentratsiyasi: hujayra içida ≤34 g/100 ml (metabolik çegara); Hct normal 40–45% bölganda qonda erkaklarda 15 g/dl, ayollarda 14 g/dl; 1 g Hb 1.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-34-g-100-ml",
-   "termUz": "34 g/100 ml",
-   "original": "metabolik chegara",
-   "contextUz": "Hb konsentratsiyasi: hujayra içida ≤34 g/100 ml (metabolik çegara); Hct normal 40–45% bölganda qonda erkaklarda 15 g/dl, ayollarda 14 g/dl; 1 g Hb 1.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-15-g-dl",
-   "termUz": "15 g/dl",
-   "original": null,
-   "contextUz": "Hb konsentratsiyasi: hujayra içida ≤34 g/100 ml (metabolik çegara); Hct normal 40–45% bölganda qonda erkaklarda 15 g/dl, ayollarda 14 g/dl; 1 g Hb 1.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-14-g-dl",
-   "termUz": "14 g/dl",
-   "original": null,
-   "contextUz": "Hb konsentratsiyasi: hujayra içida ≤34 g/100 ml (metabolik çegara); Hct normal 40–45% bölganda qonda erkaklarda 15 g/dl, ayollarda 14 g/dl; 1 g Hb 1.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-1-34-ml-o",
-   "termUz": "1.34 ml O₂",
-   "original": null,
-   "contextUz": "Hb konsentratsiyasi: hujayra içida ≤34 g/100 ml (metabolik çegara); Hct normal 40–45% bölganda qonda erkaklarda 15 g/dl, ayollarda 14 g/dl; 1 g Hb 1.34 ml O₂ biriktiradi, ya’ni 100 ml qon erkaklarda ~20 ml, ayollarda ~19 ml O₂ taşiydi (41-bob).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-20-ml",
-   "termUz": "20 ml",
-   "original": null,
-   "contextUz": "34 ml O₂ biriktiradi, ya’ni 100 ml qon erkaklarda ~20 ml, ayollarda ~19 ml O₂ taşiydi (41-bob).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-joylari-fig-33-1",
-   "termUz": "Joylari (Fig. 33-1)",
-   "original": null,
-   "contextUz": "Joylari (Fig. 33-1): erta embrion davrida sariqlik xaltasi (yadroli primitiv eritrotsitlar); homiladorlikning örta trimestrida jigar, qisman taloq va limfa tugunlari; oxirgi oyda va tuğilgandan keyin faqat suyak iligi; ~5 yoşgaça deyarli barça suyaklar işlaydi; ~20 yoşdan keyin uzun suyaklar iliği yoğga aylanadi (yelka va katta boldir suyagining proksimal qismidan taşqari",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-jigar",
-   "termUz": "jigar",
-   "original": null,
-   "contextUz": "33-1): erta embrion davrida sariqlik xaltasi (yadroli primitiv eritrotsitlar); homiladorlikning örta trimestrida jigar, qisman taloq va limfa tugunlari; oxirgi oyda va tuğilgandan keyin faqat suyak iligi; ~5 yoşgaça deyarli barça suyaklar işlaydi; ~20 yoşdan keyin uzun suyaklar iliği yoğga aylanadi (yelka va katta boldir suyagining proksimal qismidan taşqari); kattalarda as",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-suyak-iligi",
-   "termUz": "suyak iligi",
-   "original": null,
-   "contextUz": "33-1): erta embrion davrida sariqlik xaltasi (yadroli primitiv eritrotsitlar); homiladorlikning örta trimestrida jigar, qisman taloq va limfa tugunlari; oxirgi oyda va tuğilgandan keyin faqat suyak iligi; ~5 yoşgaça deyarli barça suyaklar işlaydi; ~20 yoşdan keyin uzun suyaklar iliği yoğga aylanadi (yelka va katta boldir suyagining proksimal qismidan taşqari); kattalarda as",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-20-yoshdan-keyin",
-   "termUz": "~20 yoşdan keyin",
-   "original": null,
-   "contextUz": "33-1): erta embrion davrida sariqlik xaltasi (yadroli primitiv eritrotsitlar); homiladorlikning örta trimestrida jigar, qisman taloq va limfa tugunlari; oxirgi oyda va tuğilgandan keyin faqat suyak iligi; ~5 yoşgaça deyarli barça suyaklar işlaydi; ~20 yoşdan keyin uzun suyaklar iliği yoğga aylanadi (yelka va katta boldir suyagining proksimal qismidan taşqari); kattalarda as",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-gemopoetik-ozak-hujayralar-fig-33-2",
-   "termUz": "Gemopoetik özak hujayralar (Fig. 33-2)",
-   "original": null,
-   "contextUz": "Gemopoetik özak hujayralar (Fig. 33-2): multipotent gemopoetik özak hujayra (MHSC) barça qon hujayralarini beradi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-multipotent-gemopoetik-ozak-hujayra",
-   "termUz": "multipotent gemopoetik özak hujayra",
-   "original": "MHSC",
-   "contextUz": "33-2): multipotent gemopoetik özak hujayra (MHSC) barça qon hujayralarini beradi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-yonalgan-ozak-hujayralar",
-   "termUz": "yönalgan özak hujayralar",
-   "original": null,
-   "contextUz": "Bir qismi özgarmay zaxira sifatida qoladi, yoş bilan kamayadi; yönalgan özak hujayralar: CFU-E (eritrotsitlar), CFU-GM (granulotsitlar va monotsitlar), CFU-M (megakariotsitlar va trombotsitlar), limfoid özak hujayra (T va B limfotsitlar); ösiş induktorlari (kamida 4 ta; IL-3 deyarli barça yönalgan hujayralarga ta’sir qiladi) va differensiatsiya induktorlari.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-osish-induktorlari",
-   "termUz": "ösiş induktorlari",
-   "original": "kamida 4 ta; **IL-3** deyarli barcha yo‘nalgan hujayralarga ta’sir qiladi",
-   "contextUz": "Bir qismi özgarmay zaxira sifatida qoladi, yoş bilan kamayadi; yönalgan özak hujayralar: CFU-E (eritrotsitlar), CFU-GM (granulotsitlar va monotsitlar), CFU-M (megakariotsitlar va trombotsitlar), limfoid özak hujayra (T va B limfotsitlar); ösiş induktorlari (kamida 4 ta; IL-3 deyarli barça yönalgan hujayralarga ta’sir qiladi) va differensiatsiya induktorlari.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-differensiatsiya-induktorlari",
-   "termUz": "differensiatsiya induktorlari",
-   "original": null,
-   "contextUz": "Bir qismi özgarmay zaxira sifatida qoladi, yoş bilan kamayadi; yönalgan özak hujayralar: CFU-E (eritrotsitlar), CFU-GM (granulotsitlar va monotsitlar), CFU-M (megakariotsitlar va trombotsitlar), limfoid özak hujayra (T va B limfotsitlar); ösiş induktorlari (kamida 4 ta; IL-3 deyarli barça yönalgan hujayralarga ta’sir qiladi) va differensiatsiya induktorlari.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-bosqichlar-fig-33-3",
-   "termUz": "Bosqiçlar (Fig. 33-3)",
-   "original": null,
-   "contextUz": "Bosqiçlar (Fig. 33-3): proeritroblast (CFU-E dan); bazofil eritroblast; polixromatofil eritroblast: Hb ilk bor şu bosqiçda paydo böladi; ortoxromatik eritroblast: yadro kiçrayadi va çiqariladi, endoplazmatik retikulum söriladi; retikulotsit: Golgi va mitoxondriya qoldiqlari bor; diapedez bilan qonga çiqadi va 1–2 kunda yetiladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-polixromatofil-eritroblast",
-   "termUz": "polixromatofil eritroblast",
-   "original": null,
-   "contextUz": "33-3): proeritroblast (CFU-E dan); bazofil eritroblast; polixromatofil eritroblast: Hb ilk bor şu bosqiçda paydo böladi; ortoxromatik eritroblast: yadro kiçrayadi va çiqariladi, endoplazmatik retikulum söriladi; retikulotsit: Golgi va mitoxondriya qoldiqlari bor; diapedez bilan qonga çiqadi va 1–2 kunda yetiladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-proeritroblast",
+   "termUz": "proeritroblast",
+   "original": "proerythroblast",
+   "contextUz": "Eritrotsitlar qatorining birinçi tanilgan hujayrasi."
   },
   {
    "id": "ch33-t-retikulotsit",
    "termUz": "retikulotsit",
-   "original": null,
-   "contextUz": "33-3): proeritroblast (CFU-E dan); bazofil eritroblast; polixromatofil eritroblast: Hb ilk bor şu bosqiçda paydo böladi; ortoxromatik eritroblast: yadro kiçrayadi va çiqariladi, endoplazmatik retikulum söriladi; retikulotsit: Golgi va mitoxondriya qoldiqlari bor; diapedez bilan qonga çiqadi va 1–2 kunda yetiladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "reticulocyte",
+   "contextUz": "Yadrosi yöq, lekin organella qoldiqlari bor yoş eritrotsit; qonda 1–2 kun yaşaydi."
   },
   {
-   "id": "ch33-t-asosiy-regulyator",
-   "termUz": "Asosiy regulyator",
-   "original": null,
-   "contextUz": "Asosiy regulyator qondagi eritrotsit konsentratsiyasi emas, töqimalarning oksigenatsiyasi (ehtiyojga nisbatan).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-diapedez",
+   "termUz": "diapedez",
+   "original": "diapedesis",
+   "contextUz": "Hujayraning kapillyar devoridagi teşikçadan siqilib ötişi."
   },
   {
-   "id": "ch33-t-toqimalarning-oksigenatsiyasi",
-   "termUz": "töqimalarning oksigenatsiyasi",
-   "original": "ehtiyojga nisbatan",
-   "contextUz": "Asosiy regulyator qondagi eritrotsit konsentratsiyasi emas, töqimalarning oksigenatsiyasi (ehtiyojga nisbatan).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-eritropoetin",
+   "termUz": "eritropoetin",
+   "original": "erythropoietin",
+   "contextUz": "Gipoksiyada asosan buyrak ajratadigan, eritrotsit hosil bölişini oşiruvçi gormon."
   },
   {
-   "id": "ch33-t-90",
-   "termUz": "~90%",
-   "original": null,
-   "contextUz": "Usiz gipoksiya eritropoezni deyarli oşirmaydi; ~90% buyrakda (pöstloq va taşqi mağizdagi kanalçalar atrofidagi fibroblastsimon interstitsial hujayralar, ehtimol epiteliy ham), qolgani asosan jigarda hosil böladi; mexanizm: buyrak gipoksiyasi → HIF-1 köpayadi → eritropoetin genidagi gipoksiyaga javob elementiga boğlanadi → mRNK → sintez; buyrakdan taşqaridagi gipoksiya ham ",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-gipoksiyada-induksiyalanuvc-i-omil",
+   "termUz": "gipoksiyada induksiyalanuvçi omil",
+   "original": "hypoxia-inducible factor (HIF-1)",
+   "contextUz": "Kislorod kamayganda eritropoetin genini faollaştiruvçi transkripsiya omili."
   },
   {
-   "id": "ch33-t-jigarda",
-   "termUz": "jigarda",
-   "original": null,
-   "contextUz": "Usiz gipoksiya eritropoezni deyarli oşirmaydi; ~90% buyrakda (pöstloq va taşqi mağizdagi kanalçalar atrofidagi fibroblastsimon interstitsial hujayralar, ehtimol epiteliy ham), qolgani asosan jigarda hosil böladi; mexanizm: buyrak gipoksiyasi → HIF-1 köpayadi → eritropoetin genidagi gipoksiyaga javob elementiga boğlanadi → mRNK → sintez; buyrakdan taşqaridagi gipoksiya ham ",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-b12-vitamini",
+   "termUz": "B₁₂ vitamini",
+   "original": "vitamin B12, cyanocobalamin",
+   "contextUz": "DNK sintezi va eritrotsit yetilişi uçun zarur vitamin."
   },
   {
-   "id": "ch33-t-mexanizm",
-   "termUz": "mexanizm",
-   "original": null,
-   "contextUz": "Usiz gipoksiya eritropoezni deyarli oşirmaydi; ~90% buyrakda (pöstloq va taşqi mağizdagi kanalçalar atrofidagi fibroblastsimon interstitsial hujayralar, ehtimol epiteliy ham), qolgani asosan jigarda hosil böladi; mexanizm: buyrak gipoksiyasi → HIF-1 köpayadi → eritropoetin genidagi gipoksiyaga javob elementiga boğlanadi → mRNK → sintez; buyrakdan taşqaridagi gipoksiya ham ",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-foliy-kislota",
+   "termUz": "foliy kislota",
+   "original": "folic acid",
+   "contextUz": "DNK sintezi uçun zarur vitamin; pişirişda oson parçalanadi."
   },
   {
-   "id": "ch33-t-hif-1",
-   "termUz": "HIF-1",
-   "original": null,
-   "contextUz": "Usiz gipoksiya eritropoezni deyarli oşirmaydi; ~90% buyrakda (pöstloq va taşqi mağizdagi kanalçalar atrofidagi fibroblastsimon interstitsial hujayralar, ehtimol epiteliy ham), qolgani asosan jigarda hosil böladi; mexanizm: buyrak gipoksiyasi → HIF-1 köpayadi → eritropoetin genidagi gipoksiyaga javob elementiga boğlanadi → mRNK → sintez; buyrakdan taşqaridagi gipoksiya ham ",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-vaqt-jadvali",
-   "termUz": "Vaqt jadvali",
-   "original": null,
-   "contextUz": "Vaqt jadvali: gipoksiyadan bir neça daqiqa–soatda boşlanadi, 24 soatda maksimumga yetadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-24-soatda",
-   "termUz": "24 soatda",
-   "original": null,
-   "contextUz": "Vaqt jadvali: gipoksiyadan bir neça daqiqa–soatda boşlanadi, 24 soatda maksimumga yetadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-5-kundan-keyin",
-   "termUz": "~5 kundan keyin",
-   "original": null,
-   "contextUz": "Yangi eritrotsitlar ~5 kundan keyin körinadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-tasiri",
-   "termUz": "Ta’siri",
-   "original": null,
-   "contextUz": "Ta’siri: (1) özak hujayralardan proeritroblastlar hosil bölişini rağbatlantiradi; (2) bosqiçlardan tezroq ötkazadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-10-marta",
-   "termUz": "≥10 marta",
-   "original": null,
-   "contextUz": "Köp eritropoetin va yetarli temir bilan işlab çiqariş ≥10 marta oşadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-timidin-trifosfat",
-   "termUz": "timidin trifosfat",
-   "original": null,
-   "contextUz": "Ikkalasi ham timidin trifosfat va DNK sintezi uçun zarur.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-makrotsitlar",
-   "termUz": "makrotsitlar",
-   "original": null,
-   "contextUz": "Yetişmasa: yadro yetilişi va böliniş buziladi; yirik, oval, membranasi böş makrotsitlar hosil böladi; ular O₂ ni normal taşiydi, lekin mört, umri normaning 1/2–1/3 qismi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-1-2-1-3",
-   "termUz": "1/2–1/3",
-   "original": null,
-   "contextUz": "Yetişmasa: yadro yetilişi va böliniş buziladi; yirik, oval, membranasi böş makrotsitlar hosil böladi; ular O₂ ni normal taşiydi, lekin mört, umri normaning 1/2–1/3 qismi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-ic-ki-omil",
+   "termUz": "içki omil",
+   "original": "intrinsic factor",
+   "contextUz": "Me’da qoplovçi hujayralari ajratadigan, B₁₂ sörilişi uçun zarur glikoprotein."
   },
   {
    "id": "ch33-t-pernitsioz-anemiya",
-   "termUz": "Pernitsioz anemiya",
-   "original": "me’da shilliq qavati atrofiyasi",
-   "contextUz": "Pernitsioz anemiya (me’da şilliq qavati atrofiyasi): me’da parietal hujayralari içki omil (intrinsic factor, glikoprotein) ajratadi; söriliş yöli: içki omil B₁₂ ga boğlanib uni hazmdan himoya qiladi → yonboş içak çötkasimon hoşiyasidagi retseptorlarga boğlanadi → pinotsitoz; B₁₂ jigarda saqlanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "pernitsioz anemiya",
+   "original": "pernicious anemia",
+   "contextUz": "Me’da atrofiyasi tufayli B₁₂ sörilmasligidan kelib çiqadigan kamqonlik."
   },
   {
-   "id": "ch33-t-parietal-hujayralari",
-   "termUz": "parietal hujayralari",
-   "original": null,
-   "contextUz": "Pernitsioz anemiya (me’da şilliq qavati atrofiyasi): me’da parietal hujayralari içki omil (intrinsic factor, glikoprotein) ajratadi; söriliş yöli: içki omil B₁₂ ga boğlanib uni hazmdan himoya qiladi → yonboş içak çötkasimon hoşiyasidagi retseptorlarga boğlanadi → pinotsitoz; B₁₂ jigarda saqlanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-ichki-omil",
-   "termUz": "içki omil",
-   "original": "intrinsic factor, glikoprotein",
-   "contextUz": "Pernitsioz anemiya (me’da şilliq qavati atrofiyasi): me’da parietal hujayralari içki omil (intrinsic factor, glikoprotein) ajratadi; söriliş yöli: içki omil B₁₂ ga boğlanib uni hazmdan himoya qiladi → yonboş içak çötkasimon hoşiyasidagi retseptorlarga boğlanadi → pinotsitoz; B₁₂ jigarda saqlanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-yonbosh-ichak",
-   "termUz": "yonboş içak",
-   "original": null,
-   "contextUz": "Pernitsioz anemiya (me’da şilliq qavati atrofiyasi): me’da parietal hujayralari içki omil (intrinsic factor, glikoprotein) ajratadi; söriliş yöli: içki omil B₁₂ ga boğlanib uni hazmdan himoya qiladi → yonboş içak çötkasimon hoşiyasidagi retseptorlarga boğlanadi → pinotsitoz; B₁₂ jigarda saqlanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-1-3-g",
-   "termUz": "1–3 µg",
-   "original": null,
-   "contextUz": "Kunlik ehtiyoj 1–3 µg, zaxira ~1000 baravar köp, şuning uçun söriliş buzilgandan keyin anemiya 3–4 yilda rivojlanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-3-4-yilda",
-   "termUz": "3–4 yilda",
-   "original": null,
-   "contextUz": "Kunlik ehtiyoj 1–3 µg, zaxira ~1000 baravar köp, şuning uçun söriliş buzilgandan keyin anemiya 3–4 yilda rivojlanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-spru",
-   "termUz": "Spru",
-   "original": "ingichka ichak kasalligi",
-   "contextUz": "Spru (ingiçka içak kasalligi) ham folat, ham B₁₂ sörilişini buzadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-bosqichlar",
-   "termUz": "Bosqiçlar",
-   "original": null,
-   "contextUz": "Bosqiçlar: 2 suksinil-KoA (Krebs siklidan) + 2 glitsin → pirrol.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-protoporfirin-ix",
-   "termUz": "protoporfirin IX",
-   "original": null,
-   "contextUz": "4 pirrol → protoporfirin IX.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-fe",
-   "termUz": "Fe²⁺",
-   "original": null,
-   "contextUz": "Protoporfirin IX + Fe²⁺ → gem.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-makrotsit",
+   "termUz": "makrotsit",
+   "original": "macrocyte",
+   "contextUz": "Normadan katta, mört eritrotsit."
   },
   {
    "id": "ch33-t-gem",
    "termUz": "gem",
-   "original": null,
-   "contextUz": "Protoporfirin IX + Fe²⁺ → gem.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "heme",
+   "contextUz": "Markazida Fe²⁺ bölgan porfirin halqasi; gemoglobinning kislorod biriktiruvçi qismi."
   },
   {
-   "id": "ch33-t-hba",
-   "termUz": "HbA",
-   "original": "MW **64,458**",
-   "contextUz": "2α + 2β → HbA (MW 64,458).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-globin",
+   "termUz": "globin",
+   "original": "globin",
+   "contextUz": "Gemoglobinning oqsil (polipeptid) zanjiri."
   },
   {
-   "id": "ch33-t-o-boglanishi",
-   "termUz": "O₂ boğlanişi",
-   "original": null,
-   "contextUz": "O₂ boğlanişi: Fe ning musbat boğlariga emas, koordinatsion boğiga böş va qaytar boğlanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-gemoglobin-a",
+   "termUz": "gemoglobin A",
+   "original": "hemoglobin A",
+   "contextUz": "Katta odamning asosiy gemoglobini: 2 α + 2 β zanjir."
   },
   {
-   "id": "ch33-t-koordinatsion-bogiga",
-   "termUz": "koordinatsion boğiga",
-   "original": null,
-   "contextUz": "O₂ boğlanişi: Fe ning musbat boğlariga emas, koordinatsion boğiga böş va qaytar boğlanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-homila-gemoglobini",
+   "termUz": "homila gemoglobini",
+   "original": "fetal hemoglobin (HbF)",
+   "contextUz": "2 α + 2 γ zanjirli, kislorodga moyilligi yuqori gemoglobin."
   },
   {
-   "id": "ch33-t-molekulyar",
-   "termUz": "molekulyar",
-   "original": null,
-   "contextUz": "O₂ ion emas, molekulyar holda taşiladi va şu holda çiqariladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-oroqsimon-hujayrali-anemiya-hbs",
-   "termUz": "Öroqsimon hujayrali anemiya (HbS)",
-   "original": null,
-   "contextUz": "Öroqsimon hujayrali anemiya (HbS): β-zanjirlarda glutamat örniga valin; past O₂ da Hb uzunligi ~15 µm gaça kristallar hosil qiladi; hujayra kapillyarlardan öta olmaydi, kristallarning uçlari membranani yirtadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-glutamat-orniga-valin",
-   "termUz": "glutamat örniga valin",
-   "original": null,
-   "contextUz": "Öroqsimon hujayrali anemiya (HbS): β-zanjirlarda glutamat örniga valin; past O₂ da Hb uzunligi ~15 µm gaça kristallar hosil qiladi; hujayra kapillyarlardan öta olmaydi, kristallarning uçlari membranani yirtadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-umumiy-temir-4-5-g",
-   "termUz": "Umumiy temir 4–5 g",
-   "original": null,
-   "contextUz": "Umumiy temir 4–5 g:",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-transport",
-   "termUz": "Transport",
-   "original": null,
-   "contextUz": "Transport: içakdan sörilgan Fe plazmada β-globulin apotransferrin bilan birikib transferrin hosil qiladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-apotransferrin",
-   "termUz": "apotransferrin",
-   "original": null,
-   "contextUz": "Transport: içakdan sörilgan Fe plazmada β-globulin apotransferrin bilan birikib transferrin hosil qiladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-metgemoglobin",
+   "termUz": "metgemoglobin",
+   "original": "methemoglobin",
+   "contextUz": "Temiri Fe³⁺ ga oksidlangan, kislorod taşimaydigan gemoglobin."
   },
   {
    "id": "ch33-t-transferrin",
    "termUz": "transferrin",
-   "original": null,
-   "contextUz": "Transport: içakdan sörilgan Fe plazmada β-globulin apotransferrin bilan birikib transferrin hosil qiladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-zaxira",
-   "termUz": "Zaxira",
-   "original": null,
-   "contextUz": "Zaxira: hujayra içida apoferritin (MW ~460,000) bilan birikib ferritin hosil qiladi; tarkibidagi Fe miqdori özgaruvçan (“zaxira temir”); zaxira tölib ketganda erimaydigan gemosiderin hosil böladi; mikroskopda yirik zarraçalar körinadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-apoferritin",
-   "termUz": "apoferritin",
-   "original": "MW ~460,000",
-   "contextUz": "Zaxira: hujayra içida apoferritin (MW ~460,000) bilan birikib ferritin hosil qiladi; tarkibidagi Fe miqdori özgaruvçan (“zaxira temir”); zaxira tölib ketganda erimaydigan gemosiderin hosil böladi; mikroskopda yirik zarraçalar körinadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "transferrin",
+   "contextUz": "Plazmada temirni taşiydigan oqsil."
   },
   {
    "id": "ch33-t-ferritin",
    "termUz": "ferritin",
-   "original": null,
-   "contextUz": "Zaxira: hujayra içida apoferritin (MW ~460,000) bilan birikib ferritin hosil qiladi; tarkibidagi Fe miqdori özgaruvçan (“zaxira temir”); zaxira tölib ketganda erimaydigan gemosiderin hosil böladi; mikroskopda yirik zarraçalar körinadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "ferritin",
+   "contextUz": "Hujayra içida temirni saqlovçi oqsil kompleksi."
   },
   {
    "id": "ch33-t-gemosiderin",
    "termUz": "gemosiderin",
-   "original": null,
-   "contextUz": "Zaxira: hujayra içida apoferritin (MW ~460,000) bilan birikib ferritin hosil qiladi; tarkibidagi Fe miqdori özgaruvçan (“zaxira temir”); zaxira tölib ketganda erimaydigan gemosiderin hosil böladi; mikroskopda yirik zarraçalar körinadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "hemosiderin",
+   "contextUz": "Temirning erimaydigan zaxira şakli."
   },
   {
-   "id": "ch33-t-eritroblastlarga-yetkazish",
-   "termUz": "Eritroblastlarga yetkaziş",
-   "original": null,
-   "contextUz": "Eritroblastlarga yetkaziş: transferrin eritroblast membranasidagi retseptorlarga kuçli boğlanadi → endotsitoz → Fe bevosita mitoxondriyaga yetkaziladi (gem sintezi).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-mitoxondriyaga",
-   "termUz": "mitoxondriyaga",
-   "original": null,
-   "contextUz": "Eritroblastlarga yetkaziş: transferrin eritroblast membranasidagi retseptorlarga kuçli boğlanadi → endotsitoz → Fe bevosita mitoxondriyaga yetkaziladi (gem sintezi).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-gipoxrom-anemiya",
-   "termUz": "gipoxrom anemiya",
-   "original": null,
-   "contextUz": "Transferrin yetişmasa, oğir gipoxrom anemiya.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-yoqotish",
-   "termUz": "Yöqotiş",
-   "original": null,
-   "contextUz": "Yöqotiş: erkaklarda ~0.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-0-6-mg-kun",
-   "termUz": "0.6 mg/kun",
-   "original": "asosan najas bilan",
-   "contextUz": "Yöqotiş: erkaklarda ~0.6 mg/kun (asosan najas bilan).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-1-3-mg-kun",
-   "termUz": "1.3 mg/kun",
-   "original": null,
-   "contextUz": "Ayollarda hayz bilan birga ~1.3 mg/kun.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-sorilish",
-   "termUz": "Söriliş",
-   "original": null,
-   "contextUz": "Söriliş: jigar öt bilan apotransferrin ajratadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-juda-sekin",
-   "termUz": "juda sekin",
-   "original": null,
-   "contextUz": "U ön ikki barmoqli içakda erkin Fe va Hb, mioglobin (göşt) bilan birikadi; transferrin epiteliy retseptorlariga boğlanadi va pinotsitoz bilan söriladi, keyin plazma transferrini sifatida qonga çiqadi; söriliş juda sekin, kuniga bir neça mg.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-boshqaruv-sorilish-orqali",
-   "termUz": "Boşqaruv söriliş orqali",
-   "original": null,
-   "contextUz": "Boşqaruv söriliş orqali: barça apoferritin tölganda söriliş keskin kamayadi; zaxira tugaganda ~5 martadan köproq tezlaşadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-5-martadan",
-   "termUz": "5 martadan",
-   "original": null,
-   "contextUz": "Boşqaruv söriliş orqali: barça apoferritin tölganda söriliş keskin kamayadi; zaxira tugaganda ~5 martadan köproq tezlaşadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-taloq",
-   "termUz": "taloq",
-   "original": null,
-   "contextUz": "Qariganda mörtlaşadi va tor joyda yoriladi, köpinça taloq qizil pulpasida: trabekulalar orasi 3 µm, eritrotsit diametri ~8 µm.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-3-m",
-   "termUz": "3 µm",
-   "original": null,
-   "contextUz": "Qariganda mörtlaşadi va tor joyda yoriladi, köpinça taloq qizil pulpasida: trabekulalar orasi 3 µm, eritrotsit diametri ~8 µm.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-hb-parchalanishi",
-   "termUz": "Hb parçalanişi",
-   "original": null,
-   "contextUz": "Hb parçalanişi: makrofaglar fagotsitoz qiladi: jigarning Kupffer hujayralari, taloq va ilik makrofaglari; Fe transferrin bilan ilikka yoki zaxiraga (ferritin) qaytadi; porfirin bilirubinga aylanadi va jigar orqali öt bilan çiqariladi (71-bob).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-kupffer-hujayralari",
-   "termUz": "Kupffer hujayralari",
-   "original": null,
-   "contextUz": "Hb parçalanişi: makrofaglar fagotsitoz qiladi: jigarning Kupffer hujayralari, taloq va ilik makrofaglari; Fe transferrin bilan ilikka yoki zaxiraga (ferritin) qaytadi; porfirin bilirubinga aylanadi va jigar orqali öt bilan çiqariladi (71-bob).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-gepsidin",
+   "termUz": "gepsidin",
+   "original": "hepcidin",
+   "contextUz": "Içakdan temir sörilişini kamaytiruvçi jigar gormoni."
   },
   {
    "id": "ch33-t-bilirubin",
    "termUz": "bilirubin",
-   "original": null,
-   "contextUz": "Hb parçalanişi: makrofaglar fagotsitoz qiladi: jigarning Kupffer hujayralari, taloq va ilik makrofaglari; Fe transferrin bilan ilikka yoki zaxiraga (ferritin) qaytadi; porfirin bilirubinga aylanadi va jigar orqali öt bilan çiqariladi (71-bob).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "bilirubin",
+   "contextUz": "Gem parçalanişidan hosil bölib, jigar orqali safro bilan çiqadigan sariq pigment."
   },
   {
-   "id": "ch33-t-qon-yoqotish-anemiyasi",
-   "termUz": "Qon yöqotiş anemiyasi",
-   "original": null,
-   "contextUz": "Tur Mexanizm Qon yöqotiş anemiyasi ötkir qon ketişda plazma 1–3 kunda, eritrotsitlar 3–6 haftada tiklanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-kamqonlik",
+   "termUz": "kamqonlik",
+   "original": "anemia",
+   "contextUz": "Qonda gemoglobin yetişmasligi."
   },
   {
-   "id": "ch33-t-3-6-haftada",
-   "termUz": "3–6 haftada",
-   "original": null,
-   "contextUz": "Tur Mexanizm Qon yöqotiş anemiyasi ötkir qon ketişda plazma 1–3 kunda, eritrotsitlar 3–6 haftada tiklanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-mikrotsitar-gipoxrom-kamqonlik",
+   "termUz": "mikrotsitar gipoxrom kamqonlik",
+   "original": "microcytic hypochromic anemia",
+   "contextUz": "Kiçik, gemoglobini kam eritrotsitlar bilan keçadigan kamqonlik (temir tanqisligi)."
   },
   {
-   "id": "ch33-t-mikrotsitar-gipoxrom",
-   "termUz": "mikrotsitar gipoxrom",
-   "original": null,
-   "contextUz": "Surunkali qon yöqotişda Fe yetişmaydi: mikrotsitar gipoxrom anemiya Aplastik anemiya ilik işlamaydi: yuqori dozali nurlaniş, kimyoterapiya, toksik moddalar (insektitsidlar, benzin tarkibidagi benzol), autoimmun kasallik (SLE).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-aplastik-kamqonlik",
+   "termUz": "aplastik kamqonlik",
+   "original": "aplastic anemia",
+   "contextUz": "Suyak iligi işlamay qolişidan kelib çiqadigan kamqonlik."
   },
   {
-   "id": "ch33-t-aplastik-anemiya",
-   "termUz": "Aplastik anemiya",
-   "original": null,
-   "contextUz": "Surunkali qon yöqotişda Fe yetişmaydi: mikrotsitar gipoxrom anemiya Aplastik anemiya ilik işlamaydi: yuqori dozali nurlaniş, kimyoterapiya, toksik moddalar (insektitsidlar, benzin tarkibidagi benzol), autoimmun kasallik (SLE).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-benzol",
-   "termUz": "benzol",
-   "original": null,
-   "contextUz": "Surunkali qon yöqotişda Fe yetişmaydi: mikrotsitar gipoxrom anemiya Aplastik anemiya ilik işlamaydi: yuqori dozali nurlaniş, kimyoterapiya, toksik moddalar (insektitsidlar, benzin tarkibidagi benzol), autoimmun kasallik (SLE).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-ilik-transplantatsiyasi",
-   "termUz": "ilik transplantatsiyasi",
-   "original": null,
-   "contextUz": "Davosi: qon quyiş yoki ilik transplantatsiyasi Megaloblastik anemiya B₁₂, folat yoki içki omil yetişmaydi: pernitsioz anemiya, total gastrektomiya, spru.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-megaloblastik-anemiya",
-   "termUz": "Megaloblastik anemiya",
-   "original": null,
-   "contextUz": "Davosi: qon quyiş yoki ilik transplantatsiyasi Megaloblastik anemiya B₁₂, folat yoki içki omil yetişmaydi: pernitsioz anemiya, total gastrektomiya, spru.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-total-gastrektomiya",
-   "termUz": "total gastrektomiya",
-   "original": null,
-   "contextUz": "Davosi: qon quyiş yoki ilik transplantatsiyasi Megaloblastik anemiya B₁₂, folat yoki içki omil yetişmaydi: pernitsioz anemiya, total gastrektomiya, spru.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-gemolitik-anemiya",
-   "termUz": "Gemolitik anemiya",
-   "original": null,
-   "contextUz": "Yirik, ğalati şaklli, mört megaloblastlar Gemolitik anemiya eritrotsitlar mört böladi, köpinça irsiy sabab bilan; işlab çiqariş normal yoki yuqori bölsa ham – Irsiy sferotsitoz kiçik şarsimon hujayralar siqilişga çidamaydi va taloqda yoriladi – Öroqsimon hujayrali anemiya Ğarbiy Afrika va Amerika qora tanlilarining 0.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-megaloblastik-kamqonlik",
+   "termUz": "megaloblastik kamqonlik",
+   "original": "megaloblastic anemia",
+   "contextUz": "B₁₂ yoki foliy kislota yetişmasligida katta, mört hujayralar bilan keçadigan kamqonlik."
   },
   {
    "id": "ch33-t-irsiy-sferotsitoz",
-   "termUz": "Irsiy sferotsitoz",
-   "original": null,
-   "contextUz": "Yirik, ğalati şaklli, mört megaloblastlar Gemolitik anemiya eritrotsitlar mört böladi, köpinça irsiy sabab bilan; işlab çiqariş normal yoki yuqori bölsa ham – Irsiy sferotsitoz kiçik şarsimon hujayralar siqilişga çidamaydi va taloqda yoriladi – Öroqsimon hujayrali anemiya Ğarbiy Afrika va Amerika qora tanlilarining 0.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "irsiy sferotsitoz",
+   "original": "hereditary spherocytosis",
+   "contextUz": "Membrana skeleti nuqsoni tufayli şarsimon, mört eritrotsitlar."
   },
   {
-   "id": "ch33-t-oroqsimon-hujayrali-anemiya",
-   "termUz": "Öroqsimon hujayrali anemiya",
-   "original": null,
-   "contextUz": "Yirik, ğalati şaklli, mört megaloblastlar Gemolitik anemiya eritrotsitlar mört böladi, köpinça irsiy sabab bilan; işlab çiqariş normal yoki yuqori bölsa ham – Irsiy sferotsitoz kiçik şarsimon hujayralar siqilişga çidamaydi va taloqda yoriladi – Öroqsimon hujayrali anemiya Ğarbiy Afrika va Amerika qora tanlilarining 0.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-o-roqsimon-hujayrali-kamqonlik",
+   "termUz": "öroqsimon hujayrali kamqonlik",
+   "original": "sickle cell anemia",
+   "contextUz": "β zanjirda glutamin kislota örniga valin turgan HbS tufayli kamqonlik."
   },
   {
-   "id": "ch33-t-kriz",
-   "termUz": "Kriz",
-   "original": null,
-   "contextUz": "Kriz: past O₂ → öroqsimon şakl → gemoliz → yanada past O₂.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-politsitemiya",
+   "termUz": "politsitemiya",
+   "original": "polycythemia",
+   "contextUz": "Eritrotsitlar haddan taşqari köpayişi."
   },
   {
-   "id": "ch33-t-homila-eritroblastozi",
-   "termUz": "Homila eritroblastozi",
-   "original": null,
-   "contextUz": "Bir neça soatda keskin anemiya, ba’zan ölim – Homila eritroblastozi Rh-manfiy onaning antitelolari Rh-musbat homila eritrotsitlarini yemiradi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-yurak-chiqarishi-3-4-martagacha",
-   "termUz": "Yurak çiqarişi 3–4 martagaça",
-   "original": null,
-   "contextUz": "Yurak çiqarişi 3–4 martagaça oşadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-jismoniy-mashqda",
-   "termUz": "Jismoniy maşqda",
-   "original": null,
-   "contextUz": "Jismoniy maşqda yurak ortiqça işlay olmaydi: oğir töqima gipoksiyasi va ötkir yurak yetişmovçiligi xavfi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-otkir-yurak-yetishmovchiligi",
-   "termUz": "ötkir yurak yetişmovçiligi",
-   "original": null,
-   "contextUz": "Jismoniy maşqda yurak ortiqça işlay olmaydi: oğir töqima gipoksiyasi va ötkir yurak yetişmovçiligi xavfi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-ikkilamchi-politsitemiya",
-   "termUz": "Ikkilamçi politsitemiya",
-   "original": null,
-   "contextUz": "Ikkilamçi politsitemiya: gipoksiya (baland toğ, yurak yetişmovçiligi).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-6-7-mln-mm",
-   "termUz": "6–7 mln/mm³",
-   "original": "~30% ortiq",
-   "contextUz": "Eritrotsitlar 6–7 mln/mm³ (~30% ortiq).",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-fiziologik",
-   "termUz": "Fiziologik",
-   "original": null,
-   "contextUz": "Fiziologik şakli: 14,000–17,000 fut (4300–5200 m) balandlikda yaşovçilarda; şunday şaroitda ham yuqori iş qobiliyatini saqlaşga imkon beradi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-haqiqiy-politsitemiya-polycythemia-vera-eritremiya",
-   "termUz": "Haqiqiy politsitemiya (polycythemia vera, eritremiya)",
-   "original": null,
-   "contextUz": "Haqiqiy politsitemiya (polycythemia vera, eritremiya): eritrotsitlar 7–8 mln/mm³, Hct 60–70%; qon hujayralarini hosil qiluvçi blast hujayralardagi genetik nuqson tufayli hujayralar köp bölsa ham işlab çiqariş töxtamaydi (ösmaga öxşaş); köpinça leykotsitlar va trombotsitlar ham köpayadi; qon hajmi 2 martagaça oşadi, tomirlar tölib ketadi, yopişqoqlik 3 dan 10 g",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-7-8-mln-mm",
-   "termUz": "7–8 mln/mm³",
-   "original": null,
-   "contextUz": "Haqiqiy politsitemiya (polycythemia vera, eritremiya): eritrotsitlar 7–8 mln/mm³, Hct 60–70%; qon hujayralarini hosil qiluvçi blast hujayralardagi genetik nuqson tufayli hujayralar köp bölsa ham işlab çiqariş töxtamaydi (ösmaga öxşaş); köpinça leykotsitlar va trombotsitlar ham köpayadi; qon hajmi 2 martagaça oşadi, tomirlar tölib ketadi, yopişqoqlik 3 dan 10 g",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-60-70",
-   "termUz": "60–70%",
-   "original": null,
-   "contextUz": "Haqiqiy politsitemiya (polycythemia vera, eritremiya): eritrotsitlar 7–8 mln/mm³, Hct 60–70%; qon hujayralarini hosil qiluvçi blast hujayralardagi genetik nuqson tufayli hujayralar köp bölsa ham işlab çiqariş töxtamaydi (ösmaga öxşaş); köpinça leykotsitlar va trombotsitlar ham köpayadi; qon hajmi 2 martagaça oşadi, tomirlar tölib ketadi, yopişqoqlik 3 dan 10 g",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-genetik-nuqson",
-   "termUz": "genetik nuqson",
-   "original": null,
-   "contextUz": "Haqiqiy politsitemiya (polycythemia vera, eritremiya): eritrotsitlar 7–8 mln/mm³, Hct 60–70%; qon hujayralarini hosil qiluvçi blast hujayralardagi genetik nuqson tufayli hujayralar köp bölsa ham işlab çiqariş töxtamaydi (ösmaga öxşaş); köpinça leykotsitlar va trombotsitlar ham köpayadi; qon hajmi 2 martagaça oşadi, tomirlar tölib ketadi, yopişqoqlik 3 dan 10 g",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-qon-aylanishiga-tasiri",
-   "termUz": "Qon aylanişiga ta’siri",
-   "original": null,
-   "contextUz": "Qon aylanişiga ta’siri: yuqori yopişqoqlik venoz qaytişni kamaytiradi, katta qon hajmi esa oşiradi, şuning uçun yurak çiqarişi deyarli normal; bosim köpinça normal, ~1/3 bemorda yuqori.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-teri-rangi",
-   "termUz": "Teri rangi",
-   "original": null,
-   "contextUz": "Teri rangi: subpapillyar venoz çigalda qon köp va sekin oqadi, şuning uçun köp Hb deoksigenlanadi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch33-t-kokimtir-sianotik-tusli",
-   "termUz": "kökimtir (sianotik) tusli",
-   "original": null,
-   "contextUz": "Teri qizğiş, kökimtir (sianotik) tusli böladi.",
-   "lessonId": "ch33",
-   "topicId": "06",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch33-t-haqiqiy-politsitemiya",
+   "termUz": "haqiqiy politsitemiya",
+   "original": "polycythemia vera",
+   "contextUz": "Ilik hujayralaridagi genetik özgariş tufayli eritrotsitlar boşqaruvsiz köpayişi."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 421,
-   "printedPage": "416",
-   "text": "The blood cells begin their lives in the bone marrow from a single type of cell called the multipotential hematopoietic stem cell, from which all the cells of the circulating blood are eventually derived"
-  },
-  {
-   "pdfPage": 421,
-   "printedPage": "416",
-   "text": "The intermediate- stage cells are very much like the multipotential stem cells, even though they have already become committed to a particular line of cells; these are called committed stem cells"
-  },
-  {
-   "pdfPage": 421,
-   "printedPage": "416",
-   "text": "A committed stem cell that produces erythrocytes is called a colony-forming unit–erythrocyte, and the abbreviation CFU-E is used to designate this type of stem cell"
-  },
-  {
-   "pdfPage": 422,
-   "printedPage": "417",
-   "text": "The first-generation cells are called basophil erythroblasts because they stain with basic dyes"
-  },
-  {
-   "pdfPage": 422,
-   "printedPage": "417",
-   "text": "The cell at this stage is called a reticulocyte because it still contains a small amount of basophilic material, consisting of remnants of the Golgi apparatus, mitochondria, and a few other cytoplasmic organelles"
-  },
-  {
-   "pdfPage": 426,
-   "printedPage": "421",
-   "text": "This iron stored as ferritin is called storage iron"
-  },
-  {
-   "pdfPage": 427,
-   "printedPage": "422",
-   "text": "As a result, the RBCs grow too large, with odd shapes, and are called megaloblasts"
-  },
-  {
-   "pdfPage": 428,
-   "printedPage": "423",
-   "text": "This condition is called secondary polycythemia, and the RBC count commonly rises to 6 to 7 million/mm3, about 30% above normal"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 420,
-   "printedPage": "415",
-   "text": "When it is free in human plasma, about 3% of it leaks through the capillary membrane into the tissue spaces or through the glomerular membrane of the kidney into the glomerular filtrate each time the blood passes through the capillaries"
-  },
-  {
-   "pdfPage": 420,
-   "printedPage": "415",
-   "text": "Normal RBCs, shown in Figure 33-3, are biconcave discs having a mean diameter of about 7.8 micrometers and a thickness of 2.5 micrometers at the thickest point and 1 micrometer or less in the center"
-  },
-  {
-   "pdfPage": 420,
-   "printedPage": "415",
-   "text": "RBCs can con- centrate hemoglobin in the cell fluid up to about 34 g/100 ml of cells"
-  },
-  {
-   "pdfPage": 420,
-   "printedPage": "415",
-   "text": "When the hematocrit (the percentage of blood that is comprised of cells—normally, 40% to 45%) and the quantity of hemoglobin in each respective cell are normal, the whole blood of men contains an average of 15 g hemoglobin/100 ml; for women, it contains an average of 14 g hemoglobin/100 ml"
-  },
-  {
-   "pdfPage": 420,
-   "printedPage": "415",
-   "text": "As discussed in connection with blood transport of oxygen in Chapter 41, each gram of hemoglobin can combine with 1.34 ml of oxygen if the hemoglobin is 100% saturated"
-  },
-  {
-   "pdfPage": 421,
-   "printedPage": "416",
-   "text": "As illustrated in Figure 33-1, the marrow of essentially all bones produces RBCs until a person is about 5 years old"
-  },
-  {
-   "pdfPage": 421,
-   "printedPage": "416",
-   "text": "The marrow of the long bones, except for the proximal portions of the humeri and tibiae, becomes fatty and produces no more RBCs after about the age of 20 years"
-  },
-  {
-   "pdfPage": 422,
-   "printedPage": "417",
-   "text": "In the succeeding generations, as shown in Figure 33-3, the cells become filled with hemoglobin to a concentration of about 34%, the nucleus condenses to a small size, and its final remnant is absorbed or extruded from the cell"
-  },
-  {
-   "pdfPage": 422,
-   "printedPage": "417",
-   "text": "The remaining basophilic material in the reticulocyte normally disappears within 1 to 2 days, and the cell is then a mature erythrocyte"
-  },
-  {
-   "pdfPage": 422,
-   "printedPage": "417",
-   "text": "Because of the short life of the reticulocytes, their concentration among all the RBCs is normally slightly less than 1%"
-  },
-  {
-   "pdfPage": 423,
-   "printedPage": "418",
-   "text": "However, when the erythropoietin system is functional, hypoxia causes a marked increase 442 in erythropoietin production and the erythropoietin, in turn, enhances RBC production until the hypoxia is relieved. mally, about 90% of all erythropoietin is formed in the kidneys, and the remainder is formed mainly in the liver"
-  },
-  {
-   "pdfPage": 423,
-   "printedPage": "418",
-   "text": "This is because the 10% of the normal erythropoietin formed in other tissues (mainly in the liver) is sufficient to cause only one third to half the RBC formation needed by the body"
-  },
-  {
-   "pdfPage": 423,
-   "printedPage": "418",
-   "text": "When an animal or person is placed in an atmosphere of low oxygen, erythropoietin begins to be formed within minutes to hours, and it reaches maximum production within 24 hours"
-  },
-  {
-   "pdfPage": 423,
-   "printedPage": "418",
-   "text": "Yet, almost no new RBCs appear in the circulating blood until about 5 days later"
-  },
-  {
-   "pdfPage": 424,
-   "printedPage": "419",
-   "text": "The minimum amount of vitamin B12 required each day to maintain normal RBC maturation is only 1 to 3 micrograms, and the normal storage in the liver and other body tissues is about 1000 times this amount"
-  },
-  {
-   "pdfPage": 424,
-   "printedPage": "419",
-   "text": "Therefore, 3 to 4 years of defective vitamin B12 absorption are usually required to cause maturation failure anemia"
-  },
-  {
-   "pdfPage": 425,
-   "printedPage": "420",
-   "text": "When this type of hemoglobin is exposed to low oxygen, it forms elongated crystals inside the RBCs that are sometimes 15 micrometers in length"
-  },
-  {
-   "pdfPage": 425,
-   "printedPage": "420",
-   "text": "This ability is discussed in detail in Chapter 41 in relation to respiration because the primary function of hemoglobin in the body is to combine with oxygen in the lungs 444 Hemosiderin Macrophages Free iron Degrading hemoglobin Heme Enzymes Free iron CH N D CH2 Tissues Ferritin Hemoglobin Red Cells Blood loss: 0.7 mg Fe daily in menses Transferrin–Fe Plasma Fe++ absorbed (small intestine) Fe excreted: 0.6 mg daily Figure 33-7"
-  },
-  {
-   "pdfPage": 425,
-   "printedPage": "420",
-   "text": "The total quantity of iron in the body averages 4 to 5 grams, about 65% of which is in the form of hemoglobin"
-  },
-  {
-   "pdfPage": 425,
-   "printedPage": "420",
-   "text": "About 4% is in the form of myoglobin, 1% is in the form of the various heme compounds that promote intracellular oxidation, 0.1% is combined with the protein transferrin in the blood plasma, and 15% to 30% is stored for later use, mainly in the reticuloendothelial system and liver parenchymal cells, principally in the form of ferritin"
-  },
-  {
-   "pdfPage": 426,
-   "printedPage": "421",
-   "text": "An average man excretes about 0.6 mg of iron each day, mainly into the feces"
-  },
-  {
-   "pdfPage": 426,
-   "printedPage": "421",
-   "text": "For a woman, additional menstrual loss of blood brings long-term iron loss to an average of about 1.3 mg/day"
-  },
-  {
-   "pdfPage": 426,
-   "printedPage": "421",
-   "text": "LIFE SPAN OF RED BLOOD CELLS IS ABOUT 120 DAYS When RBCs are delivered from the bone marrow into the circulatory system, they normally circulate an average of 120 days before being destroyed"
-  },
-  {
-   "pdfPage": 426,
-   "printedPage": "421",
-   "text": "There, the spaces between the structural trabeculae of the red pulp, through which most of the cells must pass, are only 3 micrometers wide, in comparison with the 8-micrometer diameter of the RBC. When the spleen is removed, the number of old abnormal RBCs circulating in the blood increases considerably"
-  },
-  {
-   "pdfPage": 426,
-   "printedPage": "421",
-   "text": "When RBCs have lived their life span of about 120 days and are destroyed, the hemoglobin released from the cells is ingested by monocyte-macrophage cells"
-  },
-  {
-   "pdfPage": 427,
-   "printedPage": "422",
-   "text": "After rapid hemorrhage, the body replaces the fluid portion of the plasma in 1 to 3 days, but this response results in a low concentration of RBCs"
-  },
-  {
-   "pdfPage": 427,
-   "printedPage": "422",
-   "text": "In sickle cell anemia, which is present in 0.3% to 1.0% of West African and American blacks, the cells have an abnormal type of hemoglobin called hemoglobin S, containing faulty beta chains in the hemoglobin molecule, as explained earlier in this chapter"
-  },
-  {
-   "pdfPage": 427,
-   "printedPage": "422",
-   "text": "In persons with severe anemia, the blood viscosity may fall to as low as 1.5 times that of water rather than the normal value of about 3"
-  },
-  {
-   "pdfPage": 428,
-   "printedPage": "423",
-   "text": "This condition is called secondary polycythemia, and the RBC count commonly rises to 6 to 7 million/mm3, about 30% above normal"
-  },
-  {
-   "pdfPage": 428,
-   "printedPage": "423",
-   "text": "The blood count is generally 6 to 7 million/mm3, which allows these people to perform reasonably high levels of continuous work, even in a rarefied atmosphere"
-  },
-  {
-   "pdfPage": 428,
-   "printedPage": "423",
-   "text": "In addition to physi- ological polycythemia, a pathological condition known as polycythemia vera exists, in which the RBC count may be 7 to 8 million/mm3 and the hematocrit may be 60% to 70% instead of the normal 40% to 45%"
-  },
-  {
-   "pdfPage": 428,
-   "printedPage": "423",
-   "text": "Also, many blood capillaries become plugged by the viscous blood; the viscosity of the blood in polycythemia vera sometimes increases from the normal of 3 times the viscosity of water to 10 times that of water"
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-33-01",
-  "gh14-fig-33-02",
-  "gh14-fig-33-03",
-  "gh14-fig-33-04",
-  "gh14-fig-33-05",
-  "gh14-fig-33-06",
-  "gh14-fig-33-07"
+  "r-ch33-01",
+  "r-ch33-02",
+  "r-ch33-03",
+  "r-ch33-04",
+  "r-ch33-05",
+  "r-ch33-06",
+  "r-ch33-07",
+  "r-ch33-08"
  ],
- "estMinutes": 30,
+ "estMinutes": 21,
  "counts": {
-  "figures": 7,
-  "figuresIncluded": 7,
-  "terms": 109,
-  "words": 6007,
+  "figures": 8,
+  "figuresIncluded": 8,
+  "terms": 36,
+  "words": 3717,
   "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T14:08:26+00:00"
+ "importedAt": "2026-11-14T14:08:26+00:00",
+ "own": true
 }

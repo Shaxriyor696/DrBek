@@ -1,187 +1,1267 @@
-# 06 Qon, immunitet va qon ivişi
+# 06 Qon, immunitet va qon ivişi — ch33–37: iMedu’ning öz matni asosida (2026-12-11)
+# Blok: o<N> — Töliq matn bölimi (sarlavha), s<N> — Qisqa xulosa bloki, u<N> — kitob darsi bloki
+
 @ch33
-Q u1 e | Eritrotsitning örtaça umri qança?
-+ ~120 kun
-- ~10 kun
-- ~1 yil
-- 4–8 soat
-E Eritrotsit ~120 kun yaşaydi; trombotsit 8–12 kun, granulotsit qonda 4–8 soat.
+Q o0 e | Nima uçun gemoglobin plazmada erkin emas, eritrotsit içida taşiladi?
++ Erkin gemoglobin kapillyar va buyrak koptokçasi orqali sizib yöqoladi
+- Plazmada gemoglobin kislorod biriktira olmaydi
+- Erkin gemoglobin darhol metgemoglobinga aylanadi
+- Plazma oqsillari gemoglobinni parçalaydi
+E Plazmada erkin gemoglobin har gal kapillyardan ötganda ~3 % i töqimaga yoki siydikka sizib ketadi. Hujayra içida bölganda bu yöqotiş bölmaydi.
 
-Q u3 m | 1 g gemoglobin qança O₂ biriktiradi?
-+ 1,34 ml
-- 0,03 ml
-- 20 ml
-- 5 ml
-E 1 g Hb 1,34 ml O₂ biriktiradi; 100 ml qon erkaklarda ~20 ml, ayollarda ~19 ml O₂ taşiydi.
+Q o0 m | Eritrotsitdagi karboangidrazaning asosiy ahamiyati nima?
++ CO₂ ni bikarbonat şaklida köp taşiş imkonini beradi
+- Kislorodning gemoglobinga birikişini tezlaştiradi
+- Glyukozani parçalab ATF hosil qiladi
+- Fe²⁺ ni Fe³⁺ ga ötişdan saqlaydi
+E Karboangidraza CO₂ + H₂O reaksiyasini bir neça ming barobar tezlaştiradi. Şu tufayli qon töqimalardan öpkaga köp CO₂ ni HCO₃⁻ holida taşiydi.
 
-Q u5 m | Kattalarda eritrotsitlar asosan qayerda hosil böladi?
-+ Pardasimon suyaklar iligida (umurtqa, töş, qovurğa, yonboş suyagi)
-- Jigarda
-- Taloqda
-- Sariqlik xaltasida
-E ~20 yoşdan keyin uzun suyaklar iliği yoğga aylanadi; eritropoez asosan pardasimon suyaklarda davom etadi.
+Q o5 m | Eritrotsitning kapillyardan siqilib ötganda yorilmasligiga asosiy sabab nima?
++ Membranasi içidagi moddaga nisbatan ortiqça köp
+- Membranasida köp kollagen bor
+- Içida yadro va sitoskelet yöq
+- Kapillyar diametri eritrotsitdan katta
+E Eritrotsit "xaltaça"ga öxşaydi: membranasi ortiqça bölgani uçun şakli özgarganda membrana çözilmaydi va hujayra yorilmaydi.
 
-Q u5 m | Eritrotsit rivojlanişining qaysi bosqiçida gemoglobin ilk bor paydo böladi?
-+ Polixromatofil eritroblast
-- Proeritroblast
-- Bazofil eritroblast
-- Retikulotsit
-E Proeritroblast → bazofil → polixromatofil (Hb paydo böladi) → ortoxromatik eritroblast → retikulotsit → eritrotsit.
+Q o5 h | Eritrotsitda NADPH asosan qaysi yöl bilan hosil böladi va nima uçun kerak?
++ Pentoza yöli; glutationni tiklab hujayrani oksidlanişdan saqlaydi
+- Glikoliz; 2,3-DFG sintezi uçun
+- Krebs sikli; ATF sintezi uçun
+- Oksidlovçi fosforillaniş; gem sintezi uçun
+E Eritrotsitda mitoxondriya yöq. Glyukozaning ~10 % i pentoza yöliga ketadi, u NADPH beradi; NADPH glutationni qaytarib, oksidlovçi zararlanişdan himoya qiladi.
 
-Q u10 m | Eritropoezning asosiy regulyatori nima?
-+ Töqimalarning oksigenatsiyasi (gipoksiya → eritropoetin)
-- Qondagi eritrotsitlar soni
-- Temir miqdori
-- Qon bosimi
-E Gipoksiya buyrakda HIF-1 orqali eritropoetin işlab çiqarişni oşiradi; eritropoetinning ~90% buyrakda hosil böladi.
+Q o9 e | Soğlom erkakda butun qondagi gemoglobin taxminan qança?
++ ~15 g/dl
+- ~8 g/dl
+- ~25 g/dl
+- ~34 g/dl
+E Erkaklarda ~15 g/dl, ayollarda ~14 g/dl. 34 g/dl — bu eritrotsit içidagi gemoglobin konsentratsiyasi çegarasi.
 
-Q u1 h | Eritrotsit yetilişi uçun DNK sintezida qaysi vitaminlar zarur?
-+ B₁₂ va folat
-- C va D
-- A va E
-- K va B₁
-E B₁₂ va folat DNK sintezi uçun kerak; ular yetişmasa yetiliş buziladi. Gemoglobin uçun esa temir kerak.
+Q o9 m | 100 ml qon gemoglobin hisobiga erkakda taxminan qança kislorod taşiy oladi?
++ ~20 ml
+- ~5 ml
+- ~1,34 ml
+- ~45 ml
+E 1 g gemoglobin 1,34 ml O₂ biriktiradi; 15 g/dl × 1,34 ≈ 20 ml O₂ / 100 ml qon.
+
+Q o9 h | Bemorda gematokrit 30 %, eritrotsitlar 4,5 mln/mkl. MCV qança va bu qanday hujayralar?
++ ~67 fL — mikrotsitlar
+- ~67 fL — makrotsitlar
+- ~150 fL — makrotsitlar
+- ~90 fL — normotsitlar
+E MCV = gematokrit × 10 / eritrotsitlar (mln/mkl) = 300 / 4,5 ≈ 67 fL. 80 fL dan kiçik — mikrotsit (masalan, temir tanqisligi).
+
+Q o18 m | Katta odamda eritrotsitlar asosan qayerda hosil böladi?
++ Umurtqalar, töş suyagi, qovurğalar va yonboş suyagi iligida
+- Son va yelka suyagining butun iligida
+- Jigar va taloqda
+- Limfa tugunlarida
+E 20 yoşga kelib uzun suyaklar iligi yoğga aylanadi. Katta odamda eritrotsitlar asosan yassi suyaklar iligida hosil böladi.
+
+Q o18 h | Suyak iligida hujayralarning ~75 % i leykotsitlar qatoriga tegişli, qonda esa eritrotsitlar leykotsitlardan 500 barobar köp. Bunga sabab nima?
++ Leykotsitlar qisqa, eritrotsitlar uzoq yaşaydi
+- Eritrotsitlar qonda bölinib köpayadi
+- Leykotsitlar asosan limfa tugunlarida qoladi
+- Eritrotsitlar jigarda ham hosil böladi
+E Qisqa yaşaydigan hujayralarni doimo köp işlab çiqariş kerak. Eritrotsit ~120 kun yaşaydi, neytrofil esa qonda bir neça soat.
+
+Q o24 m | Laboratoriyada östirilganda eritrotsitlar koloniyasini beradigan yönaltirilgan özak hujayra qanday ataladi?
++ KHB-E
+- KHB-GM
+- Pluripotent özak hujayra
+- Mieloblast
+E Yönaltirilgan özak hujayralar koloniya hosil qiluvçi birlik (KHB) deyiladi: KHB-E — eritrotsitlar, KHB-GM — granulotsit va monotsitlar.
+
+Q o30 h | Ösiş induktorlari va differensiatsiya induktorlari farqi nimada?
++ Ösiş omillari hujayrani köpaytiradi, differensiatsiya omillari uni yetiltiradi
+- Ösiş omillari faqat ilikdan taşqarida hosil böladi
+- Differensiatsiya omillari faqat eritrotsitlarga ta’sir qiladi
+- Ikkalasi bir xil oqsillar, faqat dozasi boşqa
+E IL-3, KSO lar va eritropoetin köpayişni kuçaytiradi; yetiliş esa alohida oqsillar — differensiatsiya induktorlari işi.
+
+Q o36 e | Eritrotsitlar qatorida gemoglobin birinçi marta qaysi bosqiçda paydo böladi?
++ Polixromatofil eritroblastda
+- Proeritroblastda
+- Retikulotsitda
+- Pluripotent özak hujayrada
+E Bazofil eritroblastda gemoglobin hali kam; polixromatofil eritroblastda birinçi marta paydo böladi, ortoxromatik bosqiçda yadro çiqariladi.
+
+Q o36 m | Normada retikulotsitlar barça eritrotsitlarning qança qismini taşkil qiladi?
++ 1 % dan biroz kam
+- ~10 %
+- ~25 %
+- Umuman bölmaydi
+E Retikulotsit qonda 1–2 kunda yetuk eritrotsitga aylanadi, şuning uçun normada <1 %.
+
+Q o36 h | Temir tanqisligi kamqonligi bor bemorga temir preparati berildi. 5–7 kundan keyin qaysi körsatkiç birinçi bölib oşadi?
++ Retikulotsitlar soni
+- Gematokrit normaga qaytadi
+- Ferritin normallaşadi
+- MCV normaga qaytadi
+E Davolaş boşlanganda ilik javobi avval retikulotsitlar köpayişi bilan körinadi ("retikulotsitar kriz"); gemoglobin va zaxira keyinroq tiklanadi.
+
+Q o48 e | Eritropoetinning asosiy manbai qaysi a’zo?
++ Buyrak (~90 %)
+- Jigar (~90 %)
+- Suyak iligi
+- Taloq
+E Eritropoetinning ~90 % i buyrakda (peritubulyar interstitsial hujayralarda), qolgani asosan jigarda hosil böladi.
+
+Q o48 m | Buyrak töqimasida kislorod kamayganda eritropoetin geni qaysi omil orqali faollaşadi?
++ Gipoksiyada induksiyalanuvçi omil-1 (HIF-1)
+- Interleykin-3
+- Trombopoetin
+- Gepsidin
+E HIF-1 transkripsiya omili eritropoetin genidagi gipoksiyaga javob elementiga birikib transkripsiyani kuçaytiradi.
+
+Q o48 h | Ikkala buyragi olib taşlangan bemorda qanday özgariş kutiladi?
++ Kamqonlik, çunki boşqa töqimalar kerakli eritropoetinning faqat 1/3–1/2 qismini beradi
+- Politsitemiya, çunki eritropoetin parçalanmaydi
+- Eritrotsitlar soni özgarmaydi, jigar töliq kompensatsiya qiladi
+- Faqat leykotsitlar kamayadi
+E Buyraksiz faqat ~10 % eritropoetin qoladi; bu eritrotsit ehtiyojining uçdan bir–yarmini qoplaydi — kamqonlik muqarrar.
+
+Q o52 m | Baland toğga çiqqan odamda yangi eritrotsitlar qonda qaçon paydo böla boşlaydi?
++ Taxminan 5 kundan keyin
+- Bir neça daqiqada
+- 24 soatda
+- 3–4 oydan keyin
+E Eritropoetin daqiqa–soatlarda oşadi, 24 soatda eng yuqori böladi, lekin yangi hujayralar ~5 kundan keyin çiqadi.
+
+Q o57 m | B₁₂ va foliy kislota yetişmasligida eritrotsitlar nima uçun katta va mört böladi?
++ Timidin trifosfat va DNK hosil bölişi buziladi, yadro yetilmaydi
+- Gemoglobin sintezi töxtaydi
+- Membrana lipidlari hosil bölmaydi
+- Eritropoetin işlab çiqarilmaydi
+E Ikkala vitamin timidin trifosfat uçun kerak. DNK sintezi buzilib, bölinmaydigan katta makrotsitlar hosil böladi; umri 2–3 barobar qisqa.
+
+Q o62 h | Pernitsioz anemiyada B₁₂ nima uçun sörilmaydi?
++ Me’da qoplovçi hujayralari içki omil ajratmaydi
+- Yonboş içak B₁₂ ni parçalaydi
+- Jigar B₁₂ ni saqlay olmaydi
+- Ovqatda B₁₂ yöq
+E Atrofiyaga uçragan me’da içki omil işlab çiqarmaydi. Içki omilsiz B₁₂ yonboş içak retseptorlariga birika olmaydi va pinotsitoz bilan sörilmaydi.
+
+Q o62 m | B₁₂ sörilişi töxtagandan keyin kamqonlik nima uçun odatda 3–4 yilda rivojlanadi?
++ Jigardagi zaxira kunlik ehtiyojdan ~1000 barobar köp
+- B₁₂ içak bakteriyalarida ham hosil böladi
+- Eritrotsitlar 3–4 yil yaşaydi
+- Foliy kislota B₁₂ ni töliq almaştiradi
+E Kuniga 1–3 mkg B₁₂ kerak, zaxira esa bundan ~1000 barobar köp — u yillar davomida sarflanadi.
+
+Q o69 e | Katta odamning asosiy gemoglobini (HbA) qanday zanjirlardan tuzilgan?
++ 2 α + 2 β
+- 2 α + 2 γ
+- 2 α + 2 δ
+- 4 β
+E HbA = α₂β₂; HbF = α₂γ₂; HbA₂ = α₂δ₂.
+
+Q o69 m | Gemoglobinda kislorod qanday birikadi?
++ Fe²⁺ ning koordinatsion boğiga, molekula (O₂) holida böş birikadi
+- Fe³⁺ ga ion boğ bilan mahkam birikadi
+- Globin aminokislotalariga kovalent birikadi
+- Kislorod ioni holida temirga birikadi
+E Kislorod ion holiga ötmaydi, böş va qaytar birikadi; buning uçun temir Fe²⁺ bölişi kerak.
+
+Q o69 h | Homila gemoglobini (HbF) nima uçun kislorodga moyilligi yuqori?
++ 2,3-DFG ni kuçsiz biriktiradi
+- Unda 8 ta temir atomi bor
+- Temiri Fe³⁺ holida
+- Unda β zanjirlar köp
+E HbF ning γ zanjirlari 2,3-DFG ni kuçsiz biriktiradi, şuning uçun O₂ ga moyilligi yuqori — bu kislorodning onadan homilaga ötişini osonlaştiradi.
+
+Q o79 m | Öroqsimon hujayrali kamqonlikning molekulyar sababi nima?
++ β zanjirning 6-örnida glutamin kislota örniga valin
+- α zanjirlarning töliq yöqligi
+- Gemda temir örniga rux
+- Spektrin oqsili nuqsoni
+E HbS da bitta aminokislota almaşgan; kislorod kam bölganda HbS 15 mkm gaça kristallar hosil qilib hujayrani öroq şakliga keltiradi.
+
+Q o85 e | Plazmada temirni taşiydigan oqsil qaysi?
++ Transferrin
+- Ferritin
+- Gemosiderin
+- Gaptoglobin
+E Içakdan sörilgan temir apotransferrin bilan birikib transferrin hosil qiladi; ferritin — hujayra içidagi zaxira şakli.
+
+Q o85 m | Tanadagi temirning eng katta qismi qayerda?
++ Gemoglobinda (~65 %)
+- Ferritinda (~65 %)
+- Mioglobinda (~30 %)
+- Transferrinda (~15 %)
+E Jami 4–5 g: gemoglobin ~65 %, mioglobin ~4 %, gem fermentlari ~1 %, transferrin ~0,1 %, zaxira 15–30 %.
+
+Q o89 h | Tana temir miqdorini asosan qanday boşqaradi?
++ Içakdan sörilişni özgartirib (gepsidin orqali)
+- Siydik bilan çiqarişni özgartirib
+- Eritrotsit umrini özgartirib
+- Safro bilan çiqarişni oşirib
+E Tanada temirni faol çiqariş mexanizmi yöq. Zaxira töla bölsa gepsidin oşib, ferroportinni parçalaydi va sörilişni kamaytiradi; zaxira tugasa söriliş 5 barobar va undan köp oşadi.
+
+Q o96 m | Qarigan eritrotsitlar asosan qayerda yoriladi va nima uçun?
++ Taloqda — qizil pulpa yöllari ~3 mkm, mört hujayra siqilib öta olmaydi
+- Jigarda — Kupfer hujayralari ularni tirikligida yutadi
+- Suyak iligida — u yerga qaytib keladi
+- Buyrakda — koptokçada filtrlanadi
+E Eritrotsit diametri ~8 mkm, taloq trabekulalari orasidagi yöllar ~3 mkm. Egiluvçanligini yöqotgan eski hujayra şu yerda yoriladi.
+
+Q o96 h | Gem halqasi parçalanganda qanday ketma-ketlik böladi?
++ Gem → biliverdin (+ CO) → bilirubin → jigar → safro
+- Gem → porfobilinogen → siydik
+- Gem → bilirubin → buyrak orqali töliq çiqadi
+- Gem → globin → aminokislotalar
+E Gem oksigenaza halqani oçib biliverdin va oz miqdorda CO hosil qiladi; biliverdin bilirubinga aylanadi va jigar uni safro bilan çiqaradi.
+
+Q o108 m | Surunkali qon yöqotişda qanday kamqonlik rivojlanadi?
++ Mikrotsitar gipoxrom (temir tanqisligi)
+- Makrotsitar (megaloblastik)
+- Aplastik
+- Sferotsitar
+E Odam içakdan temirni yöqotiş tezligida söra olmaydi; kiçik va gemoglobini kam hujayralar hosil böladi.
+
+Q o111 m | Aplastik kamqonlik holatlarining taxminan yarmida sabab qanday?
++ Sabab topilmaydi (idiopatik)
+- Faqat nurlaniş
+- Faqat B₁₂ yetişmovçiligi
+- Faqat irsiy sferotsitoz
+E Nurlaniş, kimyoterapiya, benzol, autoimmun kasalliklar ma’lum sabablar; lekin taxminan yarmida sabab aniqlanmaydi.
+
+Q o118 h | Irsiy sferotsitozda eritrotsitlar nima uçun taloqda oson yoriladi?
++ Membrana skeleti nuqsoni tufayli şarsimon, ortiqça "böş" membranasi yöq
+- Gemoglobini kristallanadi
+- Glyukoza-6-fosfat degidrogenaza yöq
+- Antitelolar bilan qoplangan
+E Spektrin, ankirin yoki band 3 nuqsonida hujayra şarsimon böladi; siqiliş kuçiga çiday olmaydi va taloq pulpasidan ötayotganda yoriladi.
+
+Q o118 m | Öroqsimon hujayra krizi qanday "yovuz doira" hosil qiladi?
++ Gipoksiya → öroqlaniş → kapillyar tiqiliş → yanada gipoksiya
+- Gemoliz → bilirubin → jigar yetişmovçiligi → gemoliz
+- Politsitemiya → qovuşqoqlik → tromboz → politsitemiya
+- Temir yöqotiş → mikrotsitoz → qon ketiş
+E Kislorod kamayganda HbS kristallanadi, eritrotsitlar yorilib kapillyarlarni tiqadi, bu kislorodni yanada kamaytiradi — jarayon soatlarda kuçayadi.
+
+Q o121 h | Oğir kamqonlikda yurak çiqarişi nima uçun oşadi?
++ Qon qovuşqoqligi pasayadi va gipoksiya periferik tomirlarni kengaytiradi
+- Eritropoetin yurakni bevosita stimullaydi
+- Qon hajmi 2 barobar oşadi
+- Arterial bosim keskin oşadi
+E Qovuşqoqlik ~3 dan ~1,5 gaça tuşadi, gipoksiya tomirlarni kengaytiradi — venoz qaytiş oşadi va yurak çiqarişi 3–4 barobargaça oşişi mumkin.
+
+Q o121 m | Kamqonligi bor odam nima uçun jismoniy zöriqişda ötkir yurak yetişmovçiligiga moyil?
++ Yurak çiqarişi tinç holatda ham yuqori, zaxirasi kam qoladi
+- Kamqonlikda yurak muşagi atrofiyaga uçraydi
+- Qon qovuşqoqligi zöriqişda keskin oşadi
+- Eritropoetin yurak ritmini buzadi
+E Yurak allaqaçon köp işlayapti; zöriqişda çiqarişni yanada oşira olmaydi, töqimalar gipoksiyaga uçraydi.
+
+Q o127 m | Ikkilamçi politsitemiyaga misol qaysi?
++ Baland toğda yaşovçilarda eritrotsitlar 6–7 mln/mkl gaça oşişi
+- JAK2 mutatsiyasi tufayli eritrotsitlar 8 mln/mkl
+- Temir tanqisligida eritrotsitlar kamayişi
+- splenektomiyadan keyin trombotsitoz
+E Ikkilamçi politsitemiya gipoksiyaga javob: baland toğ, yurak yoki öpka yetişmovçiligi. Haqiqiy politsitemiya esa ilik hujayralari mutatsiyasi.
+
+Q o132 h | Haqiqiy politsitemiyada yurak çiqarişi nima uçun köpinça normaga yaqin?
++ Qovuşqoqlik oşişi venoz qaytişni kamaytiradi, qon hajmi oşişi uni oşiradi — ikkalasi muvozanatlaşadi
+- Eritropoetin yurakni susaytiradi
+- Arterial bosim doim past böladi
+- Leykotsitlar köpayişi qon oqimini tezlaştiradi
+E Ikki qarama-qarşi omil bir-birini taxminan kompensatsiya qiladi; arterial bosim esa bemorlarning ~1/3 qismida oşgan.
+
+Q o132 m | Haqiqiy politsitemiyada bemorning terisi qanday körinadi?
++ Qizil yuzli, kökimtir (sianotik) tusda
+- Oqarib ketgan, sarğiş
+- Bronza rangida
+- Normal rangda
+E Teri osti venoz çigalida qon köp va sekin oqadi; köp deoksigemoglobin kök rang beradi, umumiy qon köpligi esa qizillik beradi.
 
 @ch34
-Q u3 e | Qondagi leykotsitlarning eng köp qismini qaysi hujayralar taşkil qiladi?
-+ Neytrofillar (~62%)
-- Limfotsitlar (~30%)
-- Monotsitlar (~5%)
-- Eozinofillar (~2%)
-E Normal WBC ~7000/µl: neytrofil 62%, limfotsit 30%, monotsit 5,3%, eozinofil 2,3%, bazofil 0,4%.
+Q o5 e | Katta odam qonida leykotsitlar taxminan qança?
++ ~7000/mkl
+- ~700/mkl
+- ~70 000/mkl
+- ~5 mln/mkl
+E Leykotsitlar ~7000/mkl (normada ~4000–10 000/mkl); eritrotsitlar esa ~5 mln/mkl.
 
-Q u10 m | Monotsit töqimaga çiqqaç qanday hujayraga aylanadi?
-+ Makrofagga
-- Neytrofilga
-- Plazma hujayraga
-- Trombotsitga
-E Monotsit töqimada 5 marta şişib (60–80 µm), lizosomalarga töla makrofagga aylanadi va oylab yaşaydi.
+Q o5 m | Leykotsitar formulada eng köp uçraydigan hujayra qaysi?
++ Neytrofil (~62 %)
+- Limfotsit (~62 %)
+- Monotsit (~30 %)
+- Eozinofil (~30 %)
+E Neytrofillar ~62 %, limfotsitlar ~30 %, monotsitlar ~5 %, eozinofillar ~2 %, bazofillar ~0,4 %.
 
-Q u13 m | Opsonizatsiya nima?
-+ Zarraçaga antitana va komplement C3 yopişib, uni fagotsitga "tanitişi"
-- Bakteriyaning hujayra içida parçalanişi
-- Leykotsitning kapillyar devoridan ötişi
-- Leykotsitning kimyoviy moddalar tomon harakati
-E Fagotsitdagi retseptorlar antitana va C3 ni taniydi, şuning uçun opsonizatsiyalangan zarraça oson yutiladi.
+Q o5 h | Ötkir bakterial infeksiyada qonda tayoqça yadroli neytrofillar köpayişi nimani körsatadi?
++ Ilik zaxiradan yoş neytrofillarni çiqaryapti
+- Neytrofillar qonda bölinib köpaymoqda
+- Ilik aplaziyaga uçragan
+- Leykoz boşlangan
+E Ilikda ~6 kunlik zaxira bor; yalliğlaniş mahsulotlari uni qonga çiqaradi va yoş (tayoqça yadroli) şakllar köpayadi — "formulaning çapga siljişi".
 
-Q u16 h | Mieloperoksidaza H₂O₂ va Cl⁻ dan qanday bakteritsid modda hosil qiladi?
-+ Gipoxlorit
-- Superoksid
-- Lizozim
-- Nitrat
-E Mieloperoksidaza H₂O₂ va Cl⁻ dan kuçli bakteritsid gipoxlorit hosil qiladi.
+Q o15 m | Suyak iligida qondagidan taxminan neça barobar köp leykotsit saqlanadi?
++ ~3 barobar (taxminan 6 kunlik zaxira)
+- ~100 barobar
+- Teng miqdorda
+- Ilikda leykotsit saqlanmaydi
+E Ilikda qonda aylanayotgandan ~3 barobar köp leykotsit bor — bu ~6 kunlik zaxira.
 
-Q u10 m | Leykotsitlarning kimyoviy moddalar tomon yönalgan harakati nima deyiladi?
-+ Xemotaksis
-- Diapedez
+Q o15 h | Monotsitning töqimadagi taqdiri qanday?
++ Makrofagga aylanib, töqimada oylab yaşaydi
+- Bir neça soatda halok böladi
+- Qonga qaytib, limfotsitga aylanadi
+- Plazmatik hujayraga aylanadi
+E Monotsit qonda qisqa vaqt aylanadi, töqimada kattalaşib makrofagga aylanadi va fagotsitozda halok bölmasa oylab yaşaydi.
+
+Q o22 m | Töqimaga kirgan monotsit makrofagga aylanganda diametri qança gaça kattalaşişi mumkin?
++ 60–80 mkm gaça (5 barobargaça)
+- 7–8 mkm gaça
+- 2 barobar kiçrayadi
+- 500 mkm gaça
+E Monotsit töqimada şişib diametrini 5 barobargaça oşiradi — 60–80 mkm, deyarli közga körinadigan ölçamgaça.
+
+Q o25 h | Neytrofilning endoteliy böylab dumalaşi va mahkam yopişişini qaysi molekulalar ta’minlaydi?
++ Dumalaş — selektinlar; mahkam yopişiş — integrinlar va ICAM-1
+- Dumalaş — integrinlar; yopişiş — selektinlar
+- Ikkalasi — gistamin
+- Ikkalasi — komplement C3b
+E TNF va IL-1 endoteliyda selektin va ICAM-1 ni köpaytiradi. Selektinlar dumalaşni, integrin–ICAM-1 boğlanişi mahkam yopişişni (marginatsiya) beradi.
+
+Q o25 m | Leykotsitning butun kapillyar devoridagi teşikçadan siqilib ötişi qanday ataladi?
++ Diapedez
+- Xemotaksis
 - Opsonizatsiya
-- Pinotsitoz
-E Xemotaksisni bakteriya toksinlari, töqima parçalaniş mahsulotlari, komplement va iviş mahsulotlari qözğatadi.
+- Fagotsitoz
+E Endoteliy hujayralari orasidagi teşikça hujayradan kiçik bölsa ham, hujayra bölak-bölak siqilib ötadi — diapedez.
+
+Q o31 m | Quyidagilardan qaysi biri neytrofillar uçun kuçli xemotaktik modda?
++ Komplementning C5a qismi
+- Albumin
+- Glyukoza
+- Eritropoetin
+E Xemotaktik moddalar: bakteriya toksinlari, töqima parçalaniş mahsulotlari, komplement (C5a), iviş mahsulotlari, leykotriyenlar, IL-8.
+
+Q o31 h | Xemotaksis nima uçun deyarli istalgan töqima nuqtasiga leykotsitlarni yetkaza oladi?
++ U ~100 mkm gaça ta’sir qiladi, töqimaning deyarli heç bir nuqtasi kapillyardan 50 mkm dan uzoq emas
+- Leykotsitlar 1 mm/s tezlikda harakat qiladi
+- Xemotaktik moddalar qon orqali butun tanaga tarqaladi
+- Leykotsitlar limfa orqali keladi
+E Gradiyent 100 mkm gaça seziladi; kapillyarlar orasidagi masofa kiçik bölgani uçun signal kapillyardagi leykotsitlarni oson tortadi.
+
+Q o36 m | Opsonizatsiya nima?
++ Mikrobning antitelo va komplement (C3b) bilan qoplanib fagotsitozga tayyorlanişi
+- Fagosomaning lizosoma bilan qöşilişi
+- Leykotsitning endoteliyga yopişişi
+- Bakteriyaning toksin ajratişi
+E Asosiy opsoninlar — IgG va komplementning C3b qismi; fagotsit retseptorlari ularga birikib fagotsitozni boşlaydi.
+
+Q o40 e | Bitta neytrofil odatda neçta bakteriyani yutgandan keyin faolsizlanadi?
++ 3–20 ta
+- 1 ta
+- ~100 ta
+- ~1000 ta
+E Neytrofil 3–20 ta bakteriya yutib öladi; faollaşgan makrofag esa 100 tagaça yuta oladi.
+
+Q o43 m | Makrofagning neytrofildan farqi qaysi?
++ Katta zarralarni (eritrotsit, bezgak paraziti) yuta oladi va oylab yaşaydi
+- Faqat qonda işlaydi
+- Bakteriyalarni yuta olmaydi
+- Lizosomalari yöq
+E Makrofag köp va yirik zarralarni yutadi, qoldiqlarni çiqarib yana işlay oladi. Uning lizosomalarida lipazalar ham bor.
+
+Q o45 h | Fagosomada bakteriyani öldiruvçi gipoxlorit (HOCl) qaysi ferment iştirokida hosil böladi?
++ Mieloperoksidaza (H₂O₂ + Cl⁻)
+- Karboangidraza
+- Lipaza
+- Lizotsim
+E Nafas portlaşida NADPH-oksidaza superoksid va H₂O₂ hosil qiladi; mieloperoksidaza H₂O₂ ni xlorid bilan gipoxloritga aylantiradi.
+
+Q o45 m | Makrofag lizosomalaridagi lipazalar ayniqsa qaysi bakteriyaga qarşi muhim?
++ Sil tayoqçasi
+- Streptokokk
+- Içak tayoqçasi
+- Pnevmokokk
+E Sil tayoqçasining qalin lipid qobiği bor; makrofag lipazalari uni hazm qiladi. Neytrofillarda bunday lipazalar yöq.
+
+Q o45 h | Surunkali granulematoz kasallikda fagotsitlar bakteriyani yutadi, lekin öldira olmaydi. Qaysi mexanizm buzilgan?
++ NADPH-oksidaza va nafas portlaşi
+- Selektinlar va dumalaş
+- Opsonizatsiya
+- Fagosoma hosil bölişi
+E NADPH-oksidaza işlamasa superoksid va H₂O₂ hosil bölmaydi — yutilgan bakteriyalar tirik qoladi, takroriy oğir infeksiyalar böladi.
+
+Q o53 m | Retikuloendotelial tizimga asosan qaysi hujayralar kiradi?
++ Monotsitlar, harakatçan va fiksatsiyalangan makrofaglar
+- Faqat limfotsitlar
+- Eritrotsitlar va trombotsitlar
+- Faqat neytrofillar
+E Monotsitlar, harakatçan va fiksatsiyalangan makrofaglar hamda ilik, taloq va limfa tugunlaridagi ba’zi endoteliy hujayralari — deyarli hammasi monotsitdan kelib çiqadi.
+
+Q o63 m | Içakdan darvoza venasiga ötgan bakteriyalar umumiy qon aylanişiga nima uçun deyarli ötmaydi?
++ Jigar sinusoidlaridagi Kupfer hujayralari ularni uşlaydi
+- Taloq ularni filtrlaydi
+- Öpka alveolyar makrofaglari ularni yutadi
+- Içak devorida töliq öldiriladi
+E Darvoza venasi qoni jigar sinusoidlaridan ötadi; Kupfer hujayralari bakteriyani 0,01 soniyadan tez yutadi.
+
+Q o61 h | Kremniy çangi yoki sil tayoqçasi kabi hazm bölmaydigan zarralar öpkada qanday "uşlab turiladi"?
++ Makrofaglar atrofida gigant hujayra kapsulasi hosil qiladi
+- Ular siydik bilan çiqariladi
+- Neytrofillar ularni eritadi
+- Ular darhol limfa tuguniga ötib yöqoladi
+E Hazm bölmaydigan zarra atrofida makrofaglar gigant hujayra kapsulasi hosil qiladi — sil va silikozda şunday böladi.
+
+Q o69 e | Quyidagilardan qaysi biri yalliğlanişning belgisi emas?
++ Kapillyar ötkazuvçanligining kamayişi
+- Mahalliy tomirlarning kengayişi
+- Töqima suyuqligining ivişi
+- Granulotsit va monotsitlarning köçib kelişi
+E Yalliğlanişda kapillyar ötkazuvçanligi oşadi — interstitsiyga köp suyuqlik çiqadi (şiş).
+
+Q o76 h | Stafilokokk töqimani köproq yemirsa ham, streptokokk nima uçun köpinça xavfliroq tarqaladi?
++ Streptokokk kuçsiz yalliğlaniş qözğatadi va "devor bilan öraş" sekin hosil böladi
+- Streptokokk fagotsitlarga töliq çidamli
+- Stafilokokk faqat terida yaşaydi
+- Streptokokk antitelo hosil bölişini tösadi
+E Stafilokokkning kuçli toksinlari tez yalliğlaniş va fibrinogen bilan tez devor hosil qiladi (abssess). Streptokokkda devor soatlab sekin hosil böladi va bakteriyalar tarqalib ulguradi.
+
+Q o79 m | Yalliğlanişda birinçi soat içida asosiy himoyani qaysi hujayralar beradi?
++ Töqimada allaqaçon bölgan makrofaglar
+- Iligda yangi hosil bölgan granulotsitlar
+- Plazmatik hujayralar
+- Qondan kelgan monotsitlar
+E 1-çiziq — gistiotsitlar, alveolyar makrofaglar, mikrogliya va boşqa töqima makrofaglari; neytrofillar bir soatdan keyin kela boşlaydi.
+
+Q o83 m | Ötkir oğir yalliğlanişda neytrofiliya qanday hosil böladi?
++ Yalliğlaniş mahsulotlari ilikdagi zaxira neytrofillarni qonga çiqaradi
+- Neytrofillar qonda bölinib köpayadi
+- Monotsitlar neytrofilga aylanadi
+- Limfa tugunlari neytrofil işlab çiqaradi
+E Bir neça soatda neytrofillar 4–5 barobar (15 000–25 000/mkl gaça) oşadi — iligdagi saqlanayotgan hujayralar hisobiga.
+
+Q o89 h | Yalliğlaniş boşlangandan keyin ilikda yangi hosil bölgan granulotsitlar qonga qaçon çiqa boşlaydi?
++ 3–4 kundan keyin
+- 10 daqiqada
+- 1 soatda
+- 3–4 oydan keyin
+E Iligdagi oldingi hujayralar stimullanadi, lekin yangi hujayralar ilikdan çiqiş bosqiçiga yetguniça 3–4 kun kerak.
+
+Q o91 m | Ilikda granulotsit va monotsitlar hosil bölişini asosan qaysi omillar oşiradi?
++ GM-KSO, G-KSO va M-KSO
+- Eritropoetin va trombopoetin
+- Insulin va glyukagon
+- Gistamin va serotonin
+E Faollaşgan makrofaglar TNF, IL-1 va uçta koloniya stimullovçi omil ajratadi; KSO lar iligda hujayra hosil bölişini oşiradi.
+
+Q o98 e | Yiring nimadan iborat?
++ Ölik neytrofillar va makrofaglar, nekrotik töqima va töqima suyuqligi
+- Faqat bakteriyalar
+- Faqat fibrin laxtasi
+- Plazmatik hujayralar va antitelolar
+E Infeksiya joyidagi böşliqda ölik leykotsitlar, nekrotik töqima va suyuqlik aralaşmasi töplanadi — yiring.
+
+Q o100 m | Eozinofillar parazitlarni qanday öldiradi?
++ Yopişib, gidrolitik fermentlar, kislorodning faol şakllari va asosiy işqoriy oqsil ajratadi
+- Parazitni butunlay yutib
+- Antitelo işlab çiqarib
+- Gistamin ajratib
+E Parazitlar fagotsitoz uçun juda katta; eozinofillar ularga yopişib donaçalaridagi öldiruvçi moddalarni ajratadi.
+
+Q o107 m | Bazofil va semiz hujayralar qaysi antitelo orqali allergiyada qatnaşadi?
++ IgE
+- IgG
+- IgM
+- IgA
+E IgE semiz hujayra va bazofillarga yopişadi; antigen birikkanda gistamin, leykotriyenlar va boşqa moddalar ajraladi.
+
+Q o113 h | Ötkir töliq leykopeniyada bir neça kunda ağiz va içakda yaralar va oğir infeksiya nima uçun paydo böladi?
++ Şilliq qavatlarda doimo yaşaydigan bakteriyalar darhol töqimaga kiradi
+- Leykopeniyada bakteriyalar tez mutatsiyaga uçraydi
+- Ilik bakteriyalarni qonga çiqaradi
+- Antitelolar şilliq qavatni yemiradi
+E Tana bakteriyalar bilan simbiozda yaşaydi; leykotsitlar yöqolsa, ağiz va içakdagi bakteriyalar 2 kun içida töqimalarga bostirib kiradi.
+
+Q o125 h | Leykozda kamqonlik, infeksiyalar va qon ketişga moyillikning asosiy sababi nima?
++ Normal ilik hujayralari işlamaydigan leykoz hujayralari bilan siqib çiqariladi
+- Leykoz hujayralari eritropoetinni parçalaydi
+- Leykoz hujayralari antitelo hosil qiladi
+- Taloq barça hujayralarni yutadi
+E Leykoz hujayralari iligni egallaydi; normal eritrotsit, leykotsit va trombotsitlar kam hosil böladi.
 
 @ch35
-Q u3 m | Orttirilgan immunitetning ikki turi qaysilar?
-+ Humoral (B-hujayra, antitana) va hujayraviy (T-hujayra)
-- Tuğma va passiv
-- Fagotsitar va komplement
-- Teri va şilliq qavat tösiği
-E Ikkala turni antigen boşlaydi va asosan T-helper hujayralar boşqaradi.
+Q o2 e | Quyidagilardan qaysi biri tuğma immunitetga tegişli?
++ Lizotsim va NK-hujayralar
+- Xotira B-hujayralari
+- Plazmatik hujayra antitelolari
+- Sitotoksik T-hujayralar kloni
+E Tuğma immunitet: fagotsitoz, me’da kislotasi, teri, lizotsim, asosiy polipeptidlar, komplement, NK-hujayralar.
 
-Q u10 m | T-limfotsitlar qayerda işlov oladi (yetiladi)?
+Q o2 h | Toll-simon retseptorlarning (TLR) orttirilgan immunitet retseptorlaridan farqi nima?
++ Nasldan tayyor keladi va mikroblarning umumiy naqşlarini taniydi
+- Har bir hujayrada bitta özgaça antigenni taniydi
+- Faqat timusda hosil böladi
+- Antitelo sifatida qonga ajraladi
+E TLR lar germ-line kodlangan, hayotda özgarmaydi va lipopolisaxarid, flagellin, bakteriya DNK si kabi umumiy molekulalarni taniydi.
+
+Q o7 m | Orttirilgan immunitet qança darajada himoya bera oladi? Töğri misolni tanlang.
++ Botulinik yoki qoqşol toksinining öldiruvçi dozasidan 100 000 barobar köp dozaga çidaş
+- Barça mikroblarga birinçi uçraşuvdayoq himoya
+- Faqat viruslarga qarşi himoya
+- Faqat 1–2 kunlik himoya
+E Immunlangan odam toksinning immunitetsiz odamni öldiradigan dozasidan 100 000 barobar köpiga çiday oladi.
+
+Q o10 m | Gumoral immunitetni qaysi hujayralar ta’minlaydi?
++ B-limfotsitlar (plazmatik hujayralar antitelolari)
+- T-xelperlar
+- Sitotoksik T-hujayralar
+- NK-hujayralar
+E Gumoral immunitet — qondagi antitelolar; ularni B-limfotsitlardan hosil bölgan plazmatik hujayralar ajratadi.
+
+Q o14 m | Modda antigen bölişi uçun odatda nima kerak?
++ Molekula massasi ~8000 va undan katta, yuzasida epitoplar bölişi
+- Molekula massasi 500 dan kiçik bölişi
+- Faqat lipid bölişi
+- Faqat suvda erimasligi
+E Antigenlar odatda yirik oqsil yoki polisaxaridlar; ularning yuzasidagi takrorlanuvçi guruhlar — epitoplar — antitelo va retseptorga birikadi.
+
+Q o14 h | Penitsillin kiçik molekula, lekin ba’zi odamlarda allergiya qözğatadi. Bunga sabab nima?
++ Gapten sifatida tana oqsillariga birikib antigenga aylanadi
+- U özi yirik polisaxarid
+- U bevosita semiz hujayralarni yoradi
+- U T-hujayra retseptorini kodlaydi
+E Kiçik molekula (gapten) özi antigen emas, lekin oqsilga birikkanda immun javob qözğatadi.
+
+Q o22 e | T-limfotsitlar qaysi a’zoda dastlabki işlovdan ötadi?
 + Timusda
-- Suyak kömigida
+- Suyak iligida
 - Taloqda
-- Limfa tugunlarida
-E T-hujayralar timusda, B-hujayralar homila jigari va suyak kömigida (quşlarda Fabrisiy xaltasida) işlov oladi.
+- Jigarda
+E Ilikdan çiqqan oldingi hujayralar timusga köçadi, u yerda xilma-xillik hosil böladi va öz antigenlariga reaksiya qiluvçilar yöq qilinadi.
 
-Q u12 h | Timusda öz antigeniga reaksiya bergan T-hujayralar bilan nima sodir böladi?
-+ Ular yöq qilinadi va fagotsitlanadi
-- Ular köpayib xotira hujayrasiga aylanadi
-- Ular B-hujayraga aylanadi
-- Ular qonga çiqariladi
-E Bu selektsiya autoimmunitetning oldini oladi; hujayralarning 90% gaçasi şu tarzda yöq qilinadi.
+Q o22 m | Timusda limfotsitlarning qança qismi öz antigenlariga reaksiya qilgani uçun yöq qilinadi?
++ 90 % gaça
+- ~1 %
+- ~10 %
+- Heç biri
+E Öz antigeni bilan reaksiya qilgan hujayralar çiqarilmaydi va fagotsitlanadi — bu 90 % gaça hujayralar bilan sodir böladi.
 
-Q u5 e | Tabiiy killer (NK) hujayralar qaysi immunitet turiga kiradi?
-+ Tuğma immunitet
-- Humoral orttirilgan immunitet
-- Passiv immunitet
-- Allergiya
-E Tuğma immunitetga fagotsitoz, me’da kislotasi, teri, lizozim, komplement va NK hujayralar kiradi.
+Q o22 h | Tuğilişdan bir neça oy oldin timus olib taşlansa nima böladi?
++ Hujayraviy immunitet, jumladan transplantat rad etiş, rivojlanmaydi
+- Faqat antitelolar hosil bölmaydi
+- Heç narsa özgarmaydi
+- Faqat eritrotsitlar kamayadi
+E T-limfotsitlar işlovi tuğilişdan oldin va keyingi oylarda böladi; erta timusektomiya hujayraviy immunitetni butunlay tösadi, keyinroq esa faqat susaytiradi.
 
-Q u14 m | Limfotsitlarning millionlab spetsifikligi qanday hosil böladi?
-+ Yuzlab gen segmentlarining tasodifiy kombinatsiyasi orqali
-- Har bir antigen uçun alohida gen mavjudligi tufayli
-- Antigen limfotsitni qayta dasturlaşi orqali
-- Mutatsiyasiz, faqat irsiy yöl bilan
-E Ildiz hujayrada töliq gen yöq; gen segmentlari işlov paytida tasodifiy birikib töliq genlar hosil qiladi.
+Q o31 m | Klon tanlanişi tuşunçasining mohiyati nima?
++ Antigen faqat oldindan unga mos retseptori bor limfotsitlarni faollaştiradi
+- Antigen istalgan limfotsitni özgartirib, unga mos antitelo yasatadi
+- Hamma B-hujayralar bir xil antitelo hosil qiladi
+- Limfotsitlar antigen bilan uçraşgandan keyin retseptor hosil qiladi
+E Millionlab klon oldindan tayyor; antigen mos klonni "tanlaydi" va u köpayadi.
+
+Q o36 h | Bir neça yuz–ming gen millionlab xil antitelo hosil qilişining sababi nima?
++ Limfotsit yetilişida gen bölaklari tasodifiy birlaştiriladi (V(D)J rekombinatsiyasi)
+- Har bir antitelo uçun alohida gen bor
+- Antigen antitelo genini özgartiradi
+- Antitelolar ribosomada tasodifiy yiğiladi
+E Özak hujayrada faqat yuzlab gen bölaklari bor; işlov paytida ulardan bittadan tanlanib butun gen yasaladi, bu millionlab birikma beradi.
+
+Q o38 m | Bitta B-limfotsit yuzasida bitta antigenga özgaça qança antitelo molekulasi bor?
++ ~100 000
+- ~10
+- ~1000 000 000
+- Bitta ham yöq
+E B-limfotsit membranasida ~100 000 bir xil antitelo molekulasi bor; mos antigen ularga birikib faollaşişni boşlaydi.
+
+Q o44 h | Plazmablast 4 kunda ~9 marta bölinadi. Bitta plazmablastdan qança hujayra hosil böladi va har biri qança antitelo ajratadi?
++ ~500 hujayra; har biri soniyasiga ~2000 molekula
+- ~10 hujayra; soniyasiga ~2 molekula
+- ~1 mln hujayra; soatiga ~1 molekula
+- 2 hujayra; kuniga ~2000 molekula
+E 2⁹ ≈ 500 hujayra; yetuk plazmatik hujayra gamma-globulinni soniyasiga ~2000 molekula tezlikda ajratadi.
+
+Q o48 m | Ikkilamçi immun javobning birlamçidan asosiy farqi nima?
++ Tez boşlanadi, ança kuçli va oylab davom etadi
+- 1 hafta keçikib boşlanadi va kuçsiz
+- Faqat IgM hosil böladi
+- Faqat T-hujayralar qatnaşadi
+E Xotira hujayralari köp bölgani uçun takroriy uçraşuvda javob soatlarda boşlanadi, 10–100 barobar kuçli va uzoq böladi (asosan IgG).
+
+Q o48 e | Emlaş nima uçun odatda bir neça doza bilan, oralarida hafta yoki oy qoldirib ötkaziladi?
++ Takroriy doza xotira hujayralari hisobiga kuçli va uzoq ikkilamçi javob beradi
+- Bitta doza parçalanib ketadi
+- Har doza boşqa antigen
+- Birinçi doza faqat tuğma immunitetni faollaştiradi
+E Ikkilamçi javob tez, kuçli va uzoq — emlaş jadvali şunga asoslangan.
+
+Q o53 m | IgG molekulasining qaysi qismi antigenga özgaça birikadi?
++ Oğir va yengil zanjirlarning özgaruvçan qismi
+- Oğir zanjirlarning özgarmas qismi
+- Ilmoq (şarnir)
+- Disulfid köpriklar
+E Özgaruvçan qism har bir antitelo uçun boşqaça va antigenga "kalit-qulf" kabi mos keladi; özgarmas qism komplement va hujayralarga birikadi.
+
+Q o60 e | Qaysi antitelo yöldoşdan ötib çaqaloqni himoya qiladi?
++ IgG
+- IgM
+- IgE
+- IgD
+E IgG — eng köp (~75 %) antitelo va yöldoşdan ötadigan yagona sinf.
+
+Q o60 m | Birlamçi immun javobda birinçi bölib qaysi antitelo hosil böladi va uning neçta biriktiruvçi joyi bor?
++ IgM — 10 ta
+- IgG — 2 ta
+- IgA — 4 ta
+- IgE — 1 ta
+E IgM pentamer, 10 ta biriktiruvçi joyi bor — soni kam bölsa ham juda samarali.
+
+Q o60 h | Ona suti bilan kelib çaqaloq içagini himoya qiladigan antitelo qaysi?
++ Sekretor IgA
+- IgE
+- IgD
+- IgM pentamer
+E IgA şilliq qavat va sekretlarda (ona suti, söljak, köz yoşi) mahalliy himoya beradi; sekretor komponent uni hazm fermentlaridan saqlaydi.
+
+Q o63 m | Antitelolarning eriydigan toksin bilan çökadigan katta kompleks hosil qilişi qanday ataladi?
++ Pretsipitatsiya
+- Agglyutinatsiya
+- Neytralizatsiya
+- Liziz
+E Agglyutinatsiya — yirik zarralar (bakteriya, eritrotsit) yopişişi; pretsipitatsiya — eriydigan antigen bilan kompleks çökişi.
+
+Q o69 m | Komplementning qaysi mahsuloti bakteriya membranasida teşik oçadi?
++ Membranani yemiruvçi kompleks (C5b–C9)
+- C3b
+- C5a
+- C1
+E C5b6789 kompleksi lipid qatlamga kirib ion kanallari hosil qiladi va bakteriyani osmotik yoradi.
+
+Q o69 h | Komplementning C3a, C4a va C5a qismlari qanday ta’sir qiladi?
++ Semiz hujayra va bazofillardan gistamin çiqarib yalliğlanişni kuçaytiradi
+- Bakteriya membranasini bevosita teşadi
+- Antitelolar sintezini töxtatadi
+- Trombotsitlarni parçalaydi
+E Bu bölaklar semiz hujayra va bazofillarni faollaştiradi; C5a qöşimça kuçli xemotaktik omil. Opsonizatsiyani esa C3b beradi.
+
+Q o69 e | Klassik komplement yöli nima bilan boşlanadi?
++ Antigen–antitelo kompleksining C1 ga birikişi
+- Bakteriya yuzasidagi mannoza bilan
+- Trombinning ta’siri bilan
+- Gistamin ajralişi bilan
+E Antitelo antigenga birikkanda özgarmas qismidagi joy oçilib C1 ni biriktiradi va kaskad boşlanadi.
+
+Q o80 h | Virus yuqqan oddiy hujayra antigen bölagini qaysi molekula bilan va kimga körsatadi?
++ MHC I bilan — sitotoksik T-hujayraga (CD8)
+- MHC II bilan — T-xelperga (CD4)
+- MHC II bilan — B-hujayraga
+- Antitelo bilan — makrofagga
+E MHC I deyarli barça yadroli hujayralarda bor va hujayra içida hosil bölgan oqsillar (virus oqsillari) peptidlarini CD8⁺ sitotoksik T ga körsatadi.
+
+Q o80 m | Eng kuçli antigen taqdim etuvçi hujayralar qaysilar?
++ Dendrit hujayralar
+- Eritrotsitlar
+- Neytrofillar
+- Trombotsitlar
+E Uç asosiy taqdim etuvçi: makrofaglar, B-limfotsitlar va dendrit hujayralar; dendrit hujayralar eng kuçlisi.
+
+Q o80 h | T-hujayra faqat antigen–MHC signalini olib, kostimulyator signal olmasa nima böladi?
++ Javobsiz holatga — anergiyaga tuşadi
+- Xotira hujayrasiga aylanadi
+- Plazmatik hujayraga aylanadi
+- Darhol sitotoksik hujayraga aylanadi
+E Töliq faollaşiş uçun ikki signal kerak; faqat birinçisi bölsa T-hujayra anergiyaga uçraydi — bu tolerantlik mexanizmlaridan biri.
+
+Q o88 m | T-xelperlar ajratadigan qaysi limfokin sitotoksik va regulyator T-hujayralar köpayişini ayniqsa kuçli stimullaydi?
++ IL-2
+- IL-5
+- Interferon-γ
+- IL-4
+E IL-2 sitotoksik va regulyator T-hujayralarni köpaytiradi va T-xelperlarning özini ham faollaştiradi (musbat teskari aloqa).
+
+Q o88 e | OIV qaysi hujayralarni yöq qiladi?
++ CD4⁺ T-xelperlarni
+- Eritrotsitlarni
+- Trombotsitlarni
+- Neytrofillarni
+E OIV T-xelperlarni faolsizlantiradi; ularning limfokinlarisiz butun immun tizim deyarli falajlanadi — OITS.
+
+Q o88 h | Parazitlarga qarşi javob va IgE hosil bölişi asosan T-xelperlarning qaysi kiçik turiga boğliq?
++ Th2 (IL-4, IL-5)
+- Th1 (IFN-γ)
+- Th17 (IL-17)
+- Treg (IL-10)
+E Th2 IL-4, IL-5 ajratadi: B-hujayralarni IgE ga yönaltiradi va eozinofillarni faollaştiradi.
+
+Q o96 m | Sitotoksik T-hujayra nişon hujayrani qanday öldiradi?
++ Perforinlar bilan teşik oçib, granzimlar kiritadi
+- Antitelo ajratadi
+- Nişonni butunlay yutadi
+- Gistamin ajratadi
+E Perforinlar membranada teşik oçadi, granzimlar apoptozni işga tuşiradi; T-hujayra keyin ajralib boşqa nişonga ötadi.
+
+Q o104 m | Regulyator T-hujayralarning asosiy vazifasi nima?
++ Xelper va sitotoksik T-hujayralar faolligini bostiriş, tolerantlikni saqlaş
+- Antitelo ajratiş
+- Bakteriyalarni fagotsitoz qiliş
+- Gistamin ajratiş
+E Regulyator (supressor) T-hujayralar ortiqça immun reaksiyani söndiradi va öz töqimalariga hujumning oldini oladi.
+
+Q o106 h | Revmatik isitmada yurak qopqoqlarining zararlanişi qaysi mexanizmga misol?
++ Molekulyar öxşaşlik: streptokokk epitopi öz töqima antigeniga öxşaş
+- IgE orqali allergiya
+- Komplement yetişmovçiligi
+- Timus aplaziyasi
+E Streptokokk toksinidagi epitopga qarşi immunitet öxşaş tuzilişli yurak va böğim töqimalariga ham hujum qiladi.
+
+Q o106 m | Miasteniyada antitelolar qaysi tuzilmaga qarşi hosil böladi?
++ Nerv–muşak sinapsidagi atsetilxolin retseptorlari
+- Mielin
+- Koptokça bazal membranasi
+- TSH retseptori
+E Atsetilxolin retseptorlariga qarşi antitelolar muşak kuçsizligi va falaj beradi.
+
+Q o112 m | Qoqşolga qarşi emlaşda nima yuboriladi?
++ Anatoksin (zararsizlantirilgan toksin)
+- Tirik susaytirilgan bakteriya
+- Tayyor antitelo
+- Faollaşgan T-hujayralar
+E Toksin kimyoviy işlov bilan zararsizlantiriladi, antigenligi saqlanadi — anatoksin faol immunitet hosil qiladi.
+
+Q o112 h | Passiv immunitet bilan yuborilgan antitelolar odatda qança vaqt himoya qiladi?
++ 2–3 hafta
+- Umr böyi
+- 1–2 soat
+- 10 yil
+E Tayyor antitelolar qabul qiluvçida 2–3 hafta saqlanadi; xotira hujayralari hosil bölmaydi.
+
+Q o122 m | Kontakt dermatit (masalan, zaharli peçakdan) qanday allergiya turi?
++ Keçikkan, T-hujayralar orqali
+- IgE orqali darhol allergiya
+- Komplement orqali gemoliz
+- Immun kompleks kasalligi
+E Faollaşgan T-hujayralar takroriy tegişdan bir kunça keyin teriga çiqib, töqimani şikastlaydi. Tuberkulin sinamasi ham şu turda.
+
+Q o124 h | Anafilaktik şokda bemorni darhol qaysi dori bilan davolaş kerak?
++ Adrenalin
+- Antigistamin tabletka
+- Geparin
+- Antibiotik
+E Gistamin keng tomir kengayişi va plazma yöqotişi bilan şok beradi; adrenalin uni bir neça daqiqada qaytaradi.
+
+Q o124 m | Astmada antigistamin dorilar nima uçun kam samarali?
++ Bronxospazmni asosan leykotriyenlar (sekin ta’sir qiluvçi modda) qözğatadi
+- Astmada IgE yöq
+- Antigistaminlar öpkaga yetib bormaydi
+- Astmada gistamin bronxlarni kengaytiradi
+E Bronxiolalarda asosiy modda — anafilaksiyaning sekin ta’sir qiluvçi moddasi (leykotriyenlar).
+
+Q o124 e | Atopik allergiyada semiz hujayralarga qaysi antitelo yopişadi?
++ IgE (reaginlar)
+- IgG
+- IgA
+- IgM
+E Bitta semiz hujayra yarim milliongaça IgE biriktiradi; allergen ikki IgE ni boğlaganda hujayra donaçalari çiqadi.
 
 @ch36
-Q u8 e | O qon guruhli odam plazmasida qaysi agglyutininlar bor?
+Q o0 m | Qon quyişda reaksiya qözğatiş ehtimoli eng yuqori bölgan antigen tizimlari qaysilar?
++ AB0 va Rh
+- Kell va Kidd
+- HLA va MNS
+- Duffy va Lutheran
+E Qon hujayralarida 30 dan ortiq köp uçraydigan antigen bor, lekin ularning köpi kuçsiz; qon quyişda asosan AB0 va Rh muhim.
+
+Q o4 m | A va B antigenlar kimyoviy jihatdan nima?
++ Oxirgi qandi bilan farq qiluvçi oligosaxaridlar
+- Har xil oqsil zanjirlari
+- Lipoproteinlar
+- Gemoglobin turlari
+E Boşlanğiç modda — H antigen; A ferment N-atsetilgalaktozamin, B ferment galaktoza qöşadi; 0 guruhida H özgarmaydi.
+
+Q o9 m | A guruhli odamning genotipi qanday bölişi mumkin?
++ AA yoki A0
+- Faqat AA
+- AB
+- 00
+E 0 alleli retsessiv: AA va A0 ikkalasi A guruh beradi.
+
+Q o9 h | Ota B (B0), ona A (A0). Bolada qaysi qon guruhlari bölişi mumkin?
++ 0, A, B, AB — törttalasi ham
+- Faqat A yoki B
+- Faqat AB
+- Faqat 0
+E Ota B yoki 0, ona A yoki 0 allel beradi: AB, A0, B0, 00 — törttala guruh mumkin.
+
+Q o14 e | 0 guruhli qon plazmasida qanday agglyutininlar bor?
 + Anti-A va anti-B
 - Faqat anti-A
 - Faqat anti-B
-- Heç qanday agglyutinin yöq
-E O guruhda eritrotsitlarda A va B antigenlari yöq, plazmada esa anti-A va anti-B bor; AB guruhda agglyutinin yöq.
+- Agglyutinin yöq
+E Eritrotsitda qaysi antigen bölmasa, plazmada şunga qarşi agglyutinin bor; 0 guruhida ikkalasi ham yöq.
 
-Q u20 m | Eritrotsitlar anti-A zardobi bilan agglyutinatsiya beradi, anti-B bilan bermaydi. Qon guruhi qaysi?
+Q o14 m | Anti-A va anti-B agglyutininlar qaçon paydo böladi va qaçon eng yuqori böladi?
++ 2–8 oylikda paydo böladi, 8–10 yoşda eng yuqori
+- Tuğilganda eng yuqori
+- Faqat qon quyilgandan keyin
+- Baloğatda paydo böladi
+E Tuğilganda deyarli yöq, keyin içak bakteriyalari va ovqatdagi öxşaş antigenlar ta’sirida hosil böladi.
+
+Q o14 h | Nima uçun A antigeni yöq odamda hatto qon quyilmasdan anti-A hosil böladi?
++ Içak bakteriyalari va ovqatda A ga öxşaş antigenlar bor
+- Anti-A genetik kodlangan va tuğilganda tayyor
+- Onadan yöldoş orqali ötadi
+- Eritrotsitlar parçalanişidan hosil böladi
+E A va B ga juda öxşaş moddalar içak bakteriyalarida bor; ular immun javob qözğatadi.
+
+Q o24 m | Mos kelmagan qon quyilganda eritrotsitlarning köp holatda qanday yemirilişi uçraydi?
++ Agglyutinatsiyadan keyin keçikkan gemoliz (fagotsitlar orqali)
+- Darhol tomir içi gemolizi
+- Gemoliz umuman bölmaydi
+- Eritrotsitlar ilikka qaytadi
+E Darhol tomir içi gemolizi uçun yuqori titrli IgM gemolizinlar kerak; köpinça agglyutinatsiya va keyin soatlar–kunlarda fagotsitlar yemiradi.
+
+Q o27 e | Eritrotsitlar anti-A zardob bilan agglyutinatsiyalanadi, anti-B bilan agglyutinatsiyalanmaydi. Qon guruhi qaysi?
 + A
 - B
 - AB
-- O
-E A guruh: anti-A (+), anti-B (−); B: (−)(+); AB: (+)(+); O: (−)(−).
+- 0
+E A eritrotsitlarida A antigeni bor — faqat anti-A bilan töplanadi.
 
-Q u22 m | Rh tizimida qaysi antigen eng antigenli bölib, Rh-musbatlikni belgilaydi?
-+ D antigeni
-- C antigeni
-- E antigeni
-- A antigeni
-E D antigeni bölsa — Rh-musbat, bölmasa — Rh-manfiy.
+Q o27 h | 0 guruh "universal donor" bölsa ham, nima uçun amalda aynan bir guruhdagi qon va kross-moslik sinovi talab qilinadi?
++ AB0 dan taşqari boşqa antigen tizimlari ham reaksiya qözğatişi mumkin
+- 0 guruh qonida eritrotsitlar kam
+- 0 guruh qoni tez ivib qoladi
+- Universal donor tuşunçasi faqat Rh ga tegişli
+E Rh va boşqa kiçik tizimlar mos kelmasligi mumkin; favqulodda holatlardan taşqari aynan bir guruh qon va kross-moslik sinovi kerak.
 
-Q u22 h | O-A-B va Rh tizimlarining asosiy farqi nimada?
-+ O-A-B agglyutininlari öz-özidan hosil böladi, Rh ga qarşi antitana esa faqat antigen bilan kontaktdan keyin hosil böladi
-- Rh agglyutininlari tuğilişdan bor
-- O-A-B tizimi faqat homiladorlikda ahamiyatli
-- Rh antigenlari plazmada joylaşgan
-E Rh-manfiy odamda anti-Rh faqat Rh+ eritrotsitlar bilan kontaktdan keyin sekin (2–4 oyda) hosil böladi.
+Q o33 m | Rh tizimining AB0 tizimidan asosiy farqi nima?
++ Anti-Rh tabiiy holda hosil bölmaydi, faqat Rh antigeni bilan uçraşgandan keyin
+- Rh antigenlari faqat leykotsitlarda
+- Anti-Rh tuğilganda bor
+- Rh tizimida faqat bitta antigen bor
+E AB0 agglyutininlari özidan özi hosil böladi; anti-D esa Rh-musbat qon quyiliş yoki homiladorlikdan keyingina hosil böladi.
 
-Q u13 m | O-A-B agglyutininlari qaçon maksimal titrga yetadi?
-+ 8–10 yoşda
-- Tuğilganda
-- 2 oyligida
-- 60 yoşda
-E Tuğilganda deyarli nol; 2–8 oylikda paydo bölib, 8–10 yoşda maksimumga yetadi.
+Q o36 e | Odamni Rh-musbat deyiş uçun qaysi antigen bölişi kerak?
++ D
+- C
+- E
+- C, D va E birgalikda
+E D antigeni eng kuçli Rh antigeni; u bölsa — Rh-musbat, bölmasa — Rh-manfiy.
+
+Q o40 h | Avval heç qaçon Rh-musbat qon olmagan Rh-manfiy odamga Rh-musbat qon quyildi. Nima kutiladi?
++ Darhol reaksiya bölmaydi; 2–4 haftada yengil keçikkan gemoliz bölişi mumkin, keyingi quyişda oğir reaksiya
+- Darhol oğir gemoliz
+- Heç qaçon reaksiya bölmaydi
+- Faqat leykotsitlar yemiriladi
+E Anti-Rh sekin hosil böladi (maksimum 2–4 oyda); quyilgan hujayralar hali aylanayotgan bölsa yengil reaksiya beradi, takroriy quyiş esa oğir reaksiya beradi.
+
+Q o46 m | Homila eritroblastozi odatda qaysi holatda rivojlanadi?
++ Ona Rh-manfiy, homila Rh-musbat va oldin sezgirlaşiş bölgan
+- Ona Rh-musbat, homila Rh-manfiy
+- Ona va homila Rh-manfiy
+- Ona AB, homila 0 guruh
+E Ona birinçi tuğruqda homila eritrotsitlari bilan sezgirlaşadi; keyingi homiladorlikda anti-D (IgG) yöldoşdan ötib homila eritrotsitlarini yemiradi.
+
+Q o46 e | Rh-manfiy onaning birinçi Rh-musbat bolasi odatda nima uçun zararlanmaydi?
++ Sezgirlaşiş asosan tuğruq paytida boşlanadi
+- Birinçi bolada D antigeni bölmaydi
+- Anti-D yöldoşdan ötmaydi
+- Birinçi homiladorlikda ona antitelo hosil qila olmaydi
+E Homila eritrotsitlari onaga asosan tuğruqda ötadi; antitelolar keyingi homiladorlikka hosil bölib ulguradi.
+
+Q o49 h | Homila eritroblastozida kernikterus nima uçun rivojlanadi?
++ Köp bilirubin neyronlarda çökib ularni yemiradi
+- Anti-D antitelolar miya hujayralariga bevosita hujum qiladi
+- Kamqonlik miya tomirlarini toraytiradi
+- Eritroblastlar miya tomirlarini tiqadi
+E Gemolizdan köp bilirubin hosil böladi, çaqaloq jigari uni boğlay olmaydi va bilirubin miya yadrolarida çökadi.
+
+Q o49 m | Kasallik nima uçun "eritroblastoz" deb ataladi?
++ Tez eritropoez tufayli qonga köp yadroli blast şakllar çiqadi
+- Eritrotsitlar blast hujayralarga aylanadi
+- Onaning eritroblastlari homilaga ötadi
+- Leykoz rivojlanadi
+E Yöqolgan hujayralarni qoplaş uçun jigar, taloq va ilik juda tez eritrotsit işlab çiqaradi; köp yetilmagan yadroli hujayralar qonga çiqadi.
+
+Q o53 h | Anti-D immunoglobulin Rh-manfiy onaga qaçon yuboriladi?
++ Homiladorlikning 28–30-haftasida va Rh-musbat bola tuğilgandan keyin (72 soat içida)
+- Faqat birinçi homiladorlik boşida
+- Faqat ikkinçi bolaga
+- Bolaning özi tuğilgandan keyin
+E Tayyor anti-D onaga ötgan homila eritrotsitlarini onaning immun tizimi "körmasdan" yöq qiladi — sezgirlaşiş bölmaydi (passiv immunizatsiya).
+
+Q o59 m | Mos kelmagan qon quyilganda nima uçun asosan donor eritrotsitlari agglyutinatsiyalanadi?
++ Donor plazmasi retsipiyent plazmasida suyulib ketadi, retsipiyent agglyutininlari esa suyulmaydi
+- Donor eritrotsitlari yoşroq
+- Retsipiyent eritrotsitlarida antigen yöq
+- Donor plazmasida agglyutinin bölmaydi
+E Quyilgan oz plazma katta hajmda suyuladi; retsipiyentning köp agglyutinini esa quyilgan hujayralarga hujum qiladi.
+
+Q o59 e | Jigar normal işlasa, katta odamda sariqlik paydo bölişi uçun bir kunda qança qon gemolizga uçraşi kerak?
++ 400 ml dan köp
+- 10 ml
+- 50 ml
+- 5 litr
+E Jigar bilirubinni safro bilan çiqaradi; sariqlik odatda bir kunda 400 ml dan köp qon gemolizlanganda paydo böladi.
+
+Q o64 h | Qon quyiş reaksiyasida ötkir buyrak yetişmovçiligining uç sababi qaysilar?
++ Buyrak tomirlari torayişi, qon aylaniş şoki va kanalçalarning gemoglobin bilan tiqilişi
+- Gipertenziya, giperkaliyemiya va glyukozuriya
+- Siydik yöli toşi, infeksiya va proteinuriya
+- Buyrak arteriyasi trombozi, emboliya va vaskulit
+E Gaptoglobin biriktira olmagan erkin gemoglobin kanalçalarga sizadi va suv sörilgani sari çökib ularni tiqadi; bunga tomir torayişi va şok qöşiladi.
+
+Q o70 m | Bir tuxumli egizakdan köçirilgan töqima qanday ataladi va taqdiri qanday?
++ Izotransplantat — rad etilmaydi
+- Allotransplantat — rad etiladi
+- Ksenotransplantat — 1 kunda rad etiladi
+- Autotransplantat — rad etiladi
+E Bir tuxumli egizaklarning antigenlari bir xil, şuning uçun izotransplantat deyarli heç qaçon immun reaksiya bilan rad etilmaydi.
+
+Q o73 h | Nima uçun ikki begona odamda HLA antigenlari töliq mos kelişi deyarli mumkin emas?
++ Har kimda 6 ta asosiy HLA antigeni, tanlaş uçun ~150 xil — trilliondan ortiq birikma
+- HLA antigenlari faqat bitta xil
+- HLA antigenlari yoş bilan özgaradi
+- HLA antigenlari faqat eritrotsitlarda bor
+E Juda köp birikma bor; eng yaxşi moslik aka-uka/opa-singil va ota-ona bilan bola orasida, töliq moslik faqat bir tuxumli egizaklarda.
+
+Q o77 m | Transplantat rad etilişida immun tizimning qaysi qismini bostiriş eng muhim?
++ T-hujayralar
+- Eritrotsitlar
+- Komplement
+- Trombotsitlar
+E Köçirilgan hujayralarni asosan T-hujayralar öldiradi; şuning uçun siklosporin, takrolimus, glyukokortikoidlar T-hujayralarni bostiradi.
+
+Q o77 h | Siklosporin va takrolimus qanday ta’sir qiladi?
++ T-hujayrada kalsinevrinni tösib, IL-2 geni işga tuşişini töxtatadi
+- B-hujayralarni bevosita öldiradi
+- Komplementni faollaştiradi
+- Purin sintezini tösib barça bölinuvçi hujayralarni öldiradi
+E Ular T-xelperlar faollaşişi va IL-2 hosil bölişini tösadi; immun tizimning boşqa qismlarini kamroq susaytiradi. Purin sintezini azatioprin tösadi.
 
 @ch37
-Q u2 e | Gemostazning töğri ketma-ketligi qaysi?
+Q o0 e | Gemostazning tört mexanizmini töğri tartibda körsating.
 + Tomir torayişi → trombotsit tiqini → qon laxtasi → fibroz töqima
-- Qon laxtasi → tomir torayişi → trombotsit tiqini
-- Trombotsit tiqini → fibroz töqima → laxta
-- Fibrinoliz → tomir torayişi → laxta
-E Gemostaz tört bosqiçda: vazospazm, trombotsit tiqini, koagulyatsiya, fibroz töqima bilan doimiy yopiliş.
+- Qon laxtasi → tomir torayişi → trombotsit tiqini → fibrinoliz
+- Trombotsit tiqini → fibrinoliz → tomir torayişi → laxta
+- Fibroz töqima → laxta → tiqin → tomir torayişi
+E Avval tomir torayadi, keyin trombotsit tiqini, keyin fibrinli laxta va oxirida fibroz töqima ösib kiradi.
 
-Q u12 m | Trombotsitning kollagenga yopişişida köprik vazifasini qaysi omil bajaradi?
-+ Von Willebrand omili (vWF)
-- Fibrinogen
-- Protrombin
-- Plazmin
-E vWF kollagen bilan trombotsitdagi GpIb retseptori orasida köprik hosil qiladi.
-
-Q u19 m | Qon ivişining tezlikni çeklovçi bosqiçi qaysi?
-+ Protrombin aktivatorining hosil bölişi
-- Trombinning fibrinogenni fibringa aylantirişi
-- Fibrin iplarining stabillanişi
-- Laxta retraksiyasi
-E Protrombin aktivatori hosil bölgaç keyingi bosqiçlar tez boradi (fibrin 10–15 s içida hosil böladi).
-
-Q u7 m | Mayda tomirlarda trombotsitlardan çiqib torayişning katta qismini ta’minlaydigan modda qaysi?
+Q o4 m | Kiçik tomirlarda trombotsitlar qaysi modda orqali tomir torayişini kuçaytiradi?
 + Tromboksan A₂
 - Prostatsiklin
 - Azot oksidi
 - Geparin
-E Tromboksan A₂ tomirni toraytiradi va trombotsit agregatsiyasini kuçaytiradi.
+E Trombotsitlar tromboksan A₂ ajratadi — u tomirni toraytiradi va yangi trombotsitlarni faollaştiradi.
 
-Q u20 h | Protrombin qayerda hosil böladi va uning sintezi uçun qaysi vitamin kerak?
-+ Jigarda, K vitamini iştirokida
-- Suyak kömigida, B₁₂ iştirokida
-- Trombotsitlarda, C vitamini iştirokida
-- Buyrakda, D vitamini iştirokida
-E Protrombin jigarda hosil böladi; K vitamini yetişmasa yoki jigar kasalligida uning darajasi pasayib qon ketişga moyillik paydo böladi.
+Q o11 m | Trombotsitlar qonda normada qança bor?
++ 150 000–450 000/mkl
+- 5 000–10 000/mkl
+- 4–5 mln/mkl
+- 1 000–2 000/mkl
+E Normal son 150 000–450 000/mkl, örtaça ~300 000/mkl.
+
+Q o11 h | Quyidagilardan qaysi biri trombotsit sitoplazmasida yöq?
++ Yadro
+- Aktin, miozin va trombostenin
+- Kalsiy zaxiralari
+- Fibrin stabillovçi omil
+E Trombotsit yadrosiz bölak; lekin unda qisqaruvçi oqsillar, kalsiy saqlovçi tör qoldiqlari, mitoxondriya, prostaglandin fermentlari, XIII omil va ösiş omili bor.
+
+Q o17 m | Trombotsit şikastlangan tomir devoriga dastlab nima orqali yopişadi?
++ Kollagenga va von Villebrand omiliga (GP Ib orqali)
+- Fibringa
+- Albuminga
+- Eritrotsitlarga
+E Endoteliy ostidagi kollagen oçiladi; plazmadan çiqqan vWF unga yopişadi, trombotsit GP Ib bilan vWF ga birikadi.
+
+Q o17 h | Trombotsit tiqini nima uçun tez kattalaşadi?
++ Faollaşgan trombotsitlar ADF va tromboksan A₂ ajratib yangilarini faollaştiradi (musbat teskari aloqa)
+- Trombotsitlar tiqin içida bölinib köpayadi
+- Tiqin fibrinolizni töxtatadi
+- Endoteliy prostatsiklin ajratadi
+E ADF, trombotsit faollaştiruvçi omil va tromboksan A₂ qöşni trombotsitlarni faollaştiradi; ular fibrinogen köpriklari bilan yopişadi.
+
+Q o24 m | Trombotsitlari kam odamda terida qanday özgariş paydo böladi?
++ Mayda qizil-binafşa nuqtalar (petexiyalar)
+- Katta gematomalar faqat böğimlarda
+- Sariqlik
+- Teri qalinlaşişi
+E Mayda tomirlardagi kiçik yirtiqlar yopilmay, har kuni köp mayda qon quyilişlar paydo böladi.
+
+Q o26 m | Kuçli tomir şikastida qon laxtasi qança vaqtda hosil böla boşlaydi?
++ 15–20 soniyada
+- 1–2 soatda
+- 1 kunda
+- 10 daqiqadan keyin
+E Kuçli şikastda 15–20 soniyada, kiçik şikastda 1–2 daqiqada; 3–6 daqiqada teşik laxta bilan töladi.
+
+Q o30 m | Kiçik tomir teşigidagi laxta odatda qanday taqdirga uçraydi?
++ Fibroblastlar ösib kiradi va 1–2 haftada fibroz töqimaga aylanadi
+- Darhol eriydi
+- Kalsiylanadi
+- Embolga aylanadi
+E Fibroblastlar bir neça soatdan keyin laxtaga kira boşlaydi (trombotsit ösiş omili yordamida) va 1–2 haftada töliq organizatsiya böladi.
+
+Q o34 e | Qon ivişining uç asosiy bosqiçini töğri tartibda körsating.
++ Protrombin aktivatori hosil bölişi → protrombin trombinga → fibrinogen fibringa
+- Fibrinogen fibringa → protrombin trombinga → aktivator
+- Trombin hosil bölişi → aktivator → fibrin
+- Plazmin hosil bölişi → trombin → fibrin
+E Kaskad oxirida protrombin aktivatori hosil böladi, u trombin hosil qiladi, trombin fibrinogenni fibringa aylantiradi.
+
+Q o39 h | Qon ivişining tezligini odatda nima çeklaydi?
++ Protrombin aktivatori hosil bölişi
+- Fibrinning polimerlanişi
+- Trombinning fibrinogenga ta’siri
+- XIII omilning ta’siri
+E Aktivator hosil bölgandan keyingi bosqiçlar tez — trombin fibrinni 10–15 soniyada hosil qiladi.
+
+Q o39 m | Protrombin qayerda hosil böladi va uning sintezi uçun nima kerak?
++ Jigarda; K vitamini
+- Suyak iligida; B₁₂ vitamini
+- Trombotsitlarda; kalsiy
+- Buyrakda; eritropoetin
+E Protrombin jigarda doimiy hosil böladi; jigar töxtasa, bir kunda plazmadagi miqdor iviş uçun yetmaydigan darajaga tuşadi.
+
+Q o45 m | Trombin fibrinogenga qanday ta’sir qiladi?
++ Undan törtta kiçik peptidni ajratib fibrin monomerini hosil qiladi
+- Uni fibrin bilan kovalent boğlaydi
+- Uni plazmin bilan parçalaydi
+- Uni kalsiy bilan çöktiradi
+E Fibrin monomeri özidan özi polimerlanib uzun fibrin iplarini hosil qiladi.
+
+Q o45 h | Yangi hosil bölgan fibrin töri qanday mustahkamlanadi?
++ Trombin faollaştirgan XIII omil fibrin iplari orasida kovalent köndalang boğlar hosil qiladi
+- Antitrombin III iplarni boğlaydi
+- Plazmin iplarni qisqartiradi
+- Geparin iplarni ziçlaştiradi
+E Boşida iplar faqat vodorod boğlari bilan uşlanadi; faollaşgan fibrin stabillovçi omil kovalent boğlar hosil qilib törni pişiqlaydi.
+
+Q o52 m | Zardobning plazmadan farqi nima?
++ Zardobda fibrinogen va köp iviş omillari yöq, şuning uçun u ivimaydi
+- Zardobda albumin yöq
+- Zardobda elektrolitlar yöq
+- Zardob faqat hujayralardan iborat
+E Laxta qisqarganda siqib çiqarilgan suyuqlik — zardob: fibrinogen va iviş omillari laxtada qolgan.
+
+Q o52 h | Laxta qisqarmasligi (retraksiya bölmasligi) qaysi holatga işora qiladi?
++ Trombotsitopeniya
+- Gemofiliya A
+- K vitamini yetişmovçiligi
+- Antitrombin III yetişmovçiligi
+E Retraksiya uçun trombotsitlarning trombostenin, aktin va miozini kerak; laxta qisqarmasa, trombotsitlar kam bölişi mumkin.
+
+Q o56 m | Trombin qanday musbat teskari aloqa hosil qiladi?
++ Protrombindan yanada köp trombin hosil qiladi, V, VIII, XI omillarni faollaştiradi, trombotsitlarni agregatsiyalaydi
+- Plazminni faollaştirib laxtani eritadi
+- Antitrombin III ni köpaytiradi
+- Protein C ni faolsizlantiradi
+E Trombin yetarli miqdorda hosil bölgaç, jarayon özini kuçaytiradi va laxta qon töxtaguniça ösadi.
+
+Q o67 e | Taşqi iviş yöli nima bilan boşlanadi?
++ Şikastlangan töqimadan töqima omili (III) ajralişi bilan
+- XII omilning kollagenga tegişi bilan
+- Plazminogen faollaşişi bilan
+- Trombotsitlar yetişmasligi bilan
+E Töqima omili VII omil bilan kompleks hosil qilib, Ca²⁺ iştirokida X omilni faollaştiradi.
+
+Q o67 m | Protrombin aktivatori kompleksida protrombinni aynan qaysi omil parçalaydi?
++ Xa (Va va fosfolipidlar uni tezlaştiradi)
+- Va
+- VIIa
+- XIIIa
+E Xa — haqiqiy proteaza; Va uning faolligini keskin oşiradi, fosfolipidlar "taglik" vazifasini bajaradi.
+
+Q o72 m | Içki yöl qaysi omilning faollaşişidan boşlanadi?
++ XII omil (kollagen yoki şişa yuzasi bilan tegişda)
+- VII omil
+- III omil
+- XIII omil
+E XII → XIIa → XIa → IXa; IXa VIIIa va trombotsit fosfolipidlari bilan X ni faollaştiradi.
+
+Q o72 h | Klassik gemofiliyada qaysi bosqiç buziladi?
++ IXa + VIIIa kompleksi orqali X omilning faollaşişi
+- Töqima omili + VIIa kompleksi hosil bölişi
+- Fibrin monomerining polimerlanişi
+- Plazminogenning plazminga aylanişi
+E VIII omil (antigemofil omil) içki yölda IXa ning kofaktori; u yetişmasa X faollaşişi sustlaşadi.
+
+Q o76 m | Sitrat qonni probirkada nima uçun ivitmaydi?
++ Kalsiyni ionlaşmagan birikmaga boğlaydi
+- Trombinni parçalaydi
+- Fibrinogenni çöktiradi
+- Antitrombin III ni faollaştiradi
+E Içki yölning birinçi ikki bosqiçidan taşqari barça reaksiyalar Ca²⁺ ni talab qiladi; sitrat uni boğlaydi, oksalat çöktiradi.
+
+Q o79 h | Taşqi va içki yöl qaysi bosqiçda qöşiladi va qaysisi tezroq?
++ X omil faollaşişida; taşqi yöl tezroq (15 soniyagaça), içki sekin (1–6 daqiqa)
+- Trombin hosil bölişida; içki yöl tezroq
+- Fibrin hosil bölişida; ikkalasi bir xil tez
+- IX omil faollaşişida; içki yöl tezroq
+E Ikkalasi Xa ni hosil qiladi va umumiy yöl boşlanadi; taşqi yöl "portlovçi" va faqat töqima omili hamda X, VII, V miqdori bilan çeklanadi.
+
+Q o85 m | Trombomodulin qanday antikoagulyant ta’sir körsatadi?
++ Trombinni biriktirib protein C ni faollaştiradi, u Va va VIIIa ni faolsizlantiradi
+- Kalsiyni boğlaydi
+- Plazminogenni plazminga aylantiradi
+- Trombotsitlarni parçalaydi
+E Trombomodulin–trombin kompleksi trombinni ivişdan olib qöyadi va protein C ni faollaştiradi.
+
+Q o85 h | Soğlom endoteliy trombotsitlar agregatsiyasiga qarşi qaysi moddalarni ajratadi?
++ Prostatsiklin va azot oksidi
+- Tromboksan A₂ va ADF
+- Von Villebrand omili va kollagen
+- Töqima omili va VII omil
+E Prostatsiklin (PGI₂) va NO agregatsiyani töxtatadi va tomirni kengaytiradi; endoteliy şikastlansa ular kamayadi.
+
+Q o91 m | Laxta hosil bölayotganda trombinning qança qismi fibrin iplariga adsorbsiyalanadi?
++ 85–90 %
+- ~5 %
+- ~50 %
+- 100 %
+E Bu trombinning qolgan qonga tarqalişini va laxtaning ortiqça kattalaşişini oldini oladi.
+
+Q o94 h | Geparin qanday ta’sir qiladi?
++ Antitrombin III bilan birikib uning trombinni olib taşlaşini 100–1000 barobar tezlaştiradi
+- K vitamini qaytarilişini tösadi
+- Kalsiyni çöktiradi
+- Fibrinni bevosita eritadi
+E Geparin özi deyarli antikoagulyant emas; antitrombin III bilan kompleks trombin va IXa–XIIa ni tez faolsizlantiradi.
+
+Q o94 m | Organizmda geparinni eng köp qaysi hujayralar işlab çiqaradi?
++ Kapillyarlar atrofidagi semiz hujayralar
+- Gepatotsitlar
+- Eritrotsitlar
+- Neytrofillar
+E Semiz hujayralar ayniqsa öpka va jigar kapillyarlari atrofida köp; bazofillar ham oz geparin ajratadi.
+
+Q o98 m | Plazminogen plazminga asosan qaysi modda ta’sirida aylanadi?
++ Töqima plazminogen aktivatori (t-PA)
+- Trombin
+- Geparin
+- Varfarin
+E Şikastlangan töqima va endoteliy t-PA ni sekin ajratadi; bir neça kundan keyin plazmin keraksiz laxtani eritadi.
+
+Q o98 h | Fibrinoliz tizimining ayniqsa muhim fiziologik vazifasi nima?
++ Millionlab mayda periferik tomirlardagi mikrolaxtalarni tozalaş
+- Katta arteriyalarda qon bosimini uşlaş
+- Eritrotsitlarni parçalaş
+- Kalsiyni saqlaş
+E Mayda laxtalar doimo hosil böladi; plazmin ularni eritib tomirlarni oçiq saqlaydi.
+
+Q o106 m | K vitaminiga boğliq iviş omillari qaysilar?
++ II (protrombin), VII, IX, X va protein C
+- I, V, VIII, XIII
+- XI, XII va prekallikrein
+- Faqat fibrinogen
+E K vitamini jigar karboksilazasining kofaktori; u glutamat qoldiqlarini karboksillab bu omillarni faol qiladi.
+
+Q o106 h | Safro yöli tösilgan bemorda qon ketişga moyillik nima uçun paydo böladi?
++ Safro bölmasa yoğlar va yoğda eriydigan K vitamini sörilmaydi
+- Safro trombotsitlar hosil qiladi
+- Bilirubin trombinni tösadi
+- Safro yöli fibrinogen işlab çiqaradi
+E K vitamini yoğlar bilan söriladi; safro yöqligida söriliş kamayadi. Operatsiyadan 4–8 soat oldin K vitamini yuboriladi.
+
+Q o106 e | Yangi tuğilgan çaqaloqlarga nima uçun K vitamini yuboriladi?
++ Içagida K vitamini sintezlovçi bakteriyalar hali yöq
+- Çaqaloqlarda jigar umuman yöq
+- Ona suti K vitaminini parçalaydi
+- Çaqaloqlarda trombotsitlar bölmaydi
+E Katta odamda K vitamini içak bakteriyalari tomonidan doimo sintezlanadi; çaqaloqda bu flora hali yöq.
+
+Q o111 m | Gemofiliya A da qaysi omil yetişmaydi va qanday nasldan ötadi?
++ VIII omil; X xromosoma orqali retsessiv
+- IX omil; autosom dominant
+- VII omil; Y xromosoma orqali
+- Fibrinogen; mitoxondrial
+E Gemofiliyaning ~85 % i A (VIII), ~15 % i B (IX); ikkalasi X ga boğliq retsessiv, şuning uçun deyarli faqat erkaklarda.
+
+Q o111 h | Gemofiliya taşuvçisi bölgan ayol va soğlom erkakning ögil farzandida gemofiliya ehtimoli qança?
++ 50 %
+- 0 %
+- 25 %
+- 100 %
+E Ona nuqsonli X ni 50 % ehtimol bilan beradi; ögil X ni faqat onadan oladi, şuning uçun ehtimol 50 %.
+
+Q o118 m | Trombotsitopeniyada qon ketiş qanday xususiyatga ega?
++ Köp mayda venula va kapillyarlardan — petexiyalar, purpura
+- Asosan yirik arteriyalardan
+- Faqat böğimlarga
+- Faqat içki a’zolardan
+E Trombotsitlar mayda tomir yirtiqlarini tuzatadi; ular kam bölsa, butun tanada mayda nuqtasimon qon quyilişlar böladi.
+
+Q o118 h | Idiopatik trombotsitopeniyada splenektomiya nima uçun foydali bölişi mumkin?
++ Taloq antitelo bilan qoplangan trombotsitlarni köp miqdorda çiqaradi
+- Taloq trombopoetinni parçalaydi
+- Taloqda geparin hosil böladi
+- Taloq trombotsitlarni ilikka qaytarmaydi
+E Antitelolar trombotsitlarni belgilaydi, taloq ularni qondan çiqaradi; uni olib taşlaş ba’zan deyarli töliq tuzaliş beradi.
+
+Q o126 m | Tromboembolik holatlarning ikki asosiy sababi qaysilar?
++ Endoteliy yuzasining ğadir-budurlaşişi va qonning sekin oqişi
+- Gipoglikemiya va gipokaliyemiya
+- Trombotsitopeniya va gemofiliya
+- Taxikardiya va gipotenziya
+E Ateroskleroz, infeksiya yoki jarohat endoteliyni şikastlaydi; sekin oqimda prokoagulyantlar yuvilib ketmaydi (Virxov triadasi).
+
+Q o133 h | Oyoq venasi trombozidan uzilgan embol qayerga boradi?
++ Yurakning öng tomoni orqali öpka arteriyalariga
+- Miya arteriyalariga
+- Buyrak arteriyalariga
+- Koronar arteriyalarga
+E Venoz embollar öng yurakdan ötib öpka arteriyasini tiqadi; ikkala öpka arteriyasi berkilsa darhol ölim böladi.
+
+Q o136 h | DVS sindromida bemor nima uçun qon keta boşlaydi?
++ Keng tarqalgan iviş iviş omillari va trombotsitlarni sarflab yuboradi
+- Geparin keskin köpayadi
+- K vitamini parçalanadi
+- Tomir devori kollageni yöqoladi
+E Köp mayda laxtalar prokoagulyantlarni tugatadi; qolgan qonda normal gemostaz uçun yetarli omil qolmaydi.
+
+Q o141 m | Geparinning ta’siri qança tez boşlanadi va qança davom etadi?
++ Bir zumda; ~1,5–4 soat
+- 24 soatda; 1 hafta
+- 3 kunda; 1 oy
+- 1 soatda; 1 yil
+E Geparin darhol ta’sir qiladi va geparinaza bilan parçalanadi; ta’sirni protamin bilan tez töxtatiş mumkin.
+
+Q o144 h | Varfarin nima uçun darhol ta’sir qilmaydi?
++ Plazmada allaqaçon bölgan faol II, VII, IX, X omillar parçalanişi kerak
+- Içakda sekin söriladi
+- Avval jigarda faollaşişi kerak
+- Faqat yangi trombotsitlarga ta’sir qiladi
+E Varfarin VKORC1 ni tösadi va yangi omillar faolsiz hosil böladi; eski faol omillar parçalanguniça iviş 12 soatda ~50 %, 24 soatda ~20 % ga tuşadi.
+
+Q o148 m | Silikon bilan qoplangan idişda qon nima uçun uzoq ivimaydi?
++ Trombotsitlar va XII omilning tegiş orqali faollaşişi bölmaydi
+- Silikon kalsiyni boğlaydi
+- Silikon trombinni parçalaydi
+- Silikon geparin ajratadi
+E Işlov berilmagan şişa içki yölni faollaştiradi (~6 daqiqada iviydi); silikon esa bunga yöl qöymaydi.
+
+Q o148 h | Sitratli qon juda tez va köp quyilsa yoki jigar şikastlangan bölsa qanday xavf tuğiladi?
++ Qonda Ca²⁺ pasayib, tetaniya va tirişişlar
+- Giperkaliyemiya va yurak töxtaşi
+- Ötkir gemoliz
+- Gipertenziv kriz
+E Sitratni jigar bir neça daqiqada metabolizm qiladi; ulgurmasa, ionlaşgan kalsiy keskin kamayadi.
+
+Q o159 m | Normal protrombin vaqti qança?
++ ~12 soniya
+- ~2 soniya
+- ~6 daqiqa
+- ~1 soat
+E Oksalatli qonga ortiqça Ca²⁺ va töqima omili qöşiladi; normal protrombin vaqti ~12 soniya.
+
+Q o159 h | Varfarin bilan davolanayotgan bemorda XMN odatda qaysi oraliqda uşlanadi?
++ 2,0–3,0
+- 0,5–0,8
+- 0,9–1,3
+- 5,0–7,0
+E Normada XMN 0,9–1,3; varfarin davosida 2–3. Juda yuqori XMN (4–5) qon ketiş xavfini körsatadi.
+
+Q o159 m | Protrombin vaqti iviş tizimining qaysi yölini baholaydi?
++ Taşqi yöl (töqima omili qöşiladi)
+- Içki yöl (XII omil)
+- Fibrinoliz
+- Trombotsit funksiyasi
+E Töqima omili taşqi yöl orqali protrombin–trombin reaksiyasini boşlaydi; içki yölni FQTV (aPTT) baholaydi.

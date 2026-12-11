@@ -1,366 +1,1104 @@
 {
- "origin": "Claude (DrStudy sessiyasi) — kitobning özbekça izohlari (Guyton & Hall, 14-naşr) asosida, 2026-11-17. Ekspert tekşiruvi kerak.",
+ "origin": "Claude (iMedu sessiyasi) — iMedu’ning öz matni (Guyton, Netter, Costanzo, Boron asosida) böyiça, 2026-12-09. Ekspert tekşiruvi kerak.",
  "questions": [
   {
    "id": "q07-c38-01",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch38",
-   "stem": "Tinç nafas oliş asosan qaysi muşak hisobiga böladi?",
+   "stem": "Tinç nafas çiqariş qanday amalga oşadi?",
    "options": [
     {
      "id": "q07-c38-01-a",
-     "text": "Töş-ömrov-sörğiçsimon muşak"
+     "text": "Diafragmaning faol yuqoriga kötarilişi hisobiga"
     },
     {
      "id": "q07-c38-01-b",
-     "text": "Içki qovurğalararo muşaklar"
+     "text": "Qorin muşaklarining qisqarişi hisobiga"
     },
     {
      "id": "q07-c38-01-c",
-     "text": "Diafragma"
+     "text": "Passiv — öpka va köprak devorining elastik qaytişi hisobiga"
     },
     {
      "id": "q07-c38-01-d",
-     "text": "Qorin töğri muşaklari"
+     "text": "Içki qovurğalararo muşaklar qisqarişi hisobiga"
     }
    ],
    "answerOptionId": "q07-c38-01-c",
-   "explanation": "Tinç nafas deyarli faqat diafragma bilan böladi; nafas çiqariş passiv — elastik qaytiş hisobiga.",
+   "explanation": "Tinç nafas çiqarişda diafragma şunçaki böşaşadi; öpka, köprak devori va qorin a’zolarining elastik qaytişi havoni çiqaradi. Qorin muşaklari faqat kuçli nafasda işlaydi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch38",
     "topicId": "07",
-    "blockId": "ch38-u6",
-    "printedPage": 464,
-    "pdfPage": 469,
-    "basis": "summary_uz"
+    "blockId": "ch38-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c38-02",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch38",
-   "stem": "Qaysi muşaklar nafas çiqarişda iştirok etadi?",
+   "stem": "Diafragmani qaysi nerv innervatsiya qiladi?",
    "options": [
     {
      "id": "q07-c38-02-a",
-     "text": "Taşqi qovurğalararo va narvonsimon muşaklar"
+     "text": "Adaşgan nerv"
     },
     {
      "id": "q07-c38-02-b",
-     "text": "Töş-ömrov-sörğiçsimon muşak"
+     "text": "Til osti nervi"
     },
     {
      "id": "q07-c38-02-c",
-     "text": "Diafragma va oldingi tişsimon muşak"
+     "text": "Qovurğalararo nervlar (T1–T12)"
     },
     {
      "id": "q07-c38-02-d",
-     "text": "Qorin töğri muşaklari va içki qovurğalararo muşaklar"
+     "text": "Diafragma nervi (C3–C5)"
     }
    ],
    "answerOptionId": "q07-c38-02-d",
-   "explanation": "Nafas oliş: taşqi qovurğalararo, töş-ömrov-sörğiçsimon, oldingi tişsimon, narvonsimon; nafas çiqariş: qorin töğri va içki qovurğalararo.",
-   "difficulty": "medium",
+   "explanation": "Diafragmani orqa miyaning C3–C5 segmentlaridan çiqadigan diafragma nervi boşqaradi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch38",
     "topicId": "07",
-    "blockId": "ch38-u7",
-    "printedPage": 464,
-    "pdfPage": 469,
-    "basis": "summary_uz"
+    "blockId": "ch38-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c38-03",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch38",
-   "stem": "Tinç nafas oliş boşida plevral bosim qança?",
+   "stem": "Quyidagilardan qaysi biri nafas çiqariş muşagi hisoblanadi?",
    "options": [
     {
      "id": "q07-c38-03-a",
-     "text": "−5 sm H₂O"
+     "text": "Içki qovurğalararo muşaklar"
     },
     {
      "id": "q07-c38-03-b",
-     "text": "0 sm H₂O"
+     "text": "Taşqi qovurğalararo muşaklar"
     },
     {
      "id": "q07-c38-03-c",
-     "text": "+1 sm H₂O"
+     "text": "Narvonsimon muşaklar"
     },
     {
      "id": "q07-c38-03-d",
-     "text": "−20 sm H₂O"
+     "text": "Töş-ömrov-sörğiçsimon muşak"
     }
    ],
    "answerOptionId": "q07-c38-03-a",
-   "explanation": "Plevral bosim nafas oliş boşida −5, oxirida −7,5 sm H₂O; u öpkani oçiq uşlab turadi.",
+   "explanation": "Köprak qafasini kötaruvçi muşaklar nafas oliş, tuşiruvçilar nafas çiqariş muşaklari. Içki qovurğalararo muşaklar va qorinning töğri muşaklari qovurğalarni pastga tortadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch38",
     "topicId": "07",
-    "blockId": "ch38-u11",
-    "printedPage": 464,
-    "pdfPage": 469,
-    "basis": "summary_uz"
+    "blockId": "ch38-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c38-04",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch38",
-   "stem": "Ikkala öpkaning normal kompliansi qança?",
+   "stem": "Tinç nafas olişda plevra bosimi qanday özgaradi?",
    "options": [
     {
      "id": "q07-c38-04-a",
-     "text": "~200 ml/sm H₂O"
+     "text": "−5 dan −7,5 sm suv ust. gaça pasayadi"
     },
     {
      "id": "q07-c38-04-b",
-     "text": "~7 ml/sm H₂O"
+     "text": "−7,5 dan −5 sm suv ust. gaça kötariladi"
     },
     {
      "id": "q07-c38-04-c",
-     "text": "~20 ml/sm H₂O"
+     "text": "0 dan −1 sm suv ust. gaça pasayadi"
     },
     {
      "id": "q07-c38-04-d",
-     "text": "~2000 ml/sm H₂O"
+     "text": "−5 dan +1 sm suv ust. gaça kötariladi"
     }
    ],
    "answerOptionId": "q07-c38-04-a",
-   "explanation": "Transpulmonar bosim 1 sm H₂O ga oşganda ikkala öpka hajmi ~200 ml ortadi.",
+   "explanation": "Nafas oliş boşida plevra bosimi ~−5 sm suv ust.; köprak kengayganda u ~−7,5 sm suv ust. gaça tuşadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch38",
     "topicId": "07",
-    "blockId": "ch38-u13",
-    "printedPage": 464,
-    "pdfPage": 469,
-    "basis": "summary_uz"
+    "blockId": "ch38-o25",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c38-05",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch38",
-   "stem": "Öpka elastikligining qança qismi sirt tarangligidan keladi?",
+   "stem": "Tinç nafas olişda alveolyar bosim taxminan qança böladi?",
    "options": [
     {
      "id": "q07-c38-05-a",
-     "text": "Deyarli hammasi töqima tolalaridan"
+     "text": "−5 sm suv ust."
     },
     {
      "id": "q07-c38-05-b",
-     "text": "~1/10 qismi"
+     "text": "−7,5 sm suv ust."
     },
     {
      "id": "q07-c38-05-c",
-     "text": "~2/3 qismi"
+     "text": "−1 sm suv ust."
     },
     {
      "id": "q07-c38-05-d",
-     "text": "~1/3 qismi"
+     "text": "+1 sm suv ust."
     }
    ],
    "answerOptionId": "q07-c38-05-c",
-   "explanation": "Öpka elastikligining 2/3 qismi sirt tarangligidan; surfaktant uni keskin kamaytiradi.",
-   "difficulty": "hard",
+   "explanation": "Havo kirişi uçun alveolyar bosim atmosferadan biroz past bölişi kerak: tinç nafas olişda ~−1, nafas çiqarişda ~+1 sm suv ust.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch38",
     "topicId": "07",
-    "blockId": "ch38-u3",
-    "printedPage": 464,
-    "pdfPage": 469,
-    "basis": "summary_uz"
+    "blockId": "ch38-o29",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c38-06",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch38",
-   "stem": "Gaz almaşinuvi uçun hal qiluvçi ventilyatsiya körsatkiçi qaysi?",
+   "stem": "Transpulmonar bosim nimaga teng?",
    "options": [
     {
      "id": "q07-c38-06-a",
-     "text": "Alveolyar ventilyatsiya (ölik böşliq ayirib taşlangan)"
+     "text": "Alveolyar bosim minus plevra bosimi"
     },
     {
      "id": "q07-c38-06-b",
-     "text": "Öpkaning umumiy siğimi"
+     "text": "Alveolyar bosim minus atmosfera bosimi"
     },
     {
      "id": "q07-c38-06-c",
-     "text": "Minutlik ventilyatsiya"
+     "text": "Plevra bosimi minus atmosfera bosimi"
     },
     {
      "id": "q07-c38-06-d",
-     "text": "Qoldiq hajm"
+     "text": "Plevra bosimi plyus alveolyar bosim"
     }
    ],
    "answerOptionId": "q07-c38-06-a",
-   "explanation": "Faqat alveolalarga yetib boradigan havo gaz almaşinuvida qatnaşadi; ölik böşliq havosi qatnaşmaydi.",
+   "explanation": "Transpulmonar bosim — öpka içi va taşqi yuzasi orasidagi farq. U öpkani puçaytirişga intiluvçi elastik kuçlarning (qaytiş bosimining) ölçovi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch38",
     "topicId": "07",
-    "blockId": "ch38-u3",
-    "printedPage": 464,
-    "pdfPage": 469,
-    "basis": "summary_uz"
+    "blockId": "ch38-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-07",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Katta odamda ikkala öpkaning birgalikdagi komplayensi taxminan qança?",
+   "options": [
+    {
+     "id": "q07-c38-07-a",
+     "text": "~500 ml / sm suv ust."
+    },
+    {
+     "id": "q07-c38-07-b",
+     "text": "~110 ml / sm suv ust."
+    },
+    {
+     "id": "q07-c38-07-c",
+     "text": "~200 ml / sm suv ust."
+    },
+    {
+     "id": "q07-c38-07-d",
+     "text": "~50 ml / sm suv ust."
+    }
+   ],
+   "answerOptionId": "q07-c38-07-c",
+   "explanation": "Transpulmonar bosim 1 sm suv ust. ga oşsa, öpka hajmi ~200 ml ortadi. Öpka va köprak qafasi birgalikda ~110 ml / sm suv ust.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o35",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-08",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Emfizema va fibrozda öpka komplayensi qanday özgaradi?",
+   "options": [
+    {
+     "id": "q07-c38-08-a",
+     "text": "Emfizemada ortadi, fibrozda kamayadi"
+    },
+    {
+     "id": "q07-c38-08-b",
+     "text": "Ikkalasida ham ortadi"
+    },
+    {
+     "id": "q07-c38-08-c",
+     "text": "Emfizemada kamayadi, fibrozda ortadi"
+    },
+    {
+     "id": "q07-c38-08-d",
+     "text": "Ikkalasida ham kamayadi"
+    }
+   ],
+   "answerOptionId": "q07-c38-08-a",
+   "explanation": "Emfizemada elastin tolalari yemiriladi va öpka oson kengayadi; fibrozda öpka qattiqlaşadi va bir xil hajm uçun köproq kuç kerak.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o35",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-09",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Fiziologik eritma bilan töldirilgan öpkani kengaytiriş havo bilan töldirilgandagiga qaraganda nima uçun osonroq?",
+   "options": [
+    {
+     "id": "q07-c38-09-a",
+     "text": "Eritma elastin tolalarini eritadi"
+    },
+    {
+     "id": "q07-c38-09-b",
+     "text": "Eritma alveola devorini böşaştiradi"
+    },
+    {
+     "id": "q07-c38-09-c",
+     "text": "Havo–suyuqlik çegarasi yöq, sirt tarangligi kuçi ta’sir qilmaydi"
+    },
+    {
+     "id": "q07-c38-09-d",
+     "text": "Eritma surfaktant ajralişini kuçaytiradi"
+    }
+   ],
+   "answerOptionId": "q07-c38-09-c",
+   "explanation": "Eritma bilan töldirilganda alveolada havo–suyuqlik çegarasi bölmaydi va faqat töqima elastikligi qoladi. Bu öpka elastikligining ~2/3 qismi sirt tarangligiga töğri kelişini körsatadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o41",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-10",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Surfaktantni qaysi hujayralar ajratadi?",
+   "options": [
+    {
+     "id": "q07-c38-10-a",
+     "text": "Qadahsimon hujayralar"
+    },
+    {
+     "id": "q07-c38-10-b",
+     "text": "Alveolyar makrofaglar"
+    },
+    {
+     "id": "q07-c38-10-c",
+     "text": "II tip alveolotsitlar"
+    },
+    {
+     "id": "q07-c38-10-d",
+     "text": "I tip alveolotsitlar"
+    }
+   ],
+   "answerOptionId": "q07-c38-10-c",
+   "explanation": "Surfaktantni lamellar tanaçalarda saqlovçi II tip alveolyar epiteliy hujayralari ajratadi; ular alveola yuzasining ~10 % ini egallaydi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o50",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-11",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Surfaktantning asosiy fosfolipidi qaysi?",
+   "options": [
+    {
+     "id": "q07-c38-11-a",
+     "text": "Sfingomiyelin"
+    },
+    {
+     "id": "q07-c38-11-b",
+     "text": "Fosfatidilserin"
+    },
+    {
+     "id": "q07-c38-11-c",
+     "text": "Fosfatidilinozitol"
+    },
+    {
+     "id": "q07-c38-11-d",
+     "text": "Dipalmitoilfosfatidilxolin"
+    }
+   ],
+   "answerOptionId": "q07-c38-11-d",
+   "explanation": "Surfaktantning eng muhim qismlari — dipalmitoilfosfatidilxolin (DPPC), surfaktant apoproteinlari va kalsiy ionlari.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o50",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-12",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Laplas qonuniga köra sirt tarangligi bir xil bölsa, qaysi alveola puçayişga moyilroq?",
+   "options": [
+    {
+     "id": "q07-c38-12-a",
+     "text": "Radiusi katta alveola, çunki devori çözilgan"
+    },
+    {
+     "id": "q07-c38-12-b",
+     "text": "Radiusi katta alveola, çunki bosimi kiçik"
+    },
+    {
+     "id": "q07-c38-12-c",
+     "text": "Ikkalasi bir xil, çunki tarangligi teng"
+    },
+    {
+     "id": "q07-c38-12-d",
+     "text": "Radiusi kiçik alveola, çunki içki bosimi katta"
+    }
+   ],
+   "answerOptionId": "q07-c38-12-d",
+   "explanation": "P = 2T / r: radius qança kiçik bölsa, sirt tarangligi hosil qiladigan bosim şunça katta. Surfaktant kiçik alveolada zinçroq joylaşib, buni muvozanatlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o58",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-13",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Yangi tuğilganlar respirator distress sindromining asosiy sababi nima?",
+   "options": [
+    {
+     "id": "q07-c38-13-a",
+     "text": "Çala tuğilganda surfaktant yetişmasligi"
+    },
+    {
+     "id": "q07-c38-13-b",
+     "text": "Öpka kapillyarlarining tuğma kamligi"
+    },
+    {
+     "id": "q07-c38-13-c",
+     "text": "Bronxiolalarning silliq muşak spazmi"
+    },
+    {
+     "id": "q07-c38-13-d",
+     "text": "Diafragma nervi falaji"
+    }
+   ],
+   "answerOptionId": "q07-c38-13-a",
+   "explanation": "Surfaktant homiladorlikning 6–7-oyidan ajrala boşlaydi. Çala tuğilgan çaqaloqda u kam bölsa, öpka puçayişga katta odamnikidan 6–8 barobar moyil.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-14",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Tinç nafasda ventilyatsiyaga umumiy energiyaning taxminan qança qismi sarflanadi?",
+   "options": [
+    {
+     "id": "q07-c38-14-a",
+     "text": "3–5 %"
+    },
+    {
+     "id": "q07-c38-14-b",
+     "text": "15–20 %"
+    },
+    {
+     "id": "q07-c38-14-c",
+     "text": "30–40 %"
+    },
+    {
+     "id": "q07-c38-14-d",
+     "text": "0,1 % dan kam"
+    }
+   ],
+   "answerOptionId": "q07-c38-14-a",
+   "explanation": "Tinç nafasda nafas işi umumiy energiyaning atigi 3–5 % ini oladi; oğir jismoniy işda u 50 barobargaça oşişi mumkin.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o78",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-15",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Funksional qoldiq siğim (FRC) qaysi hajmlar yiğindisi?",
+   "options": [
+    {
+     "id": "q07-c38-15-a",
+     "text": "Nafas oliş zaxira hajmi + qoldiq hajm"
+    },
+    {
+     "id": "q07-c38-15-b",
+     "text": "Tiriklik siğimi + qoldiq hajm"
+    },
+    {
+     "id": "q07-c38-15-c",
+     "text": "Nafas hajmi + nafas oliş zaxira hajmi"
+    },
+    {
+     "id": "q07-c38-15-d",
+     "text": "Nafas çiqariş zaxira hajmi + qoldiq hajm"
+    }
+   ],
+   "answerOptionId": "q07-c38-15-d",
+   "explanation": "FRC = ERV + RV ≈ 1100 + 1200 = 2300 ml. Bu tinç nafas çiqarişdan keyin öpkada qoladigan havo.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o88",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-16",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Yoş erkakda tiriklik siğimi taxminan qança?",
+   "options": [
+    {
+     "id": "q07-c38-16-a",
+     "text": "~4600 ml"
+    },
+    {
+     "id": "q07-c38-16-b",
+     "text": "~2300 ml"
+    },
+    {
+     "id": "q07-c38-16-c",
+     "text": "~5800 ml"
+    },
+    {
+     "id": "q07-c38-16-d",
+     "text": "~3500 ml"
+    }
+   ],
+   "answerOptionId": "q07-c38-16-a",
+   "explanation": "VC = IRV + VT + ERV ≈ 3000 + 500 + 1100 = 4600 ml. TLC esa VC + RV ≈ 5800 ml.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o88",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-17",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Nima uçun funksional qoldiq siğimni oddiy spirometr bilan ölçab bölmaydi?",
+   "options": [
+    {
+     "id": "q07-c38-17-a",
+     "text": "Spirometr faqat nafas olişni yozadi"
+    },
+    {
+     "id": "q07-c38-17-b",
+     "text": "FRC nafas soniga boğliq"
+    },
+    {
+     "id": "q07-c38-17-c",
+     "text": "Uning tarkibidagi qoldiq hajmni spirometrga çiqarib bölmaydi"
+    },
+    {
+     "id": "q07-c38-17-d",
+     "text": "FRC faqat yotgan holatda ölçanadi"
+    }
+   ],
+   "answerOptionId": "q07-c38-17-c",
+   "explanation": "FRC ning yarmiga yaqini qoldiq hajm; u hatto eng kuçli nafas çiqarişda ham öpkada qoladi. Şuning uçun geliy bilan suyultiriş usuli qöllanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o93",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-18",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Nafas hajmi 500 ml, nafas soni daqiqasiga 12 bölsa, daqiqalik nafas hajmi qança?",
+   "options": [
+    {
+     "id": "q07-c38-18-a",
+     "text": "4,2 L/daq"
+    },
+    {
+     "id": "q07-c38-18-b",
+     "text": "12 L/daq"
+    },
+    {
+     "id": "q07-c38-18-c",
+     "text": "0,5 L/daq"
+    },
+    {
+     "id": "q07-c38-18-d",
+     "text": "6 L/daq"
+    }
+   ],
+   "answerOptionId": "q07-c38-18-d",
+   "explanation": "Daqiqalik nafas hajmi = nafas hajmi × nafas soni = 500 ml × 12 = 6000 ml/daq.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o104",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-19",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Nafas hajmi 500 ml, ölik böşliq 150 ml, nafas soni 12/daq bölsa, alveolyar ventilyatsiya qança?",
+   "options": [
+    {
+     "id": "q07-c38-19-a",
+     "text": "4200 ml/daq"
+    },
+    {
+     "id": "q07-c38-19-b",
+     "text": "3500 ml/daq"
+    },
+    {
+     "id": "q07-c38-19-c",
+     "text": "6000 ml/daq"
+    },
+    {
+     "id": "q07-c38-19-d",
+     "text": "1800 ml/daq"
+    }
+   ],
+   "answerOptionId": "q07-c38-19-a",
+   "explanation": "V̇A = nafas soni × (VT − VD) = 12 × (500 − 150) = 4200 ml/daq.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o123",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-20",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Nafas hajmi 150 ml gaça kamayib, nafas soni keskin oşsa, alveolyar ventilyatsiya qanday böladi?",
+   "options": [
+    {
+     "id": "q07-c38-20-a",
+     "text": "Nolga yaqin, çunki havo faqat ölik böşliqni töldiradi"
+    },
+    {
+     "id": "q07-c38-20-b",
+     "text": "Normal, çunki daqiqalik hajm saqlanadi"
+    },
+    {
+     "id": "q07-c38-20-c",
+     "text": "Faqat nafas soniga boğliq ravişda ortadi"
+    },
+    {
+     "id": "q07-c38-20-d",
+     "text": "Ikki barobar ortadi"
+    }
+   ],
+   "answerOptionId": "q07-c38-20-a",
+   "explanation": "VT ölik böşliqqa (~150 ml) teng bölsa, VT − VD ≈ 0. Sayoz va tez nafas qança tez bölmasin, alveolalarga yangi havo deyarli yetmaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o123",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-21",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Fiziologik ölik böşliq nimadan iborat?",
+   "options": [
+    {
+     "id": "q07-c38-21-a",
+     "text": "Anatomik ölik böşliq + qoldiq hajm"
+    },
+    {
+     "id": "q07-c38-21-b",
+     "text": "Anatomik ölik böşliq + qon bilan ta’minlanmaydigan alveolalar"
+    },
+    {
+     "id": "q07-c38-21-c",
+     "text": "Faqat işlamaydigan alveolalar"
+    },
+    {
+     "id": "q07-c38-21-d",
+     "text": "Faqat traxeya va bronxlar"
+    }
+   ],
+   "answerOptionId": "q07-c38-21-b",
+   "explanation": "Fiziologik ölik böşliq = anatomik + alveolyar ölik böşliq. Soğlom öpkada ular deyarli teng; kasallikda fiziologik ölik böşliq 10 barobargaça katta bölişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o120",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-22",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Normada havo oqimiga eng katta qarşilik qayerda?",
+   "options": [
+    {
+     "id": "q07-c38-22-a",
+     "text": "Respirator bronxiolalarda"
+    },
+    {
+     "id": "q07-c38-22-b",
+     "text": "Traxeyaga yaqin yirik bronx va bronxiolalarda"
+    },
+    {
+     "id": "q07-c38-22-c",
+     "text": "Terminal bronxiolalarda"
+    },
+    {
+     "id": "q07-c38-22-d",
+     "text": "Alveolyar yöllarda"
+    }
+   ],
+   "answerOptionId": "q07-c38-22-b",
+   "explanation": "Yirik bronxlar soni kam. ~65 000 terminal bronxiola parallel ulangani uçun ularning umumiy qarşiligi kiçik. Kasallikda esa mayda bronxiolalar ahamiyati ortadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o137",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-23",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Bronxiolalarni kengaytiruvçi asosiy modda qaysi?",
+   "options": [
+    {
+     "id": "q07-c38-23-a",
+     "text": "Gistamin"
+    },
+    {
+     "id": "q07-c38-23-b",
+     "text": "Adrenalin (β₂-retseptorlar orqali)"
+    },
+    {
+     "id": "q07-c38-23-c",
+     "text": "Atsetilxolin"
+    },
+    {
+     "id": "q07-c38-23-d",
+     "text": "Leykotriyenlar"
+    }
+   ],
+   "answerOptionId": "q07-c38-23-b",
+   "explanation": "Adrenalin β-adrenoretseptorlarni qözğatib bronxlarni kengaytiradi. Atsetilxolin, gistamin va leykotriyenlar bronxlarni toraytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o142",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-24",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Yötal refleksining töğri ketma-ketligi qaysi?",
+   "options": [
+    {
+     "id": "q07-c38-24-a",
+     "text": "Nafas çiqariladi → ovoz yoriği oçiladi → bosim manfiy böladi → havo kiradi"
+    },
+    {
+     "id": "q07-c38-24-b",
+     "text": "Tilçaq tuşadi → havo burundan çiqadi → ovoz yoriği yopiladi"
+    },
+    {
+     "id": "q07-c38-24-c",
+     "text": "~2,5 L nafas → ovoz yoriği yopiladi → bosim ≥100 mm sim. ust. → ovoz yoriği birdan oçiladi"
+    },
+    {
+     "id": "q07-c38-24-d",
+     "text": "Ovoz yoriği yopiladi → nafas olinadi → diafragma böşaşadi → havo sekin çiqadi"
+    }
+   ],
+   "answerOptionId": "q07-c38-24-c",
+   "explanation": "Afferent impulslar adaşgan nerv orqali uzunçoq miyaga boradi. Havo öpkada qamalib, yuqori bosimdan keyin portlab çiqadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o157",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-25",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Aksiriş refleksining afferent yöli qaysi nerv?",
+   "options": [
+    {
+     "id": "q07-c38-25-a",
+     "text": "Uç şoxli nerv (V juft)"
+    },
+    {
+     "id": "q07-c38-25-b",
+     "text": "Til-halqum nervi (IX juft)"
+    },
+    {
+     "id": "q07-c38-25-c",
+     "text": "Adaşgan nerv (X juft)"
+    },
+    {
+     "id": "q07-c38-25-d",
+     "text": "Yuz nervi (VII juft)"
+    }
+   ],
+   "answerOptionId": "q07-c38-25-a",
+   "explanation": "Aksiriş burun yöllaridan boşlanadi va afferent impulslar uç şoxli nerv orqali uzunçoq miyaga boradi; tilçaq tuşib, havo burundan çiqadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o162",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-26",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Diametri 1–5 mkm bölgan zarraçalar asosan qayerda uşlanadi?",
+   "options": [
+    {
+     "id": "q07-c38-26-a",
+     "text": "Burunda turbulent çöktiriş bilan"
+    },
+    {
+     "id": "q07-c38-26-b",
+     "text": "Mayda bronxiolalarda gravitatsion çökiş bilan"
+    },
+    {
+     "id": "q07-c38-26-c",
+     "text": "Alveolalarda diffuziya bilan"
+    },
+    {
+     "id": "q07-c38-26-d",
+     "text": "Umuman uşlanmay, çiqib ketadi"
+    }
+   ],
+   "answerOptionId": "q07-c38-26-b",
+   "explanation": "6 mkm dan katta zarraçalar burunda uşlanadi; 1–5 mkm lilar mayda bronxiolalarda çöqadi; 1 mkm dan kiçiklar diffuziya bilan alveolaga yetadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o169",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c38-27",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch38",
+   "stem": "Tovuş balandligi asosan nimaga boğliq?",
+   "options": [
+    {
+     "id": "q07-c38-27-a",
+     "text": "Ağiz böşliğining hajmiga"
+    },
+    {
+     "id": "q07-c38-27-b",
+     "text": "Ovoz boylamlarining tarangligiga"
+    },
+    {
+     "id": "q07-c38-27-c",
+     "text": "Burun yondoş böşliqlariga"
+    },
+    {
+     "id": "q07-c38-27-d",
+     "text": "Diafragmaning kuçiga"
+    }
+   ],
+   "answerOptionId": "q07-c38-27-b",
+   "explanation": "Tovuş balandligi asosan boylamlarning qança taranglaşganiga boğliq; boylam çetlarining massasi va yaqinlaşiş darajasi ham ta’sir qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch38",
+    "topicId": "07",
+    "blockId": "ch38-o180",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c39-01",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch39",
-   "stem": "Gipoksiyada öpka tomirlari qanday javob beradi?",
+   "stem": "Öpka arteriyasi devori aorta devoriga nisbatan qanday?",
    "options": [
     {
      "id": "q07-c39-01-a",
-     "text": "Faqat bronxial arteriyalar torayadi"
+     "text": "10 barobar qalin"
     },
     {
      "id": "q07-c39-01-b",
-     "text": "Kengayadi — tizimli tomirlar kabi"
+     "text": "Taxminan 3 barobar qalin"
     },
     {
      "id": "q07-c39-01-c",
-     "text": "Torayadi — qon yaxşi ventilyatsiyalangan alveolalarga yönaltiriladi"
+     "text": "Taxminan 3 barobar yupqa"
     },
     {
      "id": "q07-c39-01-d",
-     "text": "Özgarmaydi"
+     "text": "Bir xil qalinlikda"
     }
    ],
    "answerOptionId": "q07-c39-01-c",
-   "explanation": "Öpka tomirlarining gipoksik torayişi tizimli tomirlarnikiga teskari va V/Q mosligini yaxşilaydi.",
-   "difficulty": "medium",
+   "explanation": "Öpka arteriyasi devori aortanikining uçdan bir qismiça; tomirlar keng va oson çöziladi, şuning uçun komplayensi katta (~7 ml / mm sim. ust.).",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch39",
     "topicId": "07",
-    "blockId": "ch39-u3",
-    "printedPage": 475,
-    "pdfPage": 480,
-    "basis": "summary_uz"
+    "blockId": "ch39-o4",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c39-02",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch39",
-   "stem": "Öpka arteriyasidagi normal bosim qança?",
+   "stem": "Nima uçun çap qorinça çiqarişi öng qorinçanikidan 1–2 % köp?",
    "options": [
     {
      "id": "q07-c39-02-a",
-     "text": "Sistolik ~25, diastolik ~8, örtaça ~15 mm Hg"
+     "text": "Bronxial qon öpka venalari orqali çap bölmaçaga quyiladi"
     },
     {
      "id": "q07-c39-02-b",
-     "text": "Sistolik ~120, diastolik ~80 mm Hg"
+     "text": "Çap qorinça kattaroq bölgani uçun"
     },
     {
      "id": "q07-c39-02-c",
-     "text": "Örtaça ~40 mm Hg"
+     "text": "Öpkada qon hajmi oşgani uçun"
     },
     {
      "id": "q07-c39-02-d",
-     "text": "Örtaça ~2 mm Hg"
+     "text": "Koronar qon öng bölmaçaga quyilmagani uçun"
     }
    ],
    "answerOptionId": "q07-c39-02-a",
-   "explanation": "Öng qorinça sistolik bosimi ~25 mm Hg — çap qorinçaning 1/5 qismi.",
+   "explanation": "Bronxial arteriyalar orqali kelgan qon öpka töqimasini oziqlantirib, öpka venalariga quyiladi va çap bölmaçaga keladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch39",
     "topicId": "07",
-    "blockId": "ch39-u7",
-    "printedPage": 475,
-    "pdfPage": 480,
-    "basis": "summary_uz"
+    "blockId": "ch39-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c39-03",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch39",
-   "stem": "Öpka şişi rivojlanişi uçun kapillyar bosimi qaysi qiymatdan oşişi kerak?",
+   "stem": "Öpka arteriyasidagi normal bosim qança (mm sim. ust.)?",
    "options": [
     {
      "id": "q07-c39-03-a",
-     "text": "7 mm Hg dan"
+     "text": "120 / 80, örtaça 93"
     },
     {
      "id": "q07-c39-03-b",
-     "text": "Plazma onkotik bosimidan (~28 mm Hg)"
+     "text": "25 / 8, örtaça 15"
     },
     {
      "id": "q07-c39-03-c",
-     "text": "2 mm Hg dan"
+     "text": "25 / 0, örtaça 7"
     },
     {
      "id": "q07-c39-03-d",
-     "text": "100 mm Hg dan"
+     "text": "40 / 20, örtaça 30"
     }
    ],
    "answerOptionId": "q07-c39-03-b",
-   "explanation": "Öpka kapillyar bosimi ~7 mm Hg va interstitsiy manfiy bosimda; şiş uçun bosim ~28 mm Hg dan oşişi kerak.",
-   "difficulty": "hard",
+   "explanation": "Öpka arteriyasida sistolik ~25, diastolik ~8, örtaça ~15 mm sim. ust.; öpka kapillyarlarida ~7, çap bölmaçada ~2.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch39",
     "topicId": "07",
-    "blockId": "ch39-u3",
-    "printedPage": 475,
-    "pdfPage": 480,
-    "basis": "summary_uz"
+    "blockId": "ch39-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c39-04",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch39",
-   "stem": "Öpka arteriyasi pona (wedge) bosimi nimani aks ettiradi?",
+   "stem": "Öpka ponasimon bosimi nimani baholaş uçun ölçanadi?",
    "options": [
     {
      "id": "q07-c39-04-a",
-     "text": "Aortadagi bosimni"
+     "text": "Öpka arteriyasidagi sistolik bosimni"
     },
     {
      "id": "q07-c39-04-b",
-     "text": "Plevral bosimni"
+     "text": "Plevra bosimini"
     },
     {
      "id": "q07-c39-04-c",
-     "text": "Öng qorinça bosimini"
+     "text": "Öng bölmaça bosimini"
     },
     {
      "id": "q07-c39-04-d",
@@ -368,814 +1106,4298 @@
     }
    ],
    "answerOptionId": "q07-c39-04-d",
-   "explanation": "Kateter tarmoqqa tiqilganda oqim töxtaydi, ölçangan bosim (~5 mm Hg) çap bölmaça bosimidan atigi 2–3 mm Hg yuqori.",
+   "explanation": "Kateter öpka arteriyasining mayda tarmoğiga tiqilganda oqim töxtaydi va ölçangan bosim çap bölmaça bosimidan atigi 2–3 mm sim. ust. yuqori böladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch39",
     "topicId": "07",
-    "blockId": "ch39-u8",
-    "printedPage": 475,
-    "pdfPage": 480,
-    "basis": "summary_uz"
+    "blockId": "ch39-o18",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c39-05",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch39",
-   "stem": "Nima uçun çap qorinça çiqarişi öng qorinçanikidan 1–2% köp?",
+   "stem": "Öpkada taxminan qança qon bor?",
    "options": [
     {
      "id": "q07-c39-05-a",
-     "text": "Bronxial arteriyalar qoni öpka venalari orqali çap bölmaçaga quyiladi"
+     "text": "~450 ml (umumiy qonning ~9 %)"
     },
     {
      "id": "q07-c39-05-b",
-     "text": "Öpkada qon hosil böladi"
+     "text": "~1500 ml (umumiy qonning ~30 %)"
     },
     {
      "id": "q07-c39-05-c",
-     "text": "Çap qorinça kattaroq"
+     "text": "~70 ml (umumiy qonning ~1 %)"
     },
     {
      "id": "q07-c39-05-d",
-     "text": "Koronar venalar çap bölmaçaga quyiladi"
+     "text": "~250 ml (umumiy qonning ~5 %)"
     }
    ],
    "answerOptionId": "q07-c39-05-a",
-   "explanation": "Bronxial aylaniş (yurak hajmining 1–2%) qoni öng bölmaçaga emas, öpka venalari orqali çap bölmaçaga qaytadi.",
-   "difficulty": "hard",
+   "explanation": "Öpkada ~450 ml qon bor; uning ~70 ml i kapillyarlarda, qolgani arteriya va venalarda.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch39",
     "topicId": "07",
-    "blockId": "ch39-u5",
-    "printedPage": 475,
-    "pdfPage": 480,
-    "basis": "summary_uz"
+    "blockId": "ch39-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-06",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Alveolada O₂ kamayganda yonidagi öpka tomirlari qanday özgaradi?",
+   "options": [
+    {
+     "id": "q07-c39-06-a",
+     "text": "Kengayadi va qon oqimi ortadi"
+    },
+    {
+     "id": "q07-c39-06-b",
+     "text": "Kengayadi, lekin qon oqimi kamayadi"
+    },
+    {
+     "id": "q07-c39-06-c",
+     "text": "Torayadi va qon yaxşi ventilyatsiyalangan joylarga yönaladi"
+    },
+    {
+     "id": "q07-c39-06-d",
+     "text": "Özgarmaydi"
+    }
+   ],
+   "answerOptionId": "q07-c39-06-c",
+   "explanation": "Gipoksik vazokonstriksiya katta qon aylanişidagiga teskari: u qon oqimini alveolalardagi O₂ ga mos taqsimlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o31",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-07",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Gipoksik vazokonstriksiyaning taxminiy hujayra mexanizmi qaysi?",
+   "options": [
+    {
+     "id": "q07-c39-07-a",
+     "text": "NO ajralişi ortadi → cGMP ortadi → qisqariş"
+    },
+    {
+     "id": "q07-c39-07-b",
+     "text": "K⁺ kanallari oçiladi → giperpolyarizatsiya → qisqariş"
+    },
+    {
+     "id": "q07-c39-07-c",
+     "text": "Atsetilxolin ajralişi ortadi → M₃ retseptorlari qözğaladi"
+    },
+    {
+     "id": "q07-c39-07-d",
+     "text": "O₂ ga sezgir K⁺ kanallari töşiladi → depolyarizatsiya → Ca²⁺ kiradi"
+    }
+   ],
+   "answerOptionId": "q07-c39-07-d",
+   "explanation": "Past PO₂ silliq muşakdagi O₂ ga sezgir kaliy kanallarini yopadi, membrana depolyarizatsiyalanadi, kalsiy kanallari oçiladi va tomir qisqaradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o31",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-08",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Baland toğda butun öpkada alveolyar O₂ past bölsa, nima rivojlanadi?",
+   "options": [
+    {
+     "id": "q07-c39-08-a",
+     "text": "Bronxial arteriyalarning torayişi"
+    },
+    {
+     "id": "q07-c39-08-b",
+     "text": "Çap qorinça gipertrofiyasi"
+    },
+    {
+     "id": "q07-c39-08-c",
+     "text": "Öpka gipertenziyasi va öng qorinça gipertrofiyasi"
+    },
+    {
+     "id": "q07-c39-08-d",
+     "text": "Öpka arteriyasi bosimining pasayişi"
+    }
+   ],
+   "answerOptionId": "q07-c39-08-c",
+   "explanation": "Hamma öpka tomirlari torayganda öpka tomirlari qarşiligi ortadi; öng qorinça yuklamasi kuçayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o31",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-09",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Normal tik turgan odamda öpka uçida qaysi qon oqimi zonasi bor?",
+   "options": [
+    {
+     "id": "q07-c39-09-a",
+     "text": "2-zona — qon faqat sistolada oqadi"
+    },
+    {
+     "id": "q07-c39-09-b",
+     "text": "3-zona — qon doimiy oqadi"
+    },
+    {
+     "id": "q07-c39-09-c",
+     "text": "1-zona — qon umuman oqmaydi"
+    },
+    {
+     "id": "q07-c39-09-d",
+     "text": "Hiç bir zona yöq"
+    }
+   ],
+   "answerOptionId": "q07-c39-09-a",
+   "explanation": "Öpka uçida sistolik bosim 25 − 15 = 10 mm sim. ust., bu alveola bosimidan yuqori; diastolada esa qon kötarila olmaydi. Normada faqat 2- va 3-zonalar bor.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o51",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-10",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Qaysi holatda öpka uçida 1-zona paydo bölişi mumkin?",
+   "options": [
+    {
+     "id": "q07-c39-10-a",
+     "text": "Çap yurak yetişmovçiligida"
+    },
+    {
+     "id": "q07-c39-10-b",
+     "text": "Odam yotgan holatda"
+    },
+    {
+     "id": "q07-c39-10-c",
+     "text": "Kuçli qon yöqotişdan keyin yoki musbat bosim ostida nafas olinganda"
+    },
+    {
+     "id": "q07-c39-10-d",
+     "text": "Jismoniy yuklamada"
+    }
+   ],
+   "answerOptionId": "q07-c39-10-c",
+   "explanation": "1-zona öpka arteriyasidagi sistolik bosim juda past yoki alveola bosimi juda yuqori bölganda hosil böladi; bu alveolalar alveolyar ölik böşliqqa aylanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o51",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-11",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Odam yotganda öpka qaysi zonada böladi?",
+   "options": [
+    {
+     "id": "q07-c39-11-a",
+     "text": "Butun öpka 2-zonada"
+    },
+    {
+     "id": "q07-c39-11-b",
+     "text": "Butun öpka 3-zonada"
+    },
+    {
+     "id": "q07-c39-11-c",
+     "text": "Butun öpka 1-zonada"
+    },
+    {
+     "id": "q07-c39-11-d",
+     "text": "Uçlari 1-zonada, qolgani 3-zonada"
+    }
+   ],
+   "answerOptionId": "q07-c39-11-b",
+   "explanation": "Yotganda öpkaning hiç bir qismi yurakdan bir neça santimetrdan yuqori emas, şuning uçun qon hamma joyda doimiy oqadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o51",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-12",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Jismoniy işda öpka qon oqimi 4–7 barobar ortsa ham öpka arteriyasi bosimi nega oz kötariladi?",
+   "options": [
+    {
+     "id": "q07-c39-12-a",
+     "text": "Öng qorinça qisqariş kuçi kamayadi"
+    },
+    {
+     "id": "q07-c39-12-b",
+     "text": "Bronxial arteriyalar qonni öziga oladi"
+    },
+    {
+     "id": "q07-c39-12-c",
+     "text": "Öpka venalari torayadi"
+    },
+    {
+     "id": "q07-c39-12-d",
+     "text": "Yöpiq kapillyarlar oçiladi va hamma kapillyarlar kengayadi"
+    }
+   ],
+   "answerOptionId": "q07-c39-12-d",
+   "explanation": "Rekrutlaş va distenziya öpka tomirlari qarşiligini şunçalik kamaytiradiki, bosim deyarli kötarilmaydi; bu öng yurakni tejaydi va öpka şişidan saqlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o63",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-13",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Çap bölmaça bosimi qaysi darajadan oşgandan keyin öpka arteriyasi bosimi deyarli şunça oşa boşlaydi?",
+   "options": [
+    {
+     "id": "q07-c39-13-a",
+     "text": "~50 mm sim. ust."
+    },
+    {
+     "id": "q07-c39-13-b",
+     "text": "~2 mm sim. ust."
+    },
+    {
+     "id": "q07-c39-13-c",
+     "text": "~7–8 mm sim. ust."
+    },
+    {
+     "id": "q07-c39-13-d",
+     "text": "~30 mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q07-c39-13-c",
+   "explanation": "7–8 mm sim. ust. gaça ta’sir kam; undan keyingi har qanday ortiş öpka arteriyasi va kapillyar bosimini deyarli şunça oşiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o71",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-14",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Yurak çiqarişi normal bölganda qon öpka kapillyaridan taxminan qança vaqtda ötadi?",
+   "options": [
+    {
+     "id": "q07-c39-14-a",
+     "text": "~0,05 soniya"
+    },
+    {
+     "id": "q07-c39-14-b",
+     "text": "~3 soniya"
+    },
+    {
+     "id": "q07-c39-14-c",
+     "text": "~0,8 soniya"
+    },
+    {
+     "id": "q07-c39-14-d",
+     "text": "~8 soniya"
+    }
+   ],
+   "answerOptionId": "q07-c39-14-c",
+   "explanation": "Normada ~0,8 s; yurak çiqarişi oşganda ~0,3 s gaça qisqaradi, qöşimça kapillyarlar oçilgani uçun bundan ham qisqarmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o75",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-15",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Öpka interstitsiy suyuqligining kolloid-osmotik bosimi taxminan qança?",
+   "options": [
+    {
+     "id": "q07-c39-15-a",
+     "text": "~3 mm sim. ust."
+    },
+    {
+     "id": "q07-c39-15-b",
+     "text": "~40 mm sim. ust."
+    },
+    {
+     "id": "q07-c39-15-c",
+     "text": "~14 mm sim. ust."
+    },
+    {
+     "id": "q07-c39-15-d",
+     "text": "~28 mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q07-c39-15-c",
+   "explanation": "Öpka kapillyarlari oqsilni köproq ötkazadi, şuning uçun interstitsiy kolloid-osmotik bosimi ~14 mm sim. ust. — köp periferik töqimalardagidan ikki barobardan köp.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-16",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Öpka kapillyarida sof filtratsiya bosimi qança va u qanday hosil böladi?",
+   "options": [
+    {
+     "id": "q07-c39-16-a",
+     "text": "+10 mm sim. ust.: taşqariga 38, içkariga 28"
+    },
+    {
+     "id": "q07-c39-16-b",
+     "text": "−1 mm sim. ust.: taşqariga 27, içkariga 28"
+    },
+    {
+     "id": "q07-c39-16-c",
+     "text": "0: kuçlar töliq muvozanatlaşgan"
+    },
+    {
+     "id": "q07-c39-16-d",
+     "text": "+1 mm sim. ust.: taşqariga 7 + 14 + 8 = 29, içkariga 28"
+    }
+   ],
+   "answerOptionId": "q07-c39-16-d",
+   "explanation": "Kapillyar bosimi 7, interstitsiy onkotik bosimi 14, interstitsiy manfiy bosimi 8 — jami 29; plazma onkotik bosimi 28. Kiçik filtratsiyani limfa olib ketadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o82",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-17",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Öpka şişining eng köp uçraydigan sababi qaysi?",
+   "options": [
+    {
+     "id": "q07-c39-17-a",
+     "text": "Bronxial astma"
+    },
+    {
+     "id": "q07-c39-17-b",
+     "text": "Gipoventilyatsiya"
+    },
+    {
+     "id": "q07-c39-17-c",
+     "text": "Çap yurak yetişmovçiligi yoki mitral klapan kasalligi"
+    },
+    {
+     "id": "q07-c39-17-d",
+     "text": "Öng yurak yetişmovçiligi"
+    }
+   ],
+   "answerOptionId": "q07-c39-17-c",
+   "explanation": "Çap yurak yetişmovçiligi va mitral kasallikda öpka venalari va kapillyarlarida bosim keskin oşadi. Ikkinçi asosiy sabab — kapillyar membranasining şikastlanişi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o93",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-18",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Odamda öpka şişiga qarşi ötkir xavfsizlik zaxirasi taxminan qança?",
+   "options": [
+    {
+     "id": "q07-c39-18-a",
+     "text": "~45 mm sim. ust."
+    },
+    {
+     "id": "q07-c39-18-b",
+     "text": "~21 mm sim. ust."
+    },
+    {
+     "id": "q07-c39-18-c",
+     "text": "~7 mm sim. ust."
+    },
+    {
+     "id": "q07-c39-18-d",
+     "text": "~28 mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q07-c39-18-b",
+   "explanation": "Sezilarli şiş uçun kapillyar bosimi normadagi 7 dan plazma onkotik bosimiga (~28) yetişi kerak: 28 − 7 = 21 mm sim. ust.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o97",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-19",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Surunkali mitral stenozda kapillyar bosimi 40–45 mm sim. ust. bölsa ham ölimga olib keluvçi öpka şişi bölmasligi mumkin. Sababi?",
+   "options": [
+    {
+     "id": "q07-c39-19-a",
+     "text": "Alveola epiteliysi qalinlaşadi"
+    },
+    {
+     "id": "q07-c39-19-b",
+     "text": "Öpka kapillyarlari yopiladi"
+    },
+    {
+     "id": "q07-c39-19-c",
+     "text": "Limfa tomirlari kengayib, suyuqlik olib ketiş 10 barobargaça ortadi"
+    },
+    {
+     "id": "q07-c39-19-d",
+     "text": "Plazma onkotik bosimi ikki barobar oşadi"
+    }
+   ],
+   "answerOptionId": "q07-c39-19-c",
+   "explanation": "Kapillyar bosimi kamida 2 hafta yuqori tursa, limfa tomirlari keskin kengayadi va öpka şişga çidamliroq böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o97",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-20",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Normal plevra böşliğida manfiy bosimning asosiy sababi nima?",
+   "options": [
+    {
+     "id": "q07-c39-20-a",
+     "text": "Surfaktant ta’siri"
+    },
+    {
+     "id": "q07-c39-20-b",
+     "text": "Limfa tomirlarining suyuqlikni sörib olişi"
+    },
+    {
+     "id": "q07-c39-20-c",
+     "text": "Öpka arteriyasidagi past bosim"
+    },
+    {
+     "id": "q07-c39-20-d",
+     "text": "Diafragmaning doimiy qisqarişi"
+    }
+   ],
+   "answerOptionId": "q07-c39-20-b",
+   "explanation": "Limfa tomirlari plevra böşliğidan suyuqlikni doimo sörib, ~−7 mm sim. ust. bosim hosil qiladi; bu öpkaning puçayiş bosimidan (−4) köproq manfiy.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o112",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c39-21",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch39",
+   "stem": "Quyidagilardan qaysi biri plevra böşliğiga suyuqlik yiğilişining (gidrotoraks) sababi emas?",
+   "options": [
+    {
+     "id": "q07-c39-21-a",
+     "text": "Yurak yetişmovçiligi"
+    },
+    {
+     "id": "q07-c39-21-b",
+     "text": "Limfa oqimining töşilişi"
+    },
+    {
+     "id": "q07-c39-21-c",
+     "text": "Plevra yalliğlanişi"
+    },
+    {
+     "id": "q07-c39-21-d",
+     "text": "Plazma kolloid-osmotik bosimining oşişi"
+    }
+   ],
+   "answerOptionId": "q07-c39-21-d",
+   "explanation": "Aksinça, plazma kolloid-osmotik bosimining keskin kamayişi suyuqlik sizişini oşiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch39",
+    "topicId": "07",
+    "blockId": "ch39-o115",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c40-01",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch40",
-   "stem": "CO₂ suvda O₂ ga nisbatan neça marta köp eriydi?",
+   "stem": "Dengiz sathida quruq havodagi O₂ ning parsial bosimi taxminan qança?",
    "options": [
     {
      "id": "q07-c40-01-a",
-     "text": "~2 marta"
+     "text": "~104 mm sim. ust."
     },
     {
      "id": "q07-c40-01-b",
-     "text": "Teng eriydi"
+     "text": "~600 mm sim. ust."
     },
     {
      "id": "q07-c40-01-c",
-     "text": "~200 marta"
+     "text": "~47 mm sim. ust."
     },
     {
      "id": "q07-c40-01-d",
-     "text": "~20 marta"
+     "text": "~160 mm sim. ust."
     }
    ],
    "answerOptionId": "q07-c40-01-d",
-   "explanation": "CO₂ eruvçanlik koeffitsienti 0,57, O₂ niki 0,024 — ~20 marta köp.",
-   "difficulty": "medium",
+   "explanation": "760 × 0,21 ≈ 160 mm sim. ust. Azotniki 760 × 0,79 ≈ 600 mm sim. ust.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch40",
     "topicId": "07",
-    "blockId": "ch40-u8",
-    "printedPage": 483,
-    "pdfPage": 488,
-    "basis": "summary_uz"
+    "blockId": "ch40-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c40-02",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch40",
-   "stem": "Tana haroratida (37°C) suv buğining bosimi qança?",
+   "stem": "Nima uçun bir xil konsentratsiyada CO₂ ning parsial bosimi O₂ nikidan ançagina past?",
    "options": [
     {
      "id": "q07-c40-02-a",
-     "text": "47 mm Hg"
+     "text": "CO₂ ning suvda eruvçanligi O₂ nikidan 20 barobardan köp"
     },
     {
      "id": "q07-c40-02-b",
-     "text": "760 mm Hg"
+     "text": "CO₂ ning molekulyar massasi kiçik"
     },
     {
      "id": "q07-c40-02-c",
-     "text": "5 mm Hg"
+     "text": "CO₂ gemoglobinga birikmaydi"
     },
     {
      "id": "q07-c40-02-d",
-     "text": "104 mm Hg"
+     "text": "CO₂ suvdan itariladi"
     }
    ],
    "answerOptionId": "q07-c40-02-a",
-   "explanation": "Töliq namlangan havoda PH₂O = 47 mm Hg; u faqat haroratga boğliq.",
-   "difficulty": "easy",
+   "explanation": "Genri qonuniga köra parsial bosim = konsentratsiya / eruvçanlik. Eruvçanlik koeffitsienti: CO₂ 0,57, O₂ 0,024.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch40",
     "topicId": "07",
-    "blockId": "ch40-u12",
-    "printedPage": 483,
-    "pdfPage": 488,
-    "basis": "summary_uz"
+    "blockId": "ch40-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c40-03",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch40",
-   "stem": "Alveola havosidagi PO₂ normal holda qança?",
+   "stem": "Tana haroratida (37 °C) suv buği bosimi qança?",
    "options": [
     {
      "id": "q07-c40-03-a",
-     "text": "~159 mm Hg"
+     "text": "760 mm sim. ust."
     },
     {
      "id": "q07-c40-03-b",
-     "text": "~40 mm Hg"
+     "text": "5 mm sim. ust."
     },
     {
      "id": "q07-c40-03-c",
-     "text": "~760 mm Hg"
+     "text": "104 mm sim. ust."
     },
     {
      "id": "q07-c40-03-d",
-     "text": "~104 mm Hg"
+     "text": "47 mm sim. ust."
     }
    ],
    "answerOptionId": "q07-c40-03-d",
-   "explanation": "Atmosferada PO₂ 159, namlangan havoda 149, alveolada 104, çiqarilgan havoda 120 mm Hg.",
-   "difficulty": "medium",
+   "explanation": "Suv buği bosimi faqat haroratga boğliq: 0 °C da 5, 37 °C da 47, 100 °C da 760 mm sim. ust.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch40",
     "topicId": "07",
-    "blockId": "ch40-u20",
-    "printedPage": 483,
-    "pdfPage": 488,
-    "basis": "summary_uz"
+    "blockId": "ch40-o23",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c40-04",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch40",
-   "stem": "Quyidagilardan qaysi biri alveola havosining atmosfera havosidan farq qiliş sababi EMAS?",
+   "stem": "Diffuziya tezligi qaysi omilga teskari proporsional?",
    "options": [
     {
      "id": "q07-c40-04-a",
-     "text": "Quruq havo alveolaga yetgunça namlanadi"
+     "text": "Gazning eruvçanligiga"
     },
     {
      "id": "q07-c40-04-b",
-     "text": "O₂ doimo qonga yutiladi"
+     "text": "Diffuziya yuzasiga"
     },
     {
      "id": "q07-c40-04-c",
-     "text": "Har nafasda alveola havosi faqat qisman yangilanadi"
+     "text": "Bosim farqiga"
     },
     {
      "id": "q07-c40-04-d",
-     "text": "Alveolada azot qonga faol söriladi"
+     "text": "Diffuziya masofasiga (membrana qalinligiga)"
     }
    ],
    "answerOptionId": "q07-c40-04-d",
-   "explanation": "Tört sabab: qisman yangilaniş, O₂ yutilişi, CO₂ ajralişi va havoning namlanişi. Azot faol sörilmaydi.",
+   "explanation": "D ∝ ΔP × A × S / (d × √MW): masofa va molekulyar massaning kvadrat ildizi kattalaşsa, diffuziya sekinlaşadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch40",
     "topicId": "07",
-    "blockId": "ch40-u21",
-    "printedPage": 483,
-    "pdfPage": 488,
-    "basis": "summary_uz"
+    "blockId": "ch40-o27",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c40-05",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch40",
-   "stem": "Gaz almaşinuvi samaradorligining asosiy omili nima?",
+   "stem": "Normal alveolyar havoda PO₂ va PCO₂ qança (mm sim. ust.)?",
    "options": [
     {
      "id": "q07-c40-05-a",
-     "text": "Faqat nafas çastotasi"
+     "text": "PO₂ 159, PCO₂ 0,3"
     },
     {
      "id": "q07-c40-05-b",
-     "text": "Har bir alveolada ventilyatsiya va perfuziya nisbatining (V̇A/Q̇) mosligi"
+     "text": "PO₂ 104, PCO₂ 40"
     },
     {
      "id": "q07-c40-05-c",
-     "text": "Plevral bosim"
+     "text": "PO₂ 120, PCO₂ 27"
     },
     {
      "id": "q07-c40-05-d",
-     "text": "Faqat gemoglobin miqdori"
+     "text": "PO₂ 40, PCO₂ 45"
     }
    ],
    "answerOptionId": "q07-c40-05-b",
-   "explanation": "Diffuziyani bosim farqi, yuza, qalinlik va diffuziya koeffitsienti belgilaydi, lekin samaradorlik asosan V̇A/Q̇ mosligiga boğliq.",
-   "difficulty": "hard",
+   "explanation": "Alveolyar havo: PO₂ 104, PCO₂ 40. Çiqarilgan havo: PO₂ ~120, PCO₂ ~27, çunki unga ölik böşliq havosi aralaşadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch40",
     "topicId": "07",
-    "blockId": "ch40-u3",
-    "printedPage": 483,
-    "pdfPage": 488,
-    "basis": "summary_uz"
+    "blockId": "ch40-o35",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-06",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Nafas yöllarida havo namlanganda nima özgaradi?",
+   "options": [
+    {
+     "id": "q07-c40-06-a",
+     "text": "Umumiy bosim 807 mm sim. ust. gaça kötariladi"
+    },
+    {
+     "id": "q07-c40-06-b",
+     "text": "Suv buği boşqa gazlarni suyultiradi; PO₂ 159 dan 149 gaça tuşadi"
+    },
+    {
+     "id": "q07-c40-06-c",
+     "text": "PO₂ özgarmaydi, faqat PN₂ kamayadi"
+    },
+    {
+     "id": "q07-c40-06-d",
+     "text": "PCO₂ 40 gaça kötariladi"
+    }
+   ],
+   "answerOptionId": "q07-c40-06-b",
+   "explanation": "Alveoladagi umumiy bosim 760 dan oşa olmaydi, şuning uçun 47 mm sim. ust. suv buği boşqa gazlarning parsial bosimini kamaytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o41",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-07",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Nima uçun har nafasda alveola havosining atigi ~1/7 qismi yangilanadi?",
+   "options": [
+    {
+     "id": "q07-c40-07-a",
+     "text": "Nafas hajmining 6/7 qismi qonga sörilgani uçun"
+    },
+    {
+     "id": "q07-c40-07-b",
+     "text": "FRC ~2300 ml, har nafasda esa faqat ~350 ml yangi havo kiradi"
+    },
+    {
+     "id": "q07-c40-07-c",
+     "text": "Alveolalar faqat har 7-nafasda oçiladi"
+    },
+    {
+     "id": "q07-c40-07-d",
+     "text": "Ölik böşliq FRC dan katta bölgani uçun"
+    }
+   ],
+   "answerOptionId": "q07-c40-07-b",
+   "explanation": "350 / 2300 ≈ 1/7. Bu sekin yangilaniş qon gazlarining keskin özgarişiga yöl qöymaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o46",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-08",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Dengiz sathida oddiy havo bilan nafas olinganda alveolyar PO₂ eng köpi bilan qançagaça kötarila oladi?",
+   "options": [
+    {
+     "id": "q07-c40-08-a",
+     "text": "760 mm sim. ust."
+    },
+    {
+     "id": "q07-c40-08-b",
+     "text": "149 mm sim. ust."
+    },
+    {
+     "id": "q07-c40-08-c",
+     "text": "160 mm sim. ust."
+    },
+    {
+     "id": "q07-c40-08-d",
+     "text": "104 mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q07-c40-08-b",
+   "explanation": "149 mm sim. ust. — namlangan havodagi maksimal PO₂; ventilyatsiya qança oşmasin, alveolyar PO₂ undan oşa olmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-09",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Alveolyar ventilyatsiya ikki barobar oşsa (CO₂ hosil bölişi özgarmasa), alveolyar PCO₂ qanday özgaradi?",
+   "options": [
+    {
+     "id": "q07-c40-09-a",
+     "text": "Nolga tuşadi"
+    },
+    {
+     "id": "q07-c40-09-b",
+     "text": "Ikki barobar oşadi"
+    },
+    {
+     "id": "q07-c40-09-c",
+     "text": "Taxminan ikki barobar kamayadi"
+    },
+    {
+     "id": "q07-c40-09-d",
+     "text": "Özgarmaydi"
+    }
+   ],
+   "answerOptionId": "q07-c40-09-c",
+   "explanation": "Alveolyar PCO₂ CO₂ çiqarilişi tezligiga töğri, alveolyar ventilyatsiyaga teskari proporsional.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-10",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Alveolyar gaz tenglamasiga köra PIO₂ = 150, PACO₂ = 40, R = 0,8 bölsa, PAO₂ qança?",
+   "options": [
+    {
+     "id": "q07-c40-10-a",
+     "text": "110 mm sim. ust."
+    },
+    {
+     "id": "q07-c40-10-b",
+     "text": "140 mm sim. ust."
+    },
+    {
+     "id": "q07-c40-10-c",
+     "text": "100 mm sim. ust."
+    },
+    {
+     "id": "q07-c40-10-d",
+     "text": "118 mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q07-c40-10-c",
+   "explanation": "PAO₂ = PIO₂ − PACO₂ / R = 150 − 40 / 0,8 = 150 − 50 = 100 mm sim. ust.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-11",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Respirator membrananing örtaça qalinligi taxminan qança?",
+   "options": [
+    {
+     "id": "q07-c40-11-a",
+     "text": "~0,6 mkm"
+    },
+    {
+     "id": "q07-c40-11-b",
+     "text": "~60 mkm"
+    },
+    {
+     "id": "q07-c40-11-c",
+     "text": "~0,01 mkm"
+    },
+    {
+     "id": "q07-c40-11-d",
+     "text": "~6 mkm"
+    }
+   ],
+   "answerOptionId": "q07-c40-11-a",
+   "explanation": "Membrana qalinligi ba’zi joylarda 0,2 mkm, örtaça ~0,6 mkm; umumiy yuzasi ~70 m².",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o78",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-12",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Emfizemada diffuziyaning buzilişiga asosiy sabab nima?",
+   "options": [
+    {
+     "id": "q07-c40-12-a",
+     "text": "Membrana 10 barobar qalinlaşadi"
+    },
+    {
+     "id": "q07-c40-12-b",
+     "text": "Alveolyar PO₂ oşib ketadi"
+    },
+    {
+     "id": "q07-c40-12-c",
+     "text": "Alveola devorlari yemirilib, membrana yuzasi keskin kamayadi"
+    },
+    {
+     "id": "q07-c40-12-d",
+     "text": "CO₂ ning eruvçanligi kamayadi"
+    }
+   ],
+   "answerOptionId": "q07-c40-12-c",
+   "explanation": "Emfizemada alveolalar qöşilib ketadi va umumiy yuza ba’zan 5 barobar kamayadi; yuza 1/3–1/4 gaça tuşsa, tinç holatda ham almaşinuv buziladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o85",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-13",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Bir xil bosim farqida CO₂ kisloroddan taxminan neça barobar tez diffuziyalanadi?",
+   "options": [
+    {
+     "id": "q07-c40-13-a",
+     "text": "~200 barobar"
+    },
+    {
+     "id": "q07-c40-13-b",
+     "text": "~2 barobar"
+    },
+    {
+     "id": "q07-c40-13-c",
+     "text": "~20 barobar"
+    },
+    {
+     "id": "q07-c40-13-d",
+     "text": "Bir xil tezlikda"
+    }
+   ],
+   "answerOptionId": "q07-c40-13-c",
+   "explanation": "CO₂ ning diffuziya koeffitsienti O₂ nikidan ~20 barobar katta, asosan yuqori eruvçanligi tufayli.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o85",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-14",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Yoş erkakda tinç holatda O₂ uçun diffuziya siğimi qança?",
+   "options": [
+    {
+     "id": "q07-c40-14-a",
+     "text": "~21 ml/daq/mm sim. ust."
+    },
+    {
+     "id": "q07-c40-14-b",
+     "text": "~65 ml/daq/mm sim. ust."
+    },
+    {
+     "id": "q07-c40-14-c",
+     "text": "~5 ml/daq/mm sim. ust."
+    },
+    {
+     "id": "q07-c40-14-d",
+     "text": "~400 ml/daq/mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q07-c40-14-a",
+   "explanation": "Tinç holatda ~21; örtaça bosim farqi ~11 mm sim. ust. bölganda 11 × 21 ≈ 230 ml O₂/daq. Jismoniy işda ~65 gaça ortadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o97",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-15",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Nima uçun diffuziya siğimi is gazi (CO) bilan ölçanadi?",
+   "options": [
+    {
+     "id": "q07-c40-15-a",
+     "text": "Gemoglobin CO ni tez biriktirgani uçun qondagi CO bosimi deyarli nol bölib qoladi"
+    },
+    {
+     "id": "q07-c40-15-b",
+     "text": "CO O₂ dan 20 barobar tez diffuziyalanadi"
+    },
+    {
+     "id": "q07-c40-15-c",
+     "text": "CO gemoglobinga umuman birikmaydi"
+    },
+    {
+     "id": "q07-c40-15-d",
+     "text": "CO faqat plazmada eriydi"
+    }
+   ],
+   "answerOptionId": "q07-c40-15-a",
+   "explanation": "Qondagi CO bosimi nolga yaqin, demak membranadagi bosim farqi alveolyar PCO ga teng. O₂ siğimi = CO siğimi × 1,23.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o108",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-16",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Normal şaroitda O₂ almaşinuvi qanday tur hisoblanadi va nima uçun?",
+   "options": [
+    {
+     "id": "q07-c40-16-a",
+     "text": "Diffuziya bilan çeklangan — CO kabi gemoglobinga kuçli birikadi"
+    },
+    {
+     "id": "q07-c40-16-b",
+     "text": "Hiç qanday çeklovsiz — membranadan ötmaydi"
+    },
+    {
+     "id": "q07-c40-16-c",
+     "text": "Diffuziya bilan çeklangan — O₂ kapillyar oxirigaça tenglaşmaydi"
+    },
+    {
+     "id": "q07-c40-16-d",
+     "text": "Perfuziya bilan çeklangan — O₂ kapillyarning ~1/3 qismida töliq tenglaşadi"
+    }
+   ],
+   "answerOptionId": "q07-c40-16-d",
+   "explanation": "Normada O₂ va CO₂ tez tenglaşadi, qöşimça almaşinuv faqat qon oqimini oşiriş bilan mumkin. Fibroz yoki baland toğda O₂ diffuziya bilan çeklanişi mumkin.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o114",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-17",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Ventilyatsiyalanmaydigan, lekin qon oladigan alveolada (V̇A/Q̇ = 0) PO₂ va PCO₂ qança böladi?",
+   "options": [
+    {
+     "id": "q07-c40-17-a",
+     "text": "PO₂ 40, PCO₂ 45 — venoz qon kabi"
+    },
+    {
+     "id": "q07-c40-17-b",
+     "text": "PO₂ 0, PCO₂ 0"
+    },
+    {
+     "id": "q07-c40-17-c",
+     "text": "PO₂ 104, PCO₂ 40 — normal alveola kabi"
+    },
+    {
+     "id": "q07-c40-17-d",
+     "text": "PO₂ 149, PCO₂ 0 — namlangan havo kabi"
+    }
+   ],
+   "answerOptionId": "q07-c40-17-a",
+   "explanation": "Ventilyatsiya yöq bölganda alveola havosi kapillyardagi venoz qon bilan muvozanatga keladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o123",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-18",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Qon bilan ta’minlanmaydigan, lekin ventilyatsiyalanadigan alveolada (V̇A/Q̇ = ∞) gazlar qanday?",
+   "options": [
+    {
+     "id": "q07-c40-18-a",
+     "text": "PO₂ 104, PCO₂ 40"
+    },
+    {
+     "id": "q07-c40-18-b",
+     "text": "PO₂ 95, PCO₂ 40"
+    },
+    {
+     "id": "q07-c40-18-c",
+     "text": "PO₂ 149, PCO₂ 0 — namlangan nafas havosi kabi"
+    },
+    {
+     "id": "q07-c40-18-d",
+     "text": "PO₂ 40, PCO₂ 45"
+    }
+   ],
+   "answerOptionId": "q07-c40-18-c",
+   "explanation": "Qon O₂ ni olib ketmaydi va CO₂ ni olib kelmaydi, şuning uçun alveola havosi namlangan nafas havosiga teng.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o125",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-19",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Fiziologik ölik böşliq qaysi tenglama bilan hisoblanadi?",
+   "options": [
+    {
+     "id": "q07-c40-19-a",
+     "text": "Laplas qonuni"
+    },
+    {
+     "id": "q07-c40-19-b",
+     "text": "Genri qonuni"
+    },
+    {
+     "id": "q07-c40-19-c",
+     "text": "Alveolyar gaz tenglamasi"
+    },
+    {
+     "id": "q07-c40-19-d",
+     "text": "Bor tenglamasi: VD/VT = (PaCO₂ − PēCO₂) / PaCO₂"
+    }
+   ],
+   "answerOptionId": "q07-c40-19-d",
+   "explanation": "Bor tenglamasi arterial qondagi va butun çiqarilgan havodagi PCO₂ farqidan foydalanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o139",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-20",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Tik turgan soğlom odamda V̇A/Q̇ öpkaning qayerida eng yuqori?",
+   "options": [
+    {
+     "id": "q07-c40-20-a",
+     "text": "Öpka uçida (~2,5 × ideal)"
+    },
+    {
+     "id": "q07-c40-20-b",
+     "text": "Öpka asosida (~0,6 × ideal)"
+    },
+    {
+     "id": "q07-c40-20-c",
+     "text": "Öpka örtasida"
+    },
+    {
+     "id": "q07-c40-20-d",
+     "text": "Hamma joyda bir xil"
+    }
+   ],
+   "answerOptionId": "q07-c40-20-a",
+   "explanation": "Öpka uçida qon oqimi ventilyatsiyadan köproq kamayadi, şuning uçun bu yerda fiziologik ölik böşliq, asosida esa fiziologik şunt bor.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o145",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c40-21",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch40",
+   "stem": "Surunkali obstruktiv öpka kasalligida V̇A/Q̇ qanday buziladi?",
+   "options": [
+    {
+     "id": "q07-c40-21-a",
+     "text": "Ba’zi joylarda fiziologik şunt, boşqalarida fiziologik ölik böşliq bir vaqtda paydo böladi"
+    },
+    {
+     "id": "q07-c40-21-b",
+     "text": "V̇A/Q̇ hamma joyda bir xil 1 ga teng böladi"
+    },
+    {
+     "id": "q07-c40-21-c",
+     "text": "Faqat fiziologik ölik böşliq ortadi"
+    },
+    {
+     "id": "q07-c40-21-d",
+     "text": "Faqat fiziologik şunt ortadi"
+    }
+   ],
+   "answerOptionId": "q07-c40-21-a",
+   "explanation": "Töşilgan bronxiolalardan keyingi alveolalarda V̇A/Q̇ ~0; devorlari yemirilgan, lekin ventilyatsiyalanadigan joylarda ventilyatsiya behuda ketadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch40",
+    "topicId": "07",
+    "blockId": "ch40-o150",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c41-01",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch41",
-   "stem": "Kislorodning qança qismi qonda gemoglobin bilan boğlangan holda taşiladi?",
+   "stem": "Öpka kapillyariga kirgan qonda PO₂ qança vaqtda alveola darajasiga yetadi?",
    "options": [
     {
      "id": "q07-c41-01-a",
-     "text": "~70%"
+     "text": "Hiç qaçon töliq yetmaydi"
     },
     {
      "id": "q07-c41-01-b",
-     "text": "~50%"
+     "text": "Faqat kapillyar oxirida"
     },
     {
      "id": "q07-c41-01-c",
-     "text": "~97%"
+     "text": "Kapillyar uzunligining ~1/3 qismida"
     },
     {
      "id": "q07-c41-01-d",
-     "text": "~3%"
+     "text": "Kapillyarning yarmida"
     }
    ],
    "answerOptionId": "q07-c41-01-c",
-   "explanation": "O₂ ning 97% Hb bilan boğlangan, 3% plazmada erigan holda taşiladi.",
-   "difficulty": "easy",
+   "explanation": "Qon kapillyarda töliq oksigenlaniş uçun keraklidan ~3 barobar uzoq turadi — bu jismoniy işda ham töyiniş saqlanişining sababi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch41",
     "topicId": "07",
-    "blockId": "ch41-u2",
-    "printedPage": 493,
-    "pdfPage": 498,
-    "basis": "summary_uz"
+    "blockId": "ch41-o7",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c41-02",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch41",
-   "stem": "CO₂ qonda asosan qaysi şaklda taşiladi?",
+   "stem": "Nima uçun aortadagi PO₂ (~95) alveolyar PO₂ dan (~104) past?",
    "options": [
     {
      "id": "q07-c41-02-a",
-     "text": "Karbonat kislota (~70%)"
+     "text": "Aortada O₂ eritrotsitlardan çiqib ketadi"
     },
     {
      "id": "q07-c41-02-b",
-     "text": "Karbaminogemoglobin (~70%)"
+     "text": "Çap yurakda O₂ sarflanadi"
     },
     {
      "id": "q07-c41-02-c",
-     "text": "Bikarbonat (~70%)"
+     "text": "Bronxial qon (şunt oqimi) öpka venalarida oksigenlangan qonga aralaşadi"
     },
     {
      "id": "q07-c41-02-d",
-     "text": "Erigan holda (~70%)"
+     "text": "Öpka kapillyarida diffuziya töliq tugamaydi"
     }
    ],
    "answerOptionId": "q07-c41-02-c",
-   "explanation": "CO₂ ning ~70% bikarbonat şaklida taşiladi; kimyoviy boğlaniş taşişni 15–20 marta oşiradi.",
+   "explanation": "Qonning ~2 % i bronxial qon aylanişi orqali gaz almaşinuvi joylarini aylanib ötadi; bu venoz aralaşma PO₂ ni 95 gaça tuşiradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch41",
     "topicId": "07",
-    "blockId": "ch41-u4",
-    "printedPage": 493,
-    "pdfPage": 498,
-    "basis": "summary_uz"
+    "blockId": "ch41-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c41-03",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch41",
-   "stem": "Bohr effekti nima?",
+   "stem": "Hujayra içidagi örtaça PO₂ va hujayra uçun zarur minimal PO₂ qança?",
    "options": [
     {
      "id": "q07-c41-03-a",
-     "text": "CO₂ va H⁺ ortişi O₂ ning gemoglobindan ajralişini osonlaştiradi"
+     "text": "Örtaça ~23, kerakli ~1–3 mm sim. ust."
     },
     {
      "id": "q07-c41-03-b",
-     "text": "CO gemoglobinga O₂ dan kuçli boğlanadi"
+     "text": "Örtaça ~40, kerakli ~23 mm sim. ust."
     },
     {
      "id": "q07-c41-03-c",
-     "text": "Haroratning pasayişi O₂ ajralişini kuçaytiradi"
+     "text": "Örtaça ~5, kerakli ~5 mm sim. ust."
     },
     {
      "id": "q07-c41-03-d",
-     "text": "O₂ boğlanişi CO₂ ajralişini osonlaştiradi"
+     "text": "Örtaça ~95, kerakli ~40 mm sim. ust."
     }
    ],
    "answerOptionId": "q07-c41-03-a",
-   "explanation": "Bohr effekti — CO₂/H⁺ ta’sirida O₂ ajralişi; Haldane effekti — O₂ boğlanişi CO₂ ajralişini osonlaştiradi.",
-   "difficulty": "medium",
+   "explanation": "Hujayra içida PO₂ 5–40, örtaça 23 mm sim. ust.; kimyoviy jarayonlar uçun 1–3 mm sim. ust. yetarli, demak katta xavfsizlik zaxirasi bor.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch41",
     "topicId": "07",
-    "blockId": "ch41-u4",
-    "printedPage": 493,
-    "pdfPage": 498,
-    "basis": "summary_uz"
+    "blockId": "ch41-o17",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c41-04",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch41",
-   "stem": "Tinç holatda qon öpka kapillyarining qança qismini ötganda PO₂ deyarli 104 mm Hg ga yetadi?",
+   "stem": "Töqimaga qon oqimi normaning 400 % igaça ortsa, töqima PO₂ si qanday özgaradi?",
    "options": [
     {
      "id": "q07-c41-04-a",
-     "text": "Butun uzunligini"
+     "text": "40 dan 150 mm sim. ust. gaça kötariladi"
     },
     {
      "id": "q07-c41-04-b",
-     "text": "~1/3 qismini"
+     "text": "40 dan ~66 mm sim. ust. gaça kötariladi, lekin 95 dan oşmaydi"
     },
     {
      "id": "q07-c41-04-c",
-     "text": "Faqat oxirgi 1/10 qismini"
+     "text": "Pasayadi"
     },
     {
      "id": "q07-c41-04-d",
-     "text": "~2/3 qismini"
+     "text": "Özgarmaydi"
     }
    ],
    "answerOptionId": "q07-c41-04-b",
-   "explanation": "Qon kapillyarda töliq oksigenlaniş uçun zarur vaqtdan ~3 marta uzoq turadi — bu jismoniy işda zaxira böladi.",
-   "difficulty": "hard",
+   "explanation": "Töqima PO₂ si O₂ kelişi va sarflanişi muvozanatiga boğliq; uning yuqori çegarasi — arterial PO₂ (95).",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch41",
     "topicId": "07",
-    "blockId": "ch41-u8",
-    "printedPage": 493,
-    "pdfPage": 498,
-    "basis": "summary_uz"
+    "blockId": "ch41-o21",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c41-05",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch41",
-   "stem": "Nima uçun aorta qonining PO₂ si (95 mm Hg) alveolanikidan (104) past?",
+   "stem": "CO₂ diffuziyasi uçun bosim farqlari O₂ nikidan nega ançagina kiçik?",
    "options": [
     {
      "id": "q07-c41-05-a",
-     "text": "Çap qorinça O₂ ni yutadi"
+     "text": "CO₂ gemoglobinga birikmaydi"
     },
     {
      "id": "q07-c41-05-b",
-     "text": "Alveolada diffuziya töliq bölmaydi"
+     "text": "CO₂ faol taşiladi"
     },
     {
      "id": "q07-c41-05-c",
-     "text": "Qon aortada O₂ ni iste’mol qiladi"
+     "text": "CO₂ ning molekulasi kiçikroq"
     },
     {
      "id": "q07-c41-05-d",
-     "text": "Bronxial aylanişdan kelgan ~2% shunt qoni aralaşadi"
+     "text": "CO₂ O₂ dan ~20 barobar tez diffuziyalanadi"
     }
    ],
    "answerOptionId": "q07-c41-05-d",
-   "explanation": "Çap bölmaçaga keladigan qonning 2% i bronxial aylanişdan (PO₂ ~40) keladi va aralaşib PO₂ ni ~95 ga tuşiradi.",
+   "explanation": "Öpka kapillyari va alveola orasidagi farq atigi 45 − 40 = 5 mm sim. ust., lekin u kerakli hamma CO₂ ni çiqariş uçun yetarli.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch41",
     "topicId": "07",
-    "blockId": "ch41-u10",
-    "printedPage": 493,
-    "pdfPage": 498,
-    "basis": "summary_uz"
+    "blockId": "ch41-o26",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-06",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Töqimaga qon oqimi normaning 1/4 qismigaça kamaysa, töqima PCO₂ si qanday özgaradi?",
+   "options": [
+    {
+     "id": "q07-c41-06-a",
+     "text": "45 dan ~41 mm sim. ust. gaça kamayadi"
+    },
+    {
+     "id": "q07-c41-06-b",
+     "text": "Özgarmaydi"
+    },
+    {
+     "id": "q07-c41-06-c",
+     "text": "45 dan ~60 mm sim. ust. gaça oşadi"
+    },
+    {
+     "id": "q07-c41-06-d",
+     "text": "45 dan 20 mm sim. ust. gaça kamayadi"
+    }
+   ],
+   "answerOptionId": "q07-c41-06-c",
+   "explanation": "Qon oqimi va metabolizm PCO₂ ga PO₂ ga teskari ta’sir qiladi: oqim kamaysa töqima PCO₂ si ortadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-07",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Normada öpkadan töqimalarga taşiladigan O₂ ning qança qismi gemoglobin bilan taşiladi?",
+   "options": [
+    {
+     "id": "q07-c41-07-a",
+     "text": "~70 %"
+    },
+    {
+     "id": "q07-c41-07-b",
+     "text": "~3 %"
+    },
+    {
+     "id": "q07-c41-07-c",
+     "text": "~50 %"
+    },
+    {
+     "id": "q07-c41-07-d",
+     "text": "~97 %"
+    }
+   ],
+   "answerOptionId": "q07-c41-07-d",
+   "explanation": "Qolgan ~3 % i plazma va hujayralar suvida erigan holda taşiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-08",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Normal arterial qonda (PO₂ ~95) gemoglobin saturatsiyasi qança?",
+   "options": [
+    {
+     "id": "q07-c41-08-a",
+     "text": "~50 %"
+    },
+    {
+     "id": "q07-c41-08-b",
+     "text": "~75 %"
+    },
+    {
+     "id": "q07-c41-08-c",
+     "text": "~97 %"
+    },
+    {
+     "id": "q07-c41-08-d",
+     "text": "~100 %"
+    }
+   ],
+   "answerOptionId": "q07-c41-08-c",
+   "explanation": "Venoz qonda (PO₂ ~40) saturatsiya ~75 %.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o42",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-09",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "100 ml qonda 15 g gemoglobin bölsa, u 100 % töyinganda qança O₂ biriktiradi?",
+   "options": [
+    {
+     "id": "q07-c41-09-a",
+     "text": "~20 ml"
+    },
+    {
+     "id": "q07-c41-09-b",
+     "text": "~15 ml"
+    },
+    {
+     "id": "q07-c41-09-c",
+     "text": "~5 ml"
+    },
+    {
+     "id": "q07-c41-09-d",
+     "text": "~1,34 ml"
+    }
+   ],
+   "answerOptionId": "q07-c41-09-a",
+   "explanation": "Har gramm gemoglobin ~1,34 ml O₂ biriktiradi: 15 × 1,34 ≈ 20,1 ml (20 hajm %).",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o46",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-10",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Tinç holatda har 100 ml qon töqimalarga qança O₂ beradi?",
+   "options": [
+    {
+     "id": "q07-c41-10-a",
+     "text": "~0,3 ml"
+    },
+    {
+     "id": "q07-c41-10-b",
+     "text": "~15 ml"
+    },
+    {
+     "id": "q07-c41-10-c",
+     "text": "~5 ml"
+    },
+    {
+     "id": "q07-c41-10-d",
+     "text": "~20 ml"
+    }
+   ],
+   "answerOptionId": "q07-c41-10-c",
+   "explanation": "Arterial qonda 19,4 ml, venoz qonda 14,4 ml O₂ boğlangan: farq ~5 ml. Oğir jismoniy işda ~15 ml.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o49",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-11",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Tinç holatda utilizatsiya koeffitsienti qança?",
+   "options": [
+    {
+     "id": "q07-c41-11-a",
+     "text": "~25 %"
+    },
+    {
+     "id": "q07-c41-11-b",
+     "text": "~100 %"
+    },
+    {
+     "id": "q07-c41-11-c",
+     "text": "~5 %"
+    },
+    {
+     "id": "q07-c41-11-d",
+     "text": "~75 %"
+    }
+   ],
+   "answerOptionId": "q07-c41-11-a",
+   "explanation": "Oksigenlangan gemoglobinning ~25 % i O₂ ni töqimalarga beradi; oğir işda butun tanada 75–85 % gaça ortadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o54",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-12",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Alveolyar PO₂ 104 dan 60 mm sim. ust. gaça tuşsa, arterial gemoglobin saturatsiyasi taxminan qança böladi?",
+   "options": [
+    {
+     "id": "q07-c41-12-a",
+     "text": "~89 %"
+    },
+    {
+     "id": "q07-c41-12-b",
+     "text": "~75 %"
+    },
+    {
+     "id": "q07-c41-12-c",
+     "text": "~50 %"
+    },
+    {
+     "id": "q07-c41-12-d",
+     "text": "~97 %"
+    }
+   ],
+   "answerOptionId": "q07-c41-12-a",
+   "explanation": "Egri çiziqning yassi qismi tufayli saturatsiya atigi 8 % kamayadi; venoz PO₂ esa 40 dan 35 gaça tuşadi. Bu gemoglobinning kislorod bufer vazifasi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o63",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-13",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Quyidagilardan qaysi biri oksigemoglobin egri çiziğini öngga siljitadi?",
+   "options": [
+    {
+     "id": "q07-c41-13-a",
+     "text": "Is gazi"
+    },
+    {
+     "id": "q07-c41-13-b",
+     "text": "pH ning oşişi"
+    },
+    {
+     "id": "q07-c41-13-c",
+     "text": "Homila gemoglobini"
+    },
+    {
+     "id": "q07-c41-13-d",
+     "text": "Haroratning oşişi"
+    }
+   ],
+   "answerOptionId": "q07-c41-13-d",
+   "explanation": "Öngga siljituvçi omillar: pH ↓, CO₂ ↑, harorat ↑, 2,3-BFG ↑. Çapga: teskarilari, HbF va CO.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o67",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-14",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Egri çiziqning öngga siljişi nimani anglatadi?",
+   "options": [
+    {
+     "id": "q07-c41-14-a",
+     "text": "Gemoglobinning O₂ ga moyilligi ortadi, P₅₀ kamayadi"
+    },
+    {
+     "id": "q07-c41-14-b",
+     "text": "Erigan O₂ miqdori ortadi"
+    },
+    {
+     "id": "q07-c41-14-c",
+     "text": "Qonning O₂ siğimi ortadi"
+    },
+    {
+     "id": "q07-c41-14-d",
+     "text": "Gemoglobinning O₂ ga moyilligi kamayadi, P₅₀ ortadi"
+    }
+   ],
+   "answerOptionId": "q07-c41-14-d",
+   "explanation": "Öngga siljişda bir xil PO₂ da gemoglobin O₂ ni osonroq beradi — bu işlayotgan töqimalar uçun foydali.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o67",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-15",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Bor effekti nima?",
+   "options": [
+    {
+     "id": "q07-c41-15-a",
+     "text": "CO ning gemoglobinga kuçli birikişi"
+    },
+    {
+     "id": "q07-c41-15-b",
+     "text": "CO₂ va H⁺ ortişida gemoglobinning O₂ ni osonroq berişi"
+    },
+    {
+     "id": "q07-c41-15-c",
+     "text": "2,3-BFG ning β zanjirlarga birikişi"
+    },
+    {
+     "id": "q07-c41-15-d",
+     "text": "O₂ birikişida gemoglobinning CO₂ ni siqib çiqarişi"
+    }
+   ],
+   "answerOptionId": "q07-c41-15-b",
+   "explanation": "Töqimalarda CO₂ va H⁺ ortib, egri çiziq öngga siljiydi va O₂ ajraladi; öpkada teskarisi böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o75",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-16",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Homila gemoglobinining O₂ ga moyilligi nega yuqori?",
+   "options": [
+    {
+     "id": "q07-c41-16-a",
+     "text": "U CO₂ ni biriktirmaydi"
+    },
+    {
+     "id": "q07-c41-16-b",
+     "text": "γ zanjirlari 2,3-BFG ni kuçsiz biriktiradi"
+    },
+    {
+     "id": "q07-c41-16-c",
+     "text": "Unda 6 ta gem bor"
+    },
+    {
+     "id": "q07-c41-16-d",
+     "text": "Unda temir uç valentli"
+    }
+   ],
+   "answerOptionId": "q07-c41-16-b",
+   "explanation": "2,3-BFG gemoglobin moyilligini kamaytiradi. HbF uni kam biriktirgani uçun egri çiziq çapga siljigan va homila onadan O₂ ni oson oladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o78",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-17",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Hujayra içidagi PO₂ 1 mm sim. ust. dan yuqori bölganda O₂ sarfini asosan nima belgilaydi?",
+   "options": [
+    {
+     "id": "q07-c41-17-a",
+     "text": "Arterial qon PO₂ si"
+    },
+    {
+     "id": "q07-c41-17-b",
+     "text": "Hujayra içidagi PO₂"
+    },
+    {
+     "id": "q07-c41-17-c",
+     "text": "Gemoglobin miqdori"
+    },
+    {
+     "id": "q07-c41-17-d",
+     "text": "Hujayradagi ADF konsentratsiyasi"
+    }
+   ],
+   "answerOptionId": "q07-c41-17-d",
+   "explanation": "Bu holatda O₂ mavjudligi çeklovçi omil emas; O₂ sarfi ATF dan ADF hosil bölişi — hujayraning energiya sarfi bilan boşqariladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o86",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-18",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Is gazi gemoglobinga O₂ dan taxminan neça barobar kuçli birikadi?",
+   "options": [
+    {
+     "id": "q07-c41-18-a",
+     "text": "~20 barobar"
+    },
+    {
+     "id": "q07-c41-18-b",
+     "text": "~2 barobar"
+    },
+    {
+     "id": "q07-c41-18-c",
+     "text": "~250 barobar"
+    },
+    {
+     "id": "q07-c41-18-d",
+     "text": "~2500 barobar"
+    }
+   ],
+   "answerOptionId": "q07-c41-18-c",
+   "explanation": "Şuning uçun alveolada PCO atigi 0,4 mm sim. ust. bölsa ham gemoglobinning yarmi CO bilan band böladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o101",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-19",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "CO bilan zaharlanişda nafas nima uçun kuçaymaydi va sianoz bölmaydi?",
+   "options": [
+    {
+     "id": "q07-c41-19-a",
+     "text": "Periferik kemoretseptorlar CO ga sezgir emas, qon kök"
+    },
+    {
+     "id": "q07-c41-19-b",
+     "text": "Nafas markazi CO dan darhol falaj böladi"
+    },
+    {
+     "id": "q07-c41-19-c",
+     "text": "Arterial PO₂ normal, qon yorqin qizil"
+    },
+    {
+     "id": "q07-c41-19-d",
+     "text": "Arterial PO₂ juda yuqori, qon qora"
+    }
+   ],
+   "answerOptionId": "q07-c41-19-c",
+   "explanation": "Qondagi O₂ miqdori kamaysa ham PO₂ normal, şuning uçun kemoretseptorlar qözğalmaydi; karboksigemoglobin yorqin qizil.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o101",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-20",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "CO bilan oğir zaharlanişni davolaşda nima qöllanadi?",
+   "options": [
+    {
+     "id": "q07-c41-20-a",
+     "text": "Faqat toza CO₂"
+    },
+    {
+     "id": "q07-c41-20-b",
+     "text": "Atropin"
+    },
+    {
+     "id": "q07-c41-20-c",
+     "text": "Bikarbonat eritmasi"
+    },
+    {
+     "id": "q07-c41-20-d",
+     "text": "Toza O₂, mumkin bölsa 5 % CO₂ bilan"
+    }
+   ],
+   "answerOptionId": "q07-c41-20-d",
+   "explanation": "Yuqori alveolyar PO₂ CO ni gemoglobindan siqib çiqaradi; CO₂ nafasni kuçaytirib, CO çiqişini tezlaştiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o101",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-21",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Tinç holatda har 100 ml qon töqimalardan öpkaga qança CO₂ olib boradi?",
+   "options": [
+    {
+     "id": "q07-c41-21-a",
+     "text": "~20 ml"
+    },
+    {
+     "id": "q07-c41-21-b",
+     "text": "~0,3 ml"
+    },
+    {
+     "id": "q07-c41-21-c",
+     "text": "~50 ml"
+    },
+    {
+     "id": "q07-c41-21-d",
+     "text": "~4 ml"
+    }
+   ],
+   "answerOptionId": "q07-c41-21-d",
+   "explanation": "Qondagi umumiy CO₂ ~50 hajm %, lekin taşişda atigi ~4 hajm % almaşadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o112",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-22",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "CO₂ ning asosiy taşiliş şakli qaysi?",
+   "options": [
+    {
+     "id": "q07-c41-22-a",
+     "text": "Karbaminogemoglobin (~70 %)"
+    },
+    {
+     "id": "q07-c41-22-b",
+     "text": "Bikarbonat ioni (~70 %)"
+    },
+    {
+     "id": "q07-c41-22-c",
+     "text": "Karbonat kislota (~70 %)"
+    },
+    {
+     "id": "q07-c41-22-d",
+     "text": "Erigan CO₂ (~70 %)"
+    }
+   ],
+   "answerOptionId": "q07-c41-22-b",
+   "explanation": "Taşiladigan CO₂ ning ~70 % i HCO₃⁻, ~23 % i karbamino birikmalar, ~7 % i erigan holda.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o120",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-23",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Xlorid siljişi nima?",
+   "options": [
+    {
+     "id": "q07-c41-23-a",
+     "text": "HCO₃⁻ ning eritrotsitdan plazmaga, Cl⁻ ning eritrotsitga almaşinuvi"
+    },
+    {
+     "id": "q07-c41-23-b",
+     "text": "Na⁺ ning eritrotsitga, Cl⁻ ning plazmaga ötişi"
+    },
+    {
+     "id": "q07-c41-23-c",
+     "text": "H⁺ ning gemoglobindan ajralişi"
+    },
+    {
+     "id": "q07-c41-23-d",
+     "text": "Cl⁻ ning siydik bilan çiqişi"
+    }
+   ],
+   "answerOptionId": "q07-c41-23-a",
+   "explanation": "Buni eritrotsit membranasidagi bikarbonat–xlorid taşuvçi oqsili (AE1, band 3) bajaradi; venoz eritrotsitlarda Cl⁻ köp.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o120",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-24",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Karboangidraza atsetazolamid bilan töşilsa, töqima PCO₂ si nima böladi?",
+   "options": [
+    {
+     "id": "q07-c41-24-a",
+     "text": "20 mm sim. ust. gaça tuşadi"
+    },
+    {
+     "id": "q07-c41-24-b",
+     "text": "80 mm sim. ust. gaça kötarilişi mumkin"
+    },
+    {
+     "id": "q07-c41-24-c",
+     "text": "Nolga tuşadi"
+    },
+    {
+     "id": "q07-c41-24-d",
+     "text": "Normal 45 da qoladi"
+    }
+   ],
+   "answerOptionId": "q07-c41-24-b",
+   "explanation": "Karboangidrazasiz CO₂ ning bikarbonat holida taşilişi keskin yomonlaşadi, çunki reaksiya ~5000 barobar sekin böladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o120",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-25",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Xoldeyn effekti nima?",
+   "options": [
+    {
+     "id": "q07-c41-25-a",
+     "text": "CO ning O₂ ni siqib çiqarişi"
+    },
+    {
+     "id": "q07-c41-25-b",
+     "text": "2,3-BFG ning egri çiziqni siljitişi"
+    },
+    {
+     "id": "q07-c41-25-c",
+     "text": "CO₂ ning O₂ ni gemoglobindan siqib çiqarişi"
+    },
+    {
+     "id": "q07-c41-25-d",
+     "text": "O₂ ning gemoglobinga birikişi CO₂ ni qondan siqib çiqarişi"
+    }
+   ],
+   "answerOptionId": "q07-c41-25-d",
+   "explanation": "Oksigenlangan gemoglobin kuçliroq kislota: u CO₂ ni kamroq biriktiradi va H⁺ ajratadi, H⁺ esa HCO₃⁻ dan CO₂ hosil qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o135",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-26",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Xoldeyn effekti öpkada qondan ajraladigan CO₂ miqdoriga qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q07-c41-26-a",
+     "text": "Taxminan yarmiga kamaytiradi"
+    },
+    {
+     "id": "q07-c41-26-b",
+     "text": "Taxminan ikki barobar oşiradi"
+    },
+    {
+     "id": "q07-c41-26-c",
+     "text": "10 barobar oşiradi"
+    },
+    {
+     "id": "q07-c41-26-d",
+     "text": "Ta’sir qilmaydi"
+    }
+   ],
+   "answerOptionId": "q07-c41-26-b",
+   "explanation": "Xoldeyn effektisiz CO₂ 52 dan faqat 50 hajm % gaça tuşardi; PO₂ ortişi bilan 48 hajm % gaça tuşadi — 2 örniga 4 hajm %.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o135",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c41-27",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch41",
+   "stem": "Faqat yoğ bilan ovqatlanganda nafas almaşinuvi koeffitsienti (R) qança böladi?",
+   "options": [
+    {
+     "id": "q07-c41-27-a",
+     "text": "~0,825"
+    },
+    {
+     "id": "q07-c41-27-b",
+     "text": "~0,7"
+    },
+    {
+     "id": "q07-c41-27-c",
+     "text": "~1,5"
+    },
+    {
+     "id": "q07-c41-27-d",
+     "text": "~1,0"
+    }
+   ],
+   "answerOptionId": "q07-c41-27-b",
+   "explanation": "Yoğlar oksidlanganda O₂ ning katta qismi vodorod bilan birikib suv hosil qiladi. Uglevodlarda R = 1,0, aralaş ovqatda ~0,825.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch41",
+    "topicId": "07",
+    "blockId": "ch41-o147",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c42-01",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch42",
-   "stem": "Markaziy xemosezgir sohaga bevosita qaysi omil ta’sir qiladi?",
+   "stem": "Nafas markazi qayerda joylaşgan?",
    "options": [
     {
      "id": "q07-c42-01-a",
-     "text": "H⁺ (CO₂ orqali)"
+     "text": "Uzunçoq miya va köprikda"
     },
     {
      "id": "q07-c42-01-b",
-     "text": "O₂"
+     "text": "Gipotalamusda"
     },
     {
      "id": "q07-c42-01-c",
-     "text": "Na⁺"
+     "text": "Miyaçada"
     },
     {
      "id": "q07-c42-01-d",
-     "text": "Glyukoza"
+     "text": "Boş miya pöstloğida"
     }
    ],
    "answerOptionId": "q07-c42-01-a",
-   "explanation": "CO₂ va H⁺ markaziy xemosezgir sohaga ta’sir qiladi; O₂ esa deyarli faqat periferik xemoretseptorlar orqali.",
-   "difficulty": "medium",
+   "explanation": "Nafas markazi miya ustunining uzunçoq miya va köprik qismida ikki tomonlama joylaşgan neyron guruhlaridan iborat.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch42",
     "topicId": "07",
-    "blockId": "ch42-u2",
-    "printedPage": 503,
-    "pdfPage": 508,
-    "basis": "summary_uz"
+    "blockId": "ch42-o2",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c42-02",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch42",
-   "stem": "O₂ yetişmasligi nafasga asosan qaysi retseptorlar orqali ta’sir qiladi?",
+   "stem": "Asosiy nafas ritmi qayerda hosil böladi?",
    "options": [
     {
      "id": "q07-c42-02-a",
-     "text": "Karotid va aortal tanaçalardagi periferik xemoretseptorlar"
+     "text": "Uzunçoq miyadagi neyron törlarida (dorsal guruh va qöşni sohalar)"
     },
     {
      "id": "q07-c42-02-b",
-     "text": "Öpkadagi çöziliş retseptorlari"
+     "text": "Boş miya pöstloğida"
     },
     {
      "id": "q07-c42-02-c",
-     "text": "Markaziy xemosezgir soha"
+     "text": "Pnevmotaksik markazda"
     },
     {
      "id": "q07-c42-02-d",
-     "text": "Baroretseptorlar"
+     "text": "Uyqu tanaçalarida"
     }
    ],
    "answerOptionId": "q07-c42-02-a",
-   "explanation": "O₂ deyarli faqat periferik xemoretseptorlar orqali ta’sir qiladi.",
+   "explanation": "Uzunçoq miyaga kiruvçi nervlar kesilib, miya ustuni uning yuqorisi va pastidan ajratilsa ham, takroriy nafas oliş razryadlari davom etadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch42",
     "topicId": "07",
-    "blockId": "ch42-u2",
-    "printedPage": 503,
-    "pdfPage": 508,
-    "basis": "summary_uz"
+    "blockId": "ch42-o6",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c42-03",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch42",
-   "stem": "Nafasning asosiy ritmini qaysi tuzilma hosil qiladi?",
+   "stem": "Yakka yöl yadrosi qaysi nervlarning sezuvçi oxiri hisoblanadi?",
    "options": [
     {
      "id": "q07-c42-03-a",
-     "text": "Ventral nafas guruhi"
+     "text": "Uç şoxli va yuz nervlari"
     },
     {
      "id": "q07-c42-03-b",
-     "text": "Pnevmotaksik markaz"
+     "text": "Diafragma va qovurğalararo nervlar"
     },
     {
      "id": "q07-c42-03-c",
-     "text": "Gipotalamus"
+     "text": "Til osti va qöşimça nervlar"
     },
     {
      "id": "q07-c42-03-d",
-     "text": "Dorsal nafas guruhi (uzunçoq miya, NTS)"
+     "text": "Adaşgan va til-halqum nervlari"
     }
    ],
    "answerOptionId": "q07-c42-03-d",
-   "explanation": "Periferik nervlar kesilsa ham dorsal nafas guruhi takroriy nafas oliş impulslarini çiqarişda davom etadi.",
+   "explanation": "Bu nervlar periferik kemoretseptorlar, baroretseptorlar va öpka retseptorlaridan signal olib keladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch42",
     "topicId": "07",
-    "blockId": "ch42-u7",
-    "printedPage": 503,
-    "pdfPage": 508,
-    "basis": "summary_uz"
+    "blockId": "ch42-o6",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c42-04",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch42",
-   "stem": "Pnevmotaksik markazning asosiy vazifasi nima?",
+   "stem": "Nafas olişning \"rampa signali\" nimani ta’minlaydi?",
    "options": [
     {
      "id": "q07-c42-04-a",
-     "text": "Qon bosimini boşqariş"
+     "text": "Nafasning ixtiyoriy boşqaruvini"
     },
     {
      "id": "q07-c42-04-b",
-     "text": "Faqat nafas çiqarişni boşqariş"
+     "text": "Diafragmaning doimiy qisqarişini"
     },
     {
      "id": "q07-c42-04-c",
-     "text": "Nafas olişni boşlaş"
+     "text": "Nafas çiqarişning faol bölişini"
     },
     {
      "id": "q07-c42-04-d",
-     "text": "Nafas olişni çeklaş (ramp signalini erta töxtatiş)"
+     "text": "Öpka hajmining keskin emas, bir tekis ortişini"
     }
    ],
    "answerOptionId": "q07-c42-04-d",
-   "explanation": "Kuçli pnevmotaksik signal nafas olişni qisqartiradi; ikkilamçi natija — çastota oşadi (30–40/min gaça).",
+   "explanation": "Signal ~2 s davomida bir tekis kuçayadi, keyin ~3 s töxtaydi; bu vaqtda elastik qaytiş nafas çiqarişni bajaradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch42",
     "topicId": "07",
-    "blockId": "ch42-u9",
-    "printedPage": 503,
-    "pdfPage": 508,
-    "basis": "summary_uz"
+    "blockId": "ch42-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c42-05",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch42",
-   "stem": "Jismoniy işda ventilyatsiya oşişining asosiy stimuli nima?",
+   "stem": "Pnevmotaksik markazning asosiy vazifasi nima?",
    "options": [
     {
      "id": "q07-c42-05-a",
-     "text": "Neyrogen signallar (kimyoviy emas)"
+     "text": "Nafas olişni çeklaş va ikkilamçi ravişda nafas sonini oşiriş"
     },
     {
      "id": "q07-c42-05-b",
-     "text": "pH ning keskin tuşişi"
+     "text": "CO₂ ni seziş"
     },
     {
      "id": "q07-c42-05-c",
-     "text": "Arterial PO₂ ning keskin tuşişi"
+     "text": "Asosiy nafas ritmini hosil qiliş"
     },
     {
      "id": "q07-c42-05-d",
-     "text": "Arterial PCO₂ ning keskin oşişi"
+     "text": "Nafas olişni uzaytiriş"
     }
    ],
    "answerOptionId": "q07-c42-05-a",
-   "explanation": "Oğir jismoniy işda ham arterial PO₂ va PCO₂ deyarli özgarmaydi; asosiy stimul neyrogen.",
-   "difficulty": "hard",
+   "explanation": "Kuçli pnevmotaksik signal nafas olişni 0,5 s gaça qisqartiradi va nafas sonini daqiqasiga 30–40 gaça oşiradi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch42",
     "topicId": "07",
-    "blockId": "ch42-u2",
-    "printedPage": 503,
-    "pdfPage": 508,
-    "basis": "summary_uz"
+    "blockId": "ch42-o17",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-06",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Tinç nafasda ventral nafas guruhi qanday holatda?",
+   "options": [
+    {
+     "id": "q07-c42-06-a",
+     "text": "Asosiy ritmni hosil qiladi"
+    },
+    {
+     "id": "q07-c42-06-b",
+     "text": "Doimo nafas çiqarişni boşqaradi"
+    },
+    {
+     "id": "q07-c42-06-c",
+     "text": "Deyarli butunlay nofaol"
+    },
+    {
+     "id": "q07-c42-06-d",
+     "text": "Faqat uyquda işlaydi"
+    }
+   ],
+   "answerOptionId": "q07-c42-06-c",
+   "explanation": "Ventral guruh ventilyatsiya ehtiyoji katta bölganda, ayniqsa oğir jismoniy işda, kuçaytiruvçi mexanizm sifatida işlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-07",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Odamda Xering–Breyer refleksi qaçon işga tuşadi?",
+   "options": [
+    {
+     "id": "q07-c42-07-a",
+     "text": "Har bir tinç nafasda"
+    },
+    {
+     "id": "q07-c42-07-b",
+     "text": "Faqat nafas çiqarişda"
+    },
+    {
+     "id": "q07-c42-07-c",
+     "text": "Nafas hajmi normadan 3 barobardan köp (~1,5 L dan ortiq) bölganda"
+    },
+    {
+     "id": "q07-c42-07-d",
+     "text": "Faqat uyquda"
+    }
+   ],
+   "answerOptionId": "q07-c42-07-c",
+   "explanation": "Odamda bu refleks asosan öpkaning ortiqça kengayişidan himoya qiladi, normal ventilyatsiya boşqaruvida ahamiyati kam.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-08",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "J-retseptorlar qaçon qözğaladi?",
+   "options": [
+    {
+     "id": "q07-c42-08-a",
+     "text": "Arterial PO₂ pasayganda"
+    },
+    {
+     "id": "q07-c42-08-b",
+     "text": "Nafas yöllariga çang tuşganda"
+    },
+    {
+     "id": "q07-c42-08-c",
+     "text": "Öpka ortiqça kengayganda"
+    },
+    {
+     "id": "q07-c42-08-d",
+     "text": "Öpka kapillyarlari qonga töliqlaşganda yoki öpka şişida"
+    }
+   ],
+   "answerOptionId": "q07-c42-08-d",
+   "explanation": "J-retseptorlar alveola devorida kapillyarlarga yaqin joylaşgan; ular hansiraş hissini uyğotişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o33",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-09",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Markaziy kimyosezgir sohani bevosita asosan nima qözğatadi?",
+   "options": [
+    {
+     "id": "q07-c42-09-a",
+     "text": "Na⁺ ionlari"
+    },
+    {
+     "id": "q07-c42-09-b",
+     "text": "HCO₃⁻ ionlari"
+    },
+    {
+     "id": "q07-c42-09-c",
+     "text": "H⁺ ionlari"
+    },
+    {
+     "id": "q07-c42-09-d",
+     "text": "O₂ yetişmasligi"
+    }
+   ],
+   "answerOptionId": "q07-c42-09-c",
+   "explanation": "H⁺ — kimyosezgir neyronlar uçun asosiy bevosita qözğatuvçi. CO₂ esa miya suyuqligida H⁺ hosil qilib bilvosita ta’sir qiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o41",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-10",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Nima uçun qondagi CO₂ ortişi qondagi H⁺ ortişidan nafasni kuçliroq qözğatadi?",
+   "options": [
+    {
+     "id": "q07-c42-10-a",
+     "text": "H⁺ buyrakda darhol çiqarilib ketadi"
+    },
+    {
+     "id": "q07-c42-10-b",
+     "text": "CO₂ gematoensefalik tösiqdan oson ötib, miyada H⁺ hosil qiladi; H⁺ esa tösiqdan yomon ötadi"
+    },
+    {
+     "id": "q07-c42-10-c",
+     "text": "H⁺ periferik kemoretseptorlarga ta’sir qilmaydi"
+    },
+    {
+     "id": "q07-c42-10-d",
+     "text": "CO₂ kimyosezgir neyronlarni bevosita qözğatadi"
+    }
+   ],
+   "answerOptionId": "q07-c42-10-b",
+   "explanation": "Paradoksal ravişda qondagi CO₂ ortganda kimyosezgir sohaga qondagi H⁺ ortgandagidan köproq H⁺ ajraladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o41",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-11",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Nima uçun qondagi CO₂ ning nafasga ta’siri 1–2 kunda ~5 barobar susayadi?",
+   "options": [
+    {
+     "id": "q07-c42-11-a",
+     "text": "Periferik kemoretseptorlar ta’sirni bosadi"
+    },
+    {
+     "id": "q07-c42-11-b",
+     "text": "CO₂ tösiqdan ötmay qoladi"
+    },
+    {
+     "id": "q07-c42-11-c",
+     "text": "Buyraklar va miya suyuqligida HCO₃⁻ ortib, H⁺ ni normaga qaytaradi"
+    },
+    {
+     "id": "q07-c42-11-d",
+     "text": "Kimyosezgir neyronlar halok böladi"
+    }
+   ],
+   "answerOptionId": "q07-c42-11-c",
+   "explanation": "Bir neça soat davomida HCO₃⁻ gematoensefalik tösiqdan diffuziyalanib, nafas neyronlari yonidagi H⁺ ni biriktiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-12",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Arterial PCO₂ qaysi oraliqda özgarganda alveolyar ventilyatsiya ayniqsa keskin ortadi?",
+   "options": [
+    {
+     "id": "q07-c42-12-a",
+     "text": "100–150 mm sim. ust."
+    },
+    {
+     "id": "q07-c42-12-b",
+     "text": "35–75 mm sim. ust."
+    },
+    {
+     "id": "q07-c42-12-c",
+     "text": "150–200 mm sim. ust."
+    },
+    {
+     "id": "q07-c42-12-d",
+     "text": "5–15 mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q07-c42-12-b",
+   "explanation": "Normal pH oraliğidagi (7,3–7,5) özgarişning ta’siri bundan 10 barobardan ham kam.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o51",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-13",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Nima uçun evolutsiyada nafasning asosiy boşqaruvçisi O₂ emas, CO₂ bölib qolgan?",
+   "options": [
+    {
+     "id": "q07-c42-13-a",
+     "text": "O₂ ni sezuvçi retseptorlar yöq"
+    },
+    {
+     "id": "q07-c42-13-b",
+     "text": "Gemoglobin buferi tufayli O₂ yetkaziş ventilyatsiyaga kam boğliq, PCO₂ esa ventilyatsiyaga teskari özgaradi"
+    },
+    {
+     "id": "q07-c42-13-c",
+     "text": "CO₂ O₂ dan oğir"
+    },
+    {
+     "id": "q07-c42-13-d",
+     "text": "O₂ miyaga ötmaydi"
+    }
+   ],
+   "answerOptionId": "q07-c42-13-b",
+   "explanation": "Öpkada PO₂ 60 dan 1000 gaça özgarsa ham töqimalarga O₂ deyarli normal yetkaziladi; CO₂ esa bunday buferga ega emas.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o54",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-14",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Periferik kemoretseptorlarning köpi qayerda joylaşgan?",
+   "options": [
+    {
+     "id": "q07-c42-14-a",
+     "text": "Uzunçoq miyada"
+    },
+    {
+     "id": "q07-c42-14-b",
+     "text": "Uyqu tanaçalarida"
+    },
+    {
+     "id": "q07-c42-14-c",
+     "text": "Aorta tanaçalarida"
+    },
+    {
+     "id": "q07-c42-14-d",
+     "text": "Öpka kapillyarlari yonida"
+    }
+   ],
+   "answerOptionId": "q07-c42-14-b",
+   "explanation": "Uyqu tanaçalari umumiy uyqu arteriyasi bölinişida joylaşgan va Xering nervi orqali til-halqum nerviga ulanadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o58",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-15",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Aorta tanaçalarining afferent tolalari qaysi nerv orqali boradi?",
+   "options": [
+    {
+     "id": "q07-c42-15-a",
+     "text": "Diafragma nervi"
+    },
+    {
+     "id": "q07-c42-15-b",
+     "text": "Adaşgan nerv"
+    },
+    {
+     "id": "q07-c42-15-c",
+     "text": "Uç şoxli nerv"
+    },
+    {
+     "id": "q07-c42-15-d",
+     "text": "Til-halqum nervi"
+    }
+   ],
+   "answerOptionId": "q07-c42-15-b",
+   "explanation": "Uyqu tanaçalari — IX nerv (Xering nervi orqali), aorta tanaçalari — X nerv orqali dorsal nafas guruhiga.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o58",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-16",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Kemoretseptorlar nega doimo arterial qonni sezadi?",
+   "options": [
+    {
+     "id": "q07-c42-16-a",
+     "text": "Ularga faqat venoz qon kelmaydi"
+    },
+    {
+     "id": "q07-c42-16-b",
+     "text": "Ular O₂ sarflamaydi"
+    },
+    {
+     "id": "q07-c42-16-c",
+     "text": "Ular faqat aorta içida joylaşgan"
+    },
+    {
+     "id": "q07-c42-16-d",
+     "text": "Ulardan öz oğirligidan 20 barobar köp qon ötadi va O₂ deyarli olinmaydi"
+    }
+   ],
+   "answerOptionId": "q07-c42-16-d",
+   "explanation": "Juda katta qon oqimi tufayli tanaçadagi qon tarkibi arterial qondan deyarli farq qilmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o58",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-17",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Uyqu tanaçasi impulslari arterial PO₂ ning qaysi oraliğida ayniqsa sezgir?",
+   "options": [
+    {
+     "id": "q07-c42-17-a",
+     "text": "10 dan 0 mm sim. ust. gaça"
+    },
+    {
+     "id": "q07-c42-17-b",
+     "text": "60 dan 30 mm sim. ust. gaça"
+    },
+    {
+     "id": "q07-c42-17-c",
+     "text": "100 dan 80 mm sim. ust. gaça"
+    },
+    {
+     "id": "q07-c42-17-d",
+     "text": "500 dan 100 mm sim. ust. gaça"
+    }
+   ],
+   "answerOptionId": "q07-c42-17-b",
+   "explanation": "Aynan şu oraliqda gemoglobin saturatsiyasi tez kamayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o63",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-18",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Glomus hujayra past PO₂ ni qanday sezadi?",
+   "options": [
+    {
+     "id": "q07-c42-18-a",
+     "text": "Karboangidraza faollaşadi → H⁺ hosil böladi"
+    },
+    {
+     "id": "q07-c42-18-b",
+     "text": "O₂ ga sezgir K⁺ kanallari nofaollaşadi → depolyarizatsiya → Ca²⁺ kiradi → mediator ajraladi"
+    },
+    {
+     "id": "q07-c42-18-c",
+     "text": "Na⁺ kanallari yopiladi → giperpolyarizatsiya → mediator ajraladi"
+    },
+    {
+     "id": "q07-c42-18-d",
+     "text": "Gemoglobin O₂ ni bermaydi → ATF kamayadi"
+    }
+   ],
+   "answerOptionId": "q07-c42-18-b",
+   "explanation": "Gipoksiyada asosiy qözğatuvçi mediator ATF bölişi mumkin; u afferent tolani faollaştiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o66",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-19",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "CO₂ ning periferik kemoretseptorlar orqali ta’siri markaziy ta’siridan nima bilan farq qiladi?",
+   "options": [
+    {
+     "id": "q07-c42-19-a",
+     "text": "Kuçsizroq (~7 barobar), lekin 5 barobargaça tezroq"
+    },
+    {
+     "id": "q07-c42-19-b",
+     "text": "Kuçliroq, lekin sekinroq"
+    },
+    {
+     "id": "q07-c42-19-c",
+     "text": "Kuçliroq va tezroq"
+    },
+    {
+     "id": "q07-c42-19-d",
+     "text": "Umuman ta’sir qilmaydi"
+    }
+   ],
+   "answerOptionId": "q07-c42-19-a",
+   "explanation": "Periferik ta’sirning tezligi jismoniy iş boşida CO₂ ga javobni tezlaştirişda muhim bölişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o71",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-20",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "PCO₂ va pH doimiy uşlansa, arterial PO₂ 100 dan 60 mm sim. ust. gaça tuşganda ventilyatsiya qanday özgaradi?",
+   "options": [
+    {
+     "id": "q07-c42-20-a",
+     "text": "20 barobar ortadi"
+    },
+    {
+     "id": "q07-c42-20-b",
+     "text": "Taxminan ikki barobar ortadi"
+    },
+    {
+     "id": "q07-c42-20-c",
+     "text": "Kamayadi"
+    },
+    {
+     "id": "q07-c42-20-d",
+     "text": "Özgarmaydi"
+    }
+   ],
+   "answerOptionId": "q07-c42-20-b",
+   "explanation": "PO₂ 100 dan yuqorida ta’sir deyarli yöq; juda past PO₂ da ventilyatsiya 5 barobargaça ortadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o75",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-21",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Akklimatizatsiyada 2–3 kundan keyin ventilyatsiya ötkir holatdagidan ançagina köp ortişining sababi nima?",
+   "options": [
+    {
+     "id": "q07-c42-21-a",
+     "text": "Periferik kemoretseptorlar soni ortadi"
+    },
+    {
+     "id": "q07-c42-21-b",
+     "text": "Gemoglobin miqdori ikki barobar oşadi"
+    },
+    {
+     "id": "q07-c42-21-c",
+     "text": "Nafas markazi PCO₂ va H⁺ ga sezgirligining ~80 % ini yöqotadi"
+    },
+    {
+     "id": "q07-c42-21-d",
+     "text": "Öpka komplayensi oşadi"
+    }
+   ],
+   "answerOptionId": "q07-c42-21-c",
+   "explanation": "Endi CO₂ çiqib ketişi nafasni tormozlamaydi va past O₂ ventilyatsiyani 400–500 % gaça oşiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-22",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Jismoniy işda ventilyatsiya ortişining asosiy sababi nima deb hisoblanadi?",
+   "options": [
+    {
+     "id": "q07-c42-22-a",
+     "text": "Arterial PCO₂ ning keskin ortişi"
+    },
+    {
+     "id": "q07-c42-22-b",
+     "text": "Arterial pH ning keskin pasayişi"
+    },
+    {
+     "id": "q07-c42-22-c",
+     "text": "Miyadan muşaklarga ketayotgan impulslarning nafas markaziga kollateral ta’siri"
+    },
+    {
+     "id": "q07-c42-22-d",
+     "text": "Arterial PO₂ ning keskin pasayişi"
+    }
+   ],
+   "answerOptionId": "q07-c42-22-c",
+   "explanation": "Soğlom sportçida jismoniy işda arterial PO₂, PCO₂ va pH deyarli özgarmaydi; ventilyatsiya iş boşlanişi bilan darhol ortadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o89",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-23",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Jismoniy iş boşlanganda dastlabki 30–40 soniyada arterial PCO₂ köpinça qanday özgaradi?",
+   "options": [
+    {
+     "id": "q07-c42-23-a",
+     "text": "Keskin oşadi"
+    },
+    {
+     "id": "q07-c42-23-b",
+     "text": "Biroz pasayadi, keyin normaga qaytadi"
+    },
+    {
+     "id": "q07-c42-23-c",
+     "text": "Nolga tuşadi"
+    },
+    {
+     "id": "q07-c42-23-d",
+     "text": "Özgarmaydi"
+    }
+   ],
+   "answerOptionId": "q07-c42-23-b",
+   "explanation": "Miya nafasni \"oldindan\" qözğatadi va ventilyatsiya CO₂ ortişidan ilgarilab ketadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o94",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-24",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Nafas markazini susaytirib, dori ortiqça dozasidan ölimning köp qismiga sabab bölgan moddalar guruhi qaysi?",
+   "options": [
+    {
+     "id": "q07-c42-24-a",
+     "text": "Metilksantinlar"
+    },
+    {
+     "id": "q07-c42-24-b",
+     "text": "β₂-agonistlar"
+    },
+    {
+     "id": "q07-c42-24-c",
+     "text": "Antigistaminlar"
+    },
+    {
+     "id": "q07-c42-24-d",
+     "text": "Opioidlar"
+    }
+   ],
+   "answerOptionId": "q07-c42-24-d",
+   "explanation": "Opioidlar nafas markazini kuçli susaytiradi; morfin pöstloqqa nisbatan nafas markaziga kuçliroq ta’sir qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o102",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-25",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Çeyn–Stoks nafasining asosiy sababi nima?",
+   "options": [
+    {
+     "id": "q07-c42-25-a",
+     "text": "Öpka qoni gazlari özgarişining miyaga keçikib yetişi va teskari aloqaning tebranişi"
+    },
+    {
+     "id": "q07-c42-25-b",
+     "text": "Diafragma nervining falaji"
+    },
+    {
+     "id": "q07-c42-25-c",
+     "text": "Surfaktant yetişmasligi"
+    },
+    {
+     "id": "q07-c42-25-d",
+     "text": "Bronxiolalarning spazmi"
+    }
+   ],
+   "answerOptionId": "q07-c42-25-a",
+   "explanation": "Ortiqça nafas olinganda qon miyaga keç yetadi va markaz haddan taşqari susayadi; keyin teskari sikl boşlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o107",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-26",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Çeyn–Stoks nafasi qaysi ikki holatda paydo böladi?",
+   "options": [
+    {
+     "id": "q07-c42-26-a",
+     "text": "Baland toğ va jismoniy iş"
+    },
+    {
+     "id": "q07-c42-26-b",
+     "text": "Kamqonlik va CO bilan zaharlaniş"
+    },
+    {
+     "id": "q07-c42-26-c",
+     "text": "Oğir yurak yetişmovçiligi (keçikiş ortadi) va nafas markazlari şikastlanişi (javob kuçayadi)"
+    },
+    {
+     "id": "q07-c42-26-d",
+     "text": "Astma va emfizema"
+    }
+   ],
+   "answerOptionId": "q07-c42-26-c",
+   "explanation": "Normada bu mexanizm qon va suyuqliklardagi CO₂ va O₂ zaxirasi tufayli söndirilgan; bu ikki holatda söndiriş yengiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o107",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-27",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Obstruktiv uyqu apnoesining asosiy sababi nima?",
+   "options": [
+    {
+     "id": "q07-c42-27-a",
+     "text": "Uyquda halqum muşaklari böşaşib, tor halqum yopiladi"
+    },
+    {
+     "id": "q07-c42-27-b",
+     "text": "Diafragma falaji"
+    },
+    {
+     "id": "q07-c42-27-c",
+     "text": "Bronxlar spazmi"
+    },
+    {
+     "id": "q07-c42-27-d",
+     "text": "Nafas markazining buyruği töxtaydi"
+    }
+   ],
+   "answerOptionId": "q07-c42-27-a",
+   "explanation": "Köpinça semiz va yoşi kattaroq odamlarda uçraydi; baland xurrak va kunduzi uyquçanlik bilan keladi. Davo — CPAP yoki jarrohlik.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o116",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c42-28",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch42",
+   "stem": "Uyqu apnoesining eng köp uçraydigan turi qaysi?",
+   "options": [
+    {
+     "id": "q07-c42-28-a",
+     "text": "Sof markaziy"
+    },
+    {
+     "id": "q07-c42-28-b",
+     "text": "Barçasi teng uçraydi"
+    },
+    {
+     "id": "q07-c42-28-c",
+     "text": "Obstruktiv (yuqori nafas yöli töşilişi)"
+    },
+    {
+     "id": "q07-c42-28-d",
+     "text": "Aralaş"
+    }
+   ],
+   "answerOptionId": "q07-c42-28-c",
+   "explanation": "Aralaş tur ~15 %, sof markaziy tur 1 % dan kam.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch42",
+    "topicId": "07",
+    "blockId": "ch42-o116",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c43-01",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch43",
-   "stem": "Soğlom odamda FEV₁/FVC nisbati normal holda taxminan qança?",
+   "stem": "Kuçli nafas çiqarişda maksimal oqimga yetgandan keyin kuç oşirilsa ham oqim nega ortmaydi?",
    "options": [
     {
      "id": "q07-c43-01-a",
-     "text": "~80%"
+     "text": "Bir xil bosim bronxiolalarni ham siqib puçaytiradi va qarşilik oşadi"
     },
     {
      "id": "q07-c43-01-b",
-     "text": "~47%"
+     "text": "Alveolalar yorilib ketadi"
     },
     {
      "id": "q07-c43-01-c",
-     "text": "~100%"
+     "text": "Ovoz yoriği reflektor yopiladi"
     },
     {
      "id": "q07-c43-01-d",
-     "text": "<20%"
+     "text": "Diafragma töliq böşaşadi"
     }
    ],
    "answerOptionId": "q07-c43-01-a",
-   "explanation": "Normal 80%; qisman obstruksiyada ~47%; ötkir astmada <20%.",
+   "explanation": "Kuç ortgan sari alveolyar bosim ham, bronxiolalar puçayişi ham teng ortadi — bu dinamik siqiliş.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch43",
     "topicId": "07",
-    "blockId": "ch43-u16",
-    "printedPage": 513,
-    "pdfPage": 518,
-    "basis": "summary_uz"
+    "blockId": "ch43-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c43-02",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch43",
-   "stem": "Obstruktiv kasallikda (astma, emfizema) öpka hajmlari qanday özgaradi?",
+   "stem": "Nega öpka hajmi kiçraygan sari maksimal nafas çiqariş oqimi kamayadi?",
    "options": [
     {
      "id": "q07-c43-02-a",
-     "text": "Özgarmaydi"
+     "text": "Kiçik hajmda alveolyar bosim manfiy böladi"
     },
     {
      "id": "q07-c43-02-b",
-     "text": "TLC va RV kamayadi"
+     "text": "Kiçik hajmda diafragma kuçliroq qisqaradi"
     },
     {
      "id": "q07-c43-02-c",
-     "text": "Faqat FVC oşadi"
+     "text": "Kiçik hajmda surfaktant köpayadi"
     },
     {
      "id": "q07-c43-02-d",
-     "text": "TLC va RV oşadi, maksimal oqim keskin kamayadi"
+     "text": "Kiçik hajmda öpka tuzilmalarining elastik tortişi bronxlarni kamroq oçiq tutadi"
     }
    ],
    "answerOptionId": "q07-c43-02-d",
-   "explanation": "Havo oson kiradi, lekin tutilib qoladi; restriktiv kasallikda esa TLC va RV kamayadi.",
+   "explanation": "Kengaygan öpkada bronx va bronxiolalarni taşqi elastik tortiş qisman oçiq tutadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch43",
     "topicId": "07",
-    "blockId": "ch43-u12",
-    "printedPage": 513,
-    "pdfPage": 518,
-    "basis": "summary_uz"
+    "blockId": "ch43-o18",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c43-03",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch43",
-   "stem": "Obstruktiv kasallikda nafas çiqariş nafas olişdan nima uçun qiyin?",
+   "stem": "Restriktiv kasallikda TLC va RV qanday özgaradi?",
    "options": [
     {
      "id": "q07-c43-03-a",
-     "text": "Nafas çiqarişdagi musbat kökrak bosimi havo yöllarini yopadi, nafas olişdagi manfiy bosim esa ularni oçadi"
+     "text": "Ikkalasi kamayadi"
     },
     {
      "id": "q07-c43-03-b",
-     "text": "Nafas oliş muşaklari kuçliroq"
+     "text": "Ikkalasi ortadi"
     },
     {
      "id": "q07-c43-03-c",
-     "text": "Nafas çiqarişda surfaktant yöqoladi"
+     "text": "TLC ortadi, RV kamayadi"
     },
     {
      "id": "q07-c43-03-d",
-     "text": "Nafas çiqarişda diafragma falajlanadi"
+     "text": "Özgarmaydi"
     }
    ],
    "answerOptionId": "q07-c43-03-a",
-   "explanation": "Şu sababli havo kiradi-yu, çiqişi qiyin; oylar davomida TLC va RV ortadi.",
-   "difficulty": "hard",
+   "explanation": "Restriktiv kasalliklar — fibroz, sil, silikoz, kifoz, skolioz, fibroz plevrit; öpka normal maksimal hajmgaça kengaya olmaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch43",
     "topicId": "07",
-    "blockId": "ch43-u14",
-    "printedPage": 513,
-    "pdfPage": 518,
-    "basis": "summary_uz"
+    "blockId": "ch43-o22",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c43-04",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch43",
-   "stem": "Emfizemaning asosiy sababi nima?",
+   "stem": "Obstruktiv kasallikda yillar davomida TLC va RV nega ortadi?",
    "options": [
     {
      "id": "q07-c43-04-a",
-     "text": "Köp yillik çekiş"
+     "text": "Nafas olişda manfiy bosim yöllarni oçadi, nafas çiqarişda musbat bosim yopadi — havo qamaladi"
     },
     {
      "id": "q07-c43-04-b",
-     "text": "Kamqonlik"
+     "text": "Öpka kapillyarlari kengayadi"
     },
     {
      "id": "q07-c43-04-c",
-     "text": "Surfaktant yetişmovçiligi"
+     "text": "Surfaktant ortiqça ajraladi"
     },
     {
      "id": "q07-c43-04-d",
-     "text": "Tuğma yurak nuqsoni"
+     "text": "Köprak muşaklari gipertrofiyalanadi"
     }
    ],
    "answerOptionId": "q07-c43-04-a",
-   "explanation": "Emfizema — köp yillik çekiş natijasida yuzaga keladigan obstruktiv va destruktiv jarayon.",
-   "difficulty": "easy",
+   "explanation": "Havo öpkaga oson kiradi, lekin çiqişi qiyin; natijada öpka asta kattalaşadi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch43",
     "topicId": "07",
-    "blockId": "ch43-u18",
-    "printedPage": 513,
-    "pdfPage": 518,
-    "basis": "summary_uz"
+    "blockId": "ch43-o22",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q07-c43-05",
-   "version": 1,
+   "version": 2,
    "topicId": "07",
    "lessonId": "ch43",
-   "stem": "Qondagi PO₂ qaysi usul bilan ölçanadi?",
+   "stem": "Soğlom odamda FEV₁/FVC qança?",
    "options": [
     {
      "id": "q07-c43-05-a",
-     "text": "Refraktometriya"
+     "text": "~100 %"
     },
     {
      "id": "q07-c43-05-b",
-     "text": "Polyarografiya (platina elektrod)"
+     "text": "~80 %"
     },
     {
      "id": "q07-c43-05-c",
-     "text": "Şişa pH elektrodi"
+     "text": "~47 %"
     },
     {
      "id": "q07-c43-05-d",
-     "text": "Spirometriya"
+     "text": "~20 %"
     }
    ],
    "answerOptionId": "q07-c43-05-b",
-   "explanation": "PO₂ polyarografik usulda ölçanadi; PCO₂ esa membranali şişa elektrod va Genderson-Gasselbax tenglamasi bilan.",
-   "difficulty": "medium",
+   "explanation": "Havo yöli töşilganda u 47 % gaça, ötkir astmada 20 % dan ham kamgaça tuşişi mumkin.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch43",
     "topicId": "07",
-    "blockId": "ch43-u7",
-    "printedPage": 513,
-    "pdfPage": 518,
-    "basis": "summary_uz"
+    "blockId": "ch43-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-06",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Restriktiv kasallikda FEV₁/FVC qanday böladi?",
+   "options": [
+    {
+     "id": "q07-c43-06-a",
+     "text": "Faqat 20 % dan past"
+    },
+    {
+     "id": "q07-c43-06-b",
+     "text": "Normal yoki ortgan"
+    },
+    {
+     "id": "q07-c43-06-c",
+     "text": "Keskin kamaygan"
+    },
+    {
+     "id": "q07-c43-06-d",
+     "text": "Doimo 0 ga yaqin"
+    }
+   ],
+   "answerOptionId": "q07-c43-06-b",
+   "explanation": "Fibrozda FEV₁ ham, FVC ham kamayadi, lekin FVC köproq kamaygani uçun nisbat normal yoki yuqori qoladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-07",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Çekişda emfizemaning rivojlanişida nikotinning ta’siri qaysi?",
+   "options": [
+    {
+     "id": "q07-c43-07-a",
+     "text": "Surfaktantni yemiradi"
+    },
+    {
+     "id": "q07-c43-07-b",
+     "text": "Kiprikçalarni qisman falaj qilib, şilliq çiqişini qiyinlaştiradi"
+    },
+    {
+     "id": "q07-c43-07-c",
+     "text": "Bronxial arteriyalarni kengaytiradi"
+    },
+    {
+     "id": "q07-c43-07-d",
+     "text": "Alveolyar makrofaglarni faollaştiradi"
+    }
+   ],
+   "answerOptionId": "q07-c43-07-b",
+   "explanation": "Bundan taşqari ortiqça şilliq ajraladi va alveolyar makrofaglar tormozlanadi; surunkali infeksiya va obstruksiya rivojlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-08",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Surunkali emfizemada alveola devorlarining qança qismi yemirilişi mumkin?",
+   "options": [
+    {
+     "id": "q07-c43-08-a",
+     "text": "5–10 %"
+    },
+    {
+     "id": "q07-c43-08-b",
+     "text": "50–80 %"
+    },
+    {
+     "id": "q07-c43-08-c",
+     "text": "20–25 %"
+    },
+    {
+     "id": "q07-c43-08-d",
+     "text": "100 %"
+    }
+   ],
+   "answerOptionId": "q07-c43-08-b",
+   "explanation": "Alveolalarda qamalgan havo ularni çözadi; infeksiya bilan birga devorlar keng yemiriladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-09",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Emfizemada öng yurak yetişmovçiligi nega rivojlanadi?",
+   "options": [
+    {
+     "id": "q07-c43-09-a",
+     "text": "Kapillyarlar soni kamayib, öpka tomirlari qarşiligi va öpka arteriyasi bosimi ortadi"
+    },
+    {
+     "id": "q07-c43-09-b",
+     "text": "Qonda gemoglobin kamayadi"
+    },
+    {
+     "id": "q07-c43-09-c",
+     "text": "Çap yurakdan qon öpkada töxtaydi"
+    },
+    {
+     "id": "q07-c43-09-d",
+     "text": "Bronxial arteriyalar torayadi"
+    }
+   ],
+   "answerOptionId": "q07-c43-09-a",
+   "explanation": "Alveola devorlari bilan birga kapillyarlar yöqoladi; öpka gipertenziyasi öng qorinçaga ortiqça yuklama beradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-10",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Bir öpka pnevmoniya bilan zararlanganda aortadagi qon saturatsiyasi taxminan qança böladi?",
+   "options": [
+    {
+     "id": "q07-c43-10-a",
+     "text": "~78 %"
+    },
+    {
+     "id": "q07-c43-10-b",
+     "text": "~60 %"
+    },
+    {
+     "id": "q07-c43-10-c",
+     "text": "~40 %"
+    },
+    {
+     "id": "q07-c43-10-d",
+     "text": "~97 %"
+    }
+   ],
+   "answerOptionId": "q07-c43-10-a",
+   "explanation": "Soğ öpkadan qon 97 %, zararlangan öpkadan ~60 % töyingan holda çiqadi; aralaşmasi ~78 %.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-11",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Bir öpka atelektazga uçraganda nega aortadagi saturatsiya faqat yengil pasayadi?",
+   "options": [
+    {
+     "id": "q07-c43-11-a",
+     "text": "Gemoglobinning O₂ ga moyilligi ortadi"
+    },
+    {
+     "id": "q07-c43-11-b",
+     "text": "Puçaygan öpka tomirlari siqilib va torayib, qonning köpi soğ öpkaga ketadi"
+    },
+    {
+     "id": "q07-c43-11-c",
+     "text": "Bronxial qon O₂ ni qöşadi"
+    },
+    {
+     "id": "q07-c43-11-d",
+     "text": "Puçaygan öpkada diffuziya kuçayadi"
+    }
+   ],
+   "answerOptionId": "q07-c43-11-b",
+   "explanation": "Tomirlarning mexanik siqilişi va gipoksik vazokonstriksiya tufayli qonning ~5/6 qismi ventilyatsiyalanayotgan öpkadan ötadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-12",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Havo yöli töşilganda qattiq (fibroz) öpka puçaya olmasa, nima böladi?",
+   "options": [
+    {
+     "id": "q07-c43-12-a",
+     "text": "Plevra böşliğiga havo kiradi"
+    },
+    {
+     "id": "q07-c43-12-b",
+     "text": "Alveolalar havo bilan töla qoladi"
+    },
+    {
+     "id": "q07-c43-12-c",
+     "text": "Alveolalarda kuçli manfiy bosim hosil bölib, ular şiş suyuqligi bilan töladi"
+    },
+    {
+     "id": "q07-c43-12-d",
+     "text": "Öpka kapillyarlari yorilib qon ketadi"
+    }
+   ],
+   "answerOptionId": "q07-c43-12-c",
+   "explanation": "Qamalgan havo qonga sörilganda manfiy bosim kapillyarlardan suyuqlik tortadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-13",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Allergik astmada semiz hujayralar ajratadigan qaysi modda havo yöllarini ayniqsa kuçli toraytiradi?",
+   "options": [
+    {
+     "id": "q07-c43-13-a",
+     "text": "Azot oksidi"
+    },
+    {
+     "id": "q07-c43-13-b",
+     "text": "Anafilaksiyaning sekin ta’sir qiluvçi moddasi (leykotriyenlar)"
+    },
+    {
+     "id": "q07-c43-13-c",
+     "text": "Prostatsiklin"
+    },
+    {
+     "id": "q07-c43-13-d",
+     "text": "Adrenalin"
+    }
+   ],
+   "answerOptionId": "q07-c43-13-b",
+   "explanation": "Semiz hujayralar gistamin, leykotriyenlar, eozinofillar xemotaktik omili va bradikinin ajratadi: şiş, quyuq şilliq va silliq muşak spazmi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o67",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-14",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Astmali odamda nafasning qaysi fazasi ayniqsa qiyin?",
+   "options": [
+    {
+     "id": "q07-c43-14-a",
+     "text": "Nafas oliş"
+    },
+    {
+     "id": "q07-c43-14-b",
+     "text": "Ikkalasi teng"
+    },
+    {
+     "id": "q07-c43-14-c",
+     "text": "Nafas çiqariş"
+    },
+    {
+     "id": "q07-c43-14-d",
+     "text": "Faqat apnoe davri"
+    }
+   ],
+   "answerOptionId": "q07-c43-14-c",
+   "explanation": "Nafas çiqarişda taşqi bosim allaqaçon toraygan bronxiolalarni yanada siqadi; FRC va RV ortadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o67",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-15",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Astmada allergik reaksiyada qaysi antitelolar semiz hujayralarga birikadi?",
+   "options": [
+    {
+     "id": "q07-c43-15-a",
+     "text": "IgA"
+    },
+    {
+     "id": "q07-c43-15-b",
+     "text": "IgG"
+    },
+    {
+     "id": "q07-c43-15-c",
+     "text": "IgE"
+    },
+    {
+     "id": "q07-c43-15-d",
+     "text": "IgM"
+    }
+   ],
+   "answerOptionId": "q07-c43-15-c",
+   "explanation": "Gul çangi semiz hujayralarga birikkan IgE bilan reaksiyaga kirib, mediatorlar ajralişini qözğatadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o67",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-16",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Silning keçki bosqiçida diffuziya siğimi nega kamayadi?",
+   "options": [
+    {
+     "id": "q07-c43-16-a",
+     "text": "Alveolyar PO₂ oşadi"
+    },
+    {
+     "id": "q07-c43-16-b",
+     "text": "Gemoglobin kamayadi"
+    },
+    {
+     "id": "q07-c43-16-c",
+     "text": "Membrana yuzasi kamayadi va qalinligi ortadi (fibroz)"
+    },
+    {
+     "id": "q07-c43-16-d",
+     "text": "Ölik böşliq kamayadi"
+    }
+   ],
+   "answerOptionId": "q07-c43-16-c",
+   "explanation": "Butun öpka böylab fibroz sohalari va kavernalar işlayotgan öpka töqimasini kamaytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o84",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-17",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Sianid bilan zaharlanişda gipoksiyaning mexanizmi qaysi?",
+   "options": [
+    {
+     "id": "q07-c43-17-a",
+     "text": "Nafas markazi falaj böladi"
+    },
+    {
+     "id": "q07-c43-17-b",
+     "text": "Öpkada diffuziya buziladi"
+    },
+    {
+     "id": "q07-c43-17-c",
+     "text": "Sitoxrom oksidaza töşilib, töqimalar O₂ dan foydalana olmaydi"
+    },
+    {
+     "id": "q07-c43-17-d",
+     "text": "Gemoglobin O₂ ni biriktira olmaydi"
+    }
+   ],
+   "answerOptionId": "q07-c43-17-c",
+   "explanation": "O₂ yetarli kelsa ham töqimalar undan foydalana olmaydi; şuning uçun O₂ bilan davolaş foyda bermaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o92",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-18",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Qaysi gipoksiya turida O₂ bilan davolaş 100 % samarali?",
+   "options": [
+    {
+     "id": "q07-c43-18-a",
+     "text": "Kamqonlikda"
+    },
+    {
+     "id": "q07-c43-18-b",
+     "text": "Atmosfera gipoksiyasida"
+    },
+    {
+     "id": "q07-c43-18-c",
+     "text": "Öngdan çapga şuntda"
+    },
+    {
+     "id": "q07-c43-18-d",
+     "text": "Sianid bilan zaharlanişda"
+    }
+   ],
+   "answerOptionId": "q07-c43-18-b",
+   "explanation": "Atmosferada O₂ kamligi O₂ beriş bilan töliq tuzatiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o102",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-19",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Gipoventilyatsiya gipoksiyasida toza O₂ bilan davolaşning çeklovi nima?",
+   "options": [
+    {
+     "id": "q07-c43-19-a",
+     "text": "O₂ nafas markazini darhol töxtatadi"
+    },
+    {
+     "id": "q07-c43-19-b",
+     "text": "O₂ umuman foyda bermaydi"
+    },
+    {
+     "id": "q07-c43-19-c",
+     "text": "O₂ gipoksemiyani tuzatadi, lekin qonda ortgan CO₂ ni kamaytirmaydi"
+    },
+    {
+     "id": "q07-c43-19-d",
+     "text": "O₂ faqat CO₂ ni kamaytiradi"
+    }
+   ],
+   "answerOptionId": "q07-c43-19-c",
+   "explanation": "Toza O₂ bilan har nafasda alveolaga 5 barobar köp O₂ kiradi, lekin CO₂ çiqarilişi ventilyatsiyaga boğliq bölib qolaveradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o102",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-20",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Diffuziya buzilişida O₂ bilan davolaş nega juda foydali?",
+   "options": [
+    {
+     "id": "q07-c43-20-a",
+     "text": "O₂ membranani yupqalaştiradi"
+    },
+    {
+     "id": "q07-c43-20-b",
+     "text": "Alveolyar PO₂ 600 gaça oşib, diffuziya bosim farqi 60 dan 560 mm sim. ust. gaça ortadi"
+    },
+    {
+     "id": "q07-c43-20-c",
+     "text": "O₂ gemoglobin miqdorini oşiradi"
+    },
+    {
+     "id": "q07-c43-20-d",
+     "text": "O₂ öpka şişini darhol yöqotadi"
+    }
+   ],
+   "answerOptionId": "q07-c43-20-b",
+   "explanation": "Bosim farqi 800 % dan köp ortadi; öpka şişida qon O₂ ni 3–4 barobar tez oladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o102",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-21",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Kamqonlik tufayli gipoksiyada O₂ bilan davolaş qanday foyda beradi?",
+   "options": [
+    {
+     "id": "q07-c43-21-a",
+     "text": "Umuman foydasiz"
+    },
+    {
+     "id": "q07-c43-21-b",
+     "text": "100 % samarali"
+    },
+    {
+     "id": "q07-c43-21-c",
+     "text": "Kam foyda — qonda erigan holda 7–30 % qöşimça O₂ taşiladi"
+    },
+    {
+     "id": "q07-c43-21-d",
+     "text": "Gemoglobinni töliq töyintiradi"
+    }
+   ],
+   "answerOptionId": "q07-c43-21-c",
+   "explanation": "Alveolalarda O₂ allaqaçon normal; muammo taşişda. Lekin erigan O₂ ning oz ortişi ham hayotiy bölişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o102",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-22",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Nima uçun kamqonlik bölgan odamda sianoz deyarli bölmaydi?",
+   "options": [
+    {
+     "id": "q07-c43-22-a",
+     "text": "100 ml arterial qonda 5 g deoksigenlanişi uçun gemoglobin yetarli emas"
+    },
+    {
+     "id": "q07-c43-22-b",
+     "text": "Kamqonlikda gemoglobin qizil rangini yöqotadi"
+    },
+    {
+     "id": "q07-c43-22-c",
+     "text": "Kamqonlikda PO₂ juda yuqori"
+    },
+    {
+     "id": "q07-c43-22-d",
+     "text": "Kamqonlikda qon tomirlari torayadi"
+    }
+   ],
+   "answerOptionId": "q07-c43-22-a",
+   "explanation": "Aniq sianoz uçun arterial qonda 100 ml da 5 g dan ortiq deoksigemoglobin kerak; politsitemiyada esa sianoz köp uçraydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o106",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-23",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Diffuziya buzilişidan gipoksiyada nega odatda jiddiy giperkapniya bölmaydi?",
+   "options": [
+    {
+     "id": "q07-c43-23-a",
+     "text": "CO₂ O₂ dan 20 barobar tez diffuziyalanadi va giperkapniya ventilyatsiyani kuçaytirib tuzaladi"
+    },
+    {
+     "id": "q07-c43-23-b",
+     "text": "CO₂ gemoglobinga birikmaydi"
+    },
+    {
+     "id": "q07-c43-23-c",
+     "text": "CO₂ ning hosil bölişi kamayadi"
+    },
+    {
+     "id": "q07-c43-23-d",
+     "text": "CO₂ buyrak orqali çiqariladi"
+    }
+   ],
+   "answerOptionId": "q07-c43-23-a",
+   "explanation": "Giperkapniya gipoksiya bilan faqat gipoventilyatsiya va qon aylaniş yetişmovçiligida birga keladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-24",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Arterial PCO₂ 120–150 mm sim. ust. gaça kötarilsa nima böladi?",
+   "options": [
+    {
+     "id": "q07-c43-24-a",
+     "text": "CO₂ nafasni susaytirib, yovuz doira va ölimga olib keladi"
+    },
+    {
+     "id": "q07-c43-24-b",
+     "text": "Faqat yengil hansiraş paydo böladi"
+    },
+    {
+     "id": "q07-c43-24-c",
+     "text": "Sianoz yöqoladi"
+    },
+    {
+     "id": "q07-c43-24-d",
+     "text": "Nafas maksimal kuçayadi va PCO₂ normaga qaytadi"
+    }
+   ],
+   "answerOptionId": "q07-c43-24-a",
+   "explanation": "Bu darajada köproq CO₂ → nafas susayişi → yana köproq CO₂ zanjiri tez nafas töxtaşiga olib keladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-25",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Dispnoe hissining paydo bölişida qaysi uç omil qatnaşadi?",
+   "options": [
+    {
+     "id": "q07-c43-25-a",
+     "text": "Nafas gazlari özgarişi (ayniqsa giperkapniya), nafas muşaklari işi va ruhiy holat"
+    },
+    {
+     "id": "q07-c43-25-b",
+     "text": "Faqat yurak urişi tezligi"
+    },
+    {
+     "id": "q07-c43-25-c",
+     "text": "Faqat arterial PO₂ pasayişi"
+    },
+    {
+     "id": "q07-c43-25-d",
+     "text": "Gemoglobin, harorat va pH"
+    }
+   ],
+   "answerOptionId": "q07-c43-25-a",
+   "explanation": "Ba’zan gazlar normal bölsa ham, kuçli nafas işi yoki psixologik qörquv dispnoe hissini beradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o117",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q07-c43-26",
+   "version": 2,
+   "topicId": "07",
+   "lessonId": "ch43",
+   "stem": "Sun’iy nafasda öpkadagi bosim haddan taşqari yuqori bölsa, nima xavfli?",
+   "options": [
+    {
+     "id": "q07-c43-26-a",
+     "text": "Venoz qaytiş qiyinlaşib, yurak çiqarişi ölimgaça kamayişi mumkin"
+    },
+    {
+     "id": "q07-c43-26-b",
+     "text": "Öpka komplayensi oşib ketadi"
+    },
+    {
+     "id": "q07-c43-26-c",
+     "text": "Arterial PCO₂ nolga tuşadi"
+    },
+    {
+     "id": "q07-c43-26-d",
+     "text": "Surfaktant ajralişi kuçayadi"
+    }
+   ],
+   "answerOptionId": "q07-c43-26-a",
+   "explanation": "Öpkada 30 mm sim. ust. dan yuqori musbat bosim bir neça daqiqadan köp tursa, venoz qaytiş yetarsizligidan ölim bölişi mumkin.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch43",
+    "topicId": "07",
+    "blockId": "ch43-o134",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   }

@@ -1,810 +1,4800 @@
 {
- "origin": "Claude (DrStudy sessiyasi) — kitobning özbekça izohlari (Guyton & Hall, 14-naşr) asosida, 2026-11-17. Ekspert tekşiruvi kerak.",
+ "origin": "Claude (iMedu sessiyasi) — iMedu’ning öz matni (Guyton, Netter, Costanzo, Boron asosida) böyiça, 2026-12-09. Ekspert tekşiruvi kerak.",
  "questions": [
   {
    "id": "q06-c33-01",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch33",
-   "stem": "Eritrotsitning örtaça umri qança?",
+   "stem": "Nima uçun gemoglobin plazmada erkin emas, eritrotsit içida taşiladi?",
    "options": [
     {
      "id": "q06-c33-01-a",
-     "text": "4–8 soat"
+     "text": "Plazma oqsillari gemoglobinni parçalaydi"
     },
     {
      "id": "q06-c33-01-b",
-     "text": "~10 kun"
+     "text": "Plazmada gemoglobin kislorod biriktira olmaydi"
     },
     {
      "id": "q06-c33-01-c",
-     "text": "~1 yil"
+     "text": "Erkin gemoglobin darhol metgemoglobinga aylanadi"
     },
     {
      "id": "q06-c33-01-d",
-     "text": "~120 kun"
+     "text": "Erkin gemoglobin kapillyar va buyrak koptokçasi orqali sizib yöqoladi"
     }
    ],
    "answerOptionId": "q06-c33-01-d",
-   "explanation": "Eritrotsit ~120 kun yaşaydi; trombotsit 8–12 kun, granulotsit qonda 4–8 soat.",
+   "explanation": "Plazmada erkin gemoglobin har gal kapillyardan ötganda ~3 % i töqimaga yoki siydikka sizib ketadi. Hujayra içida bölganda bu yöqotiş bölmaydi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch33",
     "topicId": "06",
-    "blockId": "ch33-u1",
-    "printedPage": 415,
-    "pdfPage": 420,
-    "basis": "summary_uz"
+    "blockId": "ch33-o0",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c33-02",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch33",
-   "stem": "1 g gemoglobin qança O₂ biriktiradi?",
+   "stem": "Eritrotsitdagi karboangidrazaning asosiy ahamiyati nima?",
    "options": [
     {
      "id": "q06-c33-02-a",
-     "text": "5 ml"
+     "text": "Fe²⁺ ni Fe³⁺ ga ötişdan saqlaydi"
     },
     {
      "id": "q06-c33-02-b",
-     "text": "1,34 ml"
+     "text": "CO₂ ni bikarbonat şaklida köp taşiş imkonini beradi"
     },
     {
      "id": "q06-c33-02-c",
-     "text": "20 ml"
+     "text": "Glyukozani parçalab ATF hosil qiladi"
     },
     {
      "id": "q06-c33-02-d",
-     "text": "0,03 ml"
+     "text": "Kislorodning gemoglobinga birikişini tezlaştiradi"
     }
    ],
    "answerOptionId": "q06-c33-02-b",
-   "explanation": "1 g Hb 1,34 ml O₂ biriktiradi; 100 ml qon erkaklarda ~20 ml, ayollarda ~19 ml O₂ taşiydi.",
+   "explanation": "Karboangidraza CO₂ + H₂O reaksiyasini bir neça ming barobar tezlaştiradi. Şu tufayli qon töqimalardan öpkaga köp CO₂ ni HCO₃⁻ holida taşiydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch33",
     "topicId": "06",
-    "blockId": "ch33-u3",
-    "printedPage": 415,
-    "pdfPage": 420,
-    "basis": "summary_uz"
+    "blockId": "ch33-o0",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c33-03",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch33",
-   "stem": "Kattalarda eritrotsitlar asosan qayerda hosil böladi?",
+   "stem": "Eritrotsitning kapillyardan siqilib ötganda yorilmasligiga asosiy sabab nima?",
    "options": [
     {
      "id": "q06-c33-03-a",
-     "text": "Taloqda"
+     "text": "Içida yadro va sitoskelet yöq"
     },
     {
      "id": "q06-c33-03-b",
-     "text": "Sariqlik xaltasida"
+     "text": "Kapillyar diametri eritrotsitdan katta"
     },
     {
      "id": "q06-c33-03-c",
-     "text": "Jigarda"
+     "text": "Membranasida köp kollagen bor"
     },
     {
      "id": "q06-c33-03-d",
-     "text": "Pardasimon suyaklar iligida (umurtqa, töş, qovurğa, yonboş suyagi)"
+     "text": "Membranasi içidagi moddaga nisbatan ortiqça köp"
     }
    ],
    "answerOptionId": "q06-c33-03-d",
-   "explanation": "~20 yoşdan keyin uzun suyaklar iliği yoğga aylanadi; eritropoez asosan pardasimon suyaklarda davom etadi.",
+   "explanation": "Eritrotsit \"xaltaça\"ga öxşaydi: membranasi ortiqça bölgani uçun şakli özgarganda membrana çözilmaydi va hujayra yorilmaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch33",
     "topicId": "06",
-    "blockId": "ch33-u5",
-    "printedPage": 415,
-    "pdfPage": 420,
-    "basis": "summary_uz"
+    "blockId": "ch33-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c33-04",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch33",
-   "stem": "Eritrotsit rivojlanişining qaysi bosqiçida gemoglobin ilk bor paydo böladi?",
+   "stem": "Eritrotsitda NADPH asosan qaysi yöl bilan hosil böladi va nima uçun kerak?",
    "options": [
     {
      "id": "q06-c33-04-a",
-     "text": "Polixromatofil eritroblast"
+     "text": "Pentoza yöli; glutationni tiklab hujayrani oksidlanişdan saqlaydi"
     },
     {
      "id": "q06-c33-04-b",
-     "text": "Retikulotsit"
+     "text": "Oksidlovçi fosforillaniş; gem sintezi uçun"
     },
     {
      "id": "q06-c33-04-c",
-     "text": "Proeritroblast"
+     "text": "Glikoliz; 2,3-DFG sintezi uçun"
     },
     {
      "id": "q06-c33-04-d",
-     "text": "Bazofil eritroblast"
+     "text": "Krebs sikli; ATF sintezi uçun"
     }
    ],
    "answerOptionId": "q06-c33-04-a",
-   "explanation": "Proeritroblast → bazofil → polixromatofil (Hb paydo böladi) → ortoxromatik eritroblast → retikulotsit → eritrotsit.",
-   "difficulty": "medium",
+   "explanation": "Eritrotsitda mitoxondriya yöq. Glyukozaning ~10 % i pentoza yöliga ketadi, u NADPH beradi; NADPH glutationni qaytarib, oksidlovçi zararlanişdan himoya qiladi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch33",
     "topicId": "06",
-    "blockId": "ch33-u5",
-    "printedPage": 415,
-    "pdfPage": 420,
-    "basis": "summary_uz"
+    "blockId": "ch33-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c33-05",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch33",
-   "stem": "Eritropoezning asosiy regulyatori nima?",
+   "stem": "Soğlom erkakda butun qondagi gemoglobin taxminan qança?",
    "options": [
     {
      "id": "q06-c33-05-a",
-     "text": "Qondagi eritrotsitlar soni"
+     "text": "~8 g/dl"
     },
     {
      "id": "q06-c33-05-b",
-     "text": "Temir miqdori"
+     "text": "~25 g/dl"
     },
     {
      "id": "q06-c33-05-c",
-     "text": "Qon bosimi"
+     "text": "~34 g/dl"
     },
     {
      "id": "q06-c33-05-d",
-     "text": "Töqimalarning oksigenatsiyasi (gipoksiya → eritropoetin)"
+     "text": "~15 g/dl"
     }
    ],
    "answerOptionId": "q06-c33-05-d",
-   "explanation": "Gipoksiya buyrakda HIF-1 orqali eritropoetin işlab çiqarişni oşiradi; eritropoetinning ~90% buyrakda hosil böladi.",
-   "difficulty": "medium",
+   "explanation": "Erkaklarda ~15 g/dl, ayollarda ~14 g/dl. 34 g/dl — bu eritrotsit içidagi gemoglobin konsentratsiyasi çegarasi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch33",
     "topicId": "06",
-    "blockId": "ch33-u10",
-    "printedPage": 415,
-    "pdfPage": 420,
-    "basis": "summary_uz"
+    "blockId": "ch33-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c33-06",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch33",
-   "stem": "Eritrotsit yetilişi uçun DNK sintezida qaysi vitaminlar zarur?",
+   "stem": "100 ml qon gemoglobin hisobiga erkakda taxminan qança kislorod taşiy oladi?",
    "options": [
     {
      "id": "q06-c33-06-a",
-     "text": "A va E"
+     "text": "~1,34 ml"
     },
     {
      "id": "q06-c33-06-b",
-     "text": "C va D"
+     "text": "~5 ml"
     },
     {
      "id": "q06-c33-06-c",
-     "text": "K va B₁"
+     "text": "~45 ml"
     },
     {
      "id": "q06-c33-06-d",
-     "text": "B₁₂ va folat"
+     "text": "~20 ml"
     }
    ],
    "answerOptionId": "q06-c33-06-d",
-   "explanation": "B₁₂ va folat DNK sintezi uçun kerak; ular yetişmasa yetiliş buziladi. Gemoglobin uçun esa temir kerak.",
-   "difficulty": "hard",
+   "explanation": "1 g gemoglobin 1,34 ml O₂ biriktiradi; 15 g/dl × 1,34 ≈ 20 ml O₂ / 100 ml qon.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch33",
     "topicId": "06",
-    "blockId": "ch33-u1",
-    "printedPage": 415,
-    "pdfPage": 420,
-    "basis": "summary_uz"
+    "blockId": "ch33-o9",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-07",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Bemorda gematokrit 30 %, eritrotsitlar 4,5 mln/mkl. MCV qança va bu qanday hujayralar?",
+   "options": [
+    {
+     "id": "q06-c33-07-a",
+     "text": "~67 fL — makrotsitlar"
+    },
+    {
+     "id": "q06-c33-07-b",
+     "text": "~90 fL — normotsitlar"
+    },
+    {
+     "id": "q06-c33-07-c",
+     "text": "~150 fL — makrotsitlar"
+    },
+    {
+     "id": "q06-c33-07-d",
+     "text": "~67 fL — mikrotsitlar"
+    }
+   ],
+   "answerOptionId": "q06-c33-07-d",
+   "explanation": "MCV = gematokrit × 10 / eritrotsitlar (mln/mkl) = 300 / 4,5 ≈ 67 fL. 80 fL dan kiçik — mikrotsit (masalan, temir tanqisligi).",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o9",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-08",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Katta odamda eritrotsitlar asosan qayerda hosil böladi?",
+   "options": [
+    {
+     "id": "q06-c33-08-a",
+     "text": "Son va yelka suyagining butun iligida"
+    },
+    {
+     "id": "q06-c33-08-b",
+     "text": "Umurtqalar, töş suyagi, qovurğalar va yonboş suyagi iligida"
+    },
+    {
+     "id": "q06-c33-08-c",
+     "text": "Jigar va taloqda"
+    },
+    {
+     "id": "q06-c33-08-d",
+     "text": "Limfa tugunlarida"
+    }
+   ],
+   "answerOptionId": "q06-c33-08-b",
+   "explanation": "20 yoşga kelib uzun suyaklar iligi yoğga aylanadi. Katta odamda eritrotsitlar asosan yassi suyaklar iligida hosil böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o18",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-09",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Suyak iligida hujayralarning ~75 % i leykotsitlar qatoriga tegişli, qonda esa eritrotsitlar leykotsitlardan 500 barobar köp. Bunga sabab nima?",
+   "options": [
+    {
+     "id": "q06-c33-09-a",
+     "text": "Eritrotsitlar qonda bölinib köpayadi"
+    },
+    {
+     "id": "q06-c33-09-b",
+     "text": "Leykotsitlar qisqa, eritrotsitlar uzoq yaşaydi"
+    },
+    {
+     "id": "q06-c33-09-c",
+     "text": "Leykotsitlar asosan limfa tugunlarida qoladi"
+    },
+    {
+     "id": "q06-c33-09-d",
+     "text": "Eritrotsitlar jigarda ham hosil böladi"
+    }
+   ],
+   "answerOptionId": "q06-c33-09-b",
+   "explanation": "Qisqa yaşaydigan hujayralarni doimo köp işlab çiqariş kerak. Eritrotsit ~120 kun yaşaydi, neytrofil esa qonda bir neça soat.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o18",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-10",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Laboratoriyada östirilganda eritrotsitlar koloniyasini beradigan yönaltirilgan özak hujayra qanday ataladi?",
+   "options": [
+    {
+     "id": "q06-c33-10-a",
+     "text": "KHB-E"
+    },
+    {
+     "id": "q06-c33-10-b",
+     "text": "Mieloblast"
+    },
+    {
+     "id": "q06-c33-10-c",
+     "text": "KHB-GM"
+    },
+    {
+     "id": "q06-c33-10-d",
+     "text": "Pluripotent özak hujayra"
+    }
+   ],
+   "answerOptionId": "q06-c33-10-a",
+   "explanation": "Yönaltirilgan özak hujayralar koloniya hosil qiluvçi birlik (KHB) deyiladi: KHB-E — eritrotsitlar, KHB-GM — granulotsit va monotsitlar.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-11",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Ösiş induktorlari va differensiatsiya induktorlari farqi nimada?",
+   "options": [
+    {
+     "id": "q06-c33-11-a",
+     "text": "Ösiş omillari faqat ilikdan taşqarida hosil böladi"
+    },
+    {
+     "id": "q06-c33-11-b",
+     "text": "Differensiatsiya omillari faqat eritrotsitlarga ta’sir qiladi"
+    },
+    {
+     "id": "q06-c33-11-c",
+     "text": "Ikkalasi bir xil oqsillar, faqat dozasi boşqa"
+    },
+    {
+     "id": "q06-c33-11-d",
+     "text": "Ösiş omillari hujayrani köpaytiradi, differensiatsiya omillari uni yetiltiradi"
+    }
+   ],
+   "answerOptionId": "q06-c33-11-d",
+   "explanation": "IL-3, KSO lar va eritropoetin köpayişni kuçaytiradi; yetiliş esa alohida oqsillar — differensiatsiya induktorlari işi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-12",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Eritrotsitlar qatorida gemoglobin birinçi marta qaysi bosqiçda paydo böladi?",
+   "options": [
+    {
+     "id": "q06-c33-12-a",
+     "text": "Retikulotsitda"
+    },
+    {
+     "id": "q06-c33-12-b",
+     "text": "Polixromatofil eritroblastda"
+    },
+    {
+     "id": "q06-c33-12-c",
+     "text": "Proeritroblastda"
+    },
+    {
+     "id": "q06-c33-12-d",
+     "text": "Pluripotent özak hujayrada"
+    }
+   ],
+   "answerOptionId": "q06-c33-12-b",
+   "explanation": "Bazofil eritroblastda gemoglobin hali kam; polixromatofil eritroblastda birinçi marta paydo böladi, ortoxromatik bosqiçda yadro çiqariladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-13",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Normada retikulotsitlar barça eritrotsitlarning qança qismini taşkil qiladi?",
+   "options": [
+    {
+     "id": "q06-c33-13-a",
+     "text": "~10 %"
+    },
+    {
+     "id": "q06-c33-13-b",
+     "text": "1 % dan biroz kam"
+    },
+    {
+     "id": "q06-c33-13-c",
+     "text": "Umuman bölmaydi"
+    },
+    {
+     "id": "q06-c33-13-d",
+     "text": "~25 %"
+    }
+   ],
+   "answerOptionId": "q06-c33-13-b",
+   "explanation": "Retikulotsit qonda 1–2 kunda yetuk eritrotsitga aylanadi, şuning uçun normada <1 %.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-14",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Temir tanqisligi kamqonligi bor bemorga temir preparati berildi. 5–7 kundan keyin qaysi körsatkiç birinçi bölib oşadi?",
+   "options": [
+    {
+     "id": "q06-c33-14-a",
+     "text": "Ferritin normallaşadi"
+    },
+    {
+     "id": "q06-c33-14-b",
+     "text": "Gematokrit normaga qaytadi"
+    },
+    {
+     "id": "q06-c33-14-c",
+     "text": "MCV normaga qaytadi"
+    },
+    {
+     "id": "q06-c33-14-d",
+     "text": "Retikulotsitlar soni"
+    }
+   ],
+   "answerOptionId": "q06-c33-14-d",
+   "explanation": "Davolaş boşlanganda ilik javobi avval retikulotsitlar köpayişi bilan körinadi (\"retikulotsitar kriz\"); gemoglobin va zaxira keyinroq tiklanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-15",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Eritropoetinning asosiy manbai qaysi a’zo?",
+   "options": [
+    {
+     "id": "q06-c33-15-a",
+     "text": "Jigar (~90 %)"
+    },
+    {
+     "id": "q06-c33-15-b",
+     "text": "Suyak iligi"
+    },
+    {
+     "id": "q06-c33-15-c",
+     "text": "Taloq"
+    },
+    {
+     "id": "q06-c33-15-d",
+     "text": "Buyrak (~90 %)"
+    }
+   ],
+   "answerOptionId": "q06-c33-15-d",
+   "explanation": "Eritropoetinning ~90 % i buyrakda (peritubulyar interstitsial hujayralarda), qolgani asosan jigarda hosil böladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-16",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Buyrak töqimasida kislorod kamayganda eritropoetin geni qaysi omil orqali faollaşadi?",
+   "options": [
+    {
+     "id": "q06-c33-16-a",
+     "text": "Interleykin-3"
+    },
+    {
+     "id": "q06-c33-16-b",
+     "text": "Gipoksiyada induksiyalanuvçi omil-1 (HIF-1)"
+    },
+    {
+     "id": "q06-c33-16-c",
+     "text": "Gepsidin"
+    },
+    {
+     "id": "q06-c33-16-d",
+     "text": "Trombopoetin"
+    }
+   ],
+   "answerOptionId": "q06-c33-16-b",
+   "explanation": "HIF-1 transkripsiya omili eritropoetin genidagi gipoksiyaga javob elementiga birikib transkripsiyani kuçaytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-17",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Ikkala buyragi olib taşlangan bemorda qanday özgariş kutiladi?",
+   "options": [
+    {
+     "id": "q06-c33-17-a",
+     "text": "Faqat leykotsitlar kamayadi"
+    },
+    {
+     "id": "q06-c33-17-b",
+     "text": "Kamqonlik, çunki boşqa töqimalar kerakli eritropoetinning faqat 1/3–1/2 qismini beradi"
+    },
+    {
+     "id": "q06-c33-17-c",
+     "text": "Politsitemiya, çunki eritropoetin parçalanmaydi"
+    },
+    {
+     "id": "q06-c33-17-d",
+     "text": "Eritrotsitlar soni özgarmaydi, jigar töliq kompensatsiya qiladi"
+    }
+   ],
+   "answerOptionId": "q06-c33-17-b",
+   "explanation": "Buyraksiz faqat ~10 % eritropoetin qoladi; bu eritrotsit ehtiyojining uçdan bir–yarmini qoplaydi — kamqonlik muqarrar.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-18",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Baland toğga çiqqan odamda yangi eritrotsitlar qonda qaçon paydo böla boşlaydi?",
+   "options": [
+    {
+     "id": "q06-c33-18-a",
+     "text": "Taxminan 5 kundan keyin"
+    },
+    {
+     "id": "q06-c33-18-b",
+     "text": "3–4 oydan keyin"
+    },
+    {
+     "id": "q06-c33-18-c",
+     "text": "Bir neça daqiqada"
+    },
+    {
+     "id": "q06-c33-18-d",
+     "text": "24 soatda"
+    }
+   ],
+   "answerOptionId": "q06-c33-18-a",
+   "explanation": "Eritropoetin daqiqa–soatlarda oşadi, 24 soatda eng yuqori böladi, lekin yangi hujayralar ~5 kundan keyin çiqadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-19",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "B₁₂ va foliy kislota yetişmasligida eritrotsitlar nima uçun katta va mört böladi?",
+   "options": [
+    {
+     "id": "q06-c33-19-a",
+     "text": "Eritropoetin işlab çiqarilmaydi"
+    },
+    {
+     "id": "q06-c33-19-b",
+     "text": "Membrana lipidlari hosil bölmaydi"
+    },
+    {
+     "id": "q06-c33-19-c",
+     "text": "Timidin trifosfat va DNK hosil bölişi buziladi, yadro yetilmaydi"
+    },
+    {
+     "id": "q06-c33-19-d",
+     "text": "Gemoglobin sintezi töxtaydi"
+    }
+   ],
+   "answerOptionId": "q06-c33-19-c",
+   "explanation": "Ikkala vitamin timidin trifosfat uçun kerak. DNK sintezi buzilib, bölinmaydigan katta makrotsitlar hosil böladi; umri 2–3 barobar qisqa.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o57",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-20",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Pernitsioz anemiyada B₁₂ nima uçun sörilmaydi?",
+   "options": [
+    {
+     "id": "q06-c33-20-a",
+     "text": "Ovqatda B₁₂ yöq"
+    },
+    {
+     "id": "q06-c33-20-b",
+     "text": "Yonboş içak B₁₂ ni parçalaydi"
+    },
+    {
+     "id": "q06-c33-20-c",
+     "text": "Jigar B₁₂ ni saqlay olmaydi"
+    },
+    {
+     "id": "q06-c33-20-d",
+     "text": "Me’da qoplovçi hujayralari içki omil ajratmaydi"
+    }
+   ],
+   "answerOptionId": "q06-c33-20-d",
+   "explanation": "Atrofiyaga uçragan me’da içki omil işlab çiqarmaydi. Içki omilsiz B₁₂ yonboş içak retseptorlariga birika olmaydi va pinotsitoz bilan sörilmaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o62",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-21",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "B₁₂ sörilişi töxtagandan keyin kamqonlik nima uçun odatda 3–4 yilda rivojlanadi?",
+   "options": [
+    {
+     "id": "q06-c33-21-a",
+     "text": "Jigardagi zaxira kunlik ehtiyojdan ~1000 barobar köp"
+    },
+    {
+     "id": "q06-c33-21-b",
+     "text": "Foliy kislota B₁₂ ni töliq almaştiradi"
+    },
+    {
+     "id": "q06-c33-21-c",
+     "text": "B₁₂ içak bakteriyalarida ham hosil böladi"
+    },
+    {
+     "id": "q06-c33-21-d",
+     "text": "Eritrotsitlar 3–4 yil yaşaydi"
+    }
+   ],
+   "answerOptionId": "q06-c33-21-a",
+   "explanation": "Kuniga 1–3 mkg B₁₂ kerak, zaxira esa bundan ~1000 barobar köp — u yillar davomida sarflanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o62",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-22",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Katta odamning asosiy gemoglobini (HbA) qanday zanjirlardan tuzilgan?",
+   "options": [
+    {
+     "id": "q06-c33-22-a",
+     "text": "2 α + 2 δ"
+    },
+    {
+     "id": "q06-c33-22-b",
+     "text": "4 β"
+    },
+    {
+     "id": "q06-c33-22-c",
+     "text": "2 α + 2 γ"
+    },
+    {
+     "id": "q06-c33-22-d",
+     "text": "2 α + 2 β"
+    }
+   ],
+   "answerOptionId": "q06-c33-22-d",
+   "explanation": "HbA = α₂β₂; HbF = α₂γ₂; HbA₂ = α₂δ₂.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-23",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Gemoglobinda kislorod qanday birikadi?",
+   "options": [
+    {
+     "id": "q06-c33-23-a",
+     "text": "Fe²⁺ ning koordinatsion boğiga, molekula (O₂) holida böş birikadi"
+    },
+    {
+     "id": "q06-c33-23-b",
+     "text": "Globin aminokislotalariga kovalent birikadi"
+    },
+    {
+     "id": "q06-c33-23-c",
+     "text": "Fe³⁺ ga ion boğ bilan mahkam birikadi"
+    },
+    {
+     "id": "q06-c33-23-d",
+     "text": "Kislorod ioni holida temirga birikadi"
+    }
+   ],
+   "answerOptionId": "q06-c33-23-a",
+   "explanation": "Kislorod ion holiga ötmaydi, böş va qaytar birikadi; buning uçun temir Fe²⁺ bölişi kerak.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-24",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Homila gemoglobini (HbF) nima uçun kislorodga moyilligi yuqori?",
+   "options": [
+    {
+     "id": "q06-c33-24-a",
+     "text": "Temiri Fe³⁺ holida"
+    },
+    {
+     "id": "q06-c33-24-b",
+     "text": "Unda 8 ta temir atomi bor"
+    },
+    {
+     "id": "q06-c33-24-c",
+     "text": "2,3-DFG ni kuçsiz biriktiradi"
+    },
+    {
+     "id": "q06-c33-24-d",
+     "text": "Unda β zanjirlar köp"
+    }
+   ],
+   "answerOptionId": "q06-c33-24-c",
+   "explanation": "HbF ning γ zanjirlari 2,3-DFG ni kuçsiz biriktiradi, şuning uçun O₂ ga moyilligi yuqori — bu kislorodning onadan homilaga ötişini osonlaştiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-25",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Öroqsimon hujayrali kamqonlikning molekulyar sababi nima?",
+   "options": [
+    {
+     "id": "q06-c33-25-a",
+     "text": "Gemda temir örniga rux"
+    },
+    {
+     "id": "q06-c33-25-b",
+     "text": "α zanjirlarning töliq yöqligi"
+    },
+    {
+     "id": "q06-c33-25-c",
+     "text": "β zanjirning 6-örnida glutamin kislota örniga valin"
+    },
+    {
+     "id": "q06-c33-25-d",
+     "text": "Spektrin oqsili nuqsoni"
+    }
+   ],
+   "answerOptionId": "q06-c33-25-c",
+   "explanation": "HbS da bitta aminokislota almaşgan; kislorod kam bölganda HbS 15 mkm gaça kristallar hosil qilib hujayrani öroq şakliga keltiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-26",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Plazmada temirni taşiydigan oqsil qaysi?",
+   "options": [
+    {
+     "id": "q06-c33-26-a",
+     "text": "Gaptoglobin"
+    },
+    {
+     "id": "q06-c33-26-b",
+     "text": "Gemosiderin"
+    },
+    {
+     "id": "q06-c33-26-c",
+     "text": "Ferritin"
+    },
+    {
+     "id": "q06-c33-26-d",
+     "text": "Transferrin"
+    }
+   ],
+   "answerOptionId": "q06-c33-26-d",
+   "explanation": "Içakdan sörilgan temir apotransferrin bilan birikib transferrin hosil qiladi; ferritin — hujayra içidagi zaxira şakli.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o85",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-27",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Tanadagi temirning eng katta qismi qayerda?",
+   "options": [
+    {
+     "id": "q06-c33-27-a",
+     "text": "Ferritinda (~65 %)"
+    },
+    {
+     "id": "q06-c33-27-b",
+     "text": "Mioglobinda (~30 %)"
+    },
+    {
+     "id": "q06-c33-27-c",
+     "text": "Gemoglobinda (~65 %)"
+    },
+    {
+     "id": "q06-c33-27-d",
+     "text": "Transferrinda (~15 %)"
+    }
+   ],
+   "answerOptionId": "q06-c33-27-c",
+   "explanation": "Jami 4–5 g: gemoglobin ~65 %, mioglobin ~4 %, gem fermentlari ~1 %, transferrin ~0,1 %, zaxira 15–30 %.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o85",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-28",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Tana temir miqdorini asosan qanday boşqaradi?",
+   "options": [
+    {
+     "id": "q06-c33-28-a",
+     "text": "Eritrotsit umrini özgartirib"
+    },
+    {
+     "id": "q06-c33-28-b",
+     "text": "Safro bilan çiqarişni oşirib"
+    },
+    {
+     "id": "q06-c33-28-c",
+     "text": "Siydik bilan çiqarişni özgartirib"
+    },
+    {
+     "id": "q06-c33-28-d",
+     "text": "Içakdan sörilişni özgartirib (gepsidin orqali)"
+    }
+   ],
+   "answerOptionId": "q06-c33-28-d",
+   "explanation": "Tanada temirni faol çiqariş mexanizmi yöq. Zaxira töla bölsa gepsidin oşib, ferroportinni parçalaydi va sörilişni kamaytiradi; zaxira tugasa söriliş 5 barobar va undan köp oşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o89",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-29",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Qarigan eritrotsitlar asosan qayerda yoriladi va nima uçun?",
+   "options": [
+    {
+     "id": "q06-c33-29-a",
+     "text": "Buyrakda — koptokçada filtrlanadi"
+    },
+    {
+     "id": "q06-c33-29-b",
+     "text": "Suyak iligida — u yerga qaytib keladi"
+    },
+    {
+     "id": "q06-c33-29-c",
+     "text": "Taloqda — qizil pulpa yöllari ~3 mkm, mört hujayra siqilib öta olmaydi"
+    },
+    {
+     "id": "q06-c33-29-d",
+     "text": "Jigarda — Kupfer hujayralari ularni tirikligida yutadi"
+    }
+   ],
+   "answerOptionId": "q06-c33-29-c",
+   "explanation": "Eritrotsit diametri ~8 mkm, taloq trabekulalari orasidagi yöllar ~3 mkm. Egiluvçanligini yöqotgan eski hujayra şu yerda yoriladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o96",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-30",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Gem halqasi parçalanganda qanday ketma-ketlik böladi?",
+   "options": [
+    {
+     "id": "q06-c33-30-a",
+     "text": "Gem → globin → aminokislotalar"
+    },
+    {
+     "id": "q06-c33-30-b",
+     "text": "Gem → bilirubin → buyrak orqali töliq çiqadi"
+    },
+    {
+     "id": "q06-c33-30-c",
+     "text": "Gem → porfobilinogen → siydik"
+    },
+    {
+     "id": "q06-c33-30-d",
+     "text": "Gem → biliverdin (+ CO) → bilirubin → jigar → safro"
+    }
+   ],
+   "answerOptionId": "q06-c33-30-d",
+   "explanation": "Gem oksigenaza halqani oçib biliverdin va oz miqdorda CO hosil qiladi; biliverdin bilirubinga aylanadi va jigar uni safro bilan çiqaradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o96",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-31",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Surunkali qon yöqotişda qanday kamqonlik rivojlanadi?",
+   "options": [
+    {
+     "id": "q06-c33-31-a",
+     "text": "Aplastik"
+    },
+    {
+     "id": "q06-c33-31-b",
+     "text": "Mikrotsitar gipoxrom (temir tanqisligi)"
+    },
+    {
+     "id": "q06-c33-31-c",
+     "text": "Makrotsitar (megaloblastik)"
+    },
+    {
+     "id": "q06-c33-31-d",
+     "text": "Sferotsitar"
+    }
+   ],
+   "answerOptionId": "q06-c33-31-b",
+   "explanation": "Odam içakdan temirni yöqotiş tezligida söra olmaydi; kiçik va gemoglobini kam hujayralar hosil böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o108",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-32",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Aplastik kamqonlik holatlarining taxminan yarmida sabab qanday?",
+   "options": [
+    {
+     "id": "q06-c33-32-a",
+     "text": "Faqat nurlaniş"
+    },
+    {
+     "id": "q06-c33-32-b",
+     "text": "Sabab topilmaydi (idiopatik)"
+    },
+    {
+     "id": "q06-c33-32-c",
+     "text": "Faqat B₁₂ yetişmovçiligi"
+    },
+    {
+     "id": "q06-c33-32-d",
+     "text": "Faqat irsiy sferotsitoz"
+    }
+   ],
+   "answerOptionId": "q06-c33-32-b",
+   "explanation": "Nurlaniş, kimyoterapiya, benzol, autoimmun kasalliklar ma’lum sabablar; lekin taxminan yarmida sabab aniqlanmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-33",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Irsiy sferotsitozda eritrotsitlar nima uçun taloqda oson yoriladi?",
+   "options": [
+    {
+     "id": "q06-c33-33-a",
+     "text": "Antitelolar bilan qoplangan"
+    },
+    {
+     "id": "q06-c33-33-b",
+     "text": "Glyukoza-6-fosfat degidrogenaza yöq"
+    },
+    {
+     "id": "q06-c33-33-c",
+     "text": "Gemoglobini kristallanadi"
+    },
+    {
+     "id": "q06-c33-33-d",
+     "text": "Membrana skeleti nuqsoni tufayli şarsimon, ortiqça \"böş\" membranasi yöq"
+    }
+   ],
+   "answerOptionId": "q06-c33-33-d",
+   "explanation": "Spektrin, ankirin yoki band 3 nuqsonida hujayra şarsimon böladi; siqiliş kuçiga çiday olmaydi va taloq pulpasidan ötayotganda yoriladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o118",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-34",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Öroqsimon hujayra krizi qanday \"yovuz doira\" hosil qiladi?",
+   "options": [
+    {
+     "id": "q06-c33-34-a",
+     "text": "Gipoksiya → öroqlaniş → kapillyar tiqiliş → yanada gipoksiya"
+    },
+    {
+     "id": "q06-c33-34-b",
+     "text": "Politsitemiya → qovuşqoqlik → tromboz → politsitemiya"
+    },
+    {
+     "id": "q06-c33-34-c",
+     "text": "Temir yöqotiş → mikrotsitoz → qon ketiş"
+    },
+    {
+     "id": "q06-c33-34-d",
+     "text": "Gemoliz → bilirubin → jigar yetişmovçiligi → gemoliz"
+    }
+   ],
+   "answerOptionId": "q06-c33-34-a",
+   "explanation": "Kislorod kamayganda HbS kristallanadi, eritrotsitlar yorilib kapillyarlarni tiqadi, bu kislorodni yanada kamaytiradi — jarayon soatlarda kuçayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o118",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-35",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Oğir kamqonlikda yurak çiqarişi nima uçun oşadi?",
+   "options": [
+    {
+     "id": "q06-c33-35-a",
+     "text": "Qon qovuşqoqligi pasayadi va gipoksiya periferik tomirlarni kengaytiradi"
+    },
+    {
+     "id": "q06-c33-35-b",
+     "text": "Arterial bosim keskin oşadi"
+    },
+    {
+     "id": "q06-c33-35-c",
+     "text": "Qon hajmi 2 barobar oşadi"
+    },
+    {
+     "id": "q06-c33-35-d",
+     "text": "Eritropoetin yurakni bevosita stimullaydi"
+    }
+   ],
+   "answerOptionId": "q06-c33-35-a",
+   "explanation": "Qovuşqoqlik ~3 dan ~1,5 gaça tuşadi, gipoksiya tomirlarni kengaytiradi — venoz qaytiş oşadi va yurak çiqarişi 3–4 barobargaça oşişi mumkin.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o121",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-36",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Kamqonligi bor odam nima uçun jismoniy zöriqişda ötkir yurak yetişmovçiligiga moyil?",
+   "options": [
+    {
+     "id": "q06-c33-36-a",
+     "text": "Qon qovuşqoqligi zöriqişda keskin oşadi"
+    },
+    {
+     "id": "q06-c33-36-b",
+     "text": "Kamqonlikda yurak muşagi atrofiyaga uçraydi"
+    },
+    {
+     "id": "q06-c33-36-c",
+     "text": "Eritropoetin yurak ritmini buzadi"
+    },
+    {
+     "id": "q06-c33-36-d",
+     "text": "Yurak çiqarişi tinç holatda ham yuqori, zaxirasi kam qoladi"
+    }
+   ],
+   "answerOptionId": "q06-c33-36-d",
+   "explanation": "Yurak allaqaçon köp işlayapti; zöriqişda çiqarişni yanada oşira olmaydi, töqimalar gipoksiyaga uçraydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o121",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-37",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Ikkilamçi politsitemiyaga misol qaysi?",
+   "options": [
+    {
+     "id": "q06-c33-37-a",
+     "text": "splenektomiyadan keyin trombotsitoz"
+    },
+    {
+     "id": "q06-c33-37-b",
+     "text": "Baland toğda yaşovçilarda eritrotsitlar 6–7 mln/mkl gaça oşişi"
+    },
+    {
+     "id": "q06-c33-37-c",
+     "text": "Temir tanqisligida eritrotsitlar kamayişi"
+    },
+    {
+     "id": "q06-c33-37-d",
+     "text": "JAK2 mutatsiyasi tufayli eritrotsitlar 8 mln/mkl"
+    }
+   ],
+   "answerOptionId": "q06-c33-37-b",
+   "explanation": "Ikkilamçi politsitemiya gipoksiyaga javob: baland toğ, yurak yoki öpka yetişmovçiligi. Haqiqiy politsitemiya esa ilik hujayralari mutatsiyasi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o127",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-38",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Haqiqiy politsitemiyada yurak çiqarişi nima uçun köpinça normaga yaqin?",
+   "options": [
+    {
+     "id": "q06-c33-38-a",
+     "text": "Arterial bosim doim past böladi"
+    },
+    {
+     "id": "q06-c33-38-b",
+     "text": "Qovuşqoqlik oşişi venoz qaytişni kamaytiradi, qon hajmi oşişi uni oşiradi — ikkalasi muvozanatlaşadi"
+    },
+    {
+     "id": "q06-c33-38-c",
+     "text": "Eritropoetin yurakni susaytiradi"
+    },
+    {
+     "id": "q06-c33-38-d",
+     "text": "Leykotsitlar köpayişi qon oqimini tezlaştiradi"
+    }
+   ],
+   "answerOptionId": "q06-c33-38-b",
+   "explanation": "Ikki qarama-qarşi omil bir-birini taxminan kompensatsiya qiladi; arterial bosim esa bemorlarning ~1/3 qismida oşgan.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o132",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c33-39",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch33",
+   "stem": "Haqiqiy politsitemiyada bemorning terisi qanday körinadi?",
+   "options": [
+    {
+     "id": "q06-c33-39-a",
+     "text": "Normal rangda"
+    },
+    {
+     "id": "q06-c33-39-b",
+     "text": "Oqarib ketgan, sarğiş"
+    },
+    {
+     "id": "q06-c33-39-c",
+     "text": "Qizil yuzli, kökimtir (sianotik) tusda"
+    },
+    {
+     "id": "q06-c33-39-d",
+     "text": "Bronza rangida"
+    }
+   ],
+   "answerOptionId": "q06-c33-39-c",
+   "explanation": "Teri osti venoz çigalida qon köp va sekin oqadi; köp deoksigemoglobin kök rang beradi, umumiy qon köpligi esa qizillik beradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch33",
+    "topicId": "06",
+    "blockId": "ch33-o132",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c34-01",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch34",
-   "stem": "Qondagi leykotsitlarning eng köp qismini qaysi hujayralar taşkil qiladi?",
+   "stem": "Katta odam qonida leykotsitlar taxminan qança?",
    "options": [
     {
      "id": "q06-c34-01-a",
-     "text": "Neytrofillar (~62%)"
+     "text": "~7000/mkl"
     },
     {
      "id": "q06-c34-01-b",
-     "text": "Limfotsitlar (~30%)"
+     "text": "~700/mkl"
     },
     {
      "id": "q06-c34-01-c",
-     "text": "Monotsitlar (~5%)"
+     "text": "~70 000/mkl"
     },
     {
      "id": "q06-c34-01-d",
-     "text": "Eozinofillar (~2%)"
+     "text": "~5 mln/mkl"
     }
    ],
    "answerOptionId": "q06-c34-01-a",
-   "explanation": "Normal WBC ~7000/µl: neytrofil 62%, limfotsit 30%, monotsit 5,3%, eozinofil 2,3%, bazofil 0,4%.",
+   "explanation": "Leykotsitlar ~7000/mkl (normada ~4000–10 000/mkl); eritrotsitlar esa ~5 mln/mkl.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch34",
     "topicId": "06",
-    "blockId": "ch34-u3",
-    "printedPage": 424,
-    "pdfPage": 429,
-    "basis": "summary_uz"
+    "blockId": "ch34-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c34-02",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch34",
-   "stem": "Monotsit töqimaga çiqqaç qanday hujayraga aylanadi?",
+   "stem": "Leykotsitar formulada eng köp uçraydigan hujayra qaysi?",
    "options": [
     {
      "id": "q06-c34-02-a",
-     "text": "Makrofagga"
+     "text": "Neytrofil (~62 %)"
     },
     {
      "id": "q06-c34-02-b",
-     "text": "Trombotsitga"
+     "text": "Eozinofil (~30 %)"
     },
     {
      "id": "q06-c34-02-c",
-     "text": "Plazma hujayraga"
+     "text": "Monotsit (~30 %)"
     },
     {
      "id": "q06-c34-02-d",
-     "text": "Neytrofilga"
+     "text": "Limfotsit (~62 %)"
     }
    ],
    "answerOptionId": "q06-c34-02-a",
-   "explanation": "Monotsit töqimada 5 marta şişib (60–80 µm), lizosomalarga töla makrofagga aylanadi va oylab yaşaydi.",
+   "explanation": "Neytrofillar ~62 %, limfotsitlar ~30 %, monotsitlar ~5 %, eozinofillar ~2 %, bazofillar ~0,4 %.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch34",
     "topicId": "06",
-    "blockId": "ch34-u10",
-    "printedPage": 424,
-    "pdfPage": 429,
-    "basis": "summary_uz"
+    "blockId": "ch34-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c34-03",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch34",
-   "stem": "Opsonizatsiya nima?",
+   "stem": "Ötkir bakterial infeksiyada qonda tayoqça yadroli neytrofillar köpayişi nimani körsatadi?",
    "options": [
     {
      "id": "q06-c34-03-a",
-     "text": "Leykotsitning kimyoviy moddalar tomon harakati"
+     "text": "Leykoz boşlangan"
     },
     {
      "id": "q06-c34-03-b",
-     "text": "Zarraçaga antitana va komplement C3 yopişib, uni fagotsitga \"tanitişi\""
+     "text": "Ilik zaxiradan yoş neytrofillarni çiqaryapti"
     },
     {
      "id": "q06-c34-03-c",
-     "text": "Leykotsitning kapillyar devoridan ötişi"
+     "text": "Ilik aplaziyaga uçragan"
     },
     {
      "id": "q06-c34-03-d",
-     "text": "Bakteriyaning hujayra içida parçalanişi"
+     "text": "Neytrofillar qonda bölinib köpaymoqda"
     }
    ],
    "answerOptionId": "q06-c34-03-b",
-   "explanation": "Fagotsitdagi retseptorlar antitana va C3 ni taniydi, şuning uçun opsonizatsiyalangan zarraça oson yutiladi.",
-   "difficulty": "medium",
+   "explanation": "Ilikda ~6 kunlik zaxira bor; yalliğlaniş mahsulotlari uni qonga çiqaradi va yoş (tayoqça yadroli) şakllar köpayadi — \"formulaning çapga siljişi\".",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch34",
     "topicId": "06",
-    "blockId": "ch34-u13",
-    "printedPage": 424,
-    "pdfPage": 429,
-    "basis": "summary_uz"
+    "blockId": "ch34-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c34-04",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch34",
-   "stem": "Mieloperoksidaza H₂O₂ va Cl⁻ dan qanday bakteritsid modda hosil qiladi?",
+   "stem": "Suyak iligida qondagidan taxminan neça barobar köp leykotsit saqlanadi?",
    "options": [
     {
      "id": "q06-c34-04-a",
-     "text": "Superoksid"
+     "text": "~100 barobar"
     },
     {
      "id": "q06-c34-04-b",
-     "text": "Nitrat"
+     "text": "Ilikda leykotsit saqlanmaydi"
     },
     {
      "id": "q06-c34-04-c",
-     "text": "Gipoxlorit"
+     "text": "~3 barobar (taxminan 6 kunlik zaxira)"
     },
     {
      "id": "q06-c34-04-d",
-     "text": "Lizozim"
+     "text": "Teng miqdorda"
     }
    ],
    "answerOptionId": "q06-c34-04-c",
-   "explanation": "Mieloperoksidaza H₂O₂ va Cl⁻ dan kuçli bakteritsid gipoxlorit hosil qiladi.",
-   "difficulty": "hard",
+   "explanation": "Ilikda qonda aylanayotgandan ~3 barobar köp leykotsit bor — bu ~6 kunlik zaxira.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch34",
     "topicId": "06",
-    "blockId": "ch34-u16",
-    "printedPage": 424,
-    "pdfPage": 429,
-    "basis": "summary_uz"
+    "blockId": "ch34-o15",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c34-05",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch34",
-   "stem": "Leykotsitlarning kimyoviy moddalar tomon yönalgan harakati nima deyiladi?",
+   "stem": "Monotsitning töqimadagi taqdiri qanday?",
    "options": [
     {
      "id": "q06-c34-05-a",
-     "text": "Xemotaksis"
+     "text": "Makrofagga aylanib, töqimada oylab yaşaydi"
     },
     {
      "id": "q06-c34-05-b",
-     "text": "Diapedez"
+     "text": "Bir neça soatda halok böladi"
     },
     {
      "id": "q06-c34-05-c",
-     "text": "Opsonizatsiya"
+     "text": "Qonga qaytib, limfotsitga aylanadi"
     },
     {
      "id": "q06-c34-05-d",
-     "text": "Pinotsitoz"
+     "text": "Plazmatik hujayraga aylanadi"
     }
    ],
    "answerOptionId": "q06-c34-05-a",
-   "explanation": "Xemotaksisni bakteriya toksinlari, töqima parçalaniş mahsulotlari, komplement va iviş mahsulotlari qözğatadi.",
-   "difficulty": "medium",
+   "explanation": "Monotsit qonda qisqa vaqt aylanadi, töqimada kattalaşib makrofagga aylanadi va fagotsitozda halok bölmasa oylab yaşaydi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch34",
     "topicId": "06",
-    "blockId": "ch34-u10",
-    "printedPage": 424,
-    "pdfPage": 429,
-    "basis": "summary_uz"
+    "blockId": "ch34-o15",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-06",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Töqimaga kirgan monotsit makrofagga aylanganda diametri qança gaça kattalaşişi mumkin?",
+   "options": [
+    {
+     "id": "q06-c34-06-a",
+     "text": "2 barobar kiçrayadi"
+    },
+    {
+     "id": "q06-c34-06-b",
+     "text": "7–8 mkm gaça"
+    },
+    {
+     "id": "q06-c34-06-c",
+     "text": "500 mkm gaça"
+    },
+    {
+     "id": "q06-c34-06-d",
+     "text": "60–80 mkm gaça (5 barobargaça)"
+    }
+   ],
+   "answerOptionId": "q06-c34-06-d",
+   "explanation": "Monotsit töqimada şişib diametrini 5 barobargaça oşiradi — 60–80 mkm, deyarli közga körinadigan ölçamgaça.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-07",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Neytrofilning endoteliy böylab dumalaşi va mahkam yopişişini qaysi molekulalar ta’minlaydi?",
+   "options": [
+    {
+     "id": "q06-c34-07-a",
+     "text": "Ikkalasi — gistamin"
+    },
+    {
+     "id": "q06-c34-07-b",
+     "text": "Dumalaş — integrinlar; yopişiş — selektinlar"
+    },
+    {
+     "id": "q06-c34-07-c",
+     "text": "Ikkalasi — komplement C3b"
+    },
+    {
+     "id": "q06-c34-07-d",
+     "text": "Dumalaş — selektinlar; mahkam yopişiş — integrinlar va ICAM-1"
+    }
+   ],
+   "answerOptionId": "q06-c34-07-d",
+   "explanation": "TNF va IL-1 endoteliyda selektin va ICAM-1 ni köpaytiradi. Selektinlar dumalaşni, integrin–ICAM-1 boğlanişi mahkam yopişişni (marginatsiya) beradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o25",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-08",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Leykotsitning butun kapillyar devoridagi teşikçadan siqilib ötişi qanday ataladi?",
+   "options": [
+    {
+     "id": "q06-c34-08-a",
+     "text": "Xemotaksis"
+    },
+    {
+     "id": "q06-c34-08-b",
+     "text": "Opsonizatsiya"
+    },
+    {
+     "id": "q06-c34-08-c",
+     "text": "Diapedez"
+    },
+    {
+     "id": "q06-c34-08-d",
+     "text": "Fagotsitoz"
+    }
+   ],
+   "answerOptionId": "q06-c34-08-c",
+   "explanation": "Endoteliy hujayralari orasidagi teşikça hujayradan kiçik bölsa ham, hujayra bölak-bölak siqilib ötadi — diapedez.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o25",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-09",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Quyidagilardan qaysi biri neytrofillar uçun kuçli xemotaktik modda?",
+   "options": [
+    {
+     "id": "q06-c34-09-a",
+     "text": "Komplementning C5a qismi"
+    },
+    {
+     "id": "q06-c34-09-b",
+     "text": "Glyukoza"
+    },
+    {
+     "id": "q06-c34-09-c",
+     "text": "Albumin"
+    },
+    {
+     "id": "q06-c34-09-d",
+     "text": "Eritropoetin"
+    }
+   ],
+   "answerOptionId": "q06-c34-09-a",
+   "explanation": "Xemotaktik moddalar: bakteriya toksinlari, töqima parçalaniş mahsulotlari, komplement (C5a), iviş mahsulotlari, leykotriyenlar, IL-8.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o31",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-10",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Xemotaksis nima uçun deyarli istalgan töqima nuqtasiga leykotsitlarni yetkaza oladi?",
+   "options": [
+    {
+     "id": "q06-c34-10-a",
+     "text": "Xemotaktik moddalar qon orqali butun tanaga tarqaladi"
+    },
+    {
+     "id": "q06-c34-10-b",
+     "text": "Leykotsitlar limfa orqali keladi"
+    },
+    {
+     "id": "q06-c34-10-c",
+     "text": "Leykotsitlar 1 mm/s tezlikda harakat qiladi"
+    },
+    {
+     "id": "q06-c34-10-d",
+     "text": "U ~100 mkm gaça ta’sir qiladi, töqimaning deyarli heç bir nuqtasi kapillyardan 50 mkm dan uzoq emas"
+    }
+   ],
+   "answerOptionId": "q06-c34-10-d",
+   "explanation": "Gradiyent 100 mkm gaça seziladi; kapillyarlar orasidagi masofa kiçik bölgani uçun signal kapillyardagi leykotsitlarni oson tortadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o31",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-11",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Opsonizatsiya nima?",
+   "options": [
+    {
+     "id": "q06-c34-11-a",
+     "text": "Mikrobning antitelo va komplement (C3b) bilan qoplanib fagotsitozga tayyorlanişi"
+    },
+    {
+     "id": "q06-c34-11-b",
+     "text": "Leykotsitning endoteliyga yopişişi"
+    },
+    {
+     "id": "q06-c34-11-c",
+     "text": "Fagosomaning lizosoma bilan qöşilişi"
+    },
+    {
+     "id": "q06-c34-11-d",
+     "text": "Bakteriyaning toksin ajratişi"
+    }
+   ],
+   "answerOptionId": "q06-c34-11-a",
+   "explanation": "Asosiy opsoninlar — IgG va komplementning C3b qismi; fagotsit retseptorlari ularga birikib fagotsitozni boşlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-12",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Bitta neytrofil odatda neçta bakteriyani yutgandan keyin faolsizlanadi?",
+   "options": [
+    {
+     "id": "q06-c34-12-a",
+     "text": "3–20 ta"
+    },
+    {
+     "id": "q06-c34-12-b",
+     "text": "~1000 ta"
+    },
+    {
+     "id": "q06-c34-12-c",
+     "text": "~100 ta"
+    },
+    {
+     "id": "q06-c34-12-d",
+     "text": "1 ta"
+    }
+   ],
+   "answerOptionId": "q06-c34-12-a",
+   "explanation": "Neytrofil 3–20 ta bakteriya yutib öladi; faollaşgan makrofag esa 100 tagaça yuta oladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o40",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-13",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Makrofagning neytrofildan farqi qaysi?",
+   "options": [
+    {
+     "id": "q06-c34-13-a",
+     "text": "Faqat qonda işlaydi"
+    },
+    {
+     "id": "q06-c34-13-b",
+     "text": "Lizosomalari yöq"
+    },
+    {
+     "id": "q06-c34-13-c",
+     "text": "Bakteriyalarni yuta olmaydi"
+    },
+    {
+     "id": "q06-c34-13-d",
+     "text": "Katta zarralarni (eritrotsit, bezgak paraziti) yuta oladi va oylab yaşaydi"
+    }
+   ],
+   "answerOptionId": "q06-c34-13-d",
+   "explanation": "Makrofag köp va yirik zarralarni yutadi, qoldiqlarni çiqarib yana işlay oladi. Uning lizosomalarida lipazalar ham bor.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o43",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-14",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Fagosomada bakteriyani öldiruvçi gipoxlorit (HOCl) qaysi ferment iştirokida hosil böladi?",
+   "options": [
+    {
+     "id": "q06-c34-14-a",
+     "text": "Karboangidraza"
+    },
+    {
+     "id": "q06-c34-14-b",
+     "text": "Mieloperoksidaza (H₂O₂ + Cl⁻)"
+    },
+    {
+     "id": "q06-c34-14-c",
+     "text": "Lipaza"
+    },
+    {
+     "id": "q06-c34-14-d",
+     "text": "Lizotsim"
+    }
+   ],
+   "answerOptionId": "q06-c34-14-b",
+   "explanation": "Nafas portlaşida NADPH-oksidaza superoksid va H₂O₂ hosil qiladi; mieloperoksidaza H₂O₂ ni xlorid bilan gipoxloritga aylantiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-15",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Makrofag lizosomalaridagi lipazalar ayniqsa qaysi bakteriyaga qarşi muhim?",
+   "options": [
+    {
+     "id": "q06-c34-15-a",
+     "text": "Streptokokk"
+    },
+    {
+     "id": "q06-c34-15-b",
+     "text": "Içak tayoqçasi"
+    },
+    {
+     "id": "q06-c34-15-c",
+     "text": "Pnevmokokk"
+    },
+    {
+     "id": "q06-c34-15-d",
+     "text": "Sil tayoqçasi"
+    }
+   ],
+   "answerOptionId": "q06-c34-15-d",
+   "explanation": "Sil tayoqçasining qalin lipid qobiği bor; makrofag lipazalari uni hazm qiladi. Neytrofillarda bunday lipazalar yöq.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-16",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Surunkali granulematoz kasallikda fagotsitlar bakteriyani yutadi, lekin öldira olmaydi. Qaysi mexanizm buzilgan?",
+   "options": [
+    {
+     "id": "q06-c34-16-a",
+     "text": "NADPH-oksidaza va nafas portlaşi"
+    },
+    {
+     "id": "q06-c34-16-b",
+     "text": "Fagosoma hosil bölişi"
+    },
+    {
+     "id": "q06-c34-16-c",
+     "text": "Selektinlar va dumalaş"
+    },
+    {
+     "id": "q06-c34-16-d",
+     "text": "Opsonizatsiya"
+    }
+   ],
+   "answerOptionId": "q06-c34-16-a",
+   "explanation": "NADPH-oksidaza işlamasa superoksid va H₂O₂ hosil bölmaydi — yutilgan bakteriyalar tirik qoladi, takroriy oğir infeksiyalar böladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-17",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Retikuloendotelial tizimga asosan qaysi hujayralar kiradi?",
+   "options": [
+    {
+     "id": "q06-c34-17-a",
+     "text": "Monotsitlar, harakatçan va fiksatsiyalangan makrofaglar"
+    },
+    {
+     "id": "q06-c34-17-b",
+     "text": "Faqat neytrofillar"
+    },
+    {
+     "id": "q06-c34-17-c",
+     "text": "Faqat limfotsitlar"
+    },
+    {
+     "id": "q06-c34-17-d",
+     "text": "Eritrotsitlar va trombotsitlar"
+    }
+   ],
+   "answerOptionId": "q06-c34-17-a",
+   "explanation": "Monotsitlar, harakatçan va fiksatsiyalangan makrofaglar hamda ilik, taloq va limfa tugunlaridagi ba’zi endoteliy hujayralari — deyarli hammasi monotsitdan kelib çiqadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o53",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-18",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Içakdan darvoza venasiga ötgan bakteriyalar umumiy qon aylanişiga nima uçun deyarli ötmaydi?",
+   "options": [
+    {
+     "id": "q06-c34-18-a",
+     "text": "Taloq ularni filtrlaydi"
+    },
+    {
+     "id": "q06-c34-18-b",
+     "text": "Jigar sinusoidlaridagi Kupfer hujayralari ularni uşlaydi"
+    },
+    {
+     "id": "q06-c34-18-c",
+     "text": "Içak devorida töliq öldiriladi"
+    },
+    {
+     "id": "q06-c34-18-d",
+     "text": "Öpka alveolyar makrofaglari ularni yutadi"
+    }
+   ],
+   "answerOptionId": "q06-c34-18-b",
+   "explanation": "Darvoza venasi qoni jigar sinusoidlaridan ötadi; Kupfer hujayralari bakteriyani 0,01 soniyadan tez yutadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o63",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-19",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Kremniy çangi yoki sil tayoqçasi kabi hazm bölmaydigan zarralar öpkada qanday \"uşlab turiladi\"?",
+   "options": [
+    {
+     "id": "q06-c34-19-a",
+     "text": "Ular siydik bilan çiqariladi"
+    },
+    {
+     "id": "q06-c34-19-b",
+     "text": "Ular darhol limfa tuguniga ötib yöqoladi"
+    },
+    {
+     "id": "q06-c34-19-c",
+     "text": "Neytrofillar ularni eritadi"
+    },
+    {
+     "id": "q06-c34-19-d",
+     "text": "Makrofaglar atrofida gigant hujayra kapsulasi hosil qiladi"
+    }
+   ],
+   "answerOptionId": "q06-c34-19-d",
+   "explanation": "Hazm bölmaydigan zarra atrofida makrofaglar gigant hujayra kapsulasi hosil qiladi — sil va silikozda şunday böladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o61",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-20",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Quyidagilardan qaysi biri yalliğlanişning belgisi emas?",
+   "options": [
+    {
+     "id": "q06-c34-20-a",
+     "text": "Mahalliy tomirlarning kengayişi"
+    },
+    {
+     "id": "q06-c34-20-b",
+     "text": "Kapillyar ötkazuvçanligining kamayişi"
+    },
+    {
+     "id": "q06-c34-20-c",
+     "text": "Granulotsit va monotsitlarning köçib kelişi"
+    },
+    {
+     "id": "q06-c34-20-d",
+     "text": "Töqima suyuqligining ivişi"
+    }
+   ],
+   "answerOptionId": "q06-c34-20-b",
+   "explanation": "Yalliğlanişda kapillyar ötkazuvçanligi oşadi — interstitsiyga köp suyuqlik çiqadi (şiş).",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-21",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Stafilokokk töqimani köproq yemirsa ham, streptokokk nima uçun köpinça xavfliroq tarqaladi?",
+   "options": [
+    {
+     "id": "q06-c34-21-a",
+     "text": "Streptokokk antitelo hosil bölişini tösadi"
+    },
+    {
+     "id": "q06-c34-21-b",
+     "text": "Streptokokk kuçsiz yalliğlaniş qözğatadi va \"devor bilan öraş\" sekin hosil böladi"
+    },
+    {
+     "id": "q06-c34-21-c",
+     "text": "Streptokokk fagotsitlarga töliq çidamli"
+    },
+    {
+     "id": "q06-c34-21-d",
+     "text": "Stafilokokk faqat terida yaşaydi"
+    }
+   ],
+   "answerOptionId": "q06-c34-21-b",
+   "explanation": "Stafilokokkning kuçli toksinlari tez yalliğlaniş va fibrinogen bilan tez devor hosil qiladi (abssess). Streptokokkda devor soatlab sekin hosil böladi va bakteriyalar tarqalib ulguradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o76",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-22",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Yalliğlanişda birinçi soat içida asosiy himoyani qaysi hujayralar beradi?",
+   "options": [
+    {
+     "id": "q06-c34-22-a",
+     "text": "Qondan kelgan monotsitlar"
+    },
+    {
+     "id": "q06-c34-22-b",
+     "text": "Töqimada allaqaçon bölgan makrofaglar"
+    },
+    {
+     "id": "q06-c34-22-c",
+     "text": "Iligda yangi hosil bölgan granulotsitlar"
+    },
+    {
+     "id": "q06-c34-22-d",
+     "text": "Plazmatik hujayralar"
+    }
+   ],
+   "answerOptionId": "q06-c34-22-b",
+   "explanation": "1-çiziq — gistiotsitlar, alveolyar makrofaglar, mikrogliya va boşqa töqima makrofaglari; neytrofillar bir soatdan keyin kela boşlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-23",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Ötkir oğir yalliğlanişda neytrofiliya qanday hosil böladi?",
+   "options": [
+    {
+     "id": "q06-c34-23-a",
+     "text": "Monotsitlar neytrofilga aylanadi"
+    },
+    {
+     "id": "q06-c34-23-b",
+     "text": "Yalliğlaniş mahsulotlari ilikdagi zaxira neytrofillarni qonga çiqaradi"
+    },
+    {
+     "id": "q06-c34-23-c",
+     "text": "Neytrofillar qonda bölinib köpayadi"
+    },
+    {
+     "id": "q06-c34-23-d",
+     "text": "Limfa tugunlari neytrofil işlab çiqaradi"
+    }
+   ],
+   "answerOptionId": "q06-c34-23-b",
+   "explanation": "Bir neça soatda neytrofillar 4–5 barobar (15 000–25 000/mkl gaça) oşadi — iligdagi saqlanayotgan hujayralar hisobiga.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o83",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-24",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Yalliğlaniş boşlangandan keyin ilikda yangi hosil bölgan granulotsitlar qonga qaçon çiqa boşlaydi?",
+   "options": [
+    {
+     "id": "q06-c34-24-a",
+     "text": "1 soatda"
+    },
+    {
+     "id": "q06-c34-24-b",
+     "text": "3–4 oydan keyin"
+    },
+    {
+     "id": "q06-c34-24-c",
+     "text": "10 daqiqada"
+    },
+    {
+     "id": "q06-c34-24-d",
+     "text": "3–4 kundan keyin"
+    }
+   ],
+   "answerOptionId": "q06-c34-24-d",
+   "explanation": "Iligdagi oldingi hujayralar stimullanadi, lekin yangi hujayralar ilikdan çiqiş bosqiçiga yetguniça 3–4 kun kerak.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o89",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-25",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Ilikda granulotsit va monotsitlar hosil bölişini asosan qaysi omillar oşiradi?",
+   "options": [
+    {
+     "id": "q06-c34-25-a",
+     "text": "Gistamin va serotonin"
+    },
+    {
+     "id": "q06-c34-25-b",
+     "text": "GM-KSO, G-KSO va M-KSO"
+    },
+    {
+     "id": "q06-c34-25-c",
+     "text": "Insulin va glyukagon"
+    },
+    {
+     "id": "q06-c34-25-d",
+     "text": "Eritropoetin va trombopoetin"
+    }
+   ],
+   "answerOptionId": "q06-c34-25-b",
+   "explanation": "Faollaşgan makrofaglar TNF, IL-1 va uçta koloniya stimullovçi omil ajratadi; KSO lar iligda hujayra hosil bölişini oşiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o91",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-26",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Yiring nimadan iborat?",
+   "options": [
+    {
+     "id": "q06-c34-26-a",
+     "text": "Ölik neytrofillar va makrofaglar, nekrotik töqima va töqima suyuqligi"
+    },
+    {
+     "id": "q06-c34-26-b",
+     "text": "Plazmatik hujayralar va antitelolar"
+    },
+    {
+     "id": "q06-c34-26-c",
+     "text": "Faqat fibrin laxtasi"
+    },
+    {
+     "id": "q06-c34-26-d",
+     "text": "Faqat bakteriyalar"
+    }
+   ],
+   "answerOptionId": "q06-c34-26-a",
+   "explanation": "Infeksiya joyidagi böşliqda ölik leykotsitlar, nekrotik töqima va suyuqlik aralaşmasi töplanadi — yiring.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o98",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-27",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Eozinofillar parazitlarni qanday öldiradi?",
+   "options": [
+    {
+     "id": "q06-c34-27-a",
+     "text": "Antitelo işlab çiqarib"
+    },
+    {
+     "id": "q06-c34-27-b",
+     "text": "Yopişib, gidrolitik fermentlar, kislorodning faol şakllari va asosiy işqoriy oqsil ajratadi"
+    },
+    {
+     "id": "q06-c34-27-c",
+     "text": "Gistamin ajratib"
+    },
+    {
+     "id": "q06-c34-27-d",
+     "text": "Parazitni butunlay yutib"
+    }
+   ],
+   "answerOptionId": "q06-c34-27-b",
+   "explanation": "Parazitlar fagotsitoz uçun juda katta; eozinofillar ularga yopişib donaçalaridagi öldiruvçi moddalarni ajratadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o100",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-28",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Bazofil va semiz hujayralar qaysi antitelo orqali allergiyada qatnaşadi?",
+   "options": [
+    {
+     "id": "q06-c34-28-a",
+     "text": "IgA"
+    },
+    {
+     "id": "q06-c34-28-b",
+     "text": "IgE"
+    },
+    {
+     "id": "q06-c34-28-c",
+     "text": "IgG"
+    },
+    {
+     "id": "q06-c34-28-d",
+     "text": "IgM"
+    }
+   ],
+   "answerOptionId": "q06-c34-28-b",
+   "explanation": "IgE semiz hujayra va bazofillarga yopişadi; antigen birikkanda gistamin, leykotriyenlar va boşqa moddalar ajraladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o107",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-29",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Ötkir töliq leykopeniyada bir neça kunda ağiz va içakda yaralar va oğir infeksiya nima uçun paydo böladi?",
+   "options": [
+    {
+     "id": "q06-c34-29-a",
+     "text": "Leykopeniyada bakteriyalar tez mutatsiyaga uçraydi"
+    },
+    {
+     "id": "q06-c34-29-b",
+     "text": "Ilik bakteriyalarni qonga çiqaradi"
+    },
+    {
+     "id": "q06-c34-29-c",
+     "text": "Şilliq qavatlarda doimo yaşaydigan bakteriyalar darhol töqimaga kiradi"
+    },
+    {
+     "id": "q06-c34-29-d",
+     "text": "Antitelolar şilliq qavatni yemiradi"
+    }
+   ],
+   "answerOptionId": "q06-c34-29-c",
+   "explanation": "Tana bakteriyalar bilan simbiozda yaşaydi; leykotsitlar yöqolsa, ağiz va içakdagi bakteriyalar 2 kun içida töqimalarga bostirib kiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o113",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c34-30",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch34",
+   "stem": "Leykozda kamqonlik, infeksiyalar va qon ketişga moyillikning asosiy sababi nima?",
+   "options": [
+    {
+     "id": "q06-c34-30-a",
+     "text": "Taloq barça hujayralarni yutadi"
+    },
+    {
+     "id": "q06-c34-30-b",
+     "text": "Leykoz hujayralari eritropoetinni parçalaydi"
+    },
+    {
+     "id": "q06-c34-30-c",
+     "text": "Leykoz hujayralari antitelo hosil qiladi"
+    },
+    {
+     "id": "q06-c34-30-d",
+     "text": "Normal ilik hujayralari işlamaydigan leykoz hujayralari bilan siqib çiqariladi"
+    }
+   ],
+   "answerOptionId": "q06-c34-30-d",
+   "explanation": "Leykoz hujayralari iligni egallaydi; normal eritrotsit, leykotsit va trombotsitlar kam hosil böladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch34",
+    "topicId": "06",
+    "blockId": "ch34-o125",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c35-01",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch35",
-   "stem": "Orttirilgan immunitetning ikki turi qaysilar?",
+   "stem": "Quyidagilardan qaysi biri tuğma immunitetga tegişli?",
    "options": [
     {
      "id": "q06-c35-01-a",
-     "text": "Tuğma va passiv"
+     "text": "Xotira B-hujayralari"
     },
     {
      "id": "q06-c35-01-b",
-     "text": "Humoral (B-hujayra, antitana) va hujayraviy (T-hujayra)"
+     "text": "Lizotsim va NK-hujayralar"
     },
     {
      "id": "q06-c35-01-c",
-     "text": "Teri va şilliq qavat tösiği"
+     "text": "Sitotoksik T-hujayralar kloni"
     },
     {
      "id": "q06-c35-01-d",
-     "text": "Fagotsitar va komplement"
+     "text": "Plazmatik hujayra antitelolari"
     }
    ],
    "answerOptionId": "q06-c35-01-b",
-   "explanation": "Ikkala turni antigen boşlaydi va asosan T-helper hujayralar boşqaradi.",
-   "difficulty": "medium",
+   "explanation": "Tuğma immunitet: fagotsitoz, me’da kislotasi, teri, lizotsim, asosiy polipeptidlar, komplement, NK-hujayralar.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch35",
     "topicId": "06",
-    "blockId": "ch35-u3",
-    "printedPage": 434,
-    "pdfPage": 439,
-    "basis": "summary_uz"
+    "blockId": "ch35-o2",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c35-02",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch35",
-   "stem": "T-limfotsitlar qayerda işlov oladi (yetiladi)?",
+   "stem": "Toll-simon retseptorlarning (TLR) orttirilgan immunitet retseptorlaridan farqi nima?",
    "options": [
     {
      "id": "q06-c35-02-a",
-     "text": "Limfa tugunlarida"
+     "text": "Antitelo sifatida qonga ajraladi"
     },
     {
      "id": "q06-c35-02-b",
-     "text": "Suyak kömigida"
+     "text": "Har bir hujayrada bitta özgaça antigenni taniydi"
     },
     {
      "id": "q06-c35-02-c",
-     "text": "Taloqda"
+     "text": "Faqat timusda hosil böladi"
     },
     {
      "id": "q06-c35-02-d",
-     "text": "Timusda"
+     "text": "Nasldan tayyor keladi va mikroblarning umumiy naqşlarini taniydi"
     }
    ],
    "answerOptionId": "q06-c35-02-d",
-   "explanation": "T-hujayralar timusda, B-hujayralar homila jigari va suyak kömigida (quşlarda Fabrisiy xaltasida) işlov oladi.",
-   "difficulty": "medium",
+   "explanation": "TLR lar germ-line kodlangan, hayotda özgarmaydi va lipopolisaxarid, flagellin, bakteriya DNK si kabi umumiy molekulalarni taniydi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch35",
     "topicId": "06",
-    "blockId": "ch35-u10",
-    "printedPage": 434,
-    "pdfPage": 439,
-    "basis": "summary_uz"
+    "blockId": "ch35-o2",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c35-03",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch35",
-   "stem": "Timusda öz antigeniga reaksiya bergan T-hujayralar bilan nima sodir böladi?",
+   "stem": "Orttirilgan immunitet qança darajada himoya bera oladi? Töğri misolni tanlang.",
    "options": [
     {
      "id": "q06-c35-03-a",
-     "text": "Ular köpayib xotira hujayrasiga aylanadi"
+     "text": "Barça mikroblarga birinçi uçraşuvdayoq himoya"
     },
     {
      "id": "q06-c35-03-b",
-     "text": "Ular yöq qilinadi va fagotsitlanadi"
+     "text": "Botulinik yoki qoqşol toksinining öldiruvçi dozasidan 100 000 barobar köp dozaga çidaş"
     },
     {
      "id": "q06-c35-03-c",
-     "text": "Ular B-hujayraga aylanadi"
+     "text": "Faqat viruslarga qarşi himoya"
     },
     {
      "id": "q06-c35-03-d",
-     "text": "Ular qonga çiqariladi"
+     "text": "Faqat 1–2 kunlik himoya"
     }
    ],
    "answerOptionId": "q06-c35-03-b",
-   "explanation": "Bu selektsiya autoimmunitetning oldini oladi; hujayralarning 90% gaçasi şu tarzda yöq qilinadi.",
-   "difficulty": "hard",
+   "explanation": "Immunlangan odam toksinning immunitetsiz odamni öldiradigan dozasidan 100 000 barobar köpiga çiday oladi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch35",
     "topicId": "06",
-    "blockId": "ch35-u12",
-    "printedPage": 434,
-    "pdfPage": 439,
-    "basis": "summary_uz"
+    "blockId": "ch35-o7",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c35-04",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch35",
-   "stem": "Tabiiy killer (NK) hujayralar qaysi immunitet turiga kiradi?",
+   "stem": "Gumoral immunitetni qaysi hujayralar ta’minlaydi?",
    "options": [
     {
      "id": "q06-c35-04-a",
-     "text": "Tuğma immunitet"
+     "text": "B-limfotsitlar (plazmatik hujayralar antitelolari)"
     },
     {
      "id": "q06-c35-04-b",
-     "text": "Passiv immunitet"
+     "text": "Sitotoksik T-hujayralar"
     },
     {
      "id": "q06-c35-04-c",
-     "text": "Allergiya"
+     "text": "NK-hujayralar"
     },
     {
      "id": "q06-c35-04-d",
-     "text": "Humoral orttirilgan immunitet"
+     "text": "T-xelperlar"
     }
    ],
    "answerOptionId": "q06-c35-04-a",
-   "explanation": "Tuğma immunitetga fagotsitoz, me’da kislotasi, teri, lizozim, komplement va NK hujayralar kiradi.",
-   "difficulty": "easy",
+   "explanation": "Gumoral immunitet — qondagi antitelolar; ularni B-limfotsitlardan hosil bölgan plazmatik hujayralar ajratadi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch35",
     "topicId": "06",
-    "blockId": "ch35-u5",
-    "printedPage": 434,
-    "pdfPage": 439,
-    "basis": "summary_uz"
+    "blockId": "ch35-o10",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c35-05",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch35",
-   "stem": "Limfotsitlarning millionlab spetsifikligi qanday hosil böladi?",
+   "stem": "Modda antigen bölişi uçun odatda nima kerak?",
    "options": [
     {
      "id": "q06-c35-05-a",
-     "text": "Mutatsiyasiz, faqat irsiy yöl bilan"
+     "text": "Faqat suvda erimasligi"
     },
     {
      "id": "q06-c35-05-b",
-     "text": "Har bir antigen uçun alohida gen mavjudligi tufayli"
+     "text": "Molekula massasi 500 dan kiçik bölişi"
     },
     {
      "id": "q06-c35-05-c",
-     "text": "Antigen limfotsitni qayta dasturlaşi orqali"
+     "text": "Faqat lipid bölişi"
     },
     {
      "id": "q06-c35-05-d",
-     "text": "Yuzlab gen segmentlarining tasodifiy kombinatsiyasi orqali"
+     "text": "Molekula massasi ~8000 va undan katta, yuzasida epitoplar bölişi"
     }
    ],
    "answerOptionId": "q06-c35-05-d",
-   "explanation": "Ildiz hujayrada töliq gen yöq; gen segmentlari işlov paytida tasodifiy birikib töliq genlar hosil qiladi.",
+   "explanation": "Antigenlar odatda yirik oqsil yoki polisaxaridlar; ularning yuzasidagi takrorlanuvçi guruhlar — epitoplar — antitelo va retseptorga birikadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch35",
     "topicId": "06",
-    "blockId": "ch35-u14",
-    "printedPage": 434,
-    "pdfPage": 439,
-    "basis": "summary_uz"
+    "blockId": "ch35-o14",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-06",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Penitsillin kiçik molekula, lekin ba’zi odamlarda allergiya qözğatadi. Bunga sabab nima?",
+   "options": [
+    {
+     "id": "q06-c35-06-a",
+     "text": "U bevosita semiz hujayralarni yoradi"
+    },
+    {
+     "id": "q06-c35-06-b",
+     "text": "U özi yirik polisaxarid"
+    },
+    {
+     "id": "q06-c35-06-c",
+     "text": "U T-hujayra retseptorini kodlaydi"
+    },
+    {
+     "id": "q06-c35-06-d",
+     "text": "Gapten sifatida tana oqsillariga birikib antigenga aylanadi"
+    }
+   ],
+   "answerOptionId": "q06-c35-06-d",
+   "explanation": "Kiçik molekula (gapten) özi antigen emas, lekin oqsilga birikkanda immun javob qözğatadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o14",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-07",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "T-limfotsitlar qaysi a’zoda dastlabki işlovdan ötadi?",
+   "options": [
+    {
+     "id": "q06-c35-07-a",
+     "text": "Taloqda"
+    },
+    {
+     "id": "q06-c35-07-b",
+     "text": "Suyak iligida"
+    },
+    {
+     "id": "q06-c35-07-c",
+     "text": "Jigarda"
+    },
+    {
+     "id": "q06-c35-07-d",
+     "text": "Timusda"
+    }
+   ],
+   "answerOptionId": "q06-c35-07-d",
+   "explanation": "Ilikdan çiqqan oldingi hujayralar timusga köçadi, u yerda xilma-xillik hosil böladi va öz antigenlariga reaksiya qiluvçilar yöq qilinadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-08",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Timusda limfotsitlarning qança qismi öz antigenlariga reaksiya qilgani uçun yöq qilinadi?",
+   "options": [
+    {
+     "id": "q06-c35-08-a",
+     "text": "90 % gaça"
+    },
+    {
+     "id": "q06-c35-08-b",
+     "text": "~1 %"
+    },
+    {
+     "id": "q06-c35-08-c",
+     "text": "Heç biri"
+    },
+    {
+     "id": "q06-c35-08-d",
+     "text": "~10 %"
+    }
+   ],
+   "answerOptionId": "q06-c35-08-a",
+   "explanation": "Öz antigeni bilan reaksiya qilgan hujayralar çiqarilmaydi va fagotsitlanadi — bu 90 % gaça hujayralar bilan sodir böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-09",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Tuğilişdan bir neça oy oldin timus olib taşlansa nima böladi?",
+   "options": [
+    {
+     "id": "q06-c35-09-a",
+     "text": "Faqat eritrotsitlar kamayadi"
+    },
+    {
+     "id": "q06-c35-09-b",
+     "text": "Heç narsa özgarmaydi"
+    },
+    {
+     "id": "q06-c35-09-c",
+     "text": "Hujayraviy immunitet, jumladan transplantat rad etiş, rivojlanmaydi"
+    },
+    {
+     "id": "q06-c35-09-d",
+     "text": "Faqat antitelolar hosil bölmaydi"
+    }
+   ],
+   "answerOptionId": "q06-c35-09-c",
+   "explanation": "T-limfotsitlar işlovi tuğilişdan oldin va keyingi oylarda böladi; erta timusektomiya hujayraviy immunitetni butunlay tösadi, keyinroq esa faqat susaytiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-10",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Klon tanlanişi tuşunçasining mohiyati nima?",
+   "options": [
+    {
+     "id": "q06-c35-10-a",
+     "text": "Antigen istalgan limfotsitni özgartirib, unga mos antitelo yasatadi"
+    },
+    {
+     "id": "q06-c35-10-b",
+     "text": "Hamma B-hujayralar bir xil antitelo hosil qiladi"
+    },
+    {
+     "id": "q06-c35-10-c",
+     "text": "Limfotsitlar antigen bilan uçraşgandan keyin retseptor hosil qiladi"
+    },
+    {
+     "id": "q06-c35-10-d",
+     "text": "Antigen faqat oldindan unga mos retseptori bor limfotsitlarni faollaştiradi"
+    }
+   ],
+   "answerOptionId": "q06-c35-10-d",
+   "explanation": "Millionlab klon oldindan tayyor; antigen mos klonni \"tanlaydi\" va u köpayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o31",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-11",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Bir neça yuz–ming gen millionlab xil antitelo hosil qilişining sababi nima?",
+   "options": [
+    {
+     "id": "q06-c35-11-a",
+     "text": "Antitelolar ribosomada tasodifiy yiğiladi"
+    },
+    {
+     "id": "q06-c35-11-b",
+     "text": "Limfotsit yetilişida gen bölaklari tasodifiy birlaştiriladi (V(D)J rekombinatsiyasi)"
+    },
+    {
+     "id": "q06-c35-11-c",
+     "text": "Har bir antitelo uçun alohida gen bor"
+    },
+    {
+     "id": "q06-c35-11-d",
+     "text": "Antigen antitelo genini özgartiradi"
+    }
+   ],
+   "answerOptionId": "q06-c35-11-b",
+   "explanation": "Özak hujayrada faqat yuzlab gen bölaklari bor; işlov paytida ulardan bittadan tanlanib butun gen yasaladi, bu millionlab birikma beradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-12",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Bitta B-limfotsit yuzasida bitta antigenga özgaça qança antitelo molekulasi bor?",
+   "options": [
+    {
+     "id": "q06-c35-12-a",
+     "text": "Bitta ham yöq"
+    },
+    {
+     "id": "q06-c35-12-b",
+     "text": "~1000 000 000"
+    },
+    {
+     "id": "q06-c35-12-c",
+     "text": "~10"
+    },
+    {
+     "id": "q06-c35-12-d",
+     "text": "~100 000"
+    }
+   ],
+   "answerOptionId": "q06-c35-12-d",
+   "explanation": "B-limfotsit membranasida ~100 000 bir xil antitelo molekulasi bor; mos antigen ularga birikib faollaşişni boşlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o38",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-13",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Plazmablast 4 kunda ~9 marta bölinadi. Bitta plazmablastdan qança hujayra hosil böladi va har biri qança antitelo ajratadi?",
+   "options": [
+    {
+     "id": "q06-c35-13-a",
+     "text": "2 hujayra; kuniga ~2000 molekula"
+    },
+    {
+     "id": "q06-c35-13-b",
+     "text": "~500 hujayra; har biri soniyasiga ~2000 molekula"
+    },
+    {
+     "id": "q06-c35-13-c",
+     "text": "~1 mln hujayra; soatiga ~1 molekula"
+    },
+    {
+     "id": "q06-c35-13-d",
+     "text": "~10 hujayra; soniyasiga ~2 molekula"
+    }
+   ],
+   "answerOptionId": "q06-c35-13-b",
+   "explanation": "2⁹ ≈ 500 hujayra; yetuk plazmatik hujayra gamma-globulinni soniyasiga ~2000 molekula tezlikda ajratadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o44",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-14",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Ikkilamçi immun javobning birlamçidan asosiy farqi nima?",
+   "options": [
+    {
+     "id": "q06-c35-14-a",
+     "text": "Faqat T-hujayralar qatnaşadi"
+    },
+    {
+     "id": "q06-c35-14-b",
+     "text": "1 hafta keçikib boşlanadi va kuçsiz"
+    },
+    {
+     "id": "q06-c35-14-c",
+     "text": "Tez boşlanadi, ança kuçli va oylab davom etadi"
+    },
+    {
+     "id": "q06-c35-14-d",
+     "text": "Faqat IgM hosil böladi"
+    }
+   ],
+   "answerOptionId": "q06-c35-14-c",
+   "explanation": "Xotira hujayralari köp bölgani uçun takroriy uçraşuvda javob soatlarda boşlanadi, 10–100 barobar kuçli va uzoq böladi (asosan IgG).",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-15",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Emlaş nima uçun odatda bir neça doza bilan, oralarida hafta yoki oy qoldirib ötkaziladi?",
+   "options": [
+    {
+     "id": "q06-c35-15-a",
+     "text": "Har doza boşqa antigen"
+    },
+    {
+     "id": "q06-c35-15-b",
+     "text": "Takroriy doza xotira hujayralari hisobiga kuçli va uzoq ikkilamçi javob beradi"
+    },
+    {
+     "id": "q06-c35-15-c",
+     "text": "Birinçi doza faqat tuğma immunitetni faollaştiradi"
+    },
+    {
+     "id": "q06-c35-15-d",
+     "text": "Bitta doza parçalanib ketadi"
+    }
+   ],
+   "answerOptionId": "q06-c35-15-b",
+   "explanation": "Ikkilamçi javob tez, kuçli va uzoq — emlaş jadvali şunga asoslangan.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-16",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "IgG molekulasining qaysi qismi antigenga özgaça birikadi?",
+   "options": [
+    {
+     "id": "q06-c35-16-a",
+     "text": "Oğir va yengil zanjirlarning özgaruvçan qismi"
+    },
+    {
+     "id": "q06-c35-16-b",
+     "text": "Oğir zanjirlarning özgarmas qismi"
+    },
+    {
+     "id": "q06-c35-16-c",
+     "text": "Disulfid köpriklar"
+    },
+    {
+     "id": "q06-c35-16-d",
+     "text": "Ilmoq (şarnir)"
+    }
+   ],
+   "answerOptionId": "q06-c35-16-a",
+   "explanation": "Özgaruvçan qism har bir antitelo uçun boşqaça va antigenga \"kalit-qulf\" kabi mos keladi; özgarmas qism komplement va hujayralarga birikadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o53",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-17",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Qaysi antitelo yöldoşdan ötib çaqaloqni himoya qiladi?",
+   "options": [
+    {
+     "id": "q06-c35-17-a",
+     "text": "IgD"
+    },
+    {
+     "id": "q06-c35-17-b",
+     "text": "IgG"
+    },
+    {
+     "id": "q06-c35-17-c",
+     "text": "IgM"
+    },
+    {
+     "id": "q06-c35-17-d",
+     "text": "IgE"
+    }
+   ],
+   "answerOptionId": "q06-c35-17-b",
+   "explanation": "IgG — eng köp (~75 %) antitelo va yöldoşdan ötadigan yagona sinf.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o60",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-18",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Birlamçi immun javobda birinçi bölib qaysi antitelo hosil böladi va uning neçta biriktiruvçi joyi bor?",
+   "options": [
+    {
+     "id": "q06-c35-18-a",
+     "text": "IgM — 10 ta"
+    },
+    {
+     "id": "q06-c35-18-b",
+     "text": "IgE — 1 ta"
+    },
+    {
+     "id": "q06-c35-18-c",
+     "text": "IgA — 4 ta"
+    },
+    {
+     "id": "q06-c35-18-d",
+     "text": "IgG — 2 ta"
+    }
+   ],
+   "answerOptionId": "q06-c35-18-a",
+   "explanation": "IgM pentamer, 10 ta biriktiruvçi joyi bor — soni kam bölsa ham juda samarali.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o60",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-19",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Ona suti bilan kelib çaqaloq içagini himoya qiladigan antitelo qaysi?",
+   "options": [
+    {
+     "id": "q06-c35-19-a",
+     "text": "IgD"
+    },
+    {
+     "id": "q06-c35-19-b",
+     "text": "IgM pentamer"
+    },
+    {
+     "id": "q06-c35-19-c",
+     "text": "IgE"
+    },
+    {
+     "id": "q06-c35-19-d",
+     "text": "Sekretor IgA"
+    }
+   ],
+   "answerOptionId": "q06-c35-19-d",
+   "explanation": "IgA şilliq qavat va sekretlarda (ona suti, söljak, köz yoşi) mahalliy himoya beradi; sekretor komponent uni hazm fermentlaridan saqlaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o60",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-20",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Antitelolarning eriydigan toksin bilan çökadigan katta kompleks hosil qilişi qanday ataladi?",
+   "options": [
+    {
+     "id": "q06-c35-20-a",
+     "text": "Neytralizatsiya"
+    },
+    {
+     "id": "q06-c35-20-b",
+     "text": "Pretsipitatsiya"
+    },
+    {
+     "id": "q06-c35-20-c",
+     "text": "Liziz"
+    },
+    {
+     "id": "q06-c35-20-d",
+     "text": "Agglyutinatsiya"
+    }
+   ],
+   "answerOptionId": "q06-c35-20-b",
+   "explanation": "Agglyutinatsiya — yirik zarralar (bakteriya, eritrotsit) yopişişi; pretsipitatsiya — eriydigan antigen bilan kompleks çökişi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o63",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-21",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Komplementning qaysi mahsuloti bakteriya membranasida teşik oçadi?",
+   "options": [
+    {
+     "id": "q06-c35-21-a",
+     "text": "C3b"
+    },
+    {
+     "id": "q06-c35-21-b",
+     "text": "C1"
+    },
+    {
+     "id": "q06-c35-21-c",
+     "text": "Membranani yemiruvçi kompleks (C5b–C9)"
+    },
+    {
+     "id": "q06-c35-21-d",
+     "text": "C5a"
+    }
+   ],
+   "answerOptionId": "q06-c35-21-c",
+   "explanation": "C5b6789 kompleksi lipid qatlamga kirib ion kanallari hosil qiladi va bakteriyani osmotik yoradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-22",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Komplementning C3a, C4a va C5a qismlari qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q06-c35-22-a",
+     "text": "Trombotsitlarni parçalaydi"
+    },
+    {
+     "id": "q06-c35-22-b",
+     "text": "Antitelolar sintezini töxtatadi"
+    },
+    {
+     "id": "q06-c35-22-c",
+     "text": "Bakteriya membranasini bevosita teşadi"
+    },
+    {
+     "id": "q06-c35-22-d",
+     "text": "Semiz hujayra va bazofillardan gistamin çiqarib yalliğlanişni kuçaytiradi"
+    }
+   ],
+   "answerOptionId": "q06-c35-22-d",
+   "explanation": "Bu bölaklar semiz hujayra va bazofillarni faollaştiradi; C5a qöşimça kuçli xemotaktik omil. Opsonizatsiyani esa C3b beradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-23",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Klassik komplement yöli nima bilan boşlanadi?",
+   "options": [
+    {
+     "id": "q06-c35-23-a",
+     "text": "Gistamin ajralişi bilan"
+    },
+    {
+     "id": "q06-c35-23-b",
+     "text": "Trombinning ta’siri bilan"
+    },
+    {
+     "id": "q06-c35-23-c",
+     "text": "Antigen–antitelo kompleksining C1 ga birikişi"
+    },
+    {
+     "id": "q06-c35-23-d",
+     "text": "Bakteriya yuzasidagi mannoza bilan"
+    }
+   ],
+   "answerOptionId": "q06-c35-23-c",
+   "explanation": "Antitelo antigenga birikkanda özgarmas qismidagi joy oçilib C1 ni biriktiradi va kaskad boşlanadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-24",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Virus yuqqan oddiy hujayra antigen bölagini qaysi molekula bilan va kimga körsatadi?",
+   "options": [
+    {
+     "id": "q06-c35-24-a",
+     "text": "MHC II bilan — T-xelperga (CD4)"
+    },
+    {
+     "id": "q06-c35-24-b",
+     "text": "MHC II bilan — B-hujayraga"
+    },
+    {
+     "id": "q06-c35-24-c",
+     "text": "Antitelo bilan — makrofagga"
+    },
+    {
+     "id": "q06-c35-24-d",
+     "text": "MHC I bilan — sitotoksik T-hujayraga (CD8)"
+    }
+   ],
+   "answerOptionId": "q06-c35-24-d",
+   "explanation": "MHC I deyarli barça yadroli hujayralarda bor va hujayra içida hosil bölgan oqsillar (virus oqsillari) peptidlarini CD8⁺ sitotoksik T ga körsatadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o80",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-25",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Eng kuçli antigen taqdim etuvçi hujayralar qaysilar?",
+   "options": [
+    {
+     "id": "q06-c35-25-a",
+     "text": "Neytrofillar"
+    },
+    {
+     "id": "q06-c35-25-b",
+     "text": "Trombotsitlar"
+    },
+    {
+     "id": "q06-c35-25-c",
+     "text": "Dendrit hujayralar"
+    },
+    {
+     "id": "q06-c35-25-d",
+     "text": "Eritrotsitlar"
+    }
+   ],
+   "answerOptionId": "q06-c35-25-c",
+   "explanation": "Uç asosiy taqdim etuvçi: makrofaglar, B-limfotsitlar va dendrit hujayralar; dendrit hujayralar eng kuçlisi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o80",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-26",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "T-hujayra faqat antigen–MHC signalini olib, kostimulyator signal olmasa nima böladi?",
+   "options": [
+    {
+     "id": "q06-c35-26-a",
+     "text": "Darhol sitotoksik hujayraga aylanadi"
+    },
+    {
+     "id": "q06-c35-26-b",
+     "text": "Xotira hujayrasiga aylanadi"
+    },
+    {
+     "id": "q06-c35-26-c",
+     "text": "Javobsiz holatga — anergiyaga tuşadi"
+    },
+    {
+     "id": "q06-c35-26-d",
+     "text": "Plazmatik hujayraga aylanadi"
+    }
+   ],
+   "answerOptionId": "q06-c35-26-c",
+   "explanation": "Töliq faollaşiş uçun ikki signal kerak; faqat birinçisi bölsa T-hujayra anergiyaga uçraydi — bu tolerantlik mexanizmlaridan biri.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o80",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-27",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "T-xelperlar ajratadigan qaysi limfokin sitotoksik va regulyator T-hujayralar köpayişini ayniqsa kuçli stimullaydi?",
+   "options": [
+    {
+     "id": "q06-c35-27-a",
+     "text": "IL-4"
+    },
+    {
+     "id": "q06-c35-27-b",
+     "text": "Interferon-γ"
+    },
+    {
+     "id": "q06-c35-27-c",
+     "text": "IL-5"
+    },
+    {
+     "id": "q06-c35-27-d",
+     "text": "IL-2"
+    }
+   ],
+   "answerOptionId": "q06-c35-27-d",
+   "explanation": "IL-2 sitotoksik va regulyator T-hujayralarni köpaytiradi va T-xelperlarning özini ham faollaştiradi (musbat teskari aloqa).",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o88",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-28",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "OIV qaysi hujayralarni yöq qiladi?",
+   "options": [
+    {
+     "id": "q06-c35-28-a",
+     "text": "Neytrofillarni"
+    },
+    {
+     "id": "q06-c35-28-b",
+     "text": "Eritrotsitlarni"
+    },
+    {
+     "id": "q06-c35-28-c",
+     "text": "Trombotsitlarni"
+    },
+    {
+     "id": "q06-c35-28-d",
+     "text": "CD4⁺ T-xelperlarni"
+    }
+   ],
+   "answerOptionId": "q06-c35-28-d",
+   "explanation": "OIV T-xelperlarni faolsizlantiradi; ularning limfokinlarisiz butun immun tizim deyarli falajlanadi — OITS.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o88",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-29",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Parazitlarga qarşi javob va IgE hosil bölişi asosan T-xelperlarning qaysi kiçik turiga boğliq?",
+   "options": [
+    {
+     "id": "q06-c35-29-a",
+     "text": "Th2 (IL-4, IL-5)"
+    },
+    {
+     "id": "q06-c35-29-b",
+     "text": "Th1 (IFN-γ)"
+    },
+    {
+     "id": "q06-c35-29-c",
+     "text": "Treg (IL-10)"
+    },
+    {
+     "id": "q06-c35-29-d",
+     "text": "Th17 (IL-17)"
+    }
+   ],
+   "answerOptionId": "q06-c35-29-a",
+   "explanation": "Th2 IL-4, IL-5 ajratadi: B-hujayralarni IgE ga yönaltiradi va eozinofillarni faollaştiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o88",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-30",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Sitotoksik T-hujayra nişon hujayrani qanday öldiradi?",
+   "options": [
+    {
+     "id": "q06-c35-30-a",
+     "text": "Nişonni butunlay yutadi"
+    },
+    {
+     "id": "q06-c35-30-b",
+     "text": "Antitelo ajratadi"
+    },
+    {
+     "id": "q06-c35-30-c",
+     "text": "Gistamin ajratadi"
+    },
+    {
+     "id": "q06-c35-30-d",
+     "text": "Perforinlar bilan teşik oçib, granzimlar kiritadi"
+    }
+   ],
+   "answerOptionId": "q06-c35-30-d",
+   "explanation": "Perforinlar membranada teşik oçadi, granzimlar apoptozni işga tuşiradi; T-hujayra keyin ajralib boşqa nişonga ötadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o96",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-31",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Regulyator T-hujayralarning asosiy vazifasi nima?",
+   "options": [
+    {
+     "id": "q06-c35-31-a",
+     "text": "Antitelo ajratiş"
+    },
+    {
+     "id": "q06-c35-31-b",
+     "text": "Bakteriyalarni fagotsitoz qiliş"
+    },
+    {
+     "id": "q06-c35-31-c",
+     "text": "Gistamin ajratiş"
+    },
+    {
+     "id": "q06-c35-31-d",
+     "text": "Xelper va sitotoksik T-hujayralar faolligini bostiriş, tolerantlikni saqlaş"
+    }
+   ],
+   "answerOptionId": "q06-c35-31-d",
+   "explanation": "Regulyator (supressor) T-hujayralar ortiqça immun reaksiyani söndiradi va öz töqimalariga hujumning oldini oladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o104",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-32",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Revmatik isitmada yurak qopqoqlarining zararlanişi qaysi mexanizmga misol?",
+   "options": [
+    {
+     "id": "q06-c35-32-a",
+     "text": "Molekulyar öxşaşlik: streptokokk epitopi öz töqima antigeniga öxşaş"
+    },
+    {
+     "id": "q06-c35-32-b",
+     "text": "Komplement yetişmovçiligi"
+    },
+    {
+     "id": "q06-c35-32-c",
+     "text": "Timus aplaziyasi"
+    },
+    {
+     "id": "q06-c35-32-d",
+     "text": "IgE orqali allergiya"
+    }
+   ],
+   "answerOptionId": "q06-c35-32-a",
+   "explanation": "Streptokokk toksinidagi epitopga qarşi immunitet öxşaş tuzilişli yurak va böğim töqimalariga ham hujum qiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o106",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-33",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Miasteniyada antitelolar qaysi tuzilmaga qarşi hosil böladi?",
+   "options": [
+    {
+     "id": "q06-c35-33-a",
+     "text": "Mielin"
+    },
+    {
+     "id": "q06-c35-33-b",
+     "text": "Nerv–muşak sinapsidagi atsetilxolin retseptorlari"
+    },
+    {
+     "id": "q06-c35-33-c",
+     "text": "TSH retseptori"
+    },
+    {
+     "id": "q06-c35-33-d",
+     "text": "Koptokça bazal membranasi"
+    }
+   ],
+   "answerOptionId": "q06-c35-33-b",
+   "explanation": "Atsetilxolin retseptorlariga qarşi antitelolar muşak kuçsizligi va falaj beradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o106",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-34",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Qoqşolga qarşi emlaşda nima yuboriladi?",
+   "options": [
+    {
+     "id": "q06-c35-34-a",
+     "text": "Tirik susaytirilgan bakteriya"
+    },
+    {
+     "id": "q06-c35-34-b",
+     "text": "Faollaşgan T-hujayralar"
+    },
+    {
+     "id": "q06-c35-34-c",
+     "text": "Anatoksin (zararsizlantirilgan toksin)"
+    },
+    {
+     "id": "q06-c35-34-d",
+     "text": "Tayyor antitelo"
+    }
+   ],
+   "answerOptionId": "q06-c35-34-c",
+   "explanation": "Toksin kimyoviy işlov bilan zararsizlantiriladi, antigenligi saqlanadi — anatoksin faol immunitet hosil qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o112",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-35",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Passiv immunitet bilan yuborilgan antitelolar odatda qança vaqt himoya qiladi?",
+   "options": [
+    {
+     "id": "q06-c35-35-a",
+     "text": "1–2 soat"
+    },
+    {
+     "id": "q06-c35-35-b",
+     "text": "Umr böyi"
+    },
+    {
+     "id": "q06-c35-35-c",
+     "text": "10 yil"
+    },
+    {
+     "id": "q06-c35-35-d",
+     "text": "2–3 hafta"
+    }
+   ],
+   "answerOptionId": "q06-c35-35-d",
+   "explanation": "Tayyor antitelolar qabul qiluvçida 2–3 hafta saqlanadi; xotira hujayralari hosil bölmaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o112",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-36",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Kontakt dermatit (masalan, zaharli peçakdan) qanday allergiya turi?",
+   "options": [
+    {
+     "id": "q06-c35-36-a",
+     "text": "Komplement orqali gemoliz"
+    },
+    {
+     "id": "q06-c35-36-b",
+     "text": "Keçikkan, T-hujayralar orqali"
+    },
+    {
+     "id": "q06-c35-36-c",
+     "text": "IgE orqali darhol allergiya"
+    },
+    {
+     "id": "q06-c35-36-d",
+     "text": "Immun kompleks kasalligi"
+    }
+   ],
+   "answerOptionId": "q06-c35-36-b",
+   "explanation": "Faollaşgan T-hujayralar takroriy tegişdan bir kunça keyin teriga çiqib, töqimani şikastlaydi. Tuberkulin sinamasi ham şu turda.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o122",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-37",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Anafilaktik şokda bemorni darhol qaysi dori bilan davolaş kerak?",
+   "options": [
+    {
+     "id": "q06-c35-37-a",
+     "text": "Antibiotik"
+    },
+    {
+     "id": "q06-c35-37-b",
+     "text": "Antigistamin tabletka"
+    },
+    {
+     "id": "q06-c35-37-c",
+     "text": "Geparin"
+    },
+    {
+     "id": "q06-c35-37-d",
+     "text": "Adrenalin"
+    }
+   ],
+   "answerOptionId": "q06-c35-37-d",
+   "explanation": "Gistamin keng tomir kengayişi va plazma yöqotişi bilan şok beradi; adrenalin uni bir neça daqiqada qaytaradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o124",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-38",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Astmada antigistamin dorilar nima uçun kam samarali?",
+   "options": [
+    {
+     "id": "q06-c35-38-a",
+     "text": "Astmada IgE yöq"
+    },
+    {
+     "id": "q06-c35-38-b",
+     "text": "Bronxospazmni asosan leykotriyenlar (sekin ta’sir qiluvçi modda) qözğatadi"
+    },
+    {
+     "id": "q06-c35-38-c",
+     "text": "Astmada gistamin bronxlarni kengaytiradi"
+    },
+    {
+     "id": "q06-c35-38-d",
+     "text": "Antigistaminlar öpkaga yetib bormaydi"
+    }
+   ],
+   "answerOptionId": "q06-c35-38-b",
+   "explanation": "Bronxiolalarda asosiy modda — anafilaksiyaning sekin ta’sir qiluvçi moddasi (leykotriyenlar).",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o124",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c35-39",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch35",
+   "stem": "Atopik allergiyada semiz hujayralarga qaysi antitelo yopişadi?",
+   "options": [
+    {
+     "id": "q06-c35-39-a",
+     "text": "IgM"
+    },
+    {
+     "id": "q06-c35-39-b",
+     "text": "IgG"
+    },
+    {
+     "id": "q06-c35-39-c",
+     "text": "IgA"
+    },
+    {
+     "id": "q06-c35-39-d",
+     "text": "IgE (reaginlar)"
+    }
+   ],
+   "answerOptionId": "q06-c35-39-d",
+   "explanation": "Bitta semiz hujayra yarim milliongaça IgE biriktiradi; allergen ikki IgE ni boğlaganda hujayra donaçalari çiqadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch35",
+    "topicId": "06",
+    "blockId": "ch35-o124",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c36-01",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch36",
-   "stem": "O qon guruhli odam plazmasida qaysi agglyutininlar bor?",
+   "stem": "Qon quyişda reaksiya qözğatiş ehtimoli eng yuqori bölgan antigen tizimlari qaysilar?",
    "options": [
     {
      "id": "q06-c36-01-a",
-     "text": "Heç qanday agglyutinin yöq"
+     "text": "Duffy va Lutheran"
     },
     {
      "id": "q06-c36-01-b",
-     "text": "Anti-A va anti-B"
+     "text": "AB0 va Rh"
     },
     {
      "id": "q06-c36-01-c",
-     "text": "Faqat anti-B"
+     "text": "HLA va MNS"
     },
     {
      "id": "q06-c36-01-d",
-     "text": "Faqat anti-A"
+     "text": "Kell va Kidd"
     }
    ],
    "answerOptionId": "q06-c36-01-b",
-   "explanation": "O guruhda eritrotsitlarda A va B antigenlari yöq, plazmada esa anti-A va anti-B bor; AB guruhda agglyutinin yöq.",
-   "difficulty": "easy",
+   "explanation": "Qon hujayralarida 30 dan ortiq köp uçraydigan antigen bor, lekin ularning köpi kuçsiz; qon quyişda asosan AB0 va Rh muhim.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch36",
     "topicId": "06",
-    "blockId": "ch36-u8",
-    "printedPage": 446,
-    "pdfPage": 451,
-    "basis": "summary_uz"
+    "blockId": "ch36-o0",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c36-02",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch36",
-   "stem": "Eritrotsitlar anti-A zardobi bilan agglyutinatsiya beradi, anti-B bilan bermaydi. Qon guruhi qaysi?",
+   "stem": "A va B antigenlar kimyoviy jihatdan nima?",
    "options": [
     {
      "id": "q06-c36-02-a",
-     "text": "A"
+     "text": "Oxirgi qandi bilan farq qiluvçi oligosaxaridlar"
     },
     {
      "id": "q06-c36-02-b",
-     "text": "AB"
+     "text": "Lipoproteinlar"
     },
     {
      "id": "q06-c36-02-c",
-     "text": "O"
+     "text": "Gemoglobin turlari"
     },
     {
      "id": "q06-c36-02-d",
-     "text": "B"
+     "text": "Har xil oqsil zanjirlari"
     }
    ],
    "answerOptionId": "q06-c36-02-a",
-   "explanation": "A guruh: anti-A (+), anti-B (−); B: (−)(+); AB: (+)(+); O: (−)(−).",
+   "explanation": "Boşlanğiç modda — H antigen; A ferment N-atsetilgalaktozamin, B ferment galaktoza qöşadi; 0 guruhida H özgarmaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch36",
     "topicId": "06",
-    "blockId": "ch36-u20",
-    "printedPage": 446,
-    "pdfPage": 451,
-    "basis": "summary_uz"
+    "blockId": "ch36-o4",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c36-03",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch36",
-   "stem": "Rh tizimida qaysi antigen eng antigenli bölib, Rh-musbatlikni belgilaydi?",
+   "stem": "A guruhli odamning genotipi qanday bölişi mumkin?",
    "options": [
     {
      "id": "q06-c36-03-a",
-     "text": "A antigeni"
+     "text": "00"
     },
     {
      "id": "q06-c36-03-b",
-     "text": "E antigeni"
+     "text": "AB"
     },
     {
      "id": "q06-c36-03-c",
-     "text": "C antigeni"
+     "text": "Faqat AA"
     },
     {
      "id": "q06-c36-03-d",
-     "text": "D antigeni"
+     "text": "AA yoki A0"
     }
    ],
    "answerOptionId": "q06-c36-03-d",
-   "explanation": "D antigeni bölsa — Rh-musbat, bölmasa — Rh-manfiy.",
+   "explanation": "0 alleli retsessiv: AA va A0 ikkalasi A guruh beradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch36",
     "topicId": "06",
-    "blockId": "ch36-u22",
-    "printedPage": 446,
-    "pdfPage": 451,
-    "basis": "summary_uz"
+    "blockId": "ch36-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c36-04",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch36",
-   "stem": "O-A-B va Rh tizimlarining asosiy farqi nimada?",
+   "stem": "Ota B (B0), ona A (A0). Bolada qaysi qon guruhlari bölişi mumkin?",
    "options": [
     {
      "id": "q06-c36-04-a",
-     "text": "O-A-B tizimi faqat homiladorlikda ahamiyatli"
+     "text": "Faqat AB"
     },
     {
      "id": "q06-c36-04-b",
-     "text": "Rh antigenlari plazmada joylaşgan"
+     "text": "Faqat 0"
     },
     {
      "id": "q06-c36-04-c",
-     "text": "O-A-B agglyutininlari öz-özidan hosil böladi, Rh ga qarşi antitana esa faqat antigen bilan kontaktdan keyin hosil böladi"
+     "text": "0, A, B, AB — törttalasi ham"
     },
     {
      "id": "q06-c36-04-d",
-     "text": "Rh agglyutininlari tuğilişdan bor"
+     "text": "Faqat A yoki B"
     }
    ],
    "answerOptionId": "q06-c36-04-c",
-   "explanation": "Rh-manfiy odamda anti-Rh faqat Rh+ eritrotsitlar bilan kontaktdan keyin sekin (2–4 oyda) hosil böladi.",
+   "explanation": "Ota B yoki 0, ona A yoki 0 allel beradi: AB, A0, B0, 00 — törttala guruh mumkin.",
    "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch36",
     "topicId": "06",
-    "blockId": "ch36-u22",
-    "printedPage": 446,
-    "pdfPage": 451,
-    "basis": "summary_uz"
+    "blockId": "ch36-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c36-05",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch36",
-   "stem": "O-A-B agglyutininlari qaçon maksimal titrga yetadi?",
+   "stem": "0 guruhli qon plazmasida qanday agglyutininlar bor?",
    "options": [
     {
      "id": "q06-c36-05-a",
-     "text": "Tuğilganda"
+     "text": "Faqat anti-A"
     },
     {
      "id": "q06-c36-05-b",
-     "text": "8–10 yoşda"
+     "text": "Anti-A va anti-B"
     },
     {
      "id": "q06-c36-05-c",
-     "text": "60 yoşda"
+     "text": "Agglyutinin yöq"
     },
     {
      "id": "q06-c36-05-d",
-     "text": "2 oyligida"
+     "text": "Faqat anti-B"
     }
    ],
    "answerOptionId": "q06-c36-05-b",
-   "explanation": "Tuğilganda deyarli nol; 2–8 oylikda paydo bölib, 8–10 yoşda maksimumga yetadi.",
-   "difficulty": "medium",
+   "explanation": "Eritrotsitda qaysi antigen bölmasa, plazmada şunga qarşi agglyutinin bor; 0 guruhida ikkalasi ham yöq.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch36",
     "topicId": "06",
-    "blockId": "ch36-u13",
-    "printedPage": 446,
-    "pdfPage": 451,
-    "basis": "summary_uz"
+    "blockId": "ch36-o14",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-06",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Anti-A va anti-B agglyutininlar qaçon paydo böladi va qaçon eng yuqori böladi?",
+   "options": [
+    {
+     "id": "q06-c36-06-a",
+     "text": "2–8 oylikda paydo böladi, 8–10 yoşda eng yuqori"
+    },
+    {
+     "id": "q06-c36-06-b",
+     "text": "Tuğilganda eng yuqori"
+    },
+    {
+     "id": "q06-c36-06-c",
+     "text": "Baloğatda paydo böladi"
+    },
+    {
+     "id": "q06-c36-06-d",
+     "text": "Faqat qon quyilgandan keyin"
+    }
+   ],
+   "answerOptionId": "q06-c36-06-a",
+   "explanation": "Tuğilganda deyarli yöq, keyin içak bakteriyalari va ovqatdagi öxşaş antigenlar ta’sirida hosil böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o14",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-07",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Nima uçun A antigeni yöq odamda hatto qon quyilmasdan anti-A hosil böladi?",
+   "options": [
+    {
+     "id": "q06-c36-07-a",
+     "text": "Onadan yöldoş orqali ötadi"
+    },
+    {
+     "id": "q06-c36-07-b",
+     "text": "Içak bakteriyalari va ovqatda A ga öxşaş antigenlar bor"
+    },
+    {
+     "id": "q06-c36-07-c",
+     "text": "Eritrotsitlar parçalanişidan hosil böladi"
+    },
+    {
+     "id": "q06-c36-07-d",
+     "text": "Anti-A genetik kodlangan va tuğilganda tayyor"
+    }
+   ],
+   "answerOptionId": "q06-c36-07-b",
+   "explanation": "A va B ga juda öxşaş moddalar içak bakteriyalarida bor; ular immun javob qözğatadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o14",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-08",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Mos kelmagan qon quyilganda eritrotsitlarning köp holatda qanday yemirilişi uçraydi?",
+   "options": [
+    {
+     "id": "q06-c36-08-a",
+     "text": "Gemoliz umuman bölmaydi"
+    },
+    {
+     "id": "q06-c36-08-b",
+     "text": "Darhol tomir içi gemolizi"
+    },
+    {
+     "id": "q06-c36-08-c",
+     "text": "Agglyutinatsiyadan keyin keçikkan gemoliz (fagotsitlar orqali)"
+    },
+    {
+     "id": "q06-c36-08-d",
+     "text": "Eritrotsitlar ilikka qaytadi"
+    }
+   ],
+   "answerOptionId": "q06-c36-08-c",
+   "explanation": "Darhol tomir içi gemolizi uçun yuqori titrli IgM gemolizinlar kerak; köpinça agglyutinatsiya va keyin soatlar–kunlarda fagotsitlar yemiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-09",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Eritrotsitlar anti-A zardob bilan agglyutinatsiyalanadi, anti-B bilan agglyutinatsiyalanmaydi. Qon guruhi qaysi?",
+   "options": [
+    {
+     "id": "q06-c36-09-a",
+     "text": "A"
+    },
+    {
+     "id": "q06-c36-09-b",
+     "text": "B"
+    },
+    {
+     "id": "q06-c36-09-c",
+     "text": "0"
+    },
+    {
+     "id": "q06-c36-09-d",
+     "text": "AB"
+    }
+   ],
+   "answerOptionId": "q06-c36-09-a",
+   "explanation": "A eritrotsitlarida A antigeni bor — faqat anti-A bilan töplanadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-10",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "0 guruh \"universal donor\" bölsa ham, nima uçun amalda aynan bir guruhdagi qon va kross-moslik sinovi talab qilinadi?",
+   "options": [
+    {
+     "id": "q06-c36-10-a",
+     "text": "0 guruh qoni tez ivib qoladi"
+    },
+    {
+     "id": "q06-c36-10-b",
+     "text": "AB0 dan taşqari boşqa antigen tizimlari ham reaksiya qözğatişi mumkin"
+    },
+    {
+     "id": "q06-c36-10-c",
+     "text": "Universal donor tuşunçasi faqat Rh ga tegişli"
+    },
+    {
+     "id": "q06-c36-10-d",
+     "text": "0 guruh qonida eritrotsitlar kam"
+    }
+   ],
+   "answerOptionId": "q06-c36-10-b",
+   "explanation": "Rh va boşqa kiçik tizimlar mos kelmasligi mumkin; favqulodda holatlardan taşqari aynan bir guruh qon va kross-moslik sinovi kerak.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-11",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Rh tizimining AB0 tizimidan asosiy farqi nima?",
+   "options": [
+    {
+     "id": "q06-c36-11-a",
+     "text": "Anti-Rh tuğilganda bor"
+    },
+    {
+     "id": "q06-c36-11-b",
+     "text": "Rh tizimida faqat bitta antigen bor"
+    },
+    {
+     "id": "q06-c36-11-c",
+     "text": "Rh antigenlari faqat leykotsitlarda"
+    },
+    {
+     "id": "q06-c36-11-d",
+     "text": "Anti-Rh tabiiy holda hosil bölmaydi, faqat Rh antigeni bilan uçraşgandan keyin"
+    }
+   ],
+   "answerOptionId": "q06-c36-11-d",
+   "explanation": "AB0 agglyutininlari özidan özi hosil böladi; anti-D esa Rh-musbat qon quyiliş yoki homiladorlikdan keyingina hosil böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o33",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-12",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Odamni Rh-musbat deyiş uçun qaysi antigen bölişi kerak?",
+   "options": [
+    {
+     "id": "q06-c36-12-a",
+     "text": "C"
+    },
+    {
+     "id": "q06-c36-12-b",
+     "text": "C, D va E birgalikda"
+    },
+    {
+     "id": "q06-c36-12-c",
+     "text": "D"
+    },
+    {
+     "id": "q06-c36-12-d",
+     "text": "E"
+    }
+   ],
+   "answerOptionId": "q06-c36-12-c",
+   "explanation": "D antigeni eng kuçli Rh antigeni; u bölsa — Rh-musbat, bölmasa — Rh-manfiy.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-13",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Avval heç qaçon Rh-musbat qon olmagan Rh-manfiy odamga Rh-musbat qon quyildi. Nima kutiladi?",
+   "options": [
+    {
+     "id": "q06-c36-13-a",
+     "text": "Heç qaçon reaksiya bölmaydi"
+    },
+    {
+     "id": "q06-c36-13-b",
+     "text": "Darhol reaksiya bölmaydi; 2–4 haftada yengil keçikkan gemoliz bölişi mumkin, keyingi quyişda oğir reaksiya"
+    },
+    {
+     "id": "q06-c36-13-c",
+     "text": "Darhol oğir gemoliz"
+    },
+    {
+     "id": "q06-c36-13-d",
+     "text": "Faqat leykotsitlar yemiriladi"
+    }
+   ],
+   "answerOptionId": "q06-c36-13-b",
+   "explanation": "Anti-Rh sekin hosil böladi (maksimum 2–4 oyda); quyilgan hujayralar hali aylanayotgan bölsa yengil reaksiya beradi, takroriy quyiş esa oğir reaksiya beradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o40",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-14",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Homila eritroblastozi odatda qaysi holatda rivojlanadi?",
+   "options": [
+    {
+     "id": "q06-c36-14-a",
+     "text": "Ona Rh-musbat, homila Rh-manfiy"
+    },
+    {
+     "id": "q06-c36-14-b",
+     "text": "Ona Rh-manfiy, homila Rh-musbat va oldin sezgirlaşiş bölgan"
+    },
+    {
+     "id": "q06-c36-14-c",
+     "text": "Ona va homila Rh-manfiy"
+    },
+    {
+     "id": "q06-c36-14-d",
+     "text": "Ona AB, homila 0 guruh"
+    }
+   ],
+   "answerOptionId": "q06-c36-14-b",
+   "explanation": "Ona birinçi tuğruqda homila eritrotsitlari bilan sezgirlaşadi; keyingi homiladorlikda anti-D (IgG) yöldoşdan ötib homila eritrotsitlarini yemiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o46",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-15",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Rh-manfiy onaning birinçi Rh-musbat bolasi odatda nima uçun zararlanmaydi?",
+   "options": [
+    {
+     "id": "q06-c36-15-a",
+     "text": "Anti-D yöldoşdan ötmaydi"
+    },
+    {
+     "id": "q06-c36-15-b",
+     "text": "Birinçi bolada D antigeni bölmaydi"
+    },
+    {
+     "id": "q06-c36-15-c",
+     "text": "Sezgirlaşiş asosan tuğruq paytida boşlanadi"
+    },
+    {
+     "id": "q06-c36-15-d",
+     "text": "Birinçi homiladorlikda ona antitelo hosil qila olmaydi"
+    }
+   ],
+   "answerOptionId": "q06-c36-15-c",
+   "explanation": "Homila eritrotsitlari onaga asosan tuğruqda ötadi; antitelolar keyingi homiladorlikka hosil bölib ulguradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o46",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-16",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Homila eritroblastozida kernikterus nima uçun rivojlanadi?",
+   "options": [
+    {
+     "id": "q06-c36-16-a",
+     "text": "Köp bilirubin neyronlarda çökib ularni yemiradi"
+    },
+    {
+     "id": "q06-c36-16-b",
+     "text": "Anti-D antitelolar miya hujayralariga bevosita hujum qiladi"
+    },
+    {
+     "id": "q06-c36-16-c",
+     "text": "Eritroblastlar miya tomirlarini tiqadi"
+    },
+    {
+     "id": "q06-c36-16-d",
+     "text": "Kamqonlik miya tomirlarini toraytiradi"
+    }
+   ],
+   "answerOptionId": "q06-c36-16-a",
+   "explanation": "Gemolizdan köp bilirubin hosil böladi, çaqaloq jigari uni boğlay olmaydi va bilirubin miya yadrolarida çökadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o49",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-17",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Kasallik nima uçun \"eritroblastoz\" deb ataladi?",
+   "options": [
+    {
+     "id": "q06-c36-17-a",
+     "text": "Eritrotsitlar blast hujayralarga aylanadi"
+    },
+    {
+     "id": "q06-c36-17-b",
+     "text": "Tez eritropoez tufayli qonga köp yadroli blast şakllar çiqadi"
+    },
+    {
+     "id": "q06-c36-17-c",
+     "text": "Leykoz rivojlanadi"
+    },
+    {
+     "id": "q06-c36-17-d",
+     "text": "Onaning eritroblastlari homilaga ötadi"
+    }
+   ],
+   "answerOptionId": "q06-c36-17-b",
+   "explanation": "Yöqolgan hujayralarni qoplaş uçun jigar, taloq va ilik juda tez eritrotsit işlab çiqaradi; köp yetilmagan yadroli hujayralar qonga çiqadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o49",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-18",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Anti-D immunoglobulin Rh-manfiy onaga qaçon yuboriladi?",
+   "options": [
+    {
+     "id": "q06-c36-18-a",
+     "text": "Homiladorlikning 28–30-haftasida va Rh-musbat bola tuğilgandan keyin (72 soat içida)"
+    },
+    {
+     "id": "q06-c36-18-b",
+     "text": "Faqat birinçi homiladorlik boşida"
+    },
+    {
+     "id": "q06-c36-18-c",
+     "text": "Bolaning özi tuğilgandan keyin"
+    },
+    {
+     "id": "q06-c36-18-d",
+     "text": "Faqat ikkinçi bolaga"
+    }
+   ],
+   "answerOptionId": "q06-c36-18-a",
+   "explanation": "Tayyor anti-D onaga ötgan homila eritrotsitlarini onaning immun tizimi \"körmasdan\" yöq qiladi — sezgirlaşiş bölmaydi (passiv immunizatsiya).",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o53",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-19",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Mos kelmagan qon quyilganda nima uçun asosan donor eritrotsitlari agglyutinatsiyalanadi?",
+   "options": [
+    {
+     "id": "q06-c36-19-a",
+     "text": "Donor plazmasida agglyutinin bölmaydi"
+    },
+    {
+     "id": "q06-c36-19-b",
+     "text": "Donor plazmasi retsipiyent plazmasida suyulib ketadi, retsipiyent agglyutininlari esa suyulmaydi"
+    },
+    {
+     "id": "q06-c36-19-c",
+     "text": "Retsipiyent eritrotsitlarida antigen yöq"
+    },
+    {
+     "id": "q06-c36-19-d",
+     "text": "Donor eritrotsitlari yoşroq"
+    }
+   ],
+   "answerOptionId": "q06-c36-19-b",
+   "explanation": "Quyilgan oz plazma katta hajmda suyuladi; retsipiyentning köp agglyutinini esa quyilgan hujayralarga hujum qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o59",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-20",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Jigar normal işlasa, katta odamda sariqlik paydo bölişi uçun bir kunda qança qon gemolizga uçraşi kerak?",
+   "options": [
+    {
+     "id": "q06-c36-20-a",
+     "text": "10 ml"
+    },
+    {
+     "id": "q06-c36-20-b",
+     "text": "400 ml dan köp"
+    },
+    {
+     "id": "q06-c36-20-c",
+     "text": "50 ml"
+    },
+    {
+     "id": "q06-c36-20-d",
+     "text": "5 litr"
+    }
+   ],
+   "answerOptionId": "q06-c36-20-b",
+   "explanation": "Jigar bilirubinni safro bilan çiqaradi; sariqlik odatda bir kunda 400 ml dan köp qon gemolizlanganda paydo böladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o59",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-21",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Qon quyiş reaksiyasida ötkir buyrak yetişmovçiligining uç sababi qaysilar?",
+   "options": [
+    {
+     "id": "q06-c36-21-a",
+     "text": "Buyrak arteriyasi trombozi, emboliya va vaskulit"
+    },
+    {
+     "id": "q06-c36-21-b",
+     "text": "Gipertenziya, giperkaliyemiya va glyukozuriya"
+    },
+    {
+     "id": "q06-c36-21-c",
+     "text": "Buyrak tomirlari torayişi, qon aylaniş şoki va kanalçalarning gemoglobin bilan tiqilişi"
+    },
+    {
+     "id": "q06-c36-21-d",
+     "text": "Siydik yöli toşi, infeksiya va proteinuriya"
+    }
+   ],
+   "answerOptionId": "q06-c36-21-c",
+   "explanation": "Gaptoglobin biriktira olmagan erkin gemoglobin kanalçalarga sizadi va suv sörilgani sari çökib ularni tiqadi; bunga tomir torayişi va şok qöşiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o64",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-22",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Bir tuxumli egizakdan köçirilgan töqima qanday ataladi va taqdiri qanday?",
+   "options": [
+    {
+     "id": "q06-c36-22-a",
+     "text": "Ksenotransplantat — 1 kunda rad etiladi"
+    },
+    {
+     "id": "q06-c36-22-b",
+     "text": "Allotransplantat — rad etiladi"
+    },
+    {
+     "id": "q06-c36-22-c",
+     "text": "Autotransplantat — rad etiladi"
+    },
+    {
+     "id": "q06-c36-22-d",
+     "text": "Izotransplantat — rad etilmaydi"
+    }
+   ],
+   "answerOptionId": "q06-c36-22-d",
+   "explanation": "Bir tuxumli egizaklarning antigenlari bir xil, şuning uçun izotransplantat deyarli heç qaçon immun reaksiya bilan rad etilmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o70",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-23",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Nima uçun ikki begona odamda HLA antigenlari töliq mos kelişi deyarli mumkin emas?",
+   "options": [
+    {
+     "id": "q06-c36-23-a",
+     "text": "Har kimda 6 ta asosiy HLA antigeni, tanlaş uçun ~150 xil — trilliondan ortiq birikma"
+    },
+    {
+     "id": "q06-c36-23-b",
+     "text": "HLA antigenlari yoş bilan özgaradi"
+    },
+    {
+     "id": "q06-c36-23-c",
+     "text": "HLA antigenlari faqat bitta xil"
+    },
+    {
+     "id": "q06-c36-23-d",
+     "text": "HLA antigenlari faqat eritrotsitlarda bor"
+    }
+   ],
+   "answerOptionId": "q06-c36-23-a",
+   "explanation": "Juda köp birikma bor; eng yaxşi moslik aka-uka/opa-singil va ota-ona bilan bola orasida, töliq moslik faqat bir tuxumli egizaklarda.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o73",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-24",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Transplantat rad etilişida immun tizimning qaysi qismini bostiriş eng muhim?",
+   "options": [
+    {
+     "id": "q06-c36-24-a",
+     "text": "Trombotsitlar"
+    },
+    {
+     "id": "q06-c36-24-b",
+     "text": "T-hujayralar"
+    },
+    {
+     "id": "q06-c36-24-c",
+     "text": "Komplement"
+    },
+    {
+     "id": "q06-c36-24-d",
+     "text": "Eritrotsitlar"
+    }
+   ],
+   "answerOptionId": "q06-c36-24-b",
+   "explanation": "Köçirilgan hujayralarni asosan T-hujayralar öldiradi; şuning uçun siklosporin, takrolimus, glyukokortikoidlar T-hujayralarni bostiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o77",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c36-25",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch36",
+   "stem": "Siklosporin va takrolimus qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q06-c36-25-a",
+     "text": "B-hujayralarni bevosita öldiradi"
+    },
+    {
+     "id": "q06-c36-25-b",
+     "text": "Komplementni faollaştiradi"
+    },
+    {
+     "id": "q06-c36-25-c",
+     "text": "Purin sintezini tösib barça bölinuvçi hujayralarni öldiradi"
+    },
+    {
+     "id": "q06-c36-25-d",
+     "text": "T-hujayrada kalsinevrinni tösib, IL-2 geni işga tuşişini töxtatadi"
+    }
+   ],
+   "answerOptionId": "q06-c36-25-d",
+   "explanation": "Ular T-xelperlar faollaşişi va IL-2 hosil bölişini tösadi; immun tizimning boşqa qismlarini kamroq susaytiradi. Purin sintezini azatioprin tösadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch36",
+    "topicId": "06",
+    "blockId": "ch36-o77",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c37-01",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch37",
-   "stem": "Gemostazning töğri ketma-ketligi qaysi?",
+   "stem": "Gemostazning tört mexanizmini töğri tartibda körsating.",
    "options": [
     {
      "id": "q06-c37-01-a",
@@ -812,180 +4802,1682 @@
     },
     {
      "id": "q06-c37-01-b",
-     "text": "Trombotsit tiqini → fibroz töqima → laxta"
+     "text": "Trombotsit tiqini → fibrinoliz → tomir torayişi → laxta"
     },
     {
      "id": "q06-c37-01-c",
-     "text": "Qon laxtasi → tomir torayişi → trombotsit tiqini"
+     "text": "Qon laxtasi → tomir torayişi → trombotsit tiqini → fibrinoliz"
     },
     {
      "id": "q06-c37-01-d",
-     "text": "Fibrinoliz → tomir torayişi → laxta"
+     "text": "Fibroz töqima → laxta → tiqin → tomir torayişi"
     }
    ],
    "answerOptionId": "q06-c37-01-a",
-   "explanation": "Gemostaz tört bosqiçda: vazospazm, trombotsit tiqini, koagulyatsiya, fibroz töqima bilan doimiy yopiliş.",
+   "explanation": "Avval tomir torayadi, keyin trombotsit tiqini, keyin fibrinli laxta va oxirida fibroz töqima ösib kiradi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch37",
     "topicId": "06",
-    "blockId": "ch37-u2",
-    "printedPage": 452,
-    "pdfPage": 457,
-    "basis": "summary_uz"
+    "blockId": "ch37-o0",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c37-02",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch37",
-   "stem": "Trombotsitning kollagenga yopişişida köprik vazifasini qaysi omil bajaradi?",
+   "stem": "Kiçik tomirlarda trombotsitlar qaysi modda orqali tomir torayişini kuçaytiradi?",
    "options": [
     {
      "id": "q06-c37-02-a",
-     "text": "Von Willebrand omili (vWF)"
+     "text": "Tromboksan A₂"
     },
     {
      "id": "q06-c37-02-b",
-     "text": "Fibrinogen"
+     "text": "Prostatsiklin"
     },
     {
      "id": "q06-c37-02-c",
-     "text": "Plazmin"
+     "text": "Geparin"
     },
     {
      "id": "q06-c37-02-d",
-     "text": "Protrombin"
+     "text": "Azot oksidi"
     }
    ],
    "answerOptionId": "q06-c37-02-a",
-   "explanation": "vWF kollagen bilan trombotsitdagi GpIb retseptori orasida köprik hosil qiladi.",
+   "explanation": "Trombotsitlar tromboksan A₂ ajratadi — u tomirni toraytiradi va yangi trombotsitlarni faollaştiradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch37",
     "topicId": "06",
-    "blockId": "ch37-u12",
-    "printedPage": 452,
-    "pdfPage": 457,
-    "basis": "summary_uz"
+    "blockId": "ch37-o4",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c37-03",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch37",
-   "stem": "Qon ivişining tezlikni çeklovçi bosqiçi qaysi?",
+   "stem": "Trombotsitlar qonda normada qança bor?",
    "options": [
     {
      "id": "q06-c37-03-a",
-     "text": "Protrombin aktivatorining hosil bölişi"
+     "text": "150 000–450 000/mkl"
     },
     {
      "id": "q06-c37-03-b",
-     "text": "Trombinning fibrinogenni fibringa aylantirişi"
+     "text": "5 000–10 000/mkl"
     },
     {
      "id": "q06-c37-03-c",
-     "text": "Fibrin iplarining stabillanişi"
+     "text": "4–5 mln/mkl"
     },
     {
      "id": "q06-c37-03-d",
-     "text": "Laxta retraksiyasi"
+     "text": "1 000–2 000/mkl"
     }
    ],
    "answerOptionId": "q06-c37-03-a",
-   "explanation": "Protrombin aktivatori hosil bölgaç keyingi bosqiçlar tez boradi (fibrin 10–15 s içida hosil böladi).",
+   "explanation": "Normal son 150 000–450 000/mkl, örtaça ~300 000/mkl.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch37",
     "topicId": "06",
-    "blockId": "ch37-u19",
-    "printedPage": 452,
-    "pdfPage": 457,
-    "basis": "summary_uz"
+    "blockId": "ch37-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c37-04",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch37",
-   "stem": "Mayda tomirlarda trombotsitlardan çiqib torayişning katta qismini ta’minlaydigan modda qaysi?",
+   "stem": "Quyidagilardan qaysi biri trombotsit sitoplazmasida yöq?",
    "options": [
     {
      "id": "q06-c37-04-a",
-     "text": "Azot oksidi"
+     "text": "Kalsiy zaxiralari"
     },
     {
      "id": "q06-c37-04-b",
-     "text": "Tromboksan A₂"
+     "text": "Yadro"
     },
     {
      "id": "q06-c37-04-c",
-     "text": "Prostatsiklin"
+     "text": "Aktin, miozin va trombostenin"
     },
     {
      "id": "q06-c37-04-d",
-     "text": "Geparin"
+     "text": "Fibrin stabillovçi omil"
     }
    ],
    "answerOptionId": "q06-c37-04-b",
-   "explanation": "Tromboksan A₂ tomirni toraytiradi va trombotsit agregatsiyasini kuçaytiradi.",
-   "difficulty": "medium",
+   "explanation": "Trombotsit yadrosiz bölak; lekin unda qisqaruvçi oqsillar, kalsiy saqlovçi tör qoldiqlari, mitoxondriya, prostaglandin fermentlari, XIII omil va ösiş omili bor.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch37",
     "topicId": "06",
-    "blockId": "ch37-u7",
-    "printedPage": 452,
-    "pdfPage": 457,
-    "basis": "summary_uz"
+    "blockId": "ch37-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q06-c37-05",
-   "version": 1,
+   "version": 2,
    "topicId": "06",
    "lessonId": "ch37",
-   "stem": "Protrombin qayerda hosil böladi va uning sintezi uçun qaysi vitamin kerak?",
+   "stem": "Trombotsit şikastlangan tomir devoriga dastlab nima orqali yopişadi?",
    "options": [
     {
      "id": "q06-c37-05-a",
-     "text": "Buyrakda, D vitamini iştirokida"
+     "text": "Eritrotsitlarga"
     },
     {
      "id": "q06-c37-05-b",
-     "text": "Suyak kömigida, B₁₂ iştirokida"
+     "text": "Fibringa"
     },
     {
      "id": "q06-c37-05-c",
-     "text": "Jigarda, K vitamini iştirokida"
+     "text": "Kollagenga va von Villebrand omiliga (GP Ib orqali)"
     },
     {
      "id": "q06-c37-05-d",
-     "text": "Trombotsitlarda, C vitamini iştirokida"
+     "text": "Albuminga"
     }
    ],
    "answerOptionId": "q06-c37-05-c",
-   "explanation": "Protrombin jigarda hosil böladi; K vitamini yetişmasa yoki jigar kasalligida uning darajasi pasayib qon ketişga moyillik paydo böladi.",
-   "difficulty": "hard",
+   "explanation": "Endoteliy ostidagi kollagen oçiladi; plazmadan çiqqan vWF unga yopişadi, trombotsit GP Ib bilan vWF ga birikadi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch37",
     "topicId": "06",
-    "blockId": "ch37-u20",
-    "printedPage": 452,
-    "pdfPage": 457,
-    "basis": "summary_uz"
+    "blockId": "ch37-o17",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-06",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Trombotsit tiqini nima uçun tez kattalaşadi?",
+   "options": [
+    {
+     "id": "q06-c37-06-a",
+     "text": "Endoteliy prostatsiklin ajratadi"
+    },
+    {
+     "id": "q06-c37-06-b",
+     "text": "Faollaşgan trombotsitlar ADF va tromboksan A₂ ajratib yangilarini faollaştiradi (musbat teskari aloqa)"
+    },
+    {
+     "id": "q06-c37-06-c",
+     "text": "Trombotsitlar tiqin içida bölinib köpayadi"
+    },
+    {
+     "id": "q06-c37-06-d",
+     "text": "Tiqin fibrinolizni töxtatadi"
+    }
+   ],
+   "answerOptionId": "q06-c37-06-b",
+   "explanation": "ADF, trombotsit faollaştiruvçi omil va tromboksan A₂ qöşni trombotsitlarni faollaştiradi; ular fibrinogen köpriklari bilan yopişadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o17",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-07",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Trombotsitlari kam odamda terida qanday özgariş paydo böladi?",
+   "options": [
+    {
+     "id": "q06-c37-07-a",
+     "text": "Teri qalinlaşişi"
+    },
+    {
+     "id": "q06-c37-07-b",
+     "text": "Sariqlik"
+    },
+    {
+     "id": "q06-c37-07-c",
+     "text": "Katta gematomalar faqat böğimlarda"
+    },
+    {
+     "id": "q06-c37-07-d",
+     "text": "Mayda qizil-binafşa nuqtalar (petexiyalar)"
+    }
+   ],
+   "answerOptionId": "q06-c37-07-d",
+   "explanation": "Mayda tomirlardagi kiçik yirtiqlar yopilmay, har kuni köp mayda qon quyilişlar paydo böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-08",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Kuçli tomir şikastida qon laxtasi qança vaqtda hosil böla boşlaydi?",
+   "options": [
+    {
+     "id": "q06-c37-08-a",
+     "text": "15–20 soniyada"
+    },
+    {
+     "id": "q06-c37-08-b",
+     "text": "1 kunda"
+    },
+    {
+     "id": "q06-c37-08-c",
+     "text": "10 daqiqadan keyin"
+    },
+    {
+     "id": "q06-c37-08-d",
+     "text": "1–2 soatda"
+    }
+   ],
+   "answerOptionId": "q06-c37-08-a",
+   "explanation": "Kuçli şikastda 15–20 soniyada, kiçik şikastda 1–2 daqiqada; 3–6 daqiqada teşik laxta bilan töladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o26",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-09",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Kiçik tomir teşigidagi laxta odatda qanday taqdirga uçraydi?",
+   "options": [
+    {
+     "id": "q06-c37-09-a",
+     "text": "Darhol eriydi"
+    },
+    {
+     "id": "q06-c37-09-b",
+     "text": "Embolga aylanadi"
+    },
+    {
+     "id": "q06-c37-09-c",
+     "text": "Kalsiylanadi"
+    },
+    {
+     "id": "q06-c37-09-d",
+     "text": "Fibroblastlar ösib kiradi va 1–2 haftada fibroz töqimaga aylanadi"
+    }
+   ],
+   "answerOptionId": "q06-c37-09-d",
+   "explanation": "Fibroblastlar bir neça soatdan keyin laxtaga kira boşlaydi (trombotsit ösiş omili yordamida) va 1–2 haftada töliq organizatsiya böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-10",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Qon ivişining uç asosiy bosqiçini töğri tartibda körsating.",
+   "options": [
+    {
+     "id": "q06-c37-10-a",
+     "text": "Protrombin aktivatori hosil bölişi → protrombin trombinga → fibrinogen fibringa"
+    },
+    {
+     "id": "q06-c37-10-b",
+     "text": "Trombin hosil bölişi → aktivator → fibrin"
+    },
+    {
+     "id": "q06-c37-10-c",
+     "text": "Plazmin hosil bölişi → trombin → fibrin"
+    },
+    {
+     "id": "q06-c37-10-d",
+     "text": "Fibrinogen fibringa → protrombin trombinga → aktivator"
+    }
+   ],
+   "answerOptionId": "q06-c37-10-a",
+   "explanation": "Kaskad oxirida protrombin aktivatori hosil böladi, u trombin hosil qiladi, trombin fibrinogenni fibringa aylantiradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o34",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-11",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Qon ivişining tezligini odatda nima çeklaydi?",
+   "options": [
+    {
+     "id": "q06-c37-11-a",
+     "text": "Trombinning fibrinogenga ta’siri"
+    },
+    {
+     "id": "q06-c37-11-b",
+     "text": "Fibrinning polimerlanişi"
+    },
+    {
+     "id": "q06-c37-11-c",
+     "text": "XIII omilning ta’siri"
+    },
+    {
+     "id": "q06-c37-11-d",
+     "text": "Protrombin aktivatori hosil bölişi"
+    }
+   ],
+   "answerOptionId": "q06-c37-11-d",
+   "explanation": "Aktivator hosil bölgandan keyingi bosqiçlar tez — trombin fibrinni 10–15 soniyada hosil qiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-12",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Protrombin qayerda hosil böladi va uning sintezi uçun nima kerak?",
+   "options": [
+    {
+     "id": "q06-c37-12-a",
+     "text": "Suyak iligida; B₁₂ vitamini"
+    },
+    {
+     "id": "q06-c37-12-b",
+     "text": "Jigarda; K vitamini"
+    },
+    {
+     "id": "q06-c37-12-c",
+     "text": "Buyrakda; eritropoetin"
+    },
+    {
+     "id": "q06-c37-12-d",
+     "text": "Trombotsitlarda; kalsiy"
+    }
+   ],
+   "answerOptionId": "q06-c37-12-b",
+   "explanation": "Protrombin jigarda doimiy hosil böladi; jigar töxtasa, bir kunda plazmadagi miqdor iviş uçun yetmaydigan darajaga tuşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-13",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Trombin fibrinogenga qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q06-c37-13-a",
+     "text": "Undan törtta kiçik peptidni ajratib fibrin monomerini hosil qiladi"
+    },
+    {
+     "id": "q06-c37-13-b",
+     "text": "Uni fibrin bilan kovalent boğlaydi"
+    },
+    {
+     "id": "q06-c37-13-c",
+     "text": "Uni plazmin bilan parçalaydi"
+    },
+    {
+     "id": "q06-c37-13-d",
+     "text": "Uni kalsiy bilan çöktiradi"
+    }
+   ],
+   "answerOptionId": "q06-c37-13-a",
+   "explanation": "Fibrin monomeri özidan özi polimerlanib uzun fibrin iplarini hosil qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-14",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Yangi hosil bölgan fibrin töri qanday mustahkamlanadi?",
+   "options": [
+    {
+     "id": "q06-c37-14-a",
+     "text": "Antitrombin III iplarni boğlaydi"
+    },
+    {
+     "id": "q06-c37-14-b",
+     "text": "Trombin faollaştirgan XIII omil fibrin iplari orasida kovalent köndalang boğlar hosil qiladi"
+    },
+    {
+     "id": "q06-c37-14-c",
+     "text": "Geparin iplarni ziçlaştiradi"
+    },
+    {
+     "id": "q06-c37-14-d",
+     "text": "Plazmin iplarni qisqartiradi"
+    }
+   ],
+   "answerOptionId": "q06-c37-14-b",
+   "explanation": "Boşida iplar faqat vodorod boğlari bilan uşlanadi; faollaşgan fibrin stabillovçi omil kovalent boğlar hosil qilib törni pişiqlaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-15",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Zardobning plazmadan farqi nima?",
+   "options": [
+    {
+     "id": "q06-c37-15-a",
+     "text": "Zardob faqat hujayralardan iborat"
+    },
+    {
+     "id": "q06-c37-15-b",
+     "text": "Zardobda elektrolitlar yöq"
+    },
+    {
+     "id": "q06-c37-15-c",
+     "text": "Zardobda fibrinogen va köp iviş omillari yöq, şuning uçun u ivimaydi"
+    },
+    {
+     "id": "q06-c37-15-d",
+     "text": "Zardobda albumin yöq"
+    }
+   ],
+   "answerOptionId": "q06-c37-15-c",
+   "explanation": "Laxta qisqarganda siqib çiqarilgan suyuqlik — zardob: fibrinogen va iviş omillari laxtada qolgan.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-16",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Laxta qisqarmasligi (retraksiya bölmasligi) qaysi holatga işora qiladi?",
+   "options": [
+    {
+     "id": "q06-c37-16-a",
+     "text": "Antitrombin III yetişmovçiligi"
+    },
+    {
+     "id": "q06-c37-16-b",
+     "text": "K vitamini yetişmovçiligi"
+    },
+    {
+     "id": "q06-c37-16-c",
+     "text": "Trombotsitopeniya"
+    },
+    {
+     "id": "q06-c37-16-d",
+     "text": "Gemofiliya A"
+    }
+   ],
+   "answerOptionId": "q06-c37-16-c",
+   "explanation": "Retraksiya uçun trombotsitlarning trombostenin, aktin va miozini kerak; laxta qisqarmasa, trombotsitlar kam bölişi mumkin.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-17",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Trombin qanday musbat teskari aloqa hosil qiladi?",
+   "options": [
+    {
+     "id": "q06-c37-17-a",
+     "text": "Protein C ni faolsizlantiradi"
+    },
+    {
+     "id": "q06-c37-17-b",
+     "text": "Plazminni faollaştirib laxtani eritadi"
+    },
+    {
+     "id": "q06-c37-17-c",
+     "text": "Protrombindan yanada köp trombin hosil qiladi, V, VIII, XI omillarni faollaştiradi, trombotsitlarni agregatsiyalaydi"
+    },
+    {
+     "id": "q06-c37-17-d",
+     "text": "Antitrombin III ni köpaytiradi"
+    }
+   ],
+   "answerOptionId": "q06-c37-17-c",
+   "explanation": "Trombin yetarli miqdorda hosil bölgaç, jarayon özini kuçaytiradi va laxta qon töxtaguniça ösadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-18",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Taşqi iviş yöli nima bilan boşlanadi?",
+   "options": [
+    {
+     "id": "q06-c37-18-a",
+     "text": "Trombotsitlar yetişmasligi bilan"
+    },
+    {
+     "id": "q06-c37-18-b",
+     "text": "Şikastlangan töqimadan töqima omili (III) ajralişi bilan"
+    },
+    {
+     "id": "q06-c37-18-c",
+     "text": "Plazminogen faollaşişi bilan"
+    },
+    {
+     "id": "q06-c37-18-d",
+     "text": "XII omilning kollagenga tegişi bilan"
+    }
+   ],
+   "answerOptionId": "q06-c37-18-b",
+   "explanation": "Töqima omili VII omil bilan kompleks hosil qilib, Ca²⁺ iştirokida X omilni faollaştiradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o67",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-19",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Protrombin aktivatori kompleksida protrombinni aynan qaysi omil parçalaydi?",
+   "options": [
+    {
+     "id": "q06-c37-19-a",
+     "text": "Xa (Va va fosfolipidlar uni tezlaştiradi)"
+    },
+    {
+     "id": "q06-c37-19-b",
+     "text": "XIIIa"
+    },
+    {
+     "id": "q06-c37-19-c",
+     "text": "VIIa"
+    },
+    {
+     "id": "q06-c37-19-d",
+     "text": "Va"
+    }
+   ],
+   "answerOptionId": "q06-c37-19-a",
+   "explanation": "Xa — haqiqiy proteaza; Va uning faolligini keskin oşiradi, fosfolipidlar \"taglik\" vazifasini bajaradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o67",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-20",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Içki yöl qaysi omilning faollaşişidan boşlanadi?",
+   "options": [
+    {
+     "id": "q06-c37-20-a",
+     "text": "XII omil (kollagen yoki şişa yuzasi bilan tegişda)"
+    },
+    {
+     "id": "q06-c37-20-b",
+     "text": "III omil"
+    },
+    {
+     "id": "q06-c37-20-c",
+     "text": "XIII omil"
+    },
+    {
+     "id": "q06-c37-20-d",
+     "text": "VII omil"
+    }
+   ],
+   "answerOptionId": "q06-c37-20-a",
+   "explanation": "XII → XIIa → XIa → IXa; IXa VIIIa va trombotsit fosfolipidlari bilan X ni faollaştiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o72",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-21",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Klassik gemofiliyada qaysi bosqiç buziladi?",
+   "options": [
+    {
+     "id": "q06-c37-21-a",
+     "text": "Fibrin monomerining polimerlanişi"
+    },
+    {
+     "id": "q06-c37-21-b",
+     "text": "Plazminogenning plazminga aylanişi"
+    },
+    {
+     "id": "q06-c37-21-c",
+     "text": "Töqima omili + VIIa kompleksi hosil bölişi"
+    },
+    {
+     "id": "q06-c37-21-d",
+     "text": "IXa + VIIIa kompleksi orqali X omilning faollaşişi"
+    }
+   ],
+   "answerOptionId": "q06-c37-21-d",
+   "explanation": "VIII omil (antigemofil omil) içki yölda IXa ning kofaktori; u yetişmasa X faollaşişi sustlaşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o72",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-22",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Sitrat qonni probirkada nima uçun ivitmaydi?",
+   "options": [
+    {
+     "id": "q06-c37-22-a",
+     "text": "Kalsiyni ionlaşmagan birikmaga boğlaydi"
+    },
+    {
+     "id": "q06-c37-22-b",
+     "text": "Antitrombin III ni faollaştiradi"
+    },
+    {
+     "id": "q06-c37-22-c",
+     "text": "Trombinni parçalaydi"
+    },
+    {
+     "id": "q06-c37-22-d",
+     "text": "Fibrinogenni çöktiradi"
+    }
+   ],
+   "answerOptionId": "q06-c37-22-a",
+   "explanation": "Içki yölning birinçi ikki bosqiçidan taşqari barça reaksiyalar Ca²⁺ ni talab qiladi; sitrat uni boğlaydi, oksalat çöktiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o76",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-23",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Taşqi va içki yöl qaysi bosqiçda qöşiladi va qaysisi tezroq?",
+   "options": [
+    {
+     "id": "q06-c37-23-a",
+     "text": "Fibrin hosil bölişida; ikkalasi bir xil tez"
+    },
+    {
+     "id": "q06-c37-23-b",
+     "text": "IX omil faollaşişida; içki yöl tezroq"
+    },
+    {
+     "id": "q06-c37-23-c",
+     "text": "X omil faollaşişida; taşqi yöl tezroq (15 soniyagaça), içki sekin (1–6 daqiqa)"
+    },
+    {
+     "id": "q06-c37-23-d",
+     "text": "Trombin hosil bölişida; içki yöl tezroq"
+    }
+   ],
+   "answerOptionId": "q06-c37-23-c",
+   "explanation": "Ikkalasi Xa ni hosil qiladi va umumiy yöl boşlanadi; taşqi yöl \"portlovçi\" va faqat töqima omili hamda X, VII, V miqdori bilan çeklanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-24",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Trombomodulin qanday antikoagulyant ta’sir körsatadi?",
+   "options": [
+    {
+     "id": "q06-c37-24-a",
+     "text": "Trombotsitlarni parçalaydi"
+    },
+    {
+     "id": "q06-c37-24-b",
+     "text": "Plazminogenni plazminga aylantiradi"
+    },
+    {
+     "id": "q06-c37-24-c",
+     "text": "Trombinni biriktirib protein C ni faollaştiradi, u Va va VIIIa ni faolsizlantiradi"
+    },
+    {
+     "id": "q06-c37-24-d",
+     "text": "Kalsiyni boğlaydi"
+    }
+   ],
+   "answerOptionId": "q06-c37-24-c",
+   "explanation": "Trombomodulin–trombin kompleksi trombinni ivişdan olib qöyadi va protein C ni faollaştiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o85",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-25",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Soğlom endoteliy trombotsitlar agregatsiyasiga qarşi qaysi moddalarni ajratadi?",
+   "options": [
+    {
+     "id": "q06-c37-25-a",
+     "text": "Tromboksan A₂ va ADF"
+    },
+    {
+     "id": "q06-c37-25-b",
+     "text": "Prostatsiklin va azot oksidi"
+    },
+    {
+     "id": "q06-c37-25-c",
+     "text": "Von Villebrand omili va kollagen"
+    },
+    {
+     "id": "q06-c37-25-d",
+     "text": "Töqima omili va VII omil"
+    }
+   ],
+   "answerOptionId": "q06-c37-25-b",
+   "explanation": "Prostatsiklin (PGI₂) va NO agregatsiyani töxtatadi va tomirni kengaytiradi; endoteliy şikastlansa ular kamayadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o85",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-26",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Laxta hosil bölayotganda trombinning qança qismi fibrin iplariga adsorbsiyalanadi?",
+   "options": [
+    {
+     "id": "q06-c37-26-a",
+     "text": "~5 %"
+    },
+    {
+     "id": "q06-c37-26-b",
+     "text": "~50 %"
+    },
+    {
+     "id": "q06-c37-26-c",
+     "text": "100 %"
+    },
+    {
+     "id": "q06-c37-26-d",
+     "text": "85–90 %"
+    }
+   ],
+   "answerOptionId": "q06-c37-26-d",
+   "explanation": "Bu trombinning qolgan qonga tarqalişini va laxtaning ortiqça kattalaşişini oldini oladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o91",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-27",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Geparin qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q06-c37-27-a",
+     "text": "K vitamini qaytarilişini tösadi"
+    },
+    {
+     "id": "q06-c37-27-b",
+     "text": "Antitrombin III bilan birikib uning trombinni olib taşlaşini 100–1000 barobar tezlaştiradi"
+    },
+    {
+     "id": "q06-c37-27-c",
+     "text": "Kalsiyni çöktiradi"
+    },
+    {
+     "id": "q06-c37-27-d",
+     "text": "Fibrinni bevosita eritadi"
+    }
+   ],
+   "answerOptionId": "q06-c37-27-b",
+   "explanation": "Geparin özi deyarli antikoagulyant emas; antitrombin III bilan kompleks trombin va IXa–XIIa ni tez faolsizlantiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o94",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-28",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Organizmda geparinni eng köp qaysi hujayralar işlab çiqaradi?",
+   "options": [
+    {
+     "id": "q06-c37-28-a",
+     "text": "Gepatotsitlar"
+    },
+    {
+     "id": "q06-c37-28-b",
+     "text": "Kapillyarlar atrofidagi semiz hujayralar"
+    },
+    {
+     "id": "q06-c37-28-c",
+     "text": "Neytrofillar"
+    },
+    {
+     "id": "q06-c37-28-d",
+     "text": "Eritrotsitlar"
+    }
+   ],
+   "answerOptionId": "q06-c37-28-b",
+   "explanation": "Semiz hujayralar ayniqsa öpka va jigar kapillyarlari atrofida köp; bazofillar ham oz geparin ajratadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o94",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-29",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Plazminogen plazminga asosan qaysi modda ta’sirida aylanadi?",
+   "options": [
+    {
+     "id": "q06-c37-29-a",
+     "text": "Töqima plazminogen aktivatori (t-PA)"
+    },
+    {
+     "id": "q06-c37-29-b",
+     "text": "Geparin"
+    },
+    {
+     "id": "q06-c37-29-c",
+     "text": "Trombin"
+    },
+    {
+     "id": "q06-c37-29-d",
+     "text": "Varfarin"
+    }
+   ],
+   "answerOptionId": "q06-c37-29-a",
+   "explanation": "Şikastlangan töqima va endoteliy t-PA ni sekin ajratadi; bir neça kundan keyin plazmin keraksiz laxtani eritadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o98",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-30",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Fibrinoliz tizimining ayniqsa muhim fiziologik vazifasi nima?",
+   "options": [
+    {
+     "id": "q06-c37-30-a",
+     "text": "Eritrotsitlarni parçalaş"
+    },
+    {
+     "id": "q06-c37-30-b",
+     "text": "Millionlab mayda periferik tomirlardagi mikrolaxtalarni tozalaş"
+    },
+    {
+     "id": "q06-c37-30-c",
+     "text": "Katta arteriyalarda qon bosimini uşlaş"
+    },
+    {
+     "id": "q06-c37-30-d",
+     "text": "Kalsiyni saqlaş"
+    }
+   ],
+   "answerOptionId": "q06-c37-30-b",
+   "explanation": "Mayda laxtalar doimo hosil böladi; plazmin ularni eritib tomirlarni oçiq saqlaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o98",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-31",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "K vitaminiga boğliq iviş omillari qaysilar?",
+   "options": [
+    {
+     "id": "q06-c37-31-a",
+     "text": "II (protrombin), VII, IX, X va protein C"
+    },
+    {
+     "id": "q06-c37-31-b",
+     "text": "XI, XII va prekallikrein"
+    },
+    {
+     "id": "q06-c37-31-c",
+     "text": "I, V, VIII, XIII"
+    },
+    {
+     "id": "q06-c37-31-d",
+     "text": "Faqat fibrinogen"
+    }
+   ],
+   "answerOptionId": "q06-c37-31-a",
+   "explanation": "K vitamini jigar karboksilazasining kofaktori; u glutamat qoldiqlarini karboksillab bu omillarni faol qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o106",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-32",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Safro yöli tösilgan bemorda qon ketişga moyillik nima uçun paydo böladi?",
+   "options": [
+    {
+     "id": "q06-c37-32-a",
+     "text": "Safro trombotsitlar hosil qiladi"
+    },
+    {
+     "id": "q06-c37-32-b",
+     "text": "Bilirubin trombinni tösadi"
+    },
+    {
+     "id": "q06-c37-32-c",
+     "text": "Safro bölmasa yoğlar va yoğda eriydigan K vitamini sörilmaydi"
+    },
+    {
+     "id": "q06-c37-32-d",
+     "text": "Safro yöli fibrinogen işlab çiqaradi"
+    }
+   ],
+   "answerOptionId": "q06-c37-32-c",
+   "explanation": "K vitamini yoğlar bilan söriladi; safro yöqligida söriliş kamayadi. Operatsiyadan 4–8 soat oldin K vitamini yuboriladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o106",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-33",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Yangi tuğilgan çaqaloqlarga nima uçun K vitamini yuboriladi?",
+   "options": [
+    {
+     "id": "q06-c37-33-a",
+     "text": "Içagida K vitamini sintezlovçi bakteriyalar hali yöq"
+    },
+    {
+     "id": "q06-c37-33-b",
+     "text": "Çaqaloqlarda trombotsitlar bölmaydi"
+    },
+    {
+     "id": "q06-c37-33-c",
+     "text": "Çaqaloqlarda jigar umuman yöq"
+    },
+    {
+     "id": "q06-c37-33-d",
+     "text": "Ona suti K vitaminini parçalaydi"
+    }
+   ],
+   "answerOptionId": "q06-c37-33-a",
+   "explanation": "Katta odamda K vitamini içak bakteriyalari tomonidan doimo sintezlanadi; çaqaloqda bu flora hali yöq.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o106",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-34",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Gemofiliya A da qaysi omil yetişmaydi va qanday nasldan ötadi?",
+   "options": [
+    {
+     "id": "q06-c37-34-a",
+     "text": "Fibrinogen; mitoxondrial"
+    },
+    {
+     "id": "q06-c37-34-b",
+     "text": "IX omil; autosom dominant"
+    },
+    {
+     "id": "q06-c37-34-c",
+     "text": "VII omil; Y xromosoma orqali"
+    },
+    {
+     "id": "q06-c37-34-d",
+     "text": "VIII omil; X xromosoma orqali retsessiv"
+    }
+   ],
+   "answerOptionId": "q06-c37-34-d",
+   "explanation": "Gemofiliyaning ~85 % i A (VIII), ~15 % i B (IX); ikkalasi X ga boğliq retsessiv, şuning uçun deyarli faqat erkaklarda.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-35",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Gemofiliya taşuvçisi bölgan ayol va soğlom erkakning ögil farzandida gemofiliya ehtimoli qança?",
+   "options": [
+    {
+     "id": "q06-c37-35-a",
+     "text": "25 %"
+    },
+    {
+     "id": "q06-c37-35-b",
+     "text": "0 %"
+    },
+    {
+     "id": "q06-c37-35-c",
+     "text": "50 %"
+    },
+    {
+     "id": "q06-c37-35-d",
+     "text": "100 %"
+    }
+   ],
+   "answerOptionId": "q06-c37-35-c",
+   "explanation": "Ona nuqsonli X ni 50 % ehtimol bilan beradi; ögil X ni faqat onadan oladi, şuning uçun ehtimol 50 %.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-36",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Trombotsitopeniyada qon ketiş qanday xususiyatga ega?",
+   "options": [
+    {
+     "id": "q06-c37-36-a",
+     "text": "Köp mayda venula va kapillyarlardan — petexiyalar, purpura"
+    },
+    {
+     "id": "q06-c37-36-b",
+     "text": "Faqat içki a’zolardan"
+    },
+    {
+     "id": "q06-c37-36-c",
+     "text": "Faqat böğimlarga"
+    },
+    {
+     "id": "q06-c37-36-d",
+     "text": "Asosan yirik arteriyalardan"
+    }
+   ],
+   "answerOptionId": "q06-c37-36-a",
+   "explanation": "Trombotsitlar mayda tomir yirtiqlarini tuzatadi; ular kam bölsa, butun tanada mayda nuqtasimon qon quyilişlar böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o118",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-37",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Idiopatik trombotsitopeniyada splenektomiya nima uçun foydali bölişi mumkin?",
+   "options": [
+    {
+     "id": "q06-c37-37-a",
+     "text": "Taloq antitelo bilan qoplangan trombotsitlarni köp miqdorda çiqaradi"
+    },
+    {
+     "id": "q06-c37-37-b",
+     "text": "Taloq trombotsitlarni ilikka qaytarmaydi"
+    },
+    {
+     "id": "q06-c37-37-c",
+     "text": "Taloqda geparin hosil böladi"
+    },
+    {
+     "id": "q06-c37-37-d",
+     "text": "Taloq trombopoetinni parçalaydi"
+    }
+   ],
+   "answerOptionId": "q06-c37-37-a",
+   "explanation": "Antitelolar trombotsitlarni belgilaydi, taloq ularni qondan çiqaradi; uni olib taşlaş ba’zan deyarli töliq tuzaliş beradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o118",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-38",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Tromboembolik holatlarning ikki asosiy sababi qaysilar?",
+   "options": [
+    {
+     "id": "q06-c37-38-a",
+     "text": "Gipoglikemiya va gipokaliyemiya"
+    },
+    {
+     "id": "q06-c37-38-b",
+     "text": "Endoteliy yuzasining ğadir-budurlaşişi va qonning sekin oqişi"
+    },
+    {
+     "id": "q06-c37-38-c",
+     "text": "Trombotsitopeniya va gemofiliya"
+    },
+    {
+     "id": "q06-c37-38-d",
+     "text": "Taxikardiya va gipotenziya"
+    }
+   ],
+   "answerOptionId": "q06-c37-38-b",
+   "explanation": "Ateroskleroz, infeksiya yoki jarohat endoteliyni şikastlaydi; sekin oqimda prokoagulyantlar yuvilib ketmaydi (Virxov triadasi).",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o126",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-39",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Oyoq venasi trombozidan uzilgan embol qayerga boradi?",
+   "options": [
+    {
+     "id": "q06-c37-39-a",
+     "text": "Koronar arteriyalarga"
+    },
+    {
+     "id": "q06-c37-39-b",
+     "text": "Buyrak arteriyalariga"
+    },
+    {
+     "id": "q06-c37-39-c",
+     "text": "Yurakning öng tomoni orqali öpka arteriyalariga"
+    },
+    {
+     "id": "q06-c37-39-d",
+     "text": "Miya arteriyalariga"
+    }
+   ],
+   "answerOptionId": "q06-c37-39-c",
+   "explanation": "Venoz embollar öng yurakdan ötib öpka arteriyasini tiqadi; ikkala öpka arteriyasi berkilsa darhol ölim böladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o133",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-40",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "DVS sindromida bemor nima uçun qon keta boşlaydi?",
+   "options": [
+    {
+     "id": "q06-c37-40-a",
+     "text": "Tomir devori kollageni yöqoladi"
+    },
+    {
+     "id": "q06-c37-40-b",
+     "text": "K vitamini parçalanadi"
+    },
+    {
+     "id": "q06-c37-40-c",
+     "text": "Keng tarqalgan iviş iviş omillari va trombotsitlarni sarflab yuboradi"
+    },
+    {
+     "id": "q06-c37-40-d",
+     "text": "Geparin keskin köpayadi"
+    }
+   ],
+   "answerOptionId": "q06-c37-40-c",
+   "explanation": "Köp mayda laxtalar prokoagulyantlarni tugatadi; qolgan qonda normal gemostaz uçun yetarli omil qolmaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o136",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-41",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Geparinning ta’siri qança tez boşlanadi va qança davom etadi?",
+   "options": [
+    {
+     "id": "q06-c37-41-a",
+     "text": "1 soatda; 1 yil"
+    },
+    {
+     "id": "q06-c37-41-b",
+     "text": "24 soatda; 1 hafta"
+    },
+    {
+     "id": "q06-c37-41-c",
+     "text": "3 kunda; 1 oy"
+    },
+    {
+     "id": "q06-c37-41-d",
+     "text": "Bir zumda; ~1,5–4 soat"
+    }
+   ],
+   "answerOptionId": "q06-c37-41-d",
+   "explanation": "Geparin darhol ta’sir qiladi va geparinaza bilan parçalanadi; ta’sirni protamin bilan tez töxtatiş mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o141",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-42",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Varfarin nima uçun darhol ta’sir qilmaydi?",
+   "options": [
+    {
+     "id": "q06-c37-42-a",
+     "text": "Içakda sekin söriladi"
+    },
+    {
+     "id": "q06-c37-42-b",
+     "text": "Faqat yangi trombotsitlarga ta’sir qiladi"
+    },
+    {
+     "id": "q06-c37-42-c",
+     "text": "Avval jigarda faollaşişi kerak"
+    },
+    {
+     "id": "q06-c37-42-d",
+     "text": "Plazmada allaqaçon bölgan faol II, VII, IX, X omillar parçalanişi kerak"
+    }
+   ],
+   "answerOptionId": "q06-c37-42-d",
+   "explanation": "Varfarin VKORC1 ni tösadi va yangi omillar faolsiz hosil böladi; eski faol omillar parçalanguniça iviş 12 soatda ~50 %, 24 soatda ~20 % ga tuşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o144",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-43",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Silikon bilan qoplangan idişda qon nima uçun uzoq ivimaydi?",
+   "options": [
+    {
+     "id": "q06-c37-43-a",
+     "text": "Silikon kalsiyni boğlaydi"
+    },
+    {
+     "id": "q06-c37-43-b",
+     "text": "Silikon trombinni parçalaydi"
+    },
+    {
+     "id": "q06-c37-43-c",
+     "text": "Trombotsitlar va XII omilning tegiş orqali faollaşişi bölmaydi"
+    },
+    {
+     "id": "q06-c37-43-d",
+     "text": "Silikon geparin ajratadi"
+    }
+   ],
+   "answerOptionId": "q06-c37-43-c",
+   "explanation": "Işlov berilmagan şişa içki yölni faollaştiradi (~6 daqiqada iviydi); silikon esa bunga yöl qöymaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o148",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-44",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Sitratli qon juda tez va köp quyilsa yoki jigar şikastlangan bölsa qanday xavf tuğiladi?",
+   "options": [
+    {
+     "id": "q06-c37-44-a",
+     "text": "Qonda Ca²⁺ pasayib, tetaniya va tirişişlar"
+    },
+    {
+     "id": "q06-c37-44-b",
+     "text": "Ötkir gemoliz"
+    },
+    {
+     "id": "q06-c37-44-c",
+     "text": "Gipertenziv kriz"
+    },
+    {
+     "id": "q06-c37-44-d",
+     "text": "Giperkaliyemiya va yurak töxtaşi"
+    }
+   ],
+   "answerOptionId": "q06-c37-44-a",
+   "explanation": "Sitratni jigar bir neça daqiqada metabolizm qiladi; ulgurmasa, ionlaşgan kalsiy keskin kamayadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o148",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-45",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Normal protrombin vaqti qança?",
+   "options": [
+    {
+     "id": "q06-c37-45-a",
+     "text": "~1 soat"
+    },
+    {
+     "id": "q06-c37-45-b",
+     "text": "~6 daqiqa"
+    },
+    {
+     "id": "q06-c37-45-c",
+     "text": "~12 soniya"
+    },
+    {
+     "id": "q06-c37-45-d",
+     "text": "~2 soniya"
+    }
+   ],
+   "answerOptionId": "q06-c37-45-c",
+   "explanation": "Oksalatli qonga ortiqça Ca²⁺ va töqima omili qöşiladi; normal protrombin vaqti ~12 soniya.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o159",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-46",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Varfarin bilan davolanayotgan bemorda XMN odatda qaysi oraliqda uşlanadi?",
+   "options": [
+    {
+     "id": "q06-c37-46-a",
+     "text": "0,5–0,8"
+    },
+    {
+     "id": "q06-c37-46-b",
+     "text": "5,0–7,0"
+    },
+    {
+     "id": "q06-c37-46-c",
+     "text": "0,9–1,3"
+    },
+    {
+     "id": "q06-c37-46-d",
+     "text": "2,0–3,0"
+    }
+   ],
+   "answerOptionId": "q06-c37-46-d",
+   "explanation": "Normada XMN 0,9–1,3; varfarin davosida 2–3. Juda yuqori XMN (4–5) qon ketiş xavfini körsatadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o159",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q06-c37-47",
+   "version": 2,
+   "topicId": "06",
+   "lessonId": "ch37",
+   "stem": "Protrombin vaqti iviş tizimining qaysi yölini baholaydi?",
+   "options": [
+    {
+     "id": "q06-c37-47-a",
+     "text": "Içki yöl (XII omil)"
+    },
+    {
+     "id": "q06-c37-47-b",
+     "text": "Taşqi yöl (töqima omili qöşiladi)"
+    },
+    {
+     "id": "q06-c37-47-c",
+     "text": "Trombotsit funksiyasi"
+    },
+    {
+     "id": "q06-c37-47-d",
+     "text": "Fibrinoliz"
+    }
+   ],
+   "answerOptionId": "q06-c37-47-b",
+   "explanation": "Töqima omili taşqi yöl orqali protrombin–trombin reaksiyasini boşlaydi; içki yölni FQTV (aPTT) baholaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch37",
+    "topicId": "06",
+    "blockId": "ch37-o159",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   }
