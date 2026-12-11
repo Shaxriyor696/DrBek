@@ -1,6 +1,6 @@
-import { h, icon, mount, toast } from '../ui.js?v=mxhkd38f';
-import { patch, post } from '../api.js?v=mxhkd38f';
-import { loadMe, logout, navigate } from '../main.js?v=mxhkd38f';
+import { h, icon, mount, toast } from '../ui.js?v=mxixt63d';
+import { patch, post } from '../api.js?v=mxixt63d';
+import { loadMe, logout, navigate } from '../main.js?v=mxixt63d';
 
 const DIRS = ['Davolaş işi', 'Pediatriya', 'Stomatologiya', 'Tibbiy profilaktika', 'Farmatsiya', 'Hamşiralik işi', 'Boşqa'];
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];

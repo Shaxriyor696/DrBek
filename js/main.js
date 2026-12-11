@@ -1,7 +1,7 @@
 // App shell + client router.
-import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=mxhkd38f';
-import { get, post } from './api.js?v=mxhkd38f';
-import { mascot } from './mascot.js?v=mxhkd38f';
+import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=mxixt63d';
+import { get, post } from './api.js?v=mxixt63d';
+import { mascot } from './mascot.js?v=mxixt63d';
 
 export const state = { me: null, lastPosition: null, dirty: null, cleanup: null };
 
@@ -72,7 +72,7 @@ const ROUTES = [
 
 const pageCache = {};
 async function loadPage(name) {
-  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=mxhkd38f`);
+  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=mxixt63d`);
   return pageCache[name];
 }
 
