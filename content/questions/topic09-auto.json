@@ -1,9 +1,9 @@
 {
- "origin": "Claude (DrStudy sessiyasi) — kitobning özbekça izohlari (Guyton & Hall, 14-naşr) asosida, 2026-11-17. Ekspert tekşiruvi kerak.",
+ "origin": "Claude (iMedu sessiyasi) — iMedu’ning öz matni (Guyton, Netter, Costanzo, Boron asosida) böyiça, 2026-12-09. Ekspert tekşiruvi kerak.",
  "questions": [
   {
    "id": "q09-c46-01",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch46",
    "stem": "Markaziy nerv tizimida taxminan qança neyron bor?",
@@ -14,7 +14,7 @@
     },
     {
      "id": "q09-c46-01-b",
-     "text": "10 million"
+     "text": "10–20 milliard"
     },
     {
      "id": "q09-c46-01-c",
@@ -22,683 +22,1691 @@
     },
     {
      "id": "q09-c46-01-d",
-     "text": "1 trillion dan ortiq"
+     "text": "1 trillion"
     }
    ],
    "answerOptionId": "q09-c46-01-a",
-   "explanation": "MNS da 80–100 milliard neyron bor; bitta neyronda 200 000 gaça sinaps bölişi mumkin.",
+   "explanation": "MNT da taxminan 80–100 milliard neyron bor. Har bir neyronning dendritlari, somasi va bitta aksoni farqlanadi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch46",
     "topicId": "09",
-    "blockId": "ch46-u5",
-    "printedPage": 536,
-    "pdfPage": 541,
-    "basis": "summary_uz"
+    "blockId": "ch46-o3",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c46-02",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch46",
-   "stem": "Postsinaptik neyronda harakat potensiali qayerda hosil böladi?",
+   "stem": "Kelgan sezgi axborotining qança qismi miya tomonidan keraksiz deb taşlab yuboriladi?",
    "options": [
     {
      "id": "q09-c46-02-a",
-     "text": "Akson boşlanğiç segmentida"
+     "text": "99 % dan ortiği"
     },
     {
      "id": "q09-c46-02-b",
-     "text": "Presinaptik terminalda"
+     "text": "Hiç qanday qismi taşlanmaydi"
     },
     {
      "id": "q09-c46-02-c",
-     "text": "Dendrit uçlarida"
+     "text": "Taxminan yarmi"
     },
     {
      "id": "q09-c46-02-d",
-     "text": "Sinaptik yoriqda"
+     "text": "Taxminan 10 %"
     }
    ],
    "answerOptionId": "q09-c46-02-a",
-   "explanation": "Neyron EPSP va IPSP larni jamlaydi va akson boşlanğiç segmentida AP çiqaradi yoki çiqarmaydi.",
-   "difficulty": "medium",
+   "explanation": "Integratsiya tufayli sezgi axborotining 99 % dan ortiği taşlanadi — masalan, kiyimning teriga tegişi yoki doimiy şovqin sezilmaydi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch46",
     "topicId": "09",
-    "blockId": "ch46-u3",
-    "printedPage": 536,
-    "pdfPage": 541,
-    "basis": "summary_uz"
+    "blockId": "ch46-o18",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c46-03",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch46",
-   "stem": "Kimyoviy sinapsning asosiy xususiyati nima?",
+   "stem": "Elektr sinapsda signal bir hujayradan ikkinçisiga nima orqali ötadi?",
    "options": [
     {
      "id": "q09-c46-03-a",
-     "text": "Signalni faqat bir tomonga ötkazadi"
+     "text": "Tirqişli birikmalar (gap junction) orqali ionlarning bevosita ötişi"
     },
     {
      "id": "q09-c46-03-b",
-     "text": "Faqat tormozlovçi ta’sir beradi"
+     "text": "Sinaptik yoriqdagi fermentlar orqali"
     },
     {
      "id": "q09-c46-03-c",
-     "text": "Mediatorsiz işlaydi"
+     "text": "G-oqsil va ikkilamçi messenjer orqali"
     },
     {
      "id": "q09-c46-03-d",
-     "text": "Signalni ikki tomonga teng ötkazadi"
+     "text": "Pufakçalardan ajralgan mediator orqali"
     }
    ],
    "answerOptionId": "q09-c46-03-a",
-   "explanation": "Kimyoviy sinaps signalni presinaptik neyrondan postsinaptik neyronga bir yönalişda ötkazadi.",
+   "explanation": "Elektr sinapsda qöşni hujayralarning sitoplazmasi ion kanallari töplami — tirqişli birikmalar bilan ulangan, ionlar erkin ötadi. Kimyoviy sinapsda esa mediator kerak.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch46",
     "topicId": "09",
-    "blockId": "ch46-u3",
-    "printedPage": 536,
-    "pdfPage": 541,
-    "basis": "summary_uz"
+    "blockId": "ch46-o27",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c46-04",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch46",
-   "stem": "Sezgi ma’lumotlarining qança qismi ahamiyatsiz deb taşlab yuboriladi?",
+   "stem": "Motoneyrondagi presinaptik terminallarning qança qismi dendritlarda joylaşgan?",
    "options": [
     {
      "id": "q09-c46-04-a",
-     "text": "~50%"
+     "text": "5–20 %"
     },
     {
      "id": "q09-c46-04-b",
-     "text": ">99%"
+     "text": "80–95 %"
     },
     {
      "id": "q09-c46-04-c",
-     "text": "~10%"
+     "text": "Taxminan 50 %"
     },
     {
      "id": "q09-c46-04-d",
-     "text": "Heç biri"
+     "text": "Deyarli hammasi somada"
     }
    ],
    "answerOptionId": "q09-c46-04-b",
-   "explanation": "Kiyim tegişi, örindiq bosimi, fon şovqini kabi ma’lumotlarning >99% i taşlanadi; muhimlari integrativ sohalarga yönaltiriladi.",
+   "explanation": "Motoneyronda 10 000–200 000 terminal bor; ularning 80–95 % i dendritlarda, faqat 5–20 % i somada joylaşgan.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch46",
     "topicId": "09",
-    "blockId": "ch46-u12",
-    "printedPage": 536,
-    "pdfPage": 541,
-    "basis": "summary_uz"
+    "blockId": "ch46-o35",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c46-05",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch46",
-   "stem": "Xotira sinaps darajasida qanday mexanizmga asoslangan?",
+   "stem": "Presinaptik terminalda mediatorning ajralişini bevosita qaysi ion boşlab beradi?",
    "options": [
     {
      "id": "q09-c46-05-a",
-     "text": "Signal bir xil sinapslar ketma-ketligidan köp ötgan sari ular yengillaşadi (fasilitatsiya)"
+     "text": "Ca²⁺ — kuçlanişga boğliq kanallar orqali kirib, pufakçalarni membrana bilan qöşadi"
     },
     {
      "id": "q09-c46-05-b",
-     "text": "Faqat orqa miyada saqlanadi"
+     "text": "Cl⁻ — terminalga kirib ekzotsitozni boşlaydi"
     },
     {
      "id": "q09-c46-05-c",
-     "text": "Sinapslar soni kamayadi"
+     "text": "K⁺ — terminaldan çiqib pufakçalarni bösatadi"
     },
     {
      "id": "q09-c46-05-d",
-     "text": "Har bir xotira uçun yangi neyron hosil böladi"
+     "text": "Na⁺ — terminal içiga kirib pufakçalarni yoradi"
     }
    ],
    "answerOptionId": "q09-c46-05-a",
-   "explanation": "Fasilitatsiya tufayli miya keyinçalik şu yölni içkaridan qözğata oladi va sezgi xotira sifatida qayta his qilinadi.",
-   "difficulty": "hard",
+   "explanation": "AP terminalga yetganda kuçlanişga boğliq Ca²⁺ kanallari oçiladi. Ca²⁺ ajraliş joylaridagi oqsillarga birikadi va pufakçalar mediatorni yoriqqa tökadi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch46",
     "topicId": "09",
-    "blockId": "ch46-u14",
-    "printedPage": 536,
-    "pdfPage": 541,
-    "basis": "summary_uz"
+    "blockId": "ch46-o42",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c46-06",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch46",
+   "stem": "Ionotrop va metabotrop retseptorlarning asosiy farqi nima?",
+   "options": [
+    {
+     "id": "q09-c46-06-a",
+     "text": "Ionotrop retseptor faqat presinaptik membranada bör"
+    },
+    {
+     "id": "q09-c46-06-b",
+     "text": "Metabotrop retseptor tezroq javob beradi"
+    },
+    {
+     "id": "q09-c46-06-c",
+     "text": "Ionotrop retseptorning özi ion kanali; metabotrop retseptor ikkilamçi messenjer tizimini işga tuşiradi"
+    },
+    {
+     "id": "q09-c46-06-d",
+     "text": "Ionotrop retseptor faqat tormozlaydi, metabotrop faqat qözğatadi"
+    }
+   ],
+   "answerOptionId": "q09-c46-06-c",
+   "explanation": "Ionotrop retseptorda mediator birikişi bilan kanal darhol oçiladi. Metabotrop retseptor (masalan, G-oqsil bilan boğlangan) sekinroq, lekin uzoq va xilma-xil ta’sir beradi — hatto gen transkripsiyasini ham özgartiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch46",
+    "topicId": "09",
+    "blockId": "ch46-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c46-07",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch46",
+   "stem": "Katta yoşdagi odam MNT sining asosiy tormozlovçi mediatorlari qaysilar?",
+   "options": [
+    {
+     "id": "q09-c46-07-a",
+     "text": "P moddasi va VIP"
+    },
+    {
+     "id": "q09-c46-07-b",
+     "text": "GAMK va glitsin"
+    },
+    {
+     "id": "q09-c46-07-c",
+     "text": "Glutamat va aspartat"
+    },
+    {
+     "id": "q09-c46-07-d",
+     "text": "Asetilxolin va noradrenalin"
+    }
+   ],
+   "answerOptionId": "q09-c46-07-b",
+   "explanation": "GAMK — miyadagi, glitsin — asosan orqa miyadagi tormozlovçi mediator. Glutamat esa asosiy qözğatuvçi mediator.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch46",
+    "topicId": "09",
+    "blockId": "ch46-o65",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c46-08",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch46",
+   "stem": "Qaysi mediator pufakçalarda saqlanmaydi va kerak bölganda deyarli bir zumda sintezlanadi?",
+   "options": [
+    {
+     "id": "q09-c46-08-a",
+     "text": "Serotonin"
+    },
+    {
+     "id": "q09-c46-08-b",
+     "text": "Azot oksidi (NO)"
+    },
+    {
+     "id": "q09-c46-08-c",
+     "text": "Noradrenalin"
+    },
+    {
+     "id": "q09-c46-08-d",
+     "text": "Asetilxolin"
+    }
+   ],
+   "answerOptionId": "q09-c46-08-b",
+   "explanation": "NO gazsimon mediator: pufakçada saqlanmaydi, zaruratda sintezlanadi va soniyalar davomida terminaldan qöşni neyronlarga diffuziyalanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch46",
+    "topicId": "09",
+    "blockId": "ch46-o70",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c46-09",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch46",
+   "stem": "Motoneyron somasining tinçlik membrana potensiali taxminan qança?",
+   "options": [
+    {
+     "id": "q09-c46-09-a",
+     "text": "−45 mV"
+    },
+    {
+     "id": "q09-c46-09-b",
+     "text": "−65 mV"
+    },
+    {
+     "id": "q09-c46-09-c",
+     "text": "−30 mV"
+    },
+    {
+     "id": "q09-c46-09-d",
+     "text": "−90 mV"
+    }
+   ],
+   "answerOptionId": "q09-c46-09-b",
+   "explanation": "Motoneyronning tinçlik potensiali ≈ −65 mV — yöğon nerv va skelet muşak tolalaridagidan (≈ −90 mV) kamroq manfiy. Şuning uçun uni ikki tomonga ham özgartiriş mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch46",
+    "topicId": "09",
+    "blockId": "ch46-o88",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c46-10",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch46",
+   "stem": "Neyron uçun Cl⁻ ning Nernst potensiali ≈ −70 mV. Tormozlovçi sinaps Cl⁻ kanallarini oçsa, nima böladi?",
+   "options": [
+    {
+     "id": "q09-c46-10-a",
+     "text": "Hiç qanday özgariş bölmaydi, çunki Cl⁻ zaryadsiz"
+    },
+    {
+     "id": "q09-c46-10-b",
+     "text": "Cl⁻ taşqariga çiqib, potensial musbatroq böladi"
+    },
+    {
+     "id": "q09-c46-10-c",
+     "text": "Cl⁻ içkariga kirib, potensial −70 mV tomon siljiydi — IPSP hosil böladi"
+    },
+    {
+     "id": "q09-c46-10-d",
+     "text": "Potensial böşağagaça kötarilib AP hosil böladi"
+    }
+   ],
+   "answerOptionId": "q09-c46-10-c",
+   "explanation": "Haqiqiy potensial (−65 mV) Cl⁻ ning Nernst potensialidan (−70 mV) kamroq manfiy. Kanal oçilganda Cl⁻ içkariga kiradi va membrana giperpolyarizatsiyalanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch46",
+    "topicId": "09",
+    "blockId": "ch46-o88",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c46-11",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch46",
+   "stem": "Nima uçun AP qözğatuvçi sinaps yonida emas, aksonning boşlanğiç segmentida tuğiladi?",
+   "options": [
+    {
+     "id": "q09-c46-11-a",
+     "text": "Boşlanğiç segmentda kuçlanişga boğliq Na⁺ kanallari somadagidan taxminan 7 barobar zinç"
+    },
+    {
+     "id": "q09-c46-11-b",
+     "text": "Boşlanğiç segmentda K⁺ kanallari yöq"
+    },
+    {
+     "id": "q09-c46-11-c",
+     "text": "Somada mediator retseptorlari yöq"
+    },
+    {
+     "id": "q09-c46-11-d",
+     "text": "Boşlanğiç segment miyelin bilan qoplangan"
+    }
+   ],
+   "answerOptionId": "q09-c46-11-a",
+   "explanation": "Somada kuçlanişga boğliq Na⁺ kanallari kam; boşlanğiç segmentda ular 7 barobar köp. Şuning uçun EPSP ≈ −45 mV ga yetganda AP aynan şu yerda tuğiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch46",
+    "topicId": "09",
+    "blockId": "ch46-o98",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c46-12",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch46",
+   "stem": "Bitta presinaptik terminal odatda qança EPSP beradi va böşağaga yetiş uçun qança kerak?",
+   "options": [
+    {
+     "id": "q09-c46-12-a",
+     "text": "5 mV beradi, böşağa uçun 5 mV kerak"
+    },
+    {
+     "id": "q09-c46-12-b",
+     "text": "40 mV beradi, bitta terminal yetarli"
+    },
+    {
+     "id": "q09-c46-12-c",
+     "text": "10–20 mV beradi, böşağa uçun 0,5–1 mV kerak"
+    },
+    {
+     "id": "q09-c46-12-d",
+     "text": "0,5–1 mV beradi, böşağa uçun 10–20 mV kerak"
+    }
+   ],
+   "answerOptionId": "q09-c46-12-d",
+   "explanation": "Bitta terminal neyronni deyarli hiç qaçon qözğata olmaydi. Böşağaga yetiş uçun köp terminalning birga razryadlanişi — fazoviy summatsiya kerak.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch46",
+    "topicId": "09",
+    "blockId": "ch46-o109",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c46-13",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch46",
+   "stem": "Arterial qon pH i 7,8–8,0 gaça kötarilsa (alkaloz), neyronlarga qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q09-c46-13-a",
+     "text": "Hiç qanday ta’sir qilmaydi"
+    },
+    {
+     "id": "q09-c46-13-b",
+     "text": "Neyron faolligi susayib, koma rivojlanadi"
+    },
+    {
+     "id": "q09-c46-13-c",
+     "text": "Faqat sinaptik keçikiş uzayadi"
+    },
+    {
+     "id": "q09-c46-13-d",
+     "text": "Qözğaluvçanlik keskin oşadi, tutqanoqlar boşlanişi mumkin"
+    }
+   ],
+   "answerOptionId": "q09-c46-13-d",
+   "explanation": "Alkaloz qözğaluvçanlikni oşiradi (tutqanoq), atsidoz (pH < 7,0) esa susaytiradi va koma çaqiradi. Şuning uçun giperventilyatsiya epilepsiyali bemorda tutqanoq qözğatişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch46",
+    "topicId": "09",
+    "blockId": "ch46-o129",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c46-14",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch46",
+   "stem": "Strixnin qanday qilib tortişişlar çaqiradi?",
+   "options": [
+    {
+     "id": "q09-c46-14-a",
+     "text": "Glutamat ajralişini köpaytiradi"
+    },
+    {
+     "id": "q09-c46-14-b",
+     "text": "Na⁺ kanallarini doimiy oçiq qiladi"
+    },
+    {
+     "id": "q09-c46-14-c",
+     "text": "Orqa miyadagi tormozlovçi mediator glitsinning ta’sirini tösadi"
+    },
+    {
+     "id": "q09-c46-14-d",
+     "text": "Neyronlarning böşağasini pasaytiradi"
+    }
+   ],
+   "answerOptionId": "q09-c46-14-c",
+   "explanation": "Strixnin böşağani pasaytirmaydi; u glitsinning tormozlovçi ta’sirini tösadi. Tormoz yöqolgaç neyronlar haddan taşqari qözğaladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch46",
+    "topicId": "09",
+    "blockId": "ch46-o135",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c46-15",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch46",
+   "stem": "Bitta sinapsdan signal ötişi uçun eng kamida qança vaqt kerak (sinaptik keçikiş)?",
+   "options": [
+    {
+     "id": "q09-c46-15-a",
+     "text": "≈0,01 ms"
+    },
+    {
+     "id": "q09-c46-15-b",
+     "text": "≈5 ms"
+    },
+    {
+     "id": "q09-c46-15-c",
+     "text": "≈0,5 ms"
+    },
+    {
+     "id": "q09-c46-15-d",
+     "text": "≈15 ms"
+    }
+   ],
+   "answerOptionId": "q09-c46-15-c",
+   "explanation": "Mediator ajralişi, diffuziya, retseptorga ta’sir va Na⁺ kirişi uçun eng kamida ≈0,5 ms kerak. Şu orqali refleks yöldagi neyronlar soni taxmin qilinadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch46",
+    "topicId": "09",
+    "blockId": "ch46-o137",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c47-01",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch47",
-   "stem": "\"Labeled line\" (belgilangan yöl) tamoyili nimani bildiradi?",
+   "stem": "Köz tör pardasidagi tayoqça va kolbaçalar qaysi retseptor turiga kiradi?",
    "options": [
     {
      "id": "q09-c47-01-a",
-     "text": "Sezgi faqat stimul kuçiga boğliq"
+     "text": "Termoretseptorlar"
     },
     {
      "id": "q09-c47-01-b",
-     "text": "Kuçli stimul har doim oğriq beradi"
+     "text": "Kimyoretseptorlar"
     },
     {
      "id": "q09-c47-01-c",
-     "text": "Sezgi turi stimulga emas, tola MNSning qaysi joyida tugaşiga boğliq"
+     "text": "Elektromagnit retseptorlar"
     },
     {
      "id": "q09-c47-01-d",
-     "text": "Har bir retseptor barça stimullarga bir xil sezgir"
+     "text": "Mexanoretseptorlar"
     }
    ],
    "answerOptionId": "q09-c47-01-c",
-   "explanation": "Oğriq tolasi qanday qözğatilmasin (elektr, issiqlik, eziş) — oğriq sezgisi beradi.",
-   "difficulty": "medium",
+   "explanation": "Sezgi retseptorlarining beş turi bor: mexano-, termo-, notsi-, elektromagnit va kimyoretseptorlar. Yoruğlikni sezuvçi tayoqça va kolbaçalar elektromagnit retseptorlardir.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch47",
     "topicId": "09",
-    "blockId": "ch47-u4",
-    "printedPage": 553,
-    "pdfPage": 558,
-    "basis": "summary_uz"
+    "blockId": "ch47-o2",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c47-02",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch47",
-   "stem": "Qaysi retseptorlar elektromagnit retseptorlarga kiradi?",
+   "stem": "\"Belgilangan yöl\" tamoyili nimani anglatadi?",
    "options": [
     {
      "id": "q09-c47-02-a",
-     "text": "Karotid tanaçalari"
+     "text": "Retseptor faqat bir marta qözğala oladi"
     },
     {
      "id": "q09-c47-02-b",
-     "text": "Pacinian tanaçalari"
+     "text": "Barça sezgi tolalari bir xil tezlikda ötkazadi"
     },
     {
      "id": "q09-c47-02-c",
-     "text": "Tayoqçalar va kolbaçalar"
+     "text": "Sezgi turini tola qaysi stimul bilan qözğalgani emas, u miyaning qaysi joyiga borişi belgilaydi"
     },
     {
      "id": "q09-c47-02-d",
-     "text": "Muşak duklari"
+     "text": "Har bir tola faqat bitta stimul kuçini ötkazadi"
     }
    ],
    "answerOptionId": "q09-c47-02-c",
-   "explanation": "Elektromagnit (yoruğlik) retseptorlari — köz tör pardasidagi tayoqça va kolbaçalar.",
-   "difficulty": "easy",
+   "explanation": "Masalan, oğriq tolasi qanday qözğalmasin (issiq, bosim, elektr), odam oğriq sezadi. Modallikni tolaning tugaş joyi belgilaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch47",
     "topicId": "09",
-    "blockId": "ch47-u3",
-    "printedPage": 553,
-    "pdfPage": 558,
-    "basis": "summary_uz"
+    "blockId": "ch47-o10",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c47-03",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch47",
-   "stem": "Retseptor potensialining kuçi qanday kodlanadi?",
+   "stem": "Retseptor potensialining maksimal amplitudasi taxminan qança?",
    "options": [
     {
      "id": "q09-c47-03-a",
-     "text": "Harakat potensiallari çastotasi bilan — bösağadan qança yuqori bölsa, çastota şunça katta"
+     "text": "≈100 mV"
     },
     {
      "id": "q09-c47-03-b",
-     "text": "Faqat bitta AP bilan"
+     "text": "≈500 mV"
     },
     {
      "id": "q09-c47-03-c",
-     "text": "AP davomiyligi bilan"
+     "text": "≈1 mV"
     },
     {
      "id": "q09-c47-03-d",
-     "text": "AP amplitudasi bilan"
+     "text": "≈10 mV"
     }
    ],
    "answerOptionId": "q09-c47-03-a",
-   "explanation": "Retseptor potensiali bösağadan oşsa AP lar boşlanadi; uning kattaligi AP çastotasini belgilaydi.",
+   "explanation": "Juda kuçli stimulda retseptor potensiali ≈100 mV ga yetadi — bu AP ning maksimal kuçlanişiga teng.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch47",
     "topicId": "09",
-    "blockId": "ch47-u7",
-    "printedPage": 553,
-    "pdfPage": 558,
-    "basis": "summary_uz"
+    "blockId": "ch47-o15",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c47-04",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch47",
-   "stem": "Qaysi retseptorlar eng tez adaptatsiyalanadi?",
+   "stem": "Paçini tanaçasida retseptor potensiali qayerda paydo böladi?",
    "options": [
     {
      "id": "q09-c47-04-a",
-     "text": "Muşak duklari"
+     "text": "Orqa miyadagi neyron tanasida"
     },
     {
      "id": "q09-c47-04-b",
-     "text": "Pacinian tanaçalari"
+     "text": "Kapsula içidagi markaziy nerv tolasi uçining deformatsiyalangan qismida"
     },
     {
      "id": "q09-c47-04-c",
-     "text": "Oğriq retseptorlari"
+     "text": "Birinçi Ranvye böğinining özida"
     },
     {
      "id": "q09-c47-04-d",
-     "text": "Baroretseptorlar"
+     "text": "Kapsulaning taşqi qatlamlarida"
     }
    ],
    "answerOptionId": "q09-c47-04-b",
-   "explanation": "Pacinian soniyaning yuzdan birlarida adaptatsiyalanadi; oğriq va xemoretseptorlar deyarli adaptatsiyalanmaydi.",
+   "explanation": "Bosim kapsula orqali markaziy tolaga uzatiladi, deformatsiyalangan membranada ion kanallari oçiladi. Mahalliy tok birinçi Ranvye böğinida AP hosil qiladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch47",
     "topicId": "09",
-    "blockId": "ch47-u9",
-    "printedPage": 553,
-    "pdfPage": 558,
-    "basis": "summary_uz"
+    "blockId": "ch47-o22",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c47-05",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch47",
-   "stem": "Qaysi retseptorlar tonik (sekin adaptatsiyalanuvçi) hisoblanadi?",
+   "stem": "Uyqu arteriyasi va aorta baroretseptorlarining deyarli töliq adaptatsiyasi uçun qança vaqt kerak?",
    "options": [
     {
      "id": "q09-c47-05-a",
-     "text": "Muşak duklari, Golgi pay organlari, oğriq retseptorlari, baroretseptorlar"
+     "text": "Taxminan 2 kun"
     },
     {
      "id": "q09-c47-05-b",
-     "text": "Pacinian tanaçalari va tuk retseptorlari"
+     "text": "Bir neça millisekund"
     },
     {
      "id": "q09-c47-05-c",
-     "text": "Barça teri retseptorlari"
+     "text": "Hiç qaçon moslaşmaydi — 10 yil ham yetmaydi"
     },
     {
      "id": "q09-c47-05-d",
-     "text": "Faqat Meissner tanaçalari"
+     "text": "Taxminan 1 soniya"
     }
    ],
    "answerOptionId": "q09-c47-05-a",
-   "explanation": "Tonik retseptorlar tana holatini uzluksiz xabar qiladi; fazik retseptorlar (Pacinian) esa faqat özgarişga javob beradi.",
+   "explanation": "Baroretseptorlar sekin moslaşadi — ≈2 kun. Şuning uçun ular arterial bosimni uzoq muddatli boşqarişda kam ahamiyatga ega (bosim yangi darajaga \"qayta sozlanadi\").",
    "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch47",
     "topicId": "09",
-    "blockId": "ch47-u9",
-    "printedPage": 553,
-    "pdfPage": 558,
-    "basis": "summary_uz"
+    "blockId": "ch47-o29",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c47-06",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch47",
+   "stem": "Paçini tanaçasidagi elektr adaptatsiyasining (akkomodatsiyaning) ehtimoliy sababi nima?",
+   "options": [
+    {
+     "id": "q09-c47-06-a",
+     "text": "K⁺ kanallarining butunlay yopilişi"
+    },
+    {
+     "id": "q09-c47-06-b",
+     "text": "Kapsula suyuqligining buğlanişi"
+    },
+    {
+     "id": "q09-c47-06-c",
+     "text": "Mediator zaxirasining tugaşi"
+    },
+    {
+     "id": "q09-c47-06-d",
+     "text": "Tola membranasidagi Na⁺ kanallarining tobora inaktivatsiyasi"
+    }
+   ],
+   "answerOptionId": "q09-c47-06-d",
+   "explanation": "Tuzilmaviy adaptatsiyadan taşqari tola uçi ham stimulga \"örganib qoladi\" — ehtimol Na⁺ kanallari asta-sekin inaktivatsiyalanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch47",
+    "topicId": "09",
+    "blockId": "ch47-o35",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c47-07",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch47",
+   "stem": "Qaysi retseptorlar tonik (sekin moslaşadigan) hisoblanadi?",
+   "options": [
+    {
+     "id": "q09-c47-07-a",
+     "text": "Meysner tanaçalari"
+    },
+    {
+     "id": "q09-c47-07-b",
+     "text": "Muşak duklari va Golji pay organlari"
+    },
+    {
+     "id": "q09-c47-07-c",
+     "text": "Paçini tanaçalari"
+    },
+    {
+     "id": "q09-c47-07-d",
+     "text": "Soç follikulasi retseptorlari"
+    }
+   ],
+   "answerOptionId": "q09-c47-07-b",
+   "explanation": "Tonik retseptorlar stimul davom etgunça impuls yuborib turadi: muşak duklari, Golji pay organlari, vestibulyar doğ retseptorlari, oğriq va kimyoretseptorlar.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch47",
+    "topicId": "09",
+    "blockId": "ch47-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c47-08",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch47",
+   "stem": "Fazik (tez moslaşadigan) retseptorlarning asosiy vazifasi nima?",
+   "options": [
+    {
+     "id": "q09-c47-08-a",
+     "text": "Stimulning uzoq davom etadigan kuçini doimiy xabar qiliş"
+    },
+    {
+     "id": "q09-c47-08-b",
+     "text": "Faqat haroratni seziş"
+    },
+    {
+     "id": "q09-c47-08-c",
+     "text": "Stimul özgariş tezligini sezib, keyingi holatni oldindan aytişga yordam beriş"
+    },
+    {
+     "id": "q09-c47-08-d",
+     "text": "Faqat oğriqni seziş"
+    }
+   ],
+   "answerOptionId": "q09-c47-08-c",
+   "explanation": "Fazik retseptorlar faqat özgariş paytida qözğaladi. Özgariş tezligini bilgan miya — masalan, yarim aylana kanallar orqali — harakatni oldindan tuzata oladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch47",
+    "topicId": "09",
+    "blockId": "ch47-o41",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c47-09",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch47",
+   "stem": "Umumiy tasnif böyiça C tolalarning diametri va ötkaziş tezligi qança?",
+   "options": [
+    {
+     "id": "q09-c47-09-a",
+     "text": "6–12 µm; 30–70 m/s"
+    },
+    {
+     "id": "q09-c47-09-b",
+     "text": "0,5–2 µm; 0,5–2 m/s"
+    },
+    {
+     "id": "q09-c47-09-c",
+     "text": "3–5 µm; 6–30 m/s"
+    },
+    {
+     "id": "q09-c47-09-d",
+     "text": "13–20 µm; 80–120 m/s"
+    }
+   ],
+   "answerOptionId": "q09-c47-09-b",
+   "explanation": "C tolalar miyelinsiz, eng ingiçka va eng sekin. Aα tolalar esa 13–20 µm va 80–120 m/s.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch47",
+    "topicId": "09",
+    "blockId": "ch47-o44",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c47-10",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch47",
+   "stem": "Sezgi tolalarining raqamli tasnifida Ia guruhi tolalari qayerdan keladi?",
+   "options": [
+    {
+     "id": "q09-c47-10-a",
+     "text": "Oğriq va harorat erkin nerv uçlaridan"
+    },
+    {
+     "id": "q09-c47-10-b",
+     "text": "Muşak dukining birlamçi (halqasimon-spiral) uçlaridan"
+    },
+    {
+     "id": "q09-c47-10-c",
+     "text": "Golji pay organlaridan"
+    },
+    {
+     "id": "q09-c47-10-d",
+     "text": "Teridagi aniq teginiş retseptorlaridan"
+    }
+   ],
+   "answerOptionId": "q09-c47-10-b",
+   "explanation": "Ia — muşak dukining birlamçi uçlari (≈17 µm, Aα); Ib — Golji pay organi; II — teri teginiş retseptorlari va dukning ikkilamçi uçlari; III — Aδ; IV — C.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch47",
+    "topicId": "09",
+    "blockId": "ch47-o44",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c47-11",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch47",
+   "stem": "Teridagi bitta oğriq tolasining şoxlari qoplaydigan soha nima deyiladi va uning diametri qança bölişi mumkin?",
+   "options": [
+    {
+     "id": "q09-c47-11-a",
+     "text": "Retseptiv maydon; 5 sm gaça"
+    },
+    {
+     "id": "q09-c47-11-b",
+     "text": "Neyron puli; 1 m gaça"
+    },
+    {
+     "id": "q09-c47-11-c",
+     "text": "Dermatom; 50 sm gaça"
+    },
+    {
+     "id": "q09-c47-11-d",
+     "text": "Retseptiv maydon; 1 mm gaça"
+    }
+   ],
+   "answerOptionId": "q09-c47-11-a",
+   "explanation": "Bitta tolaning erkin nerv uçlari diametri 5 sm gaça teri sohasini qoplaydi. Kuçli stimul köp parallel tolalarni qözğatadi — bu fazoviy summatsiya.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch47",
+    "topicId": "09",
+    "blockId": "ch47-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c47-12",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch47",
+   "stem": "Harakat qobiğidagi bitta piramidal hujayra 10 000 tagaça muşak tolasini qözğata olişi qaysi tamoyilga misol?",
+   "options": [
+    {
+     "id": "q09-c47-12-a",
+     "text": "Reverberatsiya"
+    },
+    {
+     "id": "q09-c47-12-b",
+     "text": "Konvergensiya"
+    },
+    {
+     "id": "q09-c47-12-c",
+     "text": "Kuçaytiruvçi divergensiya"
+    },
+    {
+     "id": "q09-c47-12-d",
+     "text": "Reciprok tormozlaş"
+    }
+   ],
+   "answerOptionId": "q09-c47-12-c",
+   "explanation": "Signal yöldagi har bir keyingi neyronlar qatorida tobora köp neyronga tarqaladi — bu kuçaytiruvçi divergensiya, kortikospinal yölga xos.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch47",
+    "topicId": "09",
+    "blockId": "ch47-o66",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c47-13",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch47",
+   "stem": "Reverberatsiya zanjirida çiqiş signali nima uçun oxirida birdan toxtaydi?",
+   "options": [
+    {
+     "id": "q09-c47-13-a",
+     "text": "Kiriş stimuli qayta boşlanadi"
+    },
+    {
+     "id": "q09-c47-13-b",
+     "text": "Zanjirdagi sinapslar çarçab, qözğaliş böşağadan pastga tuşadi"
+    },
+    {
+     "id": "q09-c47-13-c",
+     "text": "Neyronlar nobud böladi"
+    },
+    {
+     "id": "q09-c47-13-d",
+     "text": "Signal boşqa zanjirga ötib ketadi"
+    }
+   ],
+   "answerOptionId": "q09-c47-13-b",
+   "explanation": "Reverberatsiya boşida çiqiş yuqori böladi, sinapslar çarçagan sari kamayadi va kritik nuqtada butunlay toxtaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch47",
+    "topicId": "09",
+    "blockId": "ch47-o77",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c47-14",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch47",
+   "stem": "Retseptorlar sonining uzoq muddatli boşqaruvida sinaps ortiqça faol işlasa, nima böladi?",
+   "options": [
+    {
+     "id": "q09-c47-14-a",
+     "text": "Retseptorlar soni özgarmaydi"
+    },
+    {
+     "id": "q09-c47-14-b",
+     "text": "Retseptorlar soni kamayadi (down-regulation)"
+    },
+    {
+     "id": "q09-c47-14-c",
+     "text": "Sinaps elektr sinapsga aylanadi"
+    },
+    {
+     "id": "q09-c47-14-d",
+     "text": "Retseptorlar soni köpayadi (up-regulation)"
+    }
+   ],
+   "answerOptionId": "q09-c47-14-b",
+   "explanation": "Ortiqça faollikda retseptorlar kamayadi, faollik kamayganda köpayadi. Opioid tolerantligi qisman şu mexanizm bilan tuşuntiriladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch47",
+    "topicId": "09",
+    "blockId": "ch47-o100",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c48-01",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch48",
-   "stem": "Dorsal column–medial lemniscal tizimning xususiyati qaysi?",
+   "stem": "Somatik sezgilarning uç fiziologik turi qaysilar?",
    "options": [
     {
      "id": "q09-c48-01-a",
-     "text": "Faqat oğriq va haroratni uzatadi"
+     "text": "Hid, muvozanat va teginiş sezgilari"
     },
     {
      "id": "q09-c48-01-b",
-     "text": "Sekin va qöpol, köp turdagi sezgilarni uzatadi"
+     "text": "Körv, eşitiş va ta’m sezgilari"
     },
     {
      "id": "q09-c48-01-c",
-     "text": "Faqat içki a’zolardan signal uzatadi"
+     "text": "Visseral, vegetativ va motor sezgilar"
     },
     {
      "id": "q09-c48-01-d",
-     "text": "Tez, aniq lokalizatsiya va kuçni nozik farqlaydi"
+     "text": "Mexanoretseptiv, termoretseptiv va oğriq sezgilari"
     }
    ],
    "answerOptionId": "q09-c48-01-d",
-   "explanation": "Anterolateral tizim esa sekin va qöpol, lekin oğriq, harorat kabi köp turdagi sezgilarni uzatadi.",
-   "difficulty": "medium",
+   "explanation": "Somatik sezgilar: mexanoretseptiv (taktil va holat), termoretseptiv (issiq va sovuq) va oğriq. Körv, eşitiş, hid, ta’m va muvozanat — maxsus sezgilar.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch48",
     "topicId": "09",
-    "blockId": "ch48-u2",
-    "printedPage": 565,
-    "pdfPage": 570,
-    "basis": "summary_uz"
+    "blockId": "ch48-o2",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c48-02",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch48",
-   "stem": "Qaysi retseptor doimiy teginişni bildiradi (sekin adaptatsiyalanadi)?",
+   "stem": "Tuksiz terida, ayniqsa barmoq uçlarida köp bölgan, juda sezgir va tez moslaşadigan teginiş retseptori qaysi?",
    "options": [
     {
      "id": "q09-c48-02-a",
-     "text": "Meissner tanaçasi"
+     "text": "Ruffini uçi"
     },
     {
      "id": "q09-c48-02-b",
-     "text": "Pacinian tanaçasi"
+     "text": "Paçini tanaçasi"
     },
     {
      "id": "q09-c48-02-c",
-     "text": "Merkel disklari"
+     "text": "Meysner tanaçasi"
     },
     {
      "id": "q09-c48-02-d",
-     "text": "Tuk end-organi"
+     "text": "Merkel diski"
     }
    ],
    "answerOptionId": "q09-c48-02-c",
-   "explanation": "Merkel disklari avval kuçli, keyin sekin adaptatsiyalanuvçi uzluksiz signal beradi.",
+   "explanation": "Meysner tanaçalari tuksiz terida köp, tez moslaşadi va narsaning teri yuzasida harakatlanişini va past çastotali titraşni sezadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch48",
     "topicId": "09",
-    "blockId": "ch48-u6",
-    "printedPage": 565,
-    "pdfPage": 570,
-    "basis": "summary_uz"
+    "blockId": "ch48-o10",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c48-03",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch48",
-   "stem": "Pacinian tanaçalari qaysi çastotadagi vibratsiyani sezadi?",
+   "stem": "Töqimaning uzoq davom etadigan deformatsiyasini va böğim aylanişini sezadigan, juda sekin moslaşadigan retseptor qaysi?",
    "options": [
     {
      "id": "q09-c48-03-a",
-     "text": "30–800 Hz"
+     "text": "Ruffini uçi"
     },
     {
      "id": "q09-c48-03-b",
-     "text": "0,1–1 Hz"
+     "text": "Soç follikulasi retseptori"
     },
     {
      "id": "q09-c48-03-c",
-     "text": "5000–10 000 Hz"
+     "text": "Paçini tanaçasi"
     },
     {
      "id": "q09-c48-03-d",
-     "text": "2–80 Hz"
+     "text": "Meysner tanaçasi"
     }
    ],
    "answerOptionId": "q09-c48-03-a",
-   "explanation": "Pacinian 30–800 Hz, Meissner esa 2–80 Hz (past çastotali) vibratsiyani sezadi.",
+   "explanation": "Ruffini uçlari çuqur töqimalarda joylaşgan köp şoxli kapsulali uçlar. Ular juda sekin moslaşadi va uzoq teginiş, bosim hamda böğim holatini xabar qiladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch48",
     "topicId": "09",
-    "blockId": "ch48-u10",
-    "printedPage": 565,
-    "pdfPage": 570,
-    "basis": "summary_uz"
+    "blockId": "ch48-o10",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c48-04",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch48",
-   "stem": "Qitiq va qiçişiş signallari qaysi tolalar orqali uzatiladi?",
+   "stem": "Paçini tanaçalari qaysi çastotadagi titraşni sezadi?",
    "options": [
     {
      "id": "q09-c48-04-a",
-     "text": "Aδ tolalar"
+     "text": "1000–5000 Hz"
     },
     {
      "id": "q09-c48-04-b",
-     "text": "C tolalar"
+     "text": "30–800 Hz"
     },
     {
      "id": "q09-c48-04-c",
-     "text": "Aβ tolalar"
+     "text": "2–80 Hz"
     },
     {
      "id": "q09-c48-04-d",
-     "text": "Aα tolalar"
+     "text": "1–5 Hz"
     }
    ],
    "answerOptionId": "q09-c48-04-b",
-   "explanation": "Qitiqni terining yuza qatlamidagi erkin uçlar sezadi va u ingiçka C tolalar (2 m/s gaça) orqali uzatiladi.",
-   "difficulty": "easy",
+   "explanation": "Paçini tanaçalari yuqori çastotali titraşni (30–800 Hz) sezadi. Past çastotali titraş (2–80 Hz) asosan Meysner tanaçalarini qözğatadi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch48",
     "topicId": "09",
-    "blockId": "ch48-u10",
-    "printedPage": 565,
-    "pdfPage": 570,
-    "basis": "summary_uz"
+    "blockId": "ch48-o16",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c48-05",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch48",
-   "stem": "Korneada (şox pardada) qanday retseptorlar bor?",
+   "stem": "Orqa ustun — medial lemnisk tizimi va anterolateral tizimning ötkaziş tezliklari qança?",
    "options": [
     {
      "id": "q09-c48-05-a",
-     "text": "Merkel disklari"
+     "text": "Ikkalasi ham taxminan 100 m/s"
     },
     {
      "id": "q09-c48-05-b",
-     "text": "Faqat erkin nerv uçlari"
+     "text": "Orqa ustun 30–110 m/s; anterolateral bir neça m/s dan 40 m/s gaça"
     },
     {
      "id": "q09-c48-05-c",
-     "text": "Meissner tanaçalari"
+     "text": "Ikkalasi ham 0,5–2 m/s"
     },
     {
      "id": "q09-c48-05-d",
-     "text": "Pacinian tanaçalari"
+     "text": "Orqa ustun 6–30 m/s; anterolateral 80–120 m/s"
     }
    ],
    "answerOptionId": "q09-c48-05-b",
-   "explanation": "Korneada faqat erkin nerv uçlari bor, lekin ular teginiş va bosimni ham sezadi.",
-   "difficulty": "hard",
+   "explanation": "Orqa ustun tizimi yöğon miyelinli tolalardan iborat va tezroq. Anterolateral tizim ingiçkaroq tolalardan iborat va sekinroq.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch48",
     "topicId": "09",
-    "blockId": "ch48-u6",
-    "printedPage": 565,
-    "pdfPage": 570,
-    "basis": "summary_uz"
+    "blockId": "ch48-o23",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c48-06",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch48",
+   "stem": "Orqa ustun tolalari qarama-qarşi tomonga qayerda ötadi?",
+   "options": [
+    {
+     "id": "q09-c48-06-a",
+     "text": "Orqa miyaga kirgan segmentning özida"
+    },
+    {
+     "id": "q09-c48-06-b",
+     "text": "Uzunçoq miyada, ponasimon va yupqa yadrolardagi sinapsdan keyin"
+    },
+    {
+     "id": "q09-c48-06-c",
+     "text": "Somatosensor qobiqda"
+    },
+    {
+     "id": "q09-c48-06-d",
+     "text": "Talamusda"
+    }
+   ],
+   "answerOptionId": "q09-c48-06-b",
+   "explanation": "Birlamçi tolalar orqa ustunda kesişmasdan kötariladi. Ikkinçi tartibli neyronlar uzunçoq miyada kesişib, medial lemnisk böylab talamusga boradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch48",
+    "topicId": "09",
+    "blockId": "ch48-o38",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c48-07",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch48",
+   "stem": "Talamusning qaysi qismi orqa ustun signallarining asosiy rele stansiyasi?",
+   "options": [
+    {
+     "id": "q09-c48-07-a",
+     "text": "Lateral tizzasimon tana"
+    },
+    {
+     "id": "q09-c48-07-b",
+     "text": "Medial tizzasimon tana"
+    },
+    {
+     "id": "q09-c48-07-c",
+     "text": "Intralaminar yadrolar"
+    },
+    {
+     "id": "q09-c48-07-d",
+     "text": "Ventrobazal kompleks (VPL)"
+    }
+   ],
+   "answerOptionId": "q09-c48-07-d",
+   "explanation": "Medial lemnisk tolalari ventrobazal kompleksda — tana uçun ventral posterolateral yadroda (VPL) tugaydi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch48",
+    "topicId": "09",
+    "blockId": "ch48-o38",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c48-08",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch48",
+   "stem": "I somatosensor maydon qayerda joylaşgan?",
+   "options": [
+    {
+     "id": "q09-c48-08-a",
+     "text": "Presentral puştada — Brodmanning 4-maydonida"
+    },
+    {
+     "id": "q09-c48-08-b",
+     "text": "Postsentral puştada — Brodmanning 3, 1 va 2 maydonlarida"
+    },
+    {
+     "id": "q09-c48-08-c",
+     "text": "Ensa qobiğida — Brodmanning 17-maydonida"
+    },
+    {
+     "id": "q09-c48-08-d",
+     "text": "Çakka qobiğida — Brodmanning 41-maydonida"
+    }
+   ],
+   "answerOptionId": "q09-c48-08-b",
+   "explanation": "I somatosensor maydon markaziy egatning darhol orqasidagi postsentral puştada (3, 1, 2). Uning orqasida assotsiatsiya maydonlari (5 va 7) bor.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch48",
+    "topicId": "09",
+    "blockId": "ch48-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c48-09",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch48",
+   "stem": "Sezgi gomunkulusida qaysi sohalar eng katta maydonni egallaydi?",
+   "options": [
+    {
+     "id": "q09-c48-09-a",
+     "text": "Lablar, yuz va qöl boş barmoği"
+    },
+    {
+     "id": "q09-c48-09-b",
+     "text": "Tizza va boldir"
+    },
+    {
+     "id": "q09-c48-09-c",
+     "text": "Orqa va yelka"
+    },
+    {
+     "id": "q09-c48-09-d",
+     "text": "Tana (gavda) va son"
+    }
+   ],
+   "answerOptionId": "q09-c48-09-a",
+   "explanation": "Qobiqdagi maydon kattaligi retseptorlar zinçligiga mos. Lablar, yuz va boş barmoqda retseptorlar köp, gavdada esa kam.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch48",
+    "topicId": "09",
+    "blockId": "ch48-o57",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c48-10",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch48",
+   "stem": "Somatosensor qobiqdagi vertikal ustunlar haqida qaysi gap töğri?",
+   "options": [
+    {
+     "id": "q09-c48-10-a",
+     "text": "Diametri 5 mm, içida 1 million neyron bor"
+    },
+    {
+     "id": "q09-c48-10-b",
+     "text": "Diametri 0,3–0,5 mm, içida ≈10 000 neyron bor va har bir ustun bitta sezgi turiga xizmat qiladi"
+    },
+    {
+     "id": "q09-c48-10-c",
+     "text": "Ustunlar faqat IV qatlamda joylaşgan"
+    },
+    {
+     "id": "q09-c48-10-d",
+     "text": "Har bir ustun barça sezgi turlariga javob beradi"
+    }
+   ],
+   "answerOptionId": "q09-c48-10-b",
+   "explanation": "Ustunlar oltita qatlamni kesib ötadi; har biri bitta sezgi modalligiga (masalan, çöziliş yoki teginiş) javob beradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch48",
+    "topicId": "09",
+    "blockId": "ch48-o67",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c48-11",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch48",
+   "stem": "Somatosensor assotsiatsiya maydoni (5 va 7) zararlansa, bemorda qanday buziliş kuzatiladi?",
+   "options": [
+    {
+     "id": "q09-c48-11-a",
+     "text": "Amorfosintez — tananing qarama-qarşi tomonini va murakkab şakllarni sezmay qöyiş"
+    },
+    {
+     "id": "q09-c48-11-b",
+     "text": "Ikki tomonlama karlik"
+    },
+    {
+     "id": "q09-c48-11-c",
+     "text": "Oğriq sezgisining butunlay yöqolişi"
+    },
+    {
+     "id": "q09-c48-11-d",
+     "text": "Tananing qarama-qarşi tomonida töliq falaj"
+    }
+   ],
+   "answerOptionId": "q09-c48-11-a",
+   "explanation": "Assotsiatsiya maydoni sezgilarning ma’nosini oçadi. U zararlanganda bemor narsalarning şaklini tanimaydi va tananing qarama-qarşi tomonini \"unutadi\".",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch48",
+    "topicId": "09",
+    "blockId": "ch48-o74",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c48-12",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch48",
+   "stem": "Barmoq uçlarida ikki nuqtani ajratiş masofasi odatda qança?",
+   "options": [
+    {
+     "id": "q09-c48-12-a",
+     "text": "0,1 mm"
+    },
+    {
+     "id": "q09-c48-12-b",
+     "text": "10–15 mm"
+    },
+    {
+     "id": "q09-c48-12-c",
+     "text": "30–70 mm"
+    },
+    {
+     "id": "q09-c48-12-d",
+     "text": "1–2 mm"
+    }
+   ],
+   "answerOptionId": "q09-c48-12-d",
+   "explanation": "Barmoq uçlarida ikki igna 1–2 mm masofada ham alohida seziladi. Orqada esa bu masofa ançagina katta — retseptorlar siyrak.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch48",
+    "topicId": "09",
+    "blockId": "ch48-o80",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c48-13",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch48",
+   "stem": "Veber–Fexner tamoyiliga köra, 30 g yuk tutgan odam 1 g qöşilganini zörğa sezsa, 300 g tutganda qança qöşilişi kerak?",
+   "options": [
+    {
+     "id": "q09-c48-13-a",
+     "text": "Taxminan 1 g"
+    },
+    {
+     "id": "q09-c48-13-b",
+     "text": "Taxminan 10 g"
+    },
+    {
+     "id": "q09-c48-13-c",
+     "text": "Taxminan 100 g"
+    },
+    {
+     "id": "q09-c48-13-d",
+     "text": "Taxminan 3 g"
+    }
+   ],
+   "answerOptionId": "q09-c48-13-b",
+   "explanation": "Stimul kuçining farqi kuç logarifmiga proporsional ajratiladi: kuç 10 barobar oşsa, sezilarli farq ham taxminan 10 barobar oşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch48",
+    "topicId": "09",
+    "blockId": "ch48-o94",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c48-14",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch48",
+   "stem": "Anterolateral yöl orqa ustun yöliga nisbatan qaysi xususiyatga ega?",
+   "options": [
+    {
+     "id": "q09-c48-14-a",
+     "text": "Ötkaziş tezligi yuqoriroq"
+    },
+    {
+     "id": "q09-c48-14-b",
+     "text": "Tez takrorlanadigan signallarni yaxşiroq ötkazadi"
+    },
+    {
+     "id": "q09-c48-14-c",
+     "text": "Kuç darajalarini 10–20 darajada farqlaydi, orqa ustun esa ≈100 darajada"
+    },
+    {
+     "id": "q09-c48-14-d",
+     "text": "Fazoviy joylaş aniqroq"
+    }
+   ],
+   "answerOptionId": "q09-c48-14-c",
+   "explanation": "Anterolateral yöl sekinroq (8–40 m/s), joylaşi yomon, kuç darajalari noaniq. Lekin u oğriq, harorat, töpori teginiş va qiçiş kabi xilma-xil sezgilarni ötkazadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch48",
+    "topicId": "09",
+    "blockId": "ch48-o114",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c48-15",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch48",
+   "stem": "Kindik sathi qaysi dermatomga mos keladi?",
+   "options": [
+    {
+     "id": "q09-c48-15-a",
+     "text": "T4"
+    },
+    {
+     "id": "q09-c48-15-b",
+     "text": "C6"
+    },
+    {
+     "id": "q09-c48-15-c",
+     "text": "T10"
+    },
+    {
+     "id": "q09-c48-15-d",
+     "text": "L1"
+    }
+   ],
+   "answerOptionId": "q09-c48-15-c",
+   "explanation": "Asosiy belgilar: C6 — boş barmoq, T4 — sörğiç sathi, T10 — kindik, L1 — çov, S1 — tovon va oyoqning taşqi qirrasi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch48",
+    "topicId": "09",
+    "blockId": "ch48-o128",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c49-01",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch49",
-   "stem": "Tez oğriq stimuldan keyin qança vaqtda seziladi?",
+   "stem": "Tez oğriq stimuldan taxminan qança vaqt keyin seziladi?",
    "options": [
     {
      "id": "q09-c49-01-a",
-     "text": "~1 daqiqadan keyin"
+     "text": "≈10 soniya"
     },
     {
      "id": "q09-c49-01-b",
-     "text": "~0,1 s içida"
+     "text": "≈0,1 soniya"
     },
     {
      "id": "q09-c49-01-c",
-     "text": "≥1 s dan keyin"
+     "text": "≈1 soniya"
     },
     {
      "id": "q09-c49-01-d",
-     "text": "Bir neça soatdan keyin"
+     "text": "≈1 daqiqa"
     }
    ],
    "answerOptionId": "q09-c49-01-b",
-   "explanation": "Tez oğriq ~0,1 s da seziladi; sekin oğriq ≥1 s dan keyin boşlanib soniyalar-daqiqalar davomida kuçayadi.",
+   "explanation": "Tez oğriq ≈0,1 s da, sekin oğriq ≥1 s keyin boşlanadi va asta-sekin kuçayadi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch49",
     "topicId": "09",
-    "blockId": "ch49-u4",
-    "printedPage": 578,
-    "pdfPage": 583,
-    "basis": "summary_uz"
+    "blockId": "ch49-o3",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c49-02",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch49",
-   "stem": "Oğriq retseptorlarining asosiy xususiyati nima?",
+   "stem": "Quyidagilardan qaysi biri oğriq uçlarini bevosita qözğatmay, faqat ularning sezgirligini oşiradi?",
    "options": [
     {
      "id": "q09-c49-02-a",
-     "text": "Faqat çuqur töqimalarda joylaşgan"
+     "text": "Proteolitik fermentlar"
     },
     {
      "id": "q09-c49-02-b",
-     "text": "Juda tez adaptatsiyalanadi"
+     "text": "Bradikinin"
     },
     {
      "id": "q09-c49-02-c",
-     "text": "Faqat mexanik stimulga javob beradi"
+     "text": "K⁺ ionlari"
     },
     {
      "id": "q09-c49-02-d",
-     "text": "Deyarli adaptatsiyalanmaydi, aksinça sezgirlik oşib boradi (giperalgeziya)"
+     "text": "Prostaglandinlar"
     }
    ],
    "answerOptionId": "q09-c49-02-d",
-   "explanation": "Şu tufayli oğriq zararli stimul davom etgunça xabar berib turadi.",
+   "explanation": "Bradikinin, serotonin, gistamin, K⁺, kislotalar, asetilxolin va proteolitik fermentlar oğriq uçlarini qözğatadi. Prostaglandinlar va P moddasi esa sezgirlikni oşiradi — aspirin şuning uçun oğriqni kamaytiradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch49",
     "topicId": "09",
-    "blockId": "ch49-u8",
-    "printedPage": 578,
-    "pdfPage": 583,
-    "basis": "summary_uz"
+    "blockId": "ch49-o6",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c49-03",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch49",
-   "stem": "Teri qanday haroratdan qizdirilganda oğriq boşlanadi?",
+   "stem": "Odatdagi odam teri taxminan qança haroratdan yuqori qizdirilganda oğriq seza boşlaydi?",
    "options": [
     {
      "id": "q09-c49-03-a",
-     "text": ">100°C"
+     "text": "30 °C"
     },
     {
      "id": "q09-c49-03-b",
-     "text": ">37°C"
+     "text": "37 °C"
     },
     {
      "id": "q09-c49-03-c",
-     "text": ">45°C"
+     "text": "45 °C"
     },
     {
      "id": "q09-c49-03-d",
-     "text": ">60°C"
+     "text": "60 °C"
     }
    ],
    "answerOptionId": "q09-c49-03-c",
-   "explanation": "45°C — töqima şikastlanişi boşlanadigan harorat; oğriq şikastlaniş tezligiga mos keladi.",
+   "explanation": "45 °C — töqima issiqdan şikastlana boşlaydigan harorat. Demak, issiqlik oğriği şikastlaniş boşlanganini bildiradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch49",
     "topicId": "09",
-    "blockId": "ch49-u10",
-    "printedPage": 578,
-    "pdfPage": 583,
-    "basis": "summary_uz"
+    "blockId": "ch49-o6",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c49-04",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch49",
-   "stem": "Qaysi modda eng oğriqli kimyoviy omil bölişi mumkin?",
+   "stem": "Işemiya oğriğining asosiy sabablaridan biri deb qaysi modda hisoblanadi?",
    "options": [
     {
      "id": "q09-c49-04-a",
-     "text": "Glyukoza"
+     "text": "Ortiqça kislorod"
     },
     {
      "id": "q09-c49-04-b",
-     "text": "Albumin"
+     "text": "Glyukoza"
     },
     {
      "id": "q09-c49-04-c",
@@ -706,96 +1714,486 @@
     },
     {
      "id": "q09-c49-04-d",
-     "text": "Bradikinin"
+     "text": "Anaerob metabolizmda töplangan sut kislotasi"
     }
    ],
    "answerOptionId": "q09-c49-04-d",
-   "explanation": "Kimyoviy qözğatuvçilar: bradikinin, serotonin, gistamin, K⁺, kislotalar va boşqalar; bradikinin eng oğriqlisi bölişi mumkin.",
-   "difficulty": "medium",
+   "explanation": "Qon oqimi toxtaganda anaerob metabolizm sut kislotasini töplaydi; bradikinin va proteolitik fermentlar ham qatnaşadi. Işlayotgan muşakda oğriq 15–20 soniyada boşlanadi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch49",
     "topicId": "09",
-    "blockId": "ch49-u10",
-    "printedPage": 578,
-    "pdfPage": 583,
-    "basis": "summary_uz"
+    "blockId": "ch49-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c49-05",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch49",
-   "stem": "Tez oğriq qaysi tolalar orqali uzatiladi?",
+   "stem": "Tez, ötkir oğriq qaysi tolalar orqali ötkaziladi?",
    "options": [
     {
      "id": "q09-c49-05-a",
-     "text": "C tolalar (0,5–2 m/s)"
+     "text": "C tolalar, 0,5–2 m/s"
     },
     {
      "id": "q09-c49-05-b",
-     "text": "Aδ tolalar (6–30 m/s)"
+     "text": "Aδ tolalar, 6–30 m/s"
     },
     {
      "id": "q09-c49-05-c",
-     "text": "Aβ tolalar (30–70 m/s)"
+     "text": "Aα tolalar, 80–120 m/s"
     },
     {
      "id": "q09-c49-05-d",
-     "text": "Avtonom B tolalar"
+     "text": "Aβ tolalar, 30–70 m/s"
     }
    ],
    "answerOptionId": "q09-c49-05-b",
-   "explanation": "Tez oğriq Aδ tolalar (neospinotalamik), sekin oğriq C tolalar (paleospinotalamik) orqali ötadi.",
-   "difficulty": "hard",
+   "explanation": "Tez oğriq ingiçka miyelinli Aδ tolalar orqali, sekin oğriq miyelinsiz C tolalar orqali (0,5–2 m/s) ötkaziladi. Şuning uçun oğriq köpinça \"ikki marta\" seziladi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch49",
     "topicId": "09",
-    "blockId": "ch49-u17",
-    "printedPage": 578,
-    "pdfPage": 583,
-    "basis": "summary_uz"
+    "blockId": "ch49-o21",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q09-c49-06",
-   "version": 1,
+   "version": 2,
    "topicId": "09",
    "lessonId": "ch49",
-   "stem": "Prostaglandinlar oğriqqa qanday ta’sir qiladi?",
+   "stem": "Neospinotalamik yöldagi Aδ tolalar orqa şoxning qaysi plastinkasida tugaydi?",
    "options": [
     {
      "id": "q09-c49-06-a",
-     "text": "Kuçli oğriq qözğatadi"
+     "text": "II va III plastinkalar (jelatinoz modda)"
     },
     {
      "id": "q09-c49-06-b",
-     "text": "Faqat tez oğriqni qözğatadi"
+     "text": "IX plastinka"
     },
     {
      "id": "q09-c49-06-c",
-     "text": "Retseptorlar sezgirligini oşiradi, lekin özlari oğriq qözğatmaydi"
+     "text": "I plastinka (çekka plastinka)"
     },
     {
      "id": "q09-c49-06-d",
-     "text": "Oğriqni butunlay bostiradi"
+     "text": "V plastinka"
     }
    ],
    "answerOptionId": "q09-c49-06-c",
-   "explanation": "Prostaglandinlar va substance P sezgirlikni oşiradi, lekin özlari töğridan-töğri qözğatmaydi.",
-   "difficulty": "hard",
+   "explanation": "Aδ tolalar I plastinkada tugaydi; ikkinçi neyron oldingi bitişma orqali qarama-qarşi tomonga ötib, anterolateral ustunda kötariladi. C tolalar esa II–III plastinkada tugaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch49",
     "topicId": "09",
-    "blockId": "ch49-u8",
-    "printedPage": 578,
-    "pdfPage": 583,
-    "basis": "summary_uz"
+    "blockId": "ch49-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-07",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "C oğriq tolalarining orqa miyadagi uçlari qaysi mediatorlarni ajratadi?",
+   "options": [
+    {
+     "id": "q09-c49-07-a",
+     "text": "GAMK va glitsin"
+    },
+    {
+     "id": "q09-c49-07-b",
+     "text": "Asetilxolin va noradrenalin"
+    },
+    {
+     "id": "q09-c49-07-c",
+     "text": "Serotonin va enkefalin"
+    },
+    {
+     "id": "q09-c49-07-d",
+     "text": "Glutamat va P moddasi"
+    }
+   ],
+   "answerOptionId": "q09-c49-07-d",
+   "explanation": "Glutamat tez va qisqa, P moddasi sekin ta’sir qiladi va soniyalar–daqiqalar davomida töplanadi. Bu sekin oğriqning kuçayib borişini qisman tuşuntiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-08",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "Paleospinotalamik yöl tolalarining qança qismi talamusgaça boradi?",
+   "options": [
+    {
+     "id": "q09-c49-08-a",
+     "text": "Taxminan 50 %"
+    },
+    {
+     "id": "q09-c49-08-b",
+     "text": "Deyarli 100 %"
+    },
+    {
+     "id": "q09-c49-08-c",
+     "text": "Hiç biri bormaydi"
+    },
+    {
+     "id": "q09-c49-08-d",
+     "text": "Faqat 10–25 %"
+    }
+   ],
+   "answerOptionId": "q09-c49-08-d",
+   "explanation": "Köp tolalar miya ustunining retikulyar yadrolarida, tektal sohada va markaziy kulrang moddada tugaydi. Şuning uçun sekin oğriq yomon joylaşadi va odamni uyğotadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-09",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "Analgeziya tizimida çoklar katta yadrosidan orqa miyaga tuşadigan tolalar uçlarida asosan qaysi mediator ajraladi?",
+   "options": [
+    {
+     "id": "q09-c49-09-a",
+     "text": "P moddasi"
+    },
+    {
+     "id": "q09-c49-09-b",
+     "text": "Serotonin"
+    },
+    {
+     "id": "q09-c49-09-c",
+     "text": "Glutamat"
+    },
+    {
+     "id": "q09-c49-09-d",
+     "text": "Asetilxolin"
+    }
+   ],
+   "answerOptionId": "q09-c49-09-b",
+   "explanation": "Markaziy kulrang moddadan çoklar katta yadrosiga boradigan tolalar enkefalin, undan orqa şoxga tuşadigan tolalar esa serotonin ajratadi. Serotonin mahalliy enkefalinli neyronlarni qözğatib, oğriq tolalarini presinaptik tormozlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-10",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "Opioid zaharlanişida nafasni tiklaş uçun qaysi dori qöllanadi?",
+   "options": [
+    {
+     "id": "q09-c49-10-a",
+     "text": "Karbamazepin"
+    },
+    {
+     "id": "q09-c49-10-b",
+     "text": "Morfin"
+    },
+    {
+     "id": "q09-c49-10-c",
+     "text": "Nalokson — opioid retseptorlarining raqobatli bloklovçisi"
+    },
+    {
+     "id": "q09-c49-10-d",
+     "text": "Fentanil"
+    }
+   ],
+   "answerOptionId": "q09-c49-10-c",
+   "explanation": "Opioidlar miya ustunidagi nafas markazlarini ham susaytiradi. Nalokson retseptorlardan opioidni siqib çiqaradi va nafas tiklanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-11",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "\"Darvoza\" mexanizmiga köra, oğriq joyini uqalaş nima uçun oğriqni yengillaştiradi?",
+   "options": [
+    {
+     "id": "q09-c49-11-a",
+     "text": "Uqalaş qonda morfin miqdorini oşiradi"
+    },
+    {
+     "id": "q09-c49-11-b",
+     "text": "Yöğon Aβ taktil tolalar orqa şoxdagi tormozlovçi interneyronni qözğatib, oğriq signalini tösadi"
+    },
+    {
+     "id": "q09-c49-11-c",
+     "text": "Uqalaş oğriq retseptorlarini nobud qiladi"
+    },
+    {
+     "id": "q09-c49-11-d",
+     "text": "Uqalaş C tolalarning ötkaziş tezligini oşiradi"
+    }
+   ],
+   "answerOptionId": "q09-c49-11-b",
+   "explanation": "Aβ tolalar orqa şoxda mahalliy lateral tormozlaşni çaqiradi. TENS ham şu tamoyilga asoslangan.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o53",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-12",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "Yurak oğriği nima uçun böyin, yelka va qölga aks etadi?",
+   "options": [
+    {
+     "id": "q09-c49-12-a",
+     "text": "Yurak nervlari bevosita qölga boradi"
+    },
+    {
+     "id": "q09-c49-12-b",
+     "text": "Qöl muşaklari işemiyaga uçraydi"
+    },
+    {
+     "id": "q09-c49-12-c",
+     "text": "Oğriq qon orqali qölga tarqaladi"
+    },
+    {
+     "id": "q09-c49-12-d",
+     "text": "Yurak visseral oğriq tolalari C3–T5 segmentlarga kiradi va şu segmentlarning teri tolalari bilan bir neyronda tutaşadi"
+    }
+   ],
+   "answerOptionId": "q09-c49-12-d",
+   "explanation": "Aks etgan oğriqda visseral va teri tolalari orqa şoxdagi bir xil ikkinçi tartibli neyronlarda tutaşadi. Miya oğriqni teridan kelgan deb \"talqin\" qiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o57",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-13",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "Appendisit boşida oğriq kindik atrofida, keyin öng yonbosh sohasida seziladi. Buning sababi nima?",
+   "options": [
+    {
+     "id": "q09-c49-13-a",
+     "text": "Avval visseral yöl (T10–T11) orqali aks etgan oğriq, keyin yalliğlaniş parietal qorin pardasiga ötgaç parietal yöl orqali aniq joyda oğriq"
+    },
+    {
+     "id": "q09-c49-13-b",
+     "text": "Appendiks qorin böylab köçib yuradi"
+    },
+    {
+     "id": "q09-c49-13-c",
+     "text": "Avval C tolalar, keyin Aα tolalar işlaydi"
+    },
+    {
+     "id": "q09-c49-13-d",
+     "text": "Bu faqat psixologik hodisa"
+    }
+   ],
+   "answerOptionId": "q09-c49-13-a",
+   "explanation": "Visseral oğriq simpatik tolalar orqali T10–T11 ga kirib kindik atrofiga aks etadi. Parietal qorin parda yalliğlanganda oğriq bevosita appendiks ustida, öng pastki kvadrantda seziladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o71",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-14",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "Orqa miyaning bir yarmi kesilganda (Braun-Sekar sindromi) oğriq va harorat sezgisi qayerda yöqoladi?",
+   "options": [
+    {
+     "id": "q09-c49-14-a",
+     "text": "Ikkala tomonda, butun tanada"
+    },
+    {
+     "id": "q09-c49-14-b",
+     "text": "Faqat jarohat sathida, öşa tomonda"
+    },
+    {
+     "id": "q09-c49-14-c",
+     "text": "Qarama-qarşi tomonda, jarohatdan 2–6 segment pastda"
+    },
+    {
+     "id": "q09-c49-14-d",
+     "text": "Öşa tomonda, jarohat sathidan pastda"
+    }
+   ],
+   "answerOptionId": "q09-c49-14-c",
+   "explanation": "Spinotalamik tolalar kirgan joyidan bir neça segment yuqorida qarama-qarşi tomonga ötadi. Orqa ustun sezgilari va harakat esa öşa tomonda yöqoladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o87",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-15",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "Sovuq retseptorlari taxminan qaysi haroratda eng kuçli qözğaladi?",
+   "options": [
+    {
+     "id": "q09-c49-15-a",
+     "text": "≈44 °C"
+    },
+    {
+     "id": "q09-c49-15-b",
+     "text": "≈10 °C"
+    },
+    {
+     "id": "q09-c49-15-c",
+     "text": "≈24 °C"
+    },
+    {
+     "id": "q09-c49-15-d",
+     "text": "≈37 °C"
+    }
+   ],
+   "answerOptionId": "q09-c49-15-c",
+   "explanation": "Sovuq retseptorlari ≈24 °C da, iliqlik retseptorlari ≈44 °C atrofida eng kuçli qözğaladi. 45 °C dan yuqorida issiq-oğriq tolalari qözğaladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o108",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-16",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "Sovuq signallari asosan qaysi tolalar orqali ötkaziladi?",
+   "options": [
+    {
+     "id": "q09-c49-16-a",
+     "text": "Aα tolalar, ≈100 m/s"
+    },
+    {
+     "id": "q09-c49-16-b",
+     "text": "C tolalar, 0,4–2 m/s"
+    },
+    {
+     "id": "q09-c49-16-c",
+     "text": "Aβ tolalar, ≈50 m/s"
+    },
+    {
+     "id": "q09-c49-16-d",
+     "text": "Aδ tolalar, ≈20 m/s"
+    }
+   ],
+   "answerOptionId": "q09-c49-16-d",
+   "explanation": "Sovuq retseptori — maxsus kiçik Aδ nerv uçi. Iliqlik signallari esa asosan miyelinsiz C tolalar orqali 0,4–2 m/s tezlikda ötadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o103",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q09-c49-17",
+   "version": 2,
+   "topicId": "09",
+   "lessonId": "ch49",
+   "stem": "Harorat signallari orqa miyaga kirgaç bir neça segment yuqoriga yoki pastga qaysi yöl orqali yuradi?",
+   "options": [
+    {
+     "id": "q09-c49-17-a",
+     "text": "Spinoserebellyar yöl"
+    },
+    {
+     "id": "q09-c49-17-b",
+     "text": "Lissauer yöli"
+    },
+    {
+     "id": "q09-c49-17-c",
+     "text": "Medial lemnisk"
+    },
+    {
+     "id": "q09-c49-17-d",
+     "text": "Kortikospinal yöl"
+    }
+   ],
+   "answerOptionId": "q09-c49-17-b",
+   "explanation": "Harorat tolalari Lissauer yölida bir neça segment yurib, I–III plastinkalarda tugaydi va anterolateral yöl orqali retikulyar formatsiya va ventrobazal talamusga boradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch49",
+    "topicId": "09",
+    "blockId": "ch49-o119",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   }

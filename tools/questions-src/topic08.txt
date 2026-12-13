@@ -1,142 +1,368 @@
-# 08 Aviatsiya, kosmos va çuqur suv
+# 08 Aviatsiya, kosmos va şönğiş — ch44–45: iMedu’ning öz matni asosida (2026-12-11)
+# Blok: o<N> — Töliq matn bölimi (sarlavha), s<N> — Qisqa xulosa bloki
+
 @ch44
-Q u1 e | Balandlikdagi gipoksiyaning asosiy sababi nima?
-+ Barometrik bosimning pasayişi va unga mutanosib PO₂ tuşişi
-- Havodagi O₂ foizining 21% dan kamayişi
-- Havoda CO₂ ning köpayişi
-- Havo haroratining pasayişi
-E O₂ uluşi balandlikda ham ~21% qoladi; barometrik bosim pasaygani uçun PO₂ tuşadi.
+Q o3 e | Balandlik oşganda havodagi kislorod ulusi qanday özgaradi?
++ Özgarmaydi — taxminan 21 % ligiça qoladi
+- Balandlik bilan proporsional kamayadi
+- Balandlik bilan oşadi
+- 6000 m dan yuqorida 10 % ga tuşadi
+E Balandlikda umumiy bosim kamayadi, kislorodning ulusi esa 21 % ligiça qoladi. Şuning uçun havo PO₂ umumiy bosimga proporsional kamayadi.
 
-Q u6 h | Everest çöqqisida (barometrik bosim 253 mm Hg) akklimatizatsiyalangan odamda alveolyar PO₂ taxminan qança?
-+ ~35 mm Hg
-- ~104 mm Hg
-- ~53 mm Hg
-- ~10 mm Hg
-E 253 − 47 (suv buği) − 7 (CO₂) = 199; 1/5 qismi ~40, yutilişni hisobga olsak PAO₂ ≈ 35 mm Hg.
+Q o3 e | Dengiz sathida quruq havodagi PO₂ taxminan qança?
++ 159 mm sim. ust.
+- 104 mm sim. ust.
+- 760 mm sim. ust.
+- 40 mm sim. ust.
+E 760 × 0,21 ≈ 159 mm sim. ust. Alveolada esa suv buği va CO₂ hisobiga PO₂ ≈104.
 
-Q u10 m | Akklimatizatsiyalanmagan odam germetik bölmagan samolyotda havo bilan nafas olganda qisqa muddatli "shift" (ceiling) taxminan qança?
-+ ~23 000 fut
-- ~10 000 fut
-- ~47 000 fut
-- ~60 000 fut
-E Saturatsiya ~50% gaça huş saqlanadi: havo bilan çegara ~23 000 fut, toza O₂ bilan ~47 000 fut.
+Q o3 m | Nima uçun alveola suv buği bosimi balandlikda katta muammoga aylanadi?
++ U har doim 47 mm sim. ust. bölib, past umumiy bosimning katta ulusini egallaydi
+- Balandlikda suv buği bosimi oşib ketadi
+- Balandlikda havo namligi oşadi
+- Suv buği kislorod bilan birikib qoladi
+E Suv buği bosimi tana haroratiga boğliq va har doim 47 mm sim. ust. Dengiz sathida bu 760 ning kiçik qismi, Everestda esa 253 ning deyarli beşdan biri.
 
-Q u13 m | 23 000 futdan yuqorida akklimatizatsiyalanmagan odamda nima kuzatiladi?
-+ Koma, keyin tez orada ölim
-- Faqat yengil boş oğriği
-- Eyforiya va uyquçanlik
-- Heç qanday belgi bölmaydi
-E ~12 000 futda uyquçanlik, holsizlik; >18 000 futda tutqanoq; >23 000 futda koma va ölim.
+Q o3 m | Moslaşgan odamda Everest çöqqisida alveola PCO₂ taxminan qança?
++ ≈7 mm sim. ust.
+- ≈40 mm sim. ust.
+- ≈25 mm sim. ust.
+- ≈47 mm sim. ust.
+E Kuçli ventilyatsiya CO₂ ni çiqarib yuboradi va alveola PCO₂ ≈7 gaça tuşadi. Bu kislorod uçun joy boşatadi: alveola PO₂ ≈35.
 
-Q u16 e | Quyidagilardan qaysi biri balandlikka akklimatizatsiya mexanizmi EMAS?
-+ Gemoglobinning O₂ ga moyilligining yöqolişi
-- Ventilyatsiyaning ortişi
-- Eritrotsitlar sonining ortişi
-- Periferik kapillyarlar sonining ortişi
-E Beşta mexanizm: ventilyatsiya, eritrotsitlar, diffuziya siğimi, kapillyarlar va hujayralarning O₂ dan foydalanişi ortadi.
+Q o3 h | Taxminan 5500 m da barometrik bosim 380 mm sim. ust. Namlangan nafas havosidagi PO₂ qança?
++ ≈70 mm sim. ust.
+- ≈80 mm sim. ust.
+- ≈50 mm sim. ust.
+- ≈35 mm sim. ust.
+E (380 − 47) × 0,21 ≈ 70 mm sim. ust. — avval suv buği bosimi ayriladi, keyin kislorod ulusiga köpaytiriladi.
 
-Q u17 m | Balandlikda ventilyatsiya 2–5 kun içida ~5 marta ortişining sababi nima?
-+ Likvor va miya töqimasida HCO₃⁻ kamayib, xemosezgir neyronlar atrofida pH tuşadi
-- Gemoglobin miqdori darhol ikki baravar oşadi
-- Periferik xemoretseptorlar öladi
-- Nafas muşaklari gipertrofiyalanadi
-E Dastlab CO₂ yöqotilişi nafas markazini tormozlaydi; 2–5 kunda bu tormozlaniş yöqoladi va ventilyatsiya ~5 marta ortadi.
+Q o12 m | Havo bilan nafas olganda arterial saturatsiya taxminan qaysi balandlikda 50 % ga tuşadi?
++ ≈7000 m
+- ≈3000 m
+- ≈14 300 m
+- ≈5000 m
+E Havo bilan 3000 m gaça saturatsiya 90 % dan yuqori, 7000 m atrofida esa 50 % ga tuşadi. Toza O₂ bilan 50 % çegara ≈14 300 m.
 
-Q u17 m | Balandlikka akklimatizatsiyada gematokrit taxminan qançagaça kötarilişi mumkin?
-+ ~60% gaça
-- ~45% gaça
-- ~90% gaça
+Q o12 m | Toza kislorod bilan nafas olganda saturatsiya taxminan qaysi balandlikkaça 90 % dan yuqori qoladi?
++ ≈12 000 m
+- ≈3000 m
+- ≈7000 m
+- ≈19 000 m
+E Toza O₂ da alveoladagi azot örnini kislorod egallaydi va saturatsiya ≈12 000 m gaça yuqori qoladi.
+
+Q o17 e | Moslaşmagan odamda ötkir gipoksiyaning birinçi belgilari (uyquçanlik, çarçoq, bos oğriği) taxminan qaysi balandlikdan boşlanadi?
++ ≈3700 m
+- ≈1500 m
+- ≈5500 m
+- ≈7000 m
+E ≈3700 m dan uyquçanlik va çarçoq, ≈5500 m dan tutqanoq, ≈7000 m dan yuqorida koma rivojlanadi.
+
+Q o17 m | Ötkir gipoksiyaning aviatsiyadagi eng xavfli tomoni nima?
++ Aqliy faoliyat pasayadi, lekin odam buni sezmaydi
+- Kuçli oğriq tufayli uçuvçi boşqaruvni taşlaydi
+- Darhol koma rivojlanadi
+- Faqat köriş buziladi, fikrlaş saqlanadi
+E Gipoksiyada fikrlaş va xotira yomonlaşadi, odam esa özini yaxşi his qilişi, hatto eyforiyada bölişi mumkin.
+
+Q o21 m | Baland joyga çiqqanda ventilyatsiyaning dastlabki oşişini nima çeklaydi?
++ Respirator alkaloz va past PCO₂ markaziy kemoretseptorlarni susaytiradi
+- Periferik kemoretseptorlar gipoksiyani sezmaydi
+- Nafas muşaklari tez çarçaydi
+- Öpka diffuziya siğimi kamayadi
+E Kuçli nafas CO₂ ni çiqarib yuboradi, pH oşadi va markaziy kemoretseptorlar tormozlanadi. Ventilyatsiya avval faqat ≈1,65 barobar oşadi.
+
+Q o21 h | 2–5 kun içida ventilyatsiyaning ≈5 barobar oşişiga nima imkon beradi?
++ Buyraklar HCO₃⁻ ni çiqarib, pH ni normallaştiradi va markaziy tormoz yöqoladi
+- Eritrotsitlar soni 2 barobar oşadi
+- Periferik kemoretseptorlar sezgirligi yöqoladi
+- Alveola PCO₂ kötariladi
+E Buyrak bikarbonatni çiqaradi, miya-orqa miya suyuqligida ham bikarbonat kamayadi. Alkalozning tormozi yöqolib, gipoksiya signali töliq ta’sir qiladi.
+
+Q o21 m | Atsetazolamid balandlikka moslaşuvni qanday tezlaştiradi?
++ Buyrak orqali bikarbonat çiqarilişini kuçaytiradi
+- Eritropoetin ajralişini oşiradi
+- Gemoglobinning O₂ ga moyilligini oşiradi
+- Öpka tomirlarini toraytiradi
+E Atsetazolamid karboangidrazani töşadi va bikarbonat çiqarilişini tezlaştiradi; alkaloz tormozi tezroq yöqoladi.
+
+Q o21 e | Töliq moslaşgan odamda gematokrit örtaça qançagaça oşadi?
++ ≈60 %
+- ≈45 %
+- ≈75 %
+- ≈50 %
+E Eritropoetin ta’sirida gematokrit 40–45 % dan ≈60 % gaça, gemoglobin 15 dan ≈20 g/dL gaça oşadi.
+
+Q o21 m | Moslaşuvda öpka diffuziya siğimi taxminan qança oşadi?
++ ≈3 barobar
+- ≈1,2 barobar
+- ≈5 barobar
 - Özgarmaydi
-E Haftalar içida gematokrit 40–45% dan ~60% gaça, Hb 15 dan ~20 g/dl gaça kötariladi.
+E Öpka kapillyarlarida qon hajmi va öpka hajmi oşadi, öpka arteriyasidagi bosim yuqori qismlarni ham perfuziya qiladi — diffuziya siğimi ≈3 barobar oşadi.
 
-Q u19 h | Gipoksiyada qaysi transkripsiya omili VEGF va eritropoetin genlarini faollaştiradi?
-+ HIF-1
-- NF-κB
-- p53
-- CREB
-E O₂ yetarli bölganda HIF gidroksilazalar tomonidan faolsizlantiriladi; gipoksiyada faol HIF kompleksi hosil böladi.
+Q o21 h | Gipoksiyada eritrotsitlarda 2,3-DFG köpayişining oqibati qaysi?
++ Dissotsiatsiya egri çiziği öngga siljib, töqimalarga O₂ beriş osonlaşadi
+- Egri çiziq çapga siljib, öpkada O₂ birikişi kuçayadi
+- Gemoglobin miqdori oşadi
+- Ventilyatsiya kuçayadi
+E 2,3-DFG gemoglobinning O₂ ga moyilligini kamaytiradi. Töqimada kislorod oson beriladi, lekin öpkada birikiş biroz qiyinlaşadi.
 
-Q u25 m | 17 000 futda 2 oy akklimatizatsiyalangan pasttekislik odamining iş qobiliyati normaning taxminan qança qismi?
-+ ~68%
-- ~50%
-- ~87%
-- ~100%
-E Akklimatizatsiyalanmagan — 50%, 2 oy akklimatizatsiya — 68%, mahalliy aholi — 87%.
+Q o38 m | Kislorod yetarli bölganda HIF-α bilan nima yuz beradi?
++ Prolil gidroksilaza uni gidroksillaydi, VHL taniydi va u parçalanadi
+- HIF-β bilan birikib yadroga kiradi
+- Eritropoetin genini faollaştiradi
+- Mitoxondriyada töplanadi
+E PHD fermentiga kislorod kerak. Kislorod bor bölganda HIF-α gidroksillanadi va VHL orqali proteasomada parçalanadi.
 
-Q u29 h | Ötkir toğ kasalligida miya şişi qanday mexanizm bilan rivojlanadi?
-+ Gipoksiya miya tomirlarini kengaytiradi, kapillyar bosimi ortib suyuqlik sizib çiqadi
-- Miyada CO₂ töplanib, tomirlar torayadi
-- Qon bosimi keskin pasayadi
-- Likvor işlab çiqarilişi töxtaydi
-E Bunga VEGF va yalliğlaniş sitokinlari ham endoteliy ötkazuvçanligini oşirib hissa qöşişi mumkin.
+Q o38 m | Quyidagi genlardan qaysi biri HIF tomonidan faollaştirilmaydi?
++ Insulin
+- VEGF
+- Eritropoetin
+- Glikoliz fermentlari
+E HIF gipoksiyaga moslaşuv genlarini — VEGF, eritropoetin, glikoliz fermentlari, NO sintaza va mitoxondriya genlarini faollaştiradi.
+
+Q o47 m | Baland toğda tuğilgan odamlarning qaysi xususiyati töğri?
++ Arterial PO₂ past bölsa ham qonidagi O₂ miqdori pastlik odamnikidan köp
+- Kökrak qafasi va yuragi kiçik
+- Gemoglobini kam, lekin moyilligi yuqori
+- Arterial PO₂ dengiz sathidagiday ≈100
+E Gemoglobin köp bölgani uçun arterial PO₂ ≈40 bölsa ham O₂ miqdori yuqori. Kökrak qafasi va yuragi (ayniqsa öng qismi) katta.
+
+Q o47 e | Baland joyda maksimal iş qobiliyati toğda tuğilgan odamda taxminan qança (dengiz sathiga nisbatan)?
++ 87 %
+- 50 %
+- 68 %
+- 100 %
+E Moslaşmagan — 50 %, 2 oy moslaşgan — 68 %, toğda tuğilgan — 87 %.
+
+Q o56 m | Yuqori balandlik öpka şişining asosiy mexanizmi qaysi?
++ Gipoksik vazokonstriksiyaning notekisligi — ortiqça qon olgan sohalarda kapillyar bosimi oşadi
+- Öpka kapillyarlarining kengayişi va eritrotsitlar kamayişi
+- Bakterial infeksiya
+- Plevra böşliğida bosimning musbat bölişi
+E Ba’zi sohalarda arteriolalar kuçli torayadi, qon qolgan sohalarga katta bosim bilan oqadi va suyuqlik alveolalarga çiqadi.
+
+Q o56 e | Ötkir toğ kasalligining asoratlarida eng samarali davo qaysi?
++ Kislorod beriş va pastga tuşiriş
+- Faqat antibiotiklar
+- Suyuqlikni köp içiş va yuqoriroq çiqiş
+- Faqat jismoniy maşq
+E Kislorod va pastga tuşiş odatda bir neça soat içida yordam beradi.
+
+Q o61 m | Surunkali toğ kasalligi uçun qaysi belgi xos emas?
++ Gematokritning pasayişi
+- Öpka arteriyasida bosimning oşişi
+- Yurak öng qismining kattalaşişi
+- Qon qovuşoqligining oşişi
+E Surunkali toğ kasalligida eritrotsitlar massasi va gematokrit juda yuqori, qon quyuq, öpka gipertenziyasi va öng qorinça kattalaşadi.
+
+Q o68 e | Musbat G (+Gz) da qon qayerga töplanadi?
++ Qorin va oyoq venalariga
+- Miya tomirlariga
+- Öpka kapillyarlariga
+- Yurak böşliqlariga
+E +Gz qonni boşdan oyoqlar tomon itaradi; venoz qaytiş va yurak çiqarişi kamayadi.
+
+Q o68 m | Odatda qaysi G kuçida "blackout" — körişning yöqolişi yuz beradi?
++ 4–6 G
+- 1–2 G
+- 10–12 G
+- −4…−5 G
+E 4–6 G da bir neça soniya içida miyaga qon yetmay körişi yöqoladi. −4…−5 G da esa "redout" böladi.
+
+Q o68 h | Manfiy G da miya tomirlari nima uçun yorilmaydi?
++ Miya-orqa miya suyuqligi ham bir xil kuç bilan bosilib, tomirlarni taşqaridan qöllaydi
+- Miya tomirlari torayib, qon kirmaydi
+- Baroreseptor refleksi bosimni darhol normallaştiradi
+- Manfiy G da miya tomirlarida bosim pasayadi
+E Kalla içidagi suyuqlik ham ayni kuç ta’sirida bosim oladi va tomir devorining ikki tomonidagi bosim farqi katta bölmaydi.
+
+Q o68 m | Anti-G kostyumining ta’sir mexanizmi qaysi?
++ Qorin va oyoqlarni siqib, qonning pastga töplanişiga yöl qöymaydi
+- Boşga qöşimça kislorod beradi
+- Tanani sovutib, metabolizmni kamaytiradi
+- Qonni suyultiradi
+E G kuçi oşganda kostyum avtomatik ravişda qorin va oyoqlarni siqadi, venoz qaytiş saqlanadi.
+
+Q o83 m | Kosmik kema uçirilganda kosmonavt nima uçun yarim yotgan holatda böladi?
++ Tezlaniş kuçi kökrak orqali ta’sir qilib, qon boşdan oyoqqa siljimaydi
+- Bu holatda nafas oliş yengil
+- Bu vaznsizlikka tayyorlaydi
+- Tezlaniş kuçi şu holatda kamayadi
+E Kuç tana böylab emas, kökrakdan orqaga ta’sir qilsa, qon oyoqqa tuşmaydi va 8–9 G ga bardoş beriş mumkin.
+
+Q o93 e | Vaznsizlikda dastlabki 2–5 kunda kosmonavtlarning taxminan qança qismida harakat kasalligi kuzatiladi?
++ ≈50 %
+- ≈5 %
+- ≈90 %
+- ≈20 %
+E Taxminan yarmida könğil ayniş va qusiş böladi; sababi — vestibulyar apparat va köz signallarining mos kelmasligi.
+
+Q o93 m | Vaznsizlikda plazma hajmi nima uçun kamayadi?
++ Suyuqlik kökrak va boşga siljiydi, organizm buni ortiqça hajm deb qabul qilib buyrak orqali çiqaradi
+- Terlaş kuçayadi
+- Suv içiş imkoni bölmaydi
+- Eritrotsitlar plazmani yutadi
+E Oğirlik kuçi bölmaganda qon yuqoriga siljiydi; yurakka ortiqça qon keladi va buyraklar suv hamda tuzni köproq çiqaradi.
+
+Q o93 m | Uzoq vaznsizlikning oqibati emas:
++ Eritrotsitlar massasining oşişi
+- Muşak atrofiyasi
+- Suyakdan kalsiy yöqotiş
+- Maksimal yurak çiqarişining pasayişi
+E Vaznsizlikda eritrotsitlar massasi kamayadi; muşak va suyak yöqoladi, yurak çiqarişi pasayadi.
 
 @ch45
-Q u5 e | Dengiz suvining qança çuqurligi qöşimça 1 atm bosim beradi?
-+ 33 fut (10,1 m)
-- 100 fut (30,5 m)
-- 10 fut (3 m)
-- 1 fut (0,3 m)
-E Har 33 fut (10,1 m) 1 atm qöşadi: 33 futda 2 atm, 100 futda 4 atm.
+Q o3 e | Dengiz suvida har neça metr çuqurlik bosimga taxminan 1 atmosfera qöşadi?
++ 10 m
+- 1 m
+- 33 m
+- 100 m
+E Har 10 m çuqurlik +1 atm: 10 m da 2 atm, 30 m da 4 atm.
 
-Q u7 m | Boyl qonuniga köra dengiz sathidagi 1 l havo 33 fut çuqurlikda qanday hajmga ega böladi?
-+ ½ l
-- 2 l
-- ¼ l
-- 1 l
-E Gaz hajmi bosimga teskari proporsional: 33 futda (2 atm) ½ l, 100 futda (4 atm) ¼ l.
+Q o3 m | Dengiz sathida 1 L bölgan havo 30 m çuqurlikda qança hajm egallaydi?
++ ¼ L
+- ⅓ L
+- ½ L
+- ⅒ L
+E 30 m da bosim 4 atm; Boyl qonuni böyiça hajm 4 barobar kiçrayadi.
 
-Q u11 m | Azot narkozining mexanizmi nima?
-+ Azot neyron membranalari yoğlarida eriydi va qözğaluvçanlikni kamaytiradi
-- Azot gemoglobin bilan boğlanadi
-- Azot qonda pufakçalar hosil qiladi
-- Azot nafas markazini qözğatadi
-E Azot boşqa gaz anestetiklar kabi ta’sir qiladi; belgilari alkogol mastligiga öxşaydi ("çuqurlik zavqi").
+Q o3 h | 90 m çuqurlikda bosim taxminan qança?
++ 10 atm
+- 9 atm
+- 4 atm
+- 30 atm
+E 90 m suv ustuni 9 atm qöşadi, ustiga 1 atm atmosfera bosimi — jami 10 atm.
 
-Q u10 e | Azot narkozining yengil belgilari taxminan qaysi çuqurlikda boşlanadi?
-+ ~120 fut
-- ~10 fut
-- ~33 fut
-- ~1000 fut
-E ~120 futda yengil narkoz; 150–200 futda uyquçanlik; 200–250 futda kuç keskin kamayadi.
+Q o11 e | Azot narkozi taxminan qaysi çuqurlikdan boşlanadi?
++ ≈37 m
+- ≈10 m
+- ≈76 m
+- ≈150 m
+E ≈37 m dan xuşçaqçaqlik, 46–61 m da uyquçanlik, 61–76 m da kuçsizlik, 76 m dan çuqurda iş qobiliyati yöqoladi.
 
-Q u16 m | 4 atm bosimdagi toza O₂ bilan nafas olinganda 30–60 daqiqa içida qanday xavfli holat yuz beradi?
-+ Miya tutqanoqlari, keyin koma
-- Dekompressiya kasalligi
-- Azot narkozi
-- Gipoksiya
-E O₂ toksikligi: tutqanoq köpinça ogohlantirişsiz boşlanadi; jismoniy iş sezgirlikni oşiradi.
+Q o11 m | Azot narkozining mexanizmi qaysi?
++ Azot neyron membranalari lipidlarida erib, qözğaluvçanlikni kamaytiradi
+- Azot gemoglobinga birikib, O₂ taşilişini töşadi
+- Azot pufakçalari miya tomirlarini töşadi
+- Azot CO₂ çiqarilişini töxtatadi
+E Azot boşqa narkoz gazlari kabi lipidlarda yaxşi eriydi va ta’siri alkogol mastligiga öxşaydi.
 
-Q u17 m | O₂ toksikligining asosiy mexanizmi nima?
-+ Erkin radikallar (superoksid, H₂O₂) membrana lipidlari va fermentlarni oksidlaydi
-- O₂ gemoglobinni parçalaydi
-- O₂ azot bilan zaharli birikma hosil qiladi
-- O₂ qonda pufakça hosil qiladi
-E Yuqori PO₂ da radikallar fermentlar quvvatidan oşib ketadi; lipidlarga boy nerv töqimasi eng sezgir.
+Q o15 m | 4 atmosfera toza kislorod bilan nafas olinganda köp odamlarda qança vaqtda tutqanoq va koma rivojlanadi?
++ 30–60 daqiqada
+- 1–2 daqiqada
+- 12 soatda
+- 3–4 kunda
+E PO₂ ≈3040 mm sim. ust. da 30–60 daqiqa içida tutqanoq va koma boşlanadi; jismoniy zöriqiş xavfni oşiradi.
 
-Q u20 m | 1 atm toza O₂ bilan uzoq nafas olinganda ~12 soatdan keyin qaysi a’zo zararlanadi?
-+ Öpka (dimlaniş, şiş, atelektaz)
-- Miya
+Q o15 h | Juda yuqori arterial PO₂ da töqima PO₂ nima uçun keskin oşadi?
++ Plazmadagi erigan O₂ töqima talabini qoplaydi va gemoglobin "bufer" vazifasini bajarmay qoladi
+- Gemoglobin O₂ ga moyilligini yöqotadi
+- Töqimalar kislorod iste’molini töxtatadi
+- Kapillyarlar kengayadi
+E Odatda gemoglobin töqima PO₂ sini 20–60 oraliğida uşlab turadi. PO₂ ≈3000 da plazmada ≈9 mL/100 mL erigan O₂ bor, gemoglobin O₂ ni bermaydi.
+
+Q o15 m | Kislorod zaharlanişida asosiy zararni nima beradi?
++ Superoksid va boşqa erkin radikallar membrana lipidlarini oksidlaydi
+- Kislorod gemoglobinni parçalaydi
+- Kislorod CO₂ bilan birikib kislota hosil qiladi
+- Kislorod pufakçalari tomirlarni töşadi
+E Yuqori PO₂ da radikallar şunça köp hosil böladiki, superoksid dismutaza, katalaza va peroksidazalar ularni parçalay olmaydi.
+
+Q o15 e | Kislorod zaharlanişiga eng sezgir töqima qaysi?
++ Nerv töqimasi
+- Suyak
+- Muşak
+- Teri
+E Nerv töqimasida lipid köp, şuning uçun zaharlanişning birinçi belgilari miyadan keladi.
+
+Q o15 m | Taxminan 1 atm toza O₂ bilan ≈12 soat nafas olinsa, qaysi a’zo zararlanadi?
++ Öpka — havo yöllari şişi, öpka şişi, atelektaz
 - Buyrak
 - Jigar
-E Öpka havo böşliqlari yuqori PO₂ ga bevosita duç keladi; boşqa töqimalarga O₂ Hb buferi tufayli normal bosimda yetadi.
+- Yurak klapanlari
+E Öpka yuqori PO₂ ga bevosita duç keladi va boşqa töqimalardan oldin zararlanadi.
 
-Q u22 h | Şönğin uskunasida CO₂ töplanib alveolyar PCO₂ 80 mm Hg dan oşsa nima böladi?
-+ Nafas markazi tormozlanadi — nafas yetişmovçiligi, atsidoz, narkoz
-- Ventilyatsiya çeksiz oşib, holat kompensatsiyalanadi
-- Heç qanday özgariş bölmaydi
-- Faqat azot narkozi kuçayadi
-E 80 mm Hg gaça minutlik hajm 8–11 marta ortib kompensatsiya qiladi; undan yuqorida nafas markazi qözğaliş örniga tormozlanadi.
+Q o27 m | Şönğuvçida CO₂ töplanişining asosiy sababi qaysi?
++ CO₂ ni qayta nafasga oliş (apparat yoki katta ölik böşliqli niqob)
+- Çuqurlikning özi alveola PCO₂ ni oşiradi
+- Yuqori bosimda CO₂ köp hosil böladi
+- Azot CO₂ ni siqib çiqaradi
+E Çuqurlik alveola PCO₂ ni özgartirmaydi; CO₂ faqat qayta nafasga olinsa töplanadi.
 
-Q u25 m | Azot tanada qaysi muhitda suvdagidan 5 marta yaxşi eriydi?
-+ Yoğda
-- Qon plazmasida
-- Suyakda
-- Likvorda
-E Dengiz sathida tanada ~1 l N₂ erigan, köproği yoğda; şuning uçun yoğ töqimasi töyinişi soatlab davom etadi.
+Q o27 h | Alveola PCO₂ ≈80 mm sim. ust. dan oşsa nafas qanday özgaradi?
++ Nafas markazi susayadi — nafas kamayadi, letargiya va narkoz rivojlanadi
+- Ventilyatsiya yana 10 barobar oşadi
+- Hiç narsa özgarmaydi
+- Faqat yurak urişi tezlaşadi
+E 80 gaça ventilyatsiya 8–11 barobar oşadi, undan yuqorida esa CO₂ nafas markazini susaytiradi.
 
-Q u32 h | Dekompressiya kasalligida pufakçalar nima sababdan hosil böladi?
-+ Tez kötarilganda töqimalardagi umumiy gaz bosimi taşqi bosimdan oşib, erigan azot pufakça hosil qiladi
-- O₂ töqimalarda pufakça hosil qiladi
-- CO₂ qonda töplanib pufakça beradi
-- Suv buği bosimi keskin oşadi
-E Çuqurlikdan tösatdan çiqilganda töqimadagi gaz bosimi (~4065 mm Hg, 97% N₂) taşqi 760 mm Hg dan ança yuqori böladi.
+Q o31 e | Dekompressiya kasalligiga qaysi gaz sabab böladi?
++ Azot
+- Kislorod
+- Karbonat angidrid
+- Suv buği
+E Çuqurlikda töqimalarda köp azot eriydi; tez çiqilganda u pufakçalar hosil qiladi.
+
+Q o31 m | Dekompressiya kasalligining eng köp uçraydigan belgisi qaysi?
++ Böğim va muşaklarda oğriq ("bends") — 85–90 %
+- Falaj — 50 %
+- Öpka şişi ("chokes") — 30 %
+- Teri qiçişi — 90 %
+E Bends 85–90 %, nerv tizimi belgilari 5–10 %, öpka ("chokes") ≈2 %.
+
+Q o31 m | Nima uçun azot yoğ töqimasidan sekin çiqadi?
++ Yoğda azot ≈5 barobar köp eriydi, qon oqimi esa kam
+- Yoğda azot kimyoviy birikadi
+- Yoğ töqimasida kapillyarlar yöq
+- Azot yoğda pufakçalar hosil qiladi
+E Suvli töqimalar bir soatdan kam vaqtda muvozanatga keladi, yoğ esa köp azot tutgani va kam qon olgani uçun soatlar talab qiladi.
+
+Q o31 m | Dekompressiya kasalligining asosiy davosi qaysi?
++ Bosim kamerasida rekompressiya va sekin dekompressiya
+- Antibiotiklar
+- Darhol yuqori balandlikka olib çiqiş
+- Diuretiklar
+E Bosim oşirilsa pufakçalar yana eriydi, keyin bosim soatlar davomida sekin pasaytiriladi.
+
+Q o43 m | Çuqur şönğişda azot örniga geliy işlatilişining sababi emas:
++ Geliy qonda azotdan köp eriydi
+- Narkotik ta’siri ≈5 barobar kam
+- Zinçligi ≈7 barobar kam, nafas yengil
+- Töqimalardan tezroq çiqadi
+E Geliy aksinça ≈2 barobar kam eriydi va tezroq çiqadi — bu dekompressiyani osonlaştiradi.
+
+Q o43 h | 22 atm bosimda aralaşmada qança kislorod bölsa, PO₂ dengiz sathidagi havodagiday böladi?
++ ≈1 %
+- ≈21 %
+- ≈10 %
+- ≈50 %
+E 22 × 0,01 = 0,22 atm — dengiz sathidagi havo PO₂ siga teng.
+
+Q o48 e | SCUBA ning talab klapani qanday vazifani bajaradi?
++ Nafas olganda havoni ayni çuqurlikdagi suv bosimiga teng bosimda beradi
+- Çiqarilgan havoni qayta tozalaydi
+- Ballondagi havoni isitadi
+- CO₂ ni yutadi
+E Oçiq zanjirli tizimda talab klapani nafas olganda oçiladi, çiqarilgan havo esa suvga ketadi.
+
+Q o53 m | Suv osti kemasidan apparatsiz çiqayotganda eng muhim qoida qaysi?
++ Çiqiş davomida doimo nafas çiqarib boriş
+- Nafasni oxirigaça uşlab turiş
+- Iloji boriça tez nafas oliş
+- Har 10 m da töxtab nafas oliş
+E Bosim pasaygan sari öpkadagi havo kengayadi; nafas uşlansa alveolalar yoriladi va havo emboliyasi rivojlanadi.
+
+Q o57 m | Giperbarik kislorod gazli gangrenada nima uçun samarali?
++ Klostridiyalar PO₂ ≈70 mm sim. ust. dan yuqorida ösa olmaydi
+- Kislorod toksinlarni neytrallaydi
+- Bosim bakteriyalarni mexanik ezadi
+- Kislorod antibiotik ta’sirini kuçaytiradi
+E Gazli gangrena qözğatuvçilari anaerob klostridiyalar; yuqori PO₂ ularning ösişini töxtatadi.
+
+Q o57 e | Giperbarik kislorod terapiyasi odatda qança bosimda ötkaziladi?
++ 2–3 atm
+- 0,5 atm
+- 10 atm
+- 22 atm
+E Bosim kamerasida 2–3 atm toza kislorod beriladi; qonda erigan O₂ keskin oşadi.

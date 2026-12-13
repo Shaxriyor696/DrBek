@@ -1,763 +1,1875 @@
 {
- "origin": "Claude (DrStudy sessiyasi) — kitobning özbekça izohlari (Guyton & Hall, 14-naşr) asosida, 2026-11-17. Ekspert tekşiruvi kerak.",
+ "origin": "Claude (iMedu sessiyasi) — iMedu’ning öz matni (Guyton, Netter, Costanzo, Boron asosida) böyiça, 2026-12-09. Ekspert tekşiruvi kerak.",
  "questions": [
   {
    "id": "q08-c44-01",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch44",
-   "stem": "Balandlikdagi gipoksiyaning asosiy sababi nima?",
+   "stem": "Balandlik oşganda havodagi kislorod ulusi qanday özgaradi?",
    "options": [
     {
      "id": "q08-c44-01-a",
-     "text": "Havo haroratining pasayişi"
+     "text": "6000 m dan yuqorida 10 % ga tuşadi"
     },
     {
      "id": "q08-c44-01-b",
-     "text": "Havoda CO₂ ning köpayişi"
+     "text": "Balandlik bilan oşadi"
     },
     {
      "id": "q08-c44-01-c",
-     "text": "Havodagi O₂ foizining 21% dan kamayişi"
+     "text": "Balandlik bilan proporsional kamayadi"
     },
     {
      "id": "q08-c44-01-d",
-     "text": "Barometrik bosimning pasayişi va unga mutanosib PO₂ tuşişi"
+     "text": "Özgarmaydi — taxminan 21 % ligiça qoladi"
     }
    ],
    "answerOptionId": "q08-c44-01-d",
-   "explanation": "O₂ uluşi balandlikda ham ~21% qoladi; barometrik bosim pasaygani uçun PO₂ tuşadi.",
+   "explanation": "Balandlikda umumiy bosim kamayadi, kislorodning ulusi esa 21 % ligiça qoladi. Şuning uçun havo PO₂ umumiy bosimga proporsional kamayadi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch44",
     "topicId": "08",
-    "blockId": "ch44-u1",
-    "printedPage": 522,
-    "pdfPage": 527,
-    "basis": "summary_uz"
+    "blockId": "ch44-o3",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c44-02",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch44",
-   "stem": "Everest çöqqisida (barometrik bosim 253 mm Hg) akklimatizatsiyalangan odamda alveolyar PO₂ taxminan qança?",
+   "stem": "Dengiz sathida quruq havodagi PO₂ taxminan qança?",
    "options": [
     {
      "id": "q08-c44-02-a",
-     "text": "~104 mm Hg"
+     "text": "104 mm sim. ust."
     },
     {
      "id": "q08-c44-02-b",
-     "text": "~10 mm Hg"
+     "text": "40 mm sim. ust."
     },
     {
      "id": "q08-c44-02-c",
-     "text": "~35 mm Hg"
+     "text": "159 mm sim. ust."
     },
     {
      "id": "q08-c44-02-d",
-     "text": "~53 mm Hg"
+     "text": "760 mm sim. ust."
     }
    ],
    "answerOptionId": "q08-c44-02-c",
-   "explanation": "253 − 47 (suv buği) − 7 (CO₂) = 199; 1/5 qismi ~40, yutilişni hisobga olsak PAO₂ ≈ 35 mm Hg.",
-   "difficulty": "hard",
+   "explanation": "760 × 0,21 ≈ 159 mm sim. ust. Alveolada esa suv buği va CO₂ hisobiga PO₂ ≈104.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch44",
     "topicId": "08",
-    "blockId": "ch44-u6",
-    "printedPage": 522,
-    "pdfPage": 527,
-    "basis": "summary_uz"
+    "blockId": "ch44-o3",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c44-03",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch44",
-   "stem": "Akklimatizatsiyalanmagan odam germetik bölmagan samolyotda havo bilan nafas olganda qisqa muddatli \"shift\" (ceiling) taxminan qança?",
+   "stem": "Nima uçun alveola suv buği bosimi balandlikda katta muammoga aylanadi?",
    "options": [
     {
      "id": "q08-c44-03-a",
-     "text": "~60 000 fut"
+     "text": "Suv buği kislorod bilan birikib qoladi"
     },
     {
      "id": "q08-c44-03-b",
-     "text": "~23 000 fut"
+     "text": "U har doim 47 mm sim. ust. bölib, past umumiy bosimning katta ulusini egallaydi"
     },
     {
      "id": "q08-c44-03-c",
-     "text": "~47 000 fut"
+     "text": "Balandlikda havo namligi oşadi"
     },
     {
      "id": "q08-c44-03-d",
-     "text": "~10 000 fut"
+     "text": "Balandlikda suv buği bosimi oşib ketadi"
     }
    ],
    "answerOptionId": "q08-c44-03-b",
-   "explanation": "Saturatsiya ~50% gaça huş saqlanadi: havo bilan çegara ~23 000 fut, toza O₂ bilan ~47 000 fut.",
+   "explanation": "Suv buği bosimi tana haroratiga boğliq va har doim 47 mm sim. ust. Dengiz sathida bu 760 ning kiçik qismi, Everestda esa 253 ning deyarli beşdan biri.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch44",
     "topicId": "08",
-    "blockId": "ch44-u10",
-    "printedPage": 522,
-    "pdfPage": 527,
-    "basis": "summary_uz"
+    "blockId": "ch44-o3",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c44-04",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch44",
-   "stem": "23 000 futdan yuqorida akklimatizatsiyalanmagan odamda nima kuzatiladi?",
+   "stem": "Moslaşgan odamda Everest çöqqisida alveola PCO₂ taxminan qança?",
    "options": [
     {
      "id": "q08-c44-04-a",
-     "text": "Eyforiya va uyquçanlik"
+     "text": "≈25 mm sim. ust."
     },
     {
      "id": "q08-c44-04-b",
-     "text": "Heç qanday belgi bölmaydi"
+     "text": "≈47 mm sim. ust."
     },
     {
      "id": "q08-c44-04-c",
-     "text": "Faqat yengil boş oğriği"
+     "text": "≈40 mm sim. ust."
     },
     {
      "id": "q08-c44-04-d",
-     "text": "Koma, keyin tez orada ölim"
+     "text": "≈7 mm sim. ust."
     }
    ],
    "answerOptionId": "q08-c44-04-d",
-   "explanation": "~12 000 futda uyquçanlik, holsizlik; >18 000 futda tutqanoq; >23 000 futda koma va ölim.",
+   "explanation": "Kuçli ventilyatsiya CO₂ ni çiqarib yuboradi va alveola PCO₂ ≈7 gaça tuşadi. Bu kislorod uçun joy boşatadi: alveola PO₂ ≈35.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch44",
     "topicId": "08",
-    "blockId": "ch44-u13",
-    "printedPage": 522,
-    "pdfPage": 527,
-    "basis": "summary_uz"
+    "blockId": "ch44-o3",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c44-05",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch44",
-   "stem": "Quyidagilardan qaysi biri balandlikka akklimatizatsiya mexanizmi EMAS?",
+   "stem": "Taxminan 5500 m da barometrik bosim 380 mm sim. ust. Namlangan nafas havosidagi PO₂ qança?",
    "options": [
     {
      "id": "q08-c44-05-a",
-     "text": "Periferik kapillyarlar sonining ortişi"
+     "text": "≈35 mm sim. ust."
     },
     {
      "id": "q08-c44-05-b",
-     "text": "Ventilyatsiyaning ortişi"
+     "text": "≈80 mm sim. ust."
     },
     {
      "id": "q08-c44-05-c",
-     "text": "Gemoglobinning O₂ ga moyilligining yöqolişi"
+     "text": "≈70 mm sim. ust."
     },
     {
      "id": "q08-c44-05-d",
-     "text": "Eritrotsitlar sonining ortişi"
+     "text": "≈50 mm sim. ust."
     }
    ],
    "answerOptionId": "q08-c44-05-c",
-   "explanation": "Beşta mexanizm: ventilyatsiya, eritrotsitlar, diffuziya siğimi, kapillyarlar va hujayralarning O₂ dan foydalanişi ortadi.",
-   "difficulty": "easy",
+   "explanation": "(380 − 47) × 0,21 ≈ 70 mm sim. ust. — avval suv buği bosimi ayriladi, keyin kislorod ulusiga köpaytiriladi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch44",
     "topicId": "08",
-    "blockId": "ch44-u16",
-    "printedPage": 522,
-    "pdfPage": 527,
-    "basis": "summary_uz"
+    "blockId": "ch44-o3",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c44-06",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch44",
-   "stem": "Balandlikda ventilyatsiya 2–5 kun içida ~5 marta ortişining sababi nima?",
+   "stem": "Havo bilan nafas olganda arterial saturatsiya taxminan qaysi balandlikda 50 % ga tuşadi?",
    "options": [
     {
      "id": "q08-c44-06-a",
-     "text": "Gemoglobin miqdori darhol ikki baravar oşadi"
+     "text": "≈3000 m"
     },
     {
      "id": "q08-c44-06-b",
-     "text": "Periferik xemoretseptorlar öladi"
+     "text": "≈14 300 m"
     },
     {
      "id": "q08-c44-06-c",
-     "text": "Nafas muşaklari gipertrofiyalanadi"
+     "text": "≈5000 m"
     },
     {
      "id": "q08-c44-06-d",
-     "text": "Likvor va miya töqimasida HCO₃⁻ kamayib, xemosezgir neyronlar atrofida pH tuşadi"
+     "text": "≈7000 m"
     }
    ],
    "answerOptionId": "q08-c44-06-d",
-   "explanation": "Dastlab CO₂ yöqotilişi nafas markazini tormozlaydi; 2–5 kunda bu tormozlaniş yöqoladi va ventilyatsiya ~5 marta ortadi.",
+   "explanation": "Havo bilan 3000 m gaça saturatsiya 90 % dan yuqori, 7000 m atrofida esa 50 % ga tuşadi. Toza O₂ bilan 50 % çegara ≈14 300 m.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch44",
     "topicId": "08",
-    "blockId": "ch44-u17",
-    "printedPage": 522,
-    "pdfPage": 527,
-    "basis": "summary_uz"
+    "blockId": "ch44-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c44-07",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch44",
-   "stem": "Balandlikka akklimatizatsiyada gematokrit taxminan qançagaça kötarilişi mumkin?",
+   "stem": "Toza kislorod bilan nafas olganda saturatsiya taxminan qaysi balandlikkaça 90 % dan yuqori qoladi?",
    "options": [
     {
      "id": "q08-c44-07-a",
-     "text": "~90% gaça"
+     "text": "≈7000 m"
     },
     {
      "id": "q08-c44-07-b",
-     "text": "~60% gaça"
+     "text": "≈12 000 m"
     },
     {
      "id": "q08-c44-07-c",
-     "text": "Özgarmaydi"
+     "text": "≈19 000 m"
     },
     {
      "id": "q08-c44-07-d",
-     "text": "~45% gaça"
+     "text": "≈3000 m"
     }
    ],
    "answerOptionId": "q08-c44-07-b",
-   "explanation": "Haftalar içida gematokrit 40–45% dan ~60% gaça, Hb 15 dan ~20 g/dl gaça kötariladi.",
+   "explanation": "Toza O₂ da alveoladagi azot örnini kislorod egallaydi va saturatsiya ≈12 000 m gaça yuqori qoladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch44",
     "topicId": "08",
-    "blockId": "ch44-u17",
-    "printedPage": 522,
-    "pdfPage": 527,
-    "basis": "summary_uz"
+    "blockId": "ch44-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c44-08",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch44",
-   "stem": "Gipoksiyada qaysi transkripsiya omili VEGF va eritropoetin genlarini faollaştiradi?",
+   "stem": "Moslaşmagan odamda ötkir gipoksiyaning birinçi belgilari (uyquçanlik, çarçoq, bos oğriği) taxminan qaysi balandlikdan boşlanadi?",
    "options": [
     {
      "id": "q08-c44-08-a",
-     "text": "HIF-1"
+     "text": "≈3700 m"
     },
     {
      "id": "q08-c44-08-b",
-     "text": "NF-κB"
+     "text": "≈1500 m"
     },
     {
      "id": "q08-c44-08-c",
-     "text": "CREB"
+     "text": "≈7000 m"
     },
     {
      "id": "q08-c44-08-d",
-     "text": "p53"
+     "text": "≈5500 m"
     }
    ],
    "answerOptionId": "q08-c44-08-a",
-   "explanation": "O₂ yetarli bölganda HIF gidroksilazalar tomonidan faolsizlantiriladi; gipoksiyada faol HIF kompleksi hosil böladi.",
-   "difficulty": "hard",
+   "explanation": "≈3700 m dan uyquçanlik va çarçoq, ≈5500 m dan tutqanoq, ≈7000 m dan yuqorida koma rivojlanadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch44",
     "topicId": "08",
-    "blockId": "ch44-u19",
-    "printedPage": 522,
-    "pdfPage": 527,
-    "basis": "summary_uz"
+    "blockId": "ch44-o17",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c44-09",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch44",
-   "stem": "17 000 futda 2 oy akklimatizatsiyalangan pasttekislik odamining iş qobiliyati normaning taxminan qança qismi?",
+   "stem": "Ötkir gipoksiyaning aviatsiyadagi eng xavfli tomoni nima?",
    "options": [
     {
      "id": "q08-c44-09-a",
-     "text": "~100%"
+     "text": "Faqat köriş buziladi, fikrlaş saqlanadi"
     },
     {
      "id": "q08-c44-09-b",
-     "text": "~87%"
+     "text": "Darhol koma rivojlanadi"
     },
     {
      "id": "q08-c44-09-c",
-     "text": "~68%"
+     "text": "Aqliy faoliyat pasayadi, lekin odam buni sezmaydi"
     },
     {
      "id": "q08-c44-09-d",
-     "text": "~50%"
+     "text": "Kuçli oğriq tufayli uçuvçi boşqaruvni taşlaydi"
     }
    ],
    "answerOptionId": "q08-c44-09-c",
-   "explanation": "Akklimatizatsiyalanmagan — 50%, 2 oy akklimatizatsiya — 68%, mahalliy aholi — 87%.",
+   "explanation": "Gipoksiyada fikrlaş va xotira yomonlaşadi, odam esa özini yaxşi his qilişi, hatto eyforiyada bölişi mumkin.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch44",
     "topicId": "08",
-    "blockId": "ch44-u25",
-    "printedPage": 522,
-    "pdfPage": 527,
-    "basis": "summary_uz"
+    "blockId": "ch44-o17",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c44-10",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch44",
-   "stem": "Ötkir toğ kasalligida miya şişi qanday mexanizm bilan rivojlanadi?",
+   "stem": "Baland joyga çiqqanda ventilyatsiyaning dastlabki oşişini nima çeklaydi?",
    "options": [
     {
      "id": "q08-c44-10-a",
-     "text": "Likvor işlab çiqarilişi töxtaydi"
+     "text": "Öpka diffuziya siğimi kamayadi"
     },
     {
      "id": "q08-c44-10-b",
-     "text": "Miyada CO₂ töplanib, tomirlar torayadi"
+     "text": "Periferik kemoretseptorlar gipoksiyani sezmaydi"
     },
     {
      "id": "q08-c44-10-c",
-     "text": "Gipoksiya miya tomirlarini kengaytiradi, kapillyar bosimi ortib suyuqlik sizib çiqadi"
+     "text": "Respirator alkaloz va past PCO₂ markaziy kemoretseptorlarni susaytiradi"
     },
     {
      "id": "q08-c44-10-d",
-     "text": "Qon bosimi keskin pasayadi"
+     "text": "Nafas muşaklari tez çarçaydi"
     }
    ],
    "answerOptionId": "q08-c44-10-c",
-   "explanation": "Bunga VEGF va yalliğlaniş sitokinlari ham endoteliy ötkazuvçanligini oşirib hissa qöşişi mumkin.",
-   "difficulty": "hard",
+   "explanation": "Kuçli nafas CO₂ ni çiqarib yuboradi, pH oşadi va markaziy kemoretseptorlar tormozlanadi. Ventilyatsiya avval faqat ≈1,65 barobar oşadi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch44",
     "topicId": "08",
-    "blockId": "ch44-u29",
-    "printedPage": 522,
-    "pdfPage": 527,
-    "basis": "summary_uz"
+    "blockId": "ch44-o21",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-11",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "2–5 kun içida ventilyatsiyaning ≈5 barobar oşişiga nima imkon beradi?",
+   "options": [
+    {
+     "id": "q08-c44-11-a",
+     "text": "Alveola PCO₂ kötariladi"
+    },
+    {
+     "id": "q08-c44-11-b",
+     "text": "Buyraklar HCO₃⁻ ni çiqarib, pH ni normallaştiradi va markaziy tormoz yöqoladi"
+    },
+    {
+     "id": "q08-c44-11-c",
+     "text": "Periferik kemoretseptorlar sezgirligi yöqoladi"
+    },
+    {
+     "id": "q08-c44-11-d",
+     "text": "Eritrotsitlar soni 2 barobar oşadi"
+    }
+   ],
+   "answerOptionId": "q08-c44-11-b",
+   "explanation": "Buyrak bikarbonatni çiqaradi, miya-orqa miya suyuqligida ham bikarbonat kamayadi. Alkalozning tormozi yöqolib, gipoksiya signali töliq ta’sir qiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o21",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-12",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Atsetazolamid balandlikka moslaşuvni qanday tezlaştiradi?",
+   "options": [
+    {
+     "id": "q08-c44-12-a",
+     "text": "Gemoglobinning O₂ ga moyilligini oşiradi"
+    },
+    {
+     "id": "q08-c44-12-b",
+     "text": "Buyrak orqali bikarbonat çiqarilişini kuçaytiradi"
+    },
+    {
+     "id": "q08-c44-12-c",
+     "text": "Öpka tomirlarini toraytiradi"
+    },
+    {
+     "id": "q08-c44-12-d",
+     "text": "Eritropoetin ajralişini oşiradi"
+    }
+   ],
+   "answerOptionId": "q08-c44-12-b",
+   "explanation": "Atsetazolamid karboangidrazani töşadi va bikarbonat çiqarilişini tezlaştiradi; alkaloz tormozi tezroq yöqoladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o21",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-13",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Töliq moslaşgan odamda gematokrit örtaça qançagaça oşadi?",
+   "options": [
+    {
+     "id": "q08-c44-13-a",
+     "text": "≈60 %"
+    },
+    {
+     "id": "q08-c44-13-b",
+     "text": "≈75 %"
+    },
+    {
+     "id": "q08-c44-13-c",
+     "text": "≈45 %"
+    },
+    {
+     "id": "q08-c44-13-d",
+     "text": "≈50 %"
+    }
+   ],
+   "answerOptionId": "q08-c44-13-a",
+   "explanation": "Eritropoetin ta’sirida gematokrit 40–45 % dan ≈60 % gaça, gemoglobin 15 dan ≈20 g/dL gaça oşadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o21",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-14",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Moslaşuvda öpka diffuziya siğimi taxminan qança oşadi?",
+   "options": [
+    {
+     "id": "q08-c44-14-a",
+     "text": "≈3 barobar"
+    },
+    {
+     "id": "q08-c44-14-b",
+     "text": "≈5 barobar"
+    },
+    {
+     "id": "q08-c44-14-c",
+     "text": "≈1,2 barobar"
+    },
+    {
+     "id": "q08-c44-14-d",
+     "text": "Özgarmaydi"
+    }
+   ],
+   "answerOptionId": "q08-c44-14-a",
+   "explanation": "Öpka kapillyarlarida qon hajmi va öpka hajmi oşadi, öpka arteriyasidagi bosim yuqori qismlarni ham perfuziya qiladi — diffuziya siğimi ≈3 barobar oşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o21",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-15",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Gipoksiyada eritrotsitlarda 2,3-DFG köpayişining oqibati qaysi?",
+   "options": [
+    {
+     "id": "q08-c44-15-a",
+     "text": "Ventilyatsiya kuçayadi"
+    },
+    {
+     "id": "q08-c44-15-b",
+     "text": "Dissotsiatsiya egri çiziği öngga siljib, töqimalarga O₂ beriş osonlaşadi"
+    },
+    {
+     "id": "q08-c44-15-c",
+     "text": "Egri çiziq çapga siljib, öpkada O₂ birikişi kuçayadi"
+    },
+    {
+     "id": "q08-c44-15-d",
+     "text": "Gemoglobin miqdori oşadi"
+    }
+   ],
+   "answerOptionId": "q08-c44-15-b",
+   "explanation": "2,3-DFG gemoglobinning O₂ ga moyilligini kamaytiradi. Töqimada kislorod oson beriladi, lekin öpkada birikiş biroz qiyinlaşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o21",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-16",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Kislorod yetarli bölganda HIF-α bilan nima yuz beradi?",
+   "options": [
+    {
+     "id": "q08-c44-16-a",
+     "text": "Mitoxondriyada töplanadi"
+    },
+    {
+     "id": "q08-c44-16-b",
+     "text": "Prolil gidroksilaza uni gidroksillaydi, VHL taniydi va u parçalanadi"
+    },
+    {
+     "id": "q08-c44-16-c",
+     "text": "Eritropoetin genini faollaştiradi"
+    },
+    {
+     "id": "q08-c44-16-d",
+     "text": "HIF-β bilan birikib yadroga kiradi"
+    }
+   ],
+   "answerOptionId": "q08-c44-16-b",
+   "explanation": "PHD fermentiga kislorod kerak. Kislorod bor bölganda HIF-α gidroksillanadi va VHL orqali proteasomada parçalanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o38",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-17",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Quyidagi genlardan qaysi biri HIF tomonidan faollaştirilmaydi?",
+   "options": [
+    {
+     "id": "q08-c44-17-a",
+     "text": "Glikoliz fermentlari"
+    },
+    {
+     "id": "q08-c44-17-b",
+     "text": "Eritropoetin"
+    },
+    {
+     "id": "q08-c44-17-c",
+     "text": "Insulin"
+    },
+    {
+     "id": "q08-c44-17-d",
+     "text": "VEGF"
+    }
+   ],
+   "answerOptionId": "q08-c44-17-c",
+   "explanation": "HIF gipoksiyaga moslaşuv genlarini — VEGF, eritropoetin, glikoliz fermentlari, NO sintaza va mitoxondriya genlarini faollaştiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o38",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-18",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Baland toğda tuğilgan odamlarning qaysi xususiyati töğri?",
+   "options": [
+    {
+     "id": "q08-c44-18-a",
+     "text": "Gemoglobini kam, lekin moyilligi yuqori"
+    },
+    {
+     "id": "q08-c44-18-b",
+     "text": "Arterial PO₂ dengiz sathidagiday ≈100"
+    },
+    {
+     "id": "q08-c44-18-c",
+     "text": "Kökrak qafasi va yuragi kiçik"
+    },
+    {
+     "id": "q08-c44-18-d",
+     "text": "Arterial PO₂ past bölsa ham qonidagi O₂ miqdori pastlik odamnikidan köp"
+    }
+   ],
+   "answerOptionId": "q08-c44-18-d",
+   "explanation": "Gemoglobin köp bölgani uçun arterial PO₂ ≈40 bölsa ham O₂ miqdori yuqori. Kökrak qafasi va yuragi (ayniqsa öng qismi) katta.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-19",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Baland joyda maksimal iş qobiliyati toğda tuğilgan odamda taxminan qança (dengiz sathiga nisbatan)?",
+   "options": [
+    {
+     "id": "q08-c44-19-a",
+     "text": "87 %"
+    },
+    {
+     "id": "q08-c44-19-b",
+     "text": "50 %"
+    },
+    {
+     "id": "q08-c44-19-c",
+     "text": "68 %"
+    },
+    {
+     "id": "q08-c44-19-d",
+     "text": "100 %"
+    }
+   ],
+   "answerOptionId": "q08-c44-19-a",
+   "explanation": "Moslaşmagan — 50 %, 2 oy moslaşgan — 68 %, toğda tuğilgan — 87 %.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-20",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Yuqori balandlik öpka şişining asosiy mexanizmi qaysi?",
+   "options": [
+    {
+     "id": "q08-c44-20-a",
+     "text": "Öpka kapillyarlarining kengayişi va eritrotsitlar kamayişi"
+    },
+    {
+     "id": "q08-c44-20-b",
+     "text": "Bakterial infeksiya"
+    },
+    {
+     "id": "q08-c44-20-c",
+     "text": "Plevra böşliğida bosimning musbat bölişi"
+    },
+    {
+     "id": "q08-c44-20-d",
+     "text": "Gipoksik vazokonstriksiyaning notekisligi — ortiqça qon olgan sohalarda kapillyar bosimi oşadi"
+    }
+   ],
+   "answerOptionId": "q08-c44-20-d",
+   "explanation": "Ba’zi sohalarda arteriolalar kuçli torayadi, qon qolgan sohalarga katta bosim bilan oqadi va suyuqlik alveolalarga çiqadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-21",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Ötkir toğ kasalligining asoratlarida eng samarali davo qaysi?",
+   "options": [
+    {
+     "id": "q08-c44-21-a",
+     "text": "Faqat antibiotiklar"
+    },
+    {
+     "id": "q08-c44-21-b",
+     "text": "Faqat jismoniy maşq"
+    },
+    {
+     "id": "q08-c44-21-c",
+     "text": "Suyuqlikni köp içiş va yuqoriroq çiqiş"
+    },
+    {
+     "id": "q08-c44-21-d",
+     "text": "Kislorod beriş va pastga tuşiriş"
+    }
+   ],
+   "answerOptionId": "q08-c44-21-d",
+   "explanation": "Kislorod va pastga tuşiş odatda bir neça soat içida yordam beradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-22",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Surunkali toğ kasalligi uçun qaysi belgi xos emas?",
+   "options": [
+    {
+     "id": "q08-c44-22-a",
+     "text": "Qon qovuşoqligining oşişi"
+    },
+    {
+     "id": "q08-c44-22-b",
+     "text": "Yurak öng qismining kattalaşişi"
+    },
+    {
+     "id": "q08-c44-22-c",
+     "text": "Gematokritning pasayişi"
+    },
+    {
+     "id": "q08-c44-22-d",
+     "text": "Öpka arteriyasida bosimning oşişi"
+    }
+   ],
+   "answerOptionId": "q08-c44-22-c",
+   "explanation": "Surunkali toğ kasalligida eritrotsitlar massasi va gematokrit juda yuqori, qon quyuq, öpka gipertenziyasi va öng qorinça kattalaşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o61",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-23",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Musbat G (+Gz) da qon qayerga töplanadi?",
+   "options": [
+    {
+     "id": "q08-c44-23-a",
+     "text": "Yurak böşliqlariga"
+    },
+    {
+     "id": "q08-c44-23-b",
+     "text": "Öpka kapillyarlariga"
+    },
+    {
+     "id": "q08-c44-23-c",
+     "text": "Qorin va oyoq venalariga"
+    },
+    {
+     "id": "q08-c44-23-d",
+     "text": "Miya tomirlariga"
+    }
+   ],
+   "answerOptionId": "q08-c44-23-c",
+   "explanation": "+Gz qonni boşdan oyoqlar tomon itaradi; venoz qaytiş va yurak çiqarişi kamayadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-24",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Odatda qaysi G kuçida \"blackout\" — körişning yöqolişi yuz beradi?",
+   "options": [
+    {
+     "id": "q08-c44-24-a",
+     "text": "10–12 G"
+    },
+    {
+     "id": "q08-c44-24-b",
+     "text": "−4…−5 G"
+    },
+    {
+     "id": "q08-c44-24-c",
+     "text": "1–2 G"
+    },
+    {
+     "id": "q08-c44-24-d",
+     "text": "4–6 G"
+    }
+   ],
+   "answerOptionId": "q08-c44-24-d",
+   "explanation": "4–6 G da bir neça soniya içida miyaga qon yetmay körişi yöqoladi. −4…−5 G da esa \"redout\" böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-25",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Manfiy G da miya tomirlari nima uçun yorilmaydi?",
+   "options": [
+    {
+     "id": "q08-c44-25-a",
+     "text": "Miya tomirlari torayib, qon kirmaydi"
+    },
+    {
+     "id": "q08-c44-25-b",
+     "text": "Miya-orqa miya suyuqligi ham bir xil kuç bilan bosilib, tomirlarni taşqaridan qöllaydi"
+    },
+    {
+     "id": "q08-c44-25-c",
+     "text": "Baroreseptor refleksi bosimni darhol normallaştiradi"
+    },
+    {
+     "id": "q08-c44-25-d",
+     "text": "Manfiy G da miya tomirlarida bosim pasayadi"
+    }
+   ],
+   "answerOptionId": "q08-c44-25-b",
+   "explanation": "Kalla içidagi suyuqlik ham ayni kuç ta’sirida bosim oladi va tomir devorining ikki tomonidagi bosim farqi katta bölmaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-26",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Anti-G kostyumining ta’sir mexanizmi qaysi?",
+   "options": [
+    {
+     "id": "q08-c44-26-a",
+     "text": "Qorin va oyoqlarni siqib, qonning pastga töplanişiga yöl qöymaydi"
+    },
+    {
+     "id": "q08-c44-26-b",
+     "text": "Qonni suyultiradi"
+    },
+    {
+     "id": "q08-c44-26-c",
+     "text": "Boşga qöşimça kislorod beradi"
+    },
+    {
+     "id": "q08-c44-26-d",
+     "text": "Tanani sovutib, metabolizmni kamaytiradi"
+    }
+   ],
+   "answerOptionId": "q08-c44-26-a",
+   "explanation": "G kuçi oşganda kostyum avtomatik ravişda qorin va oyoqlarni siqadi, venoz qaytiş saqlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-27",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Kosmik kema uçirilganda kosmonavt nima uçun yarim yotgan holatda böladi?",
+   "options": [
+    {
+     "id": "q08-c44-27-a",
+     "text": "Bu vaznsizlikka tayyorlaydi"
+    },
+    {
+     "id": "q08-c44-27-b",
+     "text": "Tezlaniş kuçi şu holatda kamayadi"
+    },
+    {
+     "id": "q08-c44-27-c",
+     "text": "Tezlaniş kuçi kökrak orqali ta’sir qilib, qon boşdan oyoqqa siljimaydi"
+    },
+    {
+     "id": "q08-c44-27-d",
+     "text": "Bu holatda nafas oliş yengil"
+    }
+   ],
+   "answerOptionId": "q08-c44-27-c",
+   "explanation": "Kuç tana böylab emas, kökrakdan orqaga ta’sir qilsa, qon oyoqqa tuşmaydi va 8–9 G ga bardoş beriş mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o83",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-28",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Vaznsizlikda dastlabki 2–5 kunda kosmonavtlarning taxminan qança qismida harakat kasalligi kuzatiladi?",
+   "options": [
+    {
+     "id": "q08-c44-28-a",
+     "text": "≈50 %"
+    },
+    {
+     "id": "q08-c44-28-b",
+     "text": "≈5 %"
+    },
+    {
+     "id": "q08-c44-28-c",
+     "text": "≈20 %"
+    },
+    {
+     "id": "q08-c44-28-d",
+     "text": "≈90 %"
+    }
+   ],
+   "answerOptionId": "q08-c44-28-a",
+   "explanation": "Taxminan yarmida könğil ayniş va qusiş böladi; sababi — vestibulyar apparat va köz signallarining mos kelmasligi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o93",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-29",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Vaznsizlikda plazma hajmi nima uçun kamayadi?",
+   "options": [
+    {
+     "id": "q08-c44-29-a",
+     "text": "Terlaş kuçayadi"
+    },
+    {
+     "id": "q08-c44-29-b",
+     "text": "Eritrotsitlar plazmani yutadi"
+    },
+    {
+     "id": "q08-c44-29-c",
+     "text": "Suv içiş imkoni bölmaydi"
+    },
+    {
+     "id": "q08-c44-29-d",
+     "text": "Suyuqlik kökrak va boşga siljiydi, organizm buni ortiqça hajm deb qabul qilib buyrak orqali çiqaradi"
+    }
+   ],
+   "answerOptionId": "q08-c44-29-d",
+   "explanation": "Oğirlik kuçi bölmaganda qon yuqoriga siljiydi; yurakka ortiqça qon keladi va buyraklar suv hamda tuzni köproq çiqaradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o93",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c44-30",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch44",
+   "stem": "Uzoq vaznsizlikning oqibati emas:",
+   "options": [
+    {
+     "id": "q08-c44-30-a",
+     "text": "Maksimal yurak çiqarişining pasayişi"
+    },
+    {
+     "id": "q08-c44-30-b",
+     "text": "Suyakdan kalsiy yöqotiş"
+    },
+    {
+     "id": "q08-c44-30-c",
+     "text": "Muşak atrofiyasi"
+    },
+    {
+     "id": "q08-c44-30-d",
+     "text": "Eritrotsitlar massasining oşişi"
+    }
+   ],
+   "answerOptionId": "q08-c44-30-d",
+   "explanation": "Vaznsizlikda eritrotsitlar massasi kamayadi; muşak va suyak yöqoladi, yurak çiqarişi pasayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch44",
+    "topicId": "08",
+    "blockId": "ch44-o93",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c45-01",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch45",
-   "stem": "Dengiz suvining qança çuqurligi qöşimça 1 atm bosim beradi?",
+   "stem": "Dengiz suvida har neça metr çuqurlik bosimga taxminan 1 atmosfera qöşadi?",
    "options": [
     {
      "id": "q08-c45-01-a",
-     "text": "10 fut (3 m)"
+     "text": "33 m"
     },
     {
      "id": "q08-c45-01-b",
-     "text": "33 fut (10,1 m)"
+     "text": "10 m"
     },
     {
      "id": "q08-c45-01-c",
-     "text": "1 fut (0,3 m)"
+     "text": "100 m"
     },
     {
      "id": "q08-c45-01-d",
-     "text": "100 fut (30,5 m)"
+     "text": "1 m"
     }
    ],
    "answerOptionId": "q08-c45-01-b",
-   "explanation": "Har 33 fut (10,1 m) 1 atm qöşadi: 33 futda 2 atm, 100 futda 4 atm.",
+   "explanation": "Har 10 m çuqurlik +1 atm: 10 m da 2 atm, 30 m da 4 atm.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch45",
     "topicId": "08",
-    "blockId": "ch45-u5",
-    "printedPage": 530,
-    "pdfPage": 535,
-    "basis": "summary_uz"
+    "blockId": "ch45-o3",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c45-02",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch45",
-   "stem": "Boyl qonuniga köra dengiz sathidagi 1 l havo 33 fut çuqurlikda qanday hajmga ega böladi?",
+   "stem": "Dengiz sathida 1 L bölgan havo 30 m çuqurlikda qança hajm egallaydi?",
    "options": [
     {
      "id": "q08-c45-02-a",
-     "text": "2 l"
+     "text": "⅓ L"
     },
     {
      "id": "q08-c45-02-b",
-     "text": "1 l"
+     "text": "⅒ L"
     },
     {
      "id": "q08-c45-02-c",
-     "text": "½ l"
+     "text": "¼ L"
     },
     {
      "id": "q08-c45-02-d",
-     "text": "¼ l"
+     "text": "½ L"
     }
    ],
    "answerOptionId": "q08-c45-02-c",
-   "explanation": "Gaz hajmi bosimga teskari proporsional: 33 futda (2 atm) ½ l, 100 futda (4 atm) ¼ l.",
+   "explanation": "30 m da bosim 4 atm; Boyl qonuni böyiça hajm 4 barobar kiçrayadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch45",
     "topicId": "08",
-    "blockId": "ch45-u7",
-    "printedPage": 530,
-    "pdfPage": 535,
-    "basis": "summary_uz"
+    "blockId": "ch45-o3",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c45-03",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch45",
-   "stem": "Azot narkozining mexanizmi nima?",
+   "stem": "90 m çuqurlikda bosim taxminan qança?",
    "options": [
     {
      "id": "q08-c45-03-a",
-     "text": "Azot gemoglobin bilan boğlanadi"
+     "text": "9 atm"
     },
     {
      "id": "q08-c45-03-b",
-     "text": "Azot nafas markazini qözğatadi"
+     "text": "30 atm"
     },
     {
      "id": "q08-c45-03-c",
-     "text": "Azot qonda pufakçalar hosil qiladi"
+     "text": "4 atm"
     },
     {
      "id": "q08-c45-03-d",
-     "text": "Azot neyron membranalari yoğlarida eriydi va qözğaluvçanlikni kamaytiradi"
+     "text": "10 atm"
     }
    ],
    "answerOptionId": "q08-c45-03-d",
-   "explanation": "Azot boşqa gaz anestetiklar kabi ta’sir qiladi; belgilari alkogol mastligiga öxşaydi (\"çuqurlik zavqi\").",
-   "difficulty": "medium",
+   "explanation": "90 m suv ustuni 9 atm qöşadi, ustiga 1 atm atmosfera bosimi — jami 10 atm.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch45",
     "topicId": "08",
-    "blockId": "ch45-u11",
-    "printedPage": 530,
-    "pdfPage": 535,
-    "basis": "summary_uz"
+    "blockId": "ch45-o3",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c45-04",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch45",
-   "stem": "Azot narkozining yengil belgilari taxminan qaysi çuqurlikda boşlanadi?",
+   "stem": "Azot narkozi taxminan qaysi çuqurlikdan boşlanadi?",
    "options": [
     {
      "id": "q08-c45-04-a",
-     "text": "~33 fut"
+     "text": "≈76 m"
     },
     {
      "id": "q08-c45-04-b",
-     "text": "~1000 fut"
+     "text": "≈150 m"
     },
     {
      "id": "q08-c45-04-c",
-     "text": "~120 fut"
+     "text": "≈37 m"
     },
     {
      "id": "q08-c45-04-d",
-     "text": "~10 fut"
+     "text": "≈10 m"
     }
    ],
    "answerOptionId": "q08-c45-04-c",
-   "explanation": "~120 futda yengil narkoz; 150–200 futda uyquçanlik; 200–250 futda kuç keskin kamayadi.",
+   "explanation": "≈37 m dan xuşçaqçaqlik, 46–61 m da uyquçanlik, 61–76 m da kuçsizlik, 76 m dan çuqurda iş qobiliyati yöqoladi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch45",
     "topicId": "08",
-    "blockId": "ch45-u10",
-    "printedPage": 530,
-    "pdfPage": 535,
-    "basis": "summary_uz"
+    "blockId": "ch45-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c45-05",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch45",
-   "stem": "4 atm bosimdagi toza O₂ bilan nafas olinganda 30–60 daqiqa içida qanday xavfli holat yuz beradi?",
+   "stem": "Azot narkozining mexanizmi qaysi?",
    "options": [
     {
      "id": "q08-c45-05-a",
-     "text": "Dekompressiya kasalligi"
+     "text": "Azot gemoglobinga birikib, O₂ taşilişini töşadi"
     },
     {
      "id": "q08-c45-05-b",
-     "text": "Miya tutqanoqlari, keyin koma"
+     "text": "Azot neyron membranalari lipidlarida erib, qözğaluvçanlikni kamaytiradi"
     },
     {
      "id": "q08-c45-05-c",
-     "text": "Azot narkozi"
+     "text": "Azot pufakçalari miya tomirlarini töşadi"
     },
     {
      "id": "q08-c45-05-d",
-     "text": "Gipoksiya"
+     "text": "Azot CO₂ çiqarilişini töxtatadi"
     }
    ],
    "answerOptionId": "q08-c45-05-b",
-   "explanation": "O₂ toksikligi: tutqanoq köpinça ogohlantirişsiz boşlanadi; jismoniy iş sezgirlikni oşiradi.",
+   "explanation": "Azot boşqa narkoz gazlari kabi lipidlarda yaxşi eriydi va ta’siri alkogol mastligiga öxşaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch45",
     "topicId": "08",
-    "blockId": "ch45-u16",
-    "printedPage": 530,
-    "pdfPage": 535,
-    "basis": "summary_uz"
+    "blockId": "ch45-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c45-06",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch45",
-   "stem": "O₂ toksikligining asosiy mexanizmi nima?",
+   "stem": "4 atmosfera toza kislorod bilan nafas olinganda köp odamlarda qança vaqtda tutqanoq va koma rivojlanadi?",
    "options": [
     {
      "id": "q08-c45-06-a",
-     "text": "O₂ gemoglobinni parçalaydi"
+     "text": "1–2 daqiqada"
     },
     {
      "id": "q08-c45-06-b",
-     "text": "Erkin radikallar (superoksid, H₂O₂) membrana lipidlari va fermentlarni oksidlaydi"
+     "text": "30–60 daqiqada"
     },
     {
      "id": "q08-c45-06-c",
-     "text": "O₂ qonda pufakça hosil qiladi"
+     "text": "3–4 kunda"
     },
     {
      "id": "q08-c45-06-d",
-     "text": "O₂ azot bilan zaharli birikma hosil qiladi"
+     "text": "12 soatda"
     }
    ],
    "answerOptionId": "q08-c45-06-b",
-   "explanation": "Yuqori PO₂ da radikallar fermentlar quvvatidan oşib ketadi; lipidlarga boy nerv töqimasi eng sezgir.",
+   "explanation": "PO₂ ≈3040 mm sim. ust. da 30–60 daqiqa içida tutqanoq va koma boşlanadi; jismoniy zöriqiş xavfni oşiradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch45",
     "topicId": "08",
-    "blockId": "ch45-u17",
-    "printedPage": 530,
-    "pdfPage": 535,
-    "basis": "summary_uz"
+    "blockId": "ch45-o15",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c45-07",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch45",
-   "stem": "1 atm toza O₂ bilan uzoq nafas olinganda ~12 soatdan keyin qaysi a’zo zararlanadi?",
+   "stem": "Juda yuqori arterial PO₂ da töqima PO₂ nima uçun keskin oşadi?",
    "options": [
     {
      "id": "q08-c45-07-a",
-     "text": "Jigar"
+     "text": "Kapillyarlar kengayadi"
     },
     {
      "id": "q08-c45-07-b",
-     "text": "Miya"
+     "text": "Gemoglobin O₂ ga moyilligini yöqotadi"
     },
     {
      "id": "q08-c45-07-c",
-     "text": "Öpka (dimlaniş, şiş, atelektaz)"
+     "text": "Plazmadagi erigan O₂ töqima talabini qoplaydi va gemoglobin \"bufer\" vazifasini bajarmay qoladi"
     },
     {
      "id": "q08-c45-07-d",
-     "text": "Buyrak"
+     "text": "Töqimalar kislorod iste’molini töxtatadi"
     }
    ],
    "answerOptionId": "q08-c45-07-c",
-   "explanation": "Öpka havo böşliqlari yuqori PO₂ ga bevosita duç keladi; boşqa töqimalarga O₂ Hb buferi tufayli normal bosimda yetadi.",
-   "difficulty": "medium",
+   "explanation": "Odatda gemoglobin töqima PO₂ sini 20–60 oraliğida uşlab turadi. PO₂ ≈3000 da plazmada ≈9 mL/100 mL erigan O₂ bor, gemoglobin O₂ ni bermaydi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch45",
     "topicId": "08",
-    "blockId": "ch45-u20",
-    "printedPage": 530,
-    "pdfPage": 535,
-    "basis": "summary_uz"
+    "blockId": "ch45-o15",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c45-08",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch45",
-   "stem": "Şönğin uskunasida CO₂ töplanib alveolyar PCO₂ 80 mm Hg dan oşsa nima böladi?",
+   "stem": "Kislorod zaharlanişida asosiy zararni nima beradi?",
    "options": [
     {
      "id": "q08-c45-08-a",
-     "text": "Ventilyatsiya çeksiz oşib, holat kompensatsiyalanadi"
+     "text": "Kislorod gemoglobinni parçalaydi"
     },
     {
      "id": "q08-c45-08-b",
-     "text": "Faqat azot narkozi kuçayadi"
+     "text": "Kislorod pufakçalari tomirlarni töşadi"
     },
     {
      "id": "q08-c45-08-c",
-     "text": "Heç qanday özgariş bölmaydi"
+     "text": "Kislorod CO₂ bilan birikib kislota hosil qiladi"
     },
     {
      "id": "q08-c45-08-d",
-     "text": "Nafas markazi tormozlanadi — nafas yetişmovçiligi, atsidoz, narkoz"
+     "text": "Superoksid va boşqa erkin radikallar membrana lipidlarini oksidlaydi"
     }
    ],
    "answerOptionId": "q08-c45-08-d",
-   "explanation": "80 mm Hg gaça minutlik hajm 8–11 marta ortib kompensatsiya qiladi; undan yuqorida nafas markazi qözğaliş örniga tormozlanadi.",
-   "difficulty": "hard",
+   "explanation": "Yuqori PO₂ da radikallar şunça köp hosil böladiki, superoksid dismutaza, katalaza va peroksidazalar ularni parçalay olmaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch45",
     "topicId": "08",
-    "blockId": "ch45-u22",
-    "printedPage": 530,
-    "pdfPage": 535,
-    "basis": "summary_uz"
+    "blockId": "ch45-o15",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c45-09",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch45",
-   "stem": "Azot tanada qaysi muhitda suvdagidan 5 marta yaxşi eriydi?",
+   "stem": "Kislorod zaharlanişiga eng sezgir töqima qaysi?",
    "options": [
     {
      "id": "q08-c45-09-a",
-     "text": "Qon plazmasida"
+     "text": "Suyak"
     },
     {
      "id": "q08-c45-09-b",
-     "text": "Likvorda"
+     "text": "Teri"
     },
     {
      "id": "q08-c45-09-c",
-     "text": "Yoğda"
+     "text": "Nerv töqimasi"
     },
     {
      "id": "q08-c45-09-d",
-     "text": "Suyakda"
+     "text": "Muşak"
     }
    ],
    "answerOptionId": "q08-c45-09-c",
-   "explanation": "Dengiz sathida tanada ~1 l N₂ erigan, köproği yoğda; şuning uçun yoğ töqimasi töyinişi soatlab davom etadi.",
-   "difficulty": "medium",
+   "explanation": "Nerv töqimasida lipid köp, şuning uçun zaharlanişning birinçi belgilari miyadan keladi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch45",
     "topicId": "08",
-    "blockId": "ch45-u25",
-    "printedPage": 530,
-    "pdfPage": 535,
-    "basis": "summary_uz"
+    "blockId": "ch45-o15",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q08-c45-10",
-   "version": 1,
+   "version": 2,
    "topicId": "08",
    "lessonId": "ch45",
-   "stem": "Dekompressiya kasalligida pufakçalar nima sababdan hosil böladi?",
+   "stem": "Taxminan 1 atm toza O₂ bilan ≈12 soat nafas olinsa, qaysi a’zo zararlanadi?",
    "options": [
     {
      "id": "q08-c45-10-a",
-     "text": "CO₂ qonda töplanib pufakça beradi"
+     "text": "Jigar"
     },
     {
      "id": "q08-c45-10-b",
-     "text": "Suv buği bosimi keskin oşadi"
+     "text": "Yurak klapanlari"
     },
     {
      "id": "q08-c45-10-c",
-     "text": "Tez kötarilganda töqimalardagi umumiy gaz bosimi taşqi bosimdan oşib, erigan azot pufakça hosil qiladi"
+     "text": "Öpka — havo yöllari şişi, öpka şişi, atelektaz"
     },
     {
      "id": "q08-c45-10-d",
-     "text": "O₂ töqimalarda pufakça hosil qiladi"
+     "text": "Buyrak"
     }
    ],
    "answerOptionId": "q08-c45-10-c",
-   "explanation": "Çuqurlikdan tösatdan çiqilganda töqimadagi gaz bosimi (~4065 mm Hg, 97% N₂) taşqi 760 mm Hg dan ança yuqori böladi.",
-   "difficulty": "hard",
+   "explanation": "Öpka yuqori PO₂ ga bevosita duç keladi va boşqa töqimalardan oldin zararlanadi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch45",
     "topicId": "08",
-    "blockId": "ch45-u32",
-    "printedPage": 530,
-    "pdfPage": 535,
-    "basis": "summary_uz"
+    "blockId": "ch45-o15",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-11",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "Şönğuvçida CO₂ töplanişining asosiy sababi qaysi?",
+   "options": [
+    {
+     "id": "q08-c45-11-a",
+     "text": "Çuqurlikning özi alveola PCO₂ ni oşiradi"
+    },
+    {
+     "id": "q08-c45-11-b",
+     "text": "Azot CO₂ ni siqib çiqaradi"
+    },
+    {
+     "id": "q08-c45-11-c",
+     "text": "CO₂ ni qayta nafasga oliş (apparat yoki katta ölik böşliqli niqob)"
+    },
+    {
+     "id": "q08-c45-11-d",
+     "text": "Yuqori bosimda CO₂ köp hosil böladi"
+    }
+   ],
+   "answerOptionId": "q08-c45-11-c",
+   "explanation": "Çuqurlik alveola PCO₂ ni özgartirmaydi; CO₂ faqat qayta nafasga olinsa töplanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-12",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "Alveola PCO₂ ≈80 mm sim. ust. dan oşsa nafas qanday özgaradi?",
+   "options": [
+    {
+     "id": "q08-c45-12-a",
+     "text": "Faqat yurak urişi tezlaşadi"
+    },
+    {
+     "id": "q08-c45-12-b",
+     "text": "Nafas markazi susayadi — nafas kamayadi, letargiya va narkoz rivojlanadi"
+    },
+    {
+     "id": "q08-c45-12-c",
+     "text": "Hiç narsa özgarmaydi"
+    },
+    {
+     "id": "q08-c45-12-d",
+     "text": "Ventilyatsiya yana 10 barobar oşadi"
+    }
+   ],
+   "answerOptionId": "q08-c45-12-b",
+   "explanation": "80 gaça ventilyatsiya 8–11 barobar oşadi, undan yuqorida esa CO₂ nafas markazini susaytiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-13",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "Dekompressiya kasalligiga qaysi gaz sabab böladi?",
+   "options": [
+    {
+     "id": "q08-c45-13-a",
+     "text": "Azot"
+    },
+    {
+     "id": "q08-c45-13-b",
+     "text": "Suv buği"
+    },
+    {
+     "id": "q08-c45-13-c",
+     "text": "Kislorod"
+    },
+    {
+     "id": "q08-c45-13-d",
+     "text": "Karbonat angidrid"
+    }
+   ],
+   "answerOptionId": "q08-c45-13-a",
+   "explanation": "Çuqurlikda töqimalarda köp azot eriydi; tez çiqilganda u pufakçalar hosil qiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o31",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-14",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "Dekompressiya kasalligining eng köp uçraydigan belgisi qaysi?",
+   "options": [
+    {
+     "id": "q08-c45-14-a",
+     "text": "Böğim va muşaklarda oğriq (\"bends\") — 85–90 %"
+    },
+    {
+     "id": "q08-c45-14-b",
+     "text": "Öpka şişi (\"chokes\") — 30 %"
+    },
+    {
+     "id": "q08-c45-14-c",
+     "text": "Teri qiçişi — 90 %"
+    },
+    {
+     "id": "q08-c45-14-d",
+     "text": "Falaj — 50 %"
+    }
+   ],
+   "answerOptionId": "q08-c45-14-a",
+   "explanation": "Bends 85–90 %, nerv tizimi belgilari 5–10 %, öpka (\"chokes\") ≈2 %.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o31",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-15",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "Nima uçun azot yoğ töqimasidan sekin çiqadi?",
+   "options": [
+    {
+     "id": "q08-c45-15-a",
+     "text": "Azot yoğda pufakçalar hosil qiladi"
+    },
+    {
+     "id": "q08-c45-15-b",
+     "text": "Yoğ töqimasida kapillyarlar yöq"
+    },
+    {
+     "id": "q08-c45-15-c",
+     "text": "Yoğda azot kimyoviy birikadi"
+    },
+    {
+     "id": "q08-c45-15-d",
+     "text": "Yoğda azot ≈5 barobar köp eriydi, qon oqimi esa kam"
+    }
+   ],
+   "answerOptionId": "q08-c45-15-d",
+   "explanation": "Suvli töqimalar bir soatdan kam vaqtda muvozanatga keladi, yoğ esa köp azot tutgani va kam qon olgani uçun soatlar talab qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o31",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-16",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "Dekompressiya kasalligining asosiy davosi qaysi?",
+   "options": [
+    {
+     "id": "q08-c45-16-a",
+     "text": "Antibiotiklar"
+    },
+    {
+     "id": "q08-c45-16-b",
+     "text": "Darhol yuqori balandlikka olib çiqiş"
+    },
+    {
+     "id": "q08-c45-16-c",
+     "text": "Bosim kamerasida rekompressiya va sekin dekompressiya"
+    },
+    {
+     "id": "q08-c45-16-d",
+     "text": "Diuretiklar"
+    }
+   ],
+   "answerOptionId": "q08-c45-16-c",
+   "explanation": "Bosim oşirilsa pufakçalar yana eriydi, keyin bosim soatlar davomida sekin pasaytiriladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o31",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-17",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "Çuqur şönğişda azot örniga geliy işlatilişining sababi emas:",
+   "options": [
+    {
+     "id": "q08-c45-17-a",
+     "text": "Geliy qonda azotdan köp eriydi"
+    },
+    {
+     "id": "q08-c45-17-b",
+     "text": "Töqimalardan tezroq çiqadi"
+    },
+    {
+     "id": "q08-c45-17-c",
+     "text": "Narkotik ta’siri ≈5 barobar kam"
+    },
+    {
+     "id": "q08-c45-17-d",
+     "text": "Zinçligi ≈7 barobar kam, nafas yengil"
+    }
+   ],
+   "answerOptionId": "q08-c45-17-a",
+   "explanation": "Geliy aksinça ≈2 barobar kam eriydi va tezroq çiqadi — bu dekompressiyani osonlaştiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o43",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-18",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "22 atm bosimda aralaşmada qança kislorod bölsa, PO₂ dengiz sathidagi havodagiday böladi?",
+   "options": [
+    {
+     "id": "q08-c45-18-a",
+     "text": "≈21 %"
+    },
+    {
+     "id": "q08-c45-18-b",
+     "text": "≈10 %"
+    },
+    {
+     "id": "q08-c45-18-c",
+     "text": "≈1 %"
+    },
+    {
+     "id": "q08-c45-18-d",
+     "text": "≈50 %"
+    }
+   ],
+   "answerOptionId": "q08-c45-18-c",
+   "explanation": "22 × 0,01 = 0,22 atm — dengiz sathidagi havo PO₂ siga teng.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o43",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-19",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "SCUBA ning talab klapani qanday vazifani bajaradi?",
+   "options": [
+    {
+     "id": "q08-c45-19-a",
+     "text": "Nafas olganda havoni ayni çuqurlikdagi suv bosimiga teng bosimda beradi"
+    },
+    {
+     "id": "q08-c45-19-b",
+     "text": "Ballondagi havoni isitadi"
+    },
+    {
+     "id": "q08-c45-19-c",
+     "text": "CO₂ ni yutadi"
+    },
+    {
+     "id": "q08-c45-19-d",
+     "text": "Çiqarilgan havoni qayta tozalaydi"
+    }
+   ],
+   "answerOptionId": "q08-c45-19-a",
+   "explanation": "Oçiq zanjirli tizimda talab klapani nafas olganda oçiladi, çiqarilgan havo esa suvga ketadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-20",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "Suv osti kemasidan apparatsiz çiqayotganda eng muhim qoida qaysi?",
+   "options": [
+    {
+     "id": "q08-c45-20-a",
+     "text": "Iloji boriça tez nafas oliş"
+    },
+    {
+     "id": "q08-c45-20-b",
+     "text": "Har 10 m da töxtab nafas oliş"
+    },
+    {
+     "id": "q08-c45-20-c",
+     "text": "Çiqiş davomida doimo nafas çiqarib boriş"
+    },
+    {
+     "id": "q08-c45-20-d",
+     "text": "Nafasni oxirigaça uşlab turiş"
+    }
+   ],
+   "answerOptionId": "q08-c45-20-c",
+   "explanation": "Bosim pasaygan sari öpkadagi havo kengayadi; nafas uşlansa alveolalar yoriladi va havo emboliyasi rivojlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o53",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-21",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "Giperbarik kislorod gazli gangrenada nima uçun samarali?",
+   "options": [
+    {
+     "id": "q08-c45-21-a",
+     "text": "Klostridiyalar PO₂ ≈70 mm sim. ust. dan yuqorida ösa olmaydi"
+    },
+    {
+     "id": "q08-c45-21-b",
+     "text": "Kislorod antibiotik ta’sirini kuçaytiradi"
+    },
+    {
+     "id": "q08-c45-21-c",
+     "text": "Bosim bakteriyalarni mexanik ezadi"
+    },
+    {
+     "id": "q08-c45-21-d",
+     "text": "Kislorod toksinlarni neytrallaydi"
+    }
+   ],
+   "answerOptionId": "q08-c45-21-a",
+   "explanation": "Gazli gangrena qözğatuvçilari anaerob klostridiyalar; yuqori PO₂ ularning ösişini töxtatadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o57",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q08-c45-22",
+   "version": 2,
+   "topicId": "08",
+   "lessonId": "ch45",
+   "stem": "Giperbarik kislorod terapiyasi odatda qança bosimda ötkaziladi?",
+   "options": [
+    {
+     "id": "q08-c45-22-a",
+     "text": "2–3 atm"
+    },
+    {
+     "id": "q08-c45-22-b",
+     "text": "22 atm"
+    },
+    {
+     "id": "q08-c45-22-c",
+     "text": "10 atm"
+    },
+    {
+     "id": "q08-c45-22-d",
+     "text": "0,5 atm"
+    }
+   ],
+   "answerOptionId": "q08-c45-22-a",
+   "explanation": "Bosim kamerasida 2–3 atm toza kislorod beriladi; qonda erigan O₂ keskin oşadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch45",
+    "topicId": "08",
+    "blockId": "ch45-o57",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   }

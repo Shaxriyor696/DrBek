@@ -82,18 +82,22 @@ async function main() {
     console.log(`snapshots: ${topics.topics.length} topics, ${lessons.length} lessons, ${search.length} search rows, ${qs.length} questions`);
   } finally { srv.kill(); rm(tmpDb); }
 
-  // figures: one JSON pack per chapter {imageId: dataURL}, re-encoded to keep the pack small
+  // figures: one JSON pack per chapter {imageId: dataURL}. Files up to 2200 px wide are copied
+  // byte-for-byte (re-encoding blurred the small labels); only wider ones are scaled down.
   const imgDir = path.join(ROOT, 'content', 'figures', 'img');
   const tmpImg = fs.mkdtempSync(path.join(os.tmpdir(), 'dsfig-'));
   execFileSync('python3', ['-I', '-c', `
-import sys, os
+import sys, os, shutil
 from PIL import Image
 src, dst = sys.argv[1], sys.argv[2]
 for f in os.listdir(src):
     if not f.endswith('.webp'): continue
-    im = Image.open(os.path.join(src, f)); im.load()
-    if im.width > 1100: im = im.resize((1100, round(im.height * 1100 / im.width)), Image.LANCZOS)
-    im.save(os.path.join(dst, f), 'WEBP', quality=72, method=6)
+    im = Image.open(os.path.join(src, f))
+    if im.width <= 2200:
+        shutil.copyfile(os.path.join(src, f), os.path.join(dst, f)); continue
+    im.load()
+    im = im.resize((2200, round(im.height * 2200 / im.width)), Image.LANCZOS)
+    im.save(os.path.join(dst, f), 'WEBP', quality=85, method=6)
 `, imgDir, tmpImg]);
   const packs = {};
   for (const f of fs.readdirSync(tmpImg)) {
