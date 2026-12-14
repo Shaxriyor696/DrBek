@@ -1,180 +1,763 @@
-# 10 Maxsus sezgilar
+# 10 Maxsus sezgilar — ch50–54: iMedu’ning öz matni asosida (2026-12-14)
+# Blok: o<N> — Töliq matn bölimi (sarlavha)
+
 @ch50
-Q u1 e | Közning umumiy sindiriş kuçi taxminan qança?
-+ ~59 dioptriya
-- ~20 dioptriya
-- ~10 dioptriya
-- ~100 dioptriya
-E Közning umumiy kuçi ~59 D; uning 2/3 qismi şox pardaning old yuzasiga, gavharga ~20 D töğri keladi.
-
-Q u5 m | Közning sindiriş kuçining eng katta qismi qayerda hosil böladi?
-+ Şox pardaning old yuzasida (havo bilan çegara)
-- Gavharda
-- Şişasimon tanada
-- Tör pardada
-E Havo (1,00) va şox parda (1,38) sindiriş körsatkiçlari farqi katta, şuning uçun kuçning ~2/3 qismi şu yerda.
-
-Q u3 m | Fokus masofasi 0,5 m bölgan linzaning kuçi neça dioptriya?
+Q o21 e | Parallel nurlarni 0,5 m masofada yiğadigan linzaning kuçi qança?
 + +2 D
 - +0,5 D
 - +5 D
 - −2 D
-E Dioptriya = 1 m / fokus masofasi: 1/0,5 = 2 D.
+E Dioptriya = 1 m / fokus masofasi. 1 / 0,5 = 2, demak +2 D.
 
-Q u5 m | Akkomodatsiya deganda nima tuşuniladi?
-+ Gavhar qavariqligini özgartirib yaqin narsalarga fokuslaş
-- Qoraçiqning torayişi
-- Şox parda egriligining özgarişi
-- Tasvirning töğrilanişi
-E Gavhar suyuqliklar içida ~20 D beradi, lekin uning qavariqligini miya signallari özgartira oladi.
+Q o10 e | Botiq linza nurlarni qanday özgartiradi?
++ Tarqatadi (divergensiya)
+- Bitta nuqtaga yiğadi (konvergensiya)
+- Faqat bir tekislikda yiğadi
+- Özgartirmaydi
+E Botiq linzada çetdagi nurlar markazdan uzoqlaşadigan tomonga egiladi — nurlar tarqaladi. Qavariq linza esa yiğadi.
 
-Q u3 h | Botiq (konkav) linza nurlarga qanday ta’sir qiladi?
-+ Nurlarni soçadi; kuçi manfiy dioptriya bilan ifodalanadi
-- Nurlarni bitta nuqtada yiğadi
-- Faqat bitta tekislikda bukadi
-- Nurlarni bukmaydi
-E Qavariq linza nurlarni yiğadi, botiq linza soçadi (−1, −10 D), silindrik linza faqat bitta tekislikda bukadi.
+Q o13 m | Silindrik linzaning sferik linzadan farqi nimada?
++ Nurlarni faqat bir tekislikda egadi va ularni çiziqqa yiğadi
+- Nurlarni hamma tomondan bitta nuqtaga yiğadi
+- Nurlarni umuman sindirmaydi
+- Faqat tarqatuvçi bölib işlaydi
+E Silindrik linza bir tekislikda egilgan, şuning uçun fokusi nuqta emas, çiziq. Ikkita tik qöyilgan silindrik linza birga sferik linza kabi işlaydi.
+
+Q o31 m | Közning sindiriş kuçining eng katta qismini qaysi yuza beradi?
++ Şox pardaning old yuzasi
+- Gavharning old yuzasi
+- Gavharning orqa yuzasi
+- Şişasimon tana yuzasi
+E Kuçning taxminan 2/3 qismi şox pardaning old yuzasiga töğri keladi, çunki havo (1,00) va şox parda (1,38) körsatkiçlari farqi eng katta.
+
+Q o30 e | «Soddalaştirilgan köz» modelida közning umumiy kuçi taxminan qança?
++ ≈59 D
+- ≈20 D
+- ≈34 D
+- ≈100 D
+E Barça sindiruvçi yuzalar bitta linza deb qaralganda közning umumiy kuçi uzoqqa qaraganda ≈59 D (Boron ≈60 D).
+
+Q o32 m | Suv ostida közni oçganda nega hamma narsa xira körinadi?
++ Şox parda oldida havo emas, suv turgani uçun uning old yuzasi deyarli sindirmay qöyadi
+- Suv gavharni şişirib yuboradi
+- Suvda qoraçiq maksimal kengayadi
+- Suv tör pardani sovutadi
+E Suvning sindiriş körsatkiçi (≈1,33) şox pardanikiga yaqin, közning asosiy sindiruvçi yuzasi işlamay qoladi. Niqob şox parda oldida havo qatlamini qaytaradi.
+
+Q o42 m | Yaqindagi buyumga qaraganda (akkomodatsiya) nima sodir böladi?
++ Kiprikli muşak qisqaradi, boylamlar böşaşadi, gavhar qavariqroq böladi
+- Kiprikli muşak böşaşadi, boylamlar taranglaşadi, gavhar yassilanadi
+- Şox parda qavariqroq böladi
+- Gavhar oldinga siljiydi, şakli özgarmaydi
+E Kiprikli muşakning meridional va sirkulyar tolalari qisqarganda boylamlar böşaşadi va gavhar kapsula elastikligi bilan şarga yaqinlaşadi — kuçi oşadi.
+
+Q o44 e | Kiprikli muşakni asosan qaysi nervlar boşqaradi?
++ III kalla nervi orqali keladigan parasimpatik tolalar
+- Simpatik tolalar
+- VI kalla nervi
+- V kalla nervining sezuvçi tolalari
+E Parasimpatik qözğaliş kiprikli muşakni qisqartiradi va akkomodatsiyani oşiradi; bu tolalar III nerv orqali keladi.
+
+Q o47 m | Presbiopiyaning asosiy sababi nima?
++ Yoş bilan gavharning elastikligini yöqotişi
+- Köz olmasining uzayişi
+- Şox pardaning notekis egilişi
+- Kiprikli muşakning falaji
+E Gavhar yoş bilan qalinlaşadi va elastikligini yöqotadi; akkomodatsiya kuçi bolada ≈14 D dan 45–50 yoşda 2 D dan kamga tuşadi.
+
+Q o52 h | Qoraçiq torayganda nima oşadi?
++ Fokus çuqurligi
+- Tör pardaga tuşadigan yoruğlik miqdori
+- Közning sindiriş kuçi
+- Xromatik aberratsiya
+E Tor qoraçiqda nurlar ingiçka dastada ötadi, şuning uçun tör parda fokusdan biroz siljisa ham tasvir aniq qoladi. Közni qisib qaraş ham şu tamoyilga asoslangan.
+
+Q o61 e | Miopiyada uzoqdagi buyumdan kelgan nurlar qayerda töplanadi?
++ Tör parda oldida
+- Tör parda ortida
+- Aynan tör pardada
+- Ikki xil masofada
+E Miopiyada köz olmasi odatda uzun, şuning uçun böşaşgan közda fokus tör parda oldiga tuşadi.
+
+Q o64 e | Miopiyani qanday linza tuzatadi?
++ Botiq sferik linza (manfiy dioptriya)
+- Qavariq sferik linza
+- Silindrik linza
+- Prizma
+E Miop közning kuçi ortiqça; botiq linza nurlarni biroz tarqatib, fokusni tör pardaga suradi.
+
+Q o59 m | Gipermetropiyaning eng köp uçraydigan sababi nima?
++ Köz olmasining juda qisqaligi
+- Köz olmasining juda uzunligi
+- Gavharning xiralaşişi
+- Şox pardaning bir tekislikda ortiqça egilişi
+E Qisqa közda fokus tör parda ortiga tuşadi; odam buni akkomodatsiya bilan qisman yengadi, keksayganda esa qiyinlaşadi.
+
+Q o68 m | Astigmatizmning odatdagi sababi nima?
++ Şox pardaning bir tekislikda haddan taşqari egilgani
+- Köz olmasining uzunligi
+- Gavharning elastikligi yöqolişi
+- Qoraçiqning torligi
+E Astigmatizmda bir tekislikdagi nurlar boşqasidagidan boşqa masofada fokuslanadi; akkomodatsiya buni tuzata olmaydi, silindrik linza kerak.
+
+Q o79 e | Katarakta nima?
++ Gavharning xiralaşib, noşaffof bölib qolişi
+- Köz içi bosimining oşişi
+- Tör parda köçişi
+- Şox pardaning konussimon börtişi
+E Kataraktada gavhar tolalaridagi oqsillar denaturatsiyaga va koagulyatsiyaga uçraydi; ağir holda gavhar olib taşlanib, sun’iy linza qöyiladi.
+
+Q o84 h | Normal közning ikki nuqtali manbani ajratiş ötkirligi taxminan qança?
++ 25 yoy soniyasi
+- 1 yoy daqiqasi 30 soniya
+- 5 yoy soniyasi
+- 2 gradus
+E Ikki nuqtadan kelgan nurlar közga kamida ≈25″ burçak bilan tuşsa, ular odatda ikkita nuqta bölib körinadi.
+
+Q o98 e | Suvsimon suyuqlikni asosan qaysi tuzilma hosil qiladi?
++ Kiprikli ösimtalar
+- Şlemm kanali
+- Rangdor parda
+- Şişasimon tana
+E Suvsimon suyuqlik ≈2–3 µL/daqiqa tezlikda deyarli töliq kiprikli ösimtalar epiteliysining faol sekretsiyasi bilan hosil böladi.
+
+Q o103 m | Suvsimon suyuqlik közdan qaysi yöl bilan çiqib ketadi?
++ Old kamera burçagidagi trabekulalar töri → Şlemm kanali → köz taşqarisidagi venalar
+- Orqa kamera → şişasimon tana → tör parda tomirlari
+- Qoraçiq → orqa kamera → kiprikli ösimtalar
+- Şox parda orqali buğlanib
+E Suyuqlik qoraçiq orqali old kameraga, keyin şox parda–rangdor parda burçagidagi trabekulalar orqali Şlemm kanaliga ötadi.
+
+Q o109 e | Normal köz içi bosimi örtaça qança?
++ ≈15 mm sim. ust. (12–20)
+- ≈40 mm sim. ust.
+- ≈5 mm sim. ust.
+- ≈70 mm sim. ust.
+E Normal köz içi bosimi örtaça ≈15 mm sim. ust., oraliği 12–20. Boron ≈20 deydi — bu normaning yuqori çegarasi.
+
+Q o115 h | Glaukomada körlik nima sababdan rivojlanadi?
++ Körv nervi diskida aksonlar siqilib, aksonal oqim tösiladi va neyronlar nobud böladi
+- Gavhar xiralaşadi
+- Şox parda şişib, yoruğlikni ötkazmaydi
+- Tör parda pigment epiteliysidan köçadi
+E Yuqori bosim körv nervi diskida aksonlarni siqadi, sitoplazmaning aksonal oqimi buziladi; körv nervi tolalari nobud böladi.
 
 @ch51
-Q u1 e | Tungi (xira yoruğlikdagi) körişni qaysi fotoretseptorlar ta’minlaydi?
-+ Tayoqçalar
-- Kolbaçalar
-- Ganglion hujayralar
-- Bipolar hujayralar
-E Tayoqçalar xira yoruğlik va oq-qora körişni, kolbaçalar rangli körişni ta’minlaydi.
+Q o8 m | Yoruğlik tör pardaga qaysi tomondan kiradi?
++ Içkaridan: avval ganglioz hujayralar va boşqa qatlamlardan ötib, eng çetdagi fotoretseptorlarga yetadi
+- Taşqaridan: avval pigment qatlamdan ötadi
+- Faqat fovea orqali
+- Körv nervi diski orqali
+E Tör parda «teskari» tuzilgan; foveada içki qatlamlar yon tomonga surilgani uçun yoruğlik kolbaçalarga töğri tuşadi.
 
-Q u1 m | Yoruğlik ta’sirida fotoretseptor qanday javob beradi?
-+ Na⁺ kanallari yopilib, giperpolyarizatsiyalanadi
-- Na⁺ kanallari oçilib, depolyarizatsiyalanadi
-- Harakat potensiali hosil qiladi
-- K⁺ kanallari yopiladi
-E Rodopsin parçalanib cGMP kaskadi orqali Na⁺ kanallarini yopadi va retseptor giperpolyarizatsiyalanadi.
+Q o11 e | Markaziy fovea deyarli faqat qaysi hujayralardan iborat?
++ Kolbaçalardan
+- Tayoqçalardan
+- Ganglioz hujayralardan
+- Gorizontal hujayralardan
+E Markaziy fovea (diametri ≈0,3 mm) deyarli faqat ingiçka va uzun kolbaçalardan tuzilgan — eng ötkir köriş joyi.
 
-Q u1 m | Tör pardada qaysi hujayralar harakat potensiali hosil qiladi?
-+ Faqat ganglion hujayralar
-- Tayoqça va kolbaçalar
-- Bipolar hujayralar
+Q o17 e | Tayoqçalardagi köriş pigmenti qaysi?
++ Rodopsin
+- Fotopsin
+- Melanin
+- Melanopsin
+E Tayoqçalar taşqi segmenti disklarida rodopsin, kolbaçalarda esa uç xil rang pigmenti bor.
+
+Q o21 m | Pigment qatlamdagi melaninning asosiy vazifasi nima?
++ Köz içida yoruğlikning qaytişiga yöl qöymaslik
+- Yoruğlikni cGMP ga aylantiriş
+- Kolbaçalarni oziqlantiriş
+- Köz içi bosimini saqlaş
+E Melanin bölmasa, nurlar köz içida qaytib, tör pardani bir tekis yoritadi — albinizmda köriş ötkirligi keskin past.
+
+Q o29 m | Rodopsin qaysi qismlardan tuzilgan?
++ Skotopsin oqsili va 11-cis-retinal
+- Fotopsin va all-trans-retinal
+- Transdutsin va cGMP
+- Melanopsin va A vitamini
+E Rodopsin — skotopsin va 11-cis-retinal birikmasi. Yoruğlik 11-cis-retinalni all-trans şaklga aylantiradi.
+
+Q o32 m | Rodopsinning qaysi oraliq mahsuloti tayoqçada elektr özgarişlarni qözğatadi?
++ Metarodopsin II
+- Batorodopsin
+- Lumirodopsin
+- Metarodopsin I
+E Metarodopsin II (faollaşgan rodopsin) transdutsinni faollaştiradi va kaskadni boşlaydi.
+
+Q o38 e | Ağir A vitamini yetişmovçiligi qanday köriş buzilişiga olib keladi?
++ Şapkörlik (tungi körlik)
+- Rang körligi
+- Miopiya
+- Glaukoma
+E Retinal va rodopsin kamayadi; kunduzi köriş yetarli, lekin kam yoruğlikda odam deyarli körmaydi.
+
+Q o42 e | Tayoqçaga yoruğlik tuşganda uning membrana potensiali qanday özgaradi?
++ Giperpolyarizatsiyalanadi
+- Depolyarizatsiyalanadi
+- Özgarmaydi
+- Harakat potensiali paydo böladi
+E Boşqa retseptorlardan farqli ravişda fotoretseptor yoruğlikda manfiyroq böladi, çunki taşqi segmentdagi Na⁺ kanallari yopiladi.
+
+Q o45 m | Qoronğida tayoqçaning membrana potensiali taxminan qança?
++ ≈−40 mV
+- ≈−70 mV
+- ≈−90 mV
+- ≈0 mV
+E Qoronğilik toki — taşqi segmentga Na⁺ ning doimiy kirişi — potensialni ≈−40 mV da uşlab turadi.
+
+Q o50 m | Fototransduksiya kaskadining töğri ketma-ketligi qaysi?
++ Rodopsin → transdutsin → cGMP-fosfodiesteraza → cGMP kamayadi → Na⁺ kanallari yopiladi
+- Rodopsin → adenilatsiklaza → cAMP oşadi → Na⁺ kanallari oçiladi
+- Rodopsin → fosfolipaza C → IP₃ → Ca²⁺ oşadi
+- Rodopsin → cGMP oşadi → K⁺ kanallari yopiladi
+E Faol rodopsin transdutsinni, u fosfodiesterazani faollaştiradi; cGMP parçalanib kamayadi va cGMP bilan oçiq turgan Na⁺ kanallari yopiladi.
+
+Q o52 h | Tayoqçani yarim töyintiriş uçun taxminan neçta foton yetadi?
++ ≈30
+- ≈1
+- ≈3000
+- ≈1 million
+E Bitta foton ≈1 mV retseptor potensiali çaqiradi; ≈30 foton tayoqçani yarim töyintiradi — kaskad ta’sirni millionlab marta kuçaytiradi.
+
+Q o62 m | Qaysi kolbaça pigmentining yutiliş çöqqisi ≈570 nm?
++ Qizil sezuvçi
+- Kök sezuvçi
+- Yaşil sezuvçi
+- Rodopsin
+E Kök — 445 nm, yaşil — 535 nm, qizil — 570 nm; rodopsin — 505 nm.
+
+Q o69 h | Qoronğiga moslaşiş egri çiziğining birinçi qismi nima bilan boğliq?
++ Kolbaçalarning tez, lekin çeklangan moslaşişi
+- Tayoqçalarning sekin moslaşişi
+- Qoraçiqning kengayişi
+- Gavhar akkomodatsiyasi
+E Kolbaçalarda kimyoviy jarayonlar tört marta tez, lekin ular kam moslaşadi; keyin sekinroq, ammo ança kuçli tayoqça moslaşişi boşlanadi.
+
+Q o80 e | Uçala tur kolbaça taxminan bir xil qözğalsa, qanday rang seziladi?
++ Oq
+- Sariq
+- Qizil
+- Kök
+E Oq rangga mos keladigan bitta tölqin uzunligi yöq — u uç kolbaçaning teng qözğalişidan seziladi.
+
+Q o84 m | Nega qizil-yaşil rang körligi asosan erkaklarda uçraydi?
++ Bu pigment genlari X xromosomada joylaşgan
+- Bu genlar Y xromosomada joylaşgan
+- Erkaklarda kolbaçalar kam
+- Testosteron kolbaçalarni yemiradi
+E Erkakda bitta X xromosoma bor; undagi gen nuqsonli bölsa, rang körligi yuzaga çiqadi. Ayolda ikkinçi X odatda normal genga ega.
+
+Q o96 m | Tör pardaning qaysi neyronlari signalni doimo harakat potensiali bilan uzatadi?
++ Ganglioz hujayralar
+- Bipolyar hujayralar
 - Gorizontal hujayralar
-E Signal bipolar, gorizontal va amakrin hujayralar orqali elektrotonik uzatiladi; faqat ganglion hujayralar AP hosil qiladi.
+- Fotoretseptorlar
+E Qolgan tör parda neyronlari signalni elektrotonik ötkaziş bilan uzatadi; faqat ganglioz hujayralar uzun körv nervi tolalari uçun harakat potensiali beradi.
 
-Q u6 m | Markaziy fovea qanday fotoretseptorlardan iborat?
-+ Deyarli faqat kolbaçalardan
-- Deyarli faqat tayoqçalardan
-- Teng miqdorda tayoqça va kolbaçalardan
-- Fotoretseptorlar yöq
-E Fovea (0,3 mm) deyarli faqat ingiçka kolbaçalardan iborat; tomirlar va içki qatlamlar yon tomonga surilgan.
+Q o98 m | Gorizontal hujayralarning asosiy vazifasi nima?
++ Lateral tormozlaş orqali kontrastni oşiriş
+- Signalni körv nerviga harakat potensiali bilan uzatiş
+- Rodopsinni qayta hosil qiliş
+- Köz içi suyuqligini ajratiş
+E Gorizontal hujayralar çiqişi doimo tormozlovçi; yoritilgan nuqta atrofini tormozlab, tasvir çegaralarini aniqlaştiradi.
 
-Q u10 h | Albinizmda köriş ötkirligi nima uçun past?
-+ Pigment qatlamida melanin yöqligi sababli yoruğlik köz içida hamma tomonga qaytadi
-- Kolbaçalar umuman yöq
-- Gavhar şaffof emas
-- Optik nerv rivojlanmagan
-E Melanin yoruğlik qaytişiga yöl qöymaydi; albinizmda eng yaxşi korreksiyada ham ötkirlik 20/100–20/200.
+Q o110 h | Örtaça neçta tayoqça va kolbaça bitta ganglioz hujayraga yaqinlaşadi?
++ ≈60 tayoqça va 2 kolbaça
+- 1 tayoqça va 1 kolbaça
+- ≈200 kolbaça
+- ≈1000 tayoqça
+E 100 million tayoqça va 3 million kolbaça ≈1,6 million ganglioz hujayraga yaqinlaşadi. Foveada esa bitta kolbaça — bitta ganglioz hujayra.
+
+Q o127 m | ON-markazli ganglioz hujayra qaysi holda qözğaladi?
++ Retseptiv maydon markaziga yoruğlik tuşganda
+- Retseptiv maydon halqasiga yoruğlik tuşganda
+- Yoruğlik öçirilganda
+- Butun tör parda bir tekis yoritilganda
+E ON-markazli hujayra markaz yoritilganda qözğaladi, halqa yoritilganda tormozlanadi; OFF-markazli — aksinça.
+
+Q o119 h | Melanopsinli ganglioz hujayralarning asosiy vazifasi nima?
++ Sirkad ritm va qoraçiq refleksi uçun yoruğlik haqida signal beriş
+- Rangni farqlaş
+- Mayda tafsilotlarni köriş
+- Harakat yönalişini aniqlaş
+E Ular öz fotopigmenti melanopsinga ega va signalni asosan suprakiazmatik yadro va pretektal sohaga yuboradi.
 
 @ch52
-Q u4 m | Optik xiazmada qaysi tolalar kesişadi?
-+ Tör pardaning nazal (burun tomondagi) yarmi tolalari
-- Tör pardaning temporal yarmi tolalari
-- Barça tolalar
-- Heç qanday tolalar kesişmaydi
-E Nazal tolalar kesişib, qarama-qarşi temporal tolalar bilan birga optik traktni hosil qiladi.
+Q o4 e | Körv kesişmasida (xiazmada) qaysi tolalar qarama-qarşi tomonga ötadi?
++ Tör pardaning burun (nazal) yarmidan kelgan tolalar
+- Tör pardaning çakka yarmidan kelgan tolalar
+- Faqat foveadan kelgan tolalar
+- Hamma tolalar
+E Burun yarmidan kelgan tolalar kesişadi, çakka yarmidagilari şu tomonda qoladi; şuning uçun har bir yarimşar köriş maydonining qarama-qarşi yarmini köradi.
 
-Q u4 m | Optik trakt tolalari pöstloqqa borişdan oldin qayerda sinaps qiladi?
-+ Dorsal lateral tizzasimon yadroda
-- Ustki dömboqçada
-- Suprakiazmatik yadroda
-- Miyaçada
-E Optik trakt dorsal LGN da sinaps qiladi, undan optik radiatsiya orqali kalkarin egatga boradi.
+Q o12 m | Gipofiz ösmasi xiazmani markazdan bossa, qanday köriş buzilişi yuzaga keladi?
++ Bitemporal gemianopsiya
+- Bir közda töliq körlik
+- Gomonim gemianopsiya
+- Faqat markaziy skotoma
+E Xiazma markazida ikkala közning burun tolalari kesişadi; ular çakka köriş maydonlarini ifodalaydi — ikkala çakka maydon yöqoladi.
 
-Q u4 m | Sirkadian ritm uçun köriş signallari qaysi tuzilmaga boradi?
-+ Gipotalamusning suprakiazmatik yadrosiga
-- Pretektal yadrolarga
-- Ustki dömboqçaga
-- Birlamçi köriş pöstloğiga
-E Suprakiazmatik yadro sirkadian ritmni, pretektal yadrolar qoraçiq refleksini, ustki dömboqça tez köz harakatlarini boşqaradi.
+Q o8 m | Körv tolalari gipotalamusning qaysi yadrosiga borib sirkad ritmni boşqaradi?
++ Suprakiazmatik yadro
+- Supraoptik yadro
+- Paraventrikulyar yadro
+- Ventromedial yadro
+E Eski körv tizimi tolalari suprakiazmatik yadroga borib, organizm ritmini keça-kunduzga moslaştiradi.
 
-Q u8 e | Birlamçi köriş pöstloği (V1) qayerda joylaşgan?
-+ Ensa bölagidagi kalkarin egat sohasida (Brodmann 17)
+Q o18 h | Lateral tizzasimon tananing qaysi qatlamlari şu tomondagi közdan signal oladi?
++ II, III va V
+- I, IV va VI
+- Faqat I va II
+- III, IV, V va VI
+E II, III va V qatlamlar şu tomondagi közning çakka yarmidan, I, IV va VI qatlamlar qarama-qarşi közning burun yarmidan signal oladi.
+
+Q o22 m | Lateral tizzasimon tananing magnotsellyulyar (I–II) qatlamlari qanday signal uzatadi?
++ Tez, rangsiz (oq-qora), harakat haqida signal
+- Sekin, rangli, mayda tafsilotli signal
+- Faqat kök kolbaça signallari
+- Faqat şu közdan signal
+E Magnotsellyulyar qatlamlar M ganglioz hujayralardan tez ötkaziladigan rangsiz signallarni oladi; parvotsellyulyar qatlamlar rang va mayda tafsilotni uzatadi.
+
+Q o26 e | Birlamçi körv qobiği qayerda joylaşgan?
++ Ensa bölagidagi pix egati sohasida (17-maydon)
+- Çakka bölagining ustki puştasida
 - Peşona bölagida
-- Çakka bölagida
-- Tepa bölagida
-E V1 (striate cortex) ensa bölagi medial yuzasidagi kalkarin egat sohasida joylaşgan.
+- Postsentral puştada
+E Birlamçi körv qobiği (V1, yöl-yöl qobiq) pix egati sohasida, ensa qutbidan oldinga çözilgan.
 
-Q u6 h | LGN ning magnoselulyar (I–II) qatlamlari qanday axborot uzatadi?
-+ Tez, rangsiz (oq-qora), fazoviy aniqligi past axborot
-- Rang va aniq fazoviy axborot
-- Faqat qizil rang
-- Faqat çuqurlik axboroti
-E Magnoselulyar qatlamlar M ganglion hujayralardan; parvoselulyar (III–VI) qatlamlar P hujayralardan rang va aniq detal oladi.
+Q o33 m | Ikkilamçi körv maydonlaridagi «qayerda?» (dorsal) yöli asosan nimani tahlil qiladi?
++ Buyumning fazodagi joyi, umumiy şakl va harakatni
+- Buyumning rangini va tafsilotlarini
+- Harflar va yuzlarni taniş
+- Tovuş manbaini
+E Dorsal yöl tepa qobiğiga borib, joylaşuv va harakatni tahlil qiladi; ventral yöl esa tafsilot, rang va buyum ma’nosini («nima?»).
+
+Q o36 m | Genikulokalkarin tolalar asosan birlamçi körv qobiğining qaysi qatlamida tugaydi?
++ IV qatlamda
+- I qatlamda
+- II qatlamda
+- VI qatlamda
+E Tolalar asosan IV qatlamda tugaydi; M signallar IVcα da, P signallar IVcβ va IVa da.
+
+Q o39 e | Körv qobiğidagi «rang doğlari» (bloblar) nimaga javob beradi?
++ Rang signallariga
+- Çiziq yönalişiga
+- Harakat tezligiga
+- Ikki köz tasvirlarining farqiga
+E Rang doğlari ustunlar orasidagi maxsus sohalar; ular rang signallarini birlamçi tahlil qiladi.
+
+Q o47 m | Oddiy hujayralarning murakkab hujayralardan farqi nimada?
++ Oddiy hujayra çiziq tör pardaning ma’lum joyiga tuşgandagina qözğaladi
+- Oddiy hujayra çiziq har qanday joyda bölsa ham qözğaladi
+- Oddiy hujayra faqat rangga javob beradi
+- Oddiy hujayra faqat V2 da joylaşgan
+E Oddiy hujayra — ma’lum yönalişdagi çiziq ma’lum joyda; murakkab hujayra — şu yönalişdagi çiziq ma’lum soha içida qayerda bölsa ham.
+
+Q o56 e | Perimetriyada kör doğ markaziy nuqtadan qayerda topiladi?
++ ≈15° lateral tomonda
+- Aynan markazda
+- ≈45° yuqorida
+- ≈5° burun tomonda
+E Kör doğ körv nervi diski ustida, u yerda tayoqça va kolbaçalar yöq.
+
+Q o65 e | Lateral töğri muşakni qaysi kalla nervi innervatsiya qiladi?
++ VI nerv (uzoqlaştiruvçi)
+- III nerv
+- IV nerv
+- V nerv
+E VI nerv — lateral töğri muşak, IV nerv — ustki qiyşiq muşak, III nerv — qolgan muşaklar.
+
+Q o69 m | Öngga qaraşda ikki közning birgalikdagi harakatini qaysi tutam ta’minlaydi?
++ Medial böylama tutam
+- Körv nurlanişi
+- Lateral lemnisk
+- Piramida yöli
+E Öng VI nerv yadrosi öng lateral töğri muşakni qisqartiradi va medial böylama tutam orqali çap III nerv yadrosiga signal berib, çap medial töğri muşakni qisqartiradi.
+
+Q o79 e | Sakkadalar nima?
++ Közlarning bir fiksatsiya nuqtasidan boşqasiga tez sakraşlari
+- Közlarning sekin kuzatiş harakati
+- Közning doimiy mayda titraşi
+- Qoraçiqning torayişi
+E Sahna köz oldida harakatlanganda közlar sekundiga 2–3 marta sakraydi; sakkada paytida tasvir ongga yetmaydi.
+
+Q o91 h | Stereopsis (çuqurlikni ikki köz bilan idrok etiş) nimaga asoslanadi?
++ Ikki tör pardadagi tasvirlarning biroz farqiga (disparitet)
+- Bir közning akkomodatsiya darajasiga
+- Qoraçiq kattaligiga
+- Rang kontrastiga
+E Közlar bir-biridan uzoqda turgani uçun tasvirlar biroz farq qiladi; körv qobiği neyronlari ma’lum disparitetga javob beradi.
+
+Q o97 m | Ğilaylikda «bosilgan» köz uzoq işlatilmasa nima rivojlanadi?
++ Ambliopiya — şu közda köriş ötkirligi doimiy pasayadi
+- Glaukoma
+- Katarakta
+- Rang körligi
+E Bosilgan közning qobiq ulanişlari rivojlanmaydi; köriş ötkirligi biroz tiklanadi yoki doimiy past qoladi. Şuning uçun erta davolaş muhim.
+
+Q o103 m | Qoraçiqni toraytiruvçi parasimpatik tolalar qaysi yadrodan boşlanadi?
++ Edinger–Vestfal yadrosidan
+- Suprakiazmatik yadrodan
+- Lateral tizzasimon tanadan
+- Ustki tepaçalardan
+E Preganglionar tolalar Edinger–Vestfal yadrosidan III nerv orqali kiprikli tugunga, keyin qisqa kiprikli nervlar orqali qoraçiq sfinkteri va kiprikli muşakka boradi.
+
+Q o111 e | Qoraçiq diametri qanday oraliqda özgaradi?
++ ≈1,5 mm dan 8 mm gaça
+- ≈0,1 mm dan 1 mm gaça
+- ≈5 mm dan 15 mm gaça
+- Özgarmaydi
+E Şu oraliq tör pardaga tuşadigan yoruğlikni ≈30 marta özgartiradi.
+
+Q o114 h | Argayll Robertson qoraçiği uçun nima xos?
++ Yoruğlikka reaksiya yöq, lekin yaqinga qaraşda (akkomodatsiyada) qoraçiq torayadi
+- Qoraçiq keng va hiç qanday reaksiya yöq
+- Faqat bir közda ptoz va mioz
+- Yoruğlikka reaksiya bor, akkomodatsiyada yöq
+E Pretektal soha–Edinger–Vestfal yöli (masalan, MNT sifilisida) şikastlanadi; akkomodatsiya yöli boşqa bölgani uçun saqlanadi.
+
+Q o119 m | Gorner sindromiga qaysi belgilar xos?
++ Mioz, ptoz va yuzning şu tomonida terlamaslik
+- Midriaz, ptoz va diplopiya
+- Ekzoftalm va midriaz
+- Qoraçiqning yoruğlikka reaksiyasi yöqligi
+E Közga boradigan simpatik tolalar uziladi: qoraçiq tor, ustki qovoq tuşgan, şu tomonda yuz terlamaydi va qon tomirlari kengayadi.
 
 @ch53
-Q u6 m | Örta quloq tovuş kuçini koxlear suyuqlikka taxminan neça marta oşirib uzatadi?
-+ ~22 marta
-- ~2 marta
-- ~100 marta
-- Oşirmaydi
-E Noğora parda va uzangiça asosi yuzalari nisbati ~17 va riçag ~1,3 marta: 17 × 1,3 ≈ 22.
+Q o9 m | Örta quloq tovuş bosimini taxminan neça marta kuçaytiradi?
++ ≈22 marta
+- ≈2 marta
+- ≈100 marta
+- Kuçaytirmaydi
+E Nogora parda (55 mm²) va oval darça (3,2 mm²) yuzalari farqi (≈17) hamda suyakçalar riçagi (1,3) birga ≈22 marta kuç beradi.
 
-Q u8 m | Kuçli tovuşda stapedius va tensor tympani qisqarişining (susaytiriş refleksi) vazifasi nima?
-+ Koxleyani zararli tebranişdan himoya qiliş va past çastotali şovqinni niqoblaş
-- Yuqori çastotalarni kuçaytiriş
-- Noğora pardani yumşatiş
-- Tovuş yönalişini aniqlaş
-E Refleks 40–80 ms da işga tuşadi va <1000 Hz çastotalarni 30–40 dB ga susaytiradi.
+Q o12 m | Örta quloqning asosiy vazifasi nima?
++ Havo va çiğanoq suyuqligi orasida impedansni moslaş
+- Tovuş tebraniş amplitudasini oşiriş
+- Tovuşni çastotalarga ajratiş
+- Endolimfa hosil qiliş
+E Suyuqlik inersiyasi havonikidan ança katta; nogora parda va suyakçalar tovuş energiyasining köp qismini suyuqlikka ötkazadi.
 
-Q u2 m | Koxleyada tovuş çastotasi qanday aniqlanadi (place principle)?
-+ Har bir çastota bazilyar membrananing öz rezonans joyida eng katta amplitudaga ega böladi
-- Barça çastotalar bitta joyda seziladi
-- Çastota faqat noğora pardada aniqlanadi
-- Çastotani eşitiş suyakçalari aniqlaydi
-E Bazilyar membrana böylab yuguruvçi tölqin har bir çastota uçun öz joyida maksimal böladi.
+Q o16 e | Susaytiriş refleksi qaysi çastotali tovuşlarni köproq kamaytiradi?
++ Past çastotali (1000 Hz dan past)
+- Yuqori çastotali (10 000 Hz dan yuqori)
+- Faqat 3000 Hz atrofidagi
+- Barça çastotalarni teng
+E Uzangi muşagi va nogora pardani taranglovçi muşak qisqarib, past çastotali tovuşni 30–40 dB kamaytiradi — himoya va niqoblaş.
 
-Q u2 h | Endolimfaning endokoxlear potensiali qança?
-+ ~+80 mV
-- ~−70 mV
-- ~0 mV
-- ~+20 mV
-E Endolimfaning +80 mV potensiali soç hujayralarining mexanik tebranişni elektr signalga aylantirişiga yordam beradi.
+Q o15 m | Susaytiriş refleksining yaşirin davri qança?
++ 40–80 ms
+- 1–2 ms
+- 1–2 soniya
+- 10 soniyadan köp
+E Yaşirin davr 40–80 ms; şuning uçun refleks kutilmagan portlaş kabi tovuşdan himoya qila olmaydi.
 
-Q u2 m | Tovuş manbasining yönalişi qanday aniqlanadi?
-+ Ikki quloq orasidagi vaqt va intensivlik farqidan
-- Faqat bitta quloqdagi çastotadan
-- Köz harakatlaridan
-- Vestibulyar apparat orqali
-E Miya ustunidagi yadrolar ikki quloqqa yetgan signallarning vaqt va intensivlik farqini soliştiradi.
+Q o25 e | Korti organi qaysi membrana ustida joylaşgan?
++ Asosiy (bazilyar) membrana
+- Reyssner membranasi
+- Nogora parda
+- Yumaloq darça membranasi
+E Asosiy membrana nogora va örta narvonni ajratadi, uning ustida Korti organi yotadi.
+
+Q o32 m | Yuqori çastotali tovuşlar asosiy membrananing qaysi qismini kuçli tebratadi?
++ Asosini (oval darça yaqinini)
+- Çöqqisini (gelikotrema yaqinini)
+- Örtasini
+- Butun membranani teng
+E Asosda tolalar qisqa va qattiq — yuqori çastotaga rezonans; çöqqida uzun va yumşoq — past çastotaga.
+
+Q o45 e | Içki tukli hujayralar neçta qator bölib joylaşgan?
++ Bitta qator, ≈3500 ta
+- Uç-tört qator, ≈12 000 ta
+- Ikki qator, ≈30 000 ta
+- Bitta qator, ≈100 000 ta
+E Içki tukli hujayralar — bitta qator (≈3500), taşqi — uç-tört qator (≈12 000; Boron ≈16 000).
+
+Q o46 m | Eşitiş nervi tolalarining köpi qaysi hujayralardan boşlanadi?
++ Içki tukli hujayralardan (≈90–95 %)
+- Taşqi tukli hujayralardan
+- Tayanç hujayralardan
+- Spiral tugundan mustaqil
+E Içki tukli hujayralar asosiy retseptor; taşqi tukli hujayralar sezgirlikni sozlaydi.
+
+Q o55 h | Taşqi tukli hujayralarning «çiğanoq kuçaytirgiçi» vazifasini qaysi oqsil ta’minlaydi?
++ Prestin
+- Rodopsin
+- Otopetrin
+- Transdutsin
+E Depolyarizatsiyada prestin hujayrani qisqartiradi; bu asosiy membrana tebranişini kuçaytiradi va çastotani ötkirlaydi. Uning faolligi otoakustik emissiya bilan tekşiriladi.
+
+Q o58 m | Stereotsiliyalar uzunroq tukça tomonga egilganda nima sodir böladi?
++ Mexanosezgir kanallar oçilib, K⁺ hujayraga kiradi va depolyarizatsiya böladi
+- K⁺ hujayradan çiqib, giperpolyarizatsiya böladi
+- Na⁺–K⁺ nasosi töxtaydi
+- Kanallar yopiladi
+E Uç ipçalari taranglaşib kanallarni oçadi; K⁺ ga boy endolimfadan K⁺ kiradi — odatdagidan farqli ravişda u hujayraga kiradi.
+
+Q o65 e | Endokoxlear potensial taxminan qança?
++ +80 mV
+- −70 mV
+- 0 mV
+- +20 mV
+E Örta narvon içi perilimfaga nisbatan ≈+80 mV musbat; uni tomirli yölak K⁺ ni endolimfaga ajratib hosil qiladi.
+
+Q o64 m | Endolimfaning ion tarkibi qanday?
++ K⁺ ga boy, Na⁺ kam — hujayra içi suyuqligiga öxşaş
+- Na⁺ ga boy, K⁺ kam — likvorga öxşaş
+- Plazmaga teng
+- Ca²⁺ ga eng boy
+E Endolimfa K⁺ ga boy; perilimfa esa likvorga öxşaş, Na⁺ ga boy.
+
+Q o71 h | 200 Hz dan past çastotalarni aniqlaşda asosan qaysi mexanizm işlaydi?
++ «Zalp» prinsipi — impulslarning tovuş çastotasiga sinxron çiqişi
+- «Joy» prinsipi
+- Taşqi tukli hujayralar qisqarişi
+- Susaytiriş refleksi
+E Asosiy membrananing çöqqi qismini 200 Hz dan past barça çastotalar qözğatadi, şuning uçun bu çastotalar impulslarning ritmi bilan farqlanadi.
+
+Q o77 m | Tovuş energiyasi 10 marta oşsa, kuç neça desibelga oşadi?
++ 10 dB
+- 1 dB
+- 20 dB
+- 100 dB
+E Tovuş energiyasining 10 marta oşişi 1 bel = 10 dB. Bosim orqali hisoblaşda bosim 10 marta oşsa +20 dB.
+
+Q o80 e | Odam qaysi çastotadagi tovuşni eng kuçsiz holda eşitadi?
++ ≈3000 Hz atrofida
+- ≈100 Hz
+- ≈20 Hz
+- ≈20 000 Hz
+E Eşitiş böşağasi 3000–4000 Hz atrofida eng past; past va juda yuqori çastotalarda keskin kötariladi.
+
+Q o85 m | Eşitiş yölining talamusdagi relay yadrosi qaysi?
++ Medial tizzasimon tana
+- Lateral tizzasimon tana
+- Ventral posteromedial yadro
+- Pulvinar
+E Yöl: çiğanoq yadrolari → ustki zaytun → lateral lemnisk → pastki tepaça → medial tizzasimon tana → eşitiş qobiği.
+
+Q o98 h | Odamda faqat bir tomonlama eşitiş qobiği yemirilsa nima böladi?
++ Qarama-qarşi quloqda eşitiş biroz kamayadi, lekin karlik bölmaydi
+- Qarama-qarşi quloqda töliq karlik
+- Şu tomondagi quloqda töliq karlik
+- Ikkala quloqda töliq karlik
+E Har bir quloqdan signallar ikkala yarimşarga boradi, şuning uçun bir tomon zararlanişi karlik çaqirmaydi.
+
+Q o107 m | Past çastotalarda tovuş yönalişini vaqt farqi orqali aniqlaydigan yadro qaysi?
++ Medial ustki zaytun yadrosi
+- Lateral ustki zaytun yadrosi
+- Dorsal çiğanoq yadrosi
+- Pastki tepaça
+E Medial ustki zaytun ikki quloqqa kelgan signallarning vaqt farqini, lateral ustki zaytun esa kuç farqini soliştiradi.
+
+Q o119 m | Neyrosensor karlikning audiogrammasi qanday?
++ Havo va suyak ötkazuvçanligi ikkalasi ham pasaygan
+- Faqat havo ötkazuvçanligi pasaygan, suyak normal
+- Faqat suyak ötkazuvçanligi pasaygan
+- Ikkalasi ham normal
+E Çiğanoq yoki nerv zararlanganda tovuş qaysi yöl bilan kelişidan qat’i nazar yomon eşitiladi. Ötkazuvçan karlikda esa suyak orqali eşitiş saqlanadi.
+
+Q o121 e | Uzangi qotib qoladigan irsiy kasallik qanday ataladi?
++ Otoskleroz
+- Meniere kasalligi
+- Presbiakuziya
+- Otit
+E Otoskleroz ötkazuvçan karlikka olib keladi; suyak orqali ötkaziş deyarli normal qoladi.
 
 @ch54
-Q u5 e | Beşta birlamçi ta’m sezgisi qaysilar?
-+ Nordon, şör, şirin, aççiq, umami
-- Nordon, şör, şirin, aççiq, ötkir
-- Şirin, aççiq, yoğli, nordon, şör
-- Umami, metall, şirin, şör, aççiq
-E Yuzlab ta’mlar beşta birlamçi ta’mning kombinatsiyasidir.
-
-Q u13 m | Umami ta’mi qaysi modda bilan boğliq?
+Q o5 e | Umami ta’mini qaysi modda beradi?
 + L-glutamat
 - Saxaroza
 - Xinin
-- Natriy xlorid
-E Umami — L-glutamat ta’mi; göşt ekstrakti va yetilgan pişloqda uçraydi va oqsil iste’molini rağbatlantiradi.
+- NaCl
+E Umami — göşt şörvasi, yetilgan pişloq ta’mi; L-glutamat T1R1 + T1R3 retseptorini qözğatadi.
 
-Q u16 m | Qaysi ta’m sezgisi eng sezgir (eng past bösağaga ega)?
+Q o5 m | Nordon ta’m kuçi nimaga taxminan mutanosib?
++ H⁺ konsentratsiyasining logarifmiga
+- Na⁺ konsentratsiyasiga
+- Kislota molekulasining kattaligiga
+- Anion konsentratsiyasiga
+E Nordonlik H⁺ ionlariga boğliq va uning kuçi H⁺ konsentratsiyasi logarifmiga taxminan mutanosib.
+
+Q o7 m | Qalampirning «aççiq-issiqligi» qanday seziladi?
++ Kapsaitsin oğizdagi TRPV1 oğriq-harorat retseptorlarini qözğatadi
+- T2R aççiq retseptorlari orqali
+- ENaC kanali orqali
+- Hid retseptorlari orqali
+E Bu ta’m emas — kapsaitsin TRPV1 ni qözğatadi. Lazzat ta’m, hid, harorat va oğriqning birikmasi.
+
+Q o40 e | Qaysi ta’mga sezgirlik eng yuqori (çegara eng past)?
 + Aççiq
 - Şirin
 - Şör
 - Nordon
-E Xinin uçun bösağa 0,000008 M — eng past; aççiq ta’m zaharli alkaloidlardan himoya qiladi.
+E Xinin çegarasi ≈0,000008 M — boşqa ta’mlardan yuzlab-minglab marta past. Bu zahardan himoya qiladi.
 
-Q u13 m | Nordon ta’m qaysi omil bilan belgilanadi?
-+ H⁺ konsentratsiyasi
-- Na⁺ konsentratsiyasi
-- Glutamat
-- Alkaloidlar
-E Nordon ta’m kuçi H⁺ konsentratsiyasining logarifmiga proporsional.
+Q o10 m | Ta’m kurtagidagi bazal hujayralarning vazifasi nima?
++ Bölinib, yangi ta’m hujayralarini hosil qiliş
+- Ta’m moddasini taniş
+- Sölak ajratiş
+- Nerv impulsini uzatiş
+E Ta’m hujayralari ≈10 kunda (Boron — ≈2 hafta) yangilanadi; ularni bazal hujayralar hosil qiladi.
 
-Q u7 h | Hid signallari ta’m va boşqa sezgilardan qanday farq qilib miyaga boradi?
-+ Hid piyozçasidan limbik tizimga talamusni çetlab ötib boradi
-- Faqat talamus orqali ötadi
-- Orqa miya orqali boradi
-- Miyaça orqali boradi
-E Ta’m NTS → talamus → insula yölidan boradi; hid esa talamusni çetlab limbik tizimga yetadi.
+Q o11 m | Ta’m hujayrasi haqida qaysi fikr töğri?
++ U neyron emas, ixtisoslaşgan epiteliy hujayrasi
+- U birlamçi sezgi neyroni, aksoni miyaga boradi
+- U umrbod yangilanmaydi
+- U nerv tolasisiz ham saqlanadi
+E Ta’m hujayrasi epiteliy hujayrasi; u sezgi nerv tolalarini mediator orqali qözğatadi. Nerv kesilsa, kurtak degeneratsiyaga uçraydi.
+
+Q o15 e | Novsimon sörğiçlar tilning qayerida joylaşgan?
++ Orqa qismida, V şaklida qator
+- Uçida
+- Yon çetlari burmalarida
+- Butun yuzasida bir tekis
+E Novsimon sörğiçlar eng yirik, soni oz; barça kurtaklarning taxminan yarmi şu yerda.
+
+Q o17 m | «Ta’m xaritasi» (tilning har qismi bitta ta’mni sezadi) haqida qaysi fikr töğri?
++ Bu afsona: har bir ta’m tilning barça qismlarida seziladi
+- Uç şirinni, orqa aççiqni sezadi — bu isbotlangan
+- Faqat umami bir joyda seziladi
+- Xarita faqat bolalarda töğri
+E Ta’m sifati hujayra turi bilan belgilanadi va bunday hujayralar tilning hamma joyida bor; joylar farqi juda kiçik.
+
+Q o23 e | Şör ta’mni sezuvçi kanal qaysi?
++ ENaC (epitelial natriy kanali)
+- T1R2 + T1R3
+- TRPM5
+- Otopetrin-1
+E Na⁺ ENaC orqali kirib hujayrani depolyarizatsiyalaydi; ENaC ni amilorid tösadi.
+
+Q o25 m | Şirin ta’m retseptori qaysi?
++ T1R2 + T1R3
+- T1R1 + T1R3
+- T2R
+- ENaC
+E T1R2 + T1R3 gustdutsin orqali PLC → IP₃ → Ca²⁺ → TRPM5 yölini işga tuşiradi. T1R1 + T1R3 — umami.
+
+Q o27 h | Nega bitta aççiq hujayrada köp T2R ifodalanişi foydali?
++ Miya qaysi modda ekanini emas, «zaharli bölişi mumkin» ekanini biliş uçun köp turdagi aççiq moddalarni bitta signalga birlaştiradi
+- Har xil aççiq moddalarni aniq farqlaş uçun
+- Şirin ta’mni kuçaytiriş uçun
+- Hujayra umrini uzaytiriş uçun
+E Himoya uçun aççiq moddaning aniq turi emas, uning borligi muhim; şuning uçun köp T2R bitta hujayrada birlaşgan.
+
+Q o28 h | Şirin, umami va aççiq ta’m hujayralari qaysi mediatorni qanday ajratadi?
++ ATP ni pufakçasiz, membrana kanallari orqali
+- Serotoninni sinaptik pufakçalar orqali
+- Glutamatni pufakçalar orqali
+- Asetilxolinni
+E Boron ma’lumotiga köra, bu hujayralar ATP ni kanallar orqali ajratadi; şör va nordon hujayralar esa serotoninni pufakçalar orqali.
+
+Q o32 e | Tilning oldingi 2/3 qismidan ta’m tolalari qaysi nerv orqali ketadi?
++ Yuz nervi (VII), nogora tori orqali
+- Til-halqum nervi (IX)
+- Adaşgan nerv (X)
+- Til osti nervi (XII)
+E Oldingi 2/3 — VII (nogora tori), orqa 1/3 — IX, til ildizi va halqum — X.
+
+Q o33 m | Barça ta’m tolalari miya ustunining qaysi yadrosida tugaydi?
++ Yakka yöl yadrosida
+- Çiğanoq yadrolarida
+- Edinger–Vestfal yadrosida
+- Ustki zaytun yadrosida
+E Yakka yöl yadrosidan signal talamusning VPM yadrosiga, keyin ta’m qobiğiga (orolça–peşona qopqoği) boradi.
+
+Q o36 m | Bell falajida (yuz nervi çakka suyagi içida zararlanganda) ta’m qayerda yöqolişi mumkin?
++ Tilning oldingi 2/3 qismida
+- Tilning orqa 1/3 qismida
+- Faqat halqumda
+- Butun oğizda
+E Nogora tori tolalari yuz nervi bilan birga çakka suyagi içidan ötadi.
+
+Q o49 e | Ovqatdan keyin kasal bölgan odam keyin şu ovqatdan jirkansa, bu hodisa nima deyiladi?
++ Ta’mdan jirkaniş (taste aversion)
+- Ta’m körligi
+- Ageuziya
+- Ta’m moslaşişi
+E Bu bir martalik tajribadan kuçli örganiladi; ma’nosi — zaharli ovqatni qayta yemaslik.
+
+Q o55 m | Hid biliş hujayrasi qanday hujayra?
++ Bipolyar neyron, har 4–8 haftada yangilanadi
+- Epiteliy hujayrasi, nerv tolasini mediator orqali qözğatadi
+- Multipolyar neyron, umrbod yangilanmaydi
+- Bez hujayrasi
+E Hid hujayrasi — haqiqiy neyron; u bazal hujayralardan doimo yangilanadigan kam sonli neyronlardan biri.
+
+Q o57 e | Hid hujayralarining aksonlari hid piyozçasiga qayerdan ötadi?
++ Ğalvirsimon plastinka teşiklaridan
+- Yumaloq teşikdan
+- Körv kanalidan
+- Burun-köz yoşi kanalidan
+E Ğalvirsimon plastinka sinsa, aksonlar uzilib anosmiya rivojlanişi mumkin.
+
+Q o62 m | Hid transduksiyasining töğri ketma-ketligi qaysi?
++ Retseptor → G_olf → adenilatsiklaza → cAMP → kation kanallari oçiladi → Ca²⁺ Cl⁻ kanalini oçadi
+- Retseptor → transdutsin → fosfodiesteraza → cGMP kamayadi
+- Retseptor → gustdutsin → IP₃ → TRPM5
+- Retseptor → ENaC → Na⁺ kiradi
+E cAMP Na⁺ va Ca²⁺ ötkazuvçi kanallarni oçadi; kirgan Ca²⁺ Cl⁻ kanalini (ANO2) oçib, Cl⁻ çiqişi depolyarizatsiyani kuçaytiradi.
+
+Q o62 h | Hid hujayrasida Cl⁻ kanali oçilganda nega depolyarizatsiya böladi?
++ Hid hujayrasi içida Cl⁻ konsentratsiyasi yuqori, şuning uçun Cl⁻ hujayradan çiqadi
+- Cl⁻ hujayraga kiradi
+- Cl⁻ kanali Na⁺ ni ham ötkazadi
+- Cl⁻ K⁺ kanallarini yopadi
+E Manfiy ionning çiqişi hujayra içini musbatroq qiladi — bu qöşimça kuçaytiriş bosqiçi.
+
+Q o65 e | Nega tabiiy gazga metilmerkaptan qöşiladi?
++ U juda kam miqdorda ham hidlanadi, gaz sizib çiqsa bilinadi
+- U gazning yonişini yaxşilaydi
+- U gazni zararsizlantiradi
+- U gazning rangini özgartiradi
+E Metilmerkaptan havoning har millilitrida grammning 25 trillondan bir qismi bölsa ham seziladi — hid kaskadining kuçaytirişi tufayli.
+
+Q o71 m | Hid qanday kodlanadi?
++ Retseptorlar qözğalişining kombinatsiyasi (naqşi) bilan; har hujayra bitta retseptor genini ifodalaydi
+- Har bir hid uçun alohida bitta retseptor bor
+- Yettita asosiy hid aralaşmasi bilan
+- Faqat hid kuçi bilan
+E Bitta molekula bir neçta retseptorni turli kuç bilan qözğatadi; odamda ≈350–400 funksional gen bölsa ham köp hidni ajratamiz.
+
+Q o70 h | Odamda funksional hid retseptori genlari taxminan neçta?
++ ≈350–400
+- ≈3
+- ≈30
+- ≈20 000
+E Hid retseptorlari — eng katta gen oilasi; kemiruvçilarda 1000 dan ortiq, odamda köpi psevdogen, funksionali ≈350–400.
+
+Q o68 m | Hid hissining bir daqiqada deyarli yöqolişi asosan qayerda sodir böladi?
++ Markaziy nerv tizimida (donador hujayralar orqali teskari tormozlaniş)
+- Faqat retseptorlarda
+- Şilimşiq qavatida
+- Ğalvirsimon plastinkada
+E Retseptorlar birinçi soniyada ≈50 % moslaşadi, keyin juda sekin; qolgan moslaşiş markaziy.
+
+Q o77 h | Har bir glomerulaga taxminan neçta hid hujayrasi aksoni keladi (Guyton)?
++ ≈25 000
+- ≈25
+- ≈250
+- ≈2,5 million
+E Glomerulada ≈25 000 akson ≈25 mitral va ≈60 tutamli hujayra dendritlariga yaqinlaşadi — kuçli konvergensiya sezgirlikni oşiradi.
+
+Q o84 m | Hid sezgisining boşqa sezgilardan asosiy farqi nimada?
++ Signal qobiqqa talamusdan ötmasdan keladi
+- Retseptorlari epiteliy hujayralari
+- Signal faqat qarama-qarşi yarimşarga boradi
+- U umuman qobiqqa yetmaydi
+E Lateral hid sohasidan signal töğridan-töğri paleokorteksga boradi; «yangi» yöl esa talamusning dorsomedial yadrosi orqali orbitofrontal qobiqqa.
+
+Q o83 m | Medial hid sohasi («juda qadimgi» tizim) qanday javoblarni ta’minlaydi?
++ Oddiy reflekslar: ovqat hidiga söleklaniş, lablarni yalaş
+- Hidni ongli farqlaş
+- Ovqatdan jirkanişni örganiş
+- Hid xotirasini saqlaş
+E Medial soha septal yadrolar orqali gipotalamusga signal beradi; lateral soha örganişda, orbitofrontal qobiq ongli tahlilda işlaydi.
+
+Q o59 e | Anosmiya nima?
++ Hid sezgisining yöqolişi
+- Ta’m sezgisining yöqolişi
+- Hidni buzilgan holda seziş
+- Hidga haddan taşqari sezgirlik
+E Sabablari: burun bitişi, virusli infeksiya, boş jarohati, ösmalar; Parkinson kasalligining erta belgisi bölişi mumkin.

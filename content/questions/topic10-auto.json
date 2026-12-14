@@ -1,953 +1,3891 @@
 {
- "origin": "Claude (DrStudy sessiyasi) — kitobning özbekça izohlari (Guyton & Hall, 14-naşr) asosida, 2026-11-17. Ekspert tekşiruvi kerak.",
+ "origin": "Claude (iMedu sessiyasi) — iMedu’ning öz matni (Guyton, Netter, Costanzo, Boron asosida) böyiça, 2026-12-09. Ekspert tekşiruvi kerak.",
  "questions": [
   {
    "id": "q10-c50-01",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch50",
-   "stem": "Közning umumiy sindiriş kuçi taxminan qança?",
+   "stem": "Parallel nurlarni 0,5 m masofada yiğadigan linzaning kuçi qança?",
    "options": [
     {
      "id": "q10-c50-01-a",
-     "text": "~20 dioptriya"
+     "text": "+0,5 D"
     },
     {
      "id": "q10-c50-01-b",
-     "text": "~10 dioptriya"
+     "text": "+5 D"
     },
     {
      "id": "q10-c50-01-c",
-     "text": "~59 dioptriya"
+     "text": "+2 D"
     },
     {
      "id": "q10-c50-01-d",
-     "text": "~100 dioptriya"
+     "text": "−2 D"
     }
    ],
    "answerOptionId": "q10-c50-01-c",
-   "explanation": "Közning umumiy kuçi ~59 D; uning 2/3 qismi şox pardaning old yuzasiga, gavharga ~20 D töğri keladi.",
+   "explanation": "Dioptriya = 1 m / fokus masofasi. 1 / 0,5 = 2, demak +2 D.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch50",
     "topicId": "10",
-    "blockId": "ch50-u1",
-    "printedPage": 589,
-    "pdfPage": 594,
-    "basis": "summary_uz"
+    "blockId": "ch50-o21",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c50-02",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch50",
-   "stem": "Közning sindiriş kuçining eng katta qismi qayerda hosil böladi?",
+   "stem": "Botiq linza nurlarni qanday özgartiradi?",
    "options": [
     {
      "id": "q10-c50-02-a",
-     "text": "Gavharda"
+     "text": "Bitta nuqtaga yiğadi (konvergensiya)"
     },
     {
      "id": "q10-c50-02-b",
-     "text": "Şox pardaning old yuzasida (havo bilan çegara)"
+     "text": "Tarqatadi (divergensiya)"
     },
     {
      "id": "q10-c50-02-c",
-     "text": "Tör pardada"
+     "text": "Özgartirmaydi"
     },
     {
      "id": "q10-c50-02-d",
-     "text": "Şişasimon tanada"
+     "text": "Faqat bir tekislikda yiğadi"
     }
    ],
    "answerOptionId": "q10-c50-02-b",
-   "explanation": "Havo (1,00) va şox parda (1,38) sindiriş körsatkiçlari farqi katta, şuning uçun kuçning ~2/3 qismi şu yerda.",
-   "difficulty": "medium",
+   "explanation": "Botiq linzada çetdagi nurlar markazdan uzoqlaşadigan tomonga egiladi — nurlar tarqaladi. Qavariq linza esa yiğadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch50",
     "topicId": "10",
-    "blockId": "ch50-u5",
-    "printedPage": 589,
-    "pdfPage": 594,
-    "basis": "summary_uz"
+    "blockId": "ch50-o10",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c50-03",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch50",
-   "stem": "Fokus masofasi 0,5 m bölgan linzaning kuçi neça dioptriya?",
+   "stem": "Silindrik linzaning sferik linzadan farqi nimada?",
    "options": [
     {
      "id": "q10-c50-03-a",
-     "text": "+0,5 D"
+     "text": "Nurlarni hamma tomondan bitta nuqtaga yiğadi"
     },
     {
      "id": "q10-c50-03-b",
-     "text": "+5 D"
+     "text": "Nurlarni umuman sindirmaydi"
     },
     {
      "id": "q10-c50-03-c",
-     "text": "−2 D"
+     "text": "Faqat tarqatuvçi bölib işlaydi"
     },
     {
      "id": "q10-c50-03-d",
-     "text": "+2 D"
+     "text": "Nurlarni faqat bir tekislikda egadi va ularni çiziqqa yiğadi"
     }
    ],
    "answerOptionId": "q10-c50-03-d",
-   "explanation": "Dioptriya = 1 m / fokus masofasi: 1/0,5 = 2 D.",
+   "explanation": "Silindrik linza bir tekislikda egilgan, şuning uçun fokusi nuqta emas, çiziq. Ikkita tik qöyilgan silindrik linza birga sferik linza kabi işlaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch50",
     "topicId": "10",
-    "blockId": "ch50-u3",
-    "printedPage": 589,
-    "pdfPage": 594,
-    "basis": "summary_uz"
+    "blockId": "ch50-o13",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c50-04",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch50",
-   "stem": "Akkomodatsiya deganda nima tuşuniladi?",
+   "stem": "Közning sindiriş kuçining eng katta qismini qaysi yuza beradi?",
    "options": [
     {
      "id": "q10-c50-04-a",
-     "text": "Şox parda egriligining özgarişi"
+     "text": "Gavharning orqa yuzasi"
     },
     {
      "id": "q10-c50-04-b",
-     "text": "Tasvirning töğrilanişi"
+     "text": "Şişasimon tana yuzasi"
     },
     {
      "id": "q10-c50-04-c",
-     "text": "Qoraçiqning torayişi"
+     "text": "Gavharning old yuzasi"
     },
     {
      "id": "q10-c50-04-d",
-     "text": "Gavhar qavariqligini özgartirib yaqin narsalarga fokuslaş"
+     "text": "Şox pardaning old yuzasi"
     }
    ],
    "answerOptionId": "q10-c50-04-d",
-   "explanation": "Gavhar suyuqliklar içida ~20 D beradi, lekin uning qavariqligini miya signallari özgartira oladi.",
+   "explanation": "Kuçning taxminan 2/3 qismi şox pardaning old yuzasiga töğri keladi, çunki havo (1,00) va şox parda (1,38) körsatkiçlari farqi eng katta.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch50",
     "topicId": "10",
-    "blockId": "ch50-u5",
-    "printedPage": 589,
-    "pdfPage": 594,
-    "basis": "summary_uz"
+    "blockId": "ch50-o31",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c50-05",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch50",
-   "stem": "Botiq (konkav) linza nurlarga qanday ta’sir qiladi?",
+   "stem": "«Soddalaştirilgan köz» modelida közning umumiy kuçi taxminan qança?",
    "options": [
     {
      "id": "q10-c50-05-a",
-     "text": "Nurlarni bitta nuqtada yiğadi"
+     "text": "≈20 D"
     },
     {
      "id": "q10-c50-05-b",
-     "text": "Nurlarni bukmaydi"
+     "text": "≈100 D"
     },
     {
      "id": "q10-c50-05-c",
-     "text": "Faqat bitta tekislikda bukadi"
+     "text": "≈34 D"
     },
     {
      "id": "q10-c50-05-d",
-     "text": "Nurlarni soçadi; kuçi manfiy dioptriya bilan ifodalanadi"
+     "text": "≈59 D"
     }
    ],
    "answerOptionId": "q10-c50-05-d",
-   "explanation": "Qavariq linza nurlarni yiğadi, botiq linza soçadi (−1, −10 D), silindrik linza faqat bitta tekislikda bukadi.",
-   "difficulty": "hard",
+   "explanation": "Barça sindiruvçi yuzalar bitta linza deb qaralganda közning umumiy kuçi uzoqqa qaraganda ≈59 D (Boron ≈60 D).",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch50",
     "topicId": "10",
-    "blockId": "ch50-u3",
-    "printedPage": 589,
-    "pdfPage": 594,
-    "basis": "summary_uz"
+    "blockId": "ch50-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-06",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Suv ostida közni oçganda nega hamma narsa xira körinadi?",
+   "options": [
+    {
+     "id": "q10-c50-06-a",
+     "text": "Suvda qoraçiq maksimal kengayadi"
+    },
+    {
+     "id": "q10-c50-06-b",
+     "text": "Suv tör pardani sovutadi"
+    },
+    {
+     "id": "q10-c50-06-c",
+     "text": "Suv gavharni şişirib yuboradi"
+    },
+    {
+     "id": "q10-c50-06-d",
+     "text": "Şox parda oldida havo emas, suv turgani uçun uning old yuzasi deyarli sindirmay qöyadi"
+    }
+   ],
+   "answerOptionId": "q10-c50-06-d",
+   "explanation": "Suvning sindiriş körsatkiçi (≈1,33) şox pardanikiga yaqin, közning asosiy sindiruvçi yuzasi işlamay qoladi. Niqob şox parda oldida havo qatlamini qaytaradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-07",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Yaqindagi buyumga qaraganda (akkomodatsiya) nima sodir böladi?",
+   "options": [
+    {
+     "id": "q10-c50-07-a",
+     "text": "Gavhar oldinga siljiydi, şakli özgarmaydi"
+    },
+    {
+     "id": "q10-c50-07-b",
+     "text": "Şox parda qavariqroq böladi"
+    },
+    {
+     "id": "q10-c50-07-c",
+     "text": "Kiprikli muşak qisqaradi, boylamlar böşaşadi, gavhar qavariqroq böladi"
+    },
+    {
+     "id": "q10-c50-07-d",
+     "text": "Kiprikli muşak böşaşadi, boylamlar taranglaşadi, gavhar yassilanadi"
+    }
+   ],
+   "answerOptionId": "q10-c50-07-c",
+   "explanation": "Kiprikli muşakning meridional va sirkulyar tolalari qisqarganda boylamlar böşaşadi va gavhar kapsula elastikligi bilan şarga yaqinlaşadi — kuçi oşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o42",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-08",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Kiprikli muşakni asosan qaysi nervlar boşqaradi?",
+   "options": [
+    {
+     "id": "q10-c50-08-a",
+     "text": "III kalla nervi orqali keladigan parasimpatik tolalar"
+    },
+    {
+     "id": "q10-c50-08-b",
+     "text": "VI kalla nervi"
+    },
+    {
+     "id": "q10-c50-08-c",
+     "text": "V kalla nervining sezuvçi tolalari"
+    },
+    {
+     "id": "q10-c50-08-d",
+     "text": "Simpatik tolalar"
+    }
+   ],
+   "answerOptionId": "q10-c50-08-a",
+   "explanation": "Parasimpatik qözğaliş kiprikli muşakni qisqartiradi va akkomodatsiyani oşiradi; bu tolalar III nerv orqali keladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o44",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-09",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Presbiopiyaning asosiy sababi nima?",
+   "options": [
+    {
+     "id": "q10-c50-09-a",
+     "text": "Yoş bilan gavharning elastikligini yöqotişi"
+    },
+    {
+     "id": "q10-c50-09-b",
+     "text": "Köz olmasining uzayişi"
+    },
+    {
+     "id": "q10-c50-09-c",
+     "text": "Kiprikli muşakning falaji"
+    },
+    {
+     "id": "q10-c50-09-d",
+     "text": "Şox pardaning notekis egilişi"
+    }
+   ],
+   "answerOptionId": "q10-c50-09-a",
+   "explanation": "Gavhar yoş bilan qalinlaşadi va elastikligini yöqotadi; akkomodatsiya kuçi bolada ≈14 D dan 45–50 yoşda 2 D dan kamga tuşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-10",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Qoraçiq torayganda nima oşadi?",
+   "options": [
+    {
+     "id": "q10-c50-10-a",
+     "text": "Tör pardaga tuşadigan yoruğlik miqdori"
+    },
+    {
+     "id": "q10-c50-10-b",
+     "text": "Xromatik aberratsiya"
+    },
+    {
+     "id": "q10-c50-10-c",
+     "text": "Közning sindiriş kuçi"
+    },
+    {
+     "id": "q10-c50-10-d",
+     "text": "Fokus çuqurligi"
+    }
+   ],
+   "answerOptionId": "q10-c50-10-d",
+   "explanation": "Tor qoraçiqda nurlar ingiçka dastada ötadi, şuning uçun tör parda fokusdan biroz siljisa ham tasvir aniq qoladi. Közni qisib qaraş ham şu tamoyilga asoslangan.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-11",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Miopiyada uzoqdagi buyumdan kelgan nurlar qayerda töplanadi?",
+   "options": [
+    {
+     "id": "q10-c50-11-a",
+     "text": "Ikki xil masofada"
+    },
+    {
+     "id": "q10-c50-11-b",
+     "text": "Tör parda oldida"
+    },
+    {
+     "id": "q10-c50-11-c",
+     "text": "Tör parda ortida"
+    },
+    {
+     "id": "q10-c50-11-d",
+     "text": "Aynan tör pardada"
+    }
+   ],
+   "answerOptionId": "q10-c50-11-b",
+   "explanation": "Miopiyada köz olmasi odatda uzun, şuning uçun böşaşgan közda fokus tör parda oldiga tuşadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o61",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-12",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Miopiyani qanday linza tuzatadi?",
+   "options": [
+    {
+     "id": "q10-c50-12-a",
+     "text": "Prizma"
+    },
+    {
+     "id": "q10-c50-12-b",
+     "text": "Qavariq sferik linza"
+    },
+    {
+     "id": "q10-c50-12-c",
+     "text": "Botiq sferik linza (manfiy dioptriya)"
+    },
+    {
+     "id": "q10-c50-12-d",
+     "text": "Silindrik linza"
+    }
+   ],
+   "answerOptionId": "q10-c50-12-c",
+   "explanation": "Miop közning kuçi ortiqça; botiq linza nurlarni biroz tarqatib, fokusni tör pardaga suradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o64",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-13",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Gipermetropiyaning eng köp uçraydigan sababi nima?",
+   "options": [
+    {
+     "id": "q10-c50-13-a",
+     "text": "Gavharning xiralaşişi"
+    },
+    {
+     "id": "q10-c50-13-b",
+     "text": "Şox pardaning bir tekislikda ortiqça egilişi"
+    },
+    {
+     "id": "q10-c50-13-c",
+     "text": "Köz olmasining juda qisqaligi"
+    },
+    {
+     "id": "q10-c50-13-d",
+     "text": "Köz olmasining juda uzunligi"
+    }
+   ],
+   "answerOptionId": "q10-c50-13-c",
+   "explanation": "Qisqa közda fokus tör parda ortiga tuşadi; odam buni akkomodatsiya bilan qisman yengadi, keksayganda esa qiyinlaşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o59",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-14",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Astigmatizmning odatdagi sababi nima?",
+   "options": [
+    {
+     "id": "q10-c50-14-a",
+     "text": "Şox pardaning bir tekislikda haddan taşqari egilgani"
+    },
+    {
+     "id": "q10-c50-14-b",
+     "text": "Köz olmasining uzunligi"
+    },
+    {
+     "id": "q10-c50-14-c",
+     "text": "Qoraçiqning torligi"
+    },
+    {
+     "id": "q10-c50-14-d",
+     "text": "Gavharning elastikligi yöqolişi"
+    }
+   ],
+   "answerOptionId": "q10-c50-14-a",
+   "explanation": "Astigmatizmda bir tekislikdagi nurlar boşqasidagidan boşqa masofada fokuslanadi; akkomodatsiya buni tuzata olmaydi, silindrik linza kerak.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-15",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Katarakta nima?",
+   "options": [
+    {
+     "id": "q10-c50-15-a",
+     "text": "Köz içi bosimining oşişi"
+    },
+    {
+     "id": "q10-c50-15-b",
+     "text": "Gavharning xiralaşib, noşaffof bölib qolişi"
+    },
+    {
+     "id": "q10-c50-15-c",
+     "text": "Tör parda köçişi"
+    },
+    {
+     "id": "q10-c50-15-d",
+     "text": "Şox pardaning konussimon börtişi"
+    }
+   ],
+   "answerOptionId": "q10-c50-15-b",
+   "explanation": "Kataraktada gavhar tolalaridagi oqsillar denaturatsiyaga va koagulyatsiyaga uçraydi; ağir holda gavhar olib taşlanib, sun’iy linza qöyiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-16",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Normal közning ikki nuqtali manbani ajratiş ötkirligi taxminan qança?",
+   "options": [
+    {
+     "id": "q10-c50-16-a",
+     "text": "25 yoy soniyasi"
+    },
+    {
+     "id": "q10-c50-16-b",
+     "text": "5 yoy soniyasi"
+    },
+    {
+     "id": "q10-c50-16-c",
+     "text": "2 gradus"
+    },
+    {
+     "id": "q10-c50-16-d",
+     "text": "1 yoy daqiqasi 30 soniya"
+    }
+   ],
+   "answerOptionId": "q10-c50-16-a",
+   "explanation": "Ikki nuqtadan kelgan nurlar közga kamida ≈25″ burçak bilan tuşsa, ular odatda ikkita nuqta bölib körinadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o84",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-17",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Suvsimon suyuqlikni asosan qaysi tuzilma hosil qiladi?",
+   "options": [
+    {
+     "id": "q10-c50-17-a",
+     "text": "Kiprikli ösimtalar"
+    },
+    {
+     "id": "q10-c50-17-b",
+     "text": "Şlemm kanali"
+    },
+    {
+     "id": "q10-c50-17-c",
+     "text": "Rangdor parda"
+    },
+    {
+     "id": "q10-c50-17-d",
+     "text": "Şişasimon tana"
+    }
+   ],
+   "answerOptionId": "q10-c50-17-a",
+   "explanation": "Suvsimon suyuqlik ≈2–3 µL/daqiqa tezlikda deyarli töliq kiprikli ösimtalar epiteliysining faol sekretsiyasi bilan hosil böladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o98",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-18",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Suvsimon suyuqlik közdan qaysi yöl bilan çiqib ketadi?",
+   "options": [
+    {
+     "id": "q10-c50-18-a",
+     "text": "Qoraçiq → orqa kamera → kiprikli ösimtalar"
+    },
+    {
+     "id": "q10-c50-18-b",
+     "text": "Şox parda orqali buğlanib"
+    },
+    {
+     "id": "q10-c50-18-c",
+     "text": "Orqa kamera → şişasimon tana → tör parda tomirlari"
+    },
+    {
+     "id": "q10-c50-18-d",
+     "text": "Old kamera burçagidagi trabekulalar töri → Şlemm kanali → köz taşqarisidagi venalar"
+    }
+   ],
+   "answerOptionId": "q10-c50-18-d",
+   "explanation": "Suyuqlik qoraçiq orqali old kameraga, keyin şox parda–rangdor parda burçagidagi trabekulalar orqali Şlemm kanaliga ötadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o103",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-19",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Normal köz içi bosimi örtaça qança?",
+   "options": [
+    {
+     "id": "q10-c50-19-a",
+     "text": "≈40 mm sim. ust."
+    },
+    {
+     "id": "q10-c50-19-b",
+     "text": "≈5 mm sim. ust."
+    },
+    {
+     "id": "q10-c50-19-c",
+     "text": "≈70 mm sim. ust."
+    },
+    {
+     "id": "q10-c50-19-d",
+     "text": "≈15 mm sim. ust. (12–20)"
+    }
+   ],
+   "answerOptionId": "q10-c50-19-d",
+   "explanation": "Normal köz içi bosimi örtaça ≈15 mm sim. ust., oraliği 12–20. Boron ≈20 deydi — bu normaning yuqori çegarasi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o109",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c50-20",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch50",
+   "stem": "Glaukomada körlik nima sababdan rivojlanadi?",
+   "options": [
+    {
+     "id": "q10-c50-20-a",
+     "text": "Şox parda şişib, yoruğlikni ötkazmaydi"
+    },
+    {
+     "id": "q10-c50-20-b",
+     "text": "Tör parda pigment epiteliysidan köçadi"
+    },
+    {
+     "id": "q10-c50-20-c",
+     "text": "Gavhar xiralaşadi"
+    },
+    {
+     "id": "q10-c50-20-d",
+     "text": "Körv nervi diskida aksonlar siqilib, aksonal oqim tösiladi va neyronlar nobud böladi"
+    }
+   ],
+   "answerOptionId": "q10-c50-20-d",
+   "explanation": "Yuqori bosim körv nervi diskida aksonlarni siqadi, sitoplazmaning aksonal oqimi buziladi; körv nervi tolalari nobud böladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch50",
+    "topicId": "10",
+    "blockId": "ch50-o115",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c51-01",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch51",
-   "stem": "Tungi (xira yoruğlikdagi) körişni qaysi fotoretseptorlar ta’minlaydi?",
+   "stem": "Yoruğlik tör pardaga qaysi tomondan kiradi?",
    "options": [
     {
      "id": "q10-c51-01-a",
-     "text": "Kolbaçalar"
+     "text": "Taşqaridan: avval pigment qatlamdan ötadi"
     },
     {
      "id": "q10-c51-01-b",
-     "text": "Bipolar hujayralar"
+     "text": "Körv nervi diski orqali"
     },
     {
      "id": "q10-c51-01-c",
-     "text": "Ganglion hujayralar"
+     "text": "Faqat fovea orqali"
     },
     {
      "id": "q10-c51-01-d",
-     "text": "Tayoqçalar"
+     "text": "Içkaridan: avval ganglioz hujayralar va boşqa qatlamlardan ötib, eng çetdagi fotoretseptorlarga yetadi"
     }
    ],
    "answerOptionId": "q10-c51-01-d",
-   "explanation": "Tayoqçalar xira yoruğlik va oq-qora körişni, kolbaçalar rangli körişni ta’minlaydi.",
-   "difficulty": "easy",
+   "explanation": "Tör parda «teskari» tuzilgan; foveada içki qatlamlar yon tomonga surilgani uçun yoruğlik kolbaçalarga töğri tuşadi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch51",
     "topicId": "10",
-    "blockId": "ch51-u1",
-    "printedPage": 600,
-    "pdfPage": 605,
-    "basis": "summary_uz"
+    "blockId": "ch51-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c51-02",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch51",
-   "stem": "Yoruğlik ta’sirida fotoretseptor qanday javob beradi?",
+   "stem": "Markaziy fovea deyarli faqat qaysi hujayralardan iborat?",
    "options": [
     {
      "id": "q10-c51-02-a",
-     "text": "Na⁺ kanallari oçilib, depolyarizatsiyalanadi"
+     "text": "Tayoqçalardan"
     },
     {
      "id": "q10-c51-02-b",
-     "text": "Na⁺ kanallari yopilib, giperpolyarizatsiyalanadi"
+     "text": "Kolbaçalardan"
     },
     {
      "id": "q10-c51-02-c",
-     "text": "Harakat potensiali hosil qiladi"
+     "text": "Ganglioz hujayralardan"
     },
     {
      "id": "q10-c51-02-d",
-     "text": "K⁺ kanallari yopiladi"
+     "text": "Gorizontal hujayralardan"
     }
    ],
    "answerOptionId": "q10-c51-02-b",
-   "explanation": "Rodopsin parçalanib cGMP kaskadi orqali Na⁺ kanallarini yopadi va retseptor giperpolyarizatsiyalanadi.",
-   "difficulty": "medium",
+   "explanation": "Markaziy fovea (diametri ≈0,3 mm) deyarli faqat ingiçka va uzun kolbaçalardan tuzilgan — eng ötkir köriş joyi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch51",
     "topicId": "10",
-    "blockId": "ch51-u1",
-    "printedPage": 600,
-    "pdfPage": 605,
-    "basis": "summary_uz"
+    "blockId": "ch51-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c51-03",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch51",
-   "stem": "Tör pardada qaysi hujayralar harakat potensiali hosil qiladi?",
+   "stem": "Tayoqçalardagi köriş pigmenti qaysi?",
    "options": [
     {
      "id": "q10-c51-03-a",
-     "text": "Faqat ganglion hujayralar"
+     "text": "Rodopsin"
     },
     {
      "id": "q10-c51-03-b",
-     "text": "Gorizontal hujayralar"
+     "text": "Melanopsin"
     },
     {
      "id": "q10-c51-03-c",
-     "text": "Tayoqça va kolbaçalar"
+     "text": "Fotopsin"
     },
     {
      "id": "q10-c51-03-d",
-     "text": "Bipolar hujayralar"
+     "text": "Melanin"
     }
    ],
    "answerOptionId": "q10-c51-03-a",
-   "explanation": "Signal bipolar, gorizontal va amakrin hujayralar orqali elektrotonik uzatiladi; faqat ganglion hujayralar AP hosil qiladi.",
-   "difficulty": "medium",
+   "explanation": "Tayoqçalar taşqi segmenti disklarida rodopsin, kolbaçalarda esa uç xil rang pigmenti bor.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch51",
     "topicId": "10",
-    "blockId": "ch51-u1",
-    "printedPage": 600,
-    "pdfPage": 605,
-    "basis": "summary_uz"
+    "blockId": "ch51-o17",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c51-04",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch51",
-   "stem": "Markaziy fovea qanday fotoretseptorlardan iborat?",
+   "stem": "Pigment qatlamdagi melaninning asosiy vazifasi nima?",
    "options": [
     {
      "id": "q10-c51-04-a",
-     "text": "Fotoretseptorlar yöq"
+     "text": "Köz içi bosimini saqlaş"
     },
     {
      "id": "q10-c51-04-b",
-     "text": "Deyarli faqat kolbaçalardan"
+     "text": "Köz içida yoruğlikning qaytişiga yöl qöymaslik"
     },
     {
      "id": "q10-c51-04-c",
-     "text": "Teng miqdorda tayoqça va kolbaçalardan"
+     "text": "Kolbaçalarni oziqlantiriş"
     },
     {
      "id": "q10-c51-04-d",
-     "text": "Deyarli faqat tayoqçalardan"
+     "text": "Yoruğlikni cGMP ga aylantiriş"
     }
    ],
    "answerOptionId": "q10-c51-04-b",
-   "explanation": "Fovea (0,3 mm) deyarli faqat ingiçka kolbaçalardan iborat; tomirlar va içki qatlamlar yon tomonga surilgan.",
+   "explanation": "Melanin bölmasa, nurlar köz içida qaytib, tör pardani bir tekis yoritadi — albinizmda köriş ötkirligi keskin past.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch51",
     "topicId": "10",
-    "blockId": "ch51-u6",
-    "printedPage": 600,
-    "pdfPage": 605,
-    "basis": "summary_uz"
+    "blockId": "ch51-o21",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c51-05",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch51",
-   "stem": "Albinizmda köriş ötkirligi nima uçun past?",
+   "stem": "Rodopsin qaysi qismlardan tuzilgan?",
    "options": [
     {
      "id": "q10-c51-05-a",
-     "text": "Gavhar şaffof emas"
+     "text": "Transdutsin va cGMP"
     },
     {
      "id": "q10-c51-05-b",
-     "text": "Optik nerv rivojlanmagan"
+     "text": "Melanopsin va A vitamini"
     },
     {
      "id": "q10-c51-05-c",
-     "text": "Pigment qatlamida melanin yöqligi sababli yoruğlik köz içida hamma tomonga qaytadi"
+     "text": "Skotopsin oqsili va 11-cis-retinal"
     },
     {
      "id": "q10-c51-05-d",
-     "text": "Kolbaçalar umuman yöq"
+     "text": "Fotopsin va all-trans-retinal"
     }
    ],
    "answerOptionId": "q10-c51-05-c",
-   "explanation": "Melanin yoruğlik qaytişiga yöl qöymaydi; albinizmda eng yaxşi korreksiyada ham ötkirlik 20/100–20/200.",
-   "difficulty": "hard",
+   "explanation": "Rodopsin — skotopsin va 11-cis-retinal birikmasi. Yoruğlik 11-cis-retinalni all-trans şaklga aylantiradi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch51",
     "topicId": "10",
-    "blockId": "ch51-u10",
-    "printedPage": 600,
-    "pdfPage": 605,
-    "basis": "summary_uz"
+    "blockId": "ch51-o29",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-06",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Rodopsinning qaysi oraliq mahsuloti tayoqçada elektr özgarişlarni qözğatadi?",
+   "options": [
+    {
+     "id": "q10-c51-06-a",
+     "text": "Metarodopsin II"
+    },
+    {
+     "id": "q10-c51-06-b",
+     "text": "Metarodopsin I"
+    },
+    {
+     "id": "q10-c51-06-c",
+     "text": "Lumirodopsin"
+    },
+    {
+     "id": "q10-c51-06-d",
+     "text": "Batorodopsin"
+    }
+   ],
+   "answerOptionId": "q10-c51-06-a",
+   "explanation": "Metarodopsin II (faollaşgan rodopsin) transdutsinni faollaştiradi va kaskadni boşlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-07",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Ağir A vitamini yetişmovçiligi qanday köriş buzilişiga olib keladi?",
+   "options": [
+    {
+     "id": "q10-c51-07-a",
+     "text": "Rang körligi"
+    },
+    {
+     "id": "q10-c51-07-b",
+     "text": "Şapkörlik (tungi körlik)"
+    },
+    {
+     "id": "q10-c51-07-c",
+     "text": "Miopiya"
+    },
+    {
+     "id": "q10-c51-07-d",
+     "text": "Glaukoma"
+    }
+   ],
+   "answerOptionId": "q10-c51-07-b",
+   "explanation": "Retinal va rodopsin kamayadi; kunduzi köriş yetarli, lekin kam yoruğlikda odam deyarli körmaydi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o38",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-08",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Tayoqçaga yoruğlik tuşganda uning membrana potensiali qanday özgaradi?",
+   "options": [
+    {
+     "id": "q10-c51-08-a",
+     "text": "Giperpolyarizatsiyalanadi"
+    },
+    {
+     "id": "q10-c51-08-b",
+     "text": "Depolyarizatsiyalanadi"
+    },
+    {
+     "id": "q10-c51-08-c",
+     "text": "Özgarmaydi"
+    },
+    {
+     "id": "q10-c51-08-d",
+     "text": "Harakat potensiali paydo böladi"
+    }
+   ],
+   "answerOptionId": "q10-c51-08-a",
+   "explanation": "Boşqa retseptorlardan farqli ravişda fotoretseptor yoruğlikda manfiyroq böladi, çunki taşqi segmentdagi Na⁺ kanallari yopiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o42",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-09",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Qoronğida tayoqçaning membrana potensiali taxminan qança?",
+   "options": [
+    {
+     "id": "q10-c51-09-a",
+     "text": "≈−70 mV"
+    },
+    {
+     "id": "q10-c51-09-b",
+     "text": "≈−40 mV"
+    },
+    {
+     "id": "q10-c51-09-c",
+     "text": "≈−90 mV"
+    },
+    {
+     "id": "q10-c51-09-d",
+     "text": "≈0 mV"
+    }
+   ],
+   "answerOptionId": "q10-c51-09-b",
+   "explanation": "Qoronğilik toki — taşqi segmentga Na⁺ ning doimiy kirişi — potensialni ≈−40 mV da uşlab turadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-10",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Fototransduksiya kaskadining töğri ketma-ketligi qaysi?",
+   "options": [
+    {
+     "id": "q10-c51-10-a",
+     "text": "Rodopsin → cGMP oşadi → K⁺ kanallari yopiladi"
+    },
+    {
+     "id": "q10-c51-10-b",
+     "text": "Rodopsin → transdutsin → cGMP-fosfodiesteraza → cGMP kamayadi → Na⁺ kanallari yopiladi"
+    },
+    {
+     "id": "q10-c51-10-c",
+     "text": "Rodopsin → fosfolipaza C → IP₃ → Ca²⁺ oşadi"
+    },
+    {
+     "id": "q10-c51-10-d",
+     "text": "Rodopsin → adenilatsiklaza → cAMP oşadi → Na⁺ kanallari oçiladi"
+    }
+   ],
+   "answerOptionId": "q10-c51-10-b",
+   "explanation": "Faol rodopsin transdutsinni, u fosfodiesterazani faollaştiradi; cGMP parçalanib kamayadi va cGMP bilan oçiq turgan Na⁺ kanallari yopiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o50",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-11",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Tayoqçani yarim töyintiriş uçun taxminan neçta foton yetadi?",
+   "options": [
+    {
+     "id": "q10-c51-11-a",
+     "text": "≈30"
+    },
+    {
+     "id": "q10-c51-11-b",
+     "text": "≈1"
+    },
+    {
+     "id": "q10-c51-11-c",
+     "text": "≈1 million"
+    },
+    {
+     "id": "q10-c51-11-d",
+     "text": "≈3000"
+    }
+   ],
+   "answerOptionId": "q10-c51-11-a",
+   "explanation": "Bitta foton ≈1 mV retseptor potensiali çaqiradi; ≈30 foton tayoqçani yarim töyintiradi — kaskad ta’sirni millionlab marta kuçaytiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-12",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Qaysi kolbaça pigmentining yutiliş çöqqisi ≈570 nm?",
+   "options": [
+    {
+     "id": "q10-c51-12-a",
+     "text": "Yaşil sezuvçi"
+    },
+    {
+     "id": "q10-c51-12-b",
+     "text": "Qizil sezuvçi"
+    },
+    {
+     "id": "q10-c51-12-c",
+     "text": "Kök sezuvçi"
+    },
+    {
+     "id": "q10-c51-12-d",
+     "text": "Rodopsin"
+    }
+   ],
+   "answerOptionId": "q10-c51-12-b",
+   "explanation": "Kök — 445 nm, yaşil — 535 nm, qizil — 570 nm; rodopsin — 505 nm.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o62",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-13",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Qoronğiga moslaşiş egri çiziğining birinçi qismi nima bilan boğliq?",
+   "options": [
+    {
+     "id": "q10-c51-13-a",
+     "text": "Tayoqçalarning sekin moslaşişi"
+    },
+    {
+     "id": "q10-c51-13-b",
+     "text": "Qoraçiqning kengayişi"
+    },
+    {
+     "id": "q10-c51-13-c",
+     "text": "Gavhar akkomodatsiyasi"
+    },
+    {
+     "id": "q10-c51-13-d",
+     "text": "Kolbaçalarning tez, lekin çeklangan moslaşişi"
+    }
+   ],
+   "answerOptionId": "q10-c51-13-d",
+   "explanation": "Kolbaçalarda kimyoviy jarayonlar tört marta tez, lekin ular kam moslaşadi; keyin sekinroq, ammo ança kuçli tayoqça moslaşişi boşlanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-14",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Uçala tur kolbaça taxminan bir xil qözğalsa, qanday rang seziladi?",
+   "options": [
+    {
+     "id": "q10-c51-14-a",
+     "text": "Oq"
+    },
+    {
+     "id": "q10-c51-14-b",
+     "text": "Kök"
+    },
+    {
+     "id": "q10-c51-14-c",
+     "text": "Sariq"
+    },
+    {
+     "id": "q10-c51-14-d",
+     "text": "Qizil"
+    }
+   ],
+   "answerOptionId": "q10-c51-14-a",
+   "explanation": "Oq rangga mos keladigan bitta tölqin uzunligi yöq — u uç kolbaçaning teng qözğalişidan seziladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o80",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-15",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Nega qizil-yaşil rang körligi asosan erkaklarda uçraydi?",
+   "options": [
+    {
+     "id": "q10-c51-15-a",
+     "text": "Testosteron kolbaçalarni yemiradi"
+    },
+    {
+     "id": "q10-c51-15-b",
+     "text": "Bu pigment genlari X xromosomada joylaşgan"
+    },
+    {
+     "id": "q10-c51-15-c",
+     "text": "Bu genlar Y xromosomada joylaşgan"
+    },
+    {
+     "id": "q10-c51-15-d",
+     "text": "Erkaklarda kolbaçalar kam"
+    }
+   ],
+   "answerOptionId": "q10-c51-15-b",
+   "explanation": "Erkakda bitta X xromosoma bor; undagi gen nuqsonli bölsa, rang körligi yuzaga çiqadi. Ayolda ikkinçi X odatda normal genga ega.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o84",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-16",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Tör pardaning qaysi neyronlari signalni doimo harakat potensiali bilan uzatadi?",
+   "options": [
+    {
+     "id": "q10-c51-16-a",
+     "text": "Bipolyar hujayralar"
+    },
+    {
+     "id": "q10-c51-16-b",
+     "text": "Gorizontal hujayralar"
+    },
+    {
+     "id": "q10-c51-16-c",
+     "text": "Fotoretseptorlar"
+    },
+    {
+     "id": "q10-c51-16-d",
+     "text": "Ganglioz hujayralar"
+    }
+   ],
+   "answerOptionId": "q10-c51-16-d",
+   "explanation": "Qolgan tör parda neyronlari signalni elektrotonik ötkaziş bilan uzatadi; faqat ganglioz hujayralar uzun körv nervi tolalari uçun harakat potensiali beradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o96",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-17",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Gorizontal hujayralarning asosiy vazifasi nima?",
+   "options": [
+    {
+     "id": "q10-c51-17-a",
+     "text": "Signalni körv nerviga harakat potensiali bilan uzatiş"
+    },
+    {
+     "id": "q10-c51-17-b",
+     "text": "Köz içi suyuqligini ajratiş"
+    },
+    {
+     "id": "q10-c51-17-c",
+     "text": "Lateral tormozlaş orqali kontrastni oşiriş"
+    },
+    {
+     "id": "q10-c51-17-d",
+     "text": "Rodopsinni qayta hosil qiliş"
+    }
+   ],
+   "answerOptionId": "q10-c51-17-c",
+   "explanation": "Gorizontal hujayralar çiqişi doimo tormozlovçi; yoritilgan nuqta atrofini tormozlab, tasvir çegaralarini aniqlaştiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o98",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-18",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Örtaça neçta tayoqça va kolbaça bitta ganglioz hujayraga yaqinlaşadi?",
+   "options": [
+    {
+     "id": "q10-c51-18-a",
+     "text": "≈60 tayoqça va 2 kolbaça"
+    },
+    {
+     "id": "q10-c51-18-b",
+     "text": "1 tayoqça va 1 kolbaça"
+    },
+    {
+     "id": "q10-c51-18-c",
+     "text": "≈1000 tayoqça"
+    },
+    {
+     "id": "q10-c51-18-d",
+     "text": "≈200 kolbaça"
+    }
+   ],
+   "answerOptionId": "q10-c51-18-a",
+   "explanation": "100 million tayoqça va 3 million kolbaça ≈1,6 million ganglioz hujayraga yaqinlaşadi. Foveada esa bitta kolbaça — bitta ganglioz hujayra.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o110",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-19",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "ON-markazli ganglioz hujayra qaysi holda qözğaladi?",
+   "options": [
+    {
+     "id": "q10-c51-19-a",
+     "text": "Butun tör parda bir tekis yoritilganda"
+    },
+    {
+     "id": "q10-c51-19-b",
+     "text": "Retseptiv maydon markaziga yoruğlik tuşganda"
+    },
+    {
+     "id": "q10-c51-19-c",
+     "text": "Yoruğlik öçirilganda"
+    },
+    {
+     "id": "q10-c51-19-d",
+     "text": "Retseptiv maydon halqasiga yoruğlik tuşganda"
+    }
+   ],
+   "answerOptionId": "q10-c51-19-b",
+   "explanation": "ON-markazli hujayra markaz yoritilganda qözğaladi, halqa yoritilganda tormozlanadi; OFF-markazli — aksinça.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o127",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c51-20",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch51",
+   "stem": "Melanopsinli ganglioz hujayralarning asosiy vazifasi nima?",
+   "options": [
+    {
+     "id": "q10-c51-20-a",
+     "text": "Harakat yönalişini aniqlaş"
+    },
+    {
+     "id": "q10-c51-20-b",
+     "text": "Rangni farqlaş"
+    },
+    {
+     "id": "q10-c51-20-c",
+     "text": "Mayda tafsilotlarni köriş"
+    },
+    {
+     "id": "q10-c51-20-d",
+     "text": "Sirkad ritm va qoraçiq refleksi uçun yoruğlik haqida signal beriş"
+    }
+   ],
+   "answerOptionId": "q10-c51-20-d",
+   "explanation": "Ular öz fotopigmenti melanopsinga ega va signalni asosan suprakiazmatik yadro va pretektal sohaga yuboradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch51",
+    "topicId": "10",
+    "blockId": "ch51-o119",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c52-01",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch52",
-   "stem": "Optik xiazmada qaysi tolalar kesişadi?",
+   "stem": "Körv kesişmasida (xiazmada) qaysi tolalar qarama-qarşi tomonga ötadi?",
    "options": [
     {
      "id": "q10-c52-01-a",
-     "text": "Tör pardaning nazal (burun tomondagi) yarmi tolalari"
+     "text": "Tör pardaning burun (nazal) yarmidan kelgan tolalar"
     },
     {
      "id": "q10-c52-01-b",
-     "text": "Heç qanday tolalar kesişmaydi"
+     "text": "Hamma tolalar"
     },
     {
      "id": "q10-c52-01-c",
-     "text": "Barça tolalar"
+     "text": "Faqat foveadan kelgan tolalar"
     },
     {
      "id": "q10-c52-01-d",
-     "text": "Tör pardaning temporal yarmi tolalari"
+     "text": "Tör pardaning çakka yarmidan kelgan tolalar"
     }
    ],
    "answerOptionId": "q10-c52-01-a",
-   "explanation": "Nazal tolalar kesişib, qarama-qarşi temporal tolalar bilan birga optik traktni hosil qiladi.",
-   "difficulty": "medium",
+   "explanation": "Burun yarmidan kelgan tolalar kesişadi, çakka yarmidagilari şu tomonda qoladi; şuning uçun har bir yarimşar köriş maydonining qarama-qarşi yarmini köradi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch52",
     "topicId": "10",
-    "blockId": "ch52-u4",
-    "printedPage": 613,
-    "pdfPage": 618,
-    "basis": "summary_uz"
+    "blockId": "ch52-o4",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c52-02",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch52",
-   "stem": "Optik trakt tolalari pöstloqqa borişdan oldin qayerda sinaps qiladi?",
+   "stem": "Gipofiz ösmasi xiazmani markazdan bossa, qanday köriş buzilişi yuzaga keladi?",
    "options": [
     {
      "id": "q10-c52-02-a",
-     "text": "Dorsal lateral tizzasimon yadroda"
+     "text": "Bitemporal gemianopsiya"
     },
     {
      "id": "q10-c52-02-b",
-     "text": "Ustki dömboqçada"
+     "text": "Bir közda töliq körlik"
     },
     {
      "id": "q10-c52-02-c",
-     "text": "Suprakiazmatik yadroda"
+     "text": "Gomonim gemianopsiya"
     },
     {
      "id": "q10-c52-02-d",
-     "text": "Miyaçada"
+     "text": "Faqat markaziy skotoma"
     }
    ],
    "answerOptionId": "q10-c52-02-a",
-   "explanation": "Optik trakt dorsal LGN da sinaps qiladi, undan optik radiatsiya orqali kalkarin egatga boradi.",
+   "explanation": "Xiazma markazida ikkala közning burun tolalari kesişadi; ular çakka köriş maydonlarini ifodalaydi — ikkala çakka maydon yöqoladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch52",
     "topicId": "10",
-    "blockId": "ch52-u4",
-    "printedPage": 613,
-    "pdfPage": 618,
-    "basis": "summary_uz"
+    "blockId": "ch52-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c52-03",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch52",
-   "stem": "Sirkadian ritm uçun köriş signallari qaysi tuzilmaga boradi?",
+   "stem": "Körv tolalari gipotalamusning qaysi yadrosiga borib sirkad ritmni boşqaradi?",
    "options": [
     {
      "id": "q10-c52-03-a",
-     "text": "Ustki dömboqçaga"
+     "text": "Paraventrikulyar yadro"
     },
     {
      "id": "q10-c52-03-b",
-     "text": "Pretektal yadrolarga"
+     "text": "Supraoptik yadro"
     },
     {
      "id": "q10-c52-03-c",
-     "text": "Gipotalamusning suprakiazmatik yadrosiga"
+     "text": "Suprakiazmatik yadro"
     },
     {
      "id": "q10-c52-03-d",
-     "text": "Birlamçi köriş pöstloğiga"
+     "text": "Ventromedial yadro"
     }
    ],
    "answerOptionId": "q10-c52-03-c",
-   "explanation": "Suprakiazmatik yadro sirkadian ritmni, pretektal yadrolar qoraçiq refleksini, ustki dömboqça tez köz harakatlarini boşqaradi.",
+   "explanation": "Eski körv tizimi tolalari suprakiazmatik yadroga borib, organizm ritmini keça-kunduzga moslaştiradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch52",
     "topicId": "10",
-    "blockId": "ch52-u4",
-    "printedPage": 613,
-    "pdfPage": 618,
-    "basis": "summary_uz"
+    "blockId": "ch52-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c52-04",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch52",
-   "stem": "Birlamçi köriş pöstloği (V1) qayerda joylaşgan?",
+   "stem": "Lateral tizzasimon tananing qaysi qatlamlari şu tomondagi közdan signal oladi?",
    "options": [
     {
      "id": "q10-c52-04-a",
-     "text": "Peşona bölagida"
+     "text": "I, IV va VI"
     },
     {
      "id": "q10-c52-04-b",
-     "text": "Çakka bölagida"
+     "text": "Faqat I va II"
     },
     {
      "id": "q10-c52-04-c",
-     "text": "Ensa bölagidagi kalkarin egat sohasida (Brodmann 17)"
+     "text": "II, III va V"
     },
     {
      "id": "q10-c52-04-d",
-     "text": "Tepa bölagida"
+     "text": "III, IV, V va VI"
     }
    ],
    "answerOptionId": "q10-c52-04-c",
-   "explanation": "V1 (striate cortex) ensa bölagi medial yuzasidagi kalkarin egat sohasida joylaşgan.",
-   "difficulty": "easy",
+   "explanation": "II, III va V qatlamlar şu tomondagi közning çakka yarmidan, I, IV va VI qatlamlar qarama-qarşi közning burun yarmidan signal oladi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch52",
     "topicId": "10",
-    "blockId": "ch52-u8",
-    "printedPage": 613,
-    "pdfPage": 618,
-    "basis": "summary_uz"
+    "blockId": "ch52-o18",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c52-05",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch52",
-   "stem": "LGN ning magnoselulyar (I–II) qatlamlari qanday axborot uzatadi?",
+   "stem": "Lateral tizzasimon tananing magnotsellyulyar (I–II) qatlamlari qanday signal uzatadi?",
    "options": [
     {
      "id": "q10-c52-05-a",
-     "text": "Faqat qizil rang"
+     "text": "Faqat kök kolbaça signallari"
     },
     {
      "id": "q10-c52-05-b",
-     "text": "Rang va aniq fazoviy axborot"
+     "text": "Sekin, rangli, mayda tafsilotli signal"
     },
     {
      "id": "q10-c52-05-c",
-     "text": "Faqat çuqurlik axboroti"
+     "text": "Faqat şu közdan signal"
     },
     {
      "id": "q10-c52-05-d",
-     "text": "Tez, rangsiz (oq-qora), fazoviy aniqligi past axborot"
+     "text": "Tez, rangsiz (oq-qora), harakat haqida signal"
     }
    ],
    "answerOptionId": "q10-c52-05-d",
-   "explanation": "Magnoselulyar qatlamlar M ganglion hujayralardan; parvoselulyar (III–VI) qatlamlar P hujayralardan rang va aniq detal oladi.",
-   "difficulty": "hard",
+   "explanation": "Magnotsellyulyar qatlamlar M ganglioz hujayralardan tez ötkaziladigan rangsiz signallarni oladi; parvotsellyulyar qatlamlar rang va mayda tafsilotni uzatadi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch52",
     "topicId": "10",
-    "blockId": "ch52-u6",
-    "printedPage": 613,
-    "pdfPage": 618,
-    "basis": "summary_uz"
+    "blockId": "ch52-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-06",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Birlamçi körv qobiği qayerda joylaşgan?",
+   "options": [
+    {
+     "id": "q10-c52-06-a",
+     "text": "Peşona bölagida"
+    },
+    {
+     "id": "q10-c52-06-b",
+     "text": "Postsentral puştada"
+    },
+    {
+     "id": "q10-c52-06-c",
+     "text": "Ensa bölagidagi pix egati sohasida (17-maydon)"
+    },
+    {
+     "id": "q10-c52-06-d",
+     "text": "Çakka bölagining ustki puştasida"
+    }
+   ],
+   "answerOptionId": "q10-c52-06-c",
+   "explanation": "Birlamçi körv qobiği (V1, yöl-yöl qobiq) pix egati sohasida, ensa qutbidan oldinga çözilgan.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o26",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-07",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Ikkilamçi körv maydonlaridagi «qayerda?» (dorsal) yöli asosan nimani tahlil qiladi?",
+   "options": [
+    {
+     "id": "q10-c52-07-a",
+     "text": "Buyumning rangini va tafsilotlarini"
+    },
+    {
+     "id": "q10-c52-07-b",
+     "text": "Tovuş manbaini"
+    },
+    {
+     "id": "q10-c52-07-c",
+     "text": "Buyumning fazodagi joyi, umumiy şakl va harakatni"
+    },
+    {
+     "id": "q10-c52-07-d",
+     "text": "Harflar va yuzlarni taniş"
+    }
+   ],
+   "answerOptionId": "q10-c52-07-c",
+   "explanation": "Dorsal yöl tepa qobiğiga borib, joylaşuv va harakatni tahlil qiladi; ventral yöl esa tafsilot, rang va buyum ma’nosini («nima?»).",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o33",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-08",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Genikulokalkarin tolalar asosan birlamçi körv qobiğining qaysi qatlamida tugaydi?",
+   "options": [
+    {
+     "id": "q10-c52-08-a",
+     "text": "II qatlamda"
+    },
+    {
+     "id": "q10-c52-08-b",
+     "text": "I qatlamda"
+    },
+    {
+     "id": "q10-c52-08-c",
+     "text": "IV qatlamda"
+    },
+    {
+     "id": "q10-c52-08-d",
+     "text": "VI qatlamda"
+    }
+   ],
+   "answerOptionId": "q10-c52-08-c",
+   "explanation": "Tolalar asosan IV qatlamda tugaydi; M signallar IVcα da, P signallar IVcβ va IVa da.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-09",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Körv qobiğidagi «rang doğlari» (bloblar) nimaga javob beradi?",
+   "options": [
+    {
+     "id": "q10-c52-09-a",
+     "text": "Çiziq yönalişiga"
+    },
+    {
+     "id": "q10-c52-09-b",
+     "text": "Harakat tezligiga"
+    },
+    {
+     "id": "q10-c52-09-c",
+     "text": "Rang signallariga"
+    },
+    {
+     "id": "q10-c52-09-d",
+     "text": "Ikki köz tasvirlarining farqiga"
+    }
+   ],
+   "answerOptionId": "q10-c52-09-c",
+   "explanation": "Rang doğlari ustunlar orasidagi maxsus sohalar; ular rang signallarini birlamçi tahlil qiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-10",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Oddiy hujayralarning murakkab hujayralardan farqi nimada?",
+   "options": [
+    {
+     "id": "q10-c52-10-a",
+     "text": "Oddiy hujayra çiziq har qanday joyda bölsa ham qözğaladi"
+    },
+    {
+     "id": "q10-c52-10-b",
+     "text": "Oddiy hujayra faqat rangga javob beradi"
+    },
+    {
+     "id": "q10-c52-10-c",
+     "text": "Oddiy hujayra çiziq tör pardaning ma’lum joyiga tuşgandagina qözğaladi"
+    },
+    {
+     "id": "q10-c52-10-d",
+     "text": "Oddiy hujayra faqat V2 da joylaşgan"
+    }
+   ],
+   "answerOptionId": "q10-c52-10-c",
+   "explanation": "Oddiy hujayra — ma’lum yönalişdagi çiziq ma’lum joyda; murakkab hujayra — şu yönalişdagi çiziq ma’lum soha içida qayerda bölsa ham.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-11",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Perimetriyada kör doğ markaziy nuqtadan qayerda topiladi?",
+   "options": [
+    {
+     "id": "q10-c52-11-a",
+     "text": "≈15° lateral tomonda"
+    },
+    {
+     "id": "q10-c52-11-b",
+     "text": "≈5° burun tomonda"
+    },
+    {
+     "id": "q10-c52-11-c",
+     "text": "≈45° yuqorida"
+    },
+    {
+     "id": "q10-c52-11-d",
+     "text": "Aynan markazda"
+    }
+   ],
+   "answerOptionId": "q10-c52-11-a",
+   "explanation": "Kör doğ körv nervi diski ustida, u yerda tayoqça va kolbaçalar yöq.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-12",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Lateral töğri muşakni qaysi kalla nervi innervatsiya qiladi?",
+   "options": [
+    {
+     "id": "q10-c52-12-a",
+     "text": "III nerv"
+    },
+    {
+     "id": "q10-c52-12-b",
+     "text": "V nerv"
+    },
+    {
+     "id": "q10-c52-12-c",
+     "text": "IV nerv"
+    },
+    {
+     "id": "q10-c52-12-d",
+     "text": "VI nerv (uzoqlaştiruvçi)"
+    }
+   ],
+   "answerOptionId": "q10-c52-12-d",
+   "explanation": "VI nerv — lateral töğri muşak, IV nerv — ustki qiyşiq muşak, III nerv — qolgan muşaklar.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o65",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-13",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Öngga qaraşda ikki közning birgalikdagi harakatini qaysi tutam ta’minlaydi?",
+   "options": [
+    {
+     "id": "q10-c52-13-a",
+     "text": "Lateral lemnisk"
+    },
+    {
+     "id": "q10-c52-13-b",
+     "text": "Piramida yöli"
+    },
+    {
+     "id": "q10-c52-13-c",
+     "text": "Körv nurlanişi"
+    },
+    {
+     "id": "q10-c52-13-d",
+     "text": "Medial böylama tutam"
+    }
+   ],
+   "answerOptionId": "q10-c52-13-d",
+   "explanation": "Öng VI nerv yadrosi öng lateral töğri muşakni qisqartiradi va medial böylama tutam orqali çap III nerv yadrosiga signal berib, çap medial töğri muşakni qisqartiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-14",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Sakkadalar nima?",
+   "options": [
+    {
+     "id": "q10-c52-14-a",
+     "text": "Közlarning bir fiksatsiya nuqtasidan boşqasiga tez sakraşlari"
+    },
+    {
+     "id": "q10-c52-14-b",
+     "text": "Közning doimiy mayda titraşi"
+    },
+    {
+     "id": "q10-c52-14-c",
+     "text": "Közlarning sekin kuzatiş harakati"
+    },
+    {
+     "id": "q10-c52-14-d",
+     "text": "Qoraçiqning torayişi"
+    }
+   ],
+   "answerOptionId": "q10-c52-14-a",
+   "explanation": "Sahna köz oldida harakatlanganda közlar sekundiga 2–3 marta sakraydi; sakkada paytida tasvir ongga yetmaydi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-15",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Stereopsis (çuqurlikni ikki köz bilan idrok etiş) nimaga asoslanadi?",
+   "options": [
+    {
+     "id": "q10-c52-15-a",
+     "text": "Rang kontrastiga"
+    },
+    {
+     "id": "q10-c52-15-b",
+     "text": "Bir közning akkomodatsiya darajasiga"
+    },
+    {
+     "id": "q10-c52-15-c",
+     "text": "Ikki tör pardadagi tasvirlarning biroz farqiga (disparitet)"
+    },
+    {
+     "id": "q10-c52-15-d",
+     "text": "Qoraçiq kattaligiga"
+    }
+   ],
+   "answerOptionId": "q10-c52-15-c",
+   "explanation": "Közlar bir-biridan uzoqda turgani uçun tasvirlar biroz farq qiladi; körv qobiği neyronlari ma’lum disparitetga javob beradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o91",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-16",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Ğilaylikda «bosilgan» köz uzoq işlatilmasa nima rivojlanadi?",
+   "options": [
+    {
+     "id": "q10-c52-16-a",
+     "text": "Rang körligi"
+    },
+    {
+     "id": "q10-c52-16-b",
+     "text": "Glaukoma"
+    },
+    {
+     "id": "q10-c52-16-c",
+     "text": "Katarakta"
+    },
+    {
+     "id": "q10-c52-16-d",
+     "text": "Ambliopiya — şu közda köriş ötkirligi doimiy pasayadi"
+    }
+   ],
+   "answerOptionId": "q10-c52-16-d",
+   "explanation": "Bosilgan közning qobiq ulanişlari rivojlanmaydi; köriş ötkirligi biroz tiklanadi yoki doimiy past qoladi. Şuning uçun erta davolaş muhim.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o97",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-17",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Qoraçiqni toraytiruvçi parasimpatik tolalar qaysi yadrodan boşlanadi?",
+   "options": [
+    {
+     "id": "q10-c52-17-a",
+     "text": "Ustki tepaçalardan"
+    },
+    {
+     "id": "q10-c52-17-b",
+     "text": "Lateral tizzasimon tanadan"
+    },
+    {
+     "id": "q10-c52-17-c",
+     "text": "Edinger–Vestfal yadrosidan"
+    },
+    {
+     "id": "q10-c52-17-d",
+     "text": "Suprakiazmatik yadrodan"
+    }
+   ],
+   "answerOptionId": "q10-c52-17-c",
+   "explanation": "Preganglionar tolalar Edinger–Vestfal yadrosidan III nerv orqali kiprikli tugunga, keyin qisqa kiprikli nervlar orqali qoraçiq sfinkteri va kiprikli muşakka boradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o103",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-18",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Qoraçiq diametri qanday oraliqda özgaradi?",
+   "options": [
+    {
+     "id": "q10-c52-18-a",
+     "text": "≈5 mm dan 15 mm gaça"
+    },
+    {
+     "id": "q10-c52-18-b",
+     "text": "Özgarmaydi"
+    },
+    {
+     "id": "q10-c52-18-c",
+     "text": "≈1,5 mm dan 8 mm gaça"
+    },
+    {
+     "id": "q10-c52-18-d",
+     "text": "≈0,1 mm dan 1 mm gaça"
+    }
+   ],
+   "answerOptionId": "q10-c52-18-c",
+   "explanation": "Şu oraliq tör pardaga tuşadigan yoruğlikni ≈30 marta özgartiradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-19",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Argayll Robertson qoraçiği uçun nima xos?",
+   "options": [
+    {
+     "id": "q10-c52-19-a",
+     "text": "Qoraçiq keng va hiç qanday reaksiya yöq"
+    },
+    {
+     "id": "q10-c52-19-b",
+     "text": "Yoruğlikka reaksiya bor, akkomodatsiyada yöq"
+    },
+    {
+     "id": "q10-c52-19-c",
+     "text": "Yoruğlikka reaksiya yöq, lekin yaqinga qaraşda (akkomodatsiyada) qoraçiq torayadi"
+    },
+    {
+     "id": "q10-c52-19-d",
+     "text": "Faqat bir közda ptoz va mioz"
+    }
+   ],
+   "answerOptionId": "q10-c52-19-c",
+   "explanation": "Pretektal soha–Edinger–Vestfal yöli (masalan, MNT sifilisida) şikastlanadi; akkomodatsiya yöli boşqa bölgani uçun saqlanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o114",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c52-20",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch52",
+   "stem": "Gorner sindromiga qaysi belgilar xos?",
+   "options": [
+    {
+     "id": "q10-c52-20-a",
+     "text": "Mioz, ptoz va yuzning şu tomonida terlamaslik"
+    },
+    {
+     "id": "q10-c52-20-b",
+     "text": "Qoraçiqning yoruğlikka reaksiyasi yöqligi"
+    },
+    {
+     "id": "q10-c52-20-c",
+     "text": "Ekzoftalm va midriaz"
+    },
+    {
+     "id": "q10-c52-20-d",
+     "text": "Midriaz, ptoz va diplopiya"
+    }
+   ],
+   "answerOptionId": "q10-c52-20-a",
+   "explanation": "Közga boradigan simpatik tolalar uziladi: qoraçiq tor, ustki qovoq tuşgan, şu tomonda yuz terlamaydi va qon tomirlari kengayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch52",
+    "topicId": "10",
+    "blockId": "ch52-o119",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c53-01",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch53",
-   "stem": "Örta quloq tovuş kuçini koxlear suyuqlikka taxminan neça marta oşirib uzatadi?",
+   "stem": "Örta quloq tovuş bosimini taxminan neça marta kuçaytiradi?",
    "options": [
     {
      "id": "q10-c53-01-a",
-     "text": "~2 marta"
+     "text": "≈2 marta"
     },
     {
      "id": "q10-c53-01-b",
-     "text": "~100 marta"
+     "text": "≈100 marta"
     },
     {
      "id": "q10-c53-01-c",
-     "text": "~22 marta"
+     "text": "≈22 marta"
     },
     {
      "id": "q10-c53-01-d",
-     "text": "Oşirmaydi"
+     "text": "Kuçaytirmaydi"
     }
    ],
    "answerOptionId": "q10-c53-01-c",
-   "explanation": "Noğora parda va uzangiça asosi yuzalari nisbati ~17 va riçag ~1,3 marta: 17 × 1,3 ≈ 22.",
+   "explanation": "Nogora parda (55 mm²) va oval darça (3,2 mm²) yuzalari farqi (≈17) hamda suyakçalar riçagi (1,3) birga ≈22 marta kuç beradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch53",
     "topicId": "10",
-    "blockId": "ch53-u6",
-    "printedPage": 623,
-    "pdfPage": 628,
-    "basis": "summary_uz"
+    "blockId": "ch53-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c53-02",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch53",
-   "stem": "Kuçli tovuşda stapedius va tensor tympani qisqarişining (susaytiriş refleksi) vazifasi nima?",
+   "stem": "Örta quloqning asosiy vazifasi nima?",
    "options": [
     {
      "id": "q10-c53-02-a",
-     "text": "Noğora pardani yumşatiş"
+     "text": "Tovuşni çastotalarga ajratiş"
     },
     {
      "id": "q10-c53-02-b",
-     "text": "Tovuş yönalişini aniqlaş"
+     "text": "Endolimfa hosil qiliş"
     },
     {
      "id": "q10-c53-02-c",
-     "text": "Yuqori çastotalarni kuçaytiriş"
+     "text": "Tovuş tebraniş amplitudasini oşiriş"
     },
     {
      "id": "q10-c53-02-d",
-     "text": "Koxleyani zararli tebranişdan himoya qiliş va past çastotali şovqinni niqoblaş"
+     "text": "Havo va çiğanoq suyuqligi orasida impedansni moslaş"
     }
    ],
    "answerOptionId": "q10-c53-02-d",
-   "explanation": "Refleks 40–80 ms da işga tuşadi va <1000 Hz çastotalarni 30–40 dB ga susaytiradi.",
+   "explanation": "Suyuqlik inersiyasi havonikidan ança katta; nogora parda va suyakçalar tovuş energiyasining köp qismini suyuqlikka ötkazadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch53",
     "topicId": "10",
-    "blockId": "ch53-u8",
-    "printedPage": 623,
-    "pdfPage": 628,
-    "basis": "summary_uz"
+    "blockId": "ch53-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c53-03",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch53",
-   "stem": "Koxleyada tovuş çastotasi qanday aniqlanadi (place principle)?",
+   "stem": "Susaytiriş refleksi qaysi çastotali tovuşlarni köproq kamaytiradi?",
    "options": [
     {
      "id": "q10-c53-03-a",
-     "text": "Çastotani eşitiş suyakçalari aniqlaydi"
+     "text": "Barça çastotalarni teng"
     },
     {
      "id": "q10-c53-03-b",
-     "text": "Har bir çastota bazilyar membrananing öz rezonans joyida eng katta amplitudaga ega böladi"
+     "text": "Past çastotali (1000 Hz dan past)"
     },
     {
      "id": "q10-c53-03-c",
-     "text": "Çastota faqat noğora pardada aniqlanadi"
+     "text": "Faqat 3000 Hz atrofidagi"
     },
     {
      "id": "q10-c53-03-d",
-     "text": "Barça çastotalar bitta joyda seziladi"
+     "text": "Yuqori çastotali (10 000 Hz dan yuqori)"
     }
    ],
    "answerOptionId": "q10-c53-03-b",
-   "explanation": "Bazilyar membrana böylab yuguruvçi tölqin har bir çastota uçun öz joyida maksimal böladi.",
-   "difficulty": "medium",
+   "explanation": "Uzangi muşagi va nogora pardani taranglovçi muşak qisqarib, past çastotali tovuşni 30–40 dB kamaytiradi — himoya va niqoblaş.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch53",
     "topicId": "10",
-    "blockId": "ch53-u2",
-    "printedPage": 623,
-    "pdfPage": 628,
-    "basis": "summary_uz"
+    "blockId": "ch53-o16",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c53-04",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch53",
-   "stem": "Endolimfaning endokoxlear potensiali qança?",
+   "stem": "Susaytiriş refleksining yaşirin davri qança?",
    "options": [
     {
      "id": "q10-c53-04-a",
-     "text": "~−70 mV"
+     "text": "1–2 ms"
     },
     {
      "id": "q10-c53-04-b",
-     "text": "~+80 mV"
+     "text": "40–80 ms"
     },
     {
      "id": "q10-c53-04-c",
-     "text": "~+20 mV"
+     "text": "10 soniyadan köp"
     },
     {
      "id": "q10-c53-04-d",
-     "text": "~0 mV"
+     "text": "1–2 soniya"
     }
    ],
    "answerOptionId": "q10-c53-04-b",
-   "explanation": "Endolimfaning +80 mV potensiali soç hujayralarining mexanik tebranişni elektr signalga aylantirişiga yordam beradi.",
-   "difficulty": "hard",
+   "explanation": "Yaşirin davr 40–80 ms; şuning uçun refleks kutilmagan portlaş kabi tovuşdan himoya qila olmaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch53",
     "topicId": "10",
-    "blockId": "ch53-u2",
-    "printedPage": 623,
-    "pdfPage": 628,
-    "basis": "summary_uz"
+    "blockId": "ch53-o15",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c53-05",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch53",
-   "stem": "Tovuş manbasining yönalişi qanday aniqlanadi?",
+   "stem": "Korti organi qaysi membrana ustida joylaşgan?",
    "options": [
     {
      "id": "q10-c53-05-a",
-     "text": "Vestibulyar apparat orqali"
+     "text": "Yumaloq darça membranasi"
     },
     {
      "id": "q10-c53-05-b",
-     "text": "Köz harakatlaridan"
+     "text": "Nogora parda"
     },
     {
      "id": "q10-c53-05-c",
-     "text": "Faqat bitta quloqdagi çastotadan"
+     "text": "Reyssner membranasi"
     },
     {
      "id": "q10-c53-05-d",
-     "text": "Ikki quloq orasidagi vaqt va intensivlik farqidan"
+     "text": "Asosiy (bazilyar) membrana"
     }
    ],
    "answerOptionId": "q10-c53-05-d",
-   "explanation": "Miya ustunidagi yadrolar ikki quloqqa yetgan signallarning vaqt va intensivlik farqini soliştiradi.",
-   "difficulty": "medium",
+   "explanation": "Asosiy membrana nogora va örta narvonni ajratadi, uning ustida Korti organi yotadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch53",
     "topicId": "10",
-    "blockId": "ch53-u2",
-    "printedPage": 623,
-    "pdfPage": 628,
-    "basis": "summary_uz"
+    "blockId": "ch53-o25",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-06",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Yuqori çastotali tovuşlar asosiy membrananing qaysi qismini kuçli tebratadi?",
+   "options": [
+    {
+     "id": "q10-c53-06-a",
+     "text": "Asosini (oval darça yaqinini)"
+    },
+    {
+     "id": "q10-c53-06-b",
+     "text": "Örtasini"
+    },
+    {
+     "id": "q10-c53-06-c",
+     "text": "Çöqqisini (gelikotrema yaqinini)"
+    },
+    {
+     "id": "q10-c53-06-d",
+     "text": "Butun membranani teng"
+    }
+   ],
+   "answerOptionId": "q10-c53-06-a",
+   "explanation": "Asosda tolalar qisqa va qattiq — yuqori çastotaga rezonans; çöqqida uzun va yumşoq — past çastotaga.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-07",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Içki tukli hujayralar neçta qator bölib joylaşgan?",
+   "options": [
+    {
+     "id": "q10-c53-07-a",
+     "text": "Bitta qator, ≈3500 ta"
+    },
+    {
+     "id": "q10-c53-07-b",
+     "text": "Ikki qator, ≈30 000 ta"
+    },
+    {
+     "id": "q10-c53-07-c",
+     "text": "Bitta qator, ≈100 000 ta"
+    },
+    {
+     "id": "q10-c53-07-d",
+     "text": "Uç-tört qator, ≈12 000 ta"
+    }
+   ],
+   "answerOptionId": "q10-c53-07-a",
+   "explanation": "Içki tukli hujayralar — bitta qator (≈3500), taşqi — uç-tört qator (≈12 000; Boron ≈16 000).",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-08",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Eşitiş nervi tolalarining köpi qaysi hujayralardan boşlanadi?",
+   "options": [
+    {
+     "id": "q10-c53-08-a",
+     "text": "Içki tukli hujayralardan (≈90–95 %)"
+    },
+    {
+     "id": "q10-c53-08-b",
+     "text": "Taşqi tukli hujayralardan"
+    },
+    {
+     "id": "q10-c53-08-c",
+     "text": "Spiral tugundan mustaqil"
+    },
+    {
+     "id": "q10-c53-08-d",
+     "text": "Tayanç hujayralardan"
+    }
+   ],
+   "answerOptionId": "q10-c53-08-a",
+   "explanation": "Içki tukli hujayralar asosiy retseptor; taşqi tukli hujayralar sezgirlikni sozlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o46",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-09",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Taşqi tukli hujayralarning «çiğanoq kuçaytirgiçi» vazifasini qaysi oqsil ta’minlaydi?",
+   "options": [
+    {
+     "id": "q10-c53-09-a",
+     "text": "Otopetrin"
+    },
+    {
+     "id": "q10-c53-09-b",
+     "text": "Transdutsin"
+    },
+    {
+     "id": "q10-c53-09-c",
+     "text": "Rodopsin"
+    },
+    {
+     "id": "q10-c53-09-d",
+     "text": "Prestin"
+    }
+   ],
+   "answerOptionId": "q10-c53-09-d",
+   "explanation": "Depolyarizatsiyada prestin hujayrani qisqartiradi; bu asosiy membrana tebranişini kuçaytiradi va çastotani ötkirlaydi. Uning faolligi otoakustik emissiya bilan tekşiriladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o55",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-10",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Stereotsiliyalar uzunroq tukça tomonga egilganda nima sodir böladi?",
+   "options": [
+    {
+     "id": "q10-c53-10-a",
+     "text": "Mexanosezgir kanallar oçilib, K⁺ hujayraga kiradi va depolyarizatsiya böladi"
+    },
+    {
+     "id": "q10-c53-10-b",
+     "text": "Na⁺–K⁺ nasosi töxtaydi"
+    },
+    {
+     "id": "q10-c53-10-c",
+     "text": "K⁺ hujayradan çiqib, giperpolyarizatsiya böladi"
+    },
+    {
+     "id": "q10-c53-10-d",
+     "text": "Kanallar yopiladi"
+    }
+   ],
+   "answerOptionId": "q10-c53-10-a",
+   "explanation": "Uç ipçalari taranglaşib kanallarni oçadi; K⁺ ga boy endolimfadan K⁺ kiradi — odatdagidan farqli ravişda u hujayraga kiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o58",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-11",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Endokoxlear potensial taxminan qança?",
+   "options": [
+    {
+     "id": "q10-c53-11-a",
+     "text": "+20 mV"
+    },
+    {
+     "id": "q10-c53-11-b",
+     "text": "−70 mV"
+    },
+    {
+     "id": "q10-c53-11-c",
+     "text": "+80 mV"
+    },
+    {
+     "id": "q10-c53-11-d",
+     "text": "0 mV"
+    }
+   ],
+   "answerOptionId": "q10-c53-11-c",
+   "explanation": "Örta narvon içi perilimfaga nisbatan ≈+80 mV musbat; uni tomirli yölak K⁺ ni endolimfaga ajratib hosil qiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o65",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-12",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Endolimfaning ion tarkibi qanday?",
+   "options": [
+    {
+     "id": "q10-c53-12-a",
+     "text": "Plazmaga teng"
+    },
+    {
+     "id": "q10-c53-12-b",
+     "text": "K⁺ ga boy, Na⁺ kam — hujayra içi suyuqligiga öxşaş"
+    },
+    {
+     "id": "q10-c53-12-c",
+     "text": "Na⁺ ga boy, K⁺ kam — likvorga öxşaş"
+    },
+    {
+     "id": "q10-c53-12-d",
+     "text": "Ca²⁺ ga eng boy"
+    }
+   ],
+   "answerOptionId": "q10-c53-12-b",
+   "explanation": "Endolimfa K⁺ ga boy; perilimfa esa likvorga öxşaş, Na⁺ ga boy.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o64",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-13",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "200 Hz dan past çastotalarni aniqlaşda asosan qaysi mexanizm işlaydi?",
+   "options": [
+    {
+     "id": "q10-c53-13-a",
+     "text": "«Joy» prinsipi"
+    },
+    {
+     "id": "q10-c53-13-b",
+     "text": "Susaytiriş refleksi"
+    },
+    {
+     "id": "q10-c53-13-c",
+     "text": "«Zalp» prinsipi — impulslarning tovuş çastotasiga sinxron çiqişi"
+    },
+    {
+     "id": "q10-c53-13-d",
+     "text": "Taşqi tukli hujayralar qisqarişi"
+    }
+   ],
+   "answerOptionId": "q10-c53-13-c",
+   "explanation": "Asosiy membrananing çöqqi qismini 200 Hz dan past barça çastotalar qözğatadi, şuning uçun bu çastotalar impulslarning ritmi bilan farqlanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o71",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-14",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Tovuş energiyasi 10 marta oşsa, kuç neça desibelga oşadi?",
+   "options": [
+    {
+     "id": "q10-c53-14-a",
+     "text": "20 dB"
+    },
+    {
+     "id": "q10-c53-14-b",
+     "text": "1 dB"
+    },
+    {
+     "id": "q10-c53-14-c",
+     "text": "10 dB"
+    },
+    {
+     "id": "q10-c53-14-d",
+     "text": "100 dB"
+    }
+   ],
+   "answerOptionId": "q10-c53-14-c",
+   "explanation": "Tovuş energiyasining 10 marta oşişi 1 bel = 10 dB. Bosim orqali hisoblaşda bosim 10 marta oşsa +20 dB.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o77",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-15",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Odam qaysi çastotadagi tovuşni eng kuçsiz holda eşitadi?",
+   "options": [
+    {
+     "id": "q10-c53-15-a",
+     "text": "≈100 Hz"
+    },
+    {
+     "id": "q10-c53-15-b",
+     "text": "≈20 Hz"
+    },
+    {
+     "id": "q10-c53-15-c",
+     "text": "≈3000 Hz atrofida"
+    },
+    {
+     "id": "q10-c53-15-d",
+     "text": "≈20 000 Hz"
+    }
+   ],
+   "answerOptionId": "q10-c53-15-c",
+   "explanation": "Eşitiş böşağasi 3000–4000 Hz atrofida eng past; past va juda yuqori çastotalarda keskin kötariladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o80",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-16",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Eşitiş yölining talamusdagi relay yadrosi qaysi?",
+   "options": [
+    {
+     "id": "q10-c53-16-a",
+     "text": "Pulvinar"
+    },
+    {
+     "id": "q10-c53-16-b",
+     "text": "Medial tizzasimon tana"
+    },
+    {
+     "id": "q10-c53-16-c",
+     "text": "Ventral posteromedial yadro"
+    },
+    {
+     "id": "q10-c53-16-d",
+     "text": "Lateral tizzasimon tana"
+    }
+   ],
+   "answerOptionId": "q10-c53-16-b",
+   "explanation": "Yöl: çiğanoq yadrolari → ustki zaytun → lateral lemnisk → pastki tepaça → medial tizzasimon tana → eşitiş qobiği.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o85",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-17",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Odamda faqat bir tomonlama eşitiş qobiği yemirilsa nima böladi?",
+   "options": [
+    {
+     "id": "q10-c53-17-a",
+     "text": "Ikkala quloqda töliq karlik"
+    },
+    {
+     "id": "q10-c53-17-b",
+     "text": "Qarama-qarşi quloqda töliq karlik"
+    },
+    {
+     "id": "q10-c53-17-c",
+     "text": "Qarama-qarşi quloqda eşitiş biroz kamayadi, lekin karlik bölmaydi"
+    },
+    {
+     "id": "q10-c53-17-d",
+     "text": "Şu tomondagi quloqda töliq karlik"
+    }
+   ],
+   "answerOptionId": "q10-c53-17-c",
+   "explanation": "Har bir quloqdan signallar ikkala yarimşarga boradi, şuning uçun bir tomon zararlanişi karlik çaqirmaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o98",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-18",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Past çastotalarda tovuş yönalişini vaqt farqi orqali aniqlaydigan yadro qaysi?",
+   "options": [
+    {
+     "id": "q10-c53-18-a",
+     "text": "Lateral ustki zaytun yadrosi"
+    },
+    {
+     "id": "q10-c53-18-b",
+     "text": "Pastki tepaça"
+    },
+    {
+     "id": "q10-c53-18-c",
+     "text": "Medial ustki zaytun yadrosi"
+    },
+    {
+     "id": "q10-c53-18-d",
+     "text": "Dorsal çiğanoq yadrosi"
+    }
+   ],
+   "answerOptionId": "q10-c53-18-c",
+   "explanation": "Medial ustki zaytun ikki quloqqa kelgan signallarning vaqt farqini, lateral ustki zaytun esa kuç farqini soliştiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o107",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-19",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Neyrosensor karlikning audiogrammasi qanday?",
+   "options": [
+    {
+     "id": "q10-c53-19-a",
+     "text": "Ikkalasi ham normal"
+    },
+    {
+     "id": "q10-c53-19-b",
+     "text": "Faqat suyak ötkazuvçanligi pasaygan"
+    },
+    {
+     "id": "q10-c53-19-c",
+     "text": "Faqat havo ötkazuvçanligi pasaygan, suyak normal"
+    },
+    {
+     "id": "q10-c53-19-d",
+     "text": "Havo va suyak ötkazuvçanligi ikkalasi ham pasaygan"
+    }
+   ],
+   "answerOptionId": "q10-c53-19-d",
+   "explanation": "Çiğanoq yoki nerv zararlanganda tovuş qaysi yöl bilan kelişidan qat’i nazar yomon eşitiladi. Ötkazuvçan karlikda esa suyak orqali eşitiş saqlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o119",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c53-20",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch53",
+   "stem": "Uzangi qotib qoladigan irsiy kasallik qanday ataladi?",
+   "options": [
+    {
+     "id": "q10-c53-20-a",
+     "text": "Otit"
+    },
+    {
+     "id": "q10-c53-20-b",
+     "text": "Presbiakuziya"
+    },
+    {
+     "id": "q10-c53-20-c",
+     "text": "Meniere kasalligi"
+    },
+    {
+     "id": "q10-c53-20-d",
+     "text": "Otoskleroz"
+    }
+   ],
+   "answerOptionId": "q10-c53-20-d",
+   "explanation": "Otoskleroz ötkazuvçan karlikka olib keladi; suyak orqali ötkaziş deyarli normal qoladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch53",
+    "topicId": "10",
+    "blockId": "ch53-o121",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c54-01",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch54",
-   "stem": "Beşta birlamçi ta’m sezgisi qaysilar?",
+   "stem": "Umami ta’mini qaysi modda beradi?",
    "options": [
     {
      "id": "q10-c54-01-a",
-     "text": "Şirin, aççiq, yoğli, nordon, şör"
+     "text": "Xinin"
     },
     {
      "id": "q10-c54-01-b",
-     "text": "Nordon, şör, şirin, aççiq, umami"
+     "text": "L-glutamat"
     },
     {
      "id": "q10-c54-01-c",
-     "text": "Nordon, şör, şirin, aççiq, ötkir"
+     "text": "Saxaroza"
     },
     {
      "id": "q10-c54-01-d",
-     "text": "Umami, metall, şirin, şör, aççiq"
+     "text": "NaCl"
     }
    ],
    "answerOptionId": "q10-c54-01-b",
-   "explanation": "Yuzlab ta’mlar beşta birlamçi ta’mning kombinatsiyasidir.",
+   "explanation": "Umami — göşt şörvasi, yetilgan pişloq ta’mi; L-glutamat T1R1 + T1R3 retseptorini qözğatadi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch54",
     "topicId": "10",
-    "blockId": "ch54-u5",
-    "printedPage": 634,
-    "pdfPage": 639,
-    "basis": "summary_uz"
+    "blockId": "ch54-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c54-02",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch54",
-   "stem": "Umami ta’mi qaysi modda bilan boğliq?",
+   "stem": "Nordon ta’m kuçi nimaga taxminan mutanosib?",
    "options": [
     {
      "id": "q10-c54-02-a",
-     "text": "Natriy xlorid"
+     "text": "Anion konsentratsiyasiga"
     },
     {
      "id": "q10-c54-02-b",
-     "text": "L-glutamat"
+     "text": "H⁺ konsentratsiyasining logarifmiga"
     },
     {
      "id": "q10-c54-02-c",
-     "text": "Xinin"
+     "text": "Kislota molekulasining kattaligiga"
     },
     {
      "id": "q10-c54-02-d",
-     "text": "Saxaroza"
+     "text": "Na⁺ konsentratsiyasiga"
     }
    ],
    "answerOptionId": "q10-c54-02-b",
-   "explanation": "Umami — L-glutamat ta’mi; göşt ekstrakti va yetilgan pişloqda uçraydi va oqsil iste’molini rağbatlantiradi.",
+   "explanation": "Nordonlik H⁺ ionlariga boğliq va uning kuçi H⁺ konsentratsiyasi logarifmiga taxminan mutanosib.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch54",
     "topicId": "10",
-    "blockId": "ch54-u13",
-    "printedPage": 634,
-    "pdfPage": 639,
-    "basis": "summary_uz"
+    "blockId": "ch54-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c54-03",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch54",
-   "stem": "Qaysi ta’m sezgisi eng sezgir (eng past bösağaga ega)?",
+   "stem": "Qalampirning «aççiq-issiqligi» qanday seziladi?",
    "options": [
     {
      "id": "q10-c54-03-a",
-     "text": "Nordon"
+     "text": "Hid retseptorlari orqali"
     },
     {
      "id": "q10-c54-03-b",
-     "text": "Aççiq"
+     "text": "Kapsaitsin oğizdagi TRPV1 oğriq-harorat retseptorlarini qözğatadi"
     },
     {
      "id": "q10-c54-03-c",
-     "text": "Şirin"
+     "text": "T2R aççiq retseptorlari orqali"
     },
     {
      "id": "q10-c54-03-d",
-     "text": "Şör"
+     "text": "ENaC kanali orqali"
     }
    ],
    "answerOptionId": "q10-c54-03-b",
-   "explanation": "Xinin uçun bösağa 0,000008 M — eng past; aççiq ta’m zaharli alkaloidlardan himoya qiladi.",
+   "explanation": "Bu ta’m emas — kapsaitsin TRPV1 ni qözğatadi. Lazzat ta’m, hid, harorat va oğriqning birikmasi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch54",
     "topicId": "10",
-    "blockId": "ch54-u16",
-    "printedPage": 634,
-    "pdfPage": 639,
-    "basis": "summary_uz"
+    "blockId": "ch54-o7",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c54-04",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch54",
-   "stem": "Nordon ta’m qaysi omil bilan belgilanadi?",
+   "stem": "Qaysi ta’mga sezgirlik eng yuqori (çegara eng past)?",
    "options": [
     {
      "id": "q10-c54-04-a",
-     "text": "Na⁺ konsentratsiyasi"
+     "text": "Şirin"
     },
     {
      "id": "q10-c54-04-b",
-     "text": "H⁺ konsentratsiyasi"
+     "text": "Aççiq"
     },
     {
      "id": "q10-c54-04-c",
-     "text": "Glutamat"
+     "text": "Şör"
     },
     {
      "id": "q10-c54-04-d",
-     "text": "Alkaloidlar"
+     "text": "Nordon"
     }
    ],
    "answerOptionId": "q10-c54-04-b",
-   "explanation": "Nordon ta’m kuçi H⁺ konsentratsiyasining logarifmiga proporsional.",
-   "difficulty": "medium",
+   "explanation": "Xinin çegarasi ≈0,000008 M — boşqa ta’mlardan yuzlab-minglab marta past. Bu zahardan himoya qiladi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch54",
     "topicId": "10",
-    "blockId": "ch54-u13",
-    "printedPage": 634,
-    "pdfPage": 639,
-    "basis": "summary_uz"
+    "blockId": "ch54-o40",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q10-c54-05",
-   "version": 1,
+   "version": 2,
    "topicId": "10",
    "lessonId": "ch54",
-   "stem": "Hid signallari ta’m va boşqa sezgilardan qanday farq qilib miyaga boradi?",
+   "stem": "Ta’m kurtagidagi bazal hujayralarning vazifasi nima?",
    "options": [
     {
      "id": "q10-c54-05-a",
-     "text": "Faqat talamus orqali ötadi"
+     "text": "Ta’m moddasini taniş"
     },
     {
      "id": "q10-c54-05-b",
-     "text": "Orqa miya orqali boradi"
+     "text": "Sölak ajratiş"
     },
     {
      "id": "q10-c54-05-c",
-     "text": "Miyaça orqali boradi"
+     "text": "Nerv impulsini uzatiş"
     },
     {
      "id": "q10-c54-05-d",
-     "text": "Hid piyozçasidan limbik tizimga talamusni çetlab ötib boradi"
+     "text": "Bölinib, yangi ta’m hujayralarini hosil qiliş"
     }
    ],
    "answerOptionId": "q10-c54-05-d",
-   "explanation": "Ta’m NTS → talamus → insula yölidan boradi; hid esa talamusni çetlab limbik tizimga yetadi.",
-   "difficulty": "hard",
+   "explanation": "Ta’m hujayralari ≈10 kunda (Boron — ≈2 hafta) yangilanadi; ularni bazal hujayralar hosil qiladi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch54",
     "topicId": "10",
-    "blockId": "ch54-u7",
-    "printedPage": 634,
-    "pdfPage": 639,
-    "basis": "summary_uz"
+    "blockId": "ch54-o10",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-06",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Ta’m hujayrasi haqida qaysi fikr töğri?",
+   "options": [
+    {
+     "id": "q10-c54-06-a",
+     "text": "U umrbod yangilanmaydi"
+    },
+    {
+     "id": "q10-c54-06-b",
+     "text": "U nerv tolasisiz ham saqlanadi"
+    },
+    {
+     "id": "q10-c54-06-c",
+     "text": "U neyron emas, ixtisoslaşgan epiteliy hujayrasi"
+    },
+    {
+     "id": "q10-c54-06-d",
+     "text": "U birlamçi sezgi neyroni, aksoni miyaga boradi"
+    }
+   ],
+   "answerOptionId": "q10-c54-06-c",
+   "explanation": "Ta’m hujayrasi epiteliy hujayrasi; u sezgi nerv tolalarini mediator orqali qözğatadi. Nerv kesilsa, kurtak degeneratsiyaga uçraydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o11",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-07",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Novsimon sörğiçlar tilning qayerida joylaşgan?",
+   "options": [
+    {
+     "id": "q10-c54-07-a",
+     "text": "Uçida"
+    },
+    {
+     "id": "q10-c54-07-b",
+     "text": "Orqa qismida, V şaklida qator"
+    },
+    {
+     "id": "q10-c54-07-c",
+     "text": "Butun yuzasida bir tekis"
+    },
+    {
+     "id": "q10-c54-07-d",
+     "text": "Yon çetlari burmalarida"
+    }
+   ],
+   "answerOptionId": "q10-c54-07-b",
+   "explanation": "Novsimon sörğiçlar eng yirik, soni oz; barça kurtaklarning taxminan yarmi şu yerda.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o15",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-08",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "«Ta’m xaritasi» (tilning har qismi bitta ta’mni sezadi) haqida qaysi fikr töğri?",
+   "options": [
+    {
+     "id": "q10-c54-08-a",
+     "text": "Uç şirinni, orqa aççiqni sezadi — bu isbotlangan"
+    },
+    {
+     "id": "q10-c54-08-b",
+     "text": "Faqat umami bir joyda seziladi"
+    },
+    {
+     "id": "q10-c54-08-c",
+     "text": "Bu afsona: har bir ta’m tilning barça qismlarida seziladi"
+    },
+    {
+     "id": "q10-c54-08-d",
+     "text": "Xarita faqat bolalarda töğri"
+    }
+   ],
+   "answerOptionId": "q10-c54-08-c",
+   "explanation": "Ta’m sifati hujayra turi bilan belgilanadi va bunday hujayralar tilning hamma joyida bor; joylar farqi juda kiçik.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o17",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-09",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Şör ta’mni sezuvçi kanal qaysi?",
+   "options": [
+    {
+     "id": "q10-c54-09-a",
+     "text": "TRPM5"
+    },
+    {
+     "id": "q10-c54-09-b",
+     "text": "Otopetrin-1"
+    },
+    {
+     "id": "q10-c54-09-c",
+     "text": "T1R2 + T1R3"
+    },
+    {
+     "id": "q10-c54-09-d",
+     "text": "ENaC (epitelial natriy kanali)"
+    }
+   ],
+   "answerOptionId": "q10-c54-09-d",
+   "explanation": "Na⁺ ENaC orqali kirib hujayrani depolyarizatsiyalaydi; ENaC ni amilorid tösadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o23",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-10",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Şirin ta’m retseptori qaysi?",
+   "options": [
+    {
+     "id": "q10-c54-10-a",
+     "text": "T1R2 + T1R3"
+    },
+    {
+     "id": "q10-c54-10-b",
+     "text": "T1R1 + T1R3"
+    },
+    {
+     "id": "q10-c54-10-c",
+     "text": "T2R"
+    },
+    {
+     "id": "q10-c54-10-d",
+     "text": "ENaC"
+    }
+   ],
+   "answerOptionId": "q10-c54-10-a",
+   "explanation": "T1R2 + T1R3 gustdutsin orqali PLC → IP₃ → Ca²⁺ → TRPM5 yölini işga tuşiradi. T1R1 + T1R3 — umami.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o25",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-11",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Nega bitta aççiq hujayrada köp T2R ifodalanişi foydali?",
+   "options": [
+    {
+     "id": "q10-c54-11-a",
+     "text": "Har xil aççiq moddalarni aniq farqlaş uçun"
+    },
+    {
+     "id": "q10-c54-11-b",
+     "text": "Hujayra umrini uzaytiriş uçun"
+    },
+    {
+     "id": "q10-c54-11-c",
+     "text": "Miya qaysi modda ekanini emas, «zaharli bölişi mumkin» ekanini biliş uçun köp turdagi aççiq moddalarni bitta signalga birlaştiradi"
+    },
+    {
+     "id": "q10-c54-11-d",
+     "text": "Şirin ta’mni kuçaytiriş uçun"
+    }
+   ],
+   "answerOptionId": "q10-c54-11-c",
+   "explanation": "Himoya uçun aççiq moddaning aniq turi emas, uning borligi muhim; şuning uçun köp T2R bitta hujayrada birlaşgan.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-12",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Şirin, umami va aççiq ta’m hujayralari qaysi mediatorni qanday ajratadi?",
+   "options": [
+    {
+     "id": "q10-c54-12-a",
+     "text": "Serotoninni sinaptik pufakçalar orqali"
+    },
+    {
+     "id": "q10-c54-12-b",
+     "text": "ATP ni pufakçasiz, membrana kanallari orqali"
+    },
+    {
+     "id": "q10-c54-12-c",
+     "text": "Glutamatni pufakçalar orqali"
+    },
+    {
+     "id": "q10-c54-12-d",
+     "text": "Asetilxolinni"
+    }
+   ],
+   "answerOptionId": "q10-c54-12-b",
+   "explanation": "Boron ma’lumotiga köra, bu hujayralar ATP ni kanallar orqali ajratadi; şör va nordon hujayralar esa serotoninni pufakçalar orqali.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o28",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-13",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Tilning oldingi 2/3 qismidan ta’m tolalari qaysi nerv orqali ketadi?",
+   "options": [
+    {
+     "id": "q10-c54-13-a",
+     "text": "Adaşgan nerv (X)"
+    },
+    {
+     "id": "q10-c54-13-b",
+     "text": "Til-halqum nervi (IX)"
+    },
+    {
+     "id": "q10-c54-13-c",
+     "text": "Til osti nervi (XII)"
+    },
+    {
+     "id": "q10-c54-13-d",
+     "text": "Yuz nervi (VII), nogora tori orqali"
+    }
+   ],
+   "answerOptionId": "q10-c54-13-d",
+   "explanation": "Oldingi 2/3 — VII (nogora tori), orqa 1/3 — IX, til ildizi va halqum — X.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-14",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Barça ta’m tolalari miya ustunining qaysi yadrosida tugaydi?",
+   "options": [
+    {
+     "id": "q10-c54-14-a",
+     "text": "Edinger–Vestfal yadrosida"
+    },
+    {
+     "id": "q10-c54-14-b",
+     "text": "Yakka yöl yadrosida"
+    },
+    {
+     "id": "q10-c54-14-c",
+     "text": "Çiğanoq yadrolarida"
+    },
+    {
+     "id": "q10-c54-14-d",
+     "text": "Ustki zaytun yadrosida"
+    }
+   ],
+   "answerOptionId": "q10-c54-14-b",
+   "explanation": "Yakka yöl yadrosidan signal talamusning VPM yadrosiga, keyin ta’m qobiğiga (orolça–peşona qopqoği) boradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o33",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-15",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Bell falajida (yuz nervi çakka suyagi içida zararlanganda) ta’m qayerda yöqolişi mumkin?",
+   "options": [
+    {
+     "id": "q10-c54-15-a",
+     "text": "Butun oğizda"
+    },
+    {
+     "id": "q10-c54-15-b",
+     "text": "Tilning oldingi 2/3 qismida"
+    },
+    {
+     "id": "q10-c54-15-c",
+     "text": "Faqat halqumda"
+    },
+    {
+     "id": "q10-c54-15-d",
+     "text": "Tilning orqa 1/3 qismida"
+    }
+   ],
+   "answerOptionId": "q10-c54-15-b",
+   "explanation": "Nogora tori tolalari yuz nervi bilan birga çakka suyagi içidan ötadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-16",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Ovqatdan keyin kasal bölgan odam keyin şu ovqatdan jirkansa, bu hodisa nima deyiladi?",
+   "options": [
+    {
+     "id": "q10-c54-16-a",
+     "text": "Ageuziya"
+    },
+    {
+     "id": "q10-c54-16-b",
+     "text": "Ta’mdan jirkaniş (taste aversion)"
+    },
+    {
+     "id": "q10-c54-16-c",
+     "text": "Ta’m moslaşişi"
+    },
+    {
+     "id": "q10-c54-16-d",
+     "text": "Ta’m körligi"
+    }
+   ],
+   "answerOptionId": "q10-c54-16-b",
+   "explanation": "Bu bir martalik tajribadan kuçli örganiladi; ma’nosi — zaharli ovqatni qayta yemaslik.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o49",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-17",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Hid biliş hujayrasi qanday hujayra?",
+   "options": [
+    {
+     "id": "q10-c54-17-a",
+     "text": "Multipolyar neyron, umrbod yangilanmaydi"
+    },
+    {
+     "id": "q10-c54-17-b",
+     "text": "Bez hujayrasi"
+    },
+    {
+     "id": "q10-c54-17-c",
+     "text": "Epiteliy hujayrasi, nerv tolasini mediator orqali qözğatadi"
+    },
+    {
+     "id": "q10-c54-17-d",
+     "text": "Bipolyar neyron, har 4–8 haftada yangilanadi"
+    }
+   ],
+   "answerOptionId": "q10-c54-17-d",
+   "explanation": "Hid hujayrasi — haqiqiy neyron; u bazal hujayralardan doimo yangilanadigan kam sonli neyronlardan biri.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o55",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-18",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Hid hujayralarining aksonlari hid piyozçasiga qayerdan ötadi?",
+   "options": [
+    {
+     "id": "q10-c54-18-a",
+     "text": "Ğalvirsimon plastinka teşiklaridan"
+    },
+    {
+     "id": "q10-c54-18-b",
+     "text": "Körv kanalidan"
+    },
+    {
+     "id": "q10-c54-18-c",
+     "text": "Burun-köz yoşi kanalidan"
+    },
+    {
+     "id": "q10-c54-18-d",
+     "text": "Yumaloq teşikdan"
+    }
+   ],
+   "answerOptionId": "q10-c54-18-a",
+   "explanation": "Ğalvirsimon plastinka sinsa, aksonlar uzilib anosmiya rivojlanişi mumkin.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o57",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-19",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Hid transduksiyasining töğri ketma-ketligi qaysi?",
+   "options": [
+    {
+     "id": "q10-c54-19-a",
+     "text": "Retseptor → ENaC → Na⁺ kiradi"
+    },
+    {
+     "id": "q10-c54-19-b",
+     "text": "Retseptor → G_olf → adenilatsiklaza → cAMP → kation kanallari oçiladi → Ca²⁺ Cl⁻ kanalini oçadi"
+    },
+    {
+     "id": "q10-c54-19-c",
+     "text": "Retseptor → gustdutsin → IP₃ → TRPM5"
+    },
+    {
+     "id": "q10-c54-19-d",
+     "text": "Retseptor → transdutsin → fosfodiesteraza → cGMP kamayadi"
+    }
+   ],
+   "answerOptionId": "q10-c54-19-b",
+   "explanation": "cAMP Na⁺ va Ca²⁺ ötkazuvçi kanallarni oçadi; kirgan Ca²⁺ Cl⁻ kanalini (ANO2) oçib, Cl⁻ çiqişi depolyarizatsiyani kuçaytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o62",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-20",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Hid hujayrasida Cl⁻ kanali oçilganda nega depolyarizatsiya böladi?",
+   "options": [
+    {
+     "id": "q10-c54-20-a",
+     "text": "Cl⁻ K⁺ kanallarini yopadi"
+    },
+    {
+     "id": "q10-c54-20-b",
+     "text": "Cl⁻ kanali Na⁺ ni ham ötkazadi"
+    },
+    {
+     "id": "q10-c54-20-c",
+     "text": "Hid hujayrasi içida Cl⁻ konsentratsiyasi yuqori, şuning uçun Cl⁻ hujayradan çiqadi"
+    },
+    {
+     "id": "q10-c54-20-d",
+     "text": "Cl⁻ hujayraga kiradi"
+    }
+   ],
+   "answerOptionId": "q10-c54-20-c",
+   "explanation": "Manfiy ionning çiqişi hujayra içini musbatroq qiladi — bu qöşimça kuçaytiriş bosqiçi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o62",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-21",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Nega tabiiy gazga metilmerkaptan qöşiladi?",
+   "options": [
+    {
+     "id": "q10-c54-21-a",
+     "text": "U gazning rangini özgartiradi"
+    },
+    {
+     "id": "q10-c54-21-b",
+     "text": "U gazni zararsizlantiradi"
+    },
+    {
+     "id": "q10-c54-21-c",
+     "text": "U juda kam miqdorda ham hidlanadi, gaz sizib çiqsa bilinadi"
+    },
+    {
+     "id": "q10-c54-21-d",
+     "text": "U gazning yonişini yaxşilaydi"
+    }
+   ],
+   "answerOptionId": "q10-c54-21-c",
+   "explanation": "Metilmerkaptan havoning har millilitrida grammning 25 trillondan bir qismi bölsa ham seziladi — hid kaskadining kuçaytirişi tufayli.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o65",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-22",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Hid qanday kodlanadi?",
+   "options": [
+    {
+     "id": "q10-c54-22-a",
+     "text": "Retseptorlar qözğalişining kombinatsiyasi (naqşi) bilan; har hujayra bitta retseptor genini ifodalaydi"
+    },
+    {
+     "id": "q10-c54-22-b",
+     "text": "Faqat hid kuçi bilan"
+    },
+    {
+     "id": "q10-c54-22-c",
+     "text": "Har bir hid uçun alohida bitta retseptor bor"
+    },
+    {
+     "id": "q10-c54-22-d",
+     "text": "Yettita asosiy hid aralaşmasi bilan"
+    }
+   ],
+   "answerOptionId": "q10-c54-22-a",
+   "explanation": "Bitta molekula bir neçta retseptorni turli kuç bilan qözğatadi; odamda ≈350–400 funksional gen bölsa ham köp hidni ajratamiz.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o71",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-23",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Odamda funksional hid retseptori genlari taxminan neçta?",
+   "options": [
+    {
+     "id": "q10-c54-23-a",
+     "text": "≈30"
+    },
+    {
+     "id": "q10-c54-23-b",
+     "text": "≈20 000"
+    },
+    {
+     "id": "q10-c54-23-c",
+     "text": "≈3"
+    },
+    {
+     "id": "q10-c54-23-d",
+     "text": "≈350–400"
+    }
+   ],
+   "answerOptionId": "q10-c54-23-d",
+   "explanation": "Hid retseptorlari — eng katta gen oilasi; kemiruvçilarda 1000 dan ortiq, odamda köpi psevdogen, funksionali ≈350–400.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o70",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-24",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Hid hissining bir daqiqada deyarli yöqolişi asosan qayerda sodir böladi?",
+   "options": [
+    {
+     "id": "q10-c54-24-a",
+     "text": "Ğalvirsimon plastinkada"
+    },
+    {
+     "id": "q10-c54-24-b",
+     "text": "Faqat retseptorlarda"
+    },
+    {
+     "id": "q10-c54-24-c",
+     "text": "Markaziy nerv tizimida (donador hujayralar orqali teskari tormozlaniş)"
+    },
+    {
+     "id": "q10-c54-24-d",
+     "text": "Şilimşiq qavatida"
+    }
+   ],
+   "answerOptionId": "q10-c54-24-c",
+   "explanation": "Retseptorlar birinçi soniyada ≈50 % moslaşadi, keyin juda sekin; qolgan moslaşiş markaziy.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-25",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Har bir glomerulaga taxminan neçta hid hujayrasi aksoni keladi (Guyton)?",
+   "options": [
+    {
+     "id": "q10-c54-25-a",
+     "text": "≈25"
+    },
+    {
+     "id": "q10-c54-25-b",
+     "text": "≈2,5 million"
+    },
+    {
+     "id": "q10-c54-25-c",
+     "text": "≈250"
+    },
+    {
+     "id": "q10-c54-25-d",
+     "text": "≈25 000"
+    }
+   ],
+   "answerOptionId": "q10-c54-25-d",
+   "explanation": "Glomerulada ≈25 000 akson ≈25 mitral va ≈60 tutamli hujayra dendritlariga yaqinlaşadi — kuçli konvergensiya sezgirlikni oşiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o77",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-26",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Hid sezgisining boşqa sezgilardan asosiy farqi nimada?",
+   "options": [
+    {
+     "id": "q10-c54-26-a",
+     "text": "Signal qobiqqa talamusdan ötmasdan keladi"
+    },
+    {
+     "id": "q10-c54-26-b",
+     "text": "Signal faqat qarama-qarşi yarimşarga boradi"
+    },
+    {
+     "id": "q10-c54-26-c",
+     "text": "Retseptorlari epiteliy hujayralari"
+    },
+    {
+     "id": "q10-c54-26-d",
+     "text": "U umuman qobiqqa yetmaydi"
+    }
+   ],
+   "answerOptionId": "q10-c54-26-a",
+   "explanation": "Lateral hid sohasidan signal töğridan-töğri paleokorteksga boradi; «yangi» yöl esa talamusning dorsomedial yadrosi orqali orbitofrontal qobiqqa.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o84",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-27",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Medial hid sohasi («juda qadimgi» tizim) qanday javoblarni ta’minlaydi?",
+   "options": [
+    {
+     "id": "q10-c54-27-a",
+     "text": "Hid xotirasini saqlaş"
+    },
+    {
+     "id": "q10-c54-27-b",
+     "text": "Hidni ongli farqlaş"
+    },
+    {
+     "id": "q10-c54-27-c",
+     "text": "Ovqatdan jirkanişni örganiş"
+    },
+    {
+     "id": "q10-c54-27-d",
+     "text": "Oddiy reflekslar: ovqat hidiga söleklaniş, lablarni yalaş"
+    }
+   ],
+   "answerOptionId": "q10-c54-27-d",
+   "explanation": "Medial soha septal yadrolar orqali gipotalamusga signal beradi; lateral soha örganişda, orbitofrontal qobiq ongli tahlilda işlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o83",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q10-c54-28",
+   "version": 2,
+   "topicId": "10",
+   "lessonId": "ch54",
+   "stem": "Anosmiya nima?",
+   "options": [
+    {
+     "id": "q10-c54-28-a",
+     "text": "Hid sezgisining yöqolişi"
+    },
+    {
+     "id": "q10-c54-28-b",
+     "text": "Ta’m sezgisining yöqolişi"
+    },
+    {
+     "id": "q10-c54-28-c",
+     "text": "Hidni buzilgan holda seziş"
+    },
+    {
+     "id": "q10-c54-28-d",
+     "text": "Hidga haddan taşqari sezgirlik"
+    }
+   ],
+   "answerOptionId": "q10-c54-28-a",
+   "explanation": "Sabablari: burun bitişi, virusli infeksiya, boş jarohati, ösmalar; Parkinson kasalligining erta belgisi bölişi mumkin.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch54",
+    "topicId": "10",
+    "blockId": "ch54-o59",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   }
