@@ -426,7 +426,9 @@ export function apiRoutes(router, { db, content, config }) {
     if (!n) throw E.notFound('Qayd');
     const d = v(body, { body: { type: 'string', max: 20000 }, updatedAt: { type: 'string', max: 40 } });
     if (d.updatedAt && d.updatedAt !== n.updated_at) throw E.conflict('Qayd boşqa oynada özgartirilgan. Sahifani yangilab, qayta saqlang.');
-    const now = nowIso();
+    // updated_at is the concurrency token: it must change even when two saves share a millisecond
+    let now = nowIso();
+    if (now <= n.updated_at) now = new Date(Date.parse(n.updated_at) + 1).toISOString();
     db.prepare('UPDATE notes SET body=?, updated_at=? WHERE id=?').run(d.body ?? n.body, now, n.id);
     return { body: { note: noteOut(db.prepare('SELECT * FROM notes WHERE id=?').get(n.id)) } };
   });

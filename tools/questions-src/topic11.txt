@@ -1,267 +1,1143 @@
 # 11 Harakat va oliy nerv faoliyati
 @ch55
-Q u1 e | Yuriş uçun oyoqning ritmik harakatlarini boşqaruvçi neyron zanjirlari qayerda joylaşgan?
+Q o2 e | Yuriş uçun oyoqlarning ritmik harakatini hosil qiluvçi neyron zanjirlari qayerda joylaşgan?
 + Orqa miyada
 - Miyaçada
-- Motor pöstloqda
+- Harakat qobiğida
 - Bazal gangliylarda
-E Yuriş zanjiri orqa miyada; miya faqat buyruq va nazorat signallarini yuboradi.
+E Miya yurişni boşlaydi va moslaştiradi, lekin ritmning özi orqa miyada hosil böladi.
 
-Q u5 m | Gamma motor neyronlar nimani innervatsiya qiladi?
-+ Muşak dukining intrafuzal tolalarini
+Q o10 e | γ motoneyronlar nimani innervatsiya qiladi?
++ Muşak duki içidagi intrafuzal tolalarni
 - Ekstrafuzal muşak tolalarini
-- Golgi pay organlarini
+- Golji pay apparatini
 - Silliq muşaklarni
-E Alfa motor neyronlar (Aα) ekstrafuzal tolalarni, gamma (Aγ) esa intrafuzal tolalarni innervatsiya qiladi.
+E α motoneyronlar kuç beruvçi ekstrafuzal tolalarni, γ motoneyronlar dukning intrafuzal tolalarini boşqaradi.
 
-Q u2 m | Muşak duklari va Golgi pay organlari nimani sezadi?
-+ Duklar — muşak uzunligini, Golgi organlari — taranglikni
-- Duklar — taranglikni, Golgi organlari — uzunlikni
-- Ikkalasi ham oğriqni
-- Ikkalasi ham haroratni
-E Muşak duklari uzunlik va uning özgariş tezligini, Golgi pay organlari taranglikni sezadi.
+Q o22 m | Renshaw hujayralari qanday vazifani bajaradi?
++ Qöşni motoneyronlarni tormozlab, harakat signalini jamlaydi
+- Motoneyronlarni qözğatib, refleksni tezlaştiradi
+- Oğriq signalini miyaga uzatadi
+- Muşak duki sezgirligini oşiradi
+E Motoneyron aksonining yon tarmoği Renshaw hujayrasini qözğatadi, u esa atrofdagi motoneyronlarni tormozlaydi — lateral tormozlaniş.
 
-Q u5 m | Renşaw hujayralarining vazifasi nima?
-+ Atrofdagi motor neyronlarni tormozlab, signalni fokuslaş (lateral inhibitsiya)
-- Motor neyronlarni qözğatiş
-- Sezgi signallarini miyaga uzatiş
-- Muşak dukini qözğatiş
-E Motor akson kollaterallari Renşaw hujayralarini qözğatadi, ular esa qöşni motor neyronlarni tormozlaydi.
+Q o19 h | Orqa miyada oraliq neyronlar old şox motoneyronlaridan taxminan neça barobar köp?
++ ≈30
+- ≈2
+- ≈5
+- ≈1000
+E Oraliq neyronlar kiçik va juda qözğaluvçan; kiruvçi signallarning köpi avval ularda işlanadi.
 
-Q u5 h | Orqa miyada interneyronlar motor neyronlardan taxminan neça marta köp?
-+ ~30 marta
-- ~2 marta
-- Teng
-- ~1000 marta
-E Interneyronlar kiçik, juda qözğaluvçan va 1500/s gaça razryad berişi mumkin.
+Q o16 m | Ölçam tamoyiliga köra, muşak kuçi asta ortganda qaysi motoneyronlar birinçi işga tuşadi?
++ Kiçik, qözğaliş çegarasi past motoneyronlar
+- Yirik, qözğaliş çegarasi yuqori motoneyronlar
+- Barça motoneyronlar bir vaqtda
+- Faqat γ motoneyronlar
+E Kiçik birliklar kam kuç beradi va çidamli; yirik, tez çarçaydigan birliklar oxirida yollanadi.
+
+Q o27 e | Muşak duki va Golji pay apparati nimani sezadi?
++ Duk — uzunlikni, Golji apparati — taranglikni
+- Duk — taranglikni, Golji apparati — uzunlikni
+- Ikkalasi ham faqat oğriqni
+- Ikkalasi ham faqat haroratni
+E Duk muşak tolalariga parallel, Golji apparati esa ketma-ket joylaşgan; ikkalasi özgariş tezligini ham sezadi.
+
+Q o44 m | Duk birdan çözilganda qaysi uç kuçli dinamik javob beradi?
++ Birlamçi uç (Ia tola)
+- Ikkilamçi uç (II tola)
+- Golji apparatidagi Ib tola
+- Teridagi C tola
+E Birlamçi uç uzunlik özgarayotgan paytda keskin razryad beradi; ikkilamçi uç asosan uzunlikning özini bildiradi.
+
+Q o41 h | γ-statik tolalar faolligi oşsa, dukning qaysi javobi kuçayadi?
++ Uzunlikka statik javob, çunki asosan yadro zanjirli tolalar qözğaladi
+- Tezlikka dinamik javob, çunki asosan yadro xaltali tolalar qözğaladi
+- Taranglikka javob, çunki Ib tola qözğaladi
+- Heç qaysi javob özgarmaydi
+E γ-dinamik tola asosan xaltali tolaga, γ-statik tola asosan zanjirli tolaga ta’sir qiladi.
+
+Q o50 m | Tizza refleksida Ia tola va şu muşakning α motoneyroni orasida neçta markaziy sinaps bor?
++ Bitta
+- Ikkita
+- Uçta
+- Öndan ortiq
+E Refleks monosinaptik, şuning uçun keçikişi eng kam. Antagonistni tormozlaş esa oraliq neyron orqali boradi.
+
+Q o60 m | α–γ koaktivatsiyaning asosiy foydasi nima?
++ Muşak qisqarganda duk böşaşib qolmaydi va sezgirligini saqlaydi
+- Ekstrafuzal tolalar qisqarişi töxtaydi
+- Golji pay apparati öçiriladi
+- Çöziliş refleksi butunlay yöqoladi
+E Intrafuzal uçlar muşak bilan birga qisqaradi, dukning sezuvçi qismi bir xil taranglikda qoladi.
+
+Q o55 h | Duk sezgi nervlari kesilgan muşakka soniyasiga 8 ta harakat impulsi yuborilsa, qisqariş qanday böladi?
++ Notekis va titroq, çunki söndiriş vazifasi yöqolgan
+- Butunlay yöqoladi
+- Avvalgidan silliqroq
+- Doimiy va ikki barobar kuçli
+E Duk refleksi notekis harakat signalini tekislaydi; usiz signalning uzuq-yuluqligi qisqarişda körinadi.
+
+Q o70 m | Qaysi belgilar pastki motoneyron zararlanişiga xos?
++ Falaj, refleks yöqolişi, tonus pasayişi va atrofiya
+- Spastiklik va kuçaygan reflekslar
+- Turğun töpiq klonusi
+- Muşak kuçi saqlangan holda faqat oğriq
+E Pastki motoneyron refleks zanjirining çiqiş qismi. Spastiklik va kuçaygan refleks yuqori motoneyron zararlanişini körsatadi.
+
+Q o74 m | Turğun töpiq klonusi nimadan darak beradi?
++ Çöziliş refleksi haddan taşqari sezgir ekanidan
+- Ia tolalar uzilganidan
+- Pastki motoneyronlar nobud bölganidan
+- Golji apparati yöqligidan
+E Klonus — faollaşgan çöziliş refleksining özini özi takrorlaşi; köpinça yuqori motoneyron zararlanişida uçraydi.
+
+Q o79 m | Golji pay refleksida Ib tola qözğalsa, şu muşakda nima böladi?
++ Tormozlovçi oraliq neyron orqali α motoneyron tormozlanib, muşak böşaşadi
+- α motoneyron bevosita qözğalib, muşak qisqaradi
+- Antagonist muşak doim tormozlanadi
+- γ motoneyron nobud böladi
+E Zanjir disinaptik: Ib → tormozlovçi oraliq neyron → α motoneyron. U ortiqça taranglikdan himoya qiladi.
+
+Q o96 h | Kuçli oğriqdan keyin bukuvçi refleksdagi uzoq keyingi razryadni nima tuşuntiradi?
++ Reverberatsiyalovçi (aylanma) oraliq neyron zanjirlari
+- Muşakda kalsiy tugaşi
+- Ia tolalarning monosinaptik ulanişi
+- Muşakning takroriy passiv çözilişi
+E Dastlabki 6–8 ms oraliq neyronlarning takroriy razryadiga, uzoq davomi esa signalning aylanma zanjirda yurişiga boğliq.
+
+Q o102 e | Öng oyoq mix bosib tortilganda, çap oyoqda qaysi refleks yuzaga keladi?
++ Kesişgan yozuvçi refleks — yozuvçi muşaklar qisqaradi
+- Bukuvçi refleks — çap oyoq ham tortiladi
+- Golji pay refleksi — hamma muşak böşaşadi
+- Qaşiniş refleksi
+E U 0,2–0,5 soniyadan keyin boşlanadi va tana oğirligini qarama-qarşi oyoqda tutib turadi.
+
+Q o106 m | Tizza refleksida son orqasidagi bukuvçi muşaklarning böşaşişi qaysi hodisaga misol?
++ Retsiprok tormozlaniş
+- Koaktivatsiya
+- Uzayiş reaksiyasi
+- Reverberatsiya
+E Bir muşak guruhi qözğalganda unga qarşi işlovçi guruh oraliq neyron orqali tormozlanadi.
+
+Q o114 h | Bel orqa miyasi ajratilgan va sezgi nervlari kesilgan hayvonda qadam ritmi saqlanadi. Bu nimani isbotlaydi?
++ Ritmni orqa miyaning öz zanjirlari hosil qiladi, sezgi signali şart emas
+- Ritmni miyaça hosil qiladi
+- Ritm faqat muşak duklaridan keladi
+- Ritmni harakat qobiği hosil qiladi
+E Markaziy ritm generatori orqa miyada; sezgi signallari esa ritmni yuzaga va tösiqqa moslaştiradi.
+
+Q o132 h | Orqa miyasi yuqori kökrak qismida zararlangan bemorda birdan kuçli boş oğriği, terlaş va arterial bosimning keskin kötarilişi kuzatildi. Birinçi navbatda nimani tekşiriş kerak?
++ Tölib ketgan qovuq yoki bukilgan kateter kabi qözğatuvçini
+- Köz tubini
+- Tizza refleksining simmetriyasini
+- Eşitiş ötkirligini
+E Bu avtonom disrefleksiya. Bemor ötqiziladi va qözğatuvçi — köpinça qovuq yoki töğri içakning tölişi — bartaraf etiladi.
+
+Q o137 m | Spinal şokdan keyin odatda qaysi refleks birinçi tiklanadi?
++ Çöziliş refleksi
+- Bukuvçi refleks
+- Holat reflekslari
+- Qadam reflekslari
+E Tiklaniş soddadan murakkabga boradi: çöziliş → bukuvçi → holat → qadam reflekslari.
 
 @ch56
-Q u1 m | Qöl va barmoqlarning nozik harakatlari uçun pöstloqdan orqa miyaga töğridan-töğri yöl qaysi?
-+ Kortikospinal (piramidal) trakt
-- Retikulospinal trakt
-- Vestibulospinal trakt
-- Spinoserebellyar trakt
-E Köp ixtiyoriy harakatlar quyi markazlar naqşlari orqali bajariladi; nozik harakatlar uçun kortikospinal trakt bor.
+Q o9 e | Birlamçi harakat qobiğidagi tana xaritasida eng katta joyni nima egallaydi?
++ Panja va nutq muşaklari
+- Gavda muşaklari
+- Son va boldir muşaklari
+- Yelka muşaklari
+E Xarita tana qismining ölçamiga emas, harakat nozikligiga mos: yarmidan köpi panja va nutqqa tegişli.
 
-Q u7 e | Birlamçi motor pöstloq qayerda joylaşgan?
-+ Frontal bölakning birinçi puştasida, markaziy egat oldida
-- Ensa bölagida
-- Çakka bölagida
-- Markaziy egat orqasida
-E Birlamçi motor pöstloq markaziy egat oldida, frontal bölakning birinçi puştasida.
+Q o8 e | Birlamçi harakat qobiğining medial, yarimşarlararo yoriqqa tuşgan qismi nimani boşqaradi?
++ Oyoqni
+- Yuz va tilni
+- Qöl barmoqlarini
+- Közni
+E Lateraldan medialga: yuz, qöl, gavda, oyoq.
 
-Q u7 m | Motor pöstloqning yarmidan köpini qaysi tana qismlari egallaydi?
-+ Qöl va nutq muşaklari
-- Oyoqlar
-- Tana muşaklari
-- Köz muşaklari
-E Penfield homunculusida qöl va nutq muşaklari maydonning yarmidan köpini egallaydi.
+Q o16 m | Közgu neyronlarning xususiyati nimada?
++ Harakatni özi bajarganda ham, boşqada körganda ham faollaşadi
+- Faqat uyquda faollaşadi
+- Faqat oğriqqa javob beradi
+- Muşakni bevosita qisqartiradi
+E Ular premotor sohada topilgan va taqlid bilan örganişda qatnaşadi deb taxmin qilinadi.
 
-Q u9 m | Közgu neyronlar (mirror neurons) qaçon faollaşadi?
-+ Odam harakatni bajarganda ham, boşqani bajarayotganini körganda ham
-- Faqat uyqu paytida
-- Faqat oğriqda
-- Faqat közgu oldida turganda
-E Közgu neyronlar premotor pöstloqda; ular taqlid orqali örganişda muhim bölişi mumkin.
+Q o18 m | Qöşimça harakat sohasini qözğatiş köpinça qanday harakat beradi?
++ Ikki tomonlama harakat
+- Faqat bitta barmoq harakati
+- Közning ixtiyorsiz yumilişi
+- Faqat til harakati
+E Bu soha tananing umumiy holatini tayyorlaydi; qözğatişda köpinça ikkala panja birga qisiladi.
 
-Q u3 h | Miya ustunining ikki asosiy motor vazifasi qaysilar?
-+ Gravitatsiyaga qarşi tayanç va muvozanat
-- Nozik barmoq harakatlari va nutq
-- Köriş va eşitiş
-- Xotira va örganiş
-E Gravitatsiyaga qarşi tayançni retikulyar va vestibulyar yadrolar, muvozanatni vestibulyar apparat ta’minlaydi.
+Q o20 m | Bemorda falaj yöq, lekin qöl harakatlari maqsadsiz va kelişmagan. Qaysi soha zararlangan?
++ Qöl mahorati sohasi
+- Broka sohasi
+- Uzunçoq miya piramidasi
+- Orqa miya old şoxi
+E Bu harakat apraksiyasi: muşak kuçi bor, lekin maqsadli harakat dasturi buzilgan.
+
+Q o23 m | Kortikospinal tolalarning taxminan qança qismi somatosensor sohalardan boşlanadi?
++ ≈40 %
+- ≈3 %
+- ≈10 %
+- ≈90 %
+E ≈30 % birlamçi qobiqdan, ≈30 % premotor va qöşimça sohalardan, ≈40 % somatosensor sohalardan.
+
+Q o25 e | Kortikospinal tolalarning köpi qayerda qarama-qarşi tomonga ötadi?
++ Uzunçoq miyaning pastki qismida
+- Içki kapsulada
+- Qadoqsimon tanada
+- Talamusda
+E Bu joy piramidalar kesişmasi deb ataladi.
+
+Q o29 h | Bets hujayralarining yirik tolalari kortikospinal yölning taxminan neça foizini taşkil qiladi?
++ 3 %
+- 30 %
+- 60 %
+- 97 %
+E Ular ≈34 000 ta; qolgan ≈97 % tola asosan 4 µm dan ingiçka.
+
+Q o30 m | Kortikospinal tolalar qaysi soha motoneyronlariga köproq bevosita ulanadi?
++ Panja va barmoqlarni boşqaruvçi böyin kengaymasi
+- Qovurğalararo muşaklarni boşqaruvçi kökrak segmentlari
+- Qorin muşaklari segmentlari
+- Çanoq a’zolari segmentlari
+E Boşqa joylarda tolalar asosan oraliq neyronlarda tugaydi; barmoqlar uçun töğri ulaniş bor.
+
+Q o42 m | Qaysi ikki yöl lateral harakat tizimini hosil qiladi?
++ Kortikospinal va rubrospinal
+- Vestibulospinal va retikulospinal
+- Tektospinal va vestibulospinal
+- Spinotalamik va spinoserebellar
+E Ular orqa miyaning lateral ustunida tuşib, distal muşaklarni boşqaradi.
+
+Q o45 m | Kortikospinal tolalar qobiqning qaysi qavatidan çiqadi?
++ V
+- I
+- II
+- IV
+E Kiriş signallari asosan II–IV qavatlarga keladi, çiqiş V qavatdagi piramida hujayralaridan.
+
+Q o48 m | Harakat boşida qisqa muddat tez razryad berib, kuçni tez oşiruvçi neyronlar qanday ataladi?
++ Dinamik neyronlar
+- Statik neyronlar
+- Renshaw hujayralari
+- Tukli hujayralar
+E Statik neyronlar esa keyin sekin razryad berib, kuçni uşlab turadi.
+
+Q o54 h | Tajribada faqat birlamçi harakat qobiği olib taşlansa, nima kuzatiladi?
++ Nozik barmoq harakati yöqoladi va tonus pasayadi
+- Darrov kuçli spastiklik rivojlanadi
+- Barça muşaklar butunlay falajlanadi
+- Faqat sezgi yöqoladi
+E Spastiklik uçun qöşni sohalar va tormozlovçi qöşimça yöllar ham zararlanişi kerak.
+
+Q o55 h | Keng insultdan keyin spastiklikning asosiy sababi nima?
++ Vestibulyar va retikulyar yadrolarni tormozlovçi yöllarning uzilişi
+- Motoneyronlarning nobud bölişi
+- Muşak atrofiyasi
+- Atsetilxolin yetişmasligi
+E Tormoz yöqolgaç, miya ustuni yadrolari haddan taşqari faollaşadi va tonus oşadi.
+
+Q o60 m | Uzunçoq miya retikulyar yadrolari tortişişga qarşi muşaklarga qanday ta’sir qiladi?
++ Tormozlaydi
+- Qözğatadi
+- Ta’sir qilmaydi
+- Faqat köz muşaklarini qözğatadi
+E Köprik retikulyar yadrolari qözğatadi, uzunçoq miyaniki tormozlaydi; normada ikkalasi teng.
+
+Q o65 h | Detserebratsion rigidlik nega yuzaga keladi?
++ Uzunçoq miya tormoz tizimi yuqoridan signal olmay qoladi, köprikniki esa faol qoladi
+- Köprik yadrolari butunlay öçadi
+- Vestibulyar yadrolar nobud böladi
+- Kortikospinal yöl haddan taşqari faollaşadi
+E Tormoz yöqolib, faollaştiruvçi ta’sir ustun kelgaç, yozuvçi muşaklar qotadi.
+
+Q o75 e | Stereotsiliyalar kinotsiliy tomonga egilsa, nima böladi?
++ Hujayra depolyarizatsiyalanadi, impulslar ortadi
+- Hujayra giperpolyarizatsiyalanadi, impulslar kamayadi
+- Kation kanallari yopiladi
+- Hujayra ölçami kiçrayadi
+E Uç ipçalari tortilib, kation kanallarini oçadi.
+
+Q o82 m | Bir tekis tezlikda ketayotgan poyezdda közni yumgan odam nega harakatni sezmaydi?
++ Makula tezlikni emas, tezlanişni sezadi
+- Makula faqat eşitişda işlaydi
+- Yarim doira kanallari falajlanadi
+- Statokoniyalar erib ketadi
+E Tezlik özgarmasa, statokoniyalar kipriklarni egmaydi.
+
+Q o87 m | Uzoq aylaniş birdan töxtaganda nega teskari aylaniş hissi paydo böladi?
++ Endolimfa hali aylanib, kupulani teskari tomonga egadi
+- Statokoniyalar uzilib ketadi
+- Çiğanoq qözğaladi
+- Makula qurib qoladi
+E Kanal töxtaydi, suyuqlik esa inersiya bilan harakatda davom etadi.
+
+Q o92 m | Boş çapga burilganda vestibulo-okulyar refleks közlarni qayerga buradi?
++ Öngga, şunça burçakka
+- Çapga, ikki barobar köproq
+- Yuqoriga
+- Közlar qimirlamaydi
+E Teskari buriliş tasvirni tör pardada qözğalmas saqlaydi.
+
+Q o100 h | Bemor közi oçiq turganda barqaror, yumganda esa keskin çayqaladi. Bu nimaga işora qiladi?
++ Proprioseptsiya yoki vestibulyar tizim buzilişiga
+- Faqat köruv nervi zararlanişiga
+- Broka sohasi zararlanişiga
+- Normal holatga
+E Romberg sinovi musbat: köruv nuqsonni yaşirib turgan edi.
 
 @ch57
-Q u8 m | Serebellum olib taşlansa nima böladi?
-+ Falaj bölmaydi, lekin tez harakatlar koordinatsiyasi deyarli butunlay yöqoladi
-- Töliq falaj rivojlanadi
-- Sezgi butunlay yöqoladi
-- Heç qanday özgariş bölmaydi
-E Serebellum "jim soha": stimulyatsiyasi ongli sezgi bermaydi, lekin yuguriş, gapiriş kabi tez harakatlar koordinatsiyasi buziladi.
+Q o6 e | Miyaça harakat paytida asosan nimani soliştiradi?
++ Rejalangan harakat bilan haqiqiy harakatni
+- Ikki köz tasvirini
+- Qon bosimi bilan yurak urişini
+- Oğriq bilan haroratni
+E Farq aniqlansa, miyaça tuzatuvçi signal yuboradi.
 
-Q u3 m | Serebellumning asosiy vazifasi qaysi?
-+ Rejalaştirilgan va haqiqiy harakatni soliştirib, xatoni tuzatiş
-- Muşaklarni bevosita qisqartiriş
-- Sezgi signallarini ongga yetkaziş
-- Gormon işlab çiqariş
-E Serebellum harakatlar vaqtini belgilaydi, kuçni moslaydi va xatolardan örganadi.
+Q o11 e | Vestibuloserebellum asosan nimani boşqaradi?
++ Muvozanat va köz harakatini
+- Barmoqlarning nozik harakatini
+- Nutqni tuşunişni
+- Tana haroratini
+E U flokkulonodulyar bölak va vermisning yaqin qismidan iborat.
 
-Q u10 m | Serebellumning qaysi bölagi vestibulyar tizim bilan birga muvozanatni boşqaradi?
-+ Flokkulonodulyar bölak
-- Oldingi bölak
-- Lateral zona
-- Yarim şarning oraliq zonasi
-E Flokkulonodulyar bölak eng qadimiy qism bölib, muvozanatni boşqaradi.
+Q o13 m | Miyaçaning qaysi qismida tana xaritasi yöq?
++ Yarimşarlarning lateral zonasida
+- Vermisda
+- Öng oraliq zonada
+- Çap oraliq zonada
+E Lateral zona tanadan bevosita xabar olmaydi, u qobiq bilan aloqada işlaydi.
 
-Q u10 h | Serebellumning lateral zonasi nima bilan şuğullanadi?
-+ Katta miya pöstloği bilan birga ketma-ket harakatlarni rejalaştiriş
-- Aksial tana muşaklarini boşqariş
-- Faqat köz harakatlari
-- Faqat nafas
-E Lateral zonasiz harakatlar vaqti va ketma-ketligi buziladi; vermis esa aksial muşaklarni boşqaradi.
+Q o19 h | Ventral spinoserebellar yöl miyaçaga asosan qanday xabar beradi?
++ Old şoxga yetib kelgan harakat signallari haqida
+- Terining harorati haqida
+- Boş holati haqida
+- Qondagi glyukoza haqida
+E Bu — buyruqning efferent nusxasi. Dorsal yöl esa muşak va böğimlarning haqiqiy holatini bildiradi.
 
-Q u5 m | Bazal gangliylarning asosiy vazifasi qaysi?
-+ Murakkab harakat naqşlarini rejalaş va ularning kuçi, yönalişi, tezligini boşqariş
-- Muşaklarni bevosita innervatsiya qiliş
-- Muvozanatni saqlaş
-- Oğriq sezgisini uzatiş
-E Bazal gangliylar harakatlarning ketma-ketligi, tezligi va hajmini boşqaradi.
+Q o20 m | Spinoserebellar tolalarda impuls tezligi qançagaça yetadi?
++ 120 m/s
+- 1 m/s
+- 15 m/s
+- 500 m/s
+E Bu markaziy nerv tizimidagi eng tez yöllardan biri.
+
+Q o25 m | Miyaçaning lateral zonasi signalini qaysi çuqur yadro orqali çiqaradi?
++ Tişsimon
+- Çodir
+- Şarsimon
+- Qizil
+E Vermis — çodir, oraliq zona — oraliq yadro, lateral zona — tişsimon yadro.
+
+Q o28 m | Miyaçaning öng yarimşari zararlandi. Belgilar qayerda kutiladi?
++ Öng qöl va oyoqda
+- Çap qöl va oyoqda
+- Faqat yuzning çap yarmida
+- Ikkala oyoqda teng
+E Miyaça-qobiq va kortikospinal yöllarning ikki kesişuvi bir-birini yöqqa çiqaradi.
+
+Q o32 m | Çirmaşuvçi tolalar qayerdan boşlanadi?
++ Pastki olivadan
+- Köprik yadrolaridan
+- Orqa miyadan
+- Vestibulyar yadrolardan
+E Boşqa manbalardan kelgan tolalar — mox tolalar.
+
+Q o35 e | Purkinye hujayrasi çuqur yadroga qanday ta’sir qiladi?
++ Tormozlaydi
+- Qözğatadi
+- Avval qözğatib, keyin tormozlaydi
+- Ta’sir qilmaydi
+E Purkinye hujayrasining mediatori — GAMK, u miyaça qobiğining yagona çiqişi.
+
+Q o42 h | Parallel tolalarning sekin ötkazişi harakatda qanday rol öynaydi?
++ Harakatni öçiriş vaqtini belgilaydi
+- Harakatni butunlay töxtatadi
+- Muşak kuçini oşiradi
+- Oğriqni kamaytiradi
+E Çuqur yadro darrov qözğaladi, Purkinye tormozi esa keçikib keladi va agonistni öz vaqtida öçiradi.
+
+Q o45 m | Harakatni örganişda çirmaşuvçi tolalarning taxminiy vazifasi nima?
++ Xato signalini yetkaziş
+- Muşakni bevosita qisqartiriş
+- Uyquni çaqiriş
+- Qon oqimini oşiriş
+E Ular Purkinye hujayrasining parallel tolalarga sezgirligini özgartiradi.
+
+Q o54 m | Miyaçasi zararlangan bemorda nega qöl nişon atrofida tebranadi?
++ Töxtatiş signali keçikadi va inersiya söndirilmaydi
+- Dofamin köpayib ketadi
+- Motoneyronlar nobud bölgan
+- Muşak duklari yöqolgan
+E Qobiq ötib ketişni keç sezadi va qayta-qayta tuzatadi — intension tremor.
+
+Q o66 e | Kaftni tez-tez ağdariş kabi almaşinuvçi harakatlarni bajara olmaslik qanday ataladi?
++ Disdiadoxokinez
+- Atetoz
+- Afaziya
+- Akineziya
+E U miyaça zararlanişining belgisi: keyingi harakat vaqtida boşlanmaydi.
+
+Q o74 e | Tarğil tana (striatum) nimadan iborat?
++ Dumli yadro va putamendan
+- Talamus va gipotalamusdan
+- Qizil yadro va qora moddadan
+- Vermis va tişsimon yadrodan
+E Rangsiz şar, subtalamik yadro va qora modda tizimning boşqa qismlari.
+
+Q o82 m | Bir qölning tösatdan keng siltanişi qaysi tuzilma zararlanişiga xos?
++ Subtalamik yadro
+- Miyaça vermisi
+- Broka sohasi
+- Gippokamp
+E Bu — gemiballizm, odatda öçoqning qarama-qarşi tomonida.
+
+Q o84 h | Dumli yadro zanjirining çiqişi asosan qayerga qaytadi?
++ Prefrontal, premotor va qöşimça harakat sohalariga
+- Faqat birlamçi harakat qobiğiga
+- Birlamçi köruv qobiğiga
+- Orqa miyaning orqa şoxiga
+E U alohida muşaklarni emas, harakatlar ketma-ketligini rejalaydi.
+
+Q o90 m | Bemor soatning faqat öng yarmini çizadi va çap qölini sezmagandek yuradi. Öçoq qayerda?
++ Öng orqa tepa sohasida
+- Çap Broka sohasida
+- Çap miyaça yarimşarida
+- Orqa miyada
+E Bu neglekt sindromi — fazoning çap yarmi e’tibordan çetda qoladi.
+
+Q o99 h | Dofamin striatumda harakatni qanday osonlaştiradi?
++ Töğri yölni D1 orqali qözğatib, bilvosita yölni D2 orqali tormozlab
+- Ikkala yölni ham tormozlab
+- Faqat bilvosita yölni qözğatib
+- Talamusni bevosita tormozlab
+E Natijada içki rangsiz şarning talamusga tormozi kamayadi.
+
+Q o104 m | Parkinsonda nega dofamin emas, L-dopa beriladi?
++ Dofamin gematoentsefalik tösiqdan ötmaydi
+- L-dopa dofaminni parçalaydi
+- Dofamin faqat muşakda işlaydi
+- L-dopa yangi neyronlar hosil qiladi
+E L-dopa tösiqdan ötib, miyada dofaminga aylanadi.
+
+Q o106 m | Xantington kasalligida xoreya qaysi neyronlar nobud bölişi bilan boğliq?
++ Striatumning GAMK neyronlari
+- Orqa miya motoneyronlari
+- Donador hujayralar
+- Pastki oliva neyronlari
+E Tormoz susayib, ixtiyorsiz harakatlar paydo böladi.
+
+Q o108 m | Qaysi belgi Parkinson tremorini miyaça tremoridan farqlaydi?
++ U tinç holatda kuzatiladi va harakatda kamayadi
+- U faqat nişonga yaqinlaşganda kuçayadi
+- U doimo gipotoniya bilan birga keladi
+- U faqat közda böladi
+E Miyaça tremori — harakat paytida, Parkinson tremori — tinçlikda.
 
 @ch58
-Q u2 m | Til tuşunişning eng muhim markazi qaysi?
-+ Wernicke sohasi (dominant yarim şarda)
-- Prefrontal pöstloq
-- Birlamçi köriş pöstloği
-- Motor pöstloq
-E Wernicke sohasi odatda çap yarim şarda joylaşgan va aql hamda til tuşunişning eng muhim markazi.
+Q o7 e | Talamusdan kelgan aniq sezgi signallari qobiqning asosan qaysi qatlamida tugaydi?
++ IV
+- I
+- V
+- VI
+E V qatlam — pastga çiqiş, VI — talamusga qaytiş, I–III — qobiq içidagi aloqalar.
 
-Q u4 m | Pöstloqdan orqa miyagaça boradigan uzun tolalar qaysi hujayralardan çiqadi?
-+ Piramidal hujayralardan
-- Granulyar (yulduzsimon) hujayralardan
-- Purkinye hujayralaridan
-- Glial hujayralardan
-E Deyarli barça çiqiş tolalari piramidal va fuziform hujayralardan; granulyar hujayralar içki interneyronlar.
+Q o11 m | Qobiq sohasining tegişli talamus yadrosi bilan boği uzilsa, nima böladi?
++ Şu sohaning işi deyarli töxtaydi
+- Heç narsa özgarmaydi
+- Soha ikki barobar faollaşadi
+- Faqat hid sezgisi yöqoladi
+E Talamus va qobiq yagona talamokortikal tizim sifatida işlaydi.
 
-Q u2 m | Xotira konsolidatsiyasida hal qiluvçi rol öynaydigan tuzilma qaysi?
-+ Gippokamp
-- Miyaça
-- Talamus
-- Uzunçoq miya
-E Xotira qisqa, oraliq va uzoq muddatli böladi; konsolidatsiyada gippokamp hal qiluvçi.
+Q o26 e | Bemor yaqinlarini ovozidan taniydi, lekin yuzidan taniy olmaydi. Bu nima?
++ Prozopagnoziya
+- Afaziya
+- Aleksiya
+- Apraksiya
+E Duksimon puşta sohasi ikki tomonlama zararlanganda kelib çiqadi.
 
-Q u6 h | Qaysi sezgi yöllari talamus orqali ötmaydi?
-+ Hid yöllarining bir qismi
-- Köriş yöllari
-- Eşitiş yöllari
-- Taktil yöllar
-E Hid yöllarining bir qismidan taşqari barça sezgi yöllari talamus orqali pöstloqqa boradi.
+Q o33 e | Vernike sohasining asosiy vazifasi nima?
++ Til ma’nosini tuşuniş
+- Til muşaklarini qisqartiriş
+- Közni harakatlantiriş
+- Muvozanatni saqlaş
+E Nutq harakat dasturini Broka sohasi tuzadi.
 
-Q u2 e | "Işçi xotira" va rejalaştiriş qaysi pöstloq sohasi bilan boğliq?
-+ Prefrontal pöstloq
-- Ensa pöstloği
-- Birlamçi sezgi pöstloği
-- Insula
-E Prefrontal pöstloq işçi xotira, rejalaştiriş va fikrni rivojlantiriş uçun javob beradi.
+Q o35 m | Odam gapni eşitib tuşunadi, harflarni köradi, lekin öqiy olmaydi. Qaysi soha zararlangan?
++ Burçak puştasi
+- Broka sohasi
+- Birlamçi eşituv qobiği
+- Prefrontal qobiq
+E Köruv ma’lumoti Vernike sohasiga yetmaydi — aleksiya.
+
+Q o39 e | Odamlarning taxminan neça foizida til sohalari çap yarimşarda ustun?
++ 95 %
+- 50 %
+- 25 %
+- 5 %
+E Qolganlarda ikki tomonlama yoki kamdan kam öng tomonlama ustunlik böladi.
+
+Q o40 m | Ustun bölmagan yarimşar köproq nimada qatnaşadi?
++ Musiqa, ovoz ohangi va fazoviy munosabatlarni tuşunişda
+- Faqat arifmetik hisobda
+- Faqat grammatikada
+- Nafas ritmini boşqarişda
+E "Ustunlik" asosan tilga tegişli; öng yarimşar boşqa sohalarda kuçli.
+
+Q o45 m | Eşitilgan savolga ovoz çiqarib javob berişda Vernike sohasidan signal Broka sohasiga qaysi yöl orqali boradi?
++ Yoy tutami
+- Qadoqsimon tana
+- Old bitişma
+- Kortikospinal yöl
+E Keyin Broka sohasi söz dasturini harakat qobiğiga beradi.
+
+Q o51 m | Bemor savolni tuşunadi, lekin sekin, qiynalib, ayrim sözlar bilan javob beradi. Qaysi afaziya?
++ Broka afaziyasi
+- Vernike afaziyasi
+- Global afaziya
+- Aleksiya
+E Vernike afaziyasida aksinça: nutq ravon, lekin ma’nosi va tuşuniş buzilgan.
+
+Q o52 h | Bemor grammatik töğri jumla tuzadi, hammasini tuşunadi, lekin tovuşlari noaniq çiqadi. Bu nima?
++ Dizartriya
+- Global afaziya
+- Vernike afaziyasi
+- Agrafiya
+E Til saqlangan, buzilgani — talaffuz muşaklarining boşqaruvi.
+
+Q o60 e | Xayolda hisoblaganda oraliq natijalarni uşlab turadigan xotira qanday ataladi?
++ Işçi xotira
+- Könikma xotirasi
+- Retrograd xotira
+- Immunologik xotira
+E U prefrontal qobiqning asosiy vazifalaridan biri.
+
+Q o66 m | Prefrontal qobiq zararlanganda qaysi belgi eng xos?
++ Murakkab rejani oxiriga yetkaza olmaslik va odob çegarasini buziş
+- Bir tomonlama falaj
+- Körişni butunlay yöqotiş
+- Nafasning töxtaşi
+E Harakat va oddiy testlar deyarli saqlanadi, kundalik hayot esa buziladi.
+
+Q o71 h | Qadoqsimon tanasi kesilgan bemorga çap köruv maydonida "kalit" sözi körsatildi. Nima böladi?
++ U sözni ayta olmaydi, lekin çap qöli bilan kalitni topa oladi
+- U sözni darrov aytadi, lekin kalitni topa olmaydi
+- U heç narsani körmaydi
+- U falajlanib qoladi
+E Ma’lumot öng yarimşarda qoladi va çapdagi nutq markaziga yetmaydi.
+
+Q o82 e | Doimiy soat çiqillaşini eşitmay qoliş qaysi hodisaga misol?
++ Odatlaniş
+- Sensitizatsiya
+- Konsolidatsiya
+- Amneziya
+E Ahamiyatsiz takroriy signalga javob susayadi.
+
+Q o86 m | Uzoq muddatli xotira oraliq xotiradan nimasi bilan farq qiladi?
++ Sinaps tuzilişi özgaradi va yangi oqsil sintezi kerak
+- U faqat aylanuvçi signalga tayanadi
+- U bir neça soniya davom etadi
+- U faqat orqa miyada saqlanadi
+E Oqsil sintezi bloklansa, doimiy xotira hosil bölmaydi.
+
+Q o93 m | Aplysia da odatlanişning sababi nima?
++ Terminalda Ca²⁺ kirişi kamayib, mediator kam ajraladi
+- K⁺ kanallari yopilib, harakat potensiali uzayadi
+- Postsinaptik hujayra nobud böladi
+- Serotonin köp ajraladi
+E Sensitizatsiyada esa serotonin–cAMP yöli Ca²⁺ kirişini oşiradi.
+
+Q o95 h | Sensitizatsiyada harakat potensiali nega uzayadi?
++ cAMP ga boğliq kinaza K⁺ kanallarini yopadi
+- Na⁺ kanallari butunlay yopiladi
+- Cl⁻ hujayraga kiradi
+- Ca²⁺ kanallari yopiladi
+E Repolyarizatsiya keçikadi, Ca²⁺ köproq kiradi va mediator ajralişi oşadi.
+
+Q o101 h | LTP uçun NMDA kanalidan Mg²⁺ tiqini qanday çiqadi?
++ AMPA orqali postsinaps depolyarizatsiyalanganda
+- Postsinaps giperpolyarizatsiyalanganda
+- Serotonin boğlanganda
+- Hujayra içida Ca²⁺ kamayganda
+E Şundan keyin Ca²⁺ kirib, CaMKII ni faollaştiradi va membranaga köproq AMPA çiqadi.
+
+Q o111 m | Miya çayqalişidan bir daqiqa oldingi voqeani bemor nega eslay olmaydi?
++ Xotira konsolidatsiyaga ulgurmagan
+- Uzoq muddatli xotira butunlay öçgan
+- Broka sohasi zararlangan
+- Köruv qobiği işlamagan
+E Boşlanğiç mustahkamlaniş uçun ham 5–10 daqiqa kerak.
+
+Q o121 m | Ikkala gippokampi olingan odam qaysi işni hali ham örgana oladi?
++ Yangi qöl mahoratini
+- Yangi tanişining ismini
+- Kundalik voqealarni
+- Yangi telefon raqamini uzoq eslaşni
+E Könikma xotirasi gippokampga boğliq emas; deklarativ xotira esa boğliq.
 
 @ch59
-Q u1 e | Limbik tizimning markazi qaysi tuzilma?
-+ Gipotalamus
+Q o4 e | Örta miya bilan oraliq miya çegarasi qattiq siqilsa, nima böladi?
++ Koma
+- Faqat köruv ötkirligi pasayadi
+- Uyqusizlik
+- Afaziya
+E Yarimşarlar miya ustunining faollaştiruvçi signalisiz işlay olmaydi.
+
+Q o9 e | Retikulyar faollaştiruvçi sohaning yuqoriga boruvçi signali asosan qaysi tuzilma orqali ötadi?
++ Talamus
 - Miyaça
-- Talamus
-- Bazal gangliylar
-E Hissiy xulq-atvor va motivatsiyani limbik tizim belgilaydi; uning markazi gipotalamus.
+- Qizil yadro
+- Gipofiz
+E Talamusdan signal butun qobiqqa tarqaladi.
 
-Q u8 m | Locus ceruleus qaysi neyromediatorni işlab çiqaradi?
-+ Norepinefrin
-- Dopamin
+Q o13 h | Nega miya ustuni uçlik nervi kirişidan pastda kesilganda koma bölmaydi?
++ Yuz va oğizdan sezgi signallari faollaştiruvçi sohaga kelib turadi
+- Orqa miya signallari saqlanadi
+- Miyaça uni almaştiradi
+- Gipotalamus gormon çiqaradi
+E Faollaştiruvçi soha darajasi köp jihatdan kelayotgan sezgi signallariga boğliq.
+
+Q o21 e | Kök doğ qaysi mediatorni tarqatadi?
++ Noradrenalin
 - Serotonin
-- Atsetilxolin
-E Locus ceruleus norepinefrin işlab çiqaradi; substantia nigra — dopamin; raphe yadrolari — serotonin.
+- Dofamin
+- Glitsin
+E Serotonin — tikuv yadrolaridan, dofamin — qora modda va ventral tegmental sohadan.
 
-Q u8 m | Substantia nigra dopaminni qayerga yuboradi?
-+ Kaudat va putamenga
-- Miyaçaga
-- Orqa miyaga
-- Gipofizga
-E Substantia nigra dopaminni kaudat va putamenga yuboradi va u yerda u tormozlovçi ta’sir qiladi.
+Q o20 m | Qobiqqa atsetilxolin yuboruvçi asosiy bazal oldingi miya yadrosi qaysi?
++ Meynert bazal yadrosi
+- Tikuv yadrolari
+- Kök doğ
+- Qora modda
+E Uning neyronlari örganiş va xotirada muhim, Alsgeymerda kamayadi.
 
-Q u3 h | Miya ustuni V nerv kirişidan yuqorida kesilsa nima böladi?
-+ Deyarli doimiy koma
-- Koma bölmaydi
-- Faqat uyqu köpayadi
-- Faqat oğriq sezgisi yöqoladi
-E Fasilitator soha faolligi periferik sezgi kirişiga, ayniqsa V nerv orqali kelgan signallarga boğliq.
+Q o30 m | Gippokampdan gipotalamusga boruvçi asosiy yöl qanday ataladi?
++ Gumbaz (forniks)
+- Yoy tutami
+- Içki kapsula
+- Medial böylama tutam
+E Yoy tutami Vernike va Broka sohalarini boğlaydi.
+
+Q o39 e | Supraoptik yadro asosan qaysi gormonni hosil qiladi?
++ Antidiuretik gormon
+- Prolaktin
+- Insulin
+- Kortizol
+E U buyrakda suvni saqlaydi; oksitotsinning köpi paraventrikulyar yadroda hosil böladi.
+
+Q o47 m | Tajriba hayvonida ventromedial yadrolar ikki tomonlama yemirildi. Nima kutiladi?
++ Tinimsiz ovqatlaniş va semiriş
+- Ovqatdan butunlay voz keçiş
+- Suv içişdan töxtaş va yuvoşlik
+- Doimiy uyqu
+E Ventromedial soha — töyiniş markazi; lateral soha yemirilsa, aksinça oçlikdan ölişi mumkin.
+
+Q o44 m | Qon osmolyarligi oşganda gipotalamus qanday javob beradi?
++ Çanqoqni uyğotadi va ADG çiqaradi
+- Çanqoqni bosadi va ADG ni kamaytiradi
+- Faqat oksitotsin çiqaradi
+- Faqat yurak urişini sekinlaştiradi
+E Suv içiş va buyrakda suvni saqlaş birga işlaydi.
+
+Q o50 m | Gipotalamus oldingi gipofizni qanday boşqaradi?
++ Portal tomirlar orqali yetib boradigan rilizing va ingibirlovçi gormonlar bilan
+- Faqat akson orqali uzatilgan ADG bilan
+- Likvordagi glyukoza bilan
+- Somatik nervlar bilan
+E Orqa gipofizga esa gipotalamus neyronlarining aksonlari bevosita boradi.
+
+Q o53 e | Sutkalik ritmning boş soati qaysi tuzilmada joylaşgan?
++ Suprakiazmatik yadroda
+- Supraoptik yadroda
+- Gippokampda
+- Qora moddada
+E U köruv nervlari kesişmasi ustida turadi va yoruğlikka moslaşadi.
+
+Q o55 h | Soat genlari halqasida PER va CRY oqsillari nima qiladi?
++ CLOCK–BMAL1 faolligini tormozlaydi
+- CLOCK–BMAL1 ni doimiy kuçaytiradi
+- Melatoninni parçalaydi
+- Tör pardada yoruğlikni sezadi
+E Bu ≈24 soatlik manfiy qayta aloqa halqasi.
+
+Q o59 h | Yoruğlik haqidagi signalni sutkalik soatga qaysi hujayralar yuboradi?
++ Melanopsinli gangliy hujayralari
+- Faqat kolbaçalar
+- Purkinye hujayralari
+- Tukli hujayralar
+E Signal retinogipotalamik yöl orqali suprakiazmatik yadroga boradi.
+
+Q o66 m | Mukofot tizimida dofamin asosan qayerdan qayerga boradi?
++ Ventral tegmental sohadan akkumbens yadrosiga
+- Kök doğdan miyaçaga
+- Tikuv yadrolaridan orqa miyaga
+- Gippokampdan köruv qobiğiga
+E Qaramlik moddalari aynan şu yölda dofaminni haddan ortiq oşiradi.
+
+Q o68 m | Mukofot va jazo markazlari bir vaqtda qözğalsa, odatda nima böladi?
++ Jazo ta’siri mukofotni bosadi
+- Mukofot doim ustun keladi
+- Ikkalasi ham öçadi
+- Uyqu boşlanadi
+E Qörquv zavqdan ustun kelişi himoya uçun foydali.
+
+Q o72 h | Normada ğazab javobini qaysi tuzilmalar tormozlab turadi?
++ Ventromedial yadrolar, gippokamp va oldingi belboğ puştasi
+- Periventrikulyar zona va suv yöli atrofi
+- Miyaça va qizil yadro
+- Orqa miyaning orqa şoxlari
+E Oldingi belboğ puştasi yemirilsa, hayvon tez ğazablanadi.
+
+Q o75 e | Mukofot ham, jazo ham bermagan takroriy stimulga miya qanday javob beradi?
++ Odatlanadi va e’tibor bermay qöyadi
+- Javobni tobora kuçaytiradi
+- Doimiy xotiraga yozadi
+- Ğazab bilan javob beradi
+E Hissiy ahamiyati bor stimulda esa mustahkamlaniş yuz beradi.
+
+Q o84 m | Gippokamp nega köpinça epileptik xuruj manbai böladi?
++ Uning qobiği sodda tuzilgan va oson qözğaluvçan
+- U umuman tormozlanmaydi, çunki sinapsi yöq
+- U miyaning eng katta qismi
+- Unda qon aylanişi yöq
+E Xuruj hid, tovuş yoki köruv gallyutsinatsiyalari bilan boşlanişi mumkin.
+
+Q o86 m | Bodomsimon tananing asosiy roli qaysi?
++ Vaziyatni hissiy baholab, mos xulqni tanlaş
+- Harakat tezligini hisoblaş
+- Nutq muşaklarini boşqariş
+- Likvor hosil qiliş
+E Ayniqsa qörquvni örganişda muhim.
+
+Q o92 h | Gerpes ensefalitidan keyin bemor hamma buyumni oğziga soladi, heç narsadan qörqmaydi, jinsiy xulqi tormozsiz. Qaysi soha zararlangan?
++ Ikkala çakka bölagining oldingi qismi, jumladan bodomsimon tana
+- Ikkala ensa bölagi
+- Faqat çap Broka sohasi
+- Miyaça vermisi
+E Bu Kluver–Bucy sindromi.
 
 @ch60
-Q u6 m | REM uyqusi yoş kattalarda uyqu vaqtining taxminan qança qismini egallaydi?
-+ ~25%
-- ~5%
-- ~75%
-- ~50%
-E REM epizodlari 5–30 daqiqa davom etadi va har ~90 daqiqada takrorlanadi.
+Q o4 e | Uyqu komadan asosan nimasi bilan farq qiladi?
++ Uyqudagi odamni stimul bilan uyğotiş mumkin
+- Uyquda yurak urmaydi
+- Komada EEG doimo normal
+- Uyquda miya elektr faolligi yöq
+E Koma — uyğotib bölmaydigan huşsizlik.
 
-Q u6 m | REM uyqusiga xos belgi qaysi?
-+ Muşak tonusi keskin pasayadi, közlar tez harakatlanadi, EEG uyğoqlikka öxşaydi
-- Qon bosimi va metabolizm 30% pasayadi, tuş bölmaydi
-- Muşak tonusi oşadi
-- Miya faolligi töliq töxtaydi
-E REM — "paradoksal" uyqu: miya juda faol, lekin orqa miya motor sohalari kuçli tormozlanadi.
+Q o8 e | Yoş katta odam uyqusining taxminan neça foizini REM uyqu taşkil qiladi?
++ 25 %
+- 5 %
+- 50 %
+- 75 %
+E REM ≈25 %, har ≈90 daqiqada takrorlanadi; çaqaloqda ≈50 %.
 
-Q u2 e | Uyqu va komaning asosiy farqi nima?
-+ Uyqudan stimul bilan uyğotiş mumkin, komadan — yöq
-- Uyquda miya işlamaydi
-- Komada tuş köriladi
-- Farqi yöq
-E Uyqu — uyğotiş mumkin bölgan huşsizlik; koma — uyğotib bölmaydigan huşsizlik.
+Q o11 m | REM uyqu nega "paradoksal" deb ataladi?
++ Miya deyarli uyğoqdek faol, odam esa çuqur uxlaydi
+- Yurak butunlay töxtaydi
+- Odam közi oçiq uxlaydi
+- Muşak tonusi eng yuqori böladi
+E EEG tez va past, muşak tonusi esa deyarli yöq.
 
-Q u13 h | Qaysi tuzilma stimulyatsiyasi eng yaqqol uyqu çaqiradi?
-+ Raphe yadrolari
-- Locus ceruleus
-- Substantia nigra
-- Motor pöstloq
-E Raphe yadrolari köprik pastki yarmi va uzunçoq miyaning örta çiziğida joylaşgan; uyqu faol tormozlaniş jarayoni.
+Q o18 m | EEG da uyqu urçuqlari va K-komplekslar körindi. Qaysi bosqiç?
++ N2
+- N1
+- N3
+- REM
+E N3 uçun katta delta tölqinlar xos.
+
+Q o24 h | Köprik örtasidan kesilganda oldingi miyaning uxlamay qolişi nimani körsatadi?
++ Uyqu pastki markazlar faol tormozlaydigan jarayon ekanini
+- Uyqu faqat çarçoq natijasi ekanini
+- Qobiq uyquga aloqasiz ekanini
+- Orqa miya uyquni boşqarişini
+E Kesişdan pastda uyquni çaqiruvçi soha qolib ketgan.
+
+Q o28 m | Ventrolateral preoptik yadro uyquni qanday çaqiradi?
++ Uyğotuvçi markazlarni GAMK bilan tormozlab
+- Qobiqni glutamat bilan qözğatib
+- Oreksin çiqarib
+- Muşak tonusini oşirib
+E U kök doğ, tikuv va tuberomammillyar yadrolarni öçiradi.
+
+Q o39 e | Kofein uyquni qanday qoçiradi?
++ Adenozin retseptorlarini bloklab
+- Melatoninni köpaytirib
+- GAMK ajralişini oşirib
+- Oreksinni parçalab
+E Adenozin yiğiladi, lekin miya uni vaqtinça sezmaydi.
+
+Q o40 m | Bemor kunduzi birdan uxlab qoladi, kulganda tizzalari böşaşib yiqiladi. Qaysi modda yetişmaydi?
++ Oreksin
+- Adrenalin
+- Insulin
+- Atsetilxolinesteraza
+E Bu narkolepsiya va katapleksiya.
+
+Q o48 h | EEG asosan nimani yozadi?
++ Köplab piramida hujayralarining postsinaptik potensiallari yiğindisini
+- Bitta neyronning harakat potensialini
+- Boş muşaklarining qisqarişini
+- Miya qon oqimini
+E Alohida neyron signali boş suyagidan ötib qayd etiliş uçun juda kuçsiz.
+
+Q o50 e | Uyğoq, tinç, közi yumuq kattada qaysi tölqin ustun?
++ Alfa
+- Beta
+- Delta
+- Teta
+E Alfa — 8–13 Hz, ensa sohasida eng kuçli.
+
+Q o52 m | Köz oçilganda EEG tölqinlari nega pasayadi?
++ Neyronlar sinxronligi yöqolib, signallar bir-birini yöqqa çiqaradi
+- Miya faolligi töxtaydi
+- Neyronlar kamayadi
+- Elektrod uziladi
+E Balandlik faollik miqdorini emas, sinxronlikni körsatadi.
+
+Q o54 h | Qobiq talamusdan uzilsa, qaysi tölqin yöqoladi?
++ Alfa
+- Delta
+- Hammasi
+- Heç qaysisi
+E Alfa talamokortikal halqa tebranişi; delta qobiqning özida hosil böla oladi.
+
+Q o61 m | Epilepsiyaning umumiy asosiy mexanizmi qaysi?
++ Qözğaliş va tormozlaniş muvozanatining qözğaliş foydasiga buzilişi
+- Miyelin parçalanişi
+- Dofamin yetişmasligi
+- Likvor köpayişi
+E Glutamat ta’siri kuçli yoki GAMK ta’siri kuçsiz böladi.
+
+Q o65 m | Tirişiş barmoqdan boşlanib, qölga, keyin yuzga tarqaldi. Huş saqlangan. Bu nima?
++ Harakat qobiğidan boşlangan fokal tutqanoq
+- Absans
+- Boşidanoq generalizatsiyalangan tonik-klonik tutqanoq
+- Narkolepsiya
+E Razryad harakat qobiği xaritasi böylab tarqaladi — Jekson yurişi.
+
+Q o74 m | 8 yoşli bola kuniga önlab marta 10 soniyaga "qotib qoladi". EEG da nima kutiladi?
++ 3 Hz çöqqi–tölqin
+- Uyqu urçuqlari
+- Faqat alfa tölqin
+- Töliq sukut
+E Bu absans; talamokortikal halqaning ritmik tebranişi.
+
+Q o77 e | Tonik-klonik tutqanoqda qaysi yordam töğri?
++ Yonboş yotqiziş va boşni himoya qiliş
+- Oğziga qoşiq soliş
+- Qöl-oyoğini kuç bilan bosiş
+- Darhol suv içiriş
+E 5 daqiqadan oşsa yoki takrorlansa — tez yordam çaqiriladi.
+
+Q o79 h | Etosuksimid absansda qaysi kanalni bloklaydi?
++ T-tipli Ca²⁺ kanalini
+- K⁺ kanalini
+- Cl⁻ kanalini
+- Akvaporinni
+E Bu kanallar talamusning ritmik tebranişida qatnaşadi.
+
+Q o88 h | Antidepressantlar sinapsda mediatorni tez oşiradi, kayfiyat esa haftalarda yaxşilanadi. Bu nimani anglatadi?
++ Ta’sir retseptor va sinapslarning sekin moslaşuviga boğliq
+- Dori miyaga heç qaçon yetmaydi
+- Dori faqat platsebo
+- Serotonin qonda parçalanmaydi
+E Demak, depressiya faqat "mediator kamligi" emas.
+
+Q o94 m | Köp antipsixotik dorilarning umumiy ta’siri nima?
++ D2 dofamin retseptorlarini bloklaş
+- Dofamin sintezini oşiriş
+- NMDA ni kuçaytiriş
+- GAMK ni kamaytiriş
+E Bu mezolimbik yölda dofamin ortiqça degan farazga mos.
+
+Q o100 e | Alsgeymer kasalligiga xos hujayra taşqarisidagi tuzilma qaysi?
++ β-amiloid plaklari
+- Miyelin qobiği
+- Lipofussin
+- Glikogen donaçalari
+E Neyron içida esa tau oqsili tugunlari yiğiladi.
 
 @ch61
-Q u4 m | Simpatik tolalar orqa miyaning qaysi segmentlaridan çiqadi?
-+ T1–L2
-- C1–C8
-- S2–S4
-- Faqat kranial nervlardan
-E Simpatik tolalar T1–L2, parasimpatik tolalar esa III, VII, IX, X kranial nervlar va S2–S3 dan çiqadi.
+Q o10 e | Parasimpatik tolalar markaziy nerv tizimidan qayerdan çiqadi?
++ III, VII, IX, X boş miya nervlari va S2–S4 dan
+- T1–L2 segmentlaridan
+- Faqat böyin segmentlaridan
+- Faqat adaşgan nervdan
+E T1–L2 — simpatik bölim çiqişi.
 
-Q u4 m | Buyrak usti bezi mağzining simpatik innervatsiyasining öziga xosligi nima?
-+ Preganglionar tolalar sinapssiz töğridan-töğri mağizga boradi
-- Unga faqat parasimpatik tolalar boradi
-- U innervatsiyaga ega emas
-- Postganglionar tolalar orqali innervatsiyalanadi
-E Mağiz hujayralari özgargan postganglionar neyronlar bölib, qonga epinefrin va norepinefrin ajratadi.
+Q o7 e | Vegetativ efferent yöl skelet muşagiga boruvçi yöldan nimasi bilan farq qiladi?
++ Ikki neyrondan iborat va tugunda sinaps bor
+- Faqat bitta neyrondan iborat
+- Doimo noradrenalin işlatadi
+- Ixtiyoriy boşqariladi
+E Preganglionar va postganglionar neyron tugunda ulanadi.
 
-Q u6 e | Parasimpatik tolalarning eng köp qismi qaysi nerv orqali boradi?
-+ Adaşgan nerv (X)
-- Közni harakatlantiruvçi nerv (III)
-- Yuz nervi (VII)
-- Sakral nervlar
-E Parasimpatik tolalar III, VII, IX, X kranial nervlar va sakral nervlardan çiqadi; ularning asosiy qismi vagus orqali boradi.
+Q o16 h | Kulrang tutaştiruvçi şoxdan qanday tolalar ötadi?
++ Teri tomirlari va ter bezlariga boruvçi postganglionar simpatik tolalar
+- Preganglionar parasimpatik tolalar
+- Muşakka boruvçi α motoneyron tolalari
+- Oğriq sezuvçi tolalar
+E Oq şoxdan esa miyelinli preganglionar simpatik tolalar kiradi.
 
-Q u2 m | Avtonom nerv tizimi yurak urişini qançalik tez 2 baravar oşira oladi?
-+ 3–5 soniyada
-- 1–2 daqiqada
-- 1 soatda
-- 1 kunda
-E Avtonom tizim juda tez: 3–5 s da yurak urişini, 10–15 s da qon bosimini 2 baravar oşiradi.
+Q o20 h | Buyrak usti bezi mağziga boruvçi simpatik tolaning öziga xosligi nimada?
++ Preganglionar tola sinapssiz mağizgaça boradi
+- Yölda ikki tugunda sinaps qiladi
+- Parasimpatik tabiatli
+- Noradrenalin bilan işlaydi
+E Mağiz hujayralarining özi özgargan postganglionar neyronlardir.
+
+Q o24 e | Parasimpatik tolalarning ≈75 % i qaysi nervda joylaşgan?
++ Adaşgan nervda
+- Til-halqum nervida
+- Yuz nervida
+- Çanoq nervlarida
+E X nerv yurakdan yöğon içakning birinçi yarmigaça innervatsiya qiladi.
+
+Q o30 m | Ter bezlariga boruvçi simpatik postganglionar tolalar qaysi mediatorni çiqaradi?
++ Atsetilxolin
+- Noradrenalin
+- Adrenalin
+- Dofamin
+E Şuning uçun atropin terlaşni kamaytiradi.
+
+Q o38 m | Sinapsdagi noradrenalinning katta qismi qanday yöqoladi?
++ Nerv uçiga qayta yutilib
+- Atsetilxolinesteraza bilan parçalanib
+- Siydik bilan darhol çiqib
+- Muşakda oksidlanib
+E 50–80 % qayta yutiladi; MAO va KOMT oz qismini parçalaydi.
+
+Q o45 m | Vegetativ tugunlarda qaysi retseptor işlaydi?
++ Nikotin
+- Muskarin M2
+- α₁
+- β₂
+E Ikkala bölimning barça tugunlarida atsetilxolin nikotin retseptorini oçadi.
+
+Q o45 h | Adaşgan nerv SA tugunni qanday sekinlaştiradi?
++ M2 orqali K⁺ kanalini oçib, hujayrani giperpolyarizatsiya qiladi
+- β₁ orqali cAMP ni oşiradi
+- α₁ orqali Ca²⁺ ni oşiradi
+- Nikotin retseptorini bloklaydi
+E M2 Gi-oqsil orqali işlaydi va cAMP ni ham kamaytiradi.
+
+Q o48 e | Bronxlarni kengaytiruvçi asosiy adrenergik retseptor qaysi?
++ β₂
+- α₁
+- β₁
+- α₂
+E β₁ asosan yurakda; β₂ agonisti salbutamol astmada qöllanadi.
+
+Q o62 m | Köpçilik arteriolalar asosan qanday kengayadi?
++ Simpatik tonus kamayganda
+- Parasimpatik tonus oşganda
+- α₁ qözğalganda
+- Adaşgan nerv kesilganda
+E Köpçilik tomirlarda parasimpatik innervatsiya yöq.
+
+Q o68 m | Bemorning öng qoraçiği toraygan, qovoği biroz osilgan, yuzining şu tomoni terlamaydi. Qaysi yöl uzilgan?
++ Öng boş simpatik yöli
+- Öng III nerv
+- Çap adaşgan nerv
+- Öng yuz nervi
+E Horner sindromi: mioz, ptoz, angidroz.
+
+Q o75 h | Feoxromotsitomada nega avval α-blokator beriladi?
++ β-blokator birinçi berilsa, α torayişi qarşisiz qolib, bosim keskin oşadi
+- α-blokator osmani eritadi
+- β-blokator umuman ta’sir qilmaydi
+- α-blokator glyukozani oşiradi
+E β₂ orqali kengayiş öçsa, faqat α₁ torayişi qoladi.
+
+Q o70 m | Mağiz gormonlari ta’siri simpatik nerv ta’siridan nimasi bilan farq qiladi?
++ 5–10 barobar uzoqroq davom etadi
+- Faqat yurakka ta’sir qiladi
+- Bir neça millisoniya davom etadi
+- Butunlay teskari böladi
+E Gormonlar qondan sekin yöqoladi; ular nerv bormagan hujayralarga ham yetadi.
+
+Q o78 m | Vegetativ tonusning asosiy foydasi nima?
++ Bitta nerv a’zo faolligini ham oşira, ham kamaytira oladi
+- A’zo nervsiz işlaydi
+- Retseptorlar kamayadi
+- Mediator sarflanmaydi
+E Masalan, simpatik tonus kuçaysa tomir torayadi, susaysa kengayadi.
+
+Q o84 h | Denervatsiyadan keyin a’zo noradrenalinga nega kuçliroq javob beradi?
++ Retseptorlar soni köpayadi
+- Noradrenalin köproq sintezlanadi
+- Tomirlar soni kamayadi
+- Retseptorlar yöqoladi
+E Signal kelmagaç, hujayra yuzasida retseptorlar yuqoriga regulyatsiyalanadi.
+
+Q o99 e | "Kuraş yoki qoçiş" javobida qaysi özgariş kuzatiladi?
++ Işlayotgan muşakka qon oqimi oşadi
+- Içak peristaltikasi tezlaşadi
+- Qoraçiq torayadi
+- Qonda glyukoza kamayadi
+E Qon içak va buyrakdan muşakka buriladi, glyukoza oşadi, qoraçiq kengayadi.
+
+Q o104 h | Miya ustuni uzunçoq miyadan darhol pastda kesilsa, arterial bosim nega keskin tuşadi?
++ Vazomotor markaz orqa miyadagi simpatik neyronlardan uziladi
+- Adaşgan nerv haddan ortiq faollaşadi
+- Yurak butunlay denervatsiyalanadi
+- Buyrak usti bezi olib taşlanadi
+E Tomir tonusini saqlovçi pastga tuşuvçi signal yöqoladi.
+
+Q o111 m | Atropin qanday ta’sir beradi?
++ Yurak tezlaşadi, oğiz quriydi, qoraçiq kengayadi
+- Yurak sekinlaşadi, sölak köpayadi
+- Bronx torayadi, ter köpayadi
+- Qoraçiq torayadi, içak tezlaşadi
+E Atropin muskarin retseptorlarini tösadi.
+
+Q o115 h | Insektitsid bilan zaharlangan bemorda sölak oqişi, mioz, bronx spazmi va muşak kuçsizligi bor. Mexanizm qaysi?
++ Xolinesteraza tösilib, atsetilxolin yiğilgan
+- Noradrenalin qayta yutilişi tösilgan
+- Muskarin retseptorlari bloklangan
+- Adrenalin yetişmaydi
+E Davo — nafasni ta’minlaş, atropin va pralidoksim.
 
 @ch62
-Q u7 m | Miya tinç holatda yurak çiqişining qança qismini oladi?
-+ ~15%
-- ~2%
-- ~50%
-- ~5%
-E Miya tana vaznining 2% i, lekin yurak çiqişining 15% ini oladi (750–900 ml/min).
-
-Q u2 e | Miyaga qon oqimi butunlay töxtasa, qança vaqtda huş yöqoladi?
+Q o1 e | Miyaga qon oqimi birdan töxtasa, odam qança vaqtda huşdan ketadi?
 + 5–10 soniyada
-- 1–2 daqiqada
-- 10 daqiqada
-- 1 soatda
-E O₂ yetmay metabolizm deyarli töxtaydi va 5–10 s da huş yöqoladi.
+- 5–10 daqiqada
+- 30 daqiqada
+- 1–2 soatda
+E Miyada kislorod zaxirasi deyarli yöq.
 
-Q u9 m | Arterial PCO₂ 70% ortsa, miya qon oqimi qanday özgaradi?
-+ Taxminan 2 baravar oşadi
-- Özgarmaydi
-- Yarmiga kamayadi
-- 10 baravar oşadi
-E CO₂ karbonat kislotasi orqali H⁺ hosil qiladi va H⁺ miya tomirlarini kengaytiradi.
+Q o8 m | Katta odam miyasining normal umumiy qon oqimi qança?
++ 750–900 ml/daqiqa
+- 50–65 ml/daqiqa
+- 2–3 l/daqiqa
+- 5 l/daqiqa
+E 50–65 ml — bu 100 g töqimaga; butun miyaga yurak haydaşining ≈15 % i.
 
-Q u5 m | Miyani qon bilan ta’minlovçi arteriyalar asosda qanday halqa hosil qiladi?
-+ Willis halqasi
-- Aorta ravoği
-- Portal tizim
-- Galen venasi
-E Ikkita karotid va ikkita vertebral arteriya miya asosida Willis halqasini hosil qiladi.
+Q o12 m | CO₂ miya tomirlarini asosan nima orqali kengaytiradi?
++ H⁺ hosil bölişi orqali
+- Simpatik nervlarni qözğatib
+- Na⁺ kanallarini bloklab
+- Adrenalin çiqarib
+E CO₂ suv bilan karbonat kislota, undan H⁺ beradi.
 
-Q u9 h | Miyada neyron faolligi va qon oqimini boğlovçi (neyrovaskulyar boğlaniş) hujayralar qaysilar?
-+ Protoplazmatik astrotsitlar
-- Oligodendrotsitlar
+Q o22 h | Giperventilyatsiyada nega boş aylanadi?
++ PCO₂ pasayib, miya tomirlari torayadi
+- PCO₂ oşib, tomirlar kengayadi
+- Qon bosimi ikki barobar oşadi
+- Likvor köpayadi
+E PCO₂ ≈20 mm sim. ust. da oqim taxminan yarmiga tuşadi.
+
+Q o18 h | Neyron faolligini mahalliy tomir kengayişi bilan qaysi hujayra boğlaydi?
++ Astrotsit
 - Mikrogliya
-- Şvann hujayralari
-E Glutamatli neyronlar qözğalganda astrotsit oyoqçalarida Ca²⁺ ortadi va yaqin arteriola kengayadi.
+- Şvann hujayrasi
+- Ependima hujayrasi
+E Bir oyoqçasi sinapsda, boşqasi tomir devorida; NO, K⁺ va boşqa signallarni işlatadi.
+
+Q o24 e | Normada miya qon oqimi qaysi örta arterial bosim oraliğida deyarli özgarmaydi?
++ 60–150 mm sim. ust.
+- 10–40 mm sim. ust.
+- 150–250 mm sim. ust.
+- 100–110 mm sim. ust.
+E Bu avtoregulyatsiya oraliği.
+
+Q o27 h | Uzoq yillik gipertoniyada bosimni tez "normaga" tuşiriş nega xavfli?
++ Avtoregulyatsiya çegarasi yuqoriga siljigan, oqim keskin kamayişi mumkin
+- Miya tomirlari butunlay yöqolgan
+- CO₂ ga javob kuçaygan
+- Likvor hosil bölişi töxtaydi
+E Şuning uçun bosim bosqiçma-bosqiç pasaytiriladi.
+
+Q o37 m | Bemorda öng yuz va qöl falaji, nutqni tuşunmaslik paydo böldi. Qaysi arteriya tiqilgan?
++ Çap örta miya arteriyasi
+- Öng örta miya arteriyasi
+- Çap orqa miya arteriyasi
+- Öng oldingi miya arteriyasi
+E Falaj qarama-qarşi tomonda, til sohalari esa odatda çapda.
+
+Q o45 e | Likvorning asosiy mexanik vazifasi nima?
++ Miyani suzdirib, zarbadan himoya qiliş
+- Muşaklarni oziqlantiriş
+- Qonni ivitiş
+- Havoni isitiş
+E Miya va likvor ziçligi deyarli teng.
+
+Q o52 e | Likvorning asosiy qismi qayerda hosil böladi?
++ Qorinçalarning tomirli çigallarida
+- Araxnoidal vorsinkalarda
+- Orqa miya kulrang moddasida
+- Vena sinuslarida
+E Kuniga ≈500 ml; araxnoidal vorsinkalarda esa söriladi.
+
+Q o57 h | Plazmaga nisbatan normal likvorda nima köproq?
++ Cl⁻
+- K⁺
+- Glyukoza
+- Oqsil
+E Cl⁻ ≈15 % köp; K⁺ ≈40 %, glyukoza ≈30 % kam.
+
+Q o60 m | III va IV qorinçani nima boğlaydi?
++ Silviy suv yöli
+- Monro teşigi
+- Majandi teşigi
+- Qadoqsimon tana
+E Bu tor kanal torayişi bekiluvçi gidrotsefaliyaning köp uçraydigan sababi.
+
+Q o68 m | Meningitda likvor bosimi asosan nega oşadi?
++ Araxnoidal vorsinkalar tiqilib, söriliş kamayadi
+- Likvor 10 barobar köp hosil böladi
+- Likvor muzlaydi
+- Boş suyagi kiçrayadi
+E Likvor hosil bölişi deyarli doimiy, bosimni söriliş belgilaydi.
+
+Q o72 h | Silviy suv yöli tuğma torayganda qaysi qorinçalar kengayadi?
++ Yon va III qorinça
+- Faqat IV qorinça
+- Heç qaysisi
+- Faqat subaraxnoidal böşliq
+E Tösiqdan yuqoridagi qorinçalar kengayadi.
+
+Q o81 e | Gematoentsefalik tösiqning tuzilma asosi nima?
++ Endoteliy hujayralari orasidagi ziç tutaşmalar
+- Kapillyar devoridagi katta teşiklar
+- Araxnoidal vorsinkalar
+- Miyelin qobiği
+E Astrotsit oyoqçalari va perisitlar ularni qöllab turadi.
+
+Q o83 m | Glyukoza gematoentsefalik tösiqdan qanday ötadi?
++ GLUT1 taşuvçisi orqali
+- Yöğda erib, oddiy diffuziya bilan
+- Faqat insulin bölganda
+- Umuman ötmaydi
+E Neyronlarga glyukoza kirişi ham insulinga boğliq emas.
+
+Q o87 h | Area postremada gematoentsefalik tösiq yöqligining foydasi nima?
++ Qondagi zaharlarni sezib, qayt qilişni boşlaydi
+- Likvor hosil qiladi
+- Harakatni boşqaradi
+- Antitana işlab çiqaradi
+E Gipotalamusning ayrim sohalari ham şunday "deraza".
+
+Q o94 m | Miya şişida mannitol qanday yordam beradi?
++ Osmos bilan suvni miya töqimasidan qonga tortadi
+- Tomirlarni butunlay berkitadi
+- Na⁺ nasosini töxtatadi
+- Likvor hosil bölişini oşiradi
+E Şu bilan şişning özini kuçaytiruvçi halqasi uziladi.
+
+Q o103 m | Insulin dozasi oşib ketsa, nega huş buziladi?
++ Muşak va boşqa töqimalar glyukozani olib, miyaga yetmay qoladi
+- Insulin neyronlarni bevosita öldiradi
+- Miya glyukozani ortiqça oladi
+- Likvor bosimi tuşadi
+E Miya yoqilğisi — asosan glyukoza, zaxirasi esa ≈2 daqiqalik.
+
+Q o98 e | Neyronlar energiyasining köp qismi nimaga sarflanadi?
++ Ionlarni membranadan qayta haydaşga
+- Issiqlik hosil qilişga
+- Glikogen töplaşga
+- Muşak qisqarişiga
+E Har impulsdan keyin Na⁺, Ca²⁺ va K⁺ gradiyenti tiklanadi.
+

@@ -1,12 +1,12 @@
 {
- "origin": "Claude (DrStudy sessiyasi) — kitobning özbekça izohlari (Guyton & Hall, 14-naşr) asosida, 2026-11-17. Ekspert tekşiruvi kerak.",
+ "origin": "Claude (iMedu sessiyasi) — iMedu’ning öz matni (Guyton, Netter, Costanzo, Boron asosida) böyiça, 2026-12-09. Ekspert tekşiruvi kerak.",
  "questions": [
   {
    "id": "q11-c55-01",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch55",
-   "stem": "Yuriş uçun oyoqning ritmik harakatlarini boşqaruvçi neyron zanjirlari qayerda joylaşgan?",
+   "stem": "Yuriş uçun oyoqlarning ritmik harakatini hosil qiluvçi neyron zanjirlari qayerda joylaşgan?",
    "options": [
     {
      "id": "q11-c55-01-a",
@@ -22,29 +22,27 @@
     },
     {
      "id": "q11-c55-01-d",
-     "text": "Motor pöstloqda"
+     "text": "Harakat qobiğida"
     }
    ],
    "answerOptionId": "q11-c55-01-a",
-   "explanation": "Yuriş zanjiri orqa miyada; miya faqat buyruq va nazorat signallarini yuboradi.",
+   "explanation": "Miya yurişni boşlaydi va moslaştiradi, lekin ritmning özi orqa miyada hosil böladi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch55",
     "topicId": "11",
-    "blockId": "ch55-u1",
-    "printedPage": 642,
-    "pdfPage": 647,
-    "basis": "summary_uz"
+    "blockId": "ch55-o2",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c55-02",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch55",
-   "stem": "Gamma motor neyronlar nimani innervatsiya qiladi?",
+   "stem": "γ motoneyronlar nimani innervatsiya qiladi?",
    "options": [
     {
      "id": "q11-c55-02-a",
@@ -56,1354 +54,5782 @@
     },
     {
      "id": "q11-c55-02-c",
-     "text": "Muşak dukining intrafuzal tolalarini"
+     "text": "Muşak duki içidagi intrafuzal tolalarni"
     },
     {
      "id": "q11-c55-02-d",
-     "text": "Golgi pay organlarini"
+     "text": "Golji pay apparatini"
     }
    ],
    "answerOptionId": "q11-c55-02-c",
-   "explanation": "Alfa motor neyronlar (Aα) ekstrafuzal tolalarni, gamma (Aγ) esa intrafuzal tolalarni innervatsiya qiladi.",
-   "difficulty": "medium",
+   "explanation": "α motoneyronlar kuç beruvçi ekstrafuzal tolalarni, γ motoneyronlar dukning intrafuzal tolalarini boşqaradi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch55",
     "topicId": "11",
-    "blockId": "ch55-u5",
-    "printedPage": 642,
-    "pdfPage": 647,
-    "basis": "summary_uz"
+    "blockId": "ch55-o10",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c55-03",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch55",
-   "stem": "Muşak duklari va Golgi pay organlari nimani sezadi?",
+   "stem": "Renshaw hujayralari qanday vazifani bajaradi?",
    "options": [
     {
      "id": "q11-c55-03-a",
-     "text": "Ikkalasi ham haroratni"
+     "text": "Muşak duki sezgirligini oşiradi"
     },
     {
      "id": "q11-c55-03-b",
-     "text": "Duklar — taranglikni, Golgi organlari — uzunlikni"
+     "text": "Motoneyronlarni qözğatib, refleksni tezlaştiradi"
     },
     {
      "id": "q11-c55-03-c",
-     "text": "Duklar — muşak uzunligini, Golgi organlari — taranglikni"
+     "text": "Qöşni motoneyronlarni tormozlab, harakat signalini jamlaydi"
     },
     {
      "id": "q11-c55-03-d",
-     "text": "Ikkalasi ham oğriqni"
+     "text": "Oğriq signalini miyaga uzatadi"
     }
    ],
    "answerOptionId": "q11-c55-03-c",
-   "explanation": "Muşak duklari uzunlik va uning özgariş tezligini, Golgi pay organlari taranglikni sezadi.",
+   "explanation": "Motoneyron aksonining yon tarmoği Renshaw hujayrasini qözğatadi, u esa atrofdagi motoneyronlarni tormozlaydi — lateral tormozlaniş.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch55",
     "topicId": "11",
-    "blockId": "ch55-u2",
-    "printedPage": 642,
-    "pdfPage": 647,
-    "basis": "summary_uz"
+    "blockId": "ch55-o22",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c55-04",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch55",
-   "stem": "Renşaw hujayralarining vazifasi nima?",
+   "stem": "Orqa miyada oraliq neyronlar old şox motoneyronlaridan taxminan neça barobar köp?",
    "options": [
     {
      "id": "q11-c55-04-a",
-     "text": "Motor neyronlarni qözğatiş"
+     "text": "≈2"
     },
     {
      "id": "q11-c55-04-b",
-     "text": "Muşak dukini qözğatiş"
+     "text": "≈1000"
     },
     {
      "id": "q11-c55-04-c",
-     "text": "Sezgi signallarini miyaga uzatiş"
+     "text": "≈5"
     },
     {
      "id": "q11-c55-04-d",
-     "text": "Atrofdagi motor neyronlarni tormozlab, signalni fokuslaş (lateral inhibitsiya)"
+     "text": "≈30"
     }
    ],
    "answerOptionId": "q11-c55-04-d",
-   "explanation": "Motor akson kollaterallari Renşaw hujayralarini qözğatadi, ular esa qöşni motor neyronlarni tormozlaydi.",
-   "difficulty": "medium",
+   "explanation": "Oraliq neyronlar kiçik va juda qözğaluvçan; kiruvçi signallarning köpi avval ularda işlanadi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch55",
     "topicId": "11",
-    "blockId": "ch55-u5",
-    "printedPage": 642,
-    "pdfPage": 647,
-    "basis": "summary_uz"
+    "blockId": "ch55-o19",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c55-05",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch55",
-   "stem": "Orqa miyada interneyronlar motor neyronlardan taxminan neça marta köp?",
+   "stem": "Ölçam tamoyiliga köra, muşak kuçi asta ortganda qaysi motoneyronlar birinçi işga tuşadi?",
    "options": [
     {
      "id": "q11-c55-05-a",
-     "text": "~30 marta"
+     "text": "Kiçik, qözğaliş çegarasi past motoneyronlar"
     },
     {
      "id": "q11-c55-05-b",
-     "text": "Teng"
+     "text": "Barça motoneyronlar bir vaqtda"
     },
     {
      "id": "q11-c55-05-c",
-     "text": "~1000 marta"
+     "text": "Faqat γ motoneyronlar"
     },
     {
      "id": "q11-c55-05-d",
-     "text": "~2 marta"
+     "text": "Yirik, qözğaliş çegarasi yuqori motoneyronlar"
     }
    ],
    "answerOptionId": "q11-c55-05-a",
-   "explanation": "Interneyronlar kiçik, juda qözğaluvçan va 1500/s gaça razryad berişi mumkin.",
-   "difficulty": "hard",
+   "explanation": "Kiçik birliklar kam kuç beradi va çidamli; yirik, tez çarçaydigan birliklar oxirida yollanadi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch55",
     "topicId": "11",
-    "blockId": "ch55-u5",
-    "printedPage": 642,
-    "pdfPage": 647,
-    "basis": "summary_uz"
+    "blockId": "ch55-o16",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-06",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Muşak duki va Golji pay apparati nimani sezadi?",
+   "options": [
+    {
+     "id": "q11-c55-06-a",
+     "text": "Ikkalasi ham faqat oğriqni"
+    },
+    {
+     "id": "q11-c55-06-b",
+     "text": "Ikkalasi ham faqat haroratni"
+    },
+    {
+     "id": "q11-c55-06-c",
+     "text": "Duk — uzunlikni, Golji apparati — taranglikni"
+    },
+    {
+     "id": "q11-c55-06-d",
+     "text": "Duk — taranglikni, Golji apparati — uzunlikni"
+    }
+   ],
+   "answerOptionId": "q11-c55-06-c",
+   "explanation": "Duk muşak tolalariga parallel, Golji apparati esa ketma-ket joylaşgan; ikkalasi özgariş tezligini ham sezadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-07",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Duk birdan çözilganda qaysi uç kuçli dinamik javob beradi?",
+   "options": [
+    {
+     "id": "q11-c55-07-a",
+     "text": "Teridagi C tola"
+    },
+    {
+     "id": "q11-c55-07-b",
+     "text": "Ikkilamçi uç (II tola)"
+    },
+    {
+     "id": "q11-c55-07-c",
+     "text": "Golji apparatidagi Ib tola"
+    },
+    {
+     "id": "q11-c55-07-d",
+     "text": "Birlamçi uç (Ia tola)"
+    }
+   ],
+   "answerOptionId": "q11-c55-07-d",
+   "explanation": "Birlamçi uç uzunlik özgarayotgan paytda keskin razryad beradi; ikkilamçi uç asosan uzunlikning özini bildiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o44",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-08",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "γ-statik tolalar faolligi oşsa, dukning qaysi javobi kuçayadi?",
+   "options": [
+    {
+     "id": "q11-c55-08-a",
+     "text": "Uzunlikka statik javob, çunki asosan yadro zanjirli tolalar qözğaladi"
+    },
+    {
+     "id": "q11-c55-08-b",
+     "text": "Tezlikka dinamik javob, çunki asosan yadro xaltali tolalar qözğaladi"
+    },
+    {
+     "id": "q11-c55-08-c",
+     "text": "Heç qaysi javob özgarmaydi"
+    },
+    {
+     "id": "q11-c55-08-d",
+     "text": "Taranglikka javob, çunki Ib tola qözğaladi"
+    }
+   ],
+   "answerOptionId": "q11-c55-08-a",
+   "explanation": "γ-dinamik tola asosan xaltali tolaga, γ-statik tola asosan zanjirli tolaga ta’sir qiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o41",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-09",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Tizza refleksida Ia tola va şu muşakning α motoneyroni orasida neçta markaziy sinaps bor?",
+   "options": [
+    {
+     "id": "q11-c55-09-a",
+     "text": "Bitta"
+    },
+    {
+     "id": "q11-c55-09-b",
+     "text": "Öndan ortiq"
+    },
+    {
+     "id": "q11-c55-09-c",
+     "text": "Uçta"
+    },
+    {
+     "id": "q11-c55-09-d",
+     "text": "Ikkita"
+    }
+   ],
+   "answerOptionId": "q11-c55-09-a",
+   "explanation": "Refleks monosinaptik, şuning uçun keçikişi eng kam. Antagonistni tormozlaş esa oraliq neyron orqali boradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o50",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-10",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "α–γ koaktivatsiyaning asosiy foydasi nima?",
+   "options": [
+    {
+     "id": "q11-c55-10-a",
+     "text": "Golji pay apparati öçiriladi"
+    },
+    {
+     "id": "q11-c55-10-b",
+     "text": "Çöziliş refleksi butunlay yöqoladi"
+    },
+    {
+     "id": "q11-c55-10-c",
+     "text": "Ekstrafuzal tolalar qisqarişi töxtaydi"
+    },
+    {
+     "id": "q11-c55-10-d",
+     "text": "Muşak qisqarganda duk böşaşib qolmaydi va sezgirligini saqlaydi"
+    }
+   ],
+   "answerOptionId": "q11-c55-10-d",
+   "explanation": "Intrafuzal uçlar muşak bilan birga qisqaradi, dukning sezuvçi qismi bir xil taranglikda qoladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o60",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-11",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Duk sezgi nervlari kesilgan muşakka soniyasiga 8 ta harakat impulsi yuborilsa, qisqariş qanday böladi?",
+   "options": [
+    {
+     "id": "q11-c55-11-a",
+     "text": "Doimiy va ikki barobar kuçli"
+    },
+    {
+     "id": "q11-c55-11-b",
+     "text": "Butunlay yöqoladi"
+    },
+    {
+     "id": "q11-c55-11-c",
+     "text": "Notekis va titroq, çunki söndiriş vazifasi yöqolgan"
+    },
+    {
+     "id": "q11-c55-11-d",
+     "text": "Avvalgidan silliqroq"
+    }
+   ],
+   "answerOptionId": "q11-c55-11-c",
+   "explanation": "Duk refleksi notekis harakat signalini tekislaydi; usiz signalning uzuq-yuluqligi qisqarişda körinadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o55",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-12",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Qaysi belgilar pastki motoneyron zararlanişiga xos?",
+   "options": [
+    {
+     "id": "q11-c55-12-a",
+     "text": "Muşak kuçi saqlangan holda faqat oğriq"
+    },
+    {
+     "id": "q11-c55-12-b",
+     "text": "Falaj, refleks yöqolişi, tonus pasayişi va atrofiya"
+    },
+    {
+     "id": "q11-c55-12-c",
+     "text": "Turğun töpiq klonusi"
+    },
+    {
+     "id": "q11-c55-12-d",
+     "text": "Spastiklik va kuçaygan reflekslar"
+    }
+   ],
+   "answerOptionId": "q11-c55-12-b",
+   "explanation": "Pastki motoneyron refleks zanjirining çiqiş qismi. Spastiklik va kuçaygan refleks yuqori motoneyron zararlanişini körsatadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o70",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-13",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Turğun töpiq klonusi nimadan darak beradi?",
+   "options": [
+    {
+     "id": "q11-c55-13-a",
+     "text": "Çöziliş refleksi haddan taşqari sezgir ekanidan"
+    },
+    {
+     "id": "q11-c55-13-b",
+     "text": "Pastki motoneyronlar nobud bölganidan"
+    },
+    {
+     "id": "q11-c55-13-c",
+     "text": "Golji apparati yöqligidan"
+    },
+    {
+     "id": "q11-c55-13-d",
+     "text": "Ia tolalar uzilganidan"
+    }
+   ],
+   "answerOptionId": "q11-c55-13-a",
+   "explanation": "Klonus — faollaşgan çöziliş refleksining özini özi takrorlaşi; köpinça yuqori motoneyron zararlanişida uçraydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o74",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-14",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Golji pay refleksida Ib tola qözğalsa, şu muşakda nima böladi?",
+   "options": [
+    {
+     "id": "q11-c55-14-a",
+     "text": "Tormozlovçi oraliq neyron orqali α motoneyron tormozlanib, muşak böşaşadi"
+    },
+    {
+     "id": "q11-c55-14-b",
+     "text": "Antagonist muşak doim tormozlanadi"
+    },
+    {
+     "id": "q11-c55-14-c",
+     "text": "α motoneyron bevosita qözğalib, muşak qisqaradi"
+    },
+    {
+     "id": "q11-c55-14-d",
+     "text": "γ motoneyron nobud böladi"
+    }
+   ],
+   "answerOptionId": "q11-c55-14-a",
+   "explanation": "Zanjir disinaptik: Ib → tormozlovçi oraliq neyron → α motoneyron. U ortiqça taranglikdan himoya qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-15",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Kuçli oğriqdan keyin bukuvçi refleksdagi uzoq keyingi razryadni nima tuşuntiradi?",
+   "options": [
+    {
+     "id": "q11-c55-15-a",
+     "text": "Muşakning takroriy passiv çözilişi"
+    },
+    {
+     "id": "q11-c55-15-b",
+     "text": "Ia tolalarning monosinaptik ulanişi"
+    },
+    {
+     "id": "q11-c55-15-c",
+     "text": "Muşakda kalsiy tugaşi"
+    },
+    {
+     "id": "q11-c55-15-d",
+     "text": "Reverberatsiyalovçi (aylanma) oraliq neyron zanjirlari"
+    }
+   ],
+   "answerOptionId": "q11-c55-15-d",
+   "explanation": "Dastlabki 6–8 ms oraliq neyronlarning takroriy razryadiga, uzoq davomi esa signalning aylanma zanjirda yurişiga boğliq.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o96",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-16",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Öng oyoq mix bosib tortilganda, çap oyoqda qaysi refleks yuzaga keladi?",
+   "options": [
+    {
+     "id": "q11-c55-16-a",
+     "text": "Bukuvçi refleks — çap oyoq ham tortiladi"
+    },
+    {
+     "id": "q11-c55-16-b",
+     "text": "Golji pay refleksi — hamma muşak böşaşadi"
+    },
+    {
+     "id": "q11-c55-16-c",
+     "text": "Qaşiniş refleksi"
+    },
+    {
+     "id": "q11-c55-16-d",
+     "text": "Kesişgan yozuvçi refleks — yozuvçi muşaklar qisqaradi"
+    }
+   ],
+   "answerOptionId": "q11-c55-16-d",
+   "explanation": "U 0,2–0,5 soniyadan keyin boşlanadi va tana oğirligini qarama-qarşi oyoqda tutib turadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o102",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-17",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Tizza refleksida son orqasidagi bukuvçi muşaklarning böşaşişi qaysi hodisaga misol?",
+   "options": [
+    {
+     "id": "q11-c55-17-a",
+     "text": "Uzayiş reaksiyasi"
+    },
+    {
+     "id": "q11-c55-17-b",
+     "text": "Koaktivatsiya"
+    },
+    {
+     "id": "q11-c55-17-c",
+     "text": "Reverberatsiya"
+    },
+    {
+     "id": "q11-c55-17-d",
+     "text": "Retsiprok tormozlaniş"
+    }
+   ],
+   "answerOptionId": "q11-c55-17-d",
+   "explanation": "Bir muşak guruhi qözğalganda unga qarşi işlovçi guruh oraliq neyron orqali tormozlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o106",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-18",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Bel orqa miyasi ajratilgan va sezgi nervlari kesilgan hayvonda qadam ritmi saqlanadi. Bu nimani isbotlaydi?",
+   "options": [
+    {
+     "id": "q11-c55-18-a",
+     "text": "Ritmni miyaça hosil qiladi"
+    },
+    {
+     "id": "q11-c55-18-b",
+     "text": "Ritmni orqa miyaning öz zanjirlari hosil qiladi, sezgi signali şart emas"
+    },
+    {
+     "id": "q11-c55-18-c",
+     "text": "Ritmni harakat qobiği hosil qiladi"
+    },
+    {
+     "id": "q11-c55-18-d",
+     "text": "Ritm faqat muşak duklaridan keladi"
+    }
+   ],
+   "answerOptionId": "q11-c55-18-b",
+   "explanation": "Markaziy ritm generatori orqa miyada; sezgi signallari esa ritmni yuzaga va tösiqqa moslaştiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o114",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-19",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Orqa miyasi yuqori kökrak qismida zararlangan bemorda birdan kuçli boş oğriği, terlaş va arterial bosimning keskin kötarilişi kuzatildi. Birinçi navbatda nimani tekşiriş kerak?",
+   "options": [
+    {
+     "id": "q11-c55-19-a",
+     "text": "Tizza refleksining simmetriyasini"
+    },
+    {
+     "id": "q11-c55-19-b",
+     "text": "Tölib ketgan qovuq yoki bukilgan kateter kabi qözğatuvçini"
+    },
+    {
+     "id": "q11-c55-19-c",
+     "text": "Köz tubini"
+    },
+    {
+     "id": "q11-c55-19-d",
+     "text": "Eşitiş ötkirligini"
+    }
+   ],
+   "answerOptionId": "q11-c55-19-b",
+   "explanation": "Bu avtonom disrefleksiya. Bemor ötqiziladi va qözğatuvçi — köpinça qovuq yoki töğri içakning tölişi — bartaraf etiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o132",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c55-20",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch55",
+   "stem": "Spinal şokdan keyin odatda qaysi refleks birinçi tiklanadi?",
+   "options": [
+    {
+     "id": "q11-c55-20-a",
+     "text": "Holat reflekslari"
+    },
+    {
+     "id": "q11-c55-20-b",
+     "text": "Bukuvçi refleks"
+    },
+    {
+     "id": "q11-c55-20-c",
+     "text": "Qadam reflekslari"
+    },
+    {
+     "id": "q11-c55-20-d",
+     "text": "Çöziliş refleksi"
+    }
+   ],
+   "answerOptionId": "q11-c55-20-d",
+   "explanation": "Tiklaniş soddadan murakkabga boradi: çöziliş → bukuvçi → holat → qadam reflekslari.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch55",
+    "topicId": "11",
+    "blockId": "ch55-o137",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c56-01",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch56",
-   "stem": "Qöl va barmoqlarning nozik harakatlari uçun pöstloqdan orqa miyaga töğridan-töğri yöl qaysi?",
+   "stem": "Birlamçi harakat qobiğidagi tana xaritasida eng katta joyni nima egallaydi?",
    "options": [
     {
      "id": "q11-c56-01-a",
-     "text": "Kortikospinal (piramidal) trakt"
+     "text": "Panja va nutq muşaklari"
     },
     {
      "id": "q11-c56-01-b",
-     "text": "Retikulospinal trakt"
+     "text": "Gavda muşaklari"
     },
     {
      "id": "q11-c56-01-c",
-     "text": "Vestibulospinal trakt"
+     "text": "Son va boldir muşaklari"
     },
     {
      "id": "q11-c56-01-d",
-     "text": "Spinoserebellyar trakt"
+     "text": "Yelka muşaklari"
     }
    ],
    "answerOptionId": "q11-c56-01-a",
-   "explanation": "Köp ixtiyoriy harakatlar quyi markazlar naqşlari orqali bajariladi; nozik harakatlar uçun kortikospinal trakt bor.",
-   "difficulty": "medium",
+   "explanation": "Xarita tana qismining ölçamiga emas, harakat nozikligiga mos: yarmidan köpi panja va nutqqa tegişli.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch56",
     "topicId": "11",
-    "blockId": "ch56-u1",
-    "printedPage": 653,
-    "pdfPage": 658,
-    "basis": "summary_uz"
+    "blockId": "ch56-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c56-02",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch56",
-   "stem": "Birlamçi motor pöstloq qayerda joylaşgan?",
+   "stem": "Birlamçi harakat qobiğining medial, yarimşarlararo yoriqqa tuşgan qismi nimani boşqaradi?",
    "options": [
     {
      "id": "q11-c56-02-a",
-     "text": "Markaziy egat orqasida"
+     "text": "Közni"
     },
     {
      "id": "q11-c56-02-b",
-     "text": "Çakka bölagida"
+     "text": "Qöl barmoqlarini"
     },
     {
      "id": "q11-c56-02-c",
-     "text": "Frontal bölakning birinçi puştasida, markaziy egat oldida"
+     "text": "Oyoqni"
     },
     {
      "id": "q11-c56-02-d",
-     "text": "Ensa bölagida"
+     "text": "Yuz va tilni"
     }
    ],
    "answerOptionId": "q11-c56-02-c",
-   "explanation": "Birlamçi motor pöstloq markaziy egat oldida, frontal bölakning birinçi puştasida.",
+   "explanation": "Lateraldan medialga: yuz, qöl, gavda, oyoq.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch56",
     "topicId": "11",
-    "blockId": "ch56-u7",
-    "printedPage": 653,
-    "pdfPage": 658,
-    "basis": "summary_uz"
+    "blockId": "ch56-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c56-03",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch56",
-   "stem": "Motor pöstloqning yarmidan köpini qaysi tana qismlari egallaydi?",
+   "stem": "Közgu neyronlarning xususiyati nimada?",
    "options": [
     {
      "id": "q11-c56-03-a",
-     "text": "Qöl va nutq muşaklari"
+     "text": "Harakatni özi bajarganda ham, boşqada körganda ham faollaşadi"
     },
     {
      "id": "q11-c56-03-b",
-     "text": "Tana muşaklari"
+     "text": "Faqat oğriqqa javob beradi"
     },
     {
      "id": "q11-c56-03-c",
-     "text": "Köz muşaklari"
+     "text": "Muşakni bevosita qisqartiradi"
     },
     {
      "id": "q11-c56-03-d",
-     "text": "Oyoqlar"
+     "text": "Faqat uyquda faollaşadi"
     }
    ],
    "answerOptionId": "q11-c56-03-a",
-   "explanation": "Penfield homunculusida qöl va nutq muşaklari maydonning yarmidan köpini egallaydi.",
+   "explanation": "Ular premotor sohada topilgan va taqlid bilan örganişda qatnaşadi deb taxmin qilinadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch56",
     "topicId": "11",
-    "blockId": "ch56-u7",
-    "printedPage": 653,
-    "pdfPage": 658,
-    "basis": "summary_uz"
+    "blockId": "ch56-o16",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c56-04",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch56",
-   "stem": "Közgu neyronlar (mirror neurons) qaçon faollaşadi?",
+   "stem": "Qöşimça harakat sohasini qözğatiş köpinça qanday harakat beradi?",
    "options": [
     {
      "id": "q11-c56-04-a",
-     "text": "Faqat közgu oldida turganda"
+     "text": "Faqat til harakati"
     },
     {
      "id": "q11-c56-04-b",
-     "text": "Faqat uyqu paytida"
+     "text": "Faqat bitta barmoq harakati"
     },
     {
      "id": "q11-c56-04-c",
-     "text": "Odam harakatni bajarganda ham, boşqani bajarayotganini körganda ham"
+     "text": "Ikki tomonlama harakat"
     },
     {
      "id": "q11-c56-04-d",
-     "text": "Faqat oğriqda"
+     "text": "Közning ixtiyorsiz yumilişi"
     }
    ],
    "answerOptionId": "q11-c56-04-c",
-   "explanation": "Közgu neyronlar premotor pöstloqda; ular taqlid orqali örganişda muhim bölişi mumkin.",
+   "explanation": "Bu soha tananing umumiy holatini tayyorlaydi; qözğatişda köpinça ikkala panja birga qisiladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch56",
     "topicId": "11",
-    "blockId": "ch56-u9",
-    "printedPage": 653,
-    "pdfPage": 658,
-    "basis": "summary_uz"
+    "blockId": "ch56-o18",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c56-05",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch56",
-   "stem": "Miya ustunining ikki asosiy motor vazifasi qaysilar?",
+   "stem": "Bemorda falaj yöq, lekin qöl harakatlari maqsadsiz va kelişmagan. Qaysi soha zararlangan?",
    "options": [
     {
      "id": "q11-c56-05-a",
-     "text": "Xotira va örganiş"
+     "text": "Orqa miya old şoxi"
     },
     {
      "id": "q11-c56-05-b",
-     "text": "Nozik barmoq harakatlari va nutq"
+     "text": "Broka sohasi"
     },
     {
      "id": "q11-c56-05-c",
-     "text": "Köriş va eşitiş"
+     "text": "Uzunçoq miya piramidasi"
     },
     {
      "id": "q11-c56-05-d",
-     "text": "Gravitatsiyaga qarşi tayanç va muvozanat"
+     "text": "Qöl mahorati sohasi"
     }
    ],
    "answerOptionId": "q11-c56-05-d",
-   "explanation": "Gravitatsiyaga qarşi tayançni retikulyar va vestibulyar yadrolar, muvozanatni vestibulyar apparat ta’minlaydi.",
-   "difficulty": "hard",
+   "explanation": "Bu harakat apraksiyasi: muşak kuçi bor, lekin maqsadli harakat dasturi buzilgan.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch56",
     "topicId": "11",
-    "blockId": "ch56-u3",
-    "printedPage": 653,
-    "pdfPage": 658,
-    "basis": "summary_uz"
+    "blockId": "ch56-o20",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-06",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Kortikospinal tolalarning taxminan qança qismi somatosensor sohalardan boşlanadi?",
+   "options": [
+    {
+     "id": "q11-c56-06-a",
+     "text": "≈90 %"
+    },
+    {
+     "id": "q11-c56-06-b",
+     "text": "≈3 %"
+    },
+    {
+     "id": "q11-c56-06-c",
+     "text": "≈40 %"
+    },
+    {
+     "id": "q11-c56-06-d",
+     "text": "≈10 %"
+    }
+   ],
+   "answerOptionId": "q11-c56-06-c",
+   "explanation": "≈30 % birlamçi qobiqdan, ≈30 % premotor va qöşimça sohalardan, ≈40 % somatosensor sohalardan.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o23",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-07",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Kortikospinal tolalarning köpi qayerda qarama-qarşi tomonga ötadi?",
+   "options": [
+    {
+     "id": "q11-c56-07-a",
+     "text": "Talamusda"
+    },
+    {
+     "id": "q11-c56-07-b",
+     "text": "Içki kapsulada"
+    },
+    {
+     "id": "q11-c56-07-c",
+     "text": "Qadoqsimon tanada"
+    },
+    {
+     "id": "q11-c56-07-d",
+     "text": "Uzunçoq miyaning pastki qismida"
+    }
+   ],
+   "answerOptionId": "q11-c56-07-d",
+   "explanation": "Bu joy piramidalar kesişmasi deb ataladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o25",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-08",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Bets hujayralarining yirik tolalari kortikospinal yölning taxminan neça foizini taşkil qiladi?",
+   "options": [
+    {
+     "id": "q11-c56-08-a",
+     "text": "60 %"
+    },
+    {
+     "id": "q11-c56-08-b",
+     "text": "30 %"
+    },
+    {
+     "id": "q11-c56-08-c",
+     "text": "97 %"
+    },
+    {
+     "id": "q11-c56-08-d",
+     "text": "3 %"
+    }
+   ],
+   "answerOptionId": "q11-c56-08-d",
+   "explanation": "Ular ≈34 000 ta; qolgan ≈97 % tola asosan 4 µm dan ingiçka.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o29",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-09",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Kortikospinal tolalar qaysi soha motoneyronlariga köproq bevosita ulanadi?",
+   "options": [
+    {
+     "id": "q11-c56-09-a",
+     "text": "Panja va barmoqlarni boşqaruvçi böyin kengaymasi"
+    },
+    {
+     "id": "q11-c56-09-b",
+     "text": "Qovurğalararo muşaklarni boşqaruvçi kökrak segmentlari"
+    },
+    {
+     "id": "q11-c56-09-c",
+     "text": "Qorin muşaklari segmentlari"
+    },
+    {
+     "id": "q11-c56-09-d",
+     "text": "Çanoq a’zolari segmentlari"
+    }
+   ],
+   "answerOptionId": "q11-c56-09-a",
+   "explanation": "Boşqa joylarda tolalar asosan oraliq neyronlarda tugaydi; barmoqlar uçun töğri ulaniş bor.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-10",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Qaysi ikki yöl lateral harakat tizimini hosil qiladi?",
+   "options": [
+    {
+     "id": "q11-c56-10-a",
+     "text": "Vestibulospinal va retikulospinal"
+    },
+    {
+     "id": "q11-c56-10-b",
+     "text": "Tektospinal va vestibulospinal"
+    },
+    {
+     "id": "q11-c56-10-c",
+     "text": "Spinotalamik va spinoserebellar"
+    },
+    {
+     "id": "q11-c56-10-d",
+     "text": "Kortikospinal va rubrospinal"
+    }
+   ],
+   "answerOptionId": "q11-c56-10-d",
+   "explanation": "Ular orqa miyaning lateral ustunida tuşib, distal muşaklarni boşqaradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o42",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-11",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Kortikospinal tolalar qobiqning qaysi qavatidan çiqadi?",
+   "options": [
+    {
+     "id": "q11-c56-11-a",
+     "text": "V"
+    },
+    {
+     "id": "q11-c56-11-b",
+     "text": "II"
+    },
+    {
+     "id": "q11-c56-11-c",
+     "text": "IV"
+    },
+    {
+     "id": "q11-c56-11-d",
+     "text": "I"
+    }
+   ],
+   "answerOptionId": "q11-c56-11-a",
+   "explanation": "Kiriş signallari asosan II–IV qavatlarga keladi, çiqiş V qavatdagi piramida hujayralaridan.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-12",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Harakat boşida qisqa muddat tez razryad berib, kuçni tez oşiruvçi neyronlar qanday ataladi?",
+   "options": [
+    {
+     "id": "q11-c56-12-a",
+     "text": "Tukli hujayralar"
+    },
+    {
+     "id": "q11-c56-12-b",
+     "text": "Renshaw hujayralari"
+    },
+    {
+     "id": "q11-c56-12-c",
+     "text": "Statik neyronlar"
+    },
+    {
+     "id": "q11-c56-12-d",
+     "text": "Dinamik neyronlar"
+    }
+   ],
+   "answerOptionId": "q11-c56-12-d",
+   "explanation": "Statik neyronlar esa keyin sekin razryad berib, kuçni uşlab turadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-13",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Tajribada faqat birlamçi harakat qobiği olib taşlansa, nima kuzatiladi?",
+   "options": [
+    {
+     "id": "q11-c56-13-a",
+     "text": "Darrov kuçli spastiklik rivojlanadi"
+    },
+    {
+     "id": "q11-c56-13-b",
+     "text": "Barça muşaklar butunlay falajlanadi"
+    },
+    {
+     "id": "q11-c56-13-c",
+     "text": "Nozik barmoq harakati yöqoladi va tonus pasayadi"
+    },
+    {
+     "id": "q11-c56-13-d",
+     "text": "Faqat sezgi yöqoladi"
+    }
+   ],
+   "answerOptionId": "q11-c56-13-c",
+   "explanation": "Spastiklik uçun qöşni sohalar va tormozlovçi qöşimça yöllar ham zararlanişi kerak.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o54",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-14",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Keng insultdan keyin spastiklikning asosiy sababi nima?",
+   "options": [
+    {
+     "id": "q11-c56-14-a",
+     "text": "Motoneyronlarning nobud bölişi"
+    },
+    {
+     "id": "q11-c56-14-b",
+     "text": "Muşak atrofiyasi"
+    },
+    {
+     "id": "q11-c56-14-c",
+     "text": "Vestibulyar va retikulyar yadrolarni tormozlovçi yöllarning uzilişi"
+    },
+    {
+     "id": "q11-c56-14-d",
+     "text": "Atsetilxolin yetişmasligi"
+    }
+   ],
+   "answerOptionId": "q11-c56-14-c",
+   "explanation": "Tormoz yöqolgaç, miya ustuni yadrolari haddan taşqari faollaşadi va tonus oşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o55",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-15",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Uzunçoq miya retikulyar yadrolari tortişişga qarşi muşaklarga qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q11-c56-15-a",
+     "text": "Ta’sir qilmaydi"
+    },
+    {
+     "id": "q11-c56-15-b",
+     "text": "Faqat köz muşaklarini qözğatadi"
+    },
+    {
+     "id": "q11-c56-15-c",
+     "text": "Tormozlaydi"
+    },
+    {
+     "id": "q11-c56-15-d",
+     "text": "Qözğatadi"
+    }
+   ],
+   "answerOptionId": "q11-c56-15-c",
+   "explanation": "Köprik retikulyar yadrolari qözğatadi, uzunçoq miyaniki tormozlaydi; normada ikkalasi teng.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o60",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-16",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Detserebratsion rigidlik nega yuzaga keladi?",
+   "options": [
+    {
+     "id": "q11-c56-16-a",
+     "text": "Vestibulyar yadrolar nobud böladi"
+    },
+    {
+     "id": "q11-c56-16-b",
+     "text": "Kortikospinal yöl haddan taşqari faollaşadi"
+    },
+    {
+     "id": "q11-c56-16-c",
+     "text": "Uzunçoq miya tormoz tizimi yuqoridan signal olmay qoladi, köprikniki esa faol qoladi"
+    },
+    {
+     "id": "q11-c56-16-d",
+     "text": "Köprik yadrolari butunlay öçadi"
+    }
+   ],
+   "answerOptionId": "q11-c56-16-c",
+   "explanation": "Tormoz yöqolib, faollaştiruvçi ta’sir ustun kelgaç, yozuvçi muşaklar qotadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o65",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-17",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Stereotsiliyalar kinotsiliy tomonga egilsa, nima böladi?",
+   "options": [
+    {
+     "id": "q11-c56-17-a",
+     "text": "Kation kanallari yopiladi"
+    },
+    {
+     "id": "q11-c56-17-b",
+     "text": "Hujayra giperpolyarizatsiyalanadi, impulslar kamayadi"
+    },
+    {
+     "id": "q11-c56-17-c",
+     "text": "Hujayra depolyarizatsiyalanadi, impulslar ortadi"
+    },
+    {
+     "id": "q11-c56-17-d",
+     "text": "Hujayra ölçami kiçrayadi"
+    }
+   ],
+   "answerOptionId": "q11-c56-17-c",
+   "explanation": "Uç ipçalari tortilib, kation kanallarini oçadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o75",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-18",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Bir tekis tezlikda ketayotgan poyezdda közni yumgan odam nega harakatni sezmaydi?",
+   "options": [
+    {
+     "id": "q11-c56-18-a",
+     "text": "Makula faqat eşitişda işlaydi"
+    },
+    {
+     "id": "q11-c56-18-b",
+     "text": "Yarim doira kanallari falajlanadi"
+    },
+    {
+     "id": "q11-c56-18-c",
+     "text": "Makula tezlikni emas, tezlanişni sezadi"
+    },
+    {
+     "id": "q11-c56-18-d",
+     "text": "Statokoniyalar erib ketadi"
+    }
+   ],
+   "answerOptionId": "q11-c56-18-c",
+   "explanation": "Tezlik özgarmasa, statokoniyalar kipriklarni egmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o82",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-19",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Uzoq aylaniş birdan töxtaganda nega teskari aylaniş hissi paydo böladi?",
+   "options": [
+    {
+     "id": "q11-c56-19-a",
+     "text": "Çiğanoq qözğaladi"
+    },
+    {
+     "id": "q11-c56-19-b",
+     "text": "Endolimfa hali aylanib, kupulani teskari tomonga egadi"
+    },
+    {
+     "id": "q11-c56-19-c",
+     "text": "Statokoniyalar uzilib ketadi"
+    },
+    {
+     "id": "q11-c56-19-d",
+     "text": "Makula qurib qoladi"
+    }
+   ],
+   "answerOptionId": "q11-c56-19-b",
+   "explanation": "Kanal töxtaydi, suyuqlik esa inersiya bilan harakatda davom etadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o87",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-20",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Boş çapga burilganda vestibulo-okulyar refleks közlarni qayerga buradi?",
+   "options": [
+    {
+     "id": "q11-c56-20-a",
+     "text": "Öngga, şunça burçakka"
+    },
+    {
+     "id": "q11-c56-20-b",
+     "text": "Çapga, ikki barobar köproq"
+    },
+    {
+     "id": "q11-c56-20-c",
+     "text": "Közlar qimirlamaydi"
+    },
+    {
+     "id": "q11-c56-20-d",
+     "text": "Yuqoriga"
+    }
+   ],
+   "answerOptionId": "q11-c56-20-a",
+   "explanation": "Teskari buriliş tasvirni tör pardada qözğalmas saqlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o92",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c56-21",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch56",
+   "stem": "Bemor közi oçiq turganda barqaror, yumganda esa keskin çayqaladi. Bu nimaga işora qiladi?",
+   "options": [
+    {
+     "id": "q11-c56-21-a",
+     "text": "Faqat köruv nervi zararlanişiga"
+    },
+    {
+     "id": "q11-c56-21-b",
+     "text": "Broka sohasi zararlanişiga"
+    },
+    {
+     "id": "q11-c56-21-c",
+     "text": "Normal holatga"
+    },
+    {
+     "id": "q11-c56-21-d",
+     "text": "Proprioseptsiya yoki vestibulyar tizim buzilişiga"
+    }
+   ],
+   "answerOptionId": "q11-c56-21-d",
+   "explanation": "Romberg sinovi musbat: köruv nuqsonni yaşirib turgan edi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch56",
+    "topicId": "11",
+    "blockId": "ch56-o100",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c57-01",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch57",
-   "stem": "Serebellum olib taşlansa nima böladi?",
+   "stem": "Miyaça harakat paytida asosan nimani soliştiradi?",
    "options": [
     {
      "id": "q11-c57-01-a",
-     "text": "Sezgi butunlay yöqoladi"
+     "text": "Qon bosimi bilan yurak urişini"
     },
     {
      "id": "q11-c57-01-b",
-     "text": "Falaj bölmaydi, lekin tez harakatlar koordinatsiyasi deyarli butunlay yöqoladi"
+     "text": "Rejalangan harakat bilan haqiqiy harakatni"
     },
     {
      "id": "q11-c57-01-c",
-     "text": "Töliq falaj rivojlanadi"
+     "text": "Ikki köz tasvirini"
     },
     {
      "id": "q11-c57-01-d",
-     "text": "Heç qanday özgariş bölmaydi"
+     "text": "Oğriq bilan haroratni"
     }
    ],
    "answerOptionId": "q11-c57-01-b",
-   "explanation": "Serebellum \"jim soha\": stimulyatsiyasi ongli sezgi bermaydi, lekin yuguriş, gapiriş kabi tez harakatlar koordinatsiyasi buziladi.",
-   "difficulty": "medium",
+   "explanation": "Farq aniqlansa, miyaça tuzatuvçi signal yuboradi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch57",
     "topicId": "11",
-    "blockId": "ch57-u8",
-    "printedPage": 666,
-    "pdfPage": 671,
-    "basis": "summary_uz"
+    "blockId": "ch57-o6",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c57-02",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch57",
-   "stem": "Serebellumning asosiy vazifasi qaysi?",
+   "stem": "Vestibuloserebellum asosan nimani boşqaradi?",
    "options": [
     {
      "id": "q11-c57-02-a",
-     "text": "Rejalaştirilgan va haqiqiy harakatni soliştirib, xatoni tuzatiş"
+     "text": "Muvozanat va köz harakatini"
     },
     {
      "id": "q11-c57-02-b",
-     "text": "Gormon işlab çiqariş"
+     "text": "Tana haroratini"
     },
     {
      "id": "q11-c57-02-c",
-     "text": "Sezgi signallarini ongga yetkaziş"
+     "text": "Nutqni tuşunişni"
     },
     {
      "id": "q11-c57-02-d",
-     "text": "Muşaklarni bevosita qisqartiriş"
+     "text": "Barmoqlarning nozik harakatini"
     }
    ],
    "answerOptionId": "q11-c57-02-a",
-   "explanation": "Serebellum harakatlar vaqtini belgilaydi, kuçni moslaydi va xatolardan örganadi.",
-   "difficulty": "medium",
+   "explanation": "U flokkulonodulyar bölak va vermisning yaqin qismidan iborat.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch57",
     "topicId": "11",
-    "blockId": "ch57-u3",
-    "printedPage": 666,
-    "pdfPage": 671,
-    "basis": "summary_uz"
+    "blockId": "ch57-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c57-03",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch57",
-   "stem": "Serebellumning qaysi bölagi vestibulyar tizim bilan birga muvozanatni boşqaradi?",
+   "stem": "Miyaçaning qaysi qismida tana xaritasi yöq?",
    "options": [
     {
      "id": "q11-c57-03-a",
-     "text": "Lateral zona"
+     "text": "Öng oraliq zonada"
     },
     {
      "id": "q11-c57-03-b",
-     "text": "Oldingi bölak"
+     "text": "Vermisda"
     },
     {
      "id": "q11-c57-03-c",
-     "text": "Flokkulonodulyar bölak"
+     "text": "Yarimşarlarning lateral zonasida"
     },
     {
      "id": "q11-c57-03-d",
-     "text": "Yarim şarning oraliq zonasi"
+     "text": "Çap oraliq zonada"
     }
    ],
    "answerOptionId": "q11-c57-03-c",
-   "explanation": "Flokkulonodulyar bölak eng qadimiy qism bölib, muvozanatni boşqaradi.",
+   "explanation": "Lateral zona tanadan bevosita xabar olmaydi, u qobiq bilan aloqada işlaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch57",
     "topicId": "11",
-    "blockId": "ch57-u10",
-    "printedPage": 666,
-    "pdfPage": 671,
-    "basis": "summary_uz"
+    "blockId": "ch57-o13",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c57-04",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch57",
-   "stem": "Serebellumning lateral zonasi nima bilan şuğullanadi?",
+   "stem": "Ventral spinoserebellar yöl miyaçaga asosan qanday xabar beradi?",
    "options": [
     {
      "id": "q11-c57-04-a",
-     "text": "Faqat köz harakatlari"
+     "text": "Boş holati haqida"
     },
     {
      "id": "q11-c57-04-b",
-     "text": "Faqat nafas"
+     "text": "Qondagi glyukoza haqida"
     },
     {
      "id": "q11-c57-04-c",
-     "text": "Katta miya pöstloği bilan birga ketma-ket harakatlarni rejalaştiriş"
+     "text": "Old şoxga yetib kelgan harakat signallari haqida"
     },
     {
      "id": "q11-c57-04-d",
-     "text": "Aksial tana muşaklarini boşqariş"
+     "text": "Terining harorati haqida"
     }
    ],
    "answerOptionId": "q11-c57-04-c",
-   "explanation": "Lateral zonasiz harakatlar vaqti va ketma-ketligi buziladi; vermis esa aksial muşaklarni boşqaradi.",
+   "explanation": "Bu — buyruqning efferent nusxasi. Dorsal yöl esa muşak va böğimlarning haqiqiy holatini bildiradi.",
    "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch57",
     "topicId": "11",
-    "blockId": "ch57-u10",
-    "printedPage": 666,
-    "pdfPage": 671,
-    "basis": "summary_uz"
+    "blockId": "ch57-o19",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c57-05",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch57",
-   "stem": "Bazal gangliylarning asosiy vazifasi qaysi?",
+   "stem": "Spinoserebellar tolalarda impuls tezligi qançagaça yetadi?",
    "options": [
     {
      "id": "q11-c57-05-a",
-     "text": "Murakkab harakat naqşlarini rejalaş va ularning kuçi, yönalişi, tezligini boşqariş"
+     "text": "120 m/s"
     },
     {
      "id": "q11-c57-05-b",
-     "text": "Muşaklarni bevosita innervatsiya qiliş"
+     "text": "1 m/s"
     },
     {
      "id": "q11-c57-05-c",
-     "text": "Muvozanatni saqlaş"
+     "text": "15 m/s"
     },
     {
      "id": "q11-c57-05-d",
-     "text": "Oğriq sezgisini uzatiş"
+     "text": "500 m/s"
     }
    ],
    "answerOptionId": "q11-c57-05-a",
-   "explanation": "Bazal gangliylar harakatlarning ketma-ketligi, tezligi va hajmini boşqaradi.",
+   "explanation": "Bu markaziy nerv tizimidagi eng tez yöllardan biri.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch57",
     "topicId": "11",
-    "blockId": "ch57-u5",
-    "printedPage": 666,
-    "pdfPage": 671,
-    "basis": "summary_uz"
+    "blockId": "ch57-o20",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-06",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Miyaçaning lateral zonasi signalini qaysi çuqur yadro orqali çiqaradi?",
+   "options": [
+    {
+     "id": "q11-c57-06-a",
+     "text": "Tişsimon"
+    },
+    {
+     "id": "q11-c57-06-b",
+     "text": "Şarsimon"
+    },
+    {
+     "id": "q11-c57-06-c",
+     "text": "Qizil"
+    },
+    {
+     "id": "q11-c57-06-d",
+     "text": "Çodir"
+    }
+   ],
+   "answerOptionId": "q11-c57-06-a",
+   "explanation": "Vermis — çodir, oraliq zona — oraliq yadro, lateral zona — tişsimon yadro.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o25",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-07",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Miyaçaning öng yarimşari zararlandi. Belgilar qayerda kutiladi?",
+   "options": [
+    {
+     "id": "q11-c57-07-a",
+     "text": "Ikkala oyoqda teng"
+    },
+    {
+     "id": "q11-c57-07-b",
+     "text": "Çap qöl va oyoqda"
+    },
+    {
+     "id": "q11-c57-07-c",
+     "text": "Öng qöl va oyoqda"
+    },
+    {
+     "id": "q11-c57-07-d",
+     "text": "Faqat yuzning çap yarmida"
+    }
+   ],
+   "answerOptionId": "q11-c57-07-c",
+   "explanation": "Miyaça-qobiq va kortikospinal yöllarning ikki kesişuvi bir-birini yöqqa çiqaradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o28",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-08",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Çirmaşuvçi tolalar qayerdan boşlanadi?",
+   "options": [
+    {
+     "id": "q11-c57-08-a",
+     "text": "Pastki olivadan"
+    },
+    {
+     "id": "q11-c57-08-b",
+     "text": "Köprik yadrolaridan"
+    },
+    {
+     "id": "q11-c57-08-c",
+     "text": "Orqa miyadan"
+    },
+    {
+     "id": "q11-c57-08-d",
+     "text": "Vestibulyar yadrolardan"
+    }
+   ],
+   "answerOptionId": "q11-c57-08-a",
+   "explanation": "Boşqa manbalardan kelgan tolalar — mox tolalar.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-09",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Purkinye hujayrasi çuqur yadroga qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q11-c57-09-a",
+     "text": "Avval qözğatib, keyin tormozlaydi"
+    },
+    {
+     "id": "q11-c57-09-b",
+     "text": "Qözğatadi"
+    },
+    {
+     "id": "q11-c57-09-c",
+     "text": "Ta’sir qilmaydi"
+    },
+    {
+     "id": "q11-c57-09-d",
+     "text": "Tormozlaydi"
+    }
+   ],
+   "answerOptionId": "q11-c57-09-d",
+   "explanation": "Purkinye hujayrasining mediatori — GAMK, u miyaça qobiğining yagona çiqişi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o35",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-10",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Parallel tolalarning sekin ötkazişi harakatda qanday rol öynaydi?",
+   "options": [
+    {
+     "id": "q11-c57-10-a",
+     "text": "Harakatni öçiriş vaqtini belgilaydi"
+    },
+    {
+     "id": "q11-c57-10-b",
+     "text": "Muşak kuçini oşiradi"
+    },
+    {
+     "id": "q11-c57-10-c",
+     "text": "Harakatni butunlay töxtatadi"
+    },
+    {
+     "id": "q11-c57-10-d",
+     "text": "Oğriqni kamaytiradi"
+    }
+   ],
+   "answerOptionId": "q11-c57-10-a",
+   "explanation": "Çuqur yadro darrov qözğaladi, Purkinye tormozi esa keçikib keladi va agonistni öz vaqtida öçiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o42",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-11",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Harakatni örganişda çirmaşuvçi tolalarning taxminiy vazifasi nima?",
+   "options": [
+    {
+     "id": "q11-c57-11-a",
+     "text": "Xato signalini yetkaziş"
+    },
+    {
+     "id": "q11-c57-11-b",
+     "text": "Qon oqimini oşiriş"
+    },
+    {
+     "id": "q11-c57-11-c",
+     "text": "Uyquni çaqiriş"
+    },
+    {
+     "id": "q11-c57-11-d",
+     "text": "Muşakni bevosita qisqartiriş"
+    }
+   ],
+   "answerOptionId": "q11-c57-11-a",
+   "explanation": "Ular Purkinye hujayrasining parallel tolalarga sezgirligini özgartiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-12",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Miyaçasi zararlangan bemorda nega qöl nişon atrofida tebranadi?",
+   "options": [
+    {
+     "id": "q11-c57-12-a",
+     "text": "Motoneyronlar nobud bölgan"
+    },
+    {
+     "id": "q11-c57-12-b",
+     "text": "Muşak duklari yöqolgan"
+    },
+    {
+     "id": "q11-c57-12-c",
+     "text": "Dofamin köpayib ketadi"
+    },
+    {
+     "id": "q11-c57-12-d",
+     "text": "Töxtatiş signali keçikadi va inersiya söndirilmaydi"
+    }
+   ],
+   "answerOptionId": "q11-c57-12-d",
+   "explanation": "Qobiq ötib ketişni keç sezadi va qayta-qayta tuzatadi — intension tremor.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o54",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-13",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Kaftni tez-tez ağdariş kabi almaşinuvçi harakatlarni bajara olmaslik qanday ataladi?",
+   "options": [
+    {
+     "id": "q11-c57-13-a",
+     "text": "Akineziya"
+    },
+    {
+     "id": "q11-c57-13-b",
+     "text": "Afaziya"
+    },
+    {
+     "id": "q11-c57-13-c",
+     "text": "Disdiadoxokinez"
+    },
+    {
+     "id": "q11-c57-13-d",
+     "text": "Atetoz"
+    }
+   ],
+   "answerOptionId": "q11-c57-13-c",
+   "explanation": "U miyaça zararlanişining belgisi: keyingi harakat vaqtida boşlanmaydi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o66",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-14",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Tarğil tana (striatum) nimadan iborat?",
+   "options": [
+    {
+     "id": "q11-c57-14-a",
+     "text": "Vermis va tişsimon yadrodan"
+    },
+    {
+     "id": "q11-c57-14-b",
+     "text": "Qizil yadro va qora moddadan"
+    },
+    {
+     "id": "q11-c57-14-c",
+     "text": "Dumli yadro va putamendan"
+    },
+    {
+     "id": "q11-c57-14-d",
+     "text": "Talamus va gipotalamusdan"
+    }
+   ],
+   "answerOptionId": "q11-c57-14-c",
+   "explanation": "Rangsiz şar, subtalamik yadro va qora modda tizimning boşqa qismlari.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o74",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-15",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Bir qölning tösatdan keng siltanişi qaysi tuzilma zararlanişiga xos?",
+   "options": [
+    {
+     "id": "q11-c57-15-a",
+     "text": "Broka sohasi"
+    },
+    {
+     "id": "q11-c57-15-b",
+     "text": "Miyaça vermisi"
+    },
+    {
+     "id": "q11-c57-15-c",
+     "text": "Gippokamp"
+    },
+    {
+     "id": "q11-c57-15-d",
+     "text": "Subtalamik yadro"
+    }
+   ],
+   "answerOptionId": "q11-c57-15-d",
+   "explanation": "Bu — gemiballizm, odatda öçoqning qarama-qarşi tomonida.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o82",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-16",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Dumli yadro zanjirining çiqişi asosan qayerga qaytadi?",
+   "options": [
+    {
+     "id": "q11-c57-16-a",
+     "text": "Orqa miyaning orqa şoxiga"
+    },
+    {
+     "id": "q11-c57-16-b",
+     "text": "Birlamçi köruv qobiğiga"
+    },
+    {
+     "id": "q11-c57-16-c",
+     "text": "Faqat birlamçi harakat qobiğiga"
+    },
+    {
+     "id": "q11-c57-16-d",
+     "text": "Prefrontal, premotor va qöşimça harakat sohalariga"
+    }
+   ],
+   "answerOptionId": "q11-c57-16-d",
+   "explanation": "U alohida muşaklarni emas, harakatlar ketma-ketligini rejalaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o84",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-17",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Bemor soatning faqat öng yarmini çizadi va çap qölini sezmagandek yuradi. Öçoq qayerda?",
+   "options": [
+    {
+     "id": "q11-c57-17-a",
+     "text": "Orqa miyada"
+    },
+    {
+     "id": "q11-c57-17-b",
+     "text": "Çap miyaça yarimşarida"
+    },
+    {
+     "id": "q11-c57-17-c",
+     "text": "Çap Broka sohasida"
+    },
+    {
+     "id": "q11-c57-17-d",
+     "text": "Öng orqa tepa sohasida"
+    }
+   ],
+   "answerOptionId": "q11-c57-17-d",
+   "explanation": "Bu neglekt sindromi — fazoning çap yarmi e’tibordan çetda qoladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o90",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-18",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Dofamin striatumda harakatni qanday osonlaştiradi?",
+   "options": [
+    {
+     "id": "q11-c57-18-a",
+     "text": "Ikkala yölni ham tormozlab"
+    },
+    {
+     "id": "q11-c57-18-b",
+     "text": "Faqat bilvosita yölni qözğatib"
+    },
+    {
+     "id": "q11-c57-18-c",
+     "text": "Töğri yölni D1 orqali qözğatib, bilvosita yölni D2 orqali tormozlab"
+    },
+    {
+     "id": "q11-c57-18-d",
+     "text": "Talamusni bevosita tormozlab"
+    }
+   ],
+   "answerOptionId": "q11-c57-18-c",
+   "explanation": "Natijada içki rangsiz şarning talamusga tormozi kamayadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o99",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-19",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Parkinsonda nega dofamin emas, L-dopa beriladi?",
+   "options": [
+    {
+     "id": "q11-c57-19-a",
+     "text": "Dofamin faqat muşakda işlaydi"
+    },
+    {
+     "id": "q11-c57-19-b",
+     "text": "L-dopa yangi neyronlar hosil qiladi"
+    },
+    {
+     "id": "q11-c57-19-c",
+     "text": "Dofamin gematoentsefalik tösiqdan ötmaydi"
+    },
+    {
+     "id": "q11-c57-19-d",
+     "text": "L-dopa dofaminni parçalaydi"
+    }
+   ],
+   "answerOptionId": "q11-c57-19-c",
+   "explanation": "L-dopa tösiqdan ötib, miyada dofaminga aylanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o104",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-20",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Xantington kasalligida xoreya qaysi neyronlar nobud bölişi bilan boğliq?",
+   "options": [
+    {
+     "id": "q11-c57-20-a",
+     "text": "Pastki oliva neyronlari"
+    },
+    {
+     "id": "q11-c57-20-b",
+     "text": "Orqa miya motoneyronlari"
+    },
+    {
+     "id": "q11-c57-20-c",
+     "text": "Donador hujayralar"
+    },
+    {
+     "id": "q11-c57-20-d",
+     "text": "Striatumning GAMK neyronlari"
+    }
+   ],
+   "answerOptionId": "q11-c57-20-d",
+   "explanation": "Tormoz susayib, ixtiyorsiz harakatlar paydo böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o106",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c57-21",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch57",
+   "stem": "Qaysi belgi Parkinson tremorini miyaça tremoridan farqlaydi?",
+   "options": [
+    {
+     "id": "q11-c57-21-a",
+     "text": "U faqat közda böladi"
+    },
+    {
+     "id": "q11-c57-21-b",
+     "text": "U faqat nişonga yaqinlaşganda kuçayadi"
+    },
+    {
+     "id": "q11-c57-21-c",
+     "text": "U doimo gipotoniya bilan birga keladi"
+    },
+    {
+     "id": "q11-c57-21-d",
+     "text": "U tinç holatda kuzatiladi va harakatda kamayadi"
+    }
+   ],
+   "answerOptionId": "q11-c57-21-d",
+   "explanation": "Miyaça tremori — harakat paytida, Parkinson tremori — tinçlikda.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch57",
+    "topicId": "11",
+    "blockId": "ch57-o108",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c58-01",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch58",
-   "stem": "Til tuşunişning eng muhim markazi qaysi?",
+   "stem": "Talamusdan kelgan aniq sezgi signallari qobiqning asosan qaysi qatlamida tugaydi?",
    "options": [
     {
      "id": "q11-c58-01-a",
-     "text": "Motor pöstloq"
+     "text": "VI"
     },
     {
      "id": "q11-c58-01-b",
-     "text": "Prefrontal pöstloq"
+     "text": "I"
     },
     {
      "id": "q11-c58-01-c",
-     "text": "Wernicke sohasi (dominant yarim şarda)"
+     "text": "IV"
     },
     {
      "id": "q11-c58-01-d",
-     "text": "Birlamçi köriş pöstloği"
+     "text": "V"
     }
    ],
    "answerOptionId": "q11-c58-01-c",
-   "explanation": "Wernicke sohasi odatda çap yarim şarda joylaşgan va aql hamda til tuşunişning eng muhim markazi.",
-   "difficulty": "medium",
+   "explanation": "V qatlam — pastga çiqiş, VI — talamusga qaytiş, I–III — qobiq içidagi aloqalar.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch58",
     "topicId": "11",
-    "blockId": "ch58-u2",
-    "printedPage": 682,
-    "pdfPage": 687,
-    "basis": "summary_uz"
+    "blockId": "ch58-o7",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c58-02",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch58",
-   "stem": "Pöstloqdan orqa miyagaça boradigan uzun tolalar qaysi hujayralardan çiqadi?",
+   "stem": "Qobiq sohasining tegişli talamus yadrosi bilan boği uzilsa, nima böladi?",
    "options": [
     {
      "id": "q11-c58-02-a",
-     "text": "Piramidal hujayralardan"
+     "text": "Şu sohaning işi deyarli töxtaydi"
     },
     {
      "id": "q11-c58-02-b",
-     "text": "Granulyar (yulduzsimon) hujayralardan"
+     "text": "Heç narsa özgarmaydi"
     },
     {
      "id": "q11-c58-02-c",
-     "text": "Glial hujayralardan"
+     "text": "Faqat hid sezgisi yöqoladi"
     },
     {
      "id": "q11-c58-02-d",
-     "text": "Purkinye hujayralaridan"
+     "text": "Soha ikki barobar faollaşadi"
     }
    ],
    "answerOptionId": "q11-c58-02-a",
-   "explanation": "Deyarli barça çiqiş tolalari piramidal va fuziform hujayralardan; granulyar hujayralar içki interneyronlar.",
+   "explanation": "Talamus va qobiq yagona talamokortikal tizim sifatida işlaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch58",
     "topicId": "11",
-    "blockId": "ch58-u4",
-    "printedPage": 682,
-    "pdfPage": 687,
-    "basis": "summary_uz"
+    "blockId": "ch58-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c58-03",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch58",
-   "stem": "Xotira konsolidatsiyasida hal qiluvçi rol öynaydigan tuzilma qaysi?",
+   "stem": "Bemor yaqinlarini ovozidan taniydi, lekin yuzidan taniy olmaydi. Bu nima?",
    "options": [
     {
      "id": "q11-c58-03-a",
-     "text": "Talamus"
+     "text": "Aleksiya"
     },
     {
      "id": "q11-c58-03-b",
-     "text": "Gippokamp"
+     "text": "Prozopagnoziya"
     },
     {
      "id": "q11-c58-03-c",
-     "text": "Miyaça"
+     "text": "Afaziya"
     },
     {
      "id": "q11-c58-03-d",
-     "text": "Uzunçoq miya"
+     "text": "Apraksiya"
     }
    ],
    "answerOptionId": "q11-c58-03-b",
-   "explanation": "Xotira qisqa, oraliq va uzoq muddatli böladi; konsolidatsiyada gippokamp hal qiluvçi.",
-   "difficulty": "medium",
+   "explanation": "Duksimon puşta sohasi ikki tomonlama zararlanganda kelib çiqadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch58",
     "topicId": "11",
-    "blockId": "ch58-u2",
-    "printedPage": 682,
-    "pdfPage": 687,
-    "basis": "summary_uz"
+    "blockId": "ch58-o26",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c58-04",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch58",
-   "stem": "Qaysi sezgi yöllari talamus orqali ötmaydi?",
+   "stem": "Vernike sohasining asosiy vazifasi nima?",
    "options": [
     {
      "id": "q11-c58-04-a",
-     "text": "Köriş yöllari"
+     "text": "Til muşaklarini qisqartiriş"
     },
     {
      "id": "q11-c58-04-b",
-     "text": "Eşitiş yöllari"
+     "text": "Közni harakatlantiriş"
     },
     {
      "id": "q11-c58-04-c",
-     "text": "Hid yöllarining bir qismi"
+     "text": "Til ma’nosini tuşuniş"
     },
     {
      "id": "q11-c58-04-d",
-     "text": "Taktil yöllar"
+     "text": "Muvozanatni saqlaş"
     }
    ],
    "answerOptionId": "q11-c58-04-c",
-   "explanation": "Hid yöllarining bir qismidan taşqari barça sezgi yöllari talamus orqali pöstloqqa boradi.",
-   "difficulty": "hard",
+   "explanation": "Nutq harakat dasturini Broka sohasi tuzadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch58",
     "topicId": "11",
-    "blockId": "ch58-u6",
-    "printedPage": 682,
-    "pdfPage": 687,
-    "basis": "summary_uz"
+    "blockId": "ch58-o33",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c58-05",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch58",
-   "stem": "\"Işçi xotira\" va rejalaştiriş qaysi pöstloq sohasi bilan boğliq?",
+   "stem": "Odam gapni eşitib tuşunadi, harflarni köradi, lekin öqiy olmaydi. Qaysi soha zararlangan?",
    "options": [
     {
      "id": "q11-c58-05-a",
-     "text": "Birlamçi sezgi pöstloği"
+     "text": "Birlamçi eşituv qobiği"
     },
     {
      "id": "q11-c58-05-b",
-     "text": "Prefrontal pöstloq"
+     "text": "Burçak puştasi"
     },
     {
      "id": "q11-c58-05-c",
-     "text": "Ensa pöstloği"
+     "text": "Broka sohasi"
     },
     {
      "id": "q11-c58-05-d",
-     "text": "Insula"
+     "text": "Prefrontal qobiq"
     }
    ],
    "answerOptionId": "q11-c58-05-b",
-   "explanation": "Prefrontal pöstloq işçi xotira, rejalaştiriş va fikrni rivojlantiriş uçun javob beradi.",
-   "difficulty": "easy",
+   "explanation": "Köruv ma’lumoti Vernike sohasiga yetmaydi — aleksiya.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch58",
     "topicId": "11",
-    "blockId": "ch58-u2",
-    "printedPage": 682,
-    "pdfPage": 687,
-    "basis": "summary_uz"
+    "blockId": "ch58-o35",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-06",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Odamlarning taxminan neça foizida til sohalari çap yarimşarda ustun?",
+   "options": [
+    {
+     "id": "q11-c58-06-a",
+     "text": "95 %"
+    },
+    {
+     "id": "q11-c58-06-b",
+     "text": "50 %"
+    },
+    {
+     "id": "q11-c58-06-c",
+     "text": "25 %"
+    },
+    {
+     "id": "q11-c58-06-d",
+     "text": "5 %"
+    }
+   ],
+   "answerOptionId": "q11-c58-06-a",
+   "explanation": "Qolganlarda ikki tomonlama yoki kamdan kam öng tomonlama ustunlik böladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-07",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Ustun bölmagan yarimşar köproq nimada qatnaşadi?",
+   "options": [
+    {
+     "id": "q11-c58-07-a",
+     "text": "Musiqa, ovoz ohangi va fazoviy munosabatlarni tuşunişda"
+    },
+    {
+     "id": "q11-c58-07-b",
+     "text": "Faqat arifmetik hisobda"
+    },
+    {
+     "id": "q11-c58-07-c",
+     "text": "Faqat grammatikada"
+    },
+    {
+     "id": "q11-c58-07-d",
+     "text": "Nafas ritmini boşqarişda"
+    }
+   ],
+   "answerOptionId": "q11-c58-07-a",
+   "explanation": "\"Ustunlik\" asosan tilga tegişli; öng yarimşar boşqa sohalarda kuçli.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o40",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-08",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Eşitilgan savolga ovoz çiqarib javob berişda Vernike sohasidan signal Broka sohasiga qaysi yöl orqali boradi?",
+   "options": [
+    {
+     "id": "q11-c58-08-a",
+     "text": "Qadoqsimon tana"
+    },
+    {
+     "id": "q11-c58-08-b",
+     "text": "Kortikospinal yöl"
+    },
+    {
+     "id": "q11-c58-08-c",
+     "text": "Old bitişma"
+    },
+    {
+     "id": "q11-c58-08-d",
+     "text": "Yoy tutami"
+    }
+   ],
+   "answerOptionId": "q11-c58-08-d",
+   "explanation": "Keyin Broka sohasi söz dasturini harakat qobiğiga beradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-09",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Bemor savolni tuşunadi, lekin sekin, qiynalib, ayrim sözlar bilan javob beradi. Qaysi afaziya?",
+   "options": [
+    {
+     "id": "q11-c58-09-a",
+     "text": "Aleksiya"
+    },
+    {
+     "id": "q11-c58-09-b",
+     "text": "Global afaziya"
+    },
+    {
+     "id": "q11-c58-09-c",
+     "text": "Broka afaziyasi"
+    },
+    {
+     "id": "q11-c58-09-d",
+     "text": "Vernike afaziyasi"
+    }
+   ],
+   "answerOptionId": "q11-c58-09-c",
+   "explanation": "Vernike afaziyasida aksinça: nutq ravon, lekin ma’nosi va tuşuniş buzilgan.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o51",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-10",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Bemor grammatik töğri jumla tuzadi, hammasini tuşunadi, lekin tovuşlari noaniq çiqadi. Bu nima?",
+   "options": [
+    {
+     "id": "q11-c58-10-a",
+     "text": "Global afaziya"
+    },
+    {
+     "id": "q11-c58-10-b",
+     "text": "Agrafiya"
+    },
+    {
+     "id": "q11-c58-10-c",
+     "text": "Dizartriya"
+    },
+    {
+     "id": "q11-c58-10-d",
+     "text": "Vernike afaziyasi"
+    }
+   ],
+   "answerOptionId": "q11-c58-10-c",
+   "explanation": "Til saqlangan, buzilgani — talaffuz muşaklarining boşqaruvi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-11",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Xayolda hisoblaganda oraliq natijalarni uşlab turadigan xotira qanday ataladi?",
+   "options": [
+    {
+     "id": "q11-c58-11-a",
+     "text": "Işçi xotira"
+    },
+    {
+     "id": "q11-c58-11-b",
+     "text": "Immunologik xotira"
+    },
+    {
+     "id": "q11-c58-11-c",
+     "text": "Retrograd xotira"
+    },
+    {
+     "id": "q11-c58-11-d",
+     "text": "Könikma xotirasi"
+    }
+   ],
+   "answerOptionId": "q11-c58-11-a",
+   "explanation": "U prefrontal qobiqning asosiy vazifalaridan biri.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o60",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-12",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Prefrontal qobiq zararlanganda qaysi belgi eng xos?",
+   "options": [
+    {
+     "id": "q11-c58-12-a",
+     "text": "Nafasning töxtaşi"
+    },
+    {
+     "id": "q11-c58-12-b",
+     "text": "Murakkab rejani oxiriga yetkaza olmaslik va odob çegarasini buziş"
+    },
+    {
+     "id": "q11-c58-12-c",
+     "text": "Körişni butunlay yöqotiş"
+    },
+    {
+     "id": "q11-c58-12-d",
+     "text": "Bir tomonlama falaj"
+    }
+   ],
+   "answerOptionId": "q11-c58-12-b",
+   "explanation": "Harakat va oddiy testlar deyarli saqlanadi, kundalik hayot esa buziladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o66",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-13",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Qadoqsimon tanasi kesilgan bemorga çap köruv maydonida \"kalit\" sözi körsatildi. Nima böladi?",
+   "options": [
+    {
+     "id": "q11-c58-13-a",
+     "text": "U falajlanib qoladi"
+    },
+    {
+     "id": "q11-c58-13-b",
+     "text": "U heç narsani körmaydi"
+    },
+    {
+     "id": "q11-c58-13-c",
+     "text": "U sözni ayta olmaydi, lekin çap qöli bilan kalitni topa oladi"
+    },
+    {
+     "id": "q11-c58-13-d",
+     "text": "U sözni darrov aytadi, lekin kalitni topa olmaydi"
+    }
+   ],
+   "answerOptionId": "q11-c58-13-c",
+   "explanation": "Ma’lumot öng yarimşarda qoladi va çapdagi nutq markaziga yetmaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o71",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-14",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Doimiy soat çiqillaşini eşitmay qoliş qaysi hodisaga misol?",
+   "options": [
+    {
+     "id": "q11-c58-14-a",
+     "text": "Sensitizatsiya"
+    },
+    {
+     "id": "q11-c58-14-b",
+     "text": "Amneziya"
+    },
+    {
+     "id": "q11-c58-14-c",
+     "text": "Odatlaniş"
+    },
+    {
+     "id": "q11-c58-14-d",
+     "text": "Konsolidatsiya"
+    }
+   ],
+   "answerOptionId": "q11-c58-14-c",
+   "explanation": "Ahamiyatsiz takroriy signalga javob susayadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o82",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-15",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Uzoq muddatli xotira oraliq xotiradan nimasi bilan farq qiladi?",
+   "options": [
+    {
+     "id": "q11-c58-15-a",
+     "text": "U bir neça soniya davom etadi"
+    },
+    {
+     "id": "q11-c58-15-b",
+     "text": "U faqat aylanuvçi signalga tayanadi"
+    },
+    {
+     "id": "q11-c58-15-c",
+     "text": "U faqat orqa miyada saqlanadi"
+    },
+    {
+     "id": "q11-c58-15-d",
+     "text": "Sinaps tuzilişi özgaradi va yangi oqsil sintezi kerak"
+    }
+   ],
+   "answerOptionId": "q11-c58-15-d",
+   "explanation": "Oqsil sintezi bloklansa, doimiy xotira hosil bölmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o86",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-16",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Aplysia da odatlanişning sababi nima?",
+   "options": [
+    {
+     "id": "q11-c58-16-a",
+     "text": "Terminalda Ca²⁺ kirişi kamayib, mediator kam ajraladi"
+    },
+    {
+     "id": "q11-c58-16-b",
+     "text": "Serotonin köp ajraladi"
+    },
+    {
+     "id": "q11-c58-16-c",
+     "text": "Postsinaptik hujayra nobud böladi"
+    },
+    {
+     "id": "q11-c58-16-d",
+     "text": "K⁺ kanallari yopilib, harakat potensiali uzayadi"
+    }
+   ],
+   "answerOptionId": "q11-c58-16-a",
+   "explanation": "Sensitizatsiyada esa serotonin–cAMP yöli Ca²⁺ kirişini oşiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o93",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-17",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Sensitizatsiyada harakat potensiali nega uzayadi?",
+   "options": [
+    {
+     "id": "q11-c58-17-a",
+     "text": "cAMP ga boğliq kinaza K⁺ kanallarini yopadi"
+    },
+    {
+     "id": "q11-c58-17-b",
+     "text": "Na⁺ kanallari butunlay yopiladi"
+    },
+    {
+     "id": "q11-c58-17-c",
+     "text": "Ca²⁺ kanallari yopiladi"
+    },
+    {
+     "id": "q11-c58-17-d",
+     "text": "Cl⁻ hujayraga kiradi"
+    }
+   ],
+   "answerOptionId": "q11-c58-17-a",
+   "explanation": "Repolyarizatsiya keçikadi, Ca²⁺ köproq kiradi va mediator ajralişi oşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o95",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-18",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "LTP uçun NMDA kanalidan Mg²⁺ tiqini qanday çiqadi?",
+   "options": [
+    {
+     "id": "q11-c58-18-a",
+     "text": "Postsinaps giperpolyarizatsiyalanganda"
+    },
+    {
+     "id": "q11-c58-18-b",
+     "text": "AMPA orqali postsinaps depolyarizatsiyalanganda"
+    },
+    {
+     "id": "q11-c58-18-c",
+     "text": "Hujayra içida Ca²⁺ kamayganda"
+    },
+    {
+     "id": "q11-c58-18-d",
+     "text": "Serotonin boğlanganda"
+    }
+   ],
+   "answerOptionId": "q11-c58-18-b",
+   "explanation": "Şundan keyin Ca²⁺ kirib, CaMKII ni faollaştiradi va membranaga köproq AMPA çiqadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o101",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-19",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Miya çayqalişidan bir daqiqa oldingi voqeani bemor nega eslay olmaydi?",
+   "options": [
+    {
+     "id": "q11-c58-19-a",
+     "text": "Xotira konsolidatsiyaga ulgurmagan"
+    },
+    {
+     "id": "q11-c58-19-b",
+     "text": "Uzoq muddatli xotira butunlay öçgan"
+    },
+    {
+     "id": "q11-c58-19-c",
+     "text": "Köruv qobiği işlamagan"
+    },
+    {
+     "id": "q11-c58-19-d",
+     "text": "Broka sohasi zararlangan"
+    }
+   ],
+   "answerOptionId": "q11-c58-19-a",
+   "explanation": "Boşlanğiç mustahkamlaniş uçun ham 5–10 daqiqa kerak.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c58-20",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch58",
+   "stem": "Ikkala gippokampi olingan odam qaysi işni hali ham örgana oladi?",
+   "options": [
+    {
+     "id": "q11-c58-20-a",
+     "text": "Yangi qöl mahoratini"
+    },
+    {
+     "id": "q11-c58-20-b",
+     "text": "Yangi tanişining ismini"
+    },
+    {
+     "id": "q11-c58-20-c",
+     "text": "Kundalik voqealarni"
+    },
+    {
+     "id": "q11-c58-20-d",
+     "text": "Yangi telefon raqamini uzoq eslaşni"
+    }
+   ],
+   "answerOptionId": "q11-c58-20-a",
+   "explanation": "Könikma xotirasi gippokampga boğliq emas; deklarativ xotira esa boğliq.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch58",
+    "topicId": "11",
+    "blockId": "ch58-o121",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c59-01",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch59",
-   "stem": "Limbik tizimning markazi qaysi tuzilma?",
+   "stem": "Örta miya bilan oraliq miya çegarasi qattiq siqilsa, nima böladi?",
    "options": [
     {
      "id": "q11-c59-01-a",
-     "text": "Bazal gangliylar"
+     "text": "Afaziya"
     },
     {
      "id": "q11-c59-01-b",
-     "text": "Talamus"
+     "text": "Uyqusizlik"
     },
     {
      "id": "q11-c59-01-c",
-     "text": "Gipotalamus"
+     "text": "Koma"
     },
     {
      "id": "q11-c59-01-d",
-     "text": "Miyaça"
+     "text": "Faqat köruv ötkirligi pasayadi"
     }
    ],
    "answerOptionId": "q11-c59-01-c",
-   "explanation": "Hissiy xulq-atvor va motivatsiyani limbik tizim belgilaydi; uning markazi gipotalamus.",
+   "explanation": "Yarimşarlar miya ustunining faollaştiruvçi signalisiz işlay olmaydi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch59",
     "topicId": "11",
-    "blockId": "ch59-u1",
-    "printedPage": 696,
-    "pdfPage": 701,
-    "basis": "summary_uz"
+    "blockId": "ch59-o4",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c59-02",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch59",
-   "stem": "Locus ceruleus qaysi neyromediatorni işlab çiqaradi?",
+   "stem": "Retikulyar faollaştiruvçi sohaning yuqoriga boruvçi signali asosan qaysi tuzilma orqali ötadi?",
    "options": [
     {
      "id": "q11-c59-02-a",
-     "text": "Atsetilxolin"
+     "text": "Gipofiz"
     },
     {
      "id": "q11-c59-02-b",
-     "text": "Norepinefrin"
+     "text": "Talamus"
     },
     {
      "id": "q11-c59-02-c",
-     "text": "Dopamin"
+     "text": "Miyaça"
     },
     {
      "id": "q11-c59-02-d",
-     "text": "Serotonin"
+     "text": "Qizil yadro"
     }
    ],
    "answerOptionId": "q11-c59-02-b",
-   "explanation": "Locus ceruleus norepinefrin işlab çiqaradi; substantia nigra — dopamin; raphe yadrolari — serotonin.",
-   "difficulty": "medium",
+   "explanation": "Talamusdan signal butun qobiqqa tarqaladi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch59",
     "topicId": "11",
-    "blockId": "ch59-u8",
-    "printedPage": 696,
-    "pdfPage": 701,
-    "basis": "summary_uz"
+    "blockId": "ch59-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c59-03",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch59",
-   "stem": "Substantia nigra dopaminni qayerga yuboradi?",
+   "stem": "Nega miya ustuni uçlik nervi kirişidan pastda kesilganda koma bölmaydi?",
    "options": [
     {
      "id": "q11-c59-03-a",
-     "text": "Miyaçaga"
+     "text": "Orqa miya signallari saqlanadi"
     },
     {
      "id": "q11-c59-03-b",
-     "text": "Orqa miyaga"
+     "text": "Miyaça uni almaştiradi"
     },
     {
      "id": "q11-c59-03-c",
-     "text": "Kaudat va putamenga"
+     "text": "Yuz va oğizdan sezgi signallari faollaştiruvçi sohaga kelib turadi"
     },
     {
      "id": "q11-c59-03-d",
-     "text": "Gipofizga"
+     "text": "Gipotalamus gormon çiqaradi"
     }
    ],
    "answerOptionId": "q11-c59-03-c",
-   "explanation": "Substantia nigra dopaminni kaudat va putamenga yuboradi va u yerda u tormozlovçi ta’sir qiladi.",
-   "difficulty": "medium",
+   "explanation": "Faollaştiruvçi soha darajasi köp jihatdan kelayotgan sezgi signallariga boğliq.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch59",
     "topicId": "11",
-    "blockId": "ch59-u8",
-    "printedPage": 696,
-    "pdfPage": 701,
-    "basis": "summary_uz"
+    "blockId": "ch59-o13",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c59-04",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch59",
-   "stem": "Miya ustuni V nerv kirişidan yuqorida kesilsa nima böladi?",
+   "stem": "Kök doğ qaysi mediatorni tarqatadi?",
    "options": [
     {
      "id": "q11-c59-04-a",
-     "text": "Faqat oğriq sezgisi yöqoladi"
+     "text": "Glitsin"
     },
     {
      "id": "q11-c59-04-b",
-     "text": "Koma bölmaydi"
+     "text": "Serotonin"
     },
     {
      "id": "q11-c59-04-c",
-     "text": "Deyarli doimiy koma"
+     "text": "Noradrenalin"
     },
     {
      "id": "q11-c59-04-d",
-     "text": "Faqat uyqu köpayadi"
+     "text": "Dofamin"
     }
    ],
    "answerOptionId": "q11-c59-04-c",
-   "explanation": "Fasilitator soha faolligi periferik sezgi kirişiga, ayniqsa V nerv orqali kelgan signallarga boğliq.",
-   "difficulty": "hard",
+   "explanation": "Serotonin — tikuv yadrolaridan, dofamin — qora modda va ventral tegmental sohadan.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch59",
     "topicId": "11",
-    "blockId": "ch59-u3",
-    "printedPage": 696,
-    "pdfPage": 701,
-    "basis": "summary_uz"
+    "blockId": "ch59-o21",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-05",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Qobiqqa atsetilxolin yuboruvçi asosiy bazal oldingi miya yadrosi qaysi?",
+   "options": [
+    {
+     "id": "q11-c59-05-a",
+     "text": "Kök doğ"
+    },
+    {
+     "id": "q11-c59-05-b",
+     "text": "Tikuv yadrolari"
+    },
+    {
+     "id": "q11-c59-05-c",
+     "text": "Qora modda"
+    },
+    {
+     "id": "q11-c59-05-d",
+     "text": "Meynert bazal yadrosi"
+    }
+   ],
+   "answerOptionId": "q11-c59-05-d",
+   "explanation": "Uning neyronlari örganiş va xotirada muhim, Alsgeymerda kamayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o20",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-06",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Gippokampdan gipotalamusga boruvçi asosiy yöl qanday ataladi?",
+   "options": [
+    {
+     "id": "q11-c59-06-a",
+     "text": "Içki kapsula"
+    },
+    {
+     "id": "q11-c59-06-b",
+     "text": "Medial böylama tutam"
+    },
+    {
+     "id": "q11-c59-06-c",
+     "text": "Gumbaz (forniks)"
+    },
+    {
+     "id": "q11-c59-06-d",
+     "text": "Yoy tutami"
+    }
+   ],
+   "answerOptionId": "q11-c59-06-c",
+   "explanation": "Yoy tutami Vernike va Broka sohalarini boğlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-07",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Supraoptik yadro asosan qaysi gormonni hosil qiladi?",
+   "options": [
+    {
+     "id": "q11-c59-07-a",
+     "text": "Prolaktin"
+    },
+    {
+     "id": "q11-c59-07-b",
+     "text": "Insulin"
+    },
+    {
+     "id": "q11-c59-07-c",
+     "text": "Kortizol"
+    },
+    {
+     "id": "q11-c59-07-d",
+     "text": "Antidiuretik gormon"
+    }
+   ],
+   "answerOptionId": "q11-c59-07-d",
+   "explanation": "U buyrakda suvni saqlaydi; oksitotsinning köpi paraventrikulyar yadroda hosil böladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-08",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Tajriba hayvonida ventromedial yadrolar ikki tomonlama yemirildi. Nima kutiladi?",
+   "options": [
+    {
+     "id": "q11-c59-08-a",
+     "text": "Tinimsiz ovqatlaniş va semiriş"
+    },
+    {
+     "id": "q11-c59-08-b",
+     "text": "Ovqatdan butunlay voz keçiş"
+    },
+    {
+     "id": "q11-c59-08-c",
+     "text": "Doimiy uyqu"
+    },
+    {
+     "id": "q11-c59-08-d",
+     "text": "Suv içişdan töxtaş va yuvoşlik"
+    }
+   ],
+   "answerOptionId": "q11-c59-08-a",
+   "explanation": "Ventromedial soha — töyiniş markazi; lateral soha yemirilsa, aksinça oçlikdan ölişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-09",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Qon osmolyarligi oşganda gipotalamus qanday javob beradi?",
+   "options": [
+    {
+     "id": "q11-c59-09-a",
+     "text": "Faqat oksitotsin çiqaradi"
+    },
+    {
+     "id": "q11-c59-09-b",
+     "text": "Faqat yurak urişini sekinlaştiradi"
+    },
+    {
+     "id": "q11-c59-09-c",
+     "text": "Çanqoqni bosadi va ADG ni kamaytiradi"
+    },
+    {
+     "id": "q11-c59-09-d",
+     "text": "Çanqoqni uyğotadi va ADG çiqaradi"
+    }
+   ],
+   "answerOptionId": "q11-c59-09-d",
+   "explanation": "Suv içiş va buyrakda suvni saqlaş birga işlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o44",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-10",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Gipotalamus oldingi gipofizni qanday boşqaradi?",
+   "options": [
+    {
+     "id": "q11-c59-10-a",
+     "text": "Portal tomirlar orqali yetib boradigan rilizing va ingibirlovçi gormonlar bilan"
+    },
+    {
+     "id": "q11-c59-10-b",
+     "text": "Faqat akson orqali uzatilgan ADG bilan"
+    },
+    {
+     "id": "q11-c59-10-c",
+     "text": "Somatik nervlar bilan"
+    },
+    {
+     "id": "q11-c59-10-d",
+     "text": "Likvordagi glyukoza bilan"
+    }
+   ],
+   "answerOptionId": "q11-c59-10-a",
+   "explanation": "Orqa gipofizga esa gipotalamus neyronlarining aksonlari bevosita boradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o50",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-11",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Sutkalik ritmning boş soati qaysi tuzilmada joylaşgan?",
+   "options": [
+    {
+     "id": "q11-c59-11-a",
+     "text": "Supraoptik yadroda"
+    },
+    {
+     "id": "q11-c59-11-b",
+     "text": "Gippokampda"
+    },
+    {
+     "id": "q11-c59-11-c",
+     "text": "Suprakiazmatik yadroda"
+    },
+    {
+     "id": "q11-c59-11-d",
+     "text": "Qora moddada"
+    }
+   ],
+   "answerOptionId": "q11-c59-11-c",
+   "explanation": "U köruv nervlari kesişmasi ustida turadi va yoruğlikka moslaşadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o53",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-12",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Soat genlari halqasida PER va CRY oqsillari nima qiladi?",
+   "options": [
+    {
+     "id": "q11-c59-12-a",
+     "text": "CLOCK–BMAL1 ni doimiy kuçaytiradi"
+    },
+    {
+     "id": "q11-c59-12-b",
+     "text": "CLOCK–BMAL1 faolligini tormozlaydi"
+    },
+    {
+     "id": "q11-c59-12-c",
+     "text": "Tör pardada yoruğlikni sezadi"
+    },
+    {
+     "id": "q11-c59-12-d",
+     "text": "Melatoninni parçalaydi"
+    }
+   ],
+   "answerOptionId": "q11-c59-12-b",
+   "explanation": "Bu ≈24 soatlik manfiy qayta aloqa halqasi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o55",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-13",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Yoruğlik haqidagi signalni sutkalik soatga qaysi hujayralar yuboradi?",
+   "options": [
+    {
+     "id": "q11-c59-13-a",
+     "text": "Purkinye hujayralari"
+    },
+    {
+     "id": "q11-c59-13-b",
+     "text": "Melanopsinli gangliy hujayralari"
+    },
+    {
+     "id": "q11-c59-13-c",
+     "text": "Faqat kolbaçalar"
+    },
+    {
+     "id": "q11-c59-13-d",
+     "text": "Tukli hujayralar"
+    }
+   ],
+   "answerOptionId": "q11-c59-13-b",
+   "explanation": "Signal retinogipotalamik yöl orqali suprakiazmatik yadroga boradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o59",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-14",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Mukofot tizimida dofamin asosan qayerdan qayerga boradi?",
+   "options": [
+    {
+     "id": "q11-c59-14-a",
+     "text": "Kök doğdan miyaçaga"
+    },
+    {
+     "id": "q11-c59-14-b",
+     "text": "Ventral tegmental sohadan akkumbens yadrosiga"
+    },
+    {
+     "id": "q11-c59-14-c",
+     "text": "Gippokampdan köruv qobiğiga"
+    },
+    {
+     "id": "q11-c59-14-d",
+     "text": "Tikuv yadrolaridan orqa miyaga"
+    }
+   ],
+   "answerOptionId": "q11-c59-14-b",
+   "explanation": "Qaramlik moddalari aynan şu yölda dofaminni haddan ortiq oşiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o66",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-15",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Mukofot va jazo markazlari bir vaqtda qözğalsa, odatda nima böladi?",
+   "options": [
+    {
+     "id": "q11-c59-15-a",
+     "text": "Jazo ta’siri mukofotni bosadi"
+    },
+    {
+     "id": "q11-c59-15-b",
+     "text": "Ikkalasi ham öçadi"
+    },
+    {
+     "id": "q11-c59-15-c",
+     "text": "Uyqu boşlanadi"
+    },
+    {
+     "id": "q11-c59-15-d",
+     "text": "Mukofot doim ustun keladi"
+    }
+   ],
+   "answerOptionId": "q11-c59-15-a",
+   "explanation": "Qörquv zavqdan ustun kelişi himoya uçun foydali.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-16",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Normada ğazab javobini qaysi tuzilmalar tormozlab turadi?",
+   "options": [
+    {
+     "id": "q11-c59-16-a",
+     "text": "Periventrikulyar zona va suv yöli atrofi"
+    },
+    {
+     "id": "q11-c59-16-b",
+     "text": "Miyaça va qizil yadro"
+    },
+    {
+     "id": "q11-c59-16-c",
+     "text": "Ventromedial yadrolar, gippokamp va oldingi belboğ puştasi"
+    },
+    {
+     "id": "q11-c59-16-d",
+     "text": "Orqa miyaning orqa şoxlari"
+    }
+   ],
+   "answerOptionId": "q11-c59-16-c",
+   "explanation": "Oldingi belboğ puştasi yemirilsa, hayvon tez ğazablanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o72",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-17",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Mukofot ham, jazo ham bermagan takroriy stimulga miya qanday javob beradi?",
+   "options": [
+    {
+     "id": "q11-c59-17-a",
+     "text": "Doimiy xotiraga yozadi"
+    },
+    {
+     "id": "q11-c59-17-b",
+     "text": "Odatlanadi va e’tibor bermay qöyadi"
+    },
+    {
+     "id": "q11-c59-17-c",
+     "text": "Ğazab bilan javob beradi"
+    },
+    {
+     "id": "q11-c59-17-d",
+     "text": "Javobni tobora kuçaytiradi"
+    }
+   ],
+   "answerOptionId": "q11-c59-17-b",
+   "explanation": "Hissiy ahamiyati bor stimulda esa mustahkamlaniş yuz beradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o75",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-18",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Gippokamp nega köpinça epileptik xuruj manbai böladi?",
+   "options": [
+    {
+     "id": "q11-c59-18-a",
+     "text": "Unda qon aylanişi yöq"
+    },
+    {
+     "id": "q11-c59-18-b",
+     "text": "U umuman tormozlanmaydi, çunki sinapsi yöq"
+    },
+    {
+     "id": "q11-c59-18-c",
+     "text": "Uning qobiği sodda tuzilgan va oson qözğaluvçan"
+    },
+    {
+     "id": "q11-c59-18-d",
+     "text": "U miyaning eng katta qismi"
+    }
+   ],
+   "answerOptionId": "q11-c59-18-c",
+   "explanation": "Xuruj hid, tovuş yoki köruv gallyutsinatsiyalari bilan boşlanişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o84",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-19",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Bodomsimon tananing asosiy roli qaysi?",
+   "options": [
+    {
+     "id": "q11-c59-19-a",
+     "text": "Harakat tezligini hisoblaş"
+    },
+    {
+     "id": "q11-c59-19-b",
+     "text": "Likvor hosil qiliş"
+    },
+    {
+     "id": "q11-c59-19-c",
+     "text": "Nutq muşaklarini boşqariş"
+    },
+    {
+     "id": "q11-c59-19-d",
+     "text": "Vaziyatni hissiy baholab, mos xulqni tanlaş"
+    }
+   ],
+   "answerOptionId": "q11-c59-19-d",
+   "explanation": "Ayniqsa qörquvni örganişda muhim.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o86",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c59-20",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch59",
+   "stem": "Gerpes ensefalitidan keyin bemor hamma buyumni oğziga soladi, heç narsadan qörqmaydi, jinsiy xulqi tormozsiz. Qaysi soha zararlangan?",
+   "options": [
+    {
+     "id": "q11-c59-20-a",
+     "text": "Miyaça vermisi"
+    },
+    {
+     "id": "q11-c59-20-b",
+     "text": "Faqat çap Broka sohasi"
+    },
+    {
+     "id": "q11-c59-20-c",
+     "text": "Ikkala çakka bölagining oldingi qismi, jumladan bodomsimon tana"
+    },
+    {
+     "id": "q11-c59-20-d",
+     "text": "Ikkala ensa bölagi"
+    }
+   ],
+   "answerOptionId": "q11-c59-20-c",
+   "explanation": "Bu Kluver–Bucy sindromi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch59",
+    "topicId": "11",
+    "blockId": "ch59-o92",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c60-01",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch60",
-   "stem": "REM uyqusi yoş kattalarda uyqu vaqtining taxminan qança qismini egallaydi?",
+   "stem": "Uyqu komadan asosan nimasi bilan farq qiladi?",
    "options": [
     {
      "id": "q11-c60-01-a",
-     "text": "~50%"
+     "text": "Uyquda miya elektr faolligi yöq"
     },
     {
      "id": "q11-c60-01-b",
-     "text": "~25%"
+     "text": "Uyqudagi odamni stimul bilan uyğotiş mumkin"
     },
     {
      "id": "q11-c60-01-c",
-     "text": "~5%"
+     "text": "Uyquda yurak urmaydi"
     },
     {
      "id": "q11-c60-01-d",
-     "text": "~75%"
+     "text": "Komada EEG doimo normal"
     }
    ],
    "answerOptionId": "q11-c60-01-b",
-   "explanation": "REM epizodlari 5–30 daqiqa davom etadi va har ~90 daqiqada takrorlanadi.",
-   "difficulty": "medium",
+   "explanation": "Koma — uyğotib bölmaydigan huşsizlik.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch60",
     "topicId": "11",
-    "blockId": "ch60-u6",
-    "printedPage": 708,
-    "pdfPage": 713,
-    "basis": "summary_uz"
+    "blockId": "ch60-o4",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c60-02",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch60",
-   "stem": "REM uyqusiga xos belgi qaysi?",
+   "stem": "Yoş katta odam uyqusining taxminan neça foizini REM uyqu taşkil qiladi?",
    "options": [
     {
      "id": "q11-c60-02-a",
-     "text": "Muşak tonusi keskin pasayadi, közlar tez harakatlanadi, EEG uyğoqlikka öxşaydi"
+     "text": "25 %"
     },
     {
      "id": "q11-c60-02-b",
-     "text": "Qon bosimi va metabolizm 30% pasayadi, tuş bölmaydi"
+     "text": "5 %"
     },
     {
      "id": "q11-c60-02-c",
-     "text": "Miya faolligi töliq töxtaydi"
+     "text": "75 %"
     },
     {
      "id": "q11-c60-02-d",
-     "text": "Muşak tonusi oşadi"
+     "text": "50 %"
     }
    ],
    "answerOptionId": "q11-c60-02-a",
-   "explanation": "REM — \"paradoksal\" uyqu: miya juda faol, lekin orqa miya motor sohalari kuçli tormozlanadi.",
-   "difficulty": "medium",
+   "explanation": "REM ≈25 %, har ≈90 daqiqada takrorlanadi; çaqaloqda ≈50 %.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch60",
     "topicId": "11",
-    "blockId": "ch60-u6",
-    "printedPage": 708,
-    "pdfPage": 713,
-    "basis": "summary_uz"
+    "blockId": "ch60-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c60-03",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch60",
-   "stem": "Uyqu va komaning asosiy farqi nima?",
+   "stem": "REM uyqu nega \"paradoksal\" deb ataladi?",
    "options": [
     {
      "id": "q11-c60-03-a",
-     "text": "Farqi yöq"
+     "text": "Muşak tonusi eng yuqori böladi"
     },
     {
      "id": "q11-c60-03-b",
-     "text": "Komada tuş köriladi"
+     "text": "Odam közi oçiq uxlaydi"
     },
     {
      "id": "q11-c60-03-c",
-     "text": "Uyquda miya işlamaydi"
+     "text": "Yurak butunlay töxtaydi"
     },
     {
      "id": "q11-c60-03-d",
-     "text": "Uyqudan stimul bilan uyğotiş mumkin, komadan — yöq"
+     "text": "Miya deyarli uyğoqdek faol, odam esa çuqur uxlaydi"
     }
    ],
    "answerOptionId": "q11-c60-03-d",
-   "explanation": "Uyqu — uyğotiş mumkin bölgan huşsizlik; koma — uyğotib bölmaydigan huşsizlik.",
-   "difficulty": "easy",
+   "explanation": "EEG tez va past, muşak tonusi esa deyarli yöq.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch60",
     "topicId": "11",
-    "blockId": "ch60-u2",
-    "printedPage": 708,
-    "pdfPage": 713,
-    "basis": "summary_uz"
+    "blockId": "ch60-o11",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c60-04",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch60",
-   "stem": "Qaysi tuzilma stimulyatsiyasi eng yaqqol uyqu çaqiradi?",
+   "stem": "EEG da uyqu urçuqlari va K-komplekslar körindi. Qaysi bosqiç?",
    "options": [
     {
      "id": "q11-c60-04-a",
-     "text": "Locus ceruleus"
+     "text": "N1"
     },
     {
      "id": "q11-c60-04-b",
-     "text": "Substantia nigra"
+     "text": "N3"
     },
     {
      "id": "q11-c60-04-c",
-     "text": "Raphe yadrolari"
+     "text": "N2"
     },
     {
      "id": "q11-c60-04-d",
-     "text": "Motor pöstloq"
+     "text": "REM"
     }
    ],
    "answerOptionId": "q11-c60-04-c",
-   "explanation": "Raphe yadrolari köprik pastki yarmi va uzunçoq miyaning örta çiziğida joylaşgan; uyqu faol tormozlaniş jarayoni.",
-   "difficulty": "hard",
+   "explanation": "N3 uçun katta delta tölqinlar xos.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch60",
     "topicId": "11",
-    "blockId": "ch60-u13",
-    "printedPage": 708,
-    "pdfPage": 713,
-    "basis": "summary_uz"
+    "blockId": "ch60-o18",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-05",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Köprik örtasidan kesilganda oldingi miyaning uxlamay qolişi nimani körsatadi?",
+   "options": [
+    {
+     "id": "q11-c60-05-a",
+     "text": "Uyqu pastki markazlar faol tormozlaydigan jarayon ekanini"
+    },
+    {
+     "id": "q11-c60-05-b",
+     "text": "Orqa miya uyquni boşqarişini"
+    },
+    {
+     "id": "q11-c60-05-c",
+     "text": "Qobiq uyquga aloqasiz ekanini"
+    },
+    {
+     "id": "q11-c60-05-d",
+     "text": "Uyqu faqat çarçoq natijasi ekanini"
+    }
+   ],
+   "answerOptionId": "q11-c60-05-a",
+   "explanation": "Kesişdan pastda uyquni çaqiruvçi soha qolib ketgan.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-06",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Ventrolateral preoptik yadro uyquni qanday çaqiradi?",
+   "options": [
+    {
+     "id": "q11-c60-06-a",
+     "text": "Uyğotuvçi markazlarni GAMK bilan tormozlab"
+    },
+    {
+     "id": "q11-c60-06-b",
+     "text": "Qobiqni glutamat bilan qözğatib"
+    },
+    {
+     "id": "q11-c60-06-c",
+     "text": "Muşak tonusini oşirib"
+    },
+    {
+     "id": "q11-c60-06-d",
+     "text": "Oreksin çiqarib"
+    }
+   ],
+   "answerOptionId": "q11-c60-06-a",
+   "explanation": "U kök doğ, tikuv va tuberomammillyar yadrolarni öçiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o28",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-07",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Kofein uyquni qanday qoçiradi?",
+   "options": [
+    {
+     "id": "q11-c60-07-a",
+     "text": "Melatoninni köpaytirib"
+    },
+    {
+     "id": "q11-c60-07-b",
+     "text": "Oreksinni parçalab"
+    },
+    {
+     "id": "q11-c60-07-c",
+     "text": "GAMK ajralişini oşirib"
+    },
+    {
+     "id": "q11-c60-07-d",
+     "text": "Adenozin retseptorlarini bloklab"
+    }
+   ],
+   "answerOptionId": "q11-c60-07-d",
+   "explanation": "Adenozin yiğiladi, lekin miya uni vaqtinça sezmaydi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-08",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Bemor kunduzi birdan uxlab qoladi, kulganda tizzalari böşaşib yiqiladi. Qaysi modda yetişmaydi?",
+   "options": [
+    {
+     "id": "q11-c60-08-a",
+     "text": "Adrenalin"
+    },
+    {
+     "id": "q11-c60-08-b",
+     "text": "Atsetilxolinesteraza"
+    },
+    {
+     "id": "q11-c60-08-c",
+     "text": "Insulin"
+    },
+    {
+     "id": "q11-c60-08-d",
+     "text": "Oreksin"
+    }
+   ],
+   "answerOptionId": "q11-c60-08-d",
+   "explanation": "Bu narkolepsiya va katapleksiya.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o40",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-09",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "EEG asosan nimani yozadi?",
+   "options": [
+    {
+     "id": "q11-c60-09-a",
+     "text": "Bitta neyronning harakat potensialini"
+    },
+    {
+     "id": "q11-c60-09-b",
+     "text": "Köplab piramida hujayralarining postsinaptik potensiallari yiğindisini"
+    },
+    {
+     "id": "q11-c60-09-c",
+     "text": "Miya qon oqimini"
+    },
+    {
+     "id": "q11-c60-09-d",
+     "text": "Boş muşaklarining qisqarişini"
+    }
+   ],
+   "answerOptionId": "q11-c60-09-b",
+   "explanation": "Alohida neyron signali boş suyagidan ötib qayd etiliş uçun juda kuçsiz.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-10",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Uyğoq, tinç, közi yumuq kattada qaysi tölqin ustun?",
+   "options": [
+    {
+     "id": "q11-c60-10-a",
+     "text": "Delta"
+    },
+    {
+     "id": "q11-c60-10-b",
+     "text": "Alfa"
+    },
+    {
+     "id": "q11-c60-10-c",
+     "text": "Beta"
+    },
+    {
+     "id": "q11-c60-10-d",
+     "text": "Teta"
+    }
+   ],
+   "answerOptionId": "q11-c60-10-b",
+   "explanation": "Alfa — 8–13 Hz, ensa sohasida eng kuçli.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o50",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-11",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Köz oçilganda EEG tölqinlari nega pasayadi?",
+   "options": [
+    {
+     "id": "q11-c60-11-a",
+     "text": "Neyronlar sinxronligi yöqolib, signallar bir-birini yöqqa çiqaradi"
+    },
+    {
+     "id": "q11-c60-11-b",
+     "text": "Elektrod uziladi"
+    },
+    {
+     "id": "q11-c60-11-c",
+     "text": "Neyronlar kamayadi"
+    },
+    {
+     "id": "q11-c60-11-d",
+     "text": "Miya faolligi töxtaydi"
+    }
+   ],
+   "answerOptionId": "q11-c60-11-a",
+   "explanation": "Balandlik faollik miqdorini emas, sinxronlikni körsatadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-12",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Qobiq talamusdan uzilsa, qaysi tölqin yöqoladi?",
+   "options": [
+    {
+     "id": "q11-c60-12-a",
+     "text": "Delta"
+    },
+    {
+     "id": "q11-c60-12-b",
+     "text": "Heç qaysisi"
+    },
+    {
+     "id": "q11-c60-12-c",
+     "text": "Hammasi"
+    },
+    {
+     "id": "q11-c60-12-d",
+     "text": "Alfa"
+    }
+   ],
+   "answerOptionId": "q11-c60-12-d",
+   "explanation": "Alfa talamokortikal halqa tebranişi; delta qobiqning özida hosil böla oladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o54",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-13",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Epilepsiyaning umumiy asosiy mexanizmi qaysi?",
+   "options": [
+    {
+     "id": "q11-c60-13-a",
+     "text": "Dofamin yetişmasligi"
+    },
+    {
+     "id": "q11-c60-13-b",
+     "text": "Likvor köpayişi"
+    },
+    {
+     "id": "q11-c60-13-c",
+     "text": "Miyelin parçalanişi"
+    },
+    {
+     "id": "q11-c60-13-d",
+     "text": "Qözğaliş va tormozlaniş muvozanatining qözğaliş foydasiga buzilişi"
+    }
+   ],
+   "answerOptionId": "q11-c60-13-d",
+   "explanation": "Glutamat ta’siri kuçli yoki GAMK ta’siri kuçsiz böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o61",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-14",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Tirişiş barmoqdan boşlanib, qölga, keyin yuzga tarqaldi. Huş saqlangan. Bu nima?",
+   "options": [
+    {
+     "id": "q11-c60-14-a",
+     "text": "Narkolepsiya"
+    },
+    {
+     "id": "q11-c60-14-b",
+     "text": "Boşidanoq generalizatsiyalangan tonik-klonik tutqanoq"
+    },
+    {
+     "id": "q11-c60-14-c",
+     "text": "Absans"
+    },
+    {
+     "id": "q11-c60-14-d",
+     "text": "Harakat qobiğidan boşlangan fokal tutqanoq"
+    }
+   ],
+   "answerOptionId": "q11-c60-14-d",
+   "explanation": "Razryad harakat qobiği xaritasi böylab tarqaladi — Jekson yurişi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o65",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-15",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "8 yoşli bola kuniga önlab marta 10 soniyaga \"qotib qoladi\". EEG da nima kutiladi?",
+   "options": [
+    {
+     "id": "q11-c60-15-a",
+     "text": "Faqat alfa tölqin"
+    },
+    {
+     "id": "q11-c60-15-b",
+     "text": "Uyqu urçuqlari"
+    },
+    {
+     "id": "q11-c60-15-c",
+     "text": "3 Hz çöqqi–tölqin"
+    },
+    {
+     "id": "q11-c60-15-d",
+     "text": "Töliq sukut"
+    }
+   ],
+   "answerOptionId": "q11-c60-15-c",
+   "explanation": "Bu absans; talamokortikal halqaning ritmik tebranişi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o74",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-16",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Tonik-klonik tutqanoqda qaysi yordam töğri?",
+   "options": [
+    {
+     "id": "q11-c60-16-a",
+     "text": "Oğziga qoşiq soliş"
+    },
+    {
+     "id": "q11-c60-16-b",
+     "text": "Darhol suv içiriş"
+    },
+    {
+     "id": "q11-c60-16-c",
+     "text": "Qöl-oyoğini kuç bilan bosiş"
+    },
+    {
+     "id": "q11-c60-16-d",
+     "text": "Yonboş yotqiziş va boşni himoya qiliş"
+    }
+   ],
+   "answerOptionId": "q11-c60-16-d",
+   "explanation": "5 daqiqadan oşsa yoki takrorlansa — tez yordam çaqiriladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o77",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-17",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Etosuksimid absansda qaysi kanalni bloklaydi?",
+   "options": [
+    {
+     "id": "q11-c60-17-a",
+     "text": "Cl⁻ kanalini"
+    },
+    {
+     "id": "q11-c60-17-b",
+     "text": "K⁺ kanalini"
+    },
+    {
+     "id": "q11-c60-17-c",
+     "text": "T-tipli Ca²⁺ kanalini"
+    },
+    {
+     "id": "q11-c60-17-d",
+     "text": "Akvaporinni"
+    }
+   ],
+   "answerOptionId": "q11-c60-17-c",
+   "explanation": "Bu kanallar talamusning ritmik tebranişida qatnaşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-18",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Antidepressantlar sinapsda mediatorni tez oşiradi, kayfiyat esa haftalarda yaxşilanadi. Bu nimani anglatadi?",
+   "options": [
+    {
+     "id": "q11-c60-18-a",
+     "text": "Dori miyaga heç qaçon yetmaydi"
+    },
+    {
+     "id": "q11-c60-18-b",
+     "text": "Ta’sir retseptor va sinapslarning sekin moslaşuviga boğliq"
+    },
+    {
+     "id": "q11-c60-18-c",
+     "text": "Serotonin qonda parçalanmaydi"
+    },
+    {
+     "id": "q11-c60-18-d",
+     "text": "Dori faqat platsebo"
+    }
+   ],
+   "answerOptionId": "q11-c60-18-b",
+   "explanation": "Demak, depressiya faqat \"mediator kamligi\" emas.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o88",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-19",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Köp antipsixotik dorilarning umumiy ta’siri nima?",
+   "options": [
+    {
+     "id": "q11-c60-19-a",
+     "text": "NMDA ni kuçaytiriş"
+    },
+    {
+     "id": "q11-c60-19-b",
+     "text": "GAMK ni kamaytiriş"
+    },
+    {
+     "id": "q11-c60-19-c",
+     "text": "Dofamin sintezini oşiriş"
+    },
+    {
+     "id": "q11-c60-19-d",
+     "text": "D2 dofamin retseptorlarini bloklaş"
+    }
+   ],
+   "answerOptionId": "q11-c60-19-d",
+   "explanation": "Bu mezolimbik yölda dofamin ortiqça degan farazga mos.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o94",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c60-20",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch60",
+   "stem": "Alsgeymer kasalligiga xos hujayra taşqarisidagi tuzilma qaysi?",
+   "options": [
+    {
+     "id": "q11-c60-20-a",
+     "text": "Miyelin qobiği"
+    },
+    {
+     "id": "q11-c60-20-b",
+     "text": "β-amiloid plaklari"
+    },
+    {
+     "id": "q11-c60-20-c",
+     "text": "Lipofussin"
+    },
+    {
+     "id": "q11-c60-20-d",
+     "text": "Glikogen donaçalari"
+    }
+   ],
+   "answerOptionId": "q11-c60-20-b",
+   "explanation": "Neyron içida esa tau oqsili tugunlari yiğiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch60",
+    "topicId": "11",
+    "blockId": "ch60-o100",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c61-01",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch61",
-   "stem": "Simpatik tolalar orqa miyaning qaysi segmentlaridan çiqadi?",
+   "stem": "Parasimpatik tolalar markaziy nerv tizimidan qayerdan çiqadi?",
    "options": [
     {
      "id": "q11-c61-01-a",
-     "text": "C1–C8"
+     "text": "T1–L2 segmentlaridan"
     },
     {
      "id": "q11-c61-01-b",
-     "text": "S2–S4"
+     "text": "Faqat böyin segmentlaridan"
     },
     {
      "id": "q11-c61-01-c",
-     "text": "T1–L2"
+     "text": "III, VII, IX, X boş miya nervlari va S2–S4 dan"
     },
     {
      "id": "q11-c61-01-d",
-     "text": "Faqat kranial nervlardan"
+     "text": "Faqat adaşgan nervdan"
     }
    ],
    "answerOptionId": "q11-c61-01-c",
-   "explanation": "Simpatik tolalar T1–L2, parasimpatik tolalar esa III, VII, IX, X kranial nervlar va S2–S3 dan çiqadi.",
-   "difficulty": "medium",
+   "explanation": "T1–L2 — simpatik bölim çiqişi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch61",
     "topicId": "11",
-    "blockId": "ch61-u4",
-    "printedPage": 718,
-    "pdfPage": 723,
-    "basis": "summary_uz"
+    "blockId": "ch61-o10",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c61-02",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch61",
-   "stem": "Buyrak usti bezi mağzining simpatik innervatsiyasining öziga xosligi nima?",
+   "stem": "Vegetativ efferent yöl skelet muşagiga boruvçi yöldan nimasi bilan farq qiladi?",
    "options": [
     {
      "id": "q11-c61-02-a",
-     "text": "Postganglionar tolalar orqali innervatsiyalanadi"
+     "text": "Ixtiyoriy boşqariladi"
     },
     {
      "id": "q11-c61-02-b",
-     "text": "Unga faqat parasimpatik tolalar boradi"
+     "text": "Faqat bitta neyrondan iborat"
     },
     {
      "id": "q11-c61-02-c",
-     "text": "U innervatsiyaga ega emas"
+     "text": "Doimo noradrenalin işlatadi"
     },
     {
      "id": "q11-c61-02-d",
-     "text": "Preganglionar tolalar sinapssiz töğridan-töğri mağizga boradi"
+     "text": "Ikki neyrondan iborat va tugunda sinaps bor"
     }
    ],
    "answerOptionId": "q11-c61-02-d",
-   "explanation": "Mağiz hujayralari özgargan postganglionar neyronlar bölib, qonga epinefrin va norepinefrin ajratadi.",
-   "difficulty": "medium",
+   "explanation": "Preganglionar va postganglionar neyron tugunda ulanadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch61",
     "topicId": "11",
-    "blockId": "ch61-u4",
-    "printedPage": 718,
-    "pdfPage": 723,
-    "basis": "summary_uz"
+    "blockId": "ch61-o7",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c61-03",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch61",
-   "stem": "Parasimpatik tolalarning eng köp qismi qaysi nerv orqali boradi?",
+   "stem": "Kulrang tutaştiruvçi şoxdan qanday tolalar ötadi?",
    "options": [
     {
      "id": "q11-c61-03-a",
-     "text": "Yuz nervi (VII)"
+     "text": "Muşakka boruvçi α motoneyron tolalari"
     },
     {
      "id": "q11-c61-03-b",
-     "text": "Sakral nervlar"
+     "text": "Oğriq sezuvçi tolalar"
     },
     {
      "id": "q11-c61-03-c",
-     "text": "Közni harakatlantiruvçi nerv (III)"
+     "text": "Preganglionar parasimpatik tolalar"
     },
     {
      "id": "q11-c61-03-d",
-     "text": "Adaşgan nerv (X)"
+     "text": "Teri tomirlari va ter bezlariga boruvçi postganglionar simpatik tolalar"
     }
    ],
    "answerOptionId": "q11-c61-03-d",
-   "explanation": "Parasimpatik tolalar III, VII, IX, X kranial nervlar va sakral nervlardan çiqadi; ularning asosiy qismi vagus orqali boradi.",
-   "difficulty": "easy",
+   "explanation": "Oq şoxdan esa miyelinli preganglionar simpatik tolalar kiradi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch61",
     "topicId": "11",
-    "blockId": "ch61-u6",
-    "printedPage": 718,
-    "pdfPage": 723,
-    "basis": "summary_uz"
+    "blockId": "ch61-o16",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c61-04",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch61",
-   "stem": "Avtonom nerv tizimi yurak urişini qançalik tez 2 baravar oşira oladi?",
+   "stem": "Buyrak usti bezi mağziga boruvçi simpatik tolaning öziga xosligi nimada?",
    "options": [
     {
      "id": "q11-c61-04-a",
-     "text": "1 soatda"
+     "text": "Parasimpatik tabiatli"
     },
     {
      "id": "q11-c61-04-b",
-     "text": "1–2 daqiqada"
+     "text": "Yölda ikki tugunda sinaps qiladi"
     },
     {
      "id": "q11-c61-04-c",
-     "text": "1 kunda"
+     "text": "Noradrenalin bilan işlaydi"
     },
     {
      "id": "q11-c61-04-d",
-     "text": "3–5 soniyada"
+     "text": "Preganglionar tola sinapssiz mağizgaça boradi"
     }
    ],
    "answerOptionId": "q11-c61-04-d",
-   "explanation": "Avtonom tizim juda tez: 3–5 s da yurak urişini, 10–15 s da qon bosimini 2 baravar oşiradi.",
-   "difficulty": "medium",
+   "explanation": "Mağiz hujayralarining özi özgargan postganglionar neyronlardir.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch61",
     "topicId": "11",
-    "blockId": "ch61-u2",
-    "printedPage": 718,
-    "pdfPage": 723,
-    "basis": "summary_uz"
+    "blockId": "ch61-o20",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-05",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Parasimpatik tolalarning ≈75 % i qaysi nervda joylaşgan?",
+   "options": [
+    {
+     "id": "q11-c61-05-a",
+     "text": "Adaşgan nervda"
+    },
+    {
+     "id": "q11-c61-05-b",
+     "text": "Çanoq nervlarida"
+    },
+    {
+     "id": "q11-c61-05-c",
+     "text": "Yuz nervida"
+    },
+    {
+     "id": "q11-c61-05-d",
+     "text": "Til-halqum nervida"
+    }
+   ],
+   "answerOptionId": "q11-c61-05-a",
+   "explanation": "X nerv yurakdan yöğon içakning birinçi yarmigaça innervatsiya qiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-06",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Ter bezlariga boruvçi simpatik postganglionar tolalar qaysi mediatorni çiqaradi?",
+   "options": [
+    {
+     "id": "q11-c61-06-a",
+     "text": "Dofamin"
+    },
+    {
+     "id": "q11-c61-06-b",
+     "text": "Adrenalin"
+    },
+    {
+     "id": "q11-c61-06-c",
+     "text": "Noradrenalin"
+    },
+    {
+     "id": "q11-c61-06-d",
+     "text": "Atsetilxolin"
+    }
+   ],
+   "answerOptionId": "q11-c61-06-d",
+   "explanation": "Şuning uçun atropin terlaşni kamaytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-07",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Sinapsdagi noradrenalinning katta qismi qanday yöqoladi?",
+   "options": [
+    {
+     "id": "q11-c61-07-a",
+     "text": "Nerv uçiga qayta yutilib"
+    },
+    {
+     "id": "q11-c61-07-b",
+     "text": "Muşakda oksidlanib"
+    },
+    {
+     "id": "q11-c61-07-c",
+     "text": "Atsetilxolinesteraza bilan parçalanib"
+    },
+    {
+     "id": "q11-c61-07-d",
+     "text": "Siydik bilan darhol çiqib"
+    }
+   ],
+   "answerOptionId": "q11-c61-07-a",
+   "explanation": "50–80 % qayta yutiladi; MAO va KOMT oz qismini parçalaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o38",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-08",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Vegetativ tugunlarda qaysi retseptor işlaydi?",
+   "options": [
+    {
+     "id": "q11-c61-08-a",
+     "text": "Nikotin"
+    },
+    {
+     "id": "q11-c61-08-b",
+     "text": "Muskarin M2"
+    },
+    {
+     "id": "q11-c61-08-c",
+     "text": "α₁"
+    },
+    {
+     "id": "q11-c61-08-d",
+     "text": "β₂"
+    }
+   ],
+   "answerOptionId": "q11-c61-08-a",
+   "explanation": "Ikkala bölimning barça tugunlarida atsetilxolin nikotin retseptorini oçadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-09",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Adaşgan nerv SA tugunni qanday sekinlaştiradi?",
+   "options": [
+    {
+     "id": "q11-c61-09-a",
+     "text": "Nikotin retseptorini bloklaydi"
+    },
+    {
+     "id": "q11-c61-09-b",
+     "text": "α₁ orqali Ca²⁺ ni oşiradi"
+    },
+    {
+     "id": "q11-c61-09-c",
+     "text": "β₁ orqali cAMP ni oşiradi"
+    },
+    {
+     "id": "q11-c61-09-d",
+     "text": "M2 orqali K⁺ kanalini oçib, hujayrani giperpolyarizatsiya qiladi"
+    }
+   ],
+   "answerOptionId": "q11-c61-09-d",
+   "explanation": "M2 Gi-oqsil orqali işlaydi va cAMP ni ham kamaytiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-10",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Bronxlarni kengaytiruvçi asosiy adrenergik retseptor qaysi?",
+   "options": [
+    {
+     "id": "q11-c61-10-a",
+     "text": "β₁"
+    },
+    {
+     "id": "q11-c61-10-b",
+     "text": "α₁"
+    },
+    {
+     "id": "q11-c61-10-c",
+     "text": "α₂"
+    },
+    {
+     "id": "q11-c61-10-d",
+     "text": "β₂"
+    }
+   ],
+   "answerOptionId": "q11-c61-10-d",
+   "explanation": "β₁ asosan yurakda; β₂ agonisti salbutamol astmada qöllanadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-11",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Köpçilik arteriolalar asosan qanday kengayadi?",
+   "options": [
+    {
+     "id": "q11-c61-11-a",
+     "text": "Adaşgan nerv kesilganda"
+    },
+    {
+     "id": "q11-c61-11-b",
+     "text": "α₁ qözğalganda"
+    },
+    {
+     "id": "q11-c61-11-c",
+     "text": "Simpatik tonus kamayganda"
+    },
+    {
+     "id": "q11-c61-11-d",
+     "text": "Parasimpatik tonus oşganda"
+    }
+   ],
+   "answerOptionId": "q11-c61-11-c",
+   "explanation": "Köpçilik tomirlarda parasimpatik innervatsiya yöq.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o62",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-12",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Bemorning öng qoraçiği toraygan, qovoği biroz osilgan, yuzining şu tomoni terlamaydi. Qaysi yöl uzilgan?",
+   "options": [
+    {
+     "id": "q11-c61-12-a",
+     "text": "Öng yuz nervi"
+    },
+    {
+     "id": "q11-c61-12-b",
+     "text": "Öng III nerv"
+    },
+    {
+     "id": "q11-c61-12-c",
+     "text": "Çap adaşgan nerv"
+    },
+    {
+     "id": "q11-c61-12-d",
+     "text": "Öng boş simpatik yöli"
+    }
+   ],
+   "answerOptionId": "q11-c61-12-d",
+   "explanation": "Horner sindromi: mioz, ptoz, angidroz.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-13",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Feoxromotsitomada nega avval α-blokator beriladi?",
+   "options": [
+    {
+     "id": "q11-c61-13-a",
+     "text": "α-blokator glyukozani oşiradi"
+    },
+    {
+     "id": "q11-c61-13-b",
+     "text": "α-blokator osmani eritadi"
+    },
+    {
+     "id": "q11-c61-13-c",
+     "text": "β-blokator birinçi berilsa, α torayişi qarşisiz qolib, bosim keskin oşadi"
+    },
+    {
+     "id": "q11-c61-13-d",
+     "text": "β-blokator umuman ta’sir qilmaydi"
+    }
+   ],
+   "answerOptionId": "q11-c61-13-c",
+   "explanation": "β₂ orqali kengayiş öçsa, faqat α₁ torayişi qoladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o75",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-14",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Mağiz gormonlari ta’siri simpatik nerv ta’siridan nimasi bilan farq qiladi?",
+   "options": [
+    {
+     "id": "q11-c61-14-a",
+     "text": "Butunlay teskari böladi"
+    },
+    {
+     "id": "q11-c61-14-b",
+     "text": "Bir neça millisoniya davom etadi"
+    },
+    {
+     "id": "q11-c61-14-c",
+     "text": "Faqat yurakka ta’sir qiladi"
+    },
+    {
+     "id": "q11-c61-14-d",
+     "text": "5–10 barobar uzoqroq davom etadi"
+    }
+   ],
+   "answerOptionId": "q11-c61-14-d",
+   "explanation": "Gormonlar qondan sekin yöqoladi; ular nerv bormagan hujayralarga ham yetadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o70",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-15",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Vegetativ tonusning asosiy foydasi nima?",
+   "options": [
+    {
+     "id": "q11-c61-15-a",
+     "text": "A’zo nervsiz işlaydi"
+    },
+    {
+     "id": "q11-c61-15-b",
+     "text": "Bitta nerv a’zo faolligini ham oşira, ham kamaytira oladi"
+    },
+    {
+     "id": "q11-c61-15-c",
+     "text": "Retseptorlar kamayadi"
+    },
+    {
+     "id": "q11-c61-15-d",
+     "text": "Mediator sarflanmaydi"
+    }
+   ],
+   "answerOptionId": "q11-c61-15-b",
+   "explanation": "Masalan, simpatik tonus kuçaysa tomir torayadi, susaysa kengayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o78",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-16",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Denervatsiyadan keyin a’zo noradrenalinga nega kuçliroq javob beradi?",
+   "options": [
+    {
+     "id": "q11-c61-16-a",
+     "text": "Retseptorlar yöqoladi"
+    },
+    {
+     "id": "q11-c61-16-b",
+     "text": "Tomirlar soni kamayadi"
+    },
+    {
+     "id": "q11-c61-16-c",
+     "text": "Noradrenalin köproq sintezlanadi"
+    },
+    {
+     "id": "q11-c61-16-d",
+     "text": "Retseptorlar soni köpayadi"
+    }
+   ],
+   "answerOptionId": "q11-c61-16-d",
+   "explanation": "Signal kelmagaç, hujayra yuzasida retseptorlar yuqoriga regulyatsiyalanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o84",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-17",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "\"Kuraş yoki qoçiş\" javobida qaysi özgariş kuzatiladi?",
+   "options": [
+    {
+     "id": "q11-c61-17-a",
+     "text": "Işlayotgan muşakka qon oqimi oşadi"
+    },
+    {
+     "id": "q11-c61-17-b",
+     "text": "Qonda glyukoza kamayadi"
+    },
+    {
+     "id": "q11-c61-17-c",
+     "text": "Içak peristaltikasi tezlaşadi"
+    },
+    {
+     "id": "q11-c61-17-d",
+     "text": "Qoraçiq torayadi"
+    }
+   ],
+   "answerOptionId": "q11-c61-17-a",
+   "explanation": "Qon içak va buyrakdan muşakka buriladi, glyukoza oşadi, qoraçiq kengayadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o99",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-18",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Miya ustuni uzunçoq miyadan darhol pastda kesilsa, arterial bosim nega keskin tuşadi?",
+   "options": [
+    {
+     "id": "q11-c61-18-a",
+     "text": "Adaşgan nerv haddan ortiq faollaşadi"
+    },
+    {
+     "id": "q11-c61-18-b",
+     "text": "Vazomotor markaz orqa miyadagi simpatik neyronlardan uziladi"
+    },
+    {
+     "id": "q11-c61-18-c",
+     "text": "Yurak butunlay denervatsiyalanadi"
+    },
+    {
+     "id": "q11-c61-18-d",
+     "text": "Buyrak usti bezi olib taşlanadi"
+    }
+   ],
+   "answerOptionId": "q11-c61-18-b",
+   "explanation": "Tomir tonusini saqlovçi pastga tuşuvçi signal yöqoladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o104",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-19",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Atropin qanday ta’sir beradi?",
+   "options": [
+    {
+     "id": "q11-c61-19-a",
+     "text": "Yurak tezlaşadi, oğiz quriydi, qoraçiq kengayadi"
+    },
+    {
+     "id": "q11-c61-19-b",
+     "text": "Qoraçiq torayadi, içak tezlaşadi"
+    },
+    {
+     "id": "q11-c61-19-c",
+     "text": "Yurak sekinlaşadi, sölak köpayadi"
+    },
+    {
+     "id": "q11-c61-19-d",
+     "text": "Bronx torayadi, ter köpayadi"
+    }
+   ],
+   "answerOptionId": "q11-c61-19-a",
+   "explanation": "Atropin muskarin retseptorlarini tösadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c61-20",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch61",
+   "stem": "Insektitsid bilan zaharlangan bemorda sölak oqişi, mioz, bronx spazmi va muşak kuçsizligi bor. Mexanizm qaysi?",
+   "options": [
+    {
+     "id": "q11-c61-20-a",
+     "text": "Noradrenalin qayta yutilişi tösilgan"
+    },
+    {
+     "id": "q11-c61-20-b",
+     "text": "Xolinesteraza tösilib, atsetilxolin yiğilgan"
+    },
+    {
+     "id": "q11-c61-20-c",
+     "text": "Muskarin retseptorlari bloklangan"
+    },
+    {
+     "id": "q11-c61-20-d",
+     "text": "Adrenalin yetişmaydi"
+    }
+   ],
+   "answerOptionId": "q11-c61-20-b",
+   "explanation": "Davo — nafasni ta’minlaş, atropin va pralidoksim.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch61",
+    "topicId": "11",
+    "blockId": "ch61-o115",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c62-01",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch62",
-   "stem": "Miya tinç holatda yurak çiqişining qança qismini oladi?",
+   "stem": "Miyaga qon oqimi birdan töxtasa, odam qança vaqtda huşdan ketadi?",
    "options": [
     {
      "id": "q11-c62-01-a",
-     "text": "~15%"
+     "text": "5–10 soniyada"
     },
     {
      "id": "q11-c62-01-b",
-     "text": "~5%"
+     "text": "1–2 soatda"
     },
     {
      "id": "q11-c62-01-c",
-     "text": "~2%"
+     "text": "5–10 daqiqada"
     },
     {
      "id": "q11-c62-01-d",
-     "text": "~50%"
+     "text": "30 daqiqada"
     }
    ],
    "answerOptionId": "q11-c62-01-a",
-   "explanation": "Miya tana vaznining 2% i, lekin yurak çiqişining 15% ini oladi (750–900 ml/min).",
-   "difficulty": "medium",
+   "explanation": "Miyada kislorod zaxirasi deyarli yöq.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch62",
     "topicId": "11",
-    "blockId": "ch62-u7",
-    "printedPage": 731,
-    "pdfPage": 736,
-    "basis": "summary_uz"
+    "blockId": "ch62-o1",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c62-02",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch62",
-   "stem": "Miyaga qon oqimi butunlay töxtasa, qança vaqtda huş yöqoladi?",
+   "stem": "Katta odam miyasining normal umumiy qon oqimi qança?",
    "options": [
     {
      "id": "q11-c62-02-a",
-     "text": "1 soatda"
+     "text": "5 l/daqiqa"
     },
     {
      "id": "q11-c62-02-b",
-     "text": "10 daqiqada"
+     "text": "2–3 l/daqiqa"
     },
     {
      "id": "q11-c62-02-c",
-     "text": "1–2 daqiqada"
+     "text": "50–65 ml/daqiqa"
     },
     {
      "id": "q11-c62-02-d",
-     "text": "5–10 soniyada"
+     "text": "750–900 ml/daqiqa"
     }
    ],
    "answerOptionId": "q11-c62-02-d",
-   "explanation": "O₂ yetmay metabolizm deyarli töxtaydi va 5–10 s da huş yöqoladi.",
-   "difficulty": "easy",
+   "explanation": "50–65 ml — bu 100 g töqimaga; butun miyaga yurak haydaşining ≈15 % i.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch62",
     "topicId": "11",
-    "blockId": "ch62-u2",
-    "printedPage": 731,
-    "pdfPage": 736,
-    "basis": "summary_uz"
+    "blockId": "ch62-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c62-03",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch62",
-   "stem": "Arterial PCO₂ 70% ortsa, miya qon oqimi qanday özgaradi?",
+   "stem": "CO₂ miya tomirlarini asosan nima orqali kengaytiradi?",
    "options": [
     {
      "id": "q11-c62-03-a",
-     "text": "10 baravar oşadi"
+     "text": "Adrenalin çiqarib"
     },
     {
      "id": "q11-c62-03-b",
-     "text": "Özgarmaydi"
+     "text": "Simpatik nervlarni qözğatib"
     },
     {
      "id": "q11-c62-03-c",
-     "text": "Taxminan 2 baravar oşadi"
+     "text": "H⁺ hosil bölişi orqali"
     },
     {
      "id": "q11-c62-03-d",
-     "text": "Yarmiga kamayadi"
+     "text": "Na⁺ kanallarini bloklab"
     }
    ],
    "answerOptionId": "q11-c62-03-c",
-   "explanation": "CO₂ karbonat kislotasi orqali H⁺ hosil qiladi va H⁺ miya tomirlarini kengaytiradi.",
+   "explanation": "CO₂ suv bilan karbonat kislota, undan H⁺ beradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch62",
     "topicId": "11",
-    "blockId": "ch62-u9",
-    "printedPage": 731,
-    "pdfPage": 736,
-    "basis": "summary_uz"
+    "blockId": "ch62-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c62-04",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch62",
-   "stem": "Miyani qon bilan ta’minlovçi arteriyalar asosda qanday halqa hosil qiladi?",
+   "stem": "Giperventilyatsiyada nega boş aylanadi?",
    "options": [
     {
      "id": "q11-c62-04-a",
-     "text": "Portal tizim"
+     "text": "Qon bosimi ikki barobar oşadi"
     },
     {
      "id": "q11-c62-04-b",
-     "text": "Willis halqasi"
+     "text": "PCO₂ pasayib, miya tomirlari torayadi"
     },
     {
      "id": "q11-c62-04-c",
-     "text": "Aorta ravoği"
+     "text": "PCO₂ oşib, tomirlar kengayadi"
     },
     {
      "id": "q11-c62-04-d",
-     "text": "Galen venasi"
+     "text": "Likvor köpayadi"
     }
    ],
    "answerOptionId": "q11-c62-04-b",
-   "explanation": "Ikkita karotid va ikkita vertebral arteriya miya asosida Willis halqasini hosil qiladi.",
-   "difficulty": "medium",
+   "explanation": "PCO₂ ≈20 mm sim. ust. da oqim taxminan yarmiga tuşadi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch62",
     "topicId": "11",
-    "blockId": "ch62-u5",
-    "printedPage": 731,
-    "pdfPage": 736,
-    "basis": "summary_uz"
+    "blockId": "ch62-o22",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q11-c62-05",
-   "version": 1,
+   "version": 2,
    "topicId": "11",
    "lessonId": "ch62",
-   "stem": "Miyada neyron faolligi va qon oqimini boğlovçi (neyrovaskulyar boğlaniş) hujayralar qaysilar?",
+   "stem": "Neyron faolligini mahalliy tomir kengayişi bilan qaysi hujayra boğlaydi?",
    "options": [
     {
      "id": "q11-c62-05-a",
-     "text": "Protoplazmatik astrotsitlar"
+     "text": "Astrotsit"
     },
     {
      "id": "q11-c62-05-b",
-     "text": "Oligodendrotsitlar"
-    },
-    {
-     "id": "q11-c62-05-c",
      "text": "Mikrogliya"
     },
     {
+     "id": "q11-c62-05-c",
+     "text": "Şvann hujayrasi"
+    },
+    {
      "id": "q11-c62-05-d",
-     "text": "Şvann hujayralari"
+     "text": "Ependima hujayrasi"
     }
    ],
    "answerOptionId": "q11-c62-05-a",
-   "explanation": "Glutamatli neyronlar qözğalganda astrotsit oyoqçalarida Ca²⁺ ortadi va yaqin arteriola kengayadi.",
+   "explanation": "Bir oyoqçasi sinapsda, boşqasi tomir devorida; NO, K⁺ va boşqa signallarni işlatadi.",
    "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch62",
     "topicId": "11",
-    "blockId": "ch62-u9",
-    "printedPage": 731,
-    "pdfPage": 736,
-    "basis": "summary_uz"
+    "blockId": "ch62-o18",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-06",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Normada miya qon oqimi qaysi örta arterial bosim oraliğida deyarli özgarmaydi?",
+   "options": [
+    {
+     "id": "q11-c62-06-a",
+     "text": "150–250 mm sim. ust."
+    },
+    {
+     "id": "q11-c62-06-b",
+     "text": "100–110 mm sim. ust."
+    },
+    {
+     "id": "q11-c62-06-c",
+     "text": "60–150 mm sim. ust."
+    },
+    {
+     "id": "q11-c62-06-d",
+     "text": "10–40 mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q11-c62-06-c",
+   "explanation": "Bu avtoregulyatsiya oraliği.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-07",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Uzoq yillik gipertoniyada bosimni tez \"normaga\" tuşiriş nega xavfli?",
+   "options": [
+    {
+     "id": "q11-c62-07-a",
+     "text": "Miya tomirlari butunlay yöqolgan"
+    },
+    {
+     "id": "q11-c62-07-b",
+     "text": "CO₂ ga javob kuçaygan"
+    },
+    {
+     "id": "q11-c62-07-c",
+     "text": "Likvor hosil bölişi töxtaydi"
+    },
+    {
+     "id": "q11-c62-07-d",
+     "text": "Avtoregulyatsiya çegarasi yuqoriga siljigan, oqim keskin kamayişi mumkin"
+    }
+   ],
+   "answerOptionId": "q11-c62-07-d",
+   "explanation": "Şuning uçun bosim bosqiçma-bosqiç pasaytiriladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-08",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Bemorda öng yuz va qöl falaji, nutqni tuşunmaslik paydo böldi. Qaysi arteriya tiqilgan?",
+   "options": [
+    {
+     "id": "q11-c62-08-a",
+     "text": "Öng örta miya arteriyasi"
+    },
+    {
+     "id": "q11-c62-08-b",
+     "text": "Çap örta miya arteriyasi"
+    },
+    {
+     "id": "q11-c62-08-c",
+     "text": "Öng oldingi miya arteriyasi"
+    },
+    {
+     "id": "q11-c62-08-d",
+     "text": "Çap orqa miya arteriyasi"
+    }
+   ],
+   "answerOptionId": "q11-c62-08-b",
+   "explanation": "Falaj qarama-qarşi tomonda, til sohalari esa odatda çapda.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o37",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-09",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Likvorning asosiy mexanik vazifasi nima?",
+   "options": [
+    {
+     "id": "q11-c62-09-a",
+     "text": "Muşaklarni oziqlantiriş"
+    },
+    {
+     "id": "q11-c62-09-b",
+     "text": "Miyani suzdirib, zarbadan himoya qiliş"
+    },
+    {
+     "id": "q11-c62-09-c",
+     "text": "Qonni ivitiş"
+    },
+    {
+     "id": "q11-c62-09-d",
+     "text": "Havoni isitiş"
+    }
+   ],
+   "answerOptionId": "q11-c62-09-b",
+   "explanation": "Miya va likvor ziçligi deyarli teng.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-10",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Likvorning asosiy qismi qayerda hosil böladi?",
+   "options": [
+    {
+     "id": "q11-c62-10-a",
+     "text": "Vena sinuslarida"
+    },
+    {
+     "id": "q11-c62-10-b",
+     "text": "Qorinçalarning tomirli çigallarida"
+    },
+    {
+     "id": "q11-c62-10-c",
+     "text": "Araxnoidal vorsinkalarda"
+    },
+    {
+     "id": "q11-c62-10-d",
+     "text": "Orqa miya kulrang moddasida"
+    }
+   ],
+   "answerOptionId": "q11-c62-10-b",
+   "explanation": "Kuniga ≈500 ml; araxnoidal vorsinkalarda esa söriladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-11",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Plazmaga nisbatan normal likvorda nima köproq?",
+   "options": [
+    {
+     "id": "q11-c62-11-a",
+     "text": "K⁺"
+    },
+    {
+     "id": "q11-c62-11-b",
+     "text": "Oqsil"
+    },
+    {
+     "id": "q11-c62-11-c",
+     "text": "Glyukoza"
+    },
+    {
+     "id": "q11-c62-11-d",
+     "text": "Cl⁻"
+    }
+   ],
+   "answerOptionId": "q11-c62-11-d",
+   "explanation": "Cl⁻ ≈15 % köp; K⁺ ≈40 %, glyukoza ≈30 % kam.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o57",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-12",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "III va IV qorinçani nima boğlaydi?",
+   "options": [
+    {
+     "id": "q11-c62-12-a",
+     "text": "Qadoqsimon tana"
+    },
+    {
+     "id": "q11-c62-12-b",
+     "text": "Silviy suv yöli"
+    },
+    {
+     "id": "q11-c62-12-c",
+     "text": "Monro teşigi"
+    },
+    {
+     "id": "q11-c62-12-d",
+     "text": "Majandi teşigi"
+    }
+   ],
+   "answerOptionId": "q11-c62-12-b",
+   "explanation": "Bu tor kanal torayişi bekiluvçi gidrotsefaliyaning köp uçraydigan sababi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o60",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-13",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Meningitda likvor bosimi asosan nega oşadi?",
+   "options": [
+    {
+     "id": "q11-c62-13-a",
+     "text": "Likvor muzlaydi"
+    },
+    {
+     "id": "q11-c62-13-b",
+     "text": "Likvor 10 barobar köp hosil böladi"
+    },
+    {
+     "id": "q11-c62-13-c",
+     "text": "Araxnoidal vorsinkalar tiqilib, söriliş kamayadi"
+    },
+    {
+     "id": "q11-c62-13-d",
+     "text": "Boş suyagi kiçrayadi"
+    }
+   ],
+   "answerOptionId": "q11-c62-13-c",
+   "explanation": "Likvor hosil bölişi deyarli doimiy, bosimni söriliş belgilaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-14",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Silviy suv yöli tuğma torayganda qaysi qorinçalar kengayadi?",
+   "options": [
+    {
+     "id": "q11-c62-14-a",
+     "text": "Faqat IV qorinça"
+    },
+    {
+     "id": "q11-c62-14-b",
+     "text": "Faqat subaraxnoidal böşliq"
+    },
+    {
+     "id": "q11-c62-14-c",
+     "text": "Heç qaysisi"
+    },
+    {
+     "id": "q11-c62-14-d",
+     "text": "Yon va III qorinça"
+    }
+   ],
+   "answerOptionId": "q11-c62-14-d",
+   "explanation": "Tösiqdan yuqoridagi qorinçalar kengayadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o72",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-15",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Gematoentsefalik tösiqning tuzilma asosi nima?",
+   "options": [
+    {
+     "id": "q11-c62-15-a",
+     "text": "Miyelin qobiği"
+    },
+    {
+     "id": "q11-c62-15-b",
+     "text": "Endoteliy hujayralari orasidagi ziç tutaşmalar"
+    },
+    {
+     "id": "q11-c62-15-c",
+     "text": "Araxnoidal vorsinkalar"
+    },
+    {
+     "id": "q11-c62-15-d",
+     "text": "Kapillyar devoridagi katta teşiklar"
+    }
+   ],
+   "answerOptionId": "q11-c62-15-b",
+   "explanation": "Astrotsit oyoqçalari va perisitlar ularni qöllab turadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o81",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-16",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Glyukoza gematoentsefalik tösiqdan qanday ötadi?",
+   "options": [
+    {
+     "id": "q11-c62-16-a",
+     "text": "Yöğda erib, oddiy diffuziya bilan"
+    },
+    {
+     "id": "q11-c62-16-b",
+     "text": "Faqat insulin bölganda"
+    },
+    {
+     "id": "q11-c62-16-c",
+     "text": "GLUT1 taşuvçisi orqali"
+    },
+    {
+     "id": "q11-c62-16-d",
+     "text": "Umuman ötmaydi"
+    }
+   ],
+   "answerOptionId": "q11-c62-16-c",
+   "explanation": "Neyronlarga glyukoza kirişi ham insulinga boğliq emas.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o83",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-17",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Area postremada gematoentsefalik tösiq yöqligining foydasi nima?",
+   "options": [
+    {
+     "id": "q11-c62-17-a",
+     "text": "Antitana işlab çiqaradi"
+    },
+    {
+     "id": "q11-c62-17-b",
+     "text": "Harakatni boşqaradi"
+    },
+    {
+     "id": "q11-c62-17-c",
+     "text": "Likvor hosil qiladi"
+    },
+    {
+     "id": "q11-c62-17-d",
+     "text": "Qondagi zaharlarni sezib, qayt qilişni boşlaydi"
+    }
+   ],
+   "answerOptionId": "q11-c62-17-d",
+   "explanation": "Gipotalamusning ayrim sohalari ham şunday \"deraza\".",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o87",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-18",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Miya şişida mannitol qanday yordam beradi?",
+   "options": [
+    {
+     "id": "q11-c62-18-a",
+     "text": "Osmos bilan suvni miya töqimasidan qonga tortadi"
+    },
+    {
+     "id": "q11-c62-18-b",
+     "text": "Na⁺ nasosini töxtatadi"
+    },
+    {
+     "id": "q11-c62-18-c",
+     "text": "Tomirlarni butunlay berkitadi"
+    },
+    {
+     "id": "q11-c62-18-d",
+     "text": "Likvor hosil bölişini oşiradi"
+    }
+   ],
+   "answerOptionId": "q11-c62-18-a",
+   "explanation": "Şu bilan şişning özini kuçaytiruvçi halqasi uziladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o94",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-19",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Insulin dozasi oşib ketsa, nega huş buziladi?",
+   "options": [
+    {
+     "id": "q11-c62-19-a",
+     "text": "Muşak va boşqa töqimalar glyukozani olib, miyaga yetmay qoladi"
+    },
+    {
+     "id": "q11-c62-19-b",
+     "text": "Likvor bosimi tuşadi"
+    },
+    {
+     "id": "q11-c62-19-c",
+     "text": "Insulin neyronlarni bevosita öldiradi"
+    },
+    {
+     "id": "q11-c62-19-d",
+     "text": "Miya glyukozani ortiqça oladi"
+    }
+   ],
+   "answerOptionId": "q11-c62-19-a",
+   "explanation": "Miya yoqilğisi — asosan glyukoza, zaxirasi esa ≈2 daqiqalik.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o103",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q11-c62-20",
+   "version": 2,
+   "topicId": "11",
+   "lessonId": "ch62",
+   "stem": "Neyronlar energiyasining köp qismi nimaga sarflanadi?",
+   "options": [
+    {
+     "id": "q11-c62-20-a",
+     "text": "Muşak qisqarişiga"
+    },
+    {
+     "id": "q11-c62-20-b",
+     "text": "Ionlarni membranadan qayta haydaşga"
+    },
+    {
+     "id": "q11-c62-20-c",
+     "text": "Issiqlik hosil qilişga"
+    },
+    {
+     "id": "q11-c62-20-d",
+     "text": "Glikogen töplaşga"
+    }
+   ],
+   "answerOptionId": "q11-c62-20-b",
+   "explanation": "Har impulsdan keyin Na⁺, Ca²⁺ va K⁺ gradiyenti tiklanadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch62",
+    "topicId": "11",
+    "blockId": "ch62-o98",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   }

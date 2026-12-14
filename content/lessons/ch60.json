@@ -2,26 +2,18 @@
  "id": "ch60",
  "topicId": "11",
  "order": 6,
- "titleUz": "Miya faolligi holatlari — uyqu, miya tölqinlari, epilepsiya, psixozlar va demensiya",
+ "titleUz": "Uyqu, miya tölqinlari, epilepsiya va ruhiy kasalliklar",
  "titleOriginal": "States of Brain Activity—Sleep, Brain Waves, Epilepsy, Psychoses, and Dementia",
- "subtitle": "*States of Brain Activity—Sleep, Brain Waves, Epilepsy, Psychoses, and Dementia* — XI bo‘lim, PDF 713–722",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (60), Costanzo (3), Boron (13)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 60,
   "unit": "XI",
-  "pdfPages": [
-   713,
-   722
-  ],
-  "printedPages": [
-   708,
-   717
-  ],
-  "notesFile": "guyton-notes/ch60-states-of-brain-activitysleep-brain-waves-epilepsy-psychoses.md",
-  "summaryFile": "guyton-notes/summaries/ch60.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (60), Costanzo (3), Boron (13)"
  },
  "pdfPages": [
   713,
@@ -33,2425 +25,1305 @@
  ],
  "outline": [
   {
-   "level": 1,
-   "title": "Sleep",
-   "pdfPage": 713,
-   "printedPage": "708",
-   "id": "ch60-h-sleep"
+   "level": 2,
+   "title": "Kiriş",
+   "id": "ch60-kiris"
   },
   {
    "level": 2,
-   "title": "TWO TYPES OF SLEEP—SLOW-WAVE SLEEP AND RAPID EYE MOVEMENT SLEEP",
-   "pdfPage": 713,
-   "printedPage": "708",
-   "id": "ch60-h-two-types-of-sleep-slow-wave-sleep-and-rapid-eye-movement-sl"
+   "title": "Uyqu",
+   "id": "ch60-uyqu"
+  },
+  {
+   "level": 3,
+   "title": "Ikki xil uyqu",
+   "id": "ch60-ikki-xil-uyqu"
+  },
+  {
+   "level": 3,
+   "title": "Uyqu bosqiçlari",
+   "id": "ch60-uyqu-bosqic-lari"
   },
   {
    "level": 2,
-   "title": "REM (Paradoxical, Desynchronized) Sleep",
-   "pdfPage": 713,
-   "printedPage": "708",
-   "id": "ch60-h-rem-paradoxical-desynchronized-sleep"
+   "title": "Uyqu nega boşlanadi",
+   "id": "ch60-uyqu-nega-bos-lanadi"
   },
   {
    "level": 3,
-   "title": "SlowWave Sleep",
-   "pdfPage": 713,
-   "printedPage": "708",
-   "id": "ch60-h-slowwave-sleep"
+   "title": "Uyğoqlik va uyqu kaliti",
+   "id": "ch60-uyg-oqlik-va-uyqu-kaliti"
+  },
+  {
+   "level": 3,
+   "title": "Uyqu bosimi va soat",
+   "id": "ch60-uyqu-bosimi-va-soat"
+  },
+  {
+   "level": 3,
+   "title": "Uyqu nega kerak",
+   "id": "ch60-uyqu-nega-kerak"
   },
   {
    "level": 2,
-   "title": "Basic Theories of Sleep",
-   "pdfPage": 714,
-   "printedPage": "709",
-   "id": "ch60-h-basic-theories-of-sleep"
+   "title": "Miya tölqinlari: EEG",
+   "id": "ch60-miya-to-lqinlari-eeg"
   },
   {
    "level": 3,
-   "title": "Sleep Is Caused by an Active Inhibitory Process",
-   "pdfPage": 714,
-   "printedPage": "709",
-   "id": "ch60-h-sleep-is-caused-by-an-active-inhibitory-process"
-  },
-  {
-   "level": 3,
-   "title": "Neuronal Centers, Neurohumoral Substances, and Mechanisms That Can Cause Sleep—Possible Role for Serotonin",
-   "pdfPage": 714,
-   "printedPage": "709",
-   "id": "ch60-h-neuronal-centers-neurohumoral-substances-and-mechanisms-that"
-  },
-  {
-   "level": 4,
-   "title": "Lesions in SleepPromoting Centers Can Cause Intense Wakefulness",
-   "pdfPage": 714,
-   "printedPage": "709",
-   "id": "ch60-h-lesions-in-sleeppromoting-centers-can-cause-intense-wakefuln"
-  },
-  {
-   "level": 4,
-   "title": "Other Possible Transmitter Substances Related to Sleep",
-   "pdfPage": 715,
-   "printedPage": "710",
-   "id": "ch60-h-other-possible-transmitter-substances-related-to-sleep"
-  },
-  {
-   "level": 4,
-   "title": "Possible Cause of REM Sleep",
-   "pdfPage": 715,
-   "printedPage": "710",
-   "id": "ch60-h-possible-cause-of-rem-sleep"
-  },
-  {
-   "level": 3,
-   "title": "Cycle Between Sleep and Wakefulness",
-   "pdfPage": 715,
-   "printedPage": "710",
-   "id": "ch60-h-cycle-between-sleep-and-wakefulness"
+   "title": "Nega faol miyada tölqin past?",
+   "id": "ch60-nega-faol-miyada-to-lqin-past"
   },
   {
    "level": 2,
-   "title": "SLEEP HAS IMPORTANT PHYSIOLOGICAL FUNCTIONS",
-   "pdfPage": 715,
-   "printedPage": "710",
-   "id": "ch60-h-sleep-has-important-physiological-functions"
+   "title": "Tutqanoq va epilepsiya",
+   "id": "ch60-tutqanoq-va-epilepsiya"
+  },
+  {
+   "level": 3,
+   "title": "Fokal tutqanoq",
+   "id": "ch60-fokal-tutqanoq"
+  },
+  {
+   "level": 3,
+   "title": "Generalizatsiyalangan tutqanoq",
+   "id": "ch60-generalizatsiyalangan-tutqanoq"
+  },
+  {
+   "level": 3,
+   "title": "Dorilar nimaga ta’sir qiladi",
+   "id": "ch60-dorilar-nimaga-ta-sir-qiladi"
+  },
+  {
+   "level": 2,
+   "title": "Ruhiy va neyrodegenerativ kasalliklar",
+   "id": "ch60-ruhiy-va-neyrodegenerativ-kasalliklar"
+  },
+  {
+   "level": 3,
+   "title": "Depressiya va bipolyar buziliş",
+   "id": "ch60-depressiya-va-bipolyar-buzilis"
+  },
+  {
+   "level": 3,
+   "title": "Şizofreniya",
+   "id": "ch60-s-izofreniya"
+  },
+  {
+   "level": 3,
+   "title": "Alsgeymer kasalligi",
+   "id": "ch60-alsgeymer-kasalligi"
+  },
+  {
+   "level": 2,
+   "title": "Bir misolda butun bölim",
+   "id": "ch60-bir-misolda-butun-bo-lim"
   }
  ],
  "objectives": [
-  "Uyquning ikki turi",
-  "Uyqu nazariyalari va markazlari",
-  "Uyquning fiziologik vazifalari",
-  "Miya to‘lqinlari (EEG)",
-  "Tutqanoqlar va epilepsiya",
-  "Neyromediator tizimlari va ruhiy kasalliklar"
+  "Uyqu va komani, REM va sekin tölqinli uyquni farqlaş",
+  "Uyqu bosqiçlarini EEG belgilari böyiça taniş",
+  "Uyğoqlik va uyqu almaşinuvi mexanizmini, oreksin rolini tuşuntiriş",
+  "Alfa, beta, teta va delta tölqinlarning kelib çiqişini izohlaş",
+  "Fokal va generalizatsiyalangan tutqanoqlarni ajratiş",
+  "Epilepsiyaga qarşi dorilar ta’sir yönalişlarini aytib beriş",
+  "Depressiya, şizofreniya va Alsgeymer kasalligining neyrobiologik asosini tuşuntiriş"
  ],
  "blocks": {
   "simple": [
    {
     "type": "heading",
     "level": 2,
-    "text": "Asosiy ğoya",
-    "id": "ch60-s-0-asosiy-goya",
-    "bid": "ch60-u0"
-   },
-   {
-    "type": "paragraph",
-    "text": "Miya faolligining turli holatlari (uyqu, uyğoqlik, kayfiyat) miya içidagi faollaştiruvçi va tormozlovçi kuçlardan kelib çiqadi.",
-    "bid": "ch60-u1"
+    "text": "Uyqu turlari",
+    "id": "ch60-uyqu-turlari",
+    "bid": "ch60-s0"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Uyqu** sezgi yoki boşqa stimul bilan uyğotiş mumkin bölgan huşsizlik.",
+      "text": "Uyqudan uyğotiş mumkin, komadan — yöq.",
       "depth": 0
      },
      {
-      "text": "**Koma** uyğotib bölmaydigan huşsizlik.",
+      "text": "NREM ≈75 %: sekin tölqin, dam beradi. REM ≈25 %: tuş, tez köz harakati, tonus yöq, har ≈90 daqiqada.",
+      "depth": 0
+     },
+     {
+      "text": "N1 — teta; N2 — urçuq va K-kompleks; N3 — delta.",
       "depth": 0
      }
     ],
-    "bid": "ch60-u2"
+    "bid": "ch60-s1"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch60-03",
+    "bid": "ch60-s2"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch60-04",
+    "bid": "ch60-s3"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Uyquning ikki turi",
-    "id": "ch60-s-3-uyquning-ikki-turi",
-    "bid": "ch60-u3"
-   },
-   {
-    "type": "paragraph",
-    "text": "Keça davomida ikki tur almaşinib turadi.",
-    "bid": "ch60-u4"
-   },
-   {
-    "type": "paragraph",
-    "text": "**REM (paradoksal, desinxronlaşgan) uyqu:**",
-    "bid": "ch60-u5"
+    "text": "Uyqu mexanizmi",
+    "id": "ch60-uyqu-mexanizmi",
+    "bid": "ch60-s4"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Yoş kattalarda uyqu vaqtining taxminan 25% ini egallaydi.",
+      "text": "Uyqu — faol jarayon. Uyğotuvçilar: kök doğ, tikuv, tuberomammillyar yadro, atsetilxolin. Uxlatuvçi: ventrolateral preoptik yadro (GAMK).",
       "depth": 0
      },
      {
-      "text": "Epizodlar 5–30 daqiqa davom etadi va örtaça har 90 daqiqada takrorlanadi.",
+      "text": "Oreksin uyğoqlikni barqaror tutadi; yöqolsa — narkolepsiya.",
       "depth": 0
      },
      {
-      "text": "Juda uyquli odamda epizodlar qisqa yoki umuman yöq. Keça davomida dam olgan sari uzayadi.",
-      "depth": 0
-     },
-     {
-      "text": "Xususiyatlari:",
-      "depth": 0
-     },
-     {
-      "text": "Faol uyqu: yorqin tuşlar va tana harakatlari bilan keçadi.",
-      "depth": 1
-     },
-     {
-      "text": "Uyğotiş çuqur sekin tölqinli uyqudan ham qiyin, lekin ertalab odatda REM paytida öz-özidan uyğoniladi.",
-      "depth": 1
-     },
-     {
-      "text": "Butun tana muşak tonusi keskin pasayadi, ya’ni orqa miya motor sohalari kuçli tormozlanadi.",
-      "depth": 1
-     },
-     {
-      "text": "Yurak va nafas ritmi notekis böladi.",
-      "depth": 1
-     },
-     {
-      "text": "Közlarning tez harakatidan taşqari notekis muşak harakatlari ham uçraydi.",
-      "depth": 1
-     },
-     {
-      "text": "Miya juda faol, metabolizm 20% gaça oşadi. EEG uyğoqlikdagiga öxşaydi, şuning uçun “paradoksal” deyiladi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch60-u6"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Sekin tölqinli (NREM) uyqu:**",
-    "bid": "ch60-u7"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Uzoq uyğoqlikdan keyingi birinçi soatdagi çuqur, rohatli uyqu.",
-      "depth": 0
-     },
-     {
-      "text": "Periferik qon tomir tonusi va vegetativ funksiyalar pasayadi. Qon bosimi, nafas tezligi va bazal metabolizm 10–30% kamayadi.",
-      "depth": 0
-     },
-     {
-      "text": "Tuşlar, hatto qörqinçli tuşlar ham böladi, lekin ular xotirada mustahkamlanmagani uçun eslanmaydi. REM tuşlarida muşak faolligi köproq.",
+      "text": "Adenozin — uyqu bosimi; kofein uni bloklaydi.",
       "depth": 0
      }
     ],
-    "bid": "ch60-u8"
+    "bid": "ch60-s5"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch60-05",
+    "bid": "ch60-s6"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Uyqu nazariyalari va markazlari",
-    "id": "ch60-s-9-uyqu-nazariyalari-va-markazlari",
-    "bid": "ch60-u9"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Uyqu faol tormozlaniş jarayoni.**",
-    "bid": "ch60-u10"
+    "text": "EEG",
+    "id": "ch60-eeg",
+    "bid": "ch60-s7"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Eski nazariya: retikulyar faollaştiruvçi tizim kun davomida çarçab qoladi.",
+      "text": "Alfa 8–13 (tinç, köz yumuq), beta >14 (faol), teta 4–7, delta <3,5 (çuqur uyqu).",
       "depth": 0
      },
      {
-      "text": "Hozirgi qaraş: miya ustuni köprik örtasidan kesilsa, pöstloq heç qaçon uxlamaydi. Demak köprik örtasidan pastda boşqa qismlarni tormozlab uyqu çaqiruvçi markaz bor.",
+      "text": "Balandlik sinxronlikni körsatadi: faol miya — past va tez tölqin.",
       "depth": 0
      }
     ],
-    "bid": "ch60-u11"
+    "bid": "ch60-s8"
    },
    {
-    "type": "paragraph",
-    "text": "**Uyqu çaqiruvçi sohalar:**",
-    "bid": "ch60-u12"
+    "type": "figure",
+    "imageId": "r-ch60-01",
+    "bid": "ch60-s9"
    },
    {
-    "type": "list",
-    "ordered": true,
-    "items": [
-     {
-      "text": "**Raphe yadrolari** (köprikning pastki yarmi va uzunçoq miya, örta çiziq).",
-      "depth": 0
-     },
-     {
-      "text": "Eng yaqqol stimulyatsiya sohasi.",
-      "depth": 1
-     },
-     {
-      "text": "Tolalari retikulyar formatsiya, talamus, gipotalamus, limbik tizim va neokorteksga boradi.",
-      "depth": 1
-     },
-     {
-      "text": "Orqa miyaning orqa şoxlariga ham borib, oğriqni tormozlaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Serotonin ajratadi. Serotonin sintezi bloklansa, hayvon bir neça kun uxlay olmaydi.",
-      "depth": 1
-     },
-     {
-      "text": "**Nucleus tractus solitarius:** vagus va glossofaringeal nervlarning visseral sezgi tolalari tugaydigan joy.",
-      "depth": 0
-     },
-     {
-      "text": "**Diensefalon sohalari:**",
-      "depth": 0
-     },
-     {
-      "text": "Gipotalamusning rostral qismi, asosan supraçiasmal soha.",
-      "depth": 1
-     },
-     {
-      "text": "Talamusning diffuz yadrolaridagi ayrim joylar.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch60-u13"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Uyqu markazlari şikastlansa:**",
-    "bid": "ch60-u14"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Raphe yadrolari yoki ikki tomonlama old gipotalamusdagi supraçiasmal soha şikastlansa, kuçli uyğoqlik yuzaga keladi.",
-      "depth": 0
-     },
-     {
-      "text": "Sababi: mezensefalon va yuqori köprikdagi qözğatuvçi retikulyar yadrolar tormozdan böşaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Hayvon hatto çarçoqdan ölişi mumkin.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u15"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Uyqu omillari:**",
-    "bid": "ch60-u16"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Uzoq uyğoq hayvonning likvor, qon va siydigidagi moddalar boşqa hayvonda uyqu çaqiradi.",
-      "depth": 0
-     },
-     {
-      "text": "**Muramyl peptid:** mikrogrammlari III qorinçaga yuborilsa, bir neça daqiqada deyarli tabiiy uyqu boşlanadi va soatlab davom etadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Delta sleep–inducing peptide** (nonapeptid) ham şunday ta’sir qiladi.",
-      "depth": 0
-     },
-     {
-      "text": "Uzoq uyğoqlikda uyqu omillari töplanib boradi, degan taxmin bor.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u17"
-   },
-   {
-    "type": "paragraph",
-    "text": "**REM sababi:**",
-    "bid": "ch60-u18"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Aniq emas, lekin atsetilxolinga öxşaş dorilar REM ni köpaytiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Taxmin: yuqori miya ustuni retikulyar formatsiyasidagi yirik atsetilxolinli neyronlar miyani faollaştiradi, ammo signallar normal ong uçun töğri yönaltirilmaydi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u19"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Uyqu–uyğoqlik sikli (taxminiy mexanizm):**",
-    "bid": "ch60-u20"
-   },
-   {
-    "type": "list",
-    "ordered": true,
-    "items": [
-     {
-      "text": "Uyqu markazlari faol bölmasa, retikulyar faollaştiruvçi yadrolar öz-özidan faollaşadi.",
-      "depth": 0
-     },
-     {
-      "text": "Ular pöstloq va periferik tizimni qözğatadi, ulardan musbat qayta aloqa qaytadi. Uyğoqlik özini özi uşlab turadi.",
-      "depth": 0
-     },
-     {
-      "text": "Köp soatdan keyin faollaştiruvçi neyronlar çarçaydi, musbat qayta aloqa sönadi.",
-      "depth": 0
-     },
-     {
-      "text": "Uyqu markazlari ustunlik qiladi va tez uyquga ötiladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u21"
-   },
-   {
-    "type": "paragraph",
-    "text": "Bu mexanizm fikr bilan band ongdagi uyqusizlikni va jismoniy faollikdagi uyğoqlikni ham tuşuntiradi.",
-    "bid": "ch60-u22"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Oreksin (gipokretin):**",
-    "bid": "ch60-u23"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Gipotalamus neyronlarida hosil böladi va miyaning köp sohalarini qözğatadi.",
-      "depth": 0
-     },
-     {
-      "text": "Uyğoqlikda faol, sekin tölqinli va REM uyqusida deyarli töxtaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Oreksin signali yöqolsa **narkolepsiya** kelib çiqadi: kunduzi kuçli uyquçanlik va tösatdan uyqu xurujlari. **Katapleksiya**, ya’ni tösatdan muşak tonusining yöqolişi ham bölişi mumkin.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u24"
+    "type": "figure",
+    "imageId": "r-ch60-02",
+    "bid": "ch60-s10"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Uyquning fiziologik vazifalari",
-    "id": "ch60-s-25-uyquning-fiziologik-vazifalari",
-    "bid": "ch60-u25"
+    "text": "Epilepsiya",
+    "id": "ch60-epilepsiya",
+    "bid": "ch60-s11"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Uyqu barça sutemizuvçilarda bor.",
+      "text": "Fokal — bitta öçoq, aura, avtomatizm, Jekson yurişi.",
       "depth": 0
      },
      {
-      "text": "Mahrumlikdan keyin “rebound” uyqu kuzatiladi, faqat REM yoki faqat sekin tölqinli uyqudan mahrum qilinsa, öşa turning özi qaytadi.",
+      "text": "Tonik-klonik — huş yöqolişi, qotiş va siltaniş. Absans — 3–30 soniya, 3 Hz.",
       "depth": 0
      },
      {
-      "text": "Bir neça kunlik yengil çeklov ham kognitiv va jismoniy iş qobiliyatini pasaytiradi.",
-      "depth": 0
-     },
-     {
-      "text": "2–3 hafta uxlatilmagan kalamuşlar ölişi mumkin.",
-      "depth": 0
-     },
-     {
-      "text": "Kasallikda (infeksion va noinfeksion) uyqu köpayadi. Bu energiyani himoyaga yönaltiruvçi foydali javob deb taxmin qilinadi.",
-      "depth": 0
-     },
-     {
-      "text": "Uyqusizlik fikrlaşni sekinlaştiradi, jahldorlik va hatto psixozga olib kelişi mumkin.",
+      "text": "Dorilar: Na⁺ kanali, T-Ca²⁺ kanali, GAMK, glutamat.",
       "depth": 0
      }
     ],
-    "bid": "ch60-u26"
+    "bid": "ch60-s12"
    },
    {
-    "type": "paragraph",
-    "text": "Taxmin qilingan vazifalar:",
-    "bid": "ch60-u27"
+    "type": "figure",
+    "imageId": "r-ch60-06",
+    "bid": "ch60-s13"
    },
    {
-    "type": "list",
-    "ordered": true,
-    "items": [
-     {
-      "text": "Neyronlar yetilişi.",
-      "depth": 0
-     },
-     {
-      "text": "Örganiş va xotira.",
-      "depth": 0
-     },
-     {
-      "text": "Keraksiz sinapslarni öçiriş.",
-      "depth": 0
-     },
-     {
-      "text": "Kognitsiya.",
-      "depth": 0
-     },
-     {
-      "text": "Metabolik çiqindilarni tozalaş.",
-      "depth": 0
-     },
-     {
-      "text": "Energiyani tejaş.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u28"
-   },
-   {
-    "type": "paragraph",
-    "text": "Har biriga dalil bor, lekin bahsli. Asosiy qiymati neyron markazlari orasidagi muvozanatni tiklaş bölişi mumkin.",
-    "bid": "ch60-u29"
+    "type": "figure",
+    "imageId": "r-ch60-07",
+    "bid": "ch60-s14"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Miya tölqinlari (EEG)",
-    "id": "ch60-s-30-miya-tolqinlari-eeg",
-    "bid": "ch60-u30"
-   },
-   {
-    "type": "paragraph",
-    "text": "Boş terisidan yozilganda intensivlik 0–200 µV, çastota bir neça soniyada birdan 50+/s gaça.",
-    "bid": "ch60-u31"
+    "text": "Kasalliklar",
+    "id": "ch60-kasalliklar",
+    "bid": "ch60-s15"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Alfa:** 8–13/s, taxminan 50 µV.",
-      "depth": 0
-     },
-     {
-      "text": "Sokin, dam olayotgan uyğoq kattalarda, ayniqsa ensa sohasida.",
-      "depth": 1
-     },
-     {
-      "text": "Çuqur uyquda yöqoladi.",
-      "depth": 1
-     },
-     {
-      "text": "Köz oçilsa yoki diqqat qaratilsa, beta bilan almaşadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Beta:** 14/s dan katta (80/s gaça), past voltajli va asinxron. Tepa va peşona sohalarida faollaşuvda.",
-      "depth": 0
-     },
-     {
-      "text": "**Teta:** 4–7/s.",
-      "depth": 0
-     },
-     {
-      "text": "Bolalarda tepa va çakka sohalarida.",
-      "depth": 1
-     },
-     {
-      "text": "Kattalarda hissiy stressda (umidsizlik, frustratsiya).",
-      "depth": 1
-     },
-     {
-      "text": "Degenerativ kasalliklarda.",
-      "depth": 1
-     },
-     {
-      "text": "**Delta:** 3.5/s dan kiçik, voltaji boşqalardan 2–4 marta katta.",
-      "depth": 0
-     },
-     {
-      "text": "Juda çuqur uyquda, çaqaloqlarda va oğir organik kasallikda.",
-      "depth": 1
-     },
-     {
-      "text": "Pöstloq talamusdan ajratilganda ham saqlanadi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch60-u32"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Kelib çiqişi:**",
-    "bid": "ch60-u33"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Bitta neyronni boş terisidan yozib bölmaydi. Minglab yoki millionlab neyronlar sinxron otişi kerak.",
-      "depth": 0
-     },
-     {
-      "text": "Şuning uçun voltaj umumiy faollikka emas, sinxronlikka boğliq. Kuçli asinxron signallar bir-birini yöqqa çiqaradi: köz oçilganda faollik oşadi, lekin voltaj tuşadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Alfa** talamus–pöstloq aloqasisiz bölmaydi. U diffuz talamokortikal tizimdagi öz-özidan böladigan qayta aloqa tebranişidan kelib çiqadi, ehtimol retikulyar tizim ham qatnaşadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Delta** pöstloqning özidagi sinxronlaş mexanizmidan kelib çiqadi. Çuqur uyquda pöstloq quyi markazlar ta’siridan böşaydi.",
+      "text": "Depressiya — noradrenalin/serotonin; şizofreniya — dofamin, glutamat; Alsgeymer — β-amiloid, tau, atsetilxolin kamayişi.",
       "depth": 0
      }
     ],
-    "bid": "ch60-u34"
+    "bid": "ch60-s16"
    },
    {
-    "type": "paragraph",
-    "text": "**Faollik va çastota:** faollik oşgan sari çastota ham ortadi.",
-    "bid": "ch60-u35"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Delta: anesteziya va çuqur uyqu.",
-      "depth": 0
-     },
-     {
-      "text": "Teta: psixomotor holatlar.",
-      "depth": 0
-     },
-     {
-      "text": "Alfa: böşaşiş.",
-      "depth": 0
-     },
-     {
-      "text": "Beta: kuçli aqliy faollik yoki qörquv.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u36"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Uyqu bosqiçlarida EEG:**",
-    "bid": "ch60-u37"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Huşyor uyğoqlik: beta. Sokin uyğoqlik: alfa.",
-      "depth": 0
-     },
-     {
-      "text": "1-bosqiç: past voltaj va “uyqu urçuqlari” (alfa portlaşlari).",
-      "depth": 0
-     },
-     {
-      "text": "2–4-bosqiçlar: çastota tobora sekinlaşadi, 4-bosqiçda 1–3/s delta.",
-      "depth": 0
-     },
-     {
-      "text": "REM: yuqori çastotali notekis tölqinlar, uyğoq faol odamnikiga öxşaydi. Şuning uçun “desinxronlaşgan uyqu” deyiladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u38"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Tutqanoqlar va epilepsiya",
-    "id": "ch60-s-39-tutqanoqlar-va-epilepsiya",
-    "bid": "ch60-u39"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Tutqanoq** nazoratsiz ortiqça neyron faolligidan böladigan vaqtinçalik miya disfunksiyasi.",
-    "bid": "ch60-u40"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Simptomatik tutqanoq sabablari: elektrolit buzilişi, gipoglikemiya, dorilar (kokain), eklampsiya, buyrak yetişmovçiligi, gipertenziv ensefalopatiya, meningit.",
-      "depth": 0
-     },
-     {
-      "text": "Aholining 5–10% umrida kamida bir marta tutqanoq köradi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u41"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Epilepsiya** takrorlanuvçi tutqanoqlar bilan keçadigan surunkali holat.",
-    "bid": "ch60-u42"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Yagona kasallik emas. Sabablari: travma, insult, ösma, infeksiya, degeneratsiya, irsiyat.",
-      "depth": 0
-     },
-     {
-      "text": "Aholining taxminan 1% ida uçraydi (65 mln kişi).",
-      "depth": 0
-     },
-     {
-      "text": "Mexanizmi qözğaliş–tormozlaniş muvozanatining buzilişi.",
-      "depth": 0
-     },
-     {
-      "text": "Travmadan keyin oylar yoki yillar ötib boşlanişi mumkin.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u43"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Fokal (parsial) tutqanoqlar:**",
-    "bid": "ch60-u44"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Sabablari:",
-      "depth": 0
-     },
-     {
-      "text": "Qöşni töqimani tortadigan çandiq.",
-      "depth": 1
-     },
-     {
-      "text": "Ösma bosimi.",
-      "depth": 1
-     },
-     {
-      "text": "Yemirilgan töqima.",
-      "depth": 1
-     },
-     {
-      "text": "Tuğma notöğri zanjir.",
-      "depth": 1
-     },
-     {
-      "text": "Neyronlar sekundiga bir neça yuz martadan köp otsa, sinxron tölqinlar yoyila boşlaydi. Tezlik daqiqasiga bir neça mm dan sekundiga bir neça sm gaça.",
-      "depth": 0
-     },
-     {
-      "text": "Qarama-qarşi yarim şarga yoki talamus orqali ikkala yarim şarga tarqalişi mumkin (ikkilamçi generalizatsiya).",
-      "depth": 0
-     },
-     {
-      "text": "**Jacksonian març:** motor pöstloq böylab qarama-qarşi tomonda oğizdan oyoqqa qarab (ba’zan teskari) ketma-ket qisqarişlar.",
-      "depth": 0
-     },
-     {
-      "text": "**Oddiy parsial** tutqanoqda ong saqlanadi. Aura (masalan, qörquv), söng ritmik silkiniş yoki tonik qotiş bölişi mumkin.",
-      "depth": 0
-     },
-     {
-      "text": "**Murakkab parsial** tutqanoqda ong buziladi.",
-      "depth": 0
-     },
-     {
-      "text": "Avtomatizmlar böladi (çaynaş, lab çapillatiş). Keyin hujum eslanmaydi, faqat aura eslanadi.",
-      "depth": 1
-     },
-     {
-      "text": "Tutqanoqdan keyingi, normal holat qaytgunça bölgan davr postiktal davr deyiladi.",
-      "depth": 1
-     },
-     {
-      "text": "“Psixomotor”, “çakka”, “limbik” atamalari bilan sinonim emas.",
-      "depth": 1
-     },
-     {
-      "text": "Köpinça gippokamp, amigdala, septum va çakka pöstloğini qamraydi.",
-      "depth": 1
-     },
-     {
-      "text": "EEG: 2–4/s törtburçak tölqinlar, ustida 14/s tölqinlar.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch60-u45"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Generalizatsiyalangan tutqanoqlar:** talamus–pöstloq aloqalari orqali boşidanoq ikkala yarim şarga tez va bir vaqtda tarqaladi.",
-    "bid": "ch60-u46"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Tonik-klonik (grand mal):**",
-      "depth": 0
-     },
-     {
-      "text": "Tösatdan huşdan ketiş. Pöstloq, çuqur tuzilmalar va miya ustunida haddan ortiq razryadlar.",
-      "depth": 1
-     },
-     {
-      "text": "Tonik, keyin tonik-klonik qisqarişlar, til tişlanişi, sianoz, siydik va najas çiqişi.",
-      "depth": 1
-     },
-     {
-      "text": "Bir neça soniyadan 3–4 daqiqagaça davom etadi. Keyin stupor va soatlab çarçoq hamda uyqu.",
-      "depth": 1
-     },
-     {
-      "text": "EEG: butun pöstloqda ikki tomonlama yuqori voltajli, yuqori çastotali razryadlar. Demak ikkala yarim şarni harakatga keltiruvçi bazal tuzilmalar iştirok etadi.",
-      "depth": 1
-     },
-     {
-      "text": "Talamus va retikulyar formatsiyada ham şunday faollik bor.",
-      "depth": 1
-     },
-     {
-      "text": "Köpi idiopatik. Irsiy moyillik 100 kişidan birida.",
-      "depth": 1
-     },
-     {
-      "text": "Qözğatuvçilar: kuçli hissiyot, giperventilyatsiya alkalozi, dorilar, isitma, baland şovqin yoki miltillovçi yoruğlik.",
-      "depth": 1
-     },
-     {
-      "text": "Töxtaş sababi: hujum faollaştirgan tormozlovçi neyronlarning faol tormozlaşi bölsa kerak.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch60-u47"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Absans (petit mal):**",
-      "depth": 0
-     },
-     {
-      "text": "Bolalik yoki ösmirlikda boşlanadi, bolalardagi epilepsiyaning 15–20%.",
-      "depth": 1
-     },
-     {
-      "text": "3–30 soniya huşsizlik yoki ong pasayişi: tikilib qaraş, boş sohasida tortişişlar (köz pirpiratiş), söng tez tiklaniş.",
-      "depth": 1
-     },
-     {
-      "text": "Odatda 30 yoşgaça yöqoladi. Ba’zan grand mal ni boşlab yuboradi.",
-      "depth": 1
-     },
-     {
-      "text": "EEG: “spike and dome” (3/s).",
-      "depth": 1
-     },
-     {
-      "text": "Talamokortikal tizim iştirok etadi. Inhibitor talamik retikulyar GABA neyronlari bilan qözğatuvçi talamokortikal va kortikotalamik neyronlar orasidagi tebranişdan kelib çiqadi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch60-u48"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Davolaş (dori mexanizmlari):**",
-    "bid": "ch60-u49"
-   },
-   {
-    "type": "list",
-    "ordered": true,
-    "items": [
-     {
-      "text": "Voltajga boğliq Na⁺ kanallarini bloklaş: karbamazepin, fenitoin.",
-      "depth": 0
-     },
-     {
-      "text": "Ca²⁺ oqimlarini özgartiriş: etosuksimid.",
-      "depth": 0
-     },
-     {
-      "text": "GABA ni kuçaytiriş: fenobarbital, benzodiazepinlar.",
-      "depth": 0
-     },
-     {
-      "text": "Glutamat retseptorlarini tormozlaş: perampanel.",
-      "depth": 0
-     },
-     {
-      "text": "Köp mexanizmli: valproat, topiramat.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u50"
-   },
-   {
-    "type": "paragraph",
-    "text": "Iloji bölsa sababni bartaraf etiş eng yaxşisi. Dorilarga çidamli fokal epilepsiyada EEG bilan öçoq topilib, jarrohlik yöli bilan olib taşlanadi.",
-    "bid": "ch60-u51"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Neyromediator tizimlari va ruhiy kasalliklar",
-    "id": "ch60-s-52-neyromediator-tizimlari-va-ruhiy-kasalliklar",
-    "bid": "ch60-u52"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Parkinson (dopamin) va Huntington (GABA va ACh) haqida 57-bobga qarang.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u53"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Depressiya va bipolyar buziliş:**",
-    "bid": "ch60-u54"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Norepinefrin va/yoki serotonin kamayişi bilan boğliq deb hisoblanadi. AQŞda 8 mln dan ortiq bemor bor.",
-      "depth": 0
-     },
-     {
-      "text": "Belgilari: qayğu, umidsizlik, iştaha va jinsiy mayl yöqolişi, uyqusizlik, psixomotor qözğaliş.",
-      "depth": 0
-     },
-     {
-      "text": "Manbalar:",
-      "depth": 0
-     },
-     {
-      "text": "Norepinefrin: locus ceruleus, limbik tizim, talamus va pöstloqqa boradi.",
-      "depth": 1
-     },
-     {
-      "text": "Serotonin: raphe yadrolari.",
-      "depth": 1
-     },
-     {
-      "text": "Dalillar:",
-      "depth": 0
-     },
-     {
-      "text": "Rezerpin (NE va serotonin sekretsiyasini bloklaydi) depressiya çaqiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Bemorlarning taxminan 70% NE va serotonin ta’sirini kuçaytiruvçi dorilar bilan davolanadi: MAO ingibitorlari (parçalanişni bloklaydi) va trisiklik antidepressantlar (imipramin, amitriptilin; qayta sörilişni bloklaydi).",
-      "depth": 1
-     },
-     {
-      "text": "Maniya (bipolyar yoki manik-depressiv psixoz) bosqiçida litiy samarali, u NE va serotonin hosil bölişi yoki ta’sirini kamaytiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Bu tizimlar limbik sohalarga baxt, qoniqiş, iştaha va muvozanat uçun “drive” beradi. Ortiqçasi maniya keltiradi. Mukofot markazlari bu tolalarni köp qabul qiladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u55"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Şizofreniya:**",
-    "bid": "ch60-u56"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Belgilari: ovozlar eşitiş, vasvasa, qörquv, paranoya, tartibsiz nutq va fikr, odamovilik, rigidlik.",
-      "depth": 0
-     },
-     {
-      "text": "Uçta ehtimoliy sabab:",
-      "depth": 0
-     },
-     {
-      "text": "**Prefrontal pöstloqda glutamatga sezgirlik yöqolişi.** Maymunlarda köp mayda prefrontal lezyonlar şizofreniyaga öxşaş holat beradi.",
-      "depth": 1
-     },
-     {
-      "text": "**Dopamin ortiqçaligi.**",
-      "depth": 1
-     },
-     {
-      "text": "Parkinson bemorlarida L-dopa şizofreniyaga öxşaş belgilar çaqiradi.",
-      "depth": 2
-     },
-     {
-      "text": "Taxmin: mezensefalonning ventral tegmentumidan çiqadigan **mezolimbik dopaminergik tizim** gippokamp, amigdala, oldingi kaudat va prefrontal sohalarga ortiqça dopamin yuboradi.",
-      "depth": 2
-     },
-     {
-      "text": "Xlorpromazin, galoperidol, tiotiksen dopamin sekretsiyasi yoki ta’sirini kamaytiradi.",
-      "depth": 2
-     },
-     {
-      "text": "**Gippokamp disfunksiyasi:** gippokamp köpinça kiçraygan, ayniqsa dominant yarim şarda.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch60-u57"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Alzheimer kasalligi:**",
-    "bid": "ch60-u58"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Miyaning erta qarişi. Asosan amnestik xotira buzilişi, nutq yomonlaşuvi va köriş-fazoviy kamçiliklar bilan keçadi.",
-      "depth": 0
-     },
-     {
-      "text": "Motor va sezgi buzilişlari, yuriş buzilişi va tutqanoqlar faqat keç bosqiçda uçraydi.",
-      "depth": 0
-     },
-     {
-      "text": "Xotirani boşqaruvçi limbik yöl neyronlari nobud böladi.",
-      "depth": 0
-     },
-     {
-      "text": "Progressiv va ölimga olib keluvçi kasallik, bir neça yilda doimiy parvariş talab qilinadi.",
-      "depth": 0
-     },
-     {
-      "text": "AQŞda 5.5 mln dan ortiq bemor, taxminan uçdan ikkisi ayollar. 65 yoşdan keyin har 5 yilda uluş ikki baravar oşadi, 85 yoşda taxminan 30%.",
-      "depth": 0
-     },
-     {
-      "text": "**Beta-amiloid peptid** 10 µm dan bir neça yuz µm gaça bölgan plaklarda töplanadi: pöstloq, gippokamp, bazal gangliyalar, talamus, hatto miyaça.",
-      "depth": 0
-     },
-     {
-      "text": "Amiloidning roli dalillari:",
-      "depth": 0
-     },
-     {
-      "text": "Barça ma’lum mutatsiyalar amiloid hosil bölişini oşiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Trisomiya 21 (Down) bemorlarida APP genining 3 nusxasi bor va örta yoşda Alzheimer belgilari paydo böladi.",
-      "depth": 1
-     },
-     {
-      "text": "Apolipoprotein E geni anomaliyasi xavfni keskin oşiradi.",
-      "depth": 1
-     },
-     {
-      "text": "APP ni ortiqça işlab çiqaruvçi transgen siçqonlarda xotira buziladi.",
-      "depth": 1
-     },
-     {
-      "text": "Anti-amiloid antitanaçalar kasallikni sekinlaştiradi.",
-      "depth": 1
-     },
-     {
-      "text": "**Qon tomir omillari:**",
-      "depth": 0
-     },
-     {
-      "text": "Gipertenziya va ateroskleroz muhim. Serebrovaskulyar kasallik demensiyaning 2-sababi.",
-      "depth": 1
-     },
-     {
-      "text": "Gipertenziya, diabet va giperlipidemiya xavfni oşiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Demensiyali miyalarning 10–20% ida faqat vaskulyar demensiya böladi.",
-      "depth": 1
-     },
-     {
-      "text": "Keksa Alzheimer bemorlarining taxminan 50% ida “jim insultlar” bor.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch60-u59"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Klinik nuqtalar",
-    "id": "ch60-s-60-klinik-nuqtalar",
-    "bid": "ch60-u60"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Narkolepsiya: oreksin yöqolişi.",
-      "depth": 0
-     },
-     {
-      "text": "Uyqu markazlari şikasti uyqusizlik beradi.",
-      "depth": 0
-     },
-     {
-      "text": "EEG epilepsiya turlarini aniqlaşda işlatiladi: grand mal, petit mal (spike and dome), psixomotor.",
-      "depth": 0
-     },
-     {
-      "text": "Antiepileptik dorilarning mexanizmlari yuqorida.",
-      "depth": 0
-     },
-     {
-      "text": "Depressiya: MAO ingibitorlari, trisiklik antidepressantlar. Maniya: litiy. Şizofreniya: dopamin antagonistlari.",
-      "depth": 0
-     },
-     {
-      "text": "Alzheimer: amiloid, ApoE, Down sindromi, vaskulyar xavf omillari.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch60-u61"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch60-s-62-bogliqlik",
-    "bid": "ch60-u62"
-   },
-   {
-    "type": "paragraph",
-    "text": "49 (raphe va oğriq), 57 (Parkinson, Huntington), 58 (xotira), 59 (faollaştiruvçi tizimlar, limbik tizim).",
-    "bid": "ch60-u63"
+    "type": "figure",
+    "imageId": "r-ch60-08",
+    "bid": "ch60-s17"
    }
   ],
   "full": [
    {
+    "type": "heading",
+    "level": 2,
+    "text": "Kiriş",
+    "id": "ch60-kiris",
+    "bid": "ch60-o0"
+   },
+   {
     "type": "paragraph",
-    "text": "All of us are aware of the many different states of brain activity, including sleep, wakefulness, extreme excite ment, and even different levels of mood such as exhila ration, depression, and fear. All these states result from different activating or inhibiting forces generated usually within the brain. In Chapter 59, we began a partial discus sion of this subject when we described different systems that are capable of activating large portions of the brain. In this chapter, we present brief surveys of specific states of brain activity, beginning with sleep.",
-    "pdfPage": 713,
-    "bid": "ch60-f0"
+    "text": "Umrimizning taxminan uçdan birini uyquda ötkazamiz. Miya bu vaqtda öçmaydi — u **boşqa rejimda** işlaydi. Şu bölimda miya holatlarini köramiz: uyqu va uyğoqlik, ularning EEG dagi izi, boşqaruvdan çiqqan elektr faollik — epilepsiya, hamda mediator muvozanati buzilgan kasalliklar.",
+    "bid": "ch60-o1"
+   },
+   {
+    "type": "paragraph",
+    "text": "75 yil yaşagan odam ≈25 yil uxlaydi. Uyqu keraksiz bölganda, evolyutsiya bunça vaqtni allaqaçon \"tejab\" qolgan bölardi: uxlagan hayvon yirtqiçdan himoyasiz. Demak, u juda muhim.",
+    "bid": "ch60-o2"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "SLEEP",
-    "pdfPage": 713,
-    "id": "ch60-h-sleep",
-    "bid": "ch60-f1"
+    "text": "Uyqu",
+    "id": "ch60-uyqu",
+    "bid": "ch60-o3"
    },
    {
     "type": "paragraph",
-    "text": "Sleep is defined as unconsciousness from which a per son can be aroused by sensory or other stimuli. It is to be distinguished from _coma,_ which is unconsciousness from which a person cannot be aroused. There are mul tiple stages of sleep, from very light sleep to very deep sleep. Sleep researchers also divide sleep into two entirely different types of sleep that have different qualities, as described in the following section.",
-    "pdfPage": 713,
-    "bid": "ch60-f2"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "TWO TYPES OF SLEEP—SLOW-WAVE SLEEP AND RAPID EYE MOVEMENT SLEEP",
-    "pdfPage": 713,
-    "id": "ch60-h-two-types-of-sleep-slow-wave-sleep-and-rapid-eye-movement-sl",
-    "bid": "ch60-f3"
+    "text": "**Uyqu** — odamni stimul bilan **uyğotiş mumkin** bölgan huşsizlik. **Komadan** esa uyğotib bölmaydi. Asosiy farq şu.",
+    "bid": "ch60-o4"
    },
    {
     "type": "paragraph",
-    "text": "Each night, a person goes through stages of two major types of sleep that alternate with each other (**Figure 60-1**). These types are called (1) _rapid eye movement sleep_ (REM sleep), in which the eyes undergo rapid movements even though the person is still asleep, and (2) _slow-wave sleep_ or _non-REM_ (NREM) _sleep_, in which the brain waves are strong and of low frequency, as we discuss later.",
-    "pdfPage": 713,
-    "bid": "ch60-f4"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-60-01",
-    "bid": "ch60-f5"
-   },
-   {
-    "type": "paragraph",
-    "text": "REM sleep occurs in episodes that occupy about 25% of the sleep time in young adults; each episode normally recurs about every 90 minutes. This type of sleep is not so restful, and it is often associated with vivid dreaming. Most sleep during each night is of the slow-wave (NREM) variety, which is the deep, restful sleep that the person experiences during the first hour of sleep after having been awake for many hours.",
-    "pdfPage": 713,
-    "bid": "ch60-f6"
+    "text": "Yana bir farq: uyquda miya **faol işlaydi** va bosqiçlari muntazam almaşadi. Komada esa bu tartib yöqolgan. Narkoz ham uyqu emas — u dori çaqirgan, qaytuvçi komaga yaqinroq.",
+    "bid": "ch60-o5"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "REM (Paradoxical, Desynchronized) Sleep",
-    "pdfPage": 713,
-    "id": "ch60-h-rem-paradoxical-desynchronized-sleep",
-    "bid": "ch60-f7"
+    "text": "Ikki xil uyqu",
+    "id": "ch60-ikki-xil-uyqu",
+    "bid": "ch60-o6"
    },
    {
     "type": "paragraph",
-    "text": "In a normal night of sleep, bouts of REM sleep lasting 5 to 30 minutes usually appear on average every 90 minutes in young adults. When a person is extremely sleepy, each bout of REM sleep is short and may even be absent. As the person becomes more rested through the night, the durations of the REM bouts increase.",
-    "pdfPage": 713,
-    "bid": "ch60-f8"
+    "text": "Tun davomida ikki tur uyqu almaşib keladi: **sekin tölqinli (NREM)** va **tez köz harakatlari bilan keçuvçi (REM)** uyqu.",
+    "bid": "ch60-o7"
+   },
+   {
+    "type": "table",
+    "header": [
+     "",
+     "NREM",
+     "REM (\"paradoksal\")"
+    ],
+    "rows": [
+     [
+      "Ulişi (yoş kattalar)",
+      "≈75 %",
+      "≈25 %"
+     ],
+     [
+      "EEG",
+      "sekin, baland tölqinlar",
+      "uyğoqlikka öxşaş tez, past tölqinlar"
+     ],
+     [
+      "Muşak tonusi",
+      "pasaygan",
+      "deyarli yöq (köz va diafragmadan taşqari)"
+     ],
+     [
+      "Köz",
+      "tinç",
+      "tez harakatlanadi"
+     ],
+     [
+      "Tuş",
+      "bor, lekin kam esda qoladi",
+      "yorqin, esda qoladi"
+     ],
+     [
+      "Yurak, nafas",
+      "sekin, bir tekis",
+      "notekis"
+     ],
+     [
+      "Miya metabolizmi",
+      "pasayadi",
+      "≈20 % gaça oşişi mumkin"
+     ]
+    ],
+    "bid": "ch60-o8"
    },
    {
     "type": "paragraph",
-    "text": "REM sleep has several important characteristics: 1. \u0007It is an active form of sleep usually associated with dreaming and active bodily muscle movements. 2. \u0007The person is even more difficult to arouse by sen sory stimuli than during deep slow-wave sleep, and yet people usually awaken spontaneously in the morning during an episode of REM sleep. 3. \u0007Muscle tone throughout the body is exceedingly depressed, indicating strong inhibition of the spinal muscle control areas. 4. \u0007Heart rate and respiratory rate usually become ir regular, which is characteristic of the dream state. 5. \u0007Despite the extreme inhibition of the peripheral muscles, irregular muscle movements do occur in addition to the rapid movements of the eyes. 6. \u0007The brain is highly active in REM sleep, and overall brain metabolism may be increased as much as 20%. An electroencephalogram (EEG) shows a pattern of brain waves similar to those that occur during wakefulness. This type of sleep is also called _para doxical_ sleep because it is a paradox that a person can still be asleep, despite the presence of marked activity in the brain. In summary, REM sleep is a type of sleep in which the brain is quite active. However, the person is not fully aware of the surroundings and therefore is truly asleep.",
-    "pdfPage": 713,
-    "bid": "ch60-f9"
+    "text": "REM epizodlari örtaça har **90 daqiqada** keladi va 5–30 daqiqa davom etadi. Tunning boşida ular qisqa, çunki miya avval çuqur NREM uyquga \"töyadi\"; tongga yaqin REM uzayadi. Şuning uçun köpinça tuş örtasida uyğonamiz.",
+    "bid": "ch60-o9"
    },
    {
     "type": "paragraph",
-    "text": "We can understand the characteristics of deep slow-wave sleep by remembering the last time we were kept awake for more than 24 hours and the deep sleep that occurred dur ing the first hour after going to sleep. This sleep is exceed ingly restful and is associated with decreases in peripheral vascular tone and many other vegetative functions of the body. For example, 10% to 30% decreases occur in blood pressure, respiratory rate, and basal metabolic rate.",
-    "pdfPage": 713,
-    "bid": "ch60-f10"
+    "text": "Uyquni binoga tuşadigan liftga öxşating: har 90 daqiqada çuqur qavatga tuşib, yana yuqoriga — REM ga çiqasiz. Birinçi aylanişlarda lift eng pastgaça (N3) tuşadi, tongga yaqin esa yuqori qavatlarda qoladi. Amaliy natija: **erta turib uyquni 2 soatga qisqartirsangiz**, asosan REM ni yöqotasiz; **keç yotsangiz** ham soat tufayli uyqu tuzilişi buziladi.",
+    "bid": "ch60-o10"
    },
    {
     "type": "paragraph",
-    "text": "Although slow-wave sleep is frequently called “dream less sleep,” dreams and sometimes even nightmares do occur during slow-wave sleep. The difference between the dreams that occur in slow-wave sleep and those that occur in REM sleep is that those of REM sleep are associ ated with more bodily muscle activity. Also, the dreams of slow-wave sleep are usually not remembered because consolidation of the dreams in memory does not occur.",
-    "pdfPage": 713,
-    "pdfPageEnd": 714,
-    "bid": "ch60-f11"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "BASIC THEORIES OF SLEEP",
-    "pdfPage": 714,
-    "id": "ch60-h-basic-theories-of-sleep",
-    "bid": "ch60-f12"
+    "text": "REM \"paradoksal\": miya deyarli uyğoqdek faol, odam esa çuqur uxlaydi, muşaklari böşaşgan. Bu böşaşiş foydali — tuşdagi harakatni bajarib yubormaymiz.",
+    "bid": "ch60-o11"
    },
    {
     "type": "paragraph",
-    "text": "An earlier theory of sleep was that the excitatory ar eas of the upper brain stem, the _reticular activating system,_ simply became fatigued during the waking day and became inactive as a result. An important experi ment changed this thinking to the current view that _sleep is caused by an active inhibitory process,_ because it was discovered that transecting the brain stem at the level of the midpons creates a brain cortex that never goes to sleep. In other words, a center located below the midpontile level of the brain stem appears to be required to cause sleep by inhibiting other parts of the brain.",
-    "pdfPage": 714,
-    "lead": "Sleep Is Caused by an Active Inhibitory Process.",
-    "anchor": "ch60-h-sleep-is-caused-by-an-active-inhibitory-process",
-    "bid": "ch60-f13"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Neuronal Centers, Neurohumoral Substances, and Mechanisms That Can Cause Sleep—Possible Role for Serotonin",
-    "pdfPage": 714,
-    "id": "ch60-h-neuronal-centers-neurohumoral-substances-and-mechanisms-that",
-    "bid": "ch60-f14"
+    "text": "Köprikdagi maxsus neyronlar REM paytida orqa miyadagi motoneyronlarni glitsin va GAMK orqali tormozlaydi. Ba’zan uyğonganda bu tormoz bir-ikki daqiqa keçikib öçadi: odam közini oçgan, hammasini eşitadi, lekin qimirlay olmaydi. Bu **uyqu falaji**. Qörqinçli, ammo zararsiz; köpinça uyqusizlik va stressda uçraydi. Xalqda \"bosinqiraş\" deyilişi ham şundan.",
+    "bid": "ch60-o12"
    },
    {
     "type": "paragraph",
-    "text": "Stimulation of several specific areas of the brain can pro duce sleep with characteristics near those of natural sleep. Some of these areas are the following: 1. \u0007The _raphe nuclei in the lower half of the pons and in the medulla_ is the most conspicuous stimulation area for causing almost natural sleep. These nuclei comprise a thin sheet of special neurons located in the midline. Nerve fibers from these nuclei spread locally in the brain stem reticular formation and also upward into the thalamus, hypothalamus, most areas of the limbic system, and even the neocortex of the cerebrum. In addition, fibers extend down ward into the spinal cord, terminating in the poste rior horns, where they can inhibit incoming sensory signals, including pain, as discussed in Chapter 49. Many nerve endings of fibers from these raphe neu rons secrete _serotonin._ When a drug that blocks the formation of serotonin is administered to an animal, the animal often cannot sleep for the next several days. Therefore, it has been assumed that serotonin is a transmitter substance associated with the pro duction of sleep. 2. \u0007Stimulation of some areas in the _nucleus of the trac tus solitarius_ can also cause sleep. This nucleus is the termination in the medulla and pons for visceral sensory signals entering by way of the vagus and glossopharyngeal nerves. 3. \u0007Sleep can be promoted by stimulation of _several re gions in the diencephalon_, including (1) the rostral part of the hypothalamus, mainly in the suprachi asmal area, and (2) an occasional area in the diffuse nuclei of the thalamus.",
-    "pdfPage": 714,
-    "bid": "ch60-f15"
+    "text": "Yangi tuğilgan çaqaloq uyqusining **yarmi** REM, keksalarda u kamayadi. REM rivojlanayotgan miya uçun muhim deb taxmin qilinadi.",
+    "bid": "ch60-o13"
    },
    {
     "type": "paragraph",
-    "text": "Discrete lesions in the _raphe nuclei_ lead to a high state of wakefulness. This phenomenon is also true of bilateral lesions in the _medial rostral suprachi asmal area in the anterior hypothalamus._ In both cases, the excitatory reticular nuclei of the mesencephalon and upper pons seem to become released from inhibition, thus causing intense wakefulness. Indeed, sometimes le sions of the anterior hypothalamus can cause such intense wakefulness that the animal actually dies of exhaustion.",
-    "pdfPage": 714,
-    "lead": "Lesions in Sleep-Promoting Centers Can Cause Intense Wakefulness.",
-    "pdfPageEnd": 715,
-    "bid": "ch60-f16"
+    "text": "Çuqur **NREM** uyquda arterial bosim, nafas tezligi va asosiy almaşinuv 10–30 % pasayadi. Uzoq uyqusizlikdan keyingi birinçi soatdagi eng dam beruvçi uyqu şu.",
+    "bid": "ch60-o14"
    },
    {
     "type": "paragraph",
-    "text": "Experiments have shown that the cerebrospinal fluid and the blood or urine of animals that have been kept awake for several days contain a substance or substances that will cause sleep when injected into the brain ven tricular system of another animal. One likely substance has been identified as _muramyl peptide,_ a low-molecularweight substance that accumulates in the cerebrospinal fluid and urine in animals kept awake for several days. When only micrograms of this sleep-producing sub stance are injected into the third ventricle, almost natural sleep occurs within a few minutes, and the animal may stay asleep for several hours.",
-    "pdfPage": 715,
-    "lead": "Other Possible Transmitter Substances Related to Sleep.",
-    "anchor": "ch60-h-other-possible-transmitter-substances-related-to-sleep",
-    "bid": "ch60-f17"
-   },
-   {
-    "type": "paragraph",
-    "text": "Another substance that has similar effects in causing sleep is _delta sleep–inducing peptide_, a nonapeptide found in the cerebrospinal fluid after electrical stimulation of the thalamus to induce sleep. Several other potential sleep factors, mostly peptides, have been isolated from the cerebrospinal fluid or neuronal tissues of the brain stem of animals kept awake for days. It is possible that prolonged wakefulness causes progressive accumulation of a sleep factor or factors in the brain stem or cerebrospinal fluid that lead(s) to sleep.",
-    "pdfPage": 715,
-    "bid": "ch60-f18"
-   },
-   {
-    "type": "paragraph",
-    "text": "It is not understood why slow-wave sleep is broken periodically by REM sleep. However, drugs that mimic the action of acetylcholine increase the occurrence of REM sleep. Therefore, it has been postulated that the large acetylcholine-secreting neurons in the upper brain stem reticular formation might, through their extensive efferent fibers, activate many portions of the brain. This mechanism theoretically could cause the increased activity that occurs in certain brain regions in REM sleep, even though the signals are not channeled appropriately in the brain to cause normal conscious awareness that is characteristic of wakefulness.",
-    "pdfPage": 715,
-    "lead": "Possible Cause of REM Sleep.",
-    "anchor": "ch60-h-possible-cause-of-rem-sleep",
-    "bid": "ch60-f19"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Cycle Between Sleep and Wakefulness",
-    "pdfPage": 715,
-    "id": "ch60-h-cycle-between-sleep-and-wakefulness",
-    "bid": "ch60-f20"
-   },
-   {
-    "type": "paragraph",
-    "text": "The preceding discussions have merely identified neuro nal areas, transmitters, and mechanisms that are related to sleep; they have not explained the cyclical, reciprocal operation of the sleep-wakefulness cycle. There is as yet no definitive explanation. Therefore, we might suggest the following possible mechanism for causing the sleepwakefulness cycle.",
-    "pdfPage": 715,
-    "bid": "ch60-f21"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the sleep centers are _not_ activated, the mesen cephalic and upper pontile reticular activating nuclei are released from inhibition, which allows the reticular acti vating nuclei to become spontaneously active. This spon taneous activity in turn excites both the cerebral cortex and the peripheral nervous system, both of which send numerous _positive feedback_ signals back to the same reticular activating nuclei to activate them still further.",
-    "pdfPage": 715,
-    "bid": "ch60-f22"
-   },
-   {
-    "type": "paragraph",
-    "text": "Therefore, once wakefulness begins, it has a natural ten dency to sustain itself because of all this positive feedback activity.",
-    "pdfPage": 715,
-    "bid": "ch60-f23"
-   },
-   {
-    "type": "paragraph",
-    "text": "Then, after the brain remains activated for many hours, even the neurons in the activating system presumably become fatigued. Consequently, the positive feedback cycle between the mesencephalic reticular nuclei and the cerebral cortex fades and the sleep-promoting effects of the sleep centers take over, leading to rapid transition from wakefulness back to sleep.",
-    "pdfPage": 715,
-    "bid": "ch60-f24"
-   },
-   {
-    "type": "paragraph",
-    "text": "This overall theory could explain the rapid transitions from sleep to wakefulness and from wakefulness to sleep. It could also explain arousal—that is, the insomnia that occurs when a person’s mind becomes preoccupied with a thought—and the wakefulness that is produced by bodily physical activity.",
-    "pdfPage": 715,
-    "bid": "ch60-f25"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Orexin_ (also called _hypocretin)_ is produced by neurons in the hypothalamus that provide excitatory input to many other areas of the brain where there are orexin receptors. Orexin neurons are most active during waking and almost stop firing during slow wave and REM sleep. Loss of orexin signaling as a result of defective orexin receptors or de struction of orexin-producing neurons causes _narcolepsy_, a sleep disorder characterized by overwhelming daytime drowsiness and sudden attacks of sleep that can occur, even when a person is talking or working. Patients with narcolepsy may also experience a sudden loss of muscle tone _(cataplexy)_ that can be partial or even severe enough to cause paralysis during the attack. These observations point to an important role for orexin neurons in maintain ing wakefulness, but their contribution to the normal daily cycle between sleep and wakefulness is unclear.",
-    "pdfPage": 715,
-    "lead": "Role of Orexin Neurons in Arousal and Wakefulness.",
     "boxed": true,
-    "bid": "ch60-f26"
+    "text": "🩺 **REM xulq buzilişi.** Ayrim katta yoşlilarda REM dagi muşak böşaşişi yöqoladi: odam tuşida yugursa, oyoği ham harakatlanadi, baqiradi, yonidagini urib yuborişi mumkin. Bu holat ba’zan yillar oldin Parkinson kasalligidan darak beradi.",
+    "bid": "ch60-o15"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "SLEEP HAS IMPORTANT PHYSIOLOGICAL FUNCTIONS",
-    "pdfPage": 715,
-    "id": "ch60-h-sleep-has-important-physiological-functions",
-    "bid": "ch60-f27"
+    "text": "Uyqu bosqiçlari",
+    "id": "ch60-uyqu-bosqic-lari",
+    "bid": "ch60-o16"
    },
    {
     "type": "paragraph",
-    "text": "There is little doubt that sleep has important functions. It exists in all mammals, and after total deprivation there is usually a period of “catch-up” or “rebound” sleep; after selec tive deprivation of REM or slow-wave sleep, there is also a selective rebound of these specific stages of sleep. Even mild sleep restriction over a few days may degrade cogni tive and physical performance, overall productivity, and the health of a person. The essential role of sleep in homeostasis is perhaps most vividly demonstrated by the fact that rats deprived of sleep for 2 to 3 weeks may actually die. Despite the obvious importance of sleep, our understanding of why sleep is an essential part of life is still limited.",
-    "pdfPage": 715,
-    "bid": "ch60-f28"
+    "text": "NREM hozir uç bosqiçga bölinadi (eski tasnifda N3 ikkiga — 3 va 4 ga ajratilgan):",
+    "bid": "ch60-o17"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**N1** — uyquga ketiş, yengil uyqu; alfa yöqolib, teta çiqadi;",
+      "depth": 0
+     },
+     {
+      "text": "**N2** — **uyqu urçuqlari** va **K-komplekslar**;",
+      "depth": 0
+     },
+     {
+      "text": "**N3** — çuqur uyqu, katta **delta tölqinlar**; uyğotiş qiyin, uyğotilgan odam bir muddat gangib turadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o18"
    },
    {
     "type": "paragraph",
-    "text": "Sleep causes two major types of physiological effects: first, effects on the nervous system, and second, effects on other functional systems of the body. Mammals, and even invertebrate animals, sleep more in the setting of infec tious as well as non-infectious illnesses. Sickness-induced sleep has been suggested to be a beneficial response that diverts the organism’s energy resources from neural and motor demands to fighting off infectious or injurious insults.",
-    "pdfPage": 715,
-    "bid": "ch60-f29"
-   },
-   {
-    "type": "paragraph",
-    "text": "Lack of sleep certainly affects the functions of the central nervous system. Prolonged wakefulness is often associated with progressive malfunction of the thought processes and sometimes even causes abnormal behav ioral activities. We are all familiar with the increased sluggishness of thought that occurs toward the end of a prolonged wakeful period, but in addition, a person can become irritable or even psychotic after forced wake fulness. Therefore, we can assume that sleep in multiple ways restores both normal levels of brain activity and nor mal “balance” among the different functions of the central nervous system.",
-    "pdfPage": 716,
-    "bid": "ch60-f30"
-   },
-   {
-    "type": "paragraph",
-    "text": "Sleep has been postulated to serve many functions, including the following: (1) neural maturation; (2) facilita tion of learning or memory; (3) targeted erasure of syn apses to “forget” unimportant information that might clutter the synaptic network; (4) cognition; (5) clearance of metabolic waste products generated by neural activ ity in the awake brain; and (6) conservation of metabolic energy. There is some evidence for each of these func tions, but evidence supporting each of these ideas has been challenged. We might postulate that _the principal value of sleep is to restore natural balances among the neu ronal centers,_ which is necessary for overall health_._ The specific physiological functions of sleep, however, remain a mystery and are the subject of much research.",
-    "pdfPage": 716,
-    "bid": "ch60-f31"
-   },
-   {
-    "type": "paragraph",
-    "text": "Electrical recordings from the surface of the brain or even from the outer surface of the head demonstrate that there is continuous electrical activity in the brain. Both the intensity and the patterns of this electrical activity are determined by the level of excitation of different parts of the brain resulting from _sleep, wakefulness,_ or brain disorders such as _epilepsy_ or even _psychoses._ The undulations in the recorded electrical potentials, shown in **Figure 60-2**, are called _brain waves,_ and the entire record is called an _electroencephalogram_ (EEG).",
-    "pdfPage": 716,
-    "boxed": true,
-    "bid": "ch60-f32"
+    "text": "**Nega uyğotiş vaqti muhim?** N1 da uyğotilgan odam \"men uxlamagan edim\" deydi. N3 da uyğotilgani esa yarim soat karaxt yuradi. Şuning uçun kunduzgi qisqa uyqu **15–20 daqiqa** bölsa, odam yengil turadi: N3 ga hali tuşmagan böladi. Bolalarda uyquda yuriş va tungi qörquv ham N3 dan çala uyğonişda yuz beradi, tuşdan emas.",
+    "bid": "ch60-o19"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-60-02",
-    "bid": "ch60-f33"
-   },
-   {
-    "type": "paragraph",
-    "text": "The intensities of brain waves recorded from the sur face of the scalp range from 0 to 200 microvolts, and their frequencies range from once every few seconds to 50 or more per second. The character of the waves is dependent on the degree of activity in respective parts of the cerebral cortex, and the waves change markedly between the states of wakefulness and sleep and coma.",
-    "pdfPage": 716,
-    "boxed": true,
-    "bid": "ch60-f34"
-   },
-   {
-    "type": "paragraph",
-    "text": "Much of the time, the brain waves are irregular and no specific pattern can be discerned in the EEG. At other times, distinct patterns do appear, some of which are char acteristic of specific abnormalities of the brain such as epi lepsy, which is discussed later.",
-    "pdfPage": 716,
-    "boxed": true,
-    "bid": "ch60-f35"
-   },
-   {
-    "type": "paragraph",
-    "text": "In healthy people, most waves in the EEG can be classi fied as _alpha, beta, theta,_ and _delta waves,_ which are shown in **Figure 60-2**.",
-    "pdfPage": 716,
-    "boxed": true,
-    "bid": "ch60-f36"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Alpha waves_ are rhythmical waves that occur at fre quencies between 8 and 13 cycles/sec and are found in the EEGs of almost all healthy adults when they are awake and in a quiet, resting state of cerebration. These waves occur most intensely in the occipital region but can also be re corded from the parietal and frontal regions of the scalp.",
-    "pdfPage": 716,
-    "boxed": true,
-    "bid": "ch60-f37"
-   },
-   {
-    "type": "paragraph",
-    "text": "Their voltage is usually about 50 microvolts. During deep sleep, the alpha waves disappear.",
-    "pdfPage": 716,
-    "boxed": true,
-    "bid": "ch60-f38"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the awake person’s attention is directed to some specific type of mental activity, the alpha waves are replaced by asynchronous, higher frequency but lower voltage _beta waves._ **Figure 60-3** shows the effect on the alpha waves of simply opening the eyes in bright light and then closing the eyes. Note that the visual sensations cause immediate ces sation of the alpha waves and that these waves are replaced by low-voltage, asynchronous beta waves.",
-    "pdfPage": 716,
-    "boxed": true,
-    "bid": "ch60-f39"
+    "imageId": "r-ch60-01",
+    "bid": "ch60-o20"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-60-03",
-    "bid": "ch60-f40"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Beta waves_ occur at frequencies greater than 14 cycles/ sec and as high as 80 cycles/sec. They are recorded mainly from the parietal and frontal regions during specific activa tion of these parts of the brain.",
-    "pdfPage": 716,
-    "boxed": true,
-    "bid": "ch60-f41"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Theta waves_ have frequencies between four and 7 cy cles/sec. They occur normally in the parietal and temporal regions in children, but they also occur during emotional stress in some adults, particularly during disappointment and frustration. Theta waves also occur in many brain dis orders, often in degenerative brain states.",
-    "pdfPage": 716,
-    "boxed": true,
-    "bid": "ch60-f42"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Delta waves_ include all the waves of the EEG with fre quencies less than 3.5 cycles/sec, and they often have volt ages two to four times greater than most other types of brain waves. They occur in very deep sleep, in infancy, and in per sons with serious organic brain disease. They also occur in the cortex of animals that have had subcortical transections in which the cerebral cortex is separated from the thalamus. Therefore, delta waves can occur strictly in the cortex inde pendent of activities in lower regions of the brain.",
-    "pdfPage": 716,
-    "boxed": true,
-    "bid": "ch60-f43"
-   },
-   {
-    "type": "paragraph",
-    "text": "The discharge of a single neuron or single nerve fiber in the brain can never be recorded from the surface of the head. Instead, many thousands or even millions of neurons or fibers _must fire synchronously_ for the potentials from the individual neurons or fibers to summate enough to be re corded through the skull. Thus, the intensity of the brain waves from the scalp is determined mainly by the numbers of neurons and fibers that fire _in synchrony_ with one an other, not by the total level of electrical activity in the brain. In fact, strong _nonsynchronous_ nerve signals often nullify one another in the recorded brain waves because of oppos ing polarities. This phenomenon is demonstrated in **Figure 60-3**, which shows, when the eyes were closed, synchro nous discharge of many neurons in the cerebral cortex at a frequency of about 12/sec, thus causing _alpha waves._ Then, when the eyes were opened, the activity of the brain in creased greatly, but synchronization of the signals became so little that the brain waves mainly nullified one another. The resultant effect was low voltage waves of generally high but irregular frequency, the _beta waves._",
-    "pdfPage": 716,
-    "boxed": true,
-    "pdfPageEnd": 717,
-    "bid": "ch60-f44"
-   },
-   {
-    "type": "paragraph",
-    "text": "Alpha waves will _not_ occur in the cerebral cortex without cortical connections with the thalamus. Conversely, stimulation in the nonspecific layer of _reticular nuclei_ that surround the thalamus or in “dif fuse” nuclei deep inside the thalamus often sets up elec trical waves in the thalamocortical system at a frequency between 8 and 13/sec, which is the natural frequency of the alpha waves. Therefore, alpha waves are thought to re sult from spontaneous feedback oscillation in this diffuse thalamocortical system, possibly including the reticular ac tivating system in the brain stem as well. This oscillation presumably causes the periodicity of the alpha waves and the synchronous activation of literally millions of cortical neurons during each wave.",
-    "pdfPage": 717,
-    "lead": "Origin of Alpha Waves.",
-    "boxed": true,
-    "bid": "ch60-f45"
-   },
-   {
-    "type": "paragraph",
-    "text": "Transection of the fiber tracts from the thalamus to the cerebral cortex, which blocks tha lamic activation of the cortex and thereby eliminates the alpha waves, nevertheless does not block delta waves in the cortex. This indicates that some synchronizing mechanism can occur in the cortical neuronal system by itself—mainly independent of lower structures in the brain—to cause the delta waves.",
-    "pdfPage": 717,
-    "lead": "Origin of Delta Waves.",
-    "boxed": true,
-    "bid": "ch60-f46"
-   },
-   {
-    "type": "paragraph",
-    "text": "Delta waves also occur during deep slow-wave sleep, which suggests that the cortex then is mainly released from the activating influences of the thalamus and other lower centers.",
-    "pdfPage": 717,
-    "boxed": true,
-    "bid": "ch60-f47"
-   },
-   {
-    "type": "paragraph",
-    "text": "There is a general correlation between level of cerebral ac tivity and average frequency of the EEG rhythm, with the average frequency increasing progressively with higher degrees of activity. This is demonstrated in **Figure 60-4**, which shows the existence of delta waves in surgical anes thesia and deep sleep, theta waves in psychomotor states, alpha waves during relaxed states, and beta waves during periods of intense mental activity or fright. _During periods of mental activity, the waves usually become asynchronous rather than synchronous, so the voltage falls considerably_",
-    "pdfPage": 717,
-    "boxed": true,
-    "bid": "ch60-f48"
+    "imageId": "r-ch60-03",
+    "bid": "ch60-o21"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-60-04",
-    "bid": "ch60-f49"
+    "imageId": "r-ch60-04",
+    "bid": "ch60-o22"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Uyqu nega boşlanadi",
+    "id": "ch60-uyqu-nega-bos-lanadi",
+    "bid": "ch60-o23"
    },
    {
     "type": "paragraph",
-    "text": "_despite markedly increased cortical activity,_ as shown in **Figure 60-3.**",
-    "pdfPage": 717,
-    "boxed": true,
-    "bid": "ch60-f50"
+    "text": "Ilgari uyqu \"çarçoq\" — faollaştiruvçi tizimning holdan töyişi deb hisoblangan. Keyin bir tajriba fikrni özgartirdi: miya ustuni köprikning **örtasidan** kesilganda oldingi miya umuman uxlamay qöygan. Demak, pastda uyquni **faol** çaqiruvçi soha bor. Uyqu — passiv öçiş emas, **faol tormozlaniş**.",
+    "bid": "ch60-o24"
    },
    {
     "type": "paragraph",
-    "text": "**Figure 60-1** shows typical EEG patterns in different stages of wakefulness and sleep. Alert wakefulness is character ized by high-frequency _beta waves,_ whereas quiet wakeful ness is usually associated with _alpha waves,_ as demonstrat ed by the first two EEGs of the figure.",
-    "pdfPage": 717,
-    "boxed": true,
-    "bid": "ch60-f51"
+    "text": "Farqi katta: çiroq batareyasi tugab öçişi ham mumkin, kimdir **tugmani bosib** öçirişi ham mumkin. Uyqu — ikkinçisi.",
+    "bid": "ch60-o25"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Uyğoqlik va uyqu kaliti",
+    "id": "ch60-uyg-oqlik-va-uyqu-kaliti",
+    "bid": "ch60-o26"
    },
    {
     "type": "paragraph",
-    "text": "Slow-wave sleep is divided into four stages. In the first stage, a stage of light sleep, the voltage of the EEG waves becomes low. This stage is broken by “_sleep spindles_” (i.e., short spindle-shaped bursts of alpha waves that occur pe riodically). In stages 2, 3, and 4 of slow-wave sleep, the fre quency of the EEG becomes progressively slower until it reaches a frequency of only one to three waves per second in stage 4; these waves are _delta waves._",
-    "pdfPage": 717,
-    "boxed": true,
-    "bid": "ch60-f52"
+    "text": "Hozirgi tuşunça ikki raqib guruhga tayanadi:",
+    "bid": "ch60-o27"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Uyğotuvçilar** — kök doğ (noradrenalin), tikuv yadrolari (serotonin), gipotalamusning tuberomammillyar yadrosi (gistamin), köprik–örta miya xolinergik neyronlari. Ular uyğoqlikda faol, NREM da sust. REM da esa xolinergik neyronlar yana yonadi, kök doğ va tikuv yadrolari deyarli jim qoladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Uxlatuvçi** — gipotalamusning **ventrolateral preoptik yadrosi** (GAMK): uyğotuvçilarning hammasini tormozlaydi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o28"
    },
    {
     "type": "paragraph",
-    "text": "**Figure 60-1** also shows the EEG during REM sleep. It is often difficult to tell the difference between this brain wave pattern and that of an awake, active person. The waves are irregular and of high frequency, which are normally sug gestive of desynchronized nervous activity as found in the awake state. Therefore, REM sleep is frequently called _de synchronized sleep_ because there is lack of synchrony in the firing of the neurons despite significant brain activity.",
-    "pdfPage": 717,
-    "boxed": true,
-    "bid": "ch60-f53"
+    "text": "Ikkalasi bir-birini tormozlagani uçun tizim **kalit** kabi işlaydi: yo u tomonda, yo bu tomonda; örtada uzoq turmaydi. Lateral gipotalamusning **oreksin** (gipokretin) neyronlari uyğoqlik tomonini \"bosib\" turadi.",
+    "bid": "ch60-o29"
    },
    {
     "type": "paragraph",
-    "text": "Seizures are temporary disruptions of brain function caused by uncontrolled excessive neuronal activity. De pending on the distribution of neuronal discharges, seizure manifestations can range from experiential phenomena that are barely noticeable to dramatic convulsions. These temporary _symptomatic_ seizures usually do not persist if the underlying disorder is corrected. They can be caused by multiple neurological or medical conditions, such as acute electrolyte disorders, hypoglycemia, drugs (e.g., cocaine), eclampsia, kidney failure, hypertensive encephalopathy, meningitis, and so forth. Approximately 5% to 10% of the population will have at least one seizure in their lifetime.",
-    "pdfPage": 717,
-    "boxed": true,
-    "bid": "ch60-f54"
+    "text": "Bolalar arğimçoq taxtasini (ikki uçli belançakni) eslang: bir uçi kötarilsa, ikkinçisi albatta tuşadi, örtada turib qolmaydi. Bu foydali — yarim uyqu holatida yuriş xavfli bölar edi. Oreksin esa uyğoqlik tomonida ötirgan oğir bola: u bor ekan, taxta tasodifan ağdarilmaydi.",
+    "bid": "ch60-o30"
    },
    {
     "type": "paragraph",
-    "text": "In contrast to symptomatic seizures, _epilepsy_ is a chronic condition of _recurrent seizures_ that can also vary from brief and nearly undetectable symptoms to periods of vigorous shaking and convulsions. Epilepsy is not a single disease. Its clinical symptoms are heterogeneous and reflect multi ple underlying pathophysiological mechanisms that cause cerebral dysfunction and injury, such as trauma, stroke, tumors, infection, or degenerative changes. Hereditary fac tors appear to be important, although a specific cause can not be identified in many patients and several factors may coexist, reflecting an acquired brain pathology and genetic predisposition. Epilepsy is estimated to affect approximate ly 1% of the population, or 65 million people worldwide.",
-    "pdfPage": 717,
-    "boxed": true,
-    "bid": "ch60-f55"
+    "text": "**Dorilar ham şu kalitga tegadi:**",
+    "bid": "ch60-o31"
    },
    {
-    "type": "paragraph",
-    "text": "At a basic level an epileptic seizure is caused by a disrup tion of the normal balance between inhibitory and excita tory currents or transmission in one or more regions of the brain. Drugs or pathological factors that increase neuronal excitation or impair inhibition tend to be _epileptogenic_ (i.e., predisposing a person to epilepsy), whereas effective antie pileptic drugs attenuate excitation and facilitate inhibition. In cases in which a person has brain injury due to trauma, stroke, or infection, there may be a delay of several months or years after the injury before the seizures begin.",
-    "pdfPage": 718,
-    "boxed": true,
-    "bid": "ch60-f56"
-   },
-   {
-    "type": "paragraph",
-    "text": "Epileptic seizures can be classified into two major types: (1) _focal seizures_ (also called _partial seizures_) that are lim ited to a focal area of one cerebral hemisphere, and (2) _gen eralized seizures_ that diffusely involve both hemispheres of the cerebral cortex. However, partial seizures may some times evolve into generalized seizures.",
-    "pdfPage": 718,
-    "boxed": true,
-    "bid": "ch60-f57"
-   },
-   {
-    "type": "paragraph",
-    "text": "Focal epileptic seizures begin in a small localized region of the cerebral cortex or deeper structures of the cer ebrum and brain stem and have clinical manifestations that reflect the function of the affected brain area. Most often, focal epilepsy results from some localized organic lesion or functional abnormality, such as (1) scar tissue in the brain that pulls on the adjacent neuronal tissue, (2) a tumor that compresses an area of the brain, (3) a de stroyed area of brain tissue, or (4) congenitally deranged local circuitry.",
-    "pdfPage": 718,
-    "boxed": true,
-    "bid": "ch60-f58"
-   },
-   {
-    "type": "paragraph",
-    "text": "These lesions can promote extremely rapid discharges in the local neurons; when the discharge rate rises above several hundred per second, synchronous waves begin to spread over adjacent cortical regions. These waves presum ably result from _localized reverberating circuits_ that may gradually recruit adjacent areas of the cortex into the epi leptic discharge zone. The process spreads to adjacent areas at a rate as slow as a few millimeters per minute to as fast as several centimeters per second.",
-    "pdfPage": 718,
-    "boxed": true,
-    "bid": "ch60-f59"
-   },
-   {
-    "type": "paragraph",
-    "text": "Focal seizures can spread locally from a focus or more re motely to the contralateral cortex and subcortical areas of the brain through projections to the thalamus, which has wide spread connections to both hemispheres (**Figure 60-5**). When such a wave of excitation spreads over the motor cortex, it causes a progressive “march” of muscle contractions through out the opposite side of the body, beginning most characteris tically in the mouth region and marching progressively down ward to the legs but at other times marching in the opposite direction. This phenomenon is called _Jacksonian march._",
-    "pdfPage": 718,
-    "boxed": true,
-    "bid": "ch60-f60"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "eski antigistaminlar gistaminni tösadi → uyqu keladi;",
+      "depth": 0
+     },
+     {
+      "text": "benzodiazepinlar GAMK ni kuçaytiradi → uyqu keladi;",
+      "depth": 0
+     },
+     {
+      "text": "oreksin retseptori blokatorlari uyğoqlik \"yukini\" oladi → uyqusizlikda qöllanadi;",
+      "depth": 0
+     },
+     {
+      "text": "amfetamin noradrenalin va dofaminni oşiradi → uyqu qoçadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o32"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-60-05",
-    "bid": "ch60-f61"
+    "imageId": "r-ch60-05",
+    "bid": "ch60-o33"
    },
    {
     "type": "paragraph",
-    "text": "Focal seizures are often classified as _simple partial sei zures_ when there is no major change in consciousness or as _complex partial seizures_ when consciousness is impaired. Simple partial seizures may be preceded by an _aura_, with sensations such as fear, followed by motor signs, such as rhythmic jerking or tonic stiffening movements of a body part. A focal epileptic attack may remain confined to a single area of the brain, often the temporal lobe, but in some cases strong signals spread from the focal region, and the person may lose consciousness. Complex partial seizures may also begin with an aura followed by impaired consciousness and strange repetitive movements _(automatisms),_ such as chew ing or lip smacking. After recovery from the seizure the per son may have no memory of the attack, except for the aura.",
-    "pdfPage": 718,
-    "boxed": true,
-    "bid": "ch60-f62"
+    "text": "Serotoninning roli murakkab: ayrim hayvon tajribalarida u bloklansa, uyqusizlik kuzatilgan, lekin tikuv neyronlari uyğoqlikda eng faol. Demak, u oddiy \"uyqu moddasi\" emas, uyquga tayyorlaşda qatnaşuvçi modulyator bölsa kerak.",
+    "bid": "ch60-o34"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Uyqu bosimi va soat",
+    "id": "ch60-uyqu-bosimi-va-soat",
+    "bid": "ch60-o35"
    },
    {
     "type": "paragraph",
-    "text": "The time after the seizure, prior to the return of normal neu rological function, is called the _postictal period._",
-    "pdfPage": 718,
-    "boxed": true,
-    "bid": "ch60-f63"
+    "text": "Uyqu vaqtini ikki kuç belgilaydi:",
+    "bid": "ch60-o36"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**uyqu bosimi** — uyğoqlikda miyada uyquni çaqiruvçi moddalar, ayniqsa **adenozin** yiğiladi. Uzoq uyğoq hayvon likvori boşqasiga yuborilsa, u ham uxlab qolişi şuni körsatadi;",
+      "depth": 0
+     },
+     {
+      "text": "**sutkalik soat** — suprakiazmatik yadro (59-bölim).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o37"
    },
    {
     "type": "paragraph",
-    "text": "_Psychomotor, temporal lobe,_ and _limbic seizures_ are terms that have been used in the past to describe many of the behaviors that are now classified as complex partial seizures. However, these terms are not synonymous. Com plex partial seizures can arise from regions other than the temporal lobe and do not always involve the limbic system. Also, automatisms (the “psychomotor” element) are not always present in complex partial seizures. Attacks of this type frequently involve part of the limbic portion of the brain, such as the hippocampus, the amygdala, the septum, and/or portions of the temporal cortex.",
-    "pdfPage": 718,
-    "boxed": true,
-    "pdfPageEnd": 719,
-    "bid": "ch60-f64"
+    "text": "**Ikki kuçni birga köring.** Tuni bilan uxlamadingiz. Tong soat 5 da ölgudek uyqu bosadi, soat 10 da esa sal yengillaşasiz — garçi uyqusizlik yana 5 soatga uzaygan bölsa ham. Sababi: uyqu bosimi ösişda davom etdi, lekin **soat** kunduzgi rejimga ötib, uyğoqlikni qöllay boşladi.",
+    "bid": "ch60-o38"
    },
    {
     "type": "paragraph",
-    "text": "The lowest tracing of **Figure 60-6** demonstrates a typi cal EEG during a psychomotor seizure, showing a lowfrequency rectangular wave with a frequency between 2 and 4/sec and with occasional superimposed 14/sec waves.",
-    "pdfPage": 719,
     "boxed": true,
-    "bid": "ch60-f65"
+    "text": "🩺 **Nega qahva uyquni oçiradi?** Kofein adenozin retseptorini band qiladi: adenozin yiğilgan, lekin miya uni sezmaydi. Ta’sir tugagaç, uyqu bosimi birdan seziladi. Kofeinning yarim ölçami ≈5 soatda çiqib ketadi, şuning uçun keçki qahva uyqu çuqurligini kamaytiradi.",
+    "bid": "ch60-o39"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Narkolepsiya.** Oreksin neyronlari yöqolsa, kalit beqaror böladi: kunduzi bartaraf etib bölmaydigan uyqu xurujlari, kulgi yoki hayajonda tonusning birdan yöqolişi (**katapleksiya**), uyquga ketişda gallyutsinatsiya va falaj hissi.",
+    "bid": "ch60-o40"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Uyqu nega kerak",
+    "id": "ch60-uyqu-nega-kerak",
+    "bid": "ch60-o41"
+   },
+   {
+    "type": "paragraph",
+    "text": "Barça sut emizuvçilar uxlaydi. Uyqusizlikdan keyin miya qarzni qaytaradi, hatto aynan yetişmagan bosqiçni. 2–3 hafta uxlatilmagan kalamuş öladi. Taxmin qilingan vazifalar:",
+    "bid": "ch60-o42"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "xotirani mustahkamlaş va keraksiz sinapslarni kuçsizlantiriş;",
+      "depth": 0
+     },
+     {
+      "text": "miyaning yetilişi;",
+      "depth": 0
+     },
+     {
+      "text": "metabolik çiqindilarni likvor orqali yuviş (62-bölim);",
+      "depth": 0
+     },
+     {
+      "text": "energiyani tejaş, immunitetni qöllaş — kasal odam köproq uxlaydi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o43"
+   },
+   {
+    "type": "paragraph",
+    "text": "Uyqusiz qolgan odamda avval diqqat va qaror susayadi, keyin asabiylik, juda uzoq bölsa — gallyutsinatsiya ham paydo böladi.",
+    "bid": "ch60-o44"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eng xavflisi — odam özining susayganini **sezmaydi**. 17–19 soat uyğoq yurgan odamning reaksiyasi yengil mast odamnikiga yaqinlaşadi. Haydovçida bir neça soniyalik \"mikrouyqu\" bölişi mumkin: 90 km/soat tezlikda 4 soniya — 100 metr yöl köz yumuq.",
+    "bid": "ch60-o45"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Yaxşi uyqu uçun.** Har kuni bir vaqtda turing; ertalab yoruğga çiqing; tuşdan keyin kofeinni kamaytiring; xona salqin va qoronği bölsin; uxlolmasangiz, 20 daqiqadan keyin turib, sokin iş qiling. Alkogol uxlatadi, lekin uyquning ikkinçi yarmini parçalaydi. Baland xurrak, nafas töxtaşi va kunduzgi uyquçanlik bölsa, **uyqu apnoesi** tekşirilişi kerak (42-bölim).",
+    "bid": "ch60-o46"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Miya tölqinlari: EEG",
+    "id": "ch60-miya-to-lqinlari-eeg",
+    "bid": "ch60-o47"
+   },
+   {
+    "type": "paragraph",
+    "text": "Boş terisiga qöyilgan elektrodlar 0–200 µV li tebranişni yozadi — **elektroensefalogramma (EEG)**. U alohida neyronning harakat potensialini emas, millionlab piramida hujayralaridagi **postsinaptik potensiallar yiğindisini** körsatadi.",
+    "bid": "ch60-o48"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nega bitta neyron körinmaydi? EEG — stadion taşqarisida turib içkaridagi şovqinni eşitiş kabi: bir kişining gapi eşitilmaydi, lekin minglab odam **birga** hayqirsa, eşitiladi. Piramida hujayralari bir-biriga parallel tizilgani uçun ularning mayda toklari qöşilib, boş terisigaça yetadi.",
+    "bid": "ch60-o49"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Tölqin",
+     "Tezligi",
+     "Qaçon"
+    ],
+    "rows": [
+     [
+      "**Alfa**",
+      "8–13 Hz, ≈50 µV",
+      "uyğoq, tinç, köz yumuq; ensada kuçli"
+     ],
+     [
+      "**Beta**",
+      "14 Hz dan yuqori, past",
+      "diqqat, faol fikr, köz oçiq"
+     ],
+     [
+      "**Teta**",
+      "4–7 Hz",
+      "bolalarda, uyquga ketişda, kuçli xafalikda; ayrim kasalliklarda"
+     ],
+     [
+      "**Delta**",
+      "3,5 Hz dan past, baland",
+      "çuqur uyqu, çaqaloqlik, oğir miya kasalligi, narkoz"
+     ]
+    ],
+    "bid": "ch60-o50"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Nega faol miyada tölqin past?",
+    "id": "ch60-nega-faol-miyada-to-lqin-past",
+    "bid": "ch60-o51"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tölqin balandligi faollik miqdorini emas, **sinxronlikni** körsatadi. Stadionda hamma birga qarsak çalsa, kuçli ritm eşitiladi; har kim öziça çalsa — bir tekis şovqin. Köz yumuq bölganda millionlab neyron birga tebranadi — alfa. Köz oçilişi bilan har qaysisi öz işiga tuşadi, signallar bir-birini yöqqa çiqaradi — past va tez beta.",
+    "bid": "ch60-o52"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-60-06",
-    "bid": "ch60-f66"
+    "imageId": "r-ch60-02",
+    "bid": "ch60-o53"
    },
    {
     "type": "paragraph",
-    "text": "Generalized epileptic seizures are characterized by diffuse, excessive, and uncontrolled neuronal discharges that at the outset spread rapidly and simultaneously to both cerebral hemispheres through interconnections between the thala mus and cortex (**Figure 60-5**). However, it is sometimes difficult clinically to distinguish between a primary general ized seizure and a focal seizure that spreads rapidly. Gener alized seizures are subdivided primarily on the basis of the ictal motor manifestations which, in turn, depend on the extent to which subcortical and brain stem regions partici pate in the seizure.",
-    "pdfPage": 719,
+    "text": "**Kelib çiqişi.** Alfa uçun talamus va qobiq orasidagi aloqa şart — u şu halqaning tebranişi. Delta esa qobiq talamusdan uzilganda ham paydo böladi: bu qobiqning öz \"sukutdagi\" ritmi.",
+    "bid": "ch60-o54"
+   },
+   {
+    "type": "paragraph",
+    "text": "Umumiy qoida: miya qança faol bölsa, EEG şunça **tez va past**.",
+    "bid": "ch60-o55"
+   },
+   {
+    "type": "paragraph",
+    "text": "**EEG ni öqiş — uç savol:**",
+    "bid": "ch60-o56"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Qança tez?** Sekinlaşgan bölsa — uyqu, narkoz yoki zarar.",
+      "depth": 0
+     },
+     {
+      "text": "**Ikki tomon bir xilmi?** Bir tomonda sekin tölqin bölsa, şu yerda öçoq bölişi mumkin.",
+      "depth": 0
+     },
+     {
+      "text": "**Ötkir çöqqilar bormi?** Bölsa — epilepsiyaga moyillik belgisi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o57"
+   },
+   {
+    "type": "paragraph",
+    "text": "Miya ölimida tölqin umuman bölmaydi; taşxis esa EEG ning özi bilan emas, klinik mezonlar majmui bilan qöyiladi.",
+    "bid": "ch60-o58"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Tutqanoq va epilepsiya",
+    "id": "ch60-tutqanoq-va-epilepsiya",
+    "bid": "ch60-o59"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Tutqanoq** — neyronlarning haddan ortiq, nazoratsiz razryadidan miya işining vaqtinça buzilişi. Aholining 5–10 % ida umrida kamida bir marta uçraydi. Köpinça sababi ötkinçi: gipoglikemiya, elektrolit buzilişi, isitma, dori, eklampsiya, meningit.",
+    "bid": "ch60-o60"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Epilepsiya** — qayta-qayta, sababsiz tutqanoqlar bilan keçuvçi surunkali kasallik; aholining ≈1 % ida. Asosida **qözğaliş va tormozlaniş muvozanatining** buzilişi yotadi: glutamat ta’siri kuçli yoki GAMK ta’siri kuçsiz.",
+    "bid": "ch60-o61"
+   },
+   {
+    "type": "paragraph",
+    "text": "Buni qurigan örmonga öxşating. Uçqun har kuni tuşadi (tasodifiy razryad), lekin nam örmonda söner edi. Tormozlovçi GAMK — ana şu namlik. U kamaysa, bitta uçqun butun örmonni yoqadi. Uyqusizlik, alkogolni birdan töxtatiş, isitma, yarqiroq miltillovçi yoruğlik — örmonni \"quritadigan\" omillar; şuning uçun ular tutqanoqni qözğaşi mumkin.",
+    "bid": "ch60-o62"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Fokal tutqanoq",
+    "id": "ch60-fokal-tutqanoq",
+    "bid": "ch60-o63"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qobiqning bitta öçoğidan boşlanadi: çandiq, osma, insult izi yoki tuğma nuqson. Belgi öçoq joyiga boğliq.",
+    "bid": "ch60-o64"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Huş saqlangan bölişi mumkin yoki buziladi — odam çaynaydi, lab yalaydi, kiyimini tortqilaydi (**avtomatizmlar**), keyin eslamaydi.",
+      "depth": 0
+     },
+     {
+      "text": "Boşlanişida **aura** — ğalati hid, qörquv, \"bu avval bölgan\" hissi.",
+      "depth": 0
+     },
+     {
+      "text": "Razryad harakat qobiği böylab tarqalsa, tirişiş barmoqdan yoki oğizdan boşlanib, tana böylab \"yuradi\" — **Jekson yurişi**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o65"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Öçoqni belgidan toping:**",
+    "bid": "ch60-o66"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Xuruj belgisi",
+     "Taxminiy öçoq"
+    ],
+    "rows": [
+     [
+      "bir qölning siltanişi",
+      "qarama-qarşi harakat qobiği"
+     ],
+     [
+      "bir qölda qumursqa yurgandek his",
+      "qarama-qarşi somatosensor qobiq"
+     ],
+     [
+      "yoruğ doğ va çaqnaşlar",
+      "ensa bölagi"
+     ],
+     [
+      "ğalati hid, qörquv, \"deja vu\"",
+      "çakka bölagi"
+     ]
+    ],
+    "bid": "ch60-o67"
+   },
+   {
+    "type": "paragraph",
+    "text": "Signal qadoqsimon tana yoki talamus orqali ikkala yarimşarga tarqalib, umumiy tutqanoqqa ötişi mumkin.",
+    "bid": "ch60-o68"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch60-06",
+    "bid": "ch60-o69"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Generalizatsiyalangan tutqanoq",
+    "id": "ch60-generalizatsiyalangan-tutqanoq",
+    "bid": "ch60-o70"
+   },
+   {
+    "type": "paragraph",
+    "text": "Boşidanoq ikkala yarimşarni qamraydi.",
+    "bid": "ch60-o71"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Tonik-klonik** (eski nomi grand mal). Huş birdan yöqoladi, avval butun tana qotadi (tonik), keyin ritmik siltanadi (klonik). Til tişlaniş, siydik kelişi, kökariş mumkin. Odatda bir neça soniyadan 3–4 daqiqagaça. Keyin **postiktal davr** — gangiş va uyqu.",
+    "bid": "ch60-o72"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Nega xuruj özi töxtaydi?** Neyronlar çarçaydi: ATF kamayadi, hujayra taşqarisida K⁺ va adenozin yiğiladi, GAMK neyronlari esa faol tormozlay boşlaydi. Postiktal uyquning sababi ham şu. Agar bu töxtatiş işlamasa, **epileptik status** rivojlanadi — miya isiydi, kislorod va glyukoza yetmay qoladi, neyronlar ölişi mumkin. Şuning uçun 5 daqiqa — muhim çegara.",
+    "bid": "ch60-o73"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Absans** (eski nomi petit mal). Odatda bolalikda boşlanadi. 3–30 soniya bola birdan \"qotib\", bir nuqtaga tikiladi, qovoqlari uçadi, keyin işini davom ettiradi. EEG da simmetrik **3 Hz çöqqi–tölqin**. Sababi — talamus va qobiq halqasining ritmik tebranişi.",
+    "bid": "ch60-o74"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch60-07",
+    "bid": "ch60-o75"
+   },
+   {
+    "type": "paragraph",
     "boxed": true,
-    "bid": "ch60-f67"
+    "text": "🩺 **\"Darsda xayolga çömadigan\" bola.** Öqituvçi diqqatsizlik deb öylagan qisqa \"uziliş\"lar absans bölişi mumkin. Farqi: xayolga çömgan bolani çaqirsa yoki tegsa javob beradi, absansda yöq; xuruj kuniga önlab marta takrorlanadi. Uni çuqur nafas oldiriş bilan qözğatib, EEG da tasdiqlaş mumkin.",
+    "bid": "ch60-o76"
    },
    {
     "type": "paragraph",
-    "text": "_Generalized tonic-clonic seizures_, previously called _grand mal seizures_, are characterized by an abrupt loss of con sciousness and extreme neuronal discharges in all areas of the brain—the cerebral cortex, the deeper parts of the cer ebrum, and even the brain stem. Also, discharges transmit ted all the way into the spinal cord sometimes cause gen eralized _tonic seizures_ of the entire body, followed toward the end of the attack by alternating tonic and spasmodic muscle contractions called _tonic-clonic seizures._ Often the person bites or “swallows” his or her tongue and may have difficulty breathing, sometimes to the extent that cyanosis occurs. Also, signals transmitted from the brain to the vis cera frequently cause urination and defecation.",
-    "pdfPage": 719,
     "boxed": true,
-    "bid": "ch60-f68"
+    "text": "🩺 **Tutqanoqda birinçi yordam.** Odamni yonboş yotqizing, boş ostiga yumşoq narsa qöying, atrofdagi qattiq narsalarni oling, vaqtni belgilang. Oğziga **heç narsa solmang** va kuç bilan uşlamang. Xuruj **5 daqiqadan** oşsa, ketma-ket takrorlansa yoki birinçi marta bölsa — darhol tez yordam çaqiring.",
+    "bid": "ch60-o77"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Dorilar nimaga ta’sir qiladi",
+    "id": "ch60-dorilar-nimaga-ta-sir-qiladi",
+    "bid": "ch60-o78"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Na⁺ kanallarini** bloklaş — karbamazepin, fenitoin: tez razryadni töxtatadi;",
+      "depth": 0
+     },
+     {
+      "text": "**T-tipli Ca²⁺ kanallarini** bloklaş — etosuksimid: talamus ritmini buzadi, absansda;",
+      "depth": 0
+     },
+     {
+      "text": "**GAMK ta’sirini kuçaytiriş** — benzodiazepinlar, fenobarbital;",
+      "depth": 0
+     },
+     {
+      "text": "**glutamat retseptorlarini** bloklaş — perampanel;",
+      "depth": 0
+     },
+     {
+      "text": "bir neça yöl birga — valproat, topiramat.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o79"
    },
    {
     "type": "paragraph",
-    "text": "The usual generalized tonic-clonic seizure lasts from a few seconds to 3 to 4 minutes. It is also characterized by _postseizure depression_ of the entire nervous system; the person remains in stupor for 1 minute to many minutes after the seizure attack is over and then often remains se verely fatigued and asleep for hours thereafter.",
-    "pdfPage": 719,
+    "text": "Dori tanlaş mexanizmdan kelib çiqadi: absans talamusdagi T-tipli kalsiy kanallarining ritmi bölgani uçun etosuksimid yordam beradi, karbamazepin esa uni hatto **kuçaytirişi** mumkin. Bir xil \"epilepsiya\" sözi ostida turli kasalliklar bor.",
+    "bid": "ch60-o80"
+   },
+   {
+    "type": "paragraph",
+    "text": "Dori yordam bermasa va aniq öçoq topilsa, uni jarrohlik yöli bilan olib taşlaş mumkin.",
+    "bid": "ch60-o81"
+   },
+   {
+    "type": "paragraph",
+    "text": "Davolangan bemorlarning taxminan uçdan ikki qismida dori xurujlarni töliq nazorat qiladi. Dorini ötkazib yuboriş esa xurujning eng köp sabablaridan biri.",
+    "bid": "ch60-o82"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ruhiy va neyrodegenerativ kasalliklar",
+    "id": "ch60-ruhiy-va-neyrodegenerativ-kasalliklar",
+    "bid": "ch60-o83"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu kasalliklarni \"bitta mediator kam\" deb tuşuntiriş — **soddalaştirilgan model**. U dorilar ta’sirini tuşunişga yordam beradi, ammo genetika, stress, yalliğlaniş va neyron tarmoqlari özgarişi ham muhim.",
+    "bid": "ch60-o84"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch60-08",
+    "bid": "ch60-o85"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Depressiya va bipolyar buziliş",
+    "id": "ch60-depressiya-va-bipolyar-buzilis",
+    "bid": "ch60-o86"
+   },
+   {
+    "type": "paragraph",
+    "text": "Depressiyada doimiy ğamginlik, qiziqiş yöqolişi, uyqu, iştaha va jinsiy mayl buzilişi kuzatiladi. **Monoamin nazariyasi**: noradrenalin va serotonin ta’siri susaygan. Asosi — ularni kamaytiruvçi rezerpin ayrim odamda depressiya çaqirgan, ularni köpaytiruvçi dorilar esa yordam beradi: MAO ingibitorlari (parçalanişni töxtatadi), uç halqali antidepressantlar va **SSRI** lar (qayta yutilişni töxtatadi).",
+    "bid": "ch60-o87"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lekin mediator bir neça soatda oşadi, kayfiyat esa **2–4 haftada** yaxşilanadi. Demak, gap sekin keçuvçi moslaşuvda — retseptorlar va sinapslar qayta quriladi.",
+    "bid": "ch60-o88"
+   },
+   {
+    "type": "paragraph",
+    "text": "Buni bemorga albatta aytiş kerak. Köp odam bir haftada foyda sezmay, dorini taşlab qöyadi — aslida ta’sir endi boşlanayotgan edi. Dorini birdan töxtatiş ham mumkin emas, doza asta kamaytiriladi.",
+    "bid": "ch60-o89"
+   },
+   {
+    "type": "paragraph",
     "boxed": true,
-    "bid": "ch60-f69"
+    "text": "🩺 **Depressiya — dangasalik emas.** Odam ikki haftadan ortiq deyarli har kuni ğamgin bölsa, ilgari yoqqan işlar qiziqtirmasa, uyqu va iştaha buzilsa — bu davolanadigan kasallik belgisi bölişi mumkin. Suhbat terapiyasi, dori va harakat samarali. Öziga zarar yetkaziş fikri paydo bölsa, darhol yaqinlarga va şifokorga murojaat qiliş kerak.",
+    "bid": "ch60-o90"
    },
    {
     "type": "paragraph",
-    "text": "The top recording of **Figure 60-6** shows a typical EEG from almost any region of the cortex during the tonic phase of generalized tonic-clonic seizure. This demonstrates that high-voltage, high-frequency discharges occur over the en tire cortex. Furthermore, the same type of discharge occurs on both sides of the brain at the same time, demonstrating that the abnormal neuronal circuitry responsible for the at tack strongly involves the basal regions of the brain that drive the two halves of the cerebrum simultaneously.",
-    "pdfPage": 719,
+    "text": "**Bipolyar buzilişda** depressiya maniya bilan almaşadi. Asosiy barqarorlaştiruvçi dorilardan biri — litiy.",
+    "bid": "ch60-o91"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Şizofreniya",
+    "id": "ch60-s-izofreniya",
+    "bid": "ch60-o92"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ovoz eşitiş, vasvasa, uzuq fikrlaş, odamlardan uzoqlaşiş. Uç yönaliş örganilgan:",
+    "bid": "ch60-o93"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "mezolimbik yölda **dofamin** ortiqçaligi — antipsixotiklar D2 retseptorini bloklaydi, L-dopa esa ba’zan psixoz çaqiradi;",
+      "depth": 0
+     },
+     {
+      "text": "prefrontal qobiqda **glutamat** ötkazilişi buzilişi;",
+      "depth": 0
+     },
+     {
+      "text": "**gippokamp** hajmi kiçikligi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o94"
+   },
+   {
+    "type": "paragraph",
+    "text": "Belgilar ikki guruhga bölinadi. **Musbat** — soğlom odamda yöq narsa qöşilgan: ovozlar, vasvasa. **Manfiy** — bor narsa yöqolgan: his, intiliş, muloqot. Hozirgi dorilar asosan birinçi guruhga yaxşi ta’sir qiladi.",
+    "bid": "ch60-o95"
+   },
+   {
+    "type": "paragraph",
+    "text": "Endi 57-bölimni eslang: dofamin kamayişi — Parkinson, ortiqça ta’siri — psixoz. Şu sabab kuçli D2 blokatori Parkinsonga öxşaş qotiş beradi, L-dopaning köp dozasi esa gallyutsinatsiya çaqirişi mumkin. Tarozining ikki pallasi.",
+    "bid": "ch60-o96"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Alsgeymer kasalligi",
+    "id": "ch60-alsgeymer-kasalligi",
+    "bid": "ch60-o97"
+   },
+   {
+    "type": "paragraph",
+    "text": "Keksalarda demensiyaning eng köp sababi. Yangi voqealarni eslay olmaslikdan boşlanib, til va fazoviy taniş buziladi, oxirida odam özini eplay olmay qoladi. 65 yoşdan keyin har 5 yilda ulişi taxminan ikki barobar oşadi; 85 yoşda ≈30 %.",
+    "bid": "ch60-o98"
+   },
+   {
+    "type": "paragraph",
+    "text": "Miyada:",
+    "bid": "ch60-o99"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "hujayra taşqarisida **β-amiloid plaklari**;",
+      "depth": 0
+     },
+     {
+      "text": "neyron içida **tau oqsili tugunlari**;",
+      "depth": 0
+     },
+     {
+      "text": "gippokamp va qobiqda neyronlar, jumladan Meynert yadrosidagi **xolinergik** neyronlar yöqolişi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o100"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tau normada aksondagi mikronayçalarni — \"relslarni\" mustahkamlab turadi. Kasallikda u relsdan ajralib, çigal tugun hosil qiladi: aksonda taşiliş töxtaydi va neyron asta nobud böladi.",
+    "bid": "ch60-o101"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Nega birinçi bölib yangi xotira yöqoladi?** Çunki özgariş çakka bölagining medial qismi — gippokamp atrofidan boşlanadi. Bemor bolaligini batafsil aytib beradi, ammo bugun nonuşta qilganini eslamaydi (58-bölimdagi anterograd amneziyani eslang).",
+    "bid": "ch60-o102"
+   },
+   {
+    "type": "paragraph",
     "boxed": true,
-    "bid": "ch60-f70"
+    "text": "🩺 **Oddiy unutişmi yoki kasallik?** Kalitni qayerga qöyganini unutiş — hammada böladi. Kalit **nimaga kerakligini** bilmaslik, taniş köçada adaşiş, bir savolni beş daqiqada uç marta beriş — tekşiruv uçun sabab. B₁₂ yetişmasligi, gipotireoz va depressiya ham xotirani buzadi, va ular **davolanadi**: şuning uçun tekşiriş zarur.",
+    "bid": "ch60-o103"
    },
    {
     "type": "paragraph",
-    "text": "Electrical recordings from the thalamus, as well as from the reticular formation of the brain stem during the gen eralized tonic-clonic seizure, show typical high-voltage ac tivity in both of these areas similar to that recorded from the cerebral cortex. Therefore, a generalized tonic-clonic seizure presumably involves not only abnormal activation of the thalamus and cerebral cortex but also abnormal acti vation in the subthalamic brain stem portions of the brainactivating system.",
-    "pdfPage": 719,
+    "text": "Amiloid muhimligini körsatuvçi dalillar: ma’lum irsiy mutatsiyalar uni köpaytiradi; Daun sindromida (21-xromosoma uçta, amiloid ötmişdoşi geni şu yerda) kasallik örta yoşda boşlanadi; *APOE* ε4 varianti xavfni oşiradi.",
+    "bid": "ch60-o104"
+   },
+   {
+    "type": "paragraph",
     "boxed": true,
-    "bid": "ch60-f71"
+    "text": "🩺 **Tomir va xotira.** Gipertoniya, diabet va xolesterin nafaqat insult, balki demensiya xavfini ham oşiradi. Keksalarda sezilmagan mayda infarktlar Alsgeymer özgarişlari bilan birga uçrab, xotirani tezroq buzadi. Bosimni boşqariş va harakat — miya uçun ham himoya.",
+    "bid": "ch60-o105"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Bir misolda butun bölim",
+    "id": "ch60-bir-misolda-butun-bo-lim",
+    "bid": "ch60-o106"
    },
    {
     "type": "paragraph",
-    "text": "The majority of generalized seizures are _idiopathic,_ which means that the cause is unknown. Many people who have generalized tonic-clonic attacks have a heredi tary predisposition to epilepsy, a predisposition that oc curs in about 1 of every 100 persons. In these people, factors that can increase the excitability of the abnormal “epileptogenic” circuitry enough to precipitate attacks include (1) strong emotional stimuli, (2) alkalosis caused by overbreathing, (3) drugs, (4) fever, and (5) loud noises or flashing lights.",
-    "pdfPage": 719,
-    "lead": "What Initiates a Generalized Tonic-Clonic Seizure?",
-    "boxed": true,
-    "bid": "ch60-f72"
+    "text": "Imtihondan oldingi tun. Talaba tuni bilan uxlamay, qahva içib tayyorlandi.",
+    "bid": "ch60-o107"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Soat 2 da uyqu bosdi — **adenozin** yiğilgan. Qahva retseptorni tösadi, uyqu \"qoçdi\", lekin adenozin joyida.",
+      "depth": 0
+     },
+     {
+      "text": "Soat 5 da eng oğir payt — **sutkalik soat** tubida.",
+      "depth": 0
+     },
+     {
+      "text": "Ertalab EEG sida beta orasida sekin tölqinlar çaqnaydi — \"mikrouyqu\".",
+      "depth": 0
+     },
+     {
+      "text": "Imtihonda bilgan narsasi eslamadi: N3 va REM bölmagani uçun **konsolidatsiya** çala qolgan.",
+      "depth": 0
+     },
+     {
+      "text": "Keçqurun yotgan zahoti N3 ga tuşdi — miya avval çuqur uyqu **qarzini** qaytardi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch60-o108"
    },
    {
     "type": "paragraph",
-    "text": "Even in people who are not genetically predisposed, certain types of traumatic lesions in almost any part of the brain can cause excess excitability of local brain areas, as we discuss shortly. These local brain areas also sometimes transmit signals into the activating systems of the brain to elicit tonic-clonic seizures.",
-    "pdfPage": 719,
-    "boxed": true,
-    "bid": "ch60-f73"
-   },
-   {
-    "type": "paragraph",
-    "text": "The extreme neuronal overactivity during a tonic-clonic attack is presumed to be caused by massive simultaneous activa tion of many reverberating neuronal pathways throughout the brain. Although the factors that terminate the attack are not well understood, it is likely that _active inhibition_ oc curs by inhibitory neurons that have been activated by the attack.",
-    "pdfPage": 719,
-    "lead": "What Stops the Generalized Tonic-Clonic Attack?",
-    "boxed": true,
-    "bid": "ch60-f74"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Absence seizures_, formerly called _petit mal seizures_, usu ally begin in childhood or early adolescence and account for 15% to 20% of epilepsy cases in children. Absence sei zures almost certainly involve the thalamocortical brain activating system. They are usually characterized by 3 to 30 seconds of unconsciousness or diminished consciousness, during which time the person often stares and has twitch like contractions of muscles, usually in the head region, especially blinking of the eyes; this phase is followed by a rapid return of consciousness and resumption of previous activities. The total sequence is called the _absence syndrome_ or _absence epilepsy_.",
-    "pdfPage": 719,
-    "boxed": true,
-    "bid": "ch60-f75"
-   },
-   {
-    "type": "paragraph",
-    "text": "The patient may have one such attack in many months or, in rare cases, may have a rapid series of attacks, one after the other. The usual course is for the absence seizures to appear first during childhood or adolescence and then to disappear by the age of 30 years. On occasion, an absence seizure will initiate a generalized tonic-clonic (grand mal) attack.",
-    "pdfPage": 719,
-    "boxed": true,
-    "bid": "ch60-f76"
-   },
-   {
-    "type": "paragraph",
-    "text": "The brain wave pattern in a person with absence seizure epilepsy is demonstrated by the middle recording of **Figure 60-6**, which is typified by a _spike and dome pattern._ The spike and dome can be recorded over most or all of the cerebral cortex, showing that the seizure involves much or most of the thalamocortical activating system of the brain. In fact, animal studies suggest that it results from oscilla tion of (1) inhibitory thalamic reticular neurons (which are _inhibitory_ gamma-aminobutyric acid [GABA]-producing neurons) and (2) _excitatory_ thalamocortical and cortico thalamic neurons.",
-    "pdfPage": 719,
-    "boxed": true,
-    "pdfPageEnd": 720,
-    "bid": "ch60-f77"
-   },
-   {
-    "type": "paragraph",
-    "text": "Most of the currently available drugs used to treat epi lepsy appear to block the initiation or spread of seizures, although the precise mode of action for some drugs is un known or may involve multiple actions. Some of the major effects of various antiepileptic drugs include the following: (1) blockade of voltage-dependent sodium channels (e.g., carbamazepine and phenytoin); (2) altered calcium cur rents (e.g., ethosuximide); (3) an increase in GABA activity (e.g., phenobarbital and benzodiazepines); (4) inhibition of receptors for glutamate, the most prevalent excitatory neu rotransmitter (e.g., perampanel); and (5) multiple mecha nisms of action (e.g., valproate and topiramate, which block voltage-dependent sodium channels and increase GABA levels in the brain). The choice of antiepileptic drug rec ommended by current guidelines depends on the type of seizure, the age of the patient, and other factors, but cor rection of the underlying cause of the seizures is the best option when possible.",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f78"
-   },
-   {
-    "type": "paragraph",
-    "text": "Epilepsy can usually be controlled with appropriate medications. However, when the epilepsy is medically in tractable and does not respond to treatments, the EEG can sometimes be used to localize abnormal spiking waves origi nating in areas of organic brain disease that predispose to focal epileptic attacks. Once such a focal point is found, sur gical excision of the focus frequently prevents future attacks.",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f79"
-   },
-   {
-    "type": "paragraph",
-    "text": "",
-    "pdfPage": 720,
-    "lead": "Roles of Specific Neurotransmitter Systems in Brain Disorders",
-    "bid": "ch60-f80"
-   },
-   {
-    "type": "paragraph",
-    "text": "Clinical studies of patients with different psychoses or dif ferent types of dementia have suggested that many of these conditions result from diminished function of neurons that secrete a specific neurotransmitter. Use of appropriate drugs to counteract loss of the respective neurotransmitter has been successful in treating some patients.",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f81"
-   },
-   {
-    "type": "paragraph",
-    "text": "In Chapter 57, we discussed the cause of Parkinson's disease, which results from loss of neurons in the substan tia nigra, whose nerve endings secrete _dopamine_ in the cau date nucleus and putamen. Also in Chapter 57, we pointed out that in Huntington's disease, loss of GABA-secreting neurons and acetylcholine-secreting neurons is associated with _specific abnormal motor patterns_ plus _dementia_ oc curring in the same patient.",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f82"
-   },
-   {
-    "type": "paragraph",
-    "text": "Evidence has accumulated suggesting that _mental depres sion psychosis,_ which occurs in more than 8 million people in the United States, might be caused by _diminished for mation in the brain of norepinephrine or serotonin, or both_. (New evidence has implicated still other neurotransmit ters.) Depressed patients experience symptoms of grief, unhappiness, despair, and misery. In addition, they often lose their appetite and sex drive and have severe insomnia. Often associated with these symptoms is a state of psycho motor agitation despite the depression.",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f83"
-   },
-   {
-    "type": "paragraph",
-    "text": "Moderate numbers of _norepinephrine-secreting neurons_ are located in the brain stem, especially in the _locus ceruleus._ These neurons send fibers upward to most parts of the brain limbic system, thalamus, and cerebral cortex. Also, many _serotonin-producing neurons_ located in the _midline raphe nuclei_ of the lower pons and medulla send fibers to many ar eas of the limbic system and to some other areas of the brain.",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f84"
-   },
-   {
-    "type": "paragraph",
-    "text": "A principal reason for believing that depression might be caused by diminished activity of norepinephrine- and serotonin-secreting neurons is that drugs that block se cretion of norepinephrine and serotonin, such as reser pine, frequently cause depression. Conversely, about 70% of depressive patients can be treated effectively with drugs that increase the excitatory effects of norepinephrine and serotonin at the nerve endings, for example, as follows: (1) _monoamine oxidase inhibitors,_ which block destruction of norepinephrine and serotonin once they are formed, and (2) _tricyclic antidepressants,_ such as _imipramine_ and _ami triptyline,_ which block reuptake of norepinephrine and ser otonin by nerve endings so that these transmitters remain active for longer periods after secretion.",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f85"
-   },
-   {
-    "type": "paragraph",
-    "text": "Some patients with mental depression alternate be tween depression and mania, which is called either _bipolar disorder_ or _manic-depressive psychosis,_ and fewer patients exhibit only mania without the depressive episodes. Drugs that diminish the formation or action of norepinephrine and serotonin, such as lithium compounds, can be effective in treating the manic phase of the condition.",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f86"
-   },
-   {
-    "type": "paragraph",
-    "text": "It is presumed that the norepinephrine and serotonin systems normally provide drive to the limbic areas of the brain to increase a person’s sense of well-being and to cre ate happiness, contentment, good appetite, appropriate sex drive, and psychomotor balance—although too much of a good thing can cause mania. In support of this concept is the fact that pleasure and reward centers of the hypothala mus and surrounding areas receive large numbers of nerve endings from the norepinephrine and serotonin systems.",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f87"
-   },
-   {
-    "type": "paragraph",
-    "text": "Schizophrenia comes in many varieties. One of the most common types is seen in the person who hears voices and has delusions, intense fear, or other types of feelings that are unreal. Many schizophrenics are highly paranoid, with a sense of persecution from outside sources. They may de velop incoherent speech, dissociation of ideas, and abnor mal sequences of thought, and they are often withdrawn, sometimes with abnormal posture and even rigidity.",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f88"
-   },
-   {
-    "type": "paragraph",
-    "text": "There are reasons to believe that schizophrenia results from one or more of three possibilities: (1) multiple areas in the cerebral cortex _prefrontal lobes_ in which neural signals have become blocked or where processing of the signals be comes dysfunctional because many synapses normally excit ed by the neurotransmitter _glutamate_ lose their responsive ness to this transmitter; (2) excessive excitement of a group of neurons that secrete _dopamine_ in the behavioral centers of the brain, including in the frontal lobes; and/or (3) abnormal function of a crucial part of the brain’s _limbic behavioral con trol system centered around the hippocampus._",
-    "pdfPage": 720,
-    "boxed": true,
-    "bid": "ch60-f89"
-   },
-   {
-    "type": "paragraph",
-    "text": "The reason for believing that the prefrontal lobes are in volved in schizophrenia is that a schizophrenic-like pattern of mental activity can be induced in monkeys by making multiple minute lesions in widespread areas of the prefron tal lobes.",
-    "pdfPage": 721,
-    "boxed": true,
-    "bid": "ch60-f90"
-   },
-   {
-    "type": "paragraph",
-    "text": "Dopamine has been implicated in schizophrenia be cause schizophrenic-like symptoms develop in many pa tients with Parkinson's disease when they are treated with the drug called _l-dopa._ This drug releases dopamine in the brain, which is advantageous for treating Parkinson's dis ease, but at the same time it depresses various portions of the prefrontal lobes and other related areas.",
-    "pdfPage": 721,
-    "boxed": true,
-    "bid": "ch60-f91"
-   },
-   {
-    "type": "paragraph",
-    "text": "It has been suggested that in persons with schizophre nia, excess dopamine is secreted by a group of dopaminesecreting neurons whose cell bodies lie in the ventral teg mentum of the mesencephalon, medial and superior to the substantia nigra. These neurons give rise to the so-called _mesolimbic dopaminergic system_ that projects nerve fibers and dopamine secretion into the medial and anterior por tions of the limbic system, especially into the hippocam pus, amygdala, anterior caudate nucleus, and portions of the prefrontal lobes. All these areas are powerful behavioral control centers.",
-    "pdfPage": 721,
-    "boxed": true,
-    "bid": "ch60-f92"
-   },
-   {
-    "type": "paragraph",
-    "text": "An even more compelling reason for believing that schizophrenia might be caused by excess production of dopamine is that many drugs that are effective in treating schizophrenia, such as chlorpromazine, haloperidol, and thiothixene, all either decrease secretion of dopamine at dopaminergic nerve endings or decrease the effect of do pamine on neurons.",
-    "pdfPage": 721,
-    "boxed": true,
-    "bid": "ch60-f93"
-   },
-   {
-    "type": "paragraph",
-    "text": "Finally, possible involvement of the hippocampus in schizophrenia was discovered when it was learned that _in persons with schizophrenia, the hippocampus is often re duced in size,_ especially in the dominant hemisphere.",
-    "pdfPage": 721,
-    "boxed": true,
-    "bid": "ch60-f94"
-   },
-   {
-    "type": "paragraph",
-    "text": "",
-    "pdfPage": 721,
-    "lead": "Alzheimer's Disease—Amyloid Plaques and Depressed Memory",
-    "bid": "ch60-f95"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Alzheimer's disease_ is defined as premature aging of the brain, usually beginning in mid adult life and progressing rapidly to extreme loss of mental powers—similar to that seen in very old age. The clinical features of Alzheimer's disease include (1) an amnesic type of memory impair ment, (2) deterioration of language, and (3) visuospatial deficits. Motor and sensory abnormalities, gait distur bances, and seizures are uncommon until the late phases of the disease. One consistent finding in Alzheimer's disease is loss of neurons in the part of the limbic pathway that drives the memory process. Loss of this memory function is devastating.",
-    "pdfPage": 721,
-    "boxed": true,
-    "bid": "ch60-f96"
-   },
-   {
-    "type": "paragraph",
-    "text": "Alzheimer's disease is a progressive and fatal neuro degenerative disorder that results in impairment of the person’s ability to perform activities of daily living, as well as a variety of neuropsychiatric symptoms and behavioral disturbances in the later stages of the disease. Patients with Alzheimer's disease usually require continuous care within a few years after the disease begins.",
-    "pdfPage": 721,
-    "boxed": true,
-    "bid": "ch60-f97"
-   },
-   {
-    "type": "paragraph",
-    "text": "Alzheimer's disease is a common form of dementia in elderly persons; more than 5.5 million people in the United States are estimated to be afflicted by this disorder. About two-thirds of Americans with Alzheimer’s disease are women. The percentage of persons with Alzheimer's disease approximately doubles with every 5 years beyond age 65, with about 30% of 85-year-olds having the disease.",
-    "pdfPage": 721,
-    "boxed": true,
-    "bid": "ch60-f98"
-   },
-   {
-    "type": "paragraph",
-    "text": "Pathologically, one finds increased amounts of _beta-amyloid peptide_ in the brains of patients with Alzheimer's disease. The peptide accumulates in _amyloid plaques_, which range in diameter from 10 mi crometers to several hundred micrometers and are found in widespread areas of the brain, including in the cerebral cortex, hippocampus, basal ganglia, thalamus, and even the cerebellum. Thus, Alzheimer's disease appears to be a metabolic degenerative disease.",
-    "pdfPage": 721,
-    "lead": "Alzheimer's Disease Is Associated With Accumulation of Brain Beta-Amyloid Peptide.",
-    "boxed": true,
-    "bid": "ch60-f99"
-   },
-   {
-    "type": "paragraph",
-    "text": "A key role for excess accumulation of beta-amyloid pep tide in the pathogenesis of Alzheimer's disease is suggested by the following observations: (1) all currently known mutations associated with Alzheimer's disease increase the production of beta-amyloid peptide; (2) patients with trisomy 21 (Down syndrome) have three copies of the gene for amyloid precur sor protein and develop neurological characteristics of Alz heimer's disease by midlife; (3) patients who have abnormality of a gene that controls _apolipoprotein E_, a blood protein that transports cholesterol to the tissues, have accelerated deposi tion of amyloid and greatly increased risk for Alzheimer's dis ease; (4) transgenic mice that overproduce the human amyloid precursor protein have learning and memory deficits in as sociation with the accumulation of amyloid plaques; and (5) generation of anti-amyloid antibodies in humans with Alzhei mer's disease appears to attenuate the disease process.",
-    "pdfPage": 721,
-    "boxed": true,
-    "bid": "ch60-f100"
-   },
-   {
-    "type": "paragraph",
-    "text": "There is also accumulating evidence that cerebrovascular disease caused by _hypertension_ and _atherosclerosis_ may play a key role in dementia associated with Alzheimer's disease. Cerebrovascular disease is the second most common cause of acquired cognitive impair ment and dementia and likely contributes to cognitive de cline in persons with Alzheimer's disease. In fact, many of the common risk factors for cerebrovascular disease, such as hypertension, diabetes, and hyperlipidemia, are also rec ognized to greatly increase the risk for developing dementia and progression of Alzheimer's disease. About 10% to 20% of brains from individuals with dementia show evidence of _vascular dementia_ alone. In older individuals with Alzhei mer’s disease, vascular disease is common with about 50% of patients having pathologic evidence of “_silent strokes_”—small brain infarcts that cause no readily apparent symptoms but could contribute to cognitive impairment.",
-    "pdfPage": 721,
-    "lead": "Vascular Disorders May Contribute to Progression of Alzheimer's Disease.",
-    "boxed": true,
-    "bid": "ch60-f101"
+    "text": "Xulosa: imtihon oldidan 6–7 soatlik uyqu yana uç bobni öqişdan foydaliroq.",
+    "bid": "ch60-o109"
    }
   ]
  },
  "glossary": [
   {
    "id": "ch60-t-uyqu",
-   "termUz": "Uyqu",
-   "original": null,
-   "contextUz": "Uyqu sezgi yoki boşqa stimul bilan uyğotiş mumkin bölgan huşsizlik.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "uyqu",
+   "original": "sleep",
+   "contextUz": "Stimul bilan uyğotiş mumkin bölgan huşsizlik holati."
   },
   {
    "id": "ch60-t-koma",
-   "termUz": "Koma",
-   "original": null,
-   "contextUz": "Koma uyğotib bölmaydigan huşsizlik.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "koma",
+   "original": "coma",
+   "contextUz": "Uyğotib bölmaydigan huşsizlik."
   },
   {
-   "id": "ch60-t-rem-paradoksal-desinxronlashgan-uyqu",
-   "termUz": "REM (paradoksal, desinxronlaşgan) uyqu",
-   "original": null,
-   "contextUz": "REM (paradoksal, desinxronlaşgan) uyqu:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-rem-uyqu",
+   "termUz": "REM uyqu",
+   "original": "REM sleep",
+   "contextUz": "Tez köz harakatlari, tuş va muşak atoniyasi bilan keçuvçi uyqu."
   },
   {
-   "id": "ch60-t-sekin-tolqinli-nrem-uyqu",
-   "termUz": "Sekin tölqinli (NREM) uyqu",
-   "original": null,
-   "contextUz": "Sekin tölqinli (NREM) uyqu:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-sekin-to-lqinli-uyqu",
+   "termUz": "sekin tölqinli uyqu",
+   "original": "slow-wave (NREM) sleep",
+   "contextUz": "Sekin EEG tölqinli, dam beruvçi uyqu."
   },
   {
-   "id": "ch60-t-uyqu-faol-tormozlanish-jarayoni",
-   "termUz": "Uyqu faol tormozlaniş jarayoni.",
-   "original": null,
-   "contextUz": "Uyqu faol tormozlaniş jarayoni.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-uyqu-urc-uqlari",
+   "termUz": "uyqu urçuqlari",
+   "original": "sleep spindles",
+   "contextUz": "N2 bosqiçidagi qisqa tez tölqinlar tutami."
   },
   {
-   "id": "ch60-t-uyqu-chaqiruvchi-sohalar",
-   "termUz": "Uyqu çaqiruvçi sohalar",
-   "original": null,
-   "contextUz": "Uyqu çaqiruvçi sohalar:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-k-kompleks",
+   "termUz": "K-kompleks",
+   "original": "K-complex",
+   "contextUz": "N2 bosqiçidagi yakka baland EEG tölqini."
   },
   {
-   "id": "ch60-t-raphe-yadrolari",
-   "termUz": "Raphe yadrolari",
-   "original": "ko‘prikning pastki yarmi va uzunchoq miya, o‘rta chiziq",
-   "contextUz": "Raphe yadrolari (köprikning pastki yarmi va uzunçoq miya, örta çiziq).",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-gipnogramma",
+   "termUz": "gipnogramma",
+   "original": "hypnogram",
+   "contextUz": "Tun davomida uyqu bosqiçlari almaşinuvi grafigi."
   },
   {
-   "id": "ch60-t-nucleus-tractus-solitarius",
-   "termUz": "Nucleus tractus solitarius",
-   "original": null,
-   "contextUz": "Nucleus tractus solitarius: vagus va glossofaringeal nervlarning visseral sezgi tolalari tugaydigan joy.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-ventrolateral-preoptik-yadro",
+   "termUz": "ventrolateral preoptik yadro",
+   "original": "ventrolateral preoptic nucleus",
+   "contextUz": "Uyğotuvçi markazlarni GAMK bilan öçiruvçi uyqu yadrosi."
   },
   {
-   "id": "ch60-t-diensefalon-sohalari",
-   "termUz": "Diensefalon sohalari",
-   "original": null,
-   "contextUz": "Diensefalon sohalari: Gipotalamusning rostral qismi, asosan supraçiasmal soha.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-uyqu-markazlari-shikastlansa",
-   "termUz": "Uyqu markazlari şikastlansa",
-   "original": null,
-   "contextUz": "Uyqu markazlari şikastlansa:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-uyqu-omillari",
-   "termUz": "Uyqu omillari",
-   "original": null,
-   "contextUz": "Uyqu omillari:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-muramyl-peptid",
-   "termUz": "Muramyl peptid",
-   "original": null,
-   "contextUz": "Muramyl peptid: mikrogrammlari III qorinçaga yuborilsa, bir neça daqiqada deyarli tabiiy uyqu boşlanadi va soatlab davom etadi.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-delta-sleep-inducing-peptide",
-   "termUz": "Delta sleep–inducing peptide",
-   "original": "nonapeptid",
-   "contextUz": "Delta sleep–inducing peptide (nonapeptid) ham şunday ta’sir qiladi.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-rem-sababi",
-   "termUz": "REM sababi",
-   "original": null,
-   "contextUz": "REM sababi:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-uyqu-uygoqlik-sikli-taxminiy-mexanizm",
-   "termUz": "Uyqu–uyğoqlik sikli (taxminiy mexanizm)",
-   "original": null,
-   "contextUz": "Uyqu–uyğoqlik sikli (taxminiy mexanizm):",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-oreksin-gipokretin",
-   "termUz": "Oreksin (gipokretin)",
-   "original": null,
-   "contextUz": "Oreksin (gipokretin):",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-oreksin",
+   "termUz": "oreksin",
+   "original": "orexin (hypocretin)",
+   "contextUz": "Uyğoqlikni barqarorlaştiruvçi gipotalamus peptidi."
   },
   {
    "id": "ch60-t-narkolepsiya",
    "termUz": "narkolepsiya",
-   "original": null,
-   "contextUz": "Oreksin signali yöqolsa narkolepsiya kelib çiqadi: kunduzi kuçli uyquçanlik va tösatdan uyqu xurujlari.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "narcolepsy",
+   "contextUz": "Kunduzgi uyqu xurujlari bilan keçuvçi kasallik."
   },
   {
    "id": "ch60-t-katapleksiya",
-   "termUz": "Katapleksiya",
-   "original": null,
-   "contextUz": "Katapleksiya, ya’ni tösatdan muşak tonusining yöqolişi ham bölişi mumkin.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "katapleksiya",
+   "original": "cataplexy",
+   "contextUz": "Hayajonda muşak tonusining birdan yöqolişi."
   },
   {
-   "id": "ch60-t-alfa",
-   "termUz": "Alfa",
-   "original": null,
-   "contextUz": "Alfa: 8–13/s, taxminan 50 µV.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-adenozin",
+   "termUz": "adenozin",
+   "original": "adenosine",
+   "contextUz": "Uyğoqlikda yiğilib, uyqu bosimini oşiruvçi modda."
   },
   {
-   "id": "ch60-t-beta",
-   "termUz": "Beta",
-   "original": null,
-   "contextUz": "Beta: 14/s dan katta (80/s gaça), past voltajli va asinxron.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-elektroensefalogramma",
+   "termUz": "elektroensefalogramma",
+   "original": "electroencephalogram",
+   "contextUz": "Miya elektr faolligining boş terisidan yozuvi."
   },
   {
-   "id": "ch60-t-teta",
-   "termUz": "Teta",
-   "original": null,
-   "contextUz": "Teta: 4–7/s.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-alfa-to-lqin",
+   "termUz": "alfa tölqin",
+   "original": "alpha wave",
+   "contextUz": "Tinç uyğoqlikdagi 8–13 Hz li tölqin."
   },
   {
-   "id": "ch60-t-delta",
-   "termUz": "Delta",
-   "original": null,
-   "contextUz": "Delta: 3.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-beta-to-lqin",
+   "termUz": "beta tölqin",
+   "original": "beta wave",
+   "contextUz": "Faol miyadagi tez va past tölqin."
   },
   {
-   "id": "ch60-t-kelib-chiqishi",
-   "termUz": "Kelib çiqişi",
-   "original": null,
-   "contextUz": "Kelib çiqişi:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-faollik-va-chastota",
-   "termUz": "Faollik va çastota",
-   "original": null,
-   "contextUz": "Faollik va çastota: faollik oşgan sari çastota ham ortadi.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-uyqu-bosqichlarida-eeg",
-   "termUz": "Uyqu bosqiçlarida EEG",
-   "original": null,
-   "contextUz": "Uyqu bosqiçlarida EEG:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-delta-to-lqin",
+   "termUz": "delta tölqin",
+   "original": "delta wave",
+   "contextUz": "Çuqur uyqudagi sekin va baland tölqin."
   },
   {
    "id": "ch60-t-tutqanoq",
-   "termUz": "Tutqanoq",
-   "original": null,
-   "contextUz": "Tutqanoq nazoratsiz ortiqça neyron faolligidan böladigan vaqtinçalik miya disfunksiyasi.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "tutqanoq",
+   "original": "seizure",
+   "contextUz": "Nazoratsiz neyron razryadidan miya işining vaqtinça buzilişi."
   },
   {
    "id": "ch60-t-epilepsiya",
-   "termUz": "Epilepsiya",
-   "original": null,
-   "contextUz": "Epilepsiya takrorlanuvçi tutqanoqlar bilan keçadigan surunkali holat.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "epilepsiya",
+   "original": "epilepsy",
+   "contextUz": "Takroriy sababsiz tutqanoqlar bilan keçuvçi surunkali kasallik."
   },
   {
-   "id": "ch60-t-fokal-parsial-tutqanoqlar",
-   "termUz": "Fokal (parsial) tutqanoqlar",
-   "original": null,
-   "contextUz": "Fokal (parsial) tutqanoqlar:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-fokal-tutqanoq",
+   "termUz": "fokal tutqanoq",
+   "original": "focal seizure",
+   "contextUz": "Bitta öçoqdan boşlanuvçi tutqanoq."
   },
   {
-   "id": "ch60-t-jacksonian-march",
-   "termUz": "Jacksonian març",
-   "original": null,
-   "contextUz": "Jacksonian març: motor pöstloq böylab qarama-qarşi tomonda oğizdan oyoqqa qarab (ba’zan teskari) ketma-ket qisqarişlar.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-tonik-klonik-tutqanoq",
+   "termUz": "tonik-klonik tutqanoq",
+   "original": "tonic-clonic seizure",
+   "contextUz": "Qotiş va siltaniş bosqiçli umumiy tutqanoq."
   },
   {
-   "id": "ch60-t-oddiy-parsial",
-   "termUz": "Oddiy parsial",
-   "original": null,
-   "contextUz": "Oddiy parsial tutqanoqda ong saqlanadi.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-absans",
+   "termUz": "absans",
+   "original": "absence seizure",
+   "contextUz": "Huşning qisqa muddatga uzilişi."
   },
   {
-   "id": "ch60-t-murakkab-parsial",
-   "termUz": "Murakkab parsial",
-   "original": null,
-   "contextUz": "Murakkab parsial tutqanoqda ong buziladi.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-aura",
+   "termUz": "aura",
+   "original": "aura",
+   "contextUz": "Tutqanoq boşidagi sub’yektiv sezgi."
   },
   {
-   "id": "ch60-t-generalizatsiyalangan-tutqanoqlar",
-   "termUz": "Generalizatsiyalangan tutqanoqlar",
-   "original": null,
-   "contextUz": "Generalizatsiyalangan tutqanoqlar: talamus–pöstloq aloqalari orqali boşidanoq ikkala yarim şarga tez va bir vaqtda tarqaladi.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-postiktal-davr",
+   "termUz": "postiktal davr",
+   "original": "postictal period",
+   "contextUz": "Tutqanoqdan keyingi gangiş davri."
   },
   {
-   "id": "ch60-t-tonik-klonik-grand-mal",
-   "termUz": "Tonik-klonik (grand mal)",
-   "original": null,
-   "contextUz": "Tonik-klonik (grand mal): Tösatdan huşdan ketiş.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-β-amiloid",
+   "termUz": "β-amiloid",
+   "original": "beta-amyloid",
+   "contextUz": "Alsgeymerda plak hosil qiluvçi peptid."
   },
   {
-   "id": "ch60-t-absans-petit-mal",
-   "termUz": "Absans (petit mal)",
-   "original": null,
-   "contextUz": "Absans (petit mal): Bolalik yoki ösmirlikda boşlanadi, bolalardagi epilepsiyaning 15–20%.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-davolash-dori-mexanizmlari",
-   "termUz": "Davolaş (dori mexanizmlari)",
-   "original": null,
-   "contextUz": "Davolaş (dori mexanizmlari):",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-depressiya-va-bipolyar-buzilish",
-   "termUz": "Depressiya va bipolyar buziliş",
-   "original": null,
-   "contextUz": "Depressiya va bipolyar buziliş:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-shizofreniya",
-   "termUz": "Şizofreniya",
-   "original": null,
-   "contextUz": "Şizofreniya:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-prefrontal-postloqda-glutamatga-sezgirlik-yoqolishi",
-   "termUz": "Prefrontal pöstloqda glutamatga sezgirlik yöqolişi.",
-   "original": null,
-   "contextUz": "Uçta ehtimoliy sabab: Prefrontal pöstloqda glutamatga sezgirlik yöqolişi. Maymunlarda köp mayda prefrontal lezyonlar şizofreniyaga öxşaş holat beradi.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-dopamin-ortiqchaligi",
-   "termUz": "Dopamin ortiqçaligi.",
-   "original": null,
-   "contextUz": "Dopamin ortiqçaligi. Parkinson bemorlarida L-dopa şizofreniyaga öxşaş belgilar çaqiradi.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-mezolimbik-dopaminergik-tizim",
-   "termUz": "mezolimbik dopaminergik tizim",
-   "original": null,
-   "contextUz": "Taxmin: mezensefalonning ventral tegmentumidan çiqadigan mezolimbik dopaminergik tizim gippokamp, amigdala, oldingi kaudat va prefrontal sohalarga ortiqça dopamin yuboradi.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-gippokamp-disfunksiyasi",
-   "termUz": "Gippokamp disfunksiyasi",
-   "original": null,
-   "contextUz": "Gippokamp disfunksiyasi: gippokamp köpinça kiçraygan, ayniqsa dominant yarim şarda.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-alzheimer-kasalligi",
-   "termUz": "Alzheimer kasalligi",
-   "original": null,
-   "contextUz": "Alzheimer kasalligi:",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-beta-amiloid-peptid",
-   "termUz": "Beta-amiloid peptid",
-   "original": null,
-   "contextUz": "Beta-amiloid peptid 10 µm dan bir neça yuz µm gaça bölgan plaklarda töplanadi: pöstloq, gippokamp, bazal gangliyalar, talamus, hatto miyaça.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch60-t-qon-tomir-omillari",
-   "termUz": "Qon tomir omillari",
-   "original": null,
-   "contextUz": "Qon tomir omillari: Gipertenziya va ateroskleroz muhim.",
-   "lessonId": "ch60",
-   "topicId": "11",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch60-t-tau-oqsili",
+   "termUz": "tau oqsili",
+   "original": "tau protein",
+   "contextUz": "Alsgeymerda neyron içida tugun hosil qiluvçi oqsil."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 713,
-   "printedPage": "708",
-   "text": "SLEEP Sleep is defined as unconsciousness from which a person can be aroused by sensory or other stimuli"
-  },
-  {
-   "pdfPage": 713,
-   "printedPage": "708",
-   "text": "These types are called (1) rapid eye movement sleep (REM sleep), in which the eyes undergo rapid movements even though the person is still asleep, and (2) slow-wave sleep or non-REM (NREM) sleep, in which the brain waves are strong and of low frequency, as we discuss later"
-  },
-  {
-   "pdfPage": 716,
-   "printedPage": "711",
-   "text": "The undulations in the recorded electrical potentials, shown in Figure 60-2, are called brain waves, and the entire record is called an electroencephalogram (EEG)"
-  },
-  {
-   "pdfPage": 718,
-   "printedPage": "713",
-   "text": "This phenomenon is called Jacksonian march"
-  },
-  {
-   "pdfPage": 718,
-   "printedPage": "713",
-   "text": "The time after the seizure, prior to the return of normal neurological function, is called the postictal period"
-  },
-  {
-   "pdfPage": 719,
-   "printedPage": "714",
-   "text": "The total sequence is called the absence syndrome or absence epilepsy"
-  },
-  {
-   "pdfPage": 720,
-   "printedPage": "715",
-   "text": "Some patients with mental depression alternate between depression and mania, which is called either bipolar disorder or manic-depressive psychosis, and fewer patients exhibit only mania without the depressive episodes"
-  },
-  {
-   "pdfPage": 721,
-   "printedPage": "716",
-   "text": "Chapter 60 States of Brain Activity—Sleep, Brain Waves, Epilepsy, Psychoses, and Dementia Alzheimer's Disease—Amyloid Plaques and Depressed Memory Alzheimer's disease is defined as premature aging of the brain, usually beginning in mid adult life and progressing rapidly to extreme loss of mental powers—similar to that seen in very old age"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 713,
-   "printedPage": "708",
-   "text": "REM sleep occurs in episodes that occupy about 25% of the sleep time in young adults; each episode normally recurs about every 90 minutes"
-  },
-  {
-   "pdfPage": 713,
-   "printedPage": "708",
-   "text": "REM (Paradoxical, Desynchronized) Sleep In a normal night of sleep, bouts of REM sleep lasting 5 to 30 minutes usually appear on average every 90 minutes in young adults"
-  },
-  {
-   "pdfPage": 713,
-   "printedPage": "708",
-   "text": "Slow-Wave Sleep We can understand the characteristics of deep slow-wave sleep by remembering the last time we were kept awake for more than 24 hours and the deep sleep that occurred during the first hour after going to sleep"
-  },
-  {
-   "pdfPage": 713,
-   "printedPage": "708",
-   "text": "For example, 10% to 30% decreases occur in blood pressure, respiratory rate, and basal metabolic rate"
-  },
-  {
-   "pdfPage": 717,
-   "printedPage": "712",
-   "text": "Approximately 5% to 10% of the population will have at least one seizure in their lifetime"
-  },
-  {
-   "pdfPage": 717,
-   "printedPage": "712",
-   "text": "Epilepsy is estimated to affect approximately 1% of the population, or 65 million people worldwide. 757 UNIT XI Fast component of absence seizure Confusion"
-  },
-  {
-   "pdfPage": 719,
-   "printedPage": "714",
-   "text": "The usual generalized tonic-clonic seizure lasts from a few seconds to 3 to 4 minutes"
-  },
-  {
-   "pdfPage": 719,
-   "printedPage": "714",
-   "text": "Absence Seizures (Petit Mal Seizures) Absence seizures, formerly called petit mal seizures, usually begin in childhood or early adolescence and account for 15% to 20% of epilepsy cases in children"
-  },
-  {
-   "pdfPage": 719,
-   "printedPage": "714",
-   "text": "They are usually characterized by 3 to 30 seconds of unconsciousness or diminished consciousness, during which time the person often stares and has twitchlike contractions of muscles, usually in the head region, especially blinking of the eyes; this phase is followed by a rapid return of consciousness and resumption of previous activities"
-  },
-  {
-   "pdfPage": 719,
-   "printedPage": "714",
-   "text": "The usual course is for the absence seizures to appear first during childhood or adolescence and then to disappear by the age of 30 years"
-  },
-  {
-   "pdfPage": 721,
-   "printedPage": "716",
-   "text": "Alzheimer's disease is a common form of dementia in elderly persons; more than 5.5 million people in the United States are estimated to be afflicted by this disorder"
-  },
-  {
-   "pdfPage": 721,
-   "printedPage": "716",
-   "text": "The percentage of persons with Alzheimer's disease approximately doubles with every 5 years beyond age 65, with about 30% of 85-year-olds having the disease"
-  },
-  {
-   "pdfPage": 721,
-   "printedPage": "716",
-   "text": "The peptide accumulates in amyloid plaques, which range in diameter from 10 micrometers to several hundred micrometers and are found in widespread areas of the brain, including in the cerebral cortex, hippocampus, basal ganglia, thalamus, and even the cerebellum"
-  },
-  {
-   "pdfPage": 721,
-   "printedPage": "716",
-   "text": "About 10% to 20% of brains from individuals with dementia show evidence of vascular dementia alone"
-  },
-  {
-   "pdfPage": 721,
-   "printedPage": "716",
-   "text": "In older individuals with Alzheimer’s disease, vascular disease is common with about 50% of patients having pathologic evidence of “silent strokes”—small brain infarcts that cause no readily apparent symptoms but could contribute to cognitive impairment."
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-60-01",
-  "gh14-fig-60-02",
-  "gh14-fig-60-03",
-  "gh14-fig-60-04",
-  "gh14-fig-60-05",
-  "gh14-fig-60-06"
+  "r-ch60-01",
+  "r-ch60-03",
+  "r-ch60-04",
+  "r-ch60-05",
+  "r-ch60-02",
+  "r-ch60-06",
+  "r-ch60-07",
+  "r-ch60-08"
  ],
- "estMinutes": 35,
+ "estMinutes": 13,
  "counts": {
-  "figures": 6,
-  "figuresIncluded": 6,
-  "terms": 44,
-  "words": 6971,
-  "unplacedInSummary": 6
+  "figures": 8,
+  "figuresIncluded": 8,
+  "terms": 25,
+  "words": 2406,
+  "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T13:59:02+00:00"
+ "importedAt": "2026-11-14T13:59:02+00:00",
+ "own": true
 }
