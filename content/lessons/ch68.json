@@ -4,24 +4,16 @@
  "order": 1,
  "titleUz": "Uglevodlar metabolizmi va ATP hosil bölişi",
  "titleOriginal": "Metabolism of Carbohydrates and Formation of Adenosine Triphosphate",
- "subtitle": "*Metabolism of Carbohydrates and Formation of Adenosine Triphosphate* — XIII bo‘lim, PDF 797–806",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (68), Boron (58)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 68,
   "unit": "XIII",
-  "pdfPages": [
-   797,
-   806
-  ],
-  "printedPages": [
-   792,
-   801
-  ],
-  "notesFile": "guyton-notes/ch68-metabolism-of-carbohydrates-and-formation-of-adenosine-triph.md",
-  "summaryFile": "guyton-notes/summaries/ch68.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (68), Boron (58)"
  },
  "pdfPages": [
   797,
@@ -31,2208 +23,1725 @@
   792,
   801
  ],
- "outline": [],
+ "outline": [
+  {
+   "level": 2,
+   "title": "Kiriş",
+   "id": "ch68-kiris"
+  },
+  {
+   "level": 2,
+   "title": "ATP — hujayraning energiya valyutasi",
+   "id": "ch68-atp-hujayraning-energiya-valyutasi"
+  },
+  {
+   "level": 2,
+   "title": "Umumiy xarita: ozuqadan ATP gaça",
+   "id": "ch68-umumiy-xarita-ozuqadan-atp-gac-a"
+  },
+  {
+   "level": 2,
+   "title": "Glyukoza — umumiy yöl",
+   "id": "ch68-glyukoza-umumiy-yo-l"
+  },
+  {
+   "level": 3,
+   "title": "Membranadan ötiş",
+   "id": "ch68-membranadan-o-tis"
+  },
+  {
+   "level": 3,
+   "title": "Insulin — kiriş \"kaliti\"",
+   "id": "ch68-insulin-kiris-kaliti"
+  },
+  {
+   "level": 3,
+   "title": "Fosforlaniş — glyukozani \"qulflaş\"",
+   "id": "ch68-fosforlanis-glyukozani-qulflas"
+  },
+  {
+   "level": 2,
+   "title": "Glikogen — glyukoza ombori",
+   "id": "ch68-glikogen-glyukoza-ombori"
+  },
+  {
+   "level": 3,
+   "title": "Glikogenez — yiğiş",
+   "id": "ch68-glikogenez-yig-is"
+  },
+  {
+   "level": 3,
+   "title": "Glikogenoliz — çiqariş",
+   "id": "ch68-glikogenoliz-c-iqaris"
+  },
+  {
+   "level": 3,
+   "title": "Gormonal boşqaruv",
+   "id": "ch68-gormonal-bos-qaruv"
+  },
+  {
+   "level": 2,
+   "title": "Glikoliz — glyukozani ikkiga böliş",
+   "id": "ch68-glikoliz-glyukozani-ikkiga-bo-lis"
+  },
+  {
+   "level": 2,
+   "title": "Piruvatdan atsetil-KoA ga",
+   "id": "ch68-piruvatdan-atsetil-koa-ga"
+  },
+  {
+   "level": 2,
+   "title": "Limon kislota sikli (Krebs sikli)",
+   "id": "ch68-limon-kislota-sikli-krebs-sikli"
+  },
+  {
+   "level": 2,
+   "title": "Oksidlovçi fosforillaniş — xemiosmotik mexanizm",
+   "id": "ch68-oksidlovc-i-fosforillanis-xemiosmotik-mexanizm"
+  },
+  {
+   "level": 2,
+   "title": "Bir glyukozadan qança ATP?",
+   "id": "ch68-bir-glyukozadan-qanc-a-atp"
+  },
+  {
+   "level": 3,
+   "title": "Nega zamonaviy kitoblar ≈30–32 ATP deydi?",
+   "id": "ch68-nega-zamonaviy-kitoblar-30-32-atp-deydi"
+  },
+  {
+   "level": 2,
+   "title": "Energiya ajralişining boşqaruvi",
+   "id": "ch68-energiya-ajralis-ining-bos-qaruvi"
+  },
+  {
+   "level": 2,
+   "title": "Anaerob glikoliz va sut kislota",
+   "id": "ch68-anaerob-glikoliz-va-sut-kislota"
+  },
+  {
+   "level": 3,
+   "title": "Nega sut kislota hosil böladi?",
+   "id": "ch68-nega-sut-kislota-hosil-bo-ladi"
+  },
+  {
+   "level": 3,
+   "title": "Kislorod qaytganda",
+   "id": "ch68-kislorod-qaytganda"
+  },
+  {
+   "level": 2,
+   "title": "Pentozofosfat yöli",
+   "id": "ch68-pentozofosfat-yo-li"
+  },
+  {
+   "level": 2,
+   "title": "Ombor tölsa — glyukoza yoğga aylanadi",
+   "id": "ch68-ombor-to-lsa-glyukoza-yog-ga-aylanadi"
+  },
+  {
+   "level": 2,
+   "title": "Glyukoneogenez — yangi glyukoza yasaş",
+   "id": "ch68-glyukoneogenez-yangi-glyukoza-yasas"
+  },
+  {
+   "level": 3,
+   "title": "Xom aşyo",
+   "id": "ch68-xom-as-yo"
+  },
+  {
+   "level": 3,
+   "title": "Boşqaruv",
+   "id": "ch68-bos-qaruv"
+  },
+  {
+   "level": 2,
+   "title": "Bir misolda butun bölim",
+   "id": "ch68-bir-misolda-butun-bo-lim"
+  }
+ ],
  "objectives": [
-  "Ovqatdan energiya ajralishi",
-  "ATP — tananing “energiya valyutasi”",
-  "Glyukozaning markaziy roli",
-  "Glikogen",
-  "Glikoliz",
-  "Piruvat → atsetil-KoA",
-  "Limon kislotasi sikli (Krebs sikli)",
-  "Oksidlovchi fosforillanish (xemiosmotik mexanizm)",
-  "Bir glyukozadan ATP hisobi",
-  "ATP va ADP orqali boshqarish",
-  "Anaerob glikoliz",
-  "Pentoza fosfat yo‘li",
-  "Glyukozaning glikogen yoki yog‘ga aylanishi",
-  "Glyukoneogenez",
-  "Qon glyukozasi"
+  "ATP ning tuzilişini va nega uni \"energiya valyutasi\" deyilişini tuşuntiriş",
+  "Glyukozaning hujayraga kirişi, insulinning roli va fosforlaniş orqali \"tutib qoliniş\"ini tasvirlaş",
+  "Glikogenez va glikogenolizni hamda ularni boşqaruvçi gormonlarni soliştiriş",
+  "Glikoliz, piruvatdan atsetil-KoA hosil bölişi va limon kislota siklini bosqiçma-bosqiç kuzatiş",
+  "Oksidlovçi fosforillanişning xemiosmotik mexanizmini va bir glyukozadan olinadigan ATP hisobini izohlaş",
+  "Glikolizning ATP, ADP va sitrat orqali boşqarilişini tuşuntiriş",
+  "Anaerob glikoliz, sut kislota taqdiri va pentozofosfat yölining ahamiyatini tavsiflaş",
+  "Uglevodning yoğga aylanişi va glyukoneogenez hamda uning boşqaruvini izohlaş"
  ],
  "blocks": {
   "simple": [
    {
     "type": "heading",
     "level": 2,
-    "text": "Asosiy ğoya",
-    "id": "ch68-s-0-asosiy-goya",
-    "bid": "ch68-u0"
-   },
-   {
-    "type": "paragraph",
-    "text": "Metabolizm hujayralar yaşaşini ta’minlovçi kimyoviy jarayonlardir. Bu boblar biokimyoviy tafsilotlarni emas, asosiy jarayonlarni va ularning fiziologik ma’nosini, ya’ni gomeostazga qanday mos kelişini körib çiqadi.",
-    "bid": "ch68-u1"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Ovqatdan energiya ajralişi",
-    "id": "ch68-s-2-ovqatdan-energiya-ajralishi",
-    "bid": "ch68-u2"
+    "text": "ATP va glyukozaning kirişi",
+    "id": "ch68-atp-va-glyukozaning-kiris-i",
+    "bid": "ch68-s0"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Energiya muşak işi, bez sekretsiyasi, membrana potensiali, sintez va söriliş uçun kerak.",
+      "text": "ATP: adenin + riboza + 3 fosfat; oxirgi 2 boğ yuqori energiyali (tanada ≈12 000 kal/mol har biri).",
       "depth": 0
      },
      {
-      "text": "**Boğlangan (coupled) reaksiyalar:**",
+      "text": "Hamma ozuqa atsetil-KoA ga, söng limon kislota sikli va elektron zanjiriga tuşadi.",
       "depth": 0
      },
      {
-      "text": "Uglevod, yoğ va oqsil hujayrada oksidlanib köp energiya beradi.",
-      "depth": 1
+      "text": "Qonda monosaxaridlarning >95 % i glyukoza.",
+      "depth": 0
      },
      {
-      "text": "Taşqarida yondirilsa, energiya birdaniga va faqat issiqlik sifatida ajraladi.",
-      "depth": 1
+      "text": "Glyukoza yengillaştirilgan diffuziya bilan kiradi; içak va buyrakda — Na⁺ bilan kotransport.",
+      "depth": 0
      },
      {
-      "text": "Hujayraga issiqlik emas, mexanik iş, moddalarni konsentrlaş va hokazo kerak. Şuning uçun reaksiyalar maxsus fermentlar va energiya taşiş tizimlari bilan funksiyalarga boğlanadi.",
-      "depth": 1
+      "text": "Insulin kirişni ≥10 barobar oşiradi (GLUT4); jigar va miya insulinsiz ham oladi.",
+      "depth": 0
      },
      {
-      "text": "**Erkin energiya (ΔG):** ovqat töliq oksidlanganda ajraladigan energiya, kal/mol da ifodalanadi. 1 mol (180 g) glyukoza töliq oksidlanganda 686 000 kal ajraladi.",
+      "text": "Glyukoza-6-fosfat hujayradan çiqmaydi; glyukoza-fosfataza faqat jigar, buyrak, içakda.",
       "depth": 0
      }
     ],
-    "bid": "ch68-u3"
+    "bid": "ch68-s1"
    },
    {
-    "type": "heading",
-    "level": 2,
-    "text": "ATP — tananing “energiya valyutasi”",
-    "id": "ch68-s-4-atp-tananing-energiya-valyutasi",
-    "bid": "ch68-u4"
+    "type": "figure",
+    "imageId": "r-ch68-01",
+    "bid": "ch68-s2"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Energiya hosil qiluvçi va sarflovçi jarayonlar orasidagi markaziy böğin.",
-      "depth": 0
-     },
-     {
-      "text": "Oksidlaniş energiyasi ADP ni ATP ga aylantiradi.",
-      "depth": 1
-     },
-     {
-      "text": "ATP ion taşiş, muşak qisqarişi, molekulalar sintezi, hujayra bölinişi va ösişiga sarflanadi.",
-      "depth": 1
-     },
-     {
-      "text": "Tarkibi: adenin, riboza va uçta fosfat. Oxirgi ikki fosfat **yuqori energiyali boğlar** (∼) bilan boğlangan.",
-      "depth": 0
-     },
-     {
-      "text": "Har bir boğ standart şaroitda taxminan 7300 kal/mol, tana şaroitida taxminan 12 000 kal/mol energiya beradi.",
-      "depth": 0
-     },
-     {
-      "text": "ATP ⇄ ADP + PO₃ ⇄ AMP + 2PO₃. Har bir qadamda ±12 000 kal.",
-      "depth": 0
-     },
-     {
-      "text": "Barça hujayralarning sitoplazmasi va nukleoplazmasida bor. Energiya talab qiluvçi deyarli barça mexanizmlar uni ATP dan (yoki GTP dan) oladi.",
-      "depth": 0
-     },
-     {
-      "text": "Tanada işlatiladigan uglevodlarning 90% yoki köproği ATP hosil qiliş uçun.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch68-u5"
+    "type": "figure",
+    "imageId": "r-ch68-02",
+    "bid": "ch68-s3"
    },
    {
-    "type": "heading",
-    "level": 2,
-    "text": "Glyukozaning markaziy roli",
-    "id": "ch68-s-6-glyukozaning-markaziy-roli",
-    "bid": "ch68-u6"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Hazm mahsulotlari: glyukoza (taxminan 80%), fruktoza, galaktoza.",
-      "depth": 0
-     },
-     {
-      "text": "Sörilgandan keyin fruktozaning köp qismi va galaktozaning deyarli hammasi jigarda tez glyukozaga aylanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Demak glyukoza deyarli barça uglevodlarni töqimalarga taşişning yakuniy umumiy yöli.",
-      "depth": 0
-     },
-     {
-      "text": "Jigarda monosaxaridlar özaro aylana oladi. Jigar qonga çiqarganda deyarli faqat glyukoza çiqadi, çunki jigarda köp **glyukoza fosfataza** bor: glyukoza-6-fosfat glyukoza va fosfatga parçalanadi, glyukoza qonga ötadi.",
-      "depth": 0
-     },
-     {
-      "text": "Qondagi monosaxaridlarning 95% dan köpi glyukoza.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch68-u7"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Membrana orqali taşiliş:**",
-    "bid": "ch68-u8"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Glyukoza teşiklardan oson diffuziyalanmaydi: molekulyar oğirligi 180, oson diffuziya çegarasi taxminan 100.",
-      "depth": 0
-     },
-     {
-      "text": "Oqsil taşuvçilar orqali **yengillaştirilgan diffuziya** bilan ötadi, faqat yuqori konsentratsiyadan pastga.",
-      "depth": 0
-     },
-     {
-      "text": "Içak va buyrak kanalçalari epiteliysida esa Na-glyukoza kotransporti bilan konsentratsiyaga qarşi taşiladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch68-u9"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Insulin:**",
-    "bid": "ch68-u10"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Köp hujayralarda glyukoza taşilişini 10 baravar yoki köproq oşiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Insulinsiz jigar va miyadan taşqari köp hujayralarga yetarli glyukoza kirmaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Uglevod işlatiliş tezligi insulin sekretsiyasi va töqimalarning unga sezgirligi bilan belgilanadi (79-bob).",
-      "depth": 0
-     }
-    ],
-    "bid": "ch68-u11"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Fosforillaniş:**",
-    "bid": "ch68-u12"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Glyukoza + ATP → glyukoza-6-fosfat. Jigarda **glyukokinaza**, boşqa hujayralarda **geksokinaza** katalizlaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Deyarli qaytmas. Faqat jigar, buyrak kanalçalari va içak epiteliysida glyukoza fosfataza bilan qaytariladi.",
-      "depth": 0
-     },
-     {
-      "text": "Köp töqimalarda glyukozani hujayra içida “uşlab qoladi”.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch68-u13"
+    "type": "figure",
+    "imageId": "r-ch68-03",
+    "bid": "ch68-s4"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Glikogen",
-    "id": "ch68-s-14-glikogen",
-    "bid": "ch68-u14"
+    "id": "ch68-glikogen",
+    "bid": "ch68-s5"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Glyukozaning katta polimeri.",
+      "text": "Jigar 5–8 %, muşak 1–3 %; erimaydigan donaçalar — osmotik bosimni oşirmaydi.",
       "depth": 0
      },
      {
-      "text": "Jigar öz oğirligining 5–8% igaça, muşak 1–3% igaça saqlay oladi.",
-      "depth": 1
-     },
-     {
-      "text": "Örtaça molekulyar oğirligi 5 mln yoki köproq, qattiq granulalar şaklida çökadi.",
-      "depth": 1
-     },
-     {
-      "text": "Şu tufayli köp uglevod hujayra içi osmotik bosimini özgartirmasdan saqlanadi.",
+      "text": "Sintez: glyukoza-6-fosfat → glyukoza-1-fosfat → UDP-glyukoza → glikogen.",
       "depth": 0
      },
      {
-      "text": "**Glikogenez:** glyukoza-6-fosfat → glyukoza-1-fosfat → uridin difosfat glyukoza → glikogen.",
+      "text": "Parçalaş: fosforilaza → glyukoza-1-fosfat (boşqa yöl).",
       "depth": 0
      },
      {
-      "text": "Glyukozaga aylana oladigan har qanday monosaxarid qatnaşa oladi.",
-      "depth": 1
-     },
-     {
-      "text": "Laktat, glitserin, piruvat va dezaminlangan aminokislotalar ham glyukoza orqali glikogenga aylanişi mumkin.",
-      "depth": 1
-     },
-     {
-      "text": "**Glikogenoliz:** glikogenez reaksiyalarining teskarisi emas.",
+      "text": "Adrenalin (jigar, muşak) va glyukagon (jigar) → cAMP → fosforilaza.",
       "depth": 0
      },
      {
-      "text": "Har bir şoxdagi glyukoza **fosforilaza** yordamida fosforillanib ajratiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Tinç holatda fosforilaza faol emas.",
-      "depth": 1
-     },
-     {
-      "text": "**Epinefrin** va **glyukagon** cAMP orqali reaksiyalar kaskadini boşlab, fosforilazani faollaştiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Epinefrin simpatik stimulyatsiyada buyrak usti mağzidan ajraladi. Jigar va muşakda glyukozani tez energiya uçun tayyorlaydi (61-bob).",
-      "depth": 2
-     },
-     {
-      "text": "Glyukagon pastki qand darajasida me’da osti bezi alfa hujayralaridan ajraladi. Asosan jigar glikogenini glyukozaga aylantirib qonga çiqaradi (79-bob).",
-      "depth": 2
+      "text": "Zaxira faqat 12–24 soatga yetadi.",
+      "depth": 0
      }
     ],
-    "bid": "ch68-u15"
+    "bid": "ch68-s6"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-04",
+    "bid": "ch68-s7"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Glikoliz",
-    "id": "ch68-s-16-glikoliz",
-    "bid": "ch68-u16"
+    "text": "Glikoliz, sikl va oksidlovçi fosforillaniş",
+    "id": "ch68-glikoliz-sikl-va-oksidlovc-i-fosforillanis",
+    "bid": "ch68-s8"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "686 000 kal ni bir yöla çiqarib, bitta ATP hosil qiliş isrofgarçilik bölardi.",
+      "text": "Glikoliz: 10 reaksiya, sitoplazmada, O₂ siz; 4 − 2 = sof 2 ATP; samaradorlik 43 %.",
       "depth": 0
      },
      {
-      "text": "Hujayralar glyukozani köp bosqiçda asta parçalaydi va 1 mol glyukozadan jami **38 mol ATP** hosil qiladi.",
+      "text": "2 piruvat → 2 atsetil-KoA + 2 CO₂ + 4 H (ATP yöq).",
       "depth": 0
      },
      {
-      "text": "**Glikoliz** glyukozaning ikki molekula **piruvat** ga parçalanişi. 10 ta ketma-ket reaksiya, har biri öz fermenti bilan.",
+      "text": "Sikl: 2 aylaniş → 4 CO₂, 16 H, 2 ATP.",
       "depth": 0
      },
      {
-      "text": "Glyukoza → glyukoza-6-fosfat (ATP sarflanadi).",
-      "depth": 1
-     },
-     {
-      "text": "→ fruktoza-6-fosfat.",
-      "depth": 1
-     },
-     {
-      "text": "→ fruktoza-1,6-difosfat (ATP sarflanadi).",
-      "depth": 1
-     },
-     {
-      "text": "Ikkita 3 uglerodli molekula hosil böladi: gliseraldegid-3-fosfat va dihidroksiaseton fosfat.",
-      "depth": 1
-     },
-     {
-      "text": "Har bir gliseraldegid-3-fosfat 1,3-difosfoglitserat (4H ajraladi), 3-fosfoglitserat, 2-fosfoglitserat va fosfoenolpiruvat orqali piruvatga aylanadi.",
-      "depth": 1
-     },
-     {
-      "text": "ATP 1,3-difosfoglitserat → 3-fosfoglitserat va fosfoenolpiruvat → piruvat bosqiçlarida hosil böladi. Bu yerda energiya 12 000 kal/mol dan katta.",
+      "text": "Jami 24 H: 20 tasi NAD⁺ orqali, 4 tasi töğridan-töğri.",
       "depth": 0
      },
      {
-      "text": "Hisob:",
-      "depth": 0
-     },
-     {
-      "text": "Har bir fruktoza-1,6-difosfatdan 4 ATP hosil böladi, boşida 2 ATP sarflangan. **Sof foyda 2 ATP**.",
-      "depth": 1
-     },
-     {
-      "text": "Sof reaksiya: Glyukoza + 2ADP + 2PO₄ → 2 piruvat + 2ATP + 4H.",
-      "depth": 1
-     },
-     {
-      "text": "Samaradorlik: ATP ga 24 000 kal ötadi, glyukozadan jami 56 000 kal yöqoladi. Samaradorlik 43%, qolgan 57% issiqlik.",
+      "text": "Elektron zanjiri H⁺ ni membranalararo böşliqqa haydaydi; H⁺ ATP sintaza orqali qaytib ATP yasaydi; oxirida O₂ → H₂O.",
       "depth": 0
      }
     ],
-    "bid": "ch68-u17"
+    "bid": "ch68-s9"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-05",
+    "bid": "ch68-s10"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-06",
+    "bid": "ch68-s11"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-07",
+    "bid": "ch68-s12"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Piruvat → atsetil-KoA",
-    "id": "ch68-s-18-piruvat-atsetil-koa",
-    "bid": "ch68-u18"
+    "text": "ATP hisobi va boşqaruv",
+    "id": "ch68-atp-hisobi-va-bos-qaruv",
+    "bid": "ch68-s13"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "2 piruvat + 2 KoA → 2 atsetil-KoA + 2CO₂ + 4H.",
+      "text": "Klassik: 2 + 2 + 30 + 4 = 38 ATP; 456 000 / 686 000 kal ≈ 66 %, 34 % issiqlik.",
       "depth": 0
      },
      {
-      "text": "KoA pantoten kislotasi (vitamin) hosilasi.",
+      "text": "Zamonaviy: ≈30–32 ATP (proton sizişi, taşiş narxi, moki tizimlari; NADH ≈2,5, FADH₂ ≈1,5 ATP).",
       "depth": 0
      },
      {
-      "text": "Bu bosqiçda ATP hosil bölmaydi, lekin 4H keyinçalik oksidlanib 6 tagaça ATP beradi.",
+      "text": "Fosfofruktokinaza: ATP va sitrat tormozlaydi, ADP va AMP faollaştiradi.",
+      "depth": 0
+     },
+     {
+      "text": "ADP tugasa — ATP hosil bölmaydi.",
       "depth": 0
      }
     ],
-    "bid": "ch68-u19"
+    "bid": "ch68-s14"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-08",
+    "bid": "ch68-s15"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-09",
+    "bid": "ch68-s16"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Limon kislotasi sikli (Krebs sikli)",
-    "id": "ch68-s-20-limon-kislotasi-sikli-krebs-sikli",
-    "bid": "ch68-u20"
+    "text": "Anaerob glikoliz va pentozofosfat yöli",
+    "id": "ch68-anaerob-glikoliz-va-pentozofosfat-yo-li",
+    "bid": "ch68-s17"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Atsetil-KoA ning atsetil qismi CO₂ va H atomlariga parçalanadi. Mitoxondriya matritsasida boradi.",
+      "text": "O₂ siz: piruvat + NADH → laktat + NAD⁺; atigi ≈3 % energiya; soniyalar örniga daqiqalar.",
       "depth": 0
      },
      {
-      "text": "Sikl oksaloatsetatdan boşlanib, oksaloatsetat bilan tugaydi:",
+      "text": "O₂ qaytganda: ortiqça piruvatning 75 % gaça qismi glyukozaga (jigar); yurak laktatni yoqadi.",
       "depth": 0
      },
      {
-      "text": "Oksaloatsetat + atsetil-KoA → sitrat (KoA ajraladi va qayta işlatiladi).",
-      "depth": 1
-     },
-     {
-      "text": "→ cis-akonitat → izositrat → oksalosuksinat → α-ketoglutarat → suksinat → fumarat → malat → oksaloatsetat.",
-      "depth": 1
-     },
-     {
-      "text": "Bir glyukoza uçun sof reaksiya: 2 atsetil-KoA + 6H₂O + 2ADP → 4CO₂ + 16H + 2KoA + 2ATP.",
-      "depth": 0
-     },
-     {
-      "text": "ATP faqat α-ketoglutarat → suksinat bosqiçida hosil böladi: har sikl 1 ATP, bir glyukozaga 2 ATP.",
+      "text": "Pentozofosfat yöli: jigarda 30 % gaça; NADPH (yoğ sintezi, eritrotsit himoyasi), riboza; 6 glyukozadan 5 tasi qaytadi.",
       "depth": 0
      }
     ],
-    "bid": "ch68-u21"
+    "bid": "ch68-s18"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-10",
+    "bid": "ch68-s19"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-11",
+    "bid": "ch68-s20"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Yoğga aylaniş va glyukoneogenez",
+    "id": "ch68-yog-ga-aylanis-va-glyukoneogenez",
+    "bid": "ch68-s21"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Glikogen töyinsa, ortiqça glyukoza jigar va yoğ hujayralarida yoğga aylanadi.",
+      "depth": 0
+     },
+     {
+      "text": "Qon glyukozasi: oçda ≈90 mg/dl, ovqatdan keyin kamdan-kam >140 mg/dl.",
+      "depth": 0
+     },
+     {
+      "text": "Glyukoneogenez: laktat, aminokislotalar (≈60 % i aylanadi; alanin → piruvat), glitserin; oçlikda jigar glyukozasining ≈25 % i.",
+      "depth": 0
+     },
+     {
+      "text": "Uzoq oçlikda buyrak ham glyukoza yasaydi.",
+      "depth": 0
+     },
+     {
+      "text": "Boşqaruv: uglevod kamayişi → AKTG → kortizol → oqsil parçalanadi → aminokislotalar → glyukoza.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch68-s22"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-12",
+    "bid": "ch68-s23"
+   }
+  ],
+  "full": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kiriş",
+    "id": "ch68-kiris",
+    "bid": "ch68-o0"
    },
    {
     "type": "paragraph",
-    "text": "**Degidrogenazalar va NAD⁺:**",
-    "bid": "ch68-u22"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Bir glyukozadan jami 24 H ajraladi: glikolizda 4, atsetil-KoA hosil bölişida 4, Krebs siklida 16.",
-      "depth": 0
-     },
-     {
-      "text": "Ular ikkitadan ajraladi, har birini maxsus degidrogenaza katalizlaydi.",
-      "depth": 0
-     },
-     {
-      "text": "20 tasi **NAD⁺** (niatsin vitamini hosilasi) bilan birikadi: 2H + NAD⁺ → NADH + H⁺.",
-      "depth": 0
-     },
-     {
-      "text": "Qolgan 4 tasi (suksinat → fumarat bosqiçida) NAD⁺ ga ötmaydi, degidrogenazadan töğridan-töğri oksidlaniş jarayoniga kiradi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch68-u23"
+    "text": "Ovqatdagi uglevod, yoğ va oqsil hujayrada oksidlanadi — ya’ni sekin \"yonadi\". Xuddi şu moddalarni olovda yoqsak ham energiya ajraladi, lekin hammasi bir zumda issiqlikka aylanadi. Hujayraga esa issiqlik emas, **iş bajaradigan** energiya kerak: muşakni qisqartiriş, bez sekretini hosil qiliş, membrana potensialini saqlaş, yangi molekulalar yiğiş. Şuning uçun hujayra ozuqani bir yöla emas, köp mayda qadamlarda parçalaydi va har qadamdan ajralgan energiyani maxsus bir molekulada — **ATP** da — saqlab qöyadi.",
+    "bid": "ch68-o1"
    },
    {
     "type": "paragraph",
-    "text": "**Dekarboksilazalar:** CO₂ ni substratdan ajratadi. Atsetil-KoA hosil bölişi va Krebs siklida jami 3 bosqiçda CO₂ ajraladi. CO₂ suyuqliklarda eriydi va öpka orqali çiqariladi (41-bob).",
-    "bid": "ch68-u24"
+    "text": "Bir mol (180 g) glyukoza töliq oksidlanganda **686 000 kal** erkin energiya ajraladi. Bu bölimda şu energiyaning qança qismi va qanday yöl bilan ATP ga ötişini köramiz. Organizm işlatadigan uglevodlarning **90 % va undan köpi** aynan şu maqsadga — ATP hosil qilişga sarflanadi.",
+    "bid": "ch68-o2"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Oksidlovçi fosforillaniş (xemiosmotik mexanizm)",
-    "id": "ch68-s-25-oksidlovchi-fosforillanish-xemiosmotik-mexanizm",
-    "bid": "ch68-u25"
+    "text": "ATP — hujayraning energiya valyutasi",
+    "id": "ch68-atp-hujayraning-energiya-valyutasi",
+    "bid": "ch68-o3"
+   },
+   {
+    "type": "paragraph",
+    "text": "ATP (adenozintrifosfat) uç qismdan iborat: azotli asos **adenin**, beş uglerodli qand **riboza** va ketma-ket ulangan **uçta fosfat** qoldiği. Oxirgi ikki fosfat qolgan qismga **yuqori energiyali boğ** (~ belgisi) bilan ulangan. Birinçi fosfat boği oddiy.",
+    "bid": "ch68-o4"
+   },
+   {
+    "type": "paragraph",
+    "text": "Har bir yuqori energiyali boğ uzilganda standart şaroitda ≈**7300 kal/mol**, tanadagi haqiqiy harorat va konsentratsiyalarda esa ≈**12 000 kal/mol** energiya ajraladi. Bitta fosfat ketsa ATP **ADP** ga, yana bittasi ketsa **AMP** ga aylanadi.",
+    "bid": "ch68-o5"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayradagi deyarli hamma energiya talab qiluvçi jarayon — qisqariş, faol taşiş, sekretsiya, sintez — energiyani töğridan-töğri ATP dan (ba’zan unga öxşaş GTF dan) oladi. Ozuqa oksidlanganda esa ADP va fosfatdan yana ATP tiklanadi. Bu ikki tomon bir-biriga **boğlangan (qöşma) reaksiyalar** orqali ulanadi.",
+    "bid": "ch68-o6"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** ATP ni çöntakdagi mayda pul deb tasavvur qiling. Ozuqa — bankdagi katta hisob; hujayra uni mayda pulga — ATP ga — maydalab, har xarid (qisqariş, nasos işi) uçun bittadan sarflaydi. Sarflangan \"tanga\" (ADP) yöqolmaydi: u qaytib \"bankka\" borib, yana ATP bölib qaytadi. Şuning uçun tanada ATP zaxirasi kiçik, lekin u kuniga minglab marta aylanadi.",
+    "bid": "ch68-o7"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-01",
+    "bid": "ch68-o8"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Umumiy xarita: ozuqadan ATP gaça",
+    "id": "ch68-umumiy-xarita-ozuqadan-atp-gac-a",
+    "bid": "ch68-o9"
+   },
+   {
+    "type": "paragraph",
+    "text": "Uç xil ozuqa turli eşiklardan kirsa ham, oxiri bitta \"voronka\"ga tuşadi:",
+    "bid": "ch68-o10"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Glikoliz va Krebs sikli bir glyukozaga atigi 2+2 ATP beradi. ATP ning taxminan 90% vodorod atomlari oksidlanişidan hosil böladi.",
+      "text": "**glyukoza** sitoplazmada **glikoliz** orqali piruvat kislotaga aylanadi;",
       "depth": 0
      },
      {
-      "text": "Oldingi bosqiçlarning asosiy vazifasi glyukoza vodorodini oksidlanadigan şaklga keltiriş.",
+      "text": "**yoğlar**dan glitserin glikolizga qöşiladi, yoğ kislotalari esa mitoxondriyada **beta-oksidlaniş** bilan bölaklanadi;",
       "depth": 0
      },
      {
-      "text": "Mitoxondriyada böladi:",
-      "depth": 0
-     },
-     {
-      "text": "**Vodorod ionlanadi:**",
-      "depth": 1
-     },
-     {
-      "text": "Juft H dan biri darhol H⁺ böladi, ikkinçisi NAD⁺ bilan NADH hosil qiladi.",
-      "depth": 2
-     },
-     {
-      "text": "NADH dan ham H⁺ ajraladi va NAD⁺ qayta tiklanadi.",
-      "depth": 2
-     },
-     {
-      "text": "**Elektron taşiş zanjiri:**",
-      "depth": 1
-     },
-     {
-      "text": "Elektronlar mitoxondriya içki membranasidagi akseptorlar zanjiriga ötadi. Akseptorlar qaytar holda qaytariladi va oksidlanadi.",
-      "depth": 2
-     },
-     {
-      "text": "Zanjir a’zolari: flavoprotein (FMN), temir-oltingugurt oqsillari (FeS), ubixinon (Q), sitoxromlar B, C1, C, A, A3.",
-      "depth": 2
-     },
-     {
-      "text": "**Sitoxrom A3 (sitoxrom oksidaza)** 2 elektron berib kislorodni ionli kislorodga qaytaradi. U H⁺ bilan suv hosil qiladi.",
-      "depth": 2
-     },
-     {
-      "text": "**H⁺ nasosi:**",
-      "depth": 1
-     },
-     {
-      "text": "Zanjirda ajralgan energiya H⁺ ni matritsadan içki va taşqi membranalar orasidagi taşqi kameraga haydaydi.",
-      "depth": 2
-     },
-     {
-      "text": "U yerda H⁺ konsentratsiyasi yuqori, matritsada kuçli manfiy potensial hosil böladi.",
-      "depth": 2
-     },
-     {
-      "text": "**ATP sintetaza:**",
-      "depth": 1
-     },
-     {
-      "text": "Içki membranadan ötib, matritsaga tugmasimon boşi bilan çiqib turgan katta ATPaza oqsili.",
-      "depth": 2
-     },
-     {
-      "text": "H⁺ gradient böylab u orqali matritsaga qaytadi va energiyasi ADP + Pᵢ → ATP uçun işlatiladi.",
-      "depth": 2
-     },
-     {
-      "text": "ATP içki membranadan yengillaştirilgan diffuziya, taşqi membranadan oddiy diffuziya bilan sitoplazmaga çiqadi. ADP teskari yönalişda kiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Zanjirdan ötgan har 2 elektron (2 H) uçun 3 tagaça ATP hosil böladi.",
+      "text": "**aminokislotalar** **deaminlaniş**dan (amin guruhini yöqotgandan) keyin piruvat, atsetil-KoA yoki sikl oraliq moddalariga aylanadi.",
       "depth": 0
      }
     ],
-    "bid": "ch68-u26"
+    "bid": "ch68-o11"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bularning hammasi **atsetil-KoA** ga yiğiladi, u **limon kislota sikli**da CO₂ va vodorod atomlariga parçalanadi. Vodorod (NADH şaklida) mitoxondriya içki membranasidagi zanjirga berilib, kislorod bilan suv hosil qiladi — şu bosqiçda ATP ning asosiy qismi tuğiladi.",
+    "bid": "ch68-o12"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-02",
+    "bid": "ch68-o13"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Bir glyukozadan ATP hisobi",
-    "id": "ch68-s-27-bir-glyukozadan-atp-hisobi",
-    "bid": "ch68-u27"
+    "text": "Glyukoza — umumiy yöl",
+    "id": "ch68-glyukoza-umumiy-yo-l",
+    "bid": "ch68-o14"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hazmdan keyin içakdan glyukoza, fruktoza va galaktoza söriladi; ularning ≈80 % i glyukoza. Fruktozaning köpi va galaktozaning deyarli hammasi jigarda tezda glyukozaga aylantiriladi. Natijada qonda aylanayotgan monosaxaridlarning **95 % dan köpi glyukoza**. Demak, töqimalar uçun deyarli barça uglevod bitta yöl bilan — glyukoza şaklida — keladi.",
+    "bid": "ch68-o15"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Membranadan ötiş",
+    "id": "ch68-membranadan-o-tis",
+    "bid": "ch68-o16"
+   },
+   {
+    "type": "paragraph",
+    "text": "Glyukoza molekula oğirligi 180. Membrana teşiklaridan esa oğirligi ≈100 gaça bölgan zarralargina erkin ötadi. Şuning uçun glyukoza **taşuvçi oqsil** yordamida, **yengillaştirilgan diffuziya** bilan kiradi: taşuvçi glyukozani bir tomonda boğlab, boşqa tomonda qöyib yuboradi. Bu yöl energiya sarflamaydi va glyukozani faqat köp konsentratsiyadan oz konsentratsiyaga ötkazadi.",
+    "bid": "ch68-o17"
+   },
+   {
+    "type": "paragraph",
+    "text": "Istisno — **içak va buyrak kanalçalari epiteliysi**. U yerda **Na⁺–glyukoza kotransporti** işlaydi: Na⁺ ning öz gradienti böylab kirişi glyukozani konsentratsiya farqiga **qarşi** sudrab kiritadi (66-bölim).",
+    "bid": "ch68-o18"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Insulin — kiriş \"kaliti\"",
+    "id": "ch68-insulin-kiris-kaliti",
+    "bid": "ch68-o19"
+   },
+   {
+    "type": "paragraph",
+    "text": "Pankreas köp **insulin** ajratganda köpçilik hujayralarga glyukoza kirişi insulin yöq holatdagidan **10 va undan köp barobar** tezlaşadi. Muşak va yoğ hujayrasida insulin içkarida \"zaxirada\" turgan **GLUT4** taşuvçilarini membranaga olib çiqadi. Insulinsiz esa köp hujayraga kiradigan glyukoza energiya ehtiyojini qoplay olmaydi. **Jigar va miya** bundan mustasno: ularga glyukoza insulinsiz ham yetarli kiradi (miyada GLUT1 va GLUT3 insulinga boğliq emas).",
+    "bid": "ch68-o20"
+   },
+   {
+    "type": "paragraph",
+    "text": "Demak, köp töqimalarning uglevod işlatiş tezligini pankreasdan ajralayotgan insulin miqdori va töqimalarning insulinga sezgirligi belgilaydi (79-bölim).",
+    "bid": "ch68-o21"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Fosforlaniş — glyukozani \"qulflaş\"",
+    "id": "ch68-fosforlanis-glyukozani-qulflas",
+    "bid": "ch68-o22"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayraga kirişi bilan glyukoza darhol fosfat oladi:",
+    "bid": "ch68-o23"
+   },
+   {
+    "type": "paragraph",
+    "text": "**glyukoza + ATP → glyukoza-6-fosfat + ADP**",
+    "bid": "ch68-o24"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu reaksiyani köp hujayralarda **geksokinaza**, jigarda **glyukokinaza** tezlaştiradi. Fosfatli glyukoza manfiy zaryadli va taşuvçi uni tanimaydi — u hujayradan çiqib keta olmaydi. Şu yöl bilan hujayra glyukozani \"tutib qoladi\". Bundan taşqari, içkaridagi erkin glyukoza kamaygani uçun gradient doim saqlanadi va yangi glyukoza kiraveradi.",
+    "bid": "ch68-o25"
+   },
+   {
+    "type": "paragraph",
+    "text": "Reaksiya deyarli qaytmas. Faqat **jigar**, **buyrak kanalçalari** va **içak epiteliysida** **glyukoza-fosfataza** bor: u glyukoza-6-fosfatdan fosfatni olib, erkin glyukozani qonga qaytaradi. Aynan şuning uçun jigar butun organizmni glyukoza bilan ta’minlay oladi, muşak esa öz glyukozasini faqat öziga işlatadi.",
+    "bid": "ch68-o26"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-03",
+    "bid": "ch68-o27"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Glikogen — glyukoza ombori",
+    "id": "ch68-glikogen-glyukoza-ombori",
+    "bid": "ch68-o28"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayraga kirgan glyukoza yo darhol energiyaga işlatiladi, yo **glikogen** — glyukozaning ulkan polimeri — şaklida saqlanadi. Deyarli hamma hujayra oz bölsa ham glikogen tutadi, lekin ikki xil hujayra ayniqsa köp saqlaydi:",
+    "bid": "ch68-o29"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Töqima",
+     "Glikogen (hujayra vaznidan)",
+     "Kim uçun?"
+    ],
+    "rows": [
+     [
+      "Jigar",
+      "5–8 % gaça",
+      "Butun organizm uçun — glyukozani qonga beradi"
+     ],
+     [
+      "Skelet muşagi",
+      "1–3 % gaça",
+      "Faqat öziga — glikolizga işlatadi"
+     ]
+    ],
+    "bid": "ch68-o30"
+   },
+   {
+    "type": "paragraph",
+    "text": "Glikogen molekulasining örtaça oğirligi 5 milliondan ortiq; uning köpi hujayrada qattiq **donaçalar** bölib çökadi.",
+    "bid": "ch68-o31"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Nega aynan polimer?** Osmotik bosim erigan zarralar **soniga** boğliq, ularning kattaligiga emas. Agar jigar hujayrasi şunça glyukozani erkin holda saqlasa, u suvni tortib şişib ketardi. Minglab glyukoza bitta erimaydigan donaçaga yiğilsa, osmotik bosim deyarli özgarmaydi. Xuddi kutubxonada minglab varaqni bitta kitobga tikib qöyganday — joy ham, tartib ham saqlanadi.",
+    "bid": "ch68-o32"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Glikogenez — yiğiş",
+    "id": "ch68-glikogenez-yig-is",
+    "bid": "ch68-o33"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yiğiş yöli: **glyukoza-6-fosfat → glyukoza-1-fosfat → uridindifosfat-glyukoza (UDP-glyukoza) → glikogen**. Glyukozaga aylana oladigan har qanday monosaxarid şu yölga qöşilişi mumkin: galaktoza galaktoza-1-fosfat va UDP-galaktoza orqali UDP-glyukozaga ötadi, fruktoza esa fruktoza-6-fosfat orqali glikoliz oraliq moddalariga kiradi. Sut kislota, glitserin, piruvat kislota va ba’zi deaminlangan aminokislotalar ham avval glyukozaga, söng glikogenga aylana oladi.",
+    "bid": "ch68-o34"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Glikogenoliz — çiqariş",
+    "id": "ch68-glikogenoliz-c-iqaris",
+    "bid": "ch68-o35"
+   },
+   {
+    "type": "paragraph",
+    "text": "Glikogenoliz glikogenezning teskari yöli **emas**. Glikogen şoxlaridan glyukoza bittadan **fosforlaniş** bilan uziladi — bu işni **fosforilaza** fermenti bajaradi va **glyukoza-1-fosfat** hosil böladi. Tinç holatda fosforilaza nofaol, şuning uçun glikogen saqlanib turadi. Glyukoza kerak bölganda avval fosforilazani faollaştiriş kerak.",
+    "bid": "ch68-o36"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Gormonal boşqaruv",
+    "id": "ch68-gormonal-bos-qaruv",
+    "bid": "ch68-o37"
+   },
+   {
+    "type": "paragraph",
+    "text": "Fosforilazani ikki gormon tez faollaştiradi — **adrenalin** va **glyukagon**. Ikkalasi hujayrada avval **siklik AMP (cAMP)** hosil qiladi, cAMP esa fosforilazani yoqadigan reaksiyalar zanjirini boşlaydi.",
+    "bid": "ch68-o38"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Adrenalin** simpatik nerv tizimi qözğalganda buyrak usti bezining mağzidan ajraladi. U **jigar va muşakda** kuçli ta’sir qilib, tanani \"jang yoki qoçiş\"ga tayyorlaydi — tez energiya uçun glyukoza beradi.",
+      "depth": 0
+     },
+     {
+      "text": "**Glyukagon** qonda glyukoza juda kamayganda pankreasning **alfa hujayralari**dan ajraladi. U cAMP ni asosan **jigarda** oşiradi: jigar glikogeni glyukozaga aylanib qonga çiqadi va qon şakari kötariladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch68-o39"
+   },
+   {
+    "type": "paragraph",
+    "text": "Jigarda hosil bölgan glyukoza-6-fosfat glyukoza-fosfataza bilan erkin glyukozaga aylanib, qonga ketadi. Muşakda bu ferment yöq — glyukoza-6-fosfat şu yerning öz glikoliziga tuşadi.",
+    "bid": "ch68-o40"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-04",
+    "bid": "ch68-o41"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Glikogen kasalliklari.** Glikogen yöli fermentlaridan biri tuğma yetişmasa, glikogen yo ortiqça töplanadi, yo işlatilmaydi. **Fon Girke kasalligi**da jigarda glyukoza-6-fosfataza yöq: glikogen jigarda köp, lekin glyukoza qonga çiqmaydi. Bola ovqatlar orasida oğir gipoglikemiyaga tuşadi, jigari kattalaşadi, ortiqça glyukoza-6-fosfat glikolizga burilib, qonda laktat oşadi. **Mak-Ardl kasalligi**da muşak fosforilazasi yöq: tinç holatda odam sağlom, lekin jismoniy yuklamada muşak glikogenini işlata olmaydi — tez çarçaydi, tirişib oğriydi, yuklamadan keyin qonda laktat odatdagidek kötarilmaydi.",
+    "bid": "ch68-o42"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Glikoliz — glyukozani ikkiga böliş",
+    "id": "ch68-glikoliz-glyukozani-ikkiga-bo-lis",
+    "bid": "ch68-o43"
+   },
+   {
+    "type": "paragraph",
+    "text": "ATP ni ozuqadan bir yöla olib bölmaydi: 686 000 kal energiyali bir mol glyukozani birdan yoqib, atigi 12 000 kal ga teng bitta ATP hosil qilinsa, qolgani isrof böladi. Şuning uçun hujayra glyukozani köp kiçik qadamlarda parçalaydi, har qadamdan \"mayda pul\" yiğadi.",
+    "bid": "ch68-o44"
+   },
+   {
+    "type": "paragraph",
+    "text": "Birinçi bosqiç — **glikoliz**: bitta glyukoza (6 uglerod) **ikkita piruvat kislota** (3 uglerod) ga parçalanadi. U sitoplazmada, **10 ta** ketma-ket reaksiya bilan boradi va **kislorod talab qilmaydi**.",
+    "bid": "ch68-o45"
    },
    {
     "type": "list",
     "ordered": true,
     "items": [
      {
-      "text": "Glikoliz: 4 ATP hosil böladi, 2 sarflanadi, **sof 2**.",
+      "text": "Glyukoza → glyukoza-6-fosfat (**−1 ATP**).",
       "depth": 0
      },
      {
-      "text": "Krebs sikli: har aylanişda 1, bir glyukozaga 2 aylaniş, **2 ATP**.",
+      "text": "Glyukoza-6-fosfat → fruktoza-6-fosfat.",
       "depth": 0
      },
      {
-      "text": "24 H dan 20 tasi töliq xemiosmotik zanjirda: har 2 H ga 3 ATP, **30 ATP**.",
+      "text": "Fruktoza-6-fosfat → fruktoza-1,6-difosfat (**−1 ATP**; ferment — **fosfofruktokinaza**).",
       "depth": 0
      },
      {
-      "text": "Qolgan 4 H zanjirga birinçi bosqiçdan keyin kiradi: har 2 H ga 2 ATP, **4 ATP**.",
+      "text": "Fruktoza-1,6-difosfat ikkiga bölinadi: dioksiatseton-fosfat va glitseraldegid-3-fosfat.",
       "depth": 0
      },
      {
-      "text": "**Jami maksimal 38 ATP.** ATP da 456 000 kal saqlanadi, umumiy energiya 686 000 kal.",
+      "text": "Dioksiatseton-fosfat ham glitseraldegid-3-fosfatga ötadi — natijada **2 ×** glitseraldegid-3-fosfat.",
       "depth": 0
      },
      {
-      "text": "Maksimal samaradorlik **66%**, qolgan 34% issiqlik.",
+      "text": "Glitseraldegid-3-fosfat → 1,3-difosfoglitserat kislota (bu yerda vodorod ajraladi: jami **4 H**, ya’ni 2 NADH).",
+      "depth": 0
+     },
+     {
+      "text": "1,3-difosfoglitserat → 3-fosfoglitserat (**+2 ATP**).",
+      "depth": 0
+     },
+     {
+      "text": "3-fosfoglitserat → 2-fosfoglitserat.",
+      "depth": 0
+     },
+     {
+      "text": "2-fosfoglitserat → fosfoenolpiruvat kislota.",
+      "depth": 0
+     },
+     {
+      "text": "Fosfoenolpiruvat → **piruvat kislota** (**+2 ATP**).",
       "depth": 0
      }
     ],
-    "bid": "ch68-u28"
+    "bid": "ch68-o46"
+   },
+   {
+    "type": "paragraph",
+    "text": "Köp qadamlarda ajralgan energiya kiçik bölib, ATP hosil qilişga yetmaydi. Faqat ikki joyda — 1,3-difosfoglitseratdan 3-fosfoglitseratga va fosfoenolpiruvatdan piruvatga ötişda — ajralgan \"paket\" 12 000 kal/mol dan katta va ATP hosil bölişiga ulanadi.",
+    "bid": "ch68-o47"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol: glikoliz hisobi.**",
+    "bid": "ch68-o48"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Sarf: boşida 2 ATP \"investitsiya\" qilinadi (glyukozani faollaştiriş uçun).",
+      "depth": 0
+     },
+     {
+      "text": "Hosil: ikkala uç uglerodli bölak 2 tadan ATP beradi — jami 4 ATP.",
+      "depth": 0
+     },
+     {
+      "text": "Sof foyda: 4 − 2 = **2 ATP**, bu 24 000 kal.",
+      "depth": 0
+     },
+     {
+      "text": "Glikoliz davomida glyukozadan jami 56 000 kal energiya ajraladi. Demak, samaradorlik 24 000 / 56 000 ≈ **43 %**, qolgan 57 % issiqlikka aylanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch68-o49"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-05",
+    "bid": "ch68-o50"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "ATP va ADP orqali boşqariş",
-    "id": "ch68-s-29-atp-va-adp-orqali-boshqarish",
-    "bid": "ch68-u29"
+    "text": "Piruvatdan atsetil-KoA ga",
+    "id": "ch68-piruvatdan-atsetil-koa-ga",
+    "bid": "ch68-o51"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Kerak bölmaganda energiya ajratiş isrof bölardi, şuning uçun jarayon ATP ehtiyojiga qarab boşqariladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Fosfofruktokinaza** (fruktoza-1,6-difosfat hosil qiluvçi ferment):",
-      "depth": 0
-     },
-     {
-      "text": "Ortiqça ATP uni tormozlaydi, glikoliz va uglevod metabolizmi sekinlaşadi yoki töxtaydi.",
-      "depth": 1
-     },
-     {
-      "text": "ADP va AMP uning faolligini keskin oşiradi.",
-      "depth": 1
-     },
-     {
-      "text": "ATP sarflanganda tormoz kamayadi, ADP köpayadi, glikoliz yoqiladi va ATP zaxirasi tiklanadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Sitrat** ortiqça bölsa ham fosfofruktokinazani kuçli tormozlaydi. Glikoliz Krebs siklining piruvatni işlatiş qobiliyatidan oşib ketmaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Barça ADP ATP ga aylangan bölsa, yangi ATP hosil bölmaydi. Glyukoza, yoğ va oqsilni işlatiş ketma-ketligi töxtaydi.",
-      "depth": 0
-     },
-     {
-      "text": "ATP sarflanib ADP va AMP hosil bölsa, jarayon yana yoqiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Şunday qilib, juda oğir maşqdan taşqari, ATP zaxirasi avtomatik deyarli töliq saqlanadi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch68-u30"
+    "type": "paragraph",
+    "text": "Piruvat kislota mitoxondriyaga kirib, ikki bosqiçli reaksiyada **atsetil-koenzim A (atsetil-KoA)** ga aylanadi:",
+    "bid": "ch68-o52"
+   },
+   {
+    "type": "paragraph",
+    "text": "**2 piruvat kislota + 2 KoA → 2 atsetil-KoA + 2 CO₂ + 4 H**",
+    "bid": "ch68-o53"
+   },
+   {
+    "type": "paragraph",
+    "text": "Har piruvatdan bitta uglerod CO₂ bölib ajraladi, qolgan ikki uglerodli atsetil qismi **koenzim A** ga ulanadi. Koenzim A — **pantoten kislota** vitaminining hosilasi. Bu bosqiçda ATP hosil bölmaydi, lekin ajralgan 4 vodorod atomi keyinroq oksidlanib **6 tagaça ATP** beradi.",
+    "bid": "ch68-o54"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Anaerob glikoliz",
-    "id": "ch68-s-31-anaerob-glikoliz",
-    "bid": "ch68-u31"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Kislorod bölmasa yoki yetmasa, oksidlovçi fosforillaniş bölmaydi. Glikoliz esa kislorod talab qilmaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Juda isrofli: bir glyukozadan ATP ga atigi 24 000 kal ötadi, glyukoza energiyasining 3% dan biroz köpi.",
-      "depth": 0
-     },
-     {
-      "text": "Şunga qaramay, bir neça daqiqagaça hayotni saqlab qolişi mumkin.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch68-u32"
+    "text": "Limon kislota sikli (Krebs sikli)",
+    "id": "ch68-limon-kislota-sikli-krebs-sikli",
+    "bid": "ch68-o55"
    },
    {
     "type": "paragraph",
-    "text": "**Laktat hosil bölişi:**",
-    "bid": "ch68-u33"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Massalar ta’siri qonuniga köra, mahsulotlar töplansa reaksiya töxtaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Glikoliz mahsulotlari piruvat va NADH + H⁺. Ular köpayganda özaro reaksiyaga kirişadi: piruvat + NADH + H⁺ → (laktat degidrogenaza) → laktat + NAD⁺.",
-      "depth": 0
-     },
-     {
-      "text": "Laktat hujayralardan hujayradan taşqari suyuqlikka va kam faol hujayralarga oson çiqib ketadi. U glikoliz mahsulotlari uçun “çuqurlik” (sinkhole) vazifasini bajaradi.",
-      "depth": 0
-     },
-     {
-      "text": "Şu tufayli glikoliz bir neça soniya örniga bir neça daqiqa davom etib, qöşimça ATP beradi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch68-u34"
+    "text": "Atsetil-KoA ning atsetil qismi mitoxondriya **matriksida** **limon kislota sikli** (trikarbon kislotalar sikli, Krebs sikli) da CO₂ va vodorod atomlarigaça parçalanadi.",
+    "bid": "ch68-o56"
    },
    {
     "type": "paragraph",
-    "text": "**Kislorod qaytganda:**",
-    "bid": "ch68-u35"
+    "text": "Sikl **oksaloatsetat kislota** bilan boşlanadi va oxirida yana oksaloatsetat hosil böladi — şuning uçun u aylana bölib qayta-qayta takrorlanadi. Birinçi qadamda atsetil-KoA oksaloatsetat bilan qöşilib **limon kislota** (sitrat) hosil qiladi; koenzim A ajralib çiqadi va yangi piruvatdan yana atsetil-KoA yasaşga işlatiladi. Keyingi qadamlarda bir neça molekula suv qöşiladi, CO₂ va vodorod atomlari esa ajralib boradi.",
+    "bid": "ch68-o57"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Laktat tez piruvat va NADH + H⁺ ga qaytadi. Ularning katta qismi oksidlanib köp ATP beradi.",
-      "depth": 0
-     },
-     {
-      "text": "Bu ATP qolgan ortiqça piruvatning 75% gaça qismini glyukozaga qaytaradi.",
-      "depth": 0
-     },
-     {
-      "text": "Köpi jigarda, ozgina boşqa töqimalarda böladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Yurak muşagi** laktatni piruvatga aylantirib energiya uçun yaxşi işlatadi. Oğir maşqda skelet muşaklari qonga çiqargan laktatni yurak qöşimça energiya manbai sifatida iste’mol qiladi.",
-      "depth": 0
-     }
+    "type": "paragraph",
+    "text": "Sikl moddalari kitoblarda ikki xil nomlanadi — kislota nomi va anion (tuz) nomi:",
+    "bid": "ch68-o58"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Kislota nomi",
+     "Anion nomi (rasmda)"
     ],
-    "bid": "ch68-u36"
+    "rows": [
+     [
+      "Oksaloatsetat kislota",
+      "Oksaloatsetat"
+     ],
+     [
+      "Limon kislota",
+      "Sitrat"
+     ],
+     [
+      "Izolimon kislota",
+      "Izositrat"
+     ],
+     [
+      "α-ketoglutarat kislota",
+      "α-ketoglutarat"
+     ],
+     [
+      "Qahrabo kislota",
+      "Suksinat (oldidan suksinil-KoA)"
+     ],
+     [
+      "Fumar kislota",
+      "Fumarat"
+     ],
+     [
+      "Olma kislota",
+      "Malat"
+     ]
+    ],
+    "bid": "ch68-o59"
+   },
+   {
+    "type": "paragraph",
+    "text": "Siklning özi köp energiya bermaydi: ATP faqat **bitta** reaksiyada — α-ketoglutaratdan qahrabo kislotaga ötişda — hosil böladi (aniqroği GTF, u esa darhol ATP ga teng). Uning asosiy mahsuloti — **vodorod atomlari**.",
+    "bid": "ch68-o60"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol: bitta glyukoza uçun sikl natijasi.** Bitta glyukozadan 2 piruvat, demak 2 atsetil-KoA çiqadi — sikl **ikki marta aylanadi**:",
+    "bid": "ch68-o61"
+   },
+   {
+    "type": "paragraph",
+    "text": "**2 atsetil-KoA + 6 H₂O + 2 ADP → 4 CO₂ + 16 H + 2 KoA + 2 ATP**",
+    "bid": "ch68-o62"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bir aylanişda: 2 CO₂, 8 H (zamonaviy yozuvda 3 NADH + 1 FADH₂), 1 ATP (GTF).",
+    "bid": "ch68-o63"
+   },
+   {
+    "type": "paragraph",
+    "text": "Vodorod hujayra suyuqligiga erkin taşlab yuborilmaydi. U **juft-juft** ajraladi va har safar buni maxsus ferment — **degidrogenaza** — bajaradi. Juftning bittasi darhol H⁺ ionga aylanadi, ikkinçisi **NAD⁺** (niatsin vitamini hosilasi) ga birikadi va NADH hosil qiladi. Glikoliz va sikl davomida jami **24 vodorod atomi** ajraladi:",
+    "bid": "ch68-o64"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Qayerda",
+     "Vodorod atomi"
+    ],
+    "rows": [
+     [
+      "Glikoliz",
+      "4"
+     ],
+     [
+      "Piruvat → atsetil-KoA",
+      "4"
+     ],
+     [
+      "Limon kislota sikli",
+      "16"
+     ],
+     [
+      "**Jami**",
+      "**24**"
+     ]
+    ],
+    "bid": "ch68-o65"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ulardan **20 tasi** NAD⁺ orqali ötadi. Qolgan **4 tasi** — qahrabo kislotadan fumar kislotaga ötişda ajraladiganlari — NAD⁺ ga berilmaydi: degidrogenaza ularni töğridan-töğri oksidlaniş zanjiriga uzatadi (zamonaviy nomi — FADH₂). CO₂ esa uç bosqiçda **dekarboksilazalar** yordamida ajraladi, qonda erib öpkaga boradi va nafas bilan çiqadi.",
+    "bid": "ch68-o66"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-06",
+    "bid": "ch68-o67"
+   },
+   {
+    "type": "paragraph",
+    "text": "Şu yergaça bölgan barça murakkab bosqiçlar — glikoliz, sikl, degidrogenlaş va dekarboksillaş — bitta glyukozadan atigi **4 ATP** beradi (glikolizda 2, siklda 2). ATP ning **≈90 %** i keyingi bosqiçda — vodorod oksidlanganda hosil böladi. Aslida oldingi bosqiçlarning asosiy vazifasi — glyukoza vodorodini oksidlaş mumkin bölgan şaklga keltiriş.",
+    "bid": "ch68-o68"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Pentoza fosfat yöli",
-    "id": "ch68-s-37-pentoza-fosfat-yoli",
-    "bid": "ch68-u37"
+    "text": "Oksidlovçi fosforillaniş — xemiosmotik mexanizm",
+    "id": "ch68-oksidlovc-i-fosforillanis-xemiosmotik-mexanizm",
+    "bid": "ch68-o69"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Fosfoglyukonat yöli deb ham ataladi.",
-      "depth": 0
-     },
-     {
-      "text": "Jigarda glyukoza parçalanişining 30% gaça, yoğ hujayralarida undan ham köp.",
-      "depth": 0
-     },
-     {
-      "text": "Krebs sikli fermentlaridan mustaqil energiya beradi. Ba’zi fermentativ anomaliyalarda muqobil yöl. Sintez jarayonlari uçun alohida ahamiyatga ega.",
-      "depth": 0
-     },
-     {
-      "text": "Glyukoza-6-fosfat → 6-fosfoglyukono-δ-lakton → 6-fosfoglyukonat → 3-keto-6-fosfoglyukonat → D-ribuloza-5-fosfat (1 CO₂ va 4 H ajraladi).",
-      "depth": 0
-     },
-     {
-      "text": "Keyin 5, 4, 7 va 3 uglerodli şakarlarga aylanadi va qayta glyukoza sintezlanadi. Har 6 glyukozadan 5 tasi qayta hosil böladi, ya’ni har aylanişda 1 glyukoza parçalanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Sof reaksiya: Glyukoza + 12NADP⁺ + 6H₂O → 6CO₂ + 12H + 12NADPH.",
-      "depth": 0
-     },
-     {
-      "text": "**NADP⁺:** vodorod NAD⁺ ga emas, NADP⁺ ga (qöşimça fosfat radikali bor) birikadi.",
-      "depth": 0
-     },
-     {
-      "text": "Faqat NADPH şaklidagi vodorod uglevodlardan yoğ sintezida (69-bob) va boşqa sintezlarda işlatiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Hujayra faolligi kamayib glikoliz sekinlaşganda, pentoza yöli (asosan jigarda) ortiqça glyukozani parçalaydi. Köp NADPH hosil bölib, atsetil-KoA dan uzun yoğ kislotalari zanjirlarini sintezlaşga yordam beradi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch68-u38"
+    "type": "paragraph",
+    "text": "Vodorodning oksidlanişi mitoxondriyada, uning **içki (burmali) membranasida** boradi va **oksidlovçi fosforillaniş** deyiladi. Uning mexanizmi **xemiosmotik** deb ataladi, çunki kimyoviy energiya avval H⁺ ionlarining gradientiga, söng ATP ga aylanadi.",
+    "bid": "ch68-o70"
+   },
+   {
+    "type": "paragraph",
+    "text": "**1. Elektronlarni ajratiş.** NADH dagi vodorod H⁺ va elektronga ajraladi; NAD⁺ qayta tiklanib, yana işlatiladi.",
+    "bid": "ch68-o71"
+   },
+   {
+    "type": "paragraph",
+    "text": "**2. Elektron taşiş zanjiri.** Elektronlar içki membranaga mahkam örnaşgan qabul qiluvçilar böylab birin-ketin uzatiladi: **flavin mononukleotid (FMN)**, bir neça **temir-oltingugurtli oqsillar (FeS)**, **ubixinon (Q)**, **sitoxromlar b, c₁, c, a va a₃**. Zamonaviy kitoblarda ular yirik bloklarga birlaştiriladi: I kompleks (FMN, FeS), III kompleks (sitoxrom b, c₁) va IV kompleks (sitoxrom a, a₃); ular orasida elektronni ubixinon va sitoxrom c taşiydi.",
+    "bid": "ch68-o72"
+   },
+   {
+    "type": "paragraph",
+    "text": "**3. Kislorod — oxirgi qabul qiluvçi.** Zanjir oxiridagi **sitoxrom a₃** (**sitoxromoksidaza**) ikki elektronni kislorodga beradi; kislorod H⁺ bilan qöşilib **suv** hosil qiladi. Kislorod bölmasa, zanjir \"tiqilib\" qoladi va butun jarayon töxtaydi.",
+    "bid": "ch68-o73"
+   },
+   {
+    "type": "paragraph",
+    "text": "**4. H⁺ ni haydaş.** Elektronlar zanjir böylab ötganda ajralgan energiya bilan H⁺ ionlari matriksdan **membranalararo böşliqqa** haydaladi. Natijada böşliqda H⁺ konsentratsiyasi yuqori bölib, matriks manfiy zaryadlanadi — membranada kuçli kimyoviy va elektr gradient paydo böladi.",
+    "bid": "ch68-o74"
+   },
+   {
+    "type": "paragraph",
+    "text": "**5. ATP sintaza.** Içki membranani teşib ötgan ulkan oqsil — **ATP sintaza** (ATP sintetaza); uning \"boşçasi\" matriks tomonga börtib turadi. H⁺ ionlari öz gradienti böylab faqat şu oqsil orqali matriksga qaytadi va oqim energiyasi bilan ADP + Pi dan **ATP** yasaladi.",
+    "bid": "ch68-o75"
+   },
+   {
+    "type": "paragraph",
+    "text": "**6. ATP ni çiqariş.** ATP içki membranadan yengillaştirilgan diffuziya, taşqi membranadan oddiy diffuziya bilan sitoplazmaga çiqadi; ADP esa teskari tomonga kiradi.",
+    "bid": "ch68-o76"
+   },
+   {
+    "type": "paragraph",
+    "text": "Klassik hisobda zanjirdan ötgan har **2 elektron** (2 H atomi, bitta NADH) **3 tagaça ATP** beradi.",
+    "bid": "ch68-o77"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol: suv tegirmoni.** Elektron zanjiri — nasos, u suvni (H⁺ ni) pastdan baland hovuzga (membranalararo böşliqqa) çiqarib turadi. ATP sintaza — tegirmon: suv hovuzdan pastga qaytib oqayotganda tegirmon parragini aylantiradi va \"un\" (ATP) tortiladi. Nasos töxtasa (kislorod yöq), hovuz tez böşaydi va tegirmon ham töxtaydi.",
+    "bid": "ch68-o78"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-07",
+    "bid": "ch68-o79"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Sianid va boşqa zanjir zaharlari.** Sianid sitoxromoksidazani (sitoxrom a₃) bloklaydi. Qonda kislorod yetarli, lekin hujayra uni işlata olmaydi — ATP keskin kamayadi, eng avval miya va yurak zararlanadi. Kislorod töqimaga ötmagani uçun vena qoni ham qizil qoladi, hujayralar esa anaerob glikolizga ötib, köp laktat çiqaradi. Uglerod monoksid ham şu fermentga ta’sir qiladi. Aksinça, **ajratuvçi moddalar** (masalan, 2,4-dinitrofenol) içki membranani H⁺ uçun \"teşib\", zanjir bilan ATP sintazani ajratib qöyadi: kislorod sarfi oşadi, ATP esa kam hosil böladi va energiya issiqlikka ketadi — xavfli isitma.",
+    "bid": "ch68-o80"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Glyukozaning glikogen yoki yoğga aylanişi",
-    "id": "ch68-s-39-glyukozaning-glikogen-yoki-yogga-aylanishi",
-    "bid": "ch68-u39"
+    "text": "Bir glyukozadan qança ATP?",
+    "id": "ch68-bir-glyukozadan-qanc-a-atp",
+    "bid": "ch68-o81"
+   },
+   {
+    "type": "paragraph",
+    "text": "Endi hammasini qöşamiz (eng qulay şaroitda, klassik hisob):",
+    "bid": "ch68-o82"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Manba",
+     "ATP"
+    ],
+    "rows": [
+     [
+      "Glikoliz (4 hosil − 2 sarf)",
+      "2"
+     ],
+     [
+      "Limon kislota sikli (2 aylaniş × 1)",
+      "2"
+     ],
+     [
+      "20 H NAD⁺ orqali: har 2 H → 3 ATP",
+      "30"
+     ],
+     [
+      "4 H töğridan-töğri zanjirga: har 2 H → 2 ATP",
+      "4"
+     ],
+     [
+      "**Jami**",
+      "**38**"
+     ]
+    ],
+    "bid": "ch68-o83"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nega oxirgi 4 vodorod kamroq ATP beradi? Ular zanjirga **birinçi bosqiçdan keyin** kiradi va bitta H⁺ haydaş nuqtasini çetlab ötadi — şuning uçun har juft 3 emas, 2 ATP beradi.",
+    "bid": "ch68-o84"
+   },
+   {
+    "type": "paragraph",
+    "text": "38 ATP × 12 000 kal = **456 000 kal** ATP da saqlanadi. Glyukoza töliq oksidlanganda 686 000 kal ajraladi. Demak, umumiy samaradorlik ≈**66 %**, qolgan **34 %** issiqlikka aylanadi. Bu issiqlik bekorga ketmaydi — u tana haroratini uşlab turadi (73-bölim).",
+    "bid": "ch68-o85"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Nega zamonaviy kitoblar ≈30–32 ATP deydi?",
+    "id": "ch68-nega-zamonaviy-kitoblar-30-32-atp-deydi",
+    "bid": "ch68-o86"
+   },
+   {
+    "type": "paragraph",
+    "text": "38 — bu nazariy **maksimum**. Haqiqiy hujayrada ATP biroz kamroq çiqadi, sabablari:",
+    "bid": "ch68-o87"
    },
    {
     "type": "list",
-    "ordered": false,
+    "ordered": true,
     "items": [
      {
-      "text": "Darhol kerak bölmagan glyukoza avval glikogen sifatida saqlanadi. Bu tananing faqat 12–24 soatlik energiya ehtiyojiga yetadi.",
+      "text": "**Proton sizişi.** Içki membrana mutlaqo germetik emas: H⁺ ning bir qismi ATP sintazani çetlab matriksga qaytadi, uning energiyasi issiqlikka ketadi.",
       "depth": 0
      },
      {
-      "text": "Jigar va muşak glikogen bilan töyinsa, qöşimça glyukoza jigar va yoğ hujayralarida yoğga aylanadi va yoğ hujayralarida saqlanadi (69-bob).",
+      "text": "**Taşiş narxi.** ATP ni mitoxondriyadan çiqariş va ADP bilan fosfatni içkariga kiritiş uçun ham H⁺ gradientining bir qismi sarflanadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Sitoplazma NADH i.** Glikolizdagi 2 NADH sitoplazmada hosil böladi, u mitoxondriya içki membranasidan öta olmaydi. Uning vodorodini maxsus \"moki\" tizimlari ötkazadi. Glitserofosfat mokisi uni FADH₂ darajasida beradi — ATP kam çiqadi; malat-aspartat mokisi esa NADH sifatida beradi.",
+      "depth": 0
+     },
+     {
+      "text": "**Aniq ölçovlar.** Tajribada har NADH ≈**2,5 ATP**, har FADH₂ ≈**1,5 ATP** beradi (3 va 2 emas).",
       "depth": 0
      }
     ],
-    "bid": "ch68-u40"
+    "bid": "ch68-o88"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol: zamonaviy hisob.** Bitta glyukozadan 10 NADH va 2 FADH₂ çiqadi. 10 × 2,5 = 25; 2 × 1,5 = 3; qöşamiz glikolizdagi 2 ATP va sikldagi 2 GTF: 25 + 3 + 2 + 2 = **32 ATP**. Agar glikoliz NADH lari glitserofosfat mokisi bilan kirsa, ular 2 × 1,5 = 3 ATP beradi (5 emas) — jami **30 ATP**. Mohiyat özgarmaydi: ATP ning eng katta qismi oksidlovçi fosforillanişdan keladi, glikoliz esa ozgina beradi.",
+    "bid": "ch68-o89"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-08",
+    "bid": "ch68-o90"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Glyukoneogenez",
-    "id": "ch68-s-41-glyukoneogenez",
-    "bid": "ch68-u41"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Uglevod zaxirasi kamayganda aminokislotalar va yoğning glitserin qismidan glyukoza hosil bölişi.",
-      "depth": 0
-     },
-     {
-      "text": "Oçlikda qon glyukozasining keskin pasayişini oldini oliş uçun muhim. Miya va eritrotsitlarning asosiy substrati glyukoza.",
-      "depth": 0
-     },
-     {
-      "text": "Oçlikda jigar qon glyukozasini glikogenoliz va glyukoneogenez (asosan laktat va aminokislotalardan) bilan uşlab turadi. Jigar glyukoza işlab çiqarişining taxminan 25% glyukoneogenezdan.",
-      "depth": 0
-     },
-     {
-      "text": "Uzoq oçlikda buyraklar ham aminokislotalar va boşqa prekursorlardan köp glyukoza sintezlaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Tana oqsillaridagi aminokislotalarning taxminan 60% glyukozaga oson aylanadi, 40% i qiyin yoki imkonsiz.",
-      "depth": 0
-     },
-     {
-      "text": "Masalan, alanin dezaminlanib töğridan-töğri piruvatga aylanadi.",
-      "depth": 1
-     },
-     {
-      "text": "Murakkabroqlari 3, 4, 5, 7 uglerodli şakarlarga aylanib, fosfoglyukonat yöliga kiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Glitserin ham glyukoza yoki glikogenga aylanadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch68-u42"
+    "text": "Energiya ajralişining boşqaruvi",
+    "id": "ch68-energiya-ajralis-ining-bos-qaruvi",
+    "bid": "ch68-o91"
    },
    {
     "type": "paragraph",
-    "text": "**Boşqariş:**",
-    "bid": "ch68-u43"
+    "text": "Hujayra energiya kerak bölmaganda glyukozani \"yoqib\" yuboraversa, bu katta isrof bölardi. Şuning uçun glikoliz va vodorod oksidlanişi ATP ehtiyojiga qarab doim boşqariladi. Asosiy boşqaruvçilar — hujayradagi **ATP** va **ADP** miqdori.",
+    "bid": "ch68-o92"
    },
    {
     "type": "list",
-    "ordered": false,
+    "ordered": true,
     "items": [
      {
-      "text": "Asosiy stimullar hujayralarda uglevod kamayişi va qon qandining pasayişi. Bunda köp glikolitik va fosfoglyukonat reaksiyalari teskari ketadi.",
+      "text": "**Fosfofruktokinaza — asosiy \"kran\".** Bu ferment glikolizning boşidagi qadamni (fruktoza-6-fosfat → fruktoza-1,6-difosfat) bajaradi. **Ortiqça ATP** uni tormozlaydi — glikoliz sekinlaşadi yoki töxtaydi. **ADP va AMP** esa uni kuçli faollaştiradi. Hujayra ATP ni sarflaganda ATP ning tormozi bösaşadi, ADP köpayadi — glikoliz yana tezlaşadi va ATP zaxirasi tiklanadi.",
       "depth": 0
      },
      {
-      "text": "**ACTH va glyukokortikoidlar:**",
+      "text": "**Sitrat.** Limon kislota siklida hosil bölgan **sitrat** ortiqça töplansa, u ham fosfofruktokinazani kuçli tormozlaydi. Bu glikoliz siklning piruvatni \"hazm qiliş\" imkoniyatidan ozib ketmasligini ta’minlaydi.",
       "depth": 0
      },
      {
-      "text": "Uglevod yetişmaganda adenogipofiz (sababi töliq aniq emas) köproq ACTH ajratadi.",
-      "depth": 1
-     },
-     {
-      "text": "ACTH buyrak usti pöstloğidan glyukokortikoidlar, ayniqsa **kortizol** ajratadi.",
-      "depth": 1
-     },
-     {
-      "text": "Kortizol deyarli barça hujayralardan oqsillarni safarbar qiladi va aminokislotalar suyuqliklarga çiqadi.",
-      "depth": 1
-     },
-     {
-      "text": "Ularning katta qismi jigarda darhol dezaminlanadi va glyukoza uçun ideal substrat böladi.",
-      "depth": 1
+      "text": "**ADP yetişmasa — ATP ham yöq.** ATP faqat ADP dan yasaladi. Hujayradagi hamma ADP ATP ga aylanib bölgan bölsa, yangi ATP hosil bölişi mumkin emas va glyukoza, yoğ va oqsilni yoqiş töxtaydi. ATP sarflanib ADP paydo bölişi bilan jarayon yana işga tuşadi. Şu tarzda ATP zaxirasi deyarli doim töla turadi — faqat juda oğir jismoniy işda kamayadi.",
+      "depth": 0
      }
     ],
-    "bid": "ch68-u44"
+    "bid": "ch68-o93"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-09",
+    "bid": "ch68-o94"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Qon glyukozasi",
-    "id": "ch68-s-45-qon-glyukozasi",
-    "bid": "ch68-u45"
+    "text": "Anaerob glikoliz va sut kislota",
+    "id": "ch68-anaerob-glikoliz-va-sut-kislota",
+    "bid": "ch68-o95"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zan kislorod yetmaydi — masalan, tez yugurişda muşakka yoki şokda töqimalarga. Oksidlovçi fosforillaniş töxtaydi, lekin glikoliz kislorodsiz ham işlay oladi va ozgina energiya beradi. Bu **anaerob energiya**.",
+    "bid": "ch68-o96"
+   },
+   {
+    "type": "paragraph",
+    "text": "Narxi qimmat: glyukozadan atigi 24 000 kal ATP ga ötadi — bu glyukoza energiyasining **3 % dan sal köpi**. Lekin kislorod yöqligida bir neça daqiqa hayotni saqlab qoliş uçun bu katta yordam.",
+    "bid": "ch68-o97"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Nega sut kislota hosil böladi?",
+    "id": "ch68-nega-sut-kislota-hosil-bo-ladi",
+    "bid": "ch68-o98"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Massalar ta’siri qonuni**ga köra, reaksiya mahsulotlari töplanib borsa, reaksiya sekinlaşib töxtaydi. Glikolizning ikki mahsuloti — **piruvat** va **NADH + H⁺**. Kislorodsiz ular mitoxondriyada işlatilmaydi va tez töplanadi; buning ustiga NAD⁺ tugaydi, holbuki glikolizning 6-qadamida NAD⁺ kerak. Çiqiş yöli — ikki mahsulot bir-biri bilan reaksiyaga kirişadi:",
+    "bid": "ch68-o99"
+   },
+   {
+    "type": "paragraph",
+    "text": "**piruvat kislota + NADH + H⁺ ⇄ sut kislota + NAD⁺**",
+    "bid": "ch68-o100"
+   },
+   {
+    "type": "paragraph",
+    "text": "Natijada NAD⁺ qaytadan glikolizga beriladi. Sut kislota hujayradan taşqi suyuqlikka, hatto boşqa kamroq işlayotgan hujayralarga oson diffuziyalanadi. U glikoliz mahsulotlari tuşib ketadigan \"çuqur\" vazifasini bajaradi. Bu çuqur bölmasa glikoliz bir neça **soniya**da töxtardi; u tufayli **bir neça daqiqa** davom etadi.",
+    "bid": "ch68-o101"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Kislorod qaytganda",
+    "id": "ch68-kislorod-qaytganda",
+    "bid": "ch68-o102"
+   },
+   {
+    "type": "paragraph",
+    "text": "Odam yana kislorod bilan nafas ola boşlaganda sut kislota tezda piruvat va NADH + H⁺ ga qaytadi. Ularning katta qismi darhol oksidlanib, köp ATP beradi. Şu ATP energiyasi bilan qolgan ortiqça piruvatning **75 % gaça** qismi yana **glyukozaga** aylantiriladi — asosan **jigarda**. Demak, sut kislota yöqotilmaydi: yo glyukozaga qaytadi, yo energiya sifatida yoqiladi.",
+    "bid": "ch68-o103"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Yurak muşagi** sut kislotani piruvatga aylantirib yoqişga ayniqsa usta. Oğir jismoniy işda skelet muşaklari qonga köp laktat çiqaradi, yurak esa uni qöşimça yoqilği sifatida işlatadi.",
+    "bid": "ch68-o104"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol: 400 metrga yuguriş.** Startdan keyingi daqiqada oyoq muşaklari kislorod yetkazib berilişidan tezroq ATP sarflaydi. Glikoliz jadal işlaydi va laktat töplanadi — muşaklar \"yonadi\", oyoqlar oğirlaşadi. Marradan keyin sportçi yana bir neça daqiqa tez-tez nafas oladi: bu orada laktatning bir qismi yurak va muşaklarda yoqiladi, köp qismi jigarda glyukozaga aylantiriladi. Laktat-glyukoza aylanişi **Kori sikli** deb ham ataladi.",
+    "bid": "ch68-o105"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-10",
+    "bid": "ch68-o106"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Laktatsidoz.** Töqimalarga kislorod yetmasa — şok, oğir yurak yetişmovçiligi, sepsis, uzoq tirişiş — hujayralar anaerob glikolizga ötadi va laktat qonda töplanadi. Jigar yetişmovçiligida esa laktat glyukozaga qaytarilmaydi. Qon pH i tuşadi (metabolik atsidoz), bemor çuqur va tez nafas oladi. Qondagi laktat darajasi şok oğirligining muhim körsatkiçi: u tuşa boşlasa, töqimalarga kislorod yetkazib beriliş tiklanayotgan böladi.",
+    "bid": "ch68-o107"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Pentozofosfat yöli",
+    "id": "ch68-pentozofosfat-yo-li",
+    "bid": "ch68-o108"
+   },
+   {
+    "type": "paragraph",
+    "text": "Deyarli barça muşaklarda glyukoza glikoliz orqali parçalanadi. Lekin bu yagona yöl emas. Ikkinçi muhim yöl — **pentozofosfat yöli** (fosfoglyukonat yöli). Jigarda glyukoza parçalanişining **30 % gaça** qismi, yoğ hujayralarida esa undan ham köpi şu yöldan ötadi.",
+    "bid": "ch68-o109"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yöl qadamlari: glyukoza-6-fosfat → 6-fosfoglyukonat kislota → **ribuloza-5-fosfat**. Bu \"oksidlovçi\" bosqiçda bitta CO₂ va **4 H** ajraladi. Söng beş uglerodli qandlar (riboza-5-fosfat, ksiluloza-5-fosfat) uç, tört, beş va yetti uglerodli qandlarga aylanib, oxiri yana fruktoza-6-fosfat va glitseraldegid-3-fosfat — ya’ni glikoliz oraliq moddalari hosil böladi. Har **6** molekula glyukoza kirsa, **5** tasi qayta tiklanadi: bir aylanişda bitta glyukoza butunlay CO₂ va vodorodga parçalanadi.",
+    "bid": "ch68-o110"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu yölning uç alohida jihati bor:",
+    "bid": "ch68-o111"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**NADP⁺.** Vodorod NAD⁺ ga emas, unga juda öxşaş, lekin bitta qöşimça fosfati bor **NADP⁺** ga birikadi. Uglevoddan **yoğ sintezi** uçun faqat NADPH yaraydi (69-bölim).",
+      "depth": 0
+     },
+     {
+      "text": "**Mustaqillik.** Yöl limon kislota sikli fermentlarisiz işlaydi, şuning uçun ba’zi ferment nuqsonlarida hujayraga zaxira energiya yöli böladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Riboza.** Beş uglerodli qandlar nuklein kislotalar sintezi uçun xom aşyo beradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch68-o112"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayra kam işlab, glikoliz sekinlaşganda ham pentozofosfat yöli (asosan jigarda) kirib kelayotgan ortiqça glyukozani parçalayveradi. Köpaygan NADPH glyukozadan olingan atsetil-KoA ni uzun yoğ kislotalari zanjiriga aylantirişga yordam beradi. Bu glyukoza energiyasini ATP ga emas, **yoğ zaxirasiga** aylantiriş yöli.",
+    "bid": "ch68-o113"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-11",
+    "bid": "ch68-o114"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **G6PD yetişmovçiligi.** Pentozofosfat yölining birinçi fermenti — glyukoza-6-fosfatdegidrogenaza (G6PD). Eritrotsitda mitoxondriya yöq va NADPH ning yagona manbai — şu yöl. NADPH glutationni tiklab, gemoglobin va membranani oksidlovçi moddalardan himoya qiladi. Fermenti tuğma kam odamda oksidlovçi dorilar (masalan, primaxin, ba’zi sulfanilamidlar), infeksiya yoki bakla (dukkakli) yeyiş eritrotsitlarni parçalaydi — tösatdan gemolitik anemiya, sariqlik va töq siydik paydo böladi.",
+    "bid": "ch68-o115"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ombor tölsa — glyukoza yoğga aylanadi",
+    "id": "ch68-ombor-to-lsa-glyukoza-yog-ga-aylanadi",
+    "bid": "ch68-o116"
+   },
+   {
+    "type": "paragraph",
+    "text": "Glyukoza darhol energiya uçun kerak bölmasa, hujayraga kirayotgan ortiqçasi yo glikogen, yo yoğ bölib saqlanadi. Avval glikogen afzal: hujayralar siğdira olguniça glikogen töplaydi. Lekin butun glikogen zaxirasi organizmni atigi **12–24 soat** energiya bilan ta’minlaşga yetadi. Glikogen saqlovçi hujayralar (asosan jigar va muşak) töyinganda qöşimça glyukoza **jigar va yoğ hujayralarida yoğga** aylanadi va yoğ hujayralarida saqlanadi.",
+    "bid": "ch68-o117"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ovqatdan keyin, hatto uglevodga boy taomdan söng ham, qon glyukozasi kamdan-kam **140 mg/dl** dan oşadi (qandli diabet bölmasa). 3–4 soat ovqat yemagan odamda u ≈**90 mg/dl**. Bu tor çegarani saqlaşda asosiy rol pankreas gormonlari — insulin va glyukagonga tegişli (79-bölim).",
+    "bid": "ch68-o118"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Glyukoneogenez — yangi glyukoza yasaş",
+    "id": "ch68-glyukoneogenez-yangi-glyukoza-yasas",
+    "bid": "ch68-o119"
+   },
+   {
+    "type": "paragraph",
+    "text": "Organizmdagi uglevod zaxirasi normadan kamaysa, jigar **aminokislotalar** va yoğning **glitserin** qismidan örtaça miqdorda glyukoza hosil qiladi. Bu **glyukoneogenez**.",
+    "bid": "ch68-o120"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Nega kerak?** **Miya** va **eritrotsitlar** energiyani asosan glyukozadan oladi (eritrotsitda mitoxondriya umuman yöq). Ovqatlar orasidagi soatlarda ham qonda glyukoza yetarli bölişi şart. Oçlikda jigar qon glyukozasini ikki yöl bilan saqlaydi:",
+    "bid": "ch68-o121"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "3–4 soat ovqat yemagan odamda taxminan **90 mg/dl**.",
+      "text": "**glikogenoliz** — öz glikogenini glyukozaga aylantiradi;",
       "depth": 0
      },
      {
-      "text": "Köp uglevodli ovqatdan keyin diabet bölmasa kamdan-kam 140 mg/dl dan oşadi.",
-      "depth": 0
-     },
-     {
-      "text": "Insulin va glyukagon bilan boşqariladi (79-bob).",
+      "text": "**glyukoneogenez** — asosan **laktat** va **aminokislotalardan** yangi glyukoza sintez qiladi.",
       "depth": 0
      }
     ],
-    "bid": "ch68-u46"
+    "bid": "ch68-o122"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oçlikda jigar çiqaradigan glyukozaning **≈25 %** i glyukoneogenezdan keladi. Uzoq oçlikda **buyraklar** ham aminokislota va boşqa moddalardan köp glyukoza hosil qiladi.",
+    "bid": "ch68-o123"
    },
    {
     "type": "heading",
-    "level": 2,
-    "text": "Klinik nuqtalar",
-    "id": "ch68-s-47-klinik-nuqtalar",
-    "bid": "ch68-u47"
+    "level": 3,
+    "text": "Xom aşyo",
+    "id": "ch68-xom-as-yo",
+    "bid": "ch68-o124"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Insulin taşilişni boşqaradi. Jigar va miyaga glyukoza insulinsiz kiradi.",
+      "text": "**Laktat** → piruvat → glyukoza (Kori sikli).",
       "depth": 0
      },
      {
-      "text": "Anaerob glikolizda laktat töplanadi. Kislorod qaytganda u qayta işlanadi, yurak laktatni yoqadi.",
+      "text": "**Aminokislotalar.** Tana oqsillaridagi aminokislotalarning **≈60 %** i uglevodga oson aylanadi, qolgan 40 % i — qiyin yoki umuman aylanmaydi. Masalan, **alanin** deaminlanganda töğridan-töğri **piruvat**ga aylanadi. Murakkabroq aminokislotalar uç, tört, beş yoki yetti uglerodli qandlarga ötib, fosfoglyukonat yöli orqali glyukozaga yetadi.",
       "depth": 0
      },
      {
-      "text": "Pentoza yöli va NADPH yoğ sintezi uçun.",
-      "depth": 0
-     },
-     {
-      "text": "Kortizol glyukoneogenezni kuçaytiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Normal qon glyukozasi: oç qoringa 90 mg/dl, ovqatdan keyin 140 mg/dl dan oşmaydi. Diabet 79-bobda.",
+      "text": "**Glitserin** → dioksiatseton-fosfat → glyukoza yoki glikogen.",
       "depth": 0
      }
     ],
-    "bid": "ch68-u48"
+    "bid": "ch68-o125"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yoğ kislotalaridan esa odamda glyukoza hosil bölmaydi — faqat glitserin qismidan.",
+    "bid": "ch68-o126"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Boşqaruv",
+    "id": "ch68-bos-qaruv",
+    "bid": "ch68-o127"
+   },
+   {
+    "type": "paragraph",
+    "text": "Glyukoneogenezni kuçaytiruvçi asosiy signal — **hujayrada uglevod kamayişi va qon şakari tuşişi**. Uglevod kam bölsa, glikoliz va fosfoglyukonat yölining köp reaksiyalari teskari tomonga buriladi va deaminlangan aminokislotalar hamda glitserin uglevodga aylanadi.",
+    "bid": "ch68-o128"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gormonlardan **kortizol** ayniqsa muhim:",
+    "bid": "ch68-o129"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Hujayralarda uglevod yetişmasa, gipofiz old bölagi köproq **AKTG** (adrenokortikotrop gormon) ajratadi.",
+      "depth": 0
+     },
+     {
+      "text": "AKTG buyrak usti bezi pöstloğini köp **glyukokortikoid**, ayniqsa **kortizol** ajratişga majbur qiladi.",
+      "depth": 0
+     },
+     {
+      "text": "Kortizol deyarli barça hujayralardan oqsilni safarbar qiladi — tana suyuqliklarida aminokislotalar köpayadi.",
+      "depth": 0
+     },
+     {
+      "text": "Bu aminokislotalarning katta qismi jigarda darhol deaminlanadi va glyukoza uçun ideal xom aşyo böladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch68-o130"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch68-12",
+    "bid": "ch68-o131"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch68-s-49-bogliqlik",
-    "bid": "ch68-u49"
-   },
-   {
-    "type": "paragraph",
-    "text": "4 (yengillaştirilgan diffuziya), 41 (CO₂ taşilişi), 61 (epinefrin), 66 (söriliş), 69 (yoğ sintezi), 70 (oqsillar), 73 (energetika), 77 (kortizol), 79 (insulin, glyukagon).",
-    "bid": "ch68-u50"
-   }
-  ],
-  "full": [
-   {
-    "type": "paragraph",
-    "text": "The next few chapters deal with metabolism in the body—the chemical processes that make it possible for the cells to continue living. It is not the purpose of this text to present the chemical details of all the various cellular reactions, which lie in the discipline of biochemistry. Instead, these chapters are devoted to (1) a review of the principal chemical processes of the cell and (2) an analysis of their physiological implications, especially the manner in which they fit into overall body homeostasis.",
-    "pdfPage": 797,
-    "bid": "ch68-f0"
-   },
-   {
-    "type": "paragraph",
-    "text": "Many of the chemical reactions in the cells are aimed at making the energy in foods available to the various physiological systems of the cell. For example, energy is required for muscle activity, secretion by the glands, maintenance of membrane potentials by the nerve and muscle fibers, synthesis of substances in the cells, absorption of foods from the gastrointestinal tract, and many other functions.",
-    "pdfPage": 797,
-    "boxed": true,
-    "bid": "ch68-f1"
-   },
-   {
-    "type": "paragraph",
-    "text": "All the energy foods—carbohydrates, fats, and proteins—can be oxidized in the cells, and during this process, large amounts of energy are released. These same foods can also be burned with pure oxygen outside the body in an actual fire, releasing large amounts of energy, but the energy is released suddenly, all in the form of heat. The energy needed by the physiologic processes of the cells is not heat but energy to cause mechanical movement in the case of muscle function, to concentrate solutes in the case of glandular secretion, and to effect many other cell functions. To provide this energy, the chemical reactions must be “coupled” with the systems responsible for these physiologic functions. This coupling is accomplished by special cellular enzymes and energy transfer systems, some of which are explained in this and subsequent chapters.",
-    "pdfPage": 797,
-    "lead": "Coupled Reactions.",
-    "boxed": true,
-    "bid": "ch68-f2"
-   },
-   {
-    "type": "paragraph",
-    "text": "The amount of energy liberated by complete oxidation of a food is called the _free energy of food oxidation_ and is generally represented by the symbol ΔG. Free energy is usually expressed in terms of calories per mole of substance. For example, the amount of free energy liberated by complete oxidation of 1 mole (180 grams) of glucose is 686,000 calories.",
-    "pdfPage": 797,
-    "lead": "“Free Energy.”",
-    "boxed": true,
-    "bid": "ch68-f3"
-   },
-   {
-    "type": "paragraph",
-    "text": "Adenosine triphosphate (ATP) is an essential link between energy-utilizing and energy-producing functions of the body (**Figure 68-1**). For this reason, ATP has been called the “energy currency” of the body, and it can be gained and spent repeatedly.",
-    "pdfPage": 797,
-    "boxed": true,
-    "bid": "ch68-f4"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-68-01",
-    "bid": "ch68-f5"
-   },
-   {
-    "type": "paragraph",
-    "text": "Energy derived from the oxidation of carbohydrates, proteins, and fats is used to convert adenosine diphosphate (ADP) to ATP, which is then consumed by the various reactions of the body that are necessary to maintain and propagate life.",
-    "pdfPage": 797,
-    "boxed": true,
-    "bid": "ch68-f6"
-   },
-   {
-    "type": "paragraph",
-    "text": "ATP is a labile chemical compound that is present in all cells. ATP is a combination of adenine, ribose, and three phosphate radicals, as shown in **Figure 68-2**. The last two phosphate radicals are connected with the remainder of the molecule by high-energy bonds, which are indicated by the symbol **∼**.",
-    "pdfPage": 797,
-    "boxed": true,
-    "bid": "ch68-f7"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-68-02",
-    "bid": "ch68-f8"
-   },
-   {
-    "type": "paragraph",
-    "text": "The amount of free energy in each of these highenergy bonds per mole of ATP is about 7300 calories under standard conditions and about 12,000 calories under the usual conditions of temperature and concentrations of the reactants in the body. Therefore, in the body, removal of each of the last two phosphate radicals liberates about 12,000 calories of energy. After loss of one phosphate radical from ATP, the compound becomes ADP, and after loss of the second phosphate radical, it becomes _adenosine monophosphate_ (AMP). The interconversions among ATP, ADP, and AMP are the following:",
-    "pdfPage": 797,
-    "boxed": true,
-    "pdfPageEnd": 798,
-    "bid": "ch68-f9"
-   },
-   {
-    "type": "paragraph",
-    "text": "ATP is present everywhere in the cytoplasm and nucleoplasm of all cells, and essentially all the physiological mechanisms that require energy for operation obtain it directly from ATP (or another similar high-energy compound, guanosine triphosphate). In turn, the food in the cells is gradually oxidized, and the released energy is used to form new ATP, thus always maintaining a supply of this substance. All these energy transfers take place via coupled reactions.",
-    "pdfPage": 798,
-    "boxed": true,
-    "bid": "ch68-f10"
-   },
-   {
-    "type": "paragraph",
-    "text": "The principal purpose of this chapter is to explain how the energy from carbohydrates can be used to form ATP in the cells. Normally, 90% or more of all the carbohydrates utilized by the body are for this purpose.",
-    "pdfPage": 798,
-    "boxed": true,
-    "bid": "ch68-f11"
-   },
-   {
-    "type": "paragraph",
-    "text": "As explained in Chapter 66, the final products of carbohydrate digestion in the alimentary tract are almost entirely glucose, fructose, and galactose—with glucose representing, on average, about 80% of these products. After absorption from the intestinal tract, much of the fructose and almost all the galactose are rapidly converted into glucose in the liver. Therefore, little fructose and galactose are present in the circulating blood. _Glucose thus becomes the final common pathway for transport of almost all carbohydrates to the tissue cells_.",
-    "pdfPage": 798,
-    "boxed": true,
-    "bid": "ch68-f12"
-   },
-   {
-    "type": "paragraph",
-    "text": "In liver cells, appropriate enzymes are available to promote interconversions among the monosaccharides—glucose, fructose, and galactose—as shown in **Figure 68-3**. Furthermore, the dynamics of the reactions are such that when the liver releases monosaccharides back into the blood, the final product is almost entirely glucose. The reason for this is that liver cells contain large amounts of _glucose phosphatase_. Therefore, glucose-6-phosphate can be degraded to glucose and phosphate, and the glucose can then be transported through the liver cell membrane back into the blood.",
-    "pdfPage": 798,
-    "boxed": true,
-    "bid": "ch68-f13"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-68-03",
-    "bid": "ch68-f14"
-   },
-   {
-    "type": "paragraph",
-    "text": "Once again, it should be emphasized that more than 95% of all the monosaccharides that circulate in the blood are normally the final conversion product, glucose.",
-    "pdfPage": 798,
-    "boxed": true,
-    "bid": "ch68-f15"
-   },
-   {
-    "type": "paragraph",
-    "text": "Before glucose can be used by the body’s tissue cells, it must be transported through the cell membrane into the cellular cytoplasm. However, glucose _cannot easily diffuse through the pores_ of the cell membrane because the maximum molecular weight of particles that can diffuse readily is about 100, and glucose has a molecular weight of 180. Yet glucose does pass to the interior of the cells with a reasonable degree of freedom by _facilitated diffusion_. The principles of this type of transport are discussed in Chapter 4. Penetrating through the lipid matrix of the cell membrane are large numbers of protein _carrier_ molecules that can bind with glucose. In this bound form, the glucose can be transported by the carrier from one side of the membrane to the other side and then released. Therefore, if the concentration of glucose is greater on one side of the membrane than on the other side, more glucose will be transported from the high-concentration area to the low-concentration area than in the opposite direction.",
-    "pdfPage": 798,
-    "boxed": true,
-    "pdfPageEnd": 799,
-    "bid": "ch68-f16"
-   },
-   {
-    "type": "paragraph",
-    "text": "Transport of glucose through the membranes of most tissue cells is quite different from that which occurs through the gastrointestinal membrane or through the epithelium of the renal tubules. In both cases, the glucose is transported by the mechanism of _active sodium-glucose co-transport_, in which active transport of sodium provides energy for absorbing glucose _against a concentration difference_. This sodiumglucose co-transport mechanism functions only in certain special cells, especially those epithelial cells that are specifically adapted for active absorption of glucose. At other cell membranes, glucose is transported only from higher concentration toward lower concentration by _facilitated diffusion_, made possible by the special binding properties of membrane _glucose carrier protein_. The details of _facilitated diffusion_ for cell membrane transport are presented in Chapter 4.",
-    "pdfPage": 799,
-    "boxed": true,
-    "bid": "ch68-f17"
-   },
-   {
-    "type": "paragraph",
-    "text": "The rate of glucose transport, as well as transport of some other monosaccharides, is greatly increased in most cells by insulin. When large amounts of insulin are secreted by the pancreas, the rate of glucose transport into most cells increases to 10 or more times the rate of transport when no insulin is secreted. Conversely, the amounts of glucose that can diffuse to the insides of most cells of the body in the absence of insulin, with the exception of liver and brain cells, are far too little to supply the amount of glucose normally required for energy metabolism.",
-    "pdfPage": 799,
-    "boxed": true,
-    "bid": "ch68-f18"
-   },
-   {
-    "type": "paragraph",
-    "text": "In effect, the rate of carbohydrate utilization by most cells is controlled by the rate of insulin secretion from the pancreas and the sensitivity of the various tissues to insulin’s effects on glucose transport. The functions of insulin and its control of carbohydrate metabolism are discussed in detail in Chapter 79.",
-    "pdfPage": 799,
-    "boxed": true,
-    "bid": "ch68-f19"
-   },
-   {
-    "type": "paragraph",
-    "text": "Immediately upon entry into the cells, glucose combines with a phosphate radical in accordance with the following reaction:",
-    "pdfPage": 799,
-    "boxed": true,
-    "bid": "ch68-f20"
-   },
-   {
-    "type": "paragraph",
-    "text": "This phosphorylation is promoted mainly by the enzyme _glucokinase_ in the liver and by _hexokinase_ in most other cells. The phosphorylation of glucose is almost completely irreversible except in liver cells, renal tubular epithelial cells, and intestinal epithelial cells; in these cells, another enzyme, _glucose phosphatase_, is also available, and when activated, it can reverse the reaction. In most tissues of the body, phosphorylation serves to _capture_ the glucose in the cell. That is, because of its almost instantaneous binding with phosphate, the glucose will not diffuse back out, except from those special cells, especially liver cells, that have phosphatase.",
-    "pdfPage": 799,
-    "boxed": true,
-    "bid": "ch68-f21"
-   },
-   {
-    "type": "paragraph",
-    "text": "After absorption into a cell, glucose can be used immediately for release of energy to the cell, or it can be stored in the form of _glycogen_, which is a large polymer of glucose.",
-    "pdfPage": 799,
-    "boxed": true,
-    "bid": "ch68-f22"
-   },
-   {
-    "type": "paragraph",
-    "text": "Almost all cells of the body are capable of storing at least some glycogen, but certain cells can store large amounts, especially _liver cells_, which can store up to 5% to 8% of their weight as glycogen, and _muscle cells_, which can store up to 1% to 3% glycogen. The glycogen molecules can be polymerized to almost any molecular weight, with the average molecular weight being 5 million or greater; most of the glycogen precipitates in the form of solid granules.",
-    "pdfPage": 799,
-    "boxed": true,
-    "bid": "ch68-f23"
-   },
-   {
-    "type": "paragraph",
-    "text": "This conversion of monosaccharides into a highmolecular-weight precipitated compound (glycogen) makes it possible to store large quantities of carbohydrates without significantly altering the osmotic pressure of the intracellular fluids. High concentrations of low-molecular-weight soluble monosaccharides would play havoc with the osmotic relations between intracellular and extracellular fluids.",
-    "pdfPage": 799,
-    "boxed": true,
-    "bid": "ch68-f24"
-   },
-   {
-    "type": "paragraph",
-    "text": "The chemical reactions for glycogenesis are illustrated in **Figure 68-4** which shows that _glucose-6-phosphate_ can become _glucose-1-phosphate_; this substance is converted to _uridine diphosphate glucose_, which is finally converted into glycogen. Several specific enzymes are required to cause these conversions, and any monosaccharide that can be converted into glucose can enter into the reactions. Certain smaller compounds, including _lactic acid, glycerol, pyruvic acid_, and some _deaminated amino acids_, can also be converted into glucose or closely allied compounds and then converted into glycogen.",
-    "pdfPage": 799,
-    "boxed": true,
-    "bid": "ch68-f25"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-68-04",
-    "bid": "ch68-f26"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Glycogenolysis_ means the breakdown of the cell’s stored glycogen to re-form glucose in the cells. The glucose can then be used to provide energy. Glycogenolysis does not occur by reversal of the same chemical reactions that form glycogen; instead, each succeeding glucose molecule on each branch of the glycogen polymer is split away by _phosphorylation_, catalyzed by the enzyme _phosphorylase_.",
-    "pdfPage": 799,
-    "boxed": true,
-    "pdfPageEnd": 800,
-    "bid": "ch68-f27"
-   },
-   {
-    "type": "paragraph",
-    "text": "Under resting conditions, the phosphorylase is in an inactive form, and thus glycogen remains stored. When it is necessary to re-form glucose from glycogen, the phosphorylase must first be activated. This activation can be accomplished in several ways, including activation by epinephrine or by glucagon, as described in the next section.",
-    "pdfPage": 800,
-    "boxed": true,
-    "bid": "ch68-f28"
-   },
-   {
-    "type": "paragraph",
-    "text": "Two hormones, _epinephrine_ and _glucagon_, can activate phosphorylase and thereby cause rapid glycogenolysis. The initial effect of each of these hormones is to promote formation of _cyclic AMP_ in the cells, which then initiates a cascade of chemical reactions that activates the phosphorylase. This process is discussed in detail in Chapter 79.",
-    "pdfPage": 800,
-    "lead": "Activation of Phosphorylase by Epinephrine or by Glucagon.",
-    "boxed": true,
-    "bid": "ch68-f29"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Epinephrine_ is released by the adrenal medullae when the sympathetic nervous system is stimulated. Therefore, one of the functions of the sympathetic nervous system is to increase the availability of glucose for rapid energy metabolism. This function of epinephrine occurs markedly in liver cells and muscle, thereby contributing (along with other effects of sympathetic stimulation) to preparation of the body for action, as discussed in Chapter 61.",
-    "pdfPage": 800,
-    "boxed": true,
-    "bid": "ch68-f30"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Glucagon_ is a hormone secreted by the _alpha cells_ of the pancreas when the blood glucose concentration falls too low. It stimulates formation of cyclic AMP mainly in the liver cells, promoting conversion of liver glycogen into glucose and its release into the blood, thereby elevating the blood glucose concentration. The function of glucagon in blood glucose regulation is discussed in Chapter 79.",
-    "pdfPage": 800,
-    "boxed": true,
-    "bid": "ch68-f31"
-   },
-   {
-    "type": "paragraph",
-    "text": "Because complete oxidation of 1 gram-mole of glucose releases 686,000 calories of energy and only 12,000 calories of energy are required to form 1 gram-mole of ATP, energy would be wasted if glucose were decomposed all at once into water and carbon dioxide while forming only a single ATP molecule. Fortunately, cells of the body contain special enzymes that cause the glucose molecule to split a little at a time in many successive steps, so that its energy is released in small packets to form one molecule of ATP at a time, thus forming a total of 38 moles of ATP for each mole of glucose metabolized by the cells.",
-    "pdfPage": 800,
-    "boxed": true,
-    "bid": "ch68-f32"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the next sections we describe the basic principles of the processes by which the glucose molecule is progressively dissected and its energy released to form ATP.",
-    "pdfPage": 800,
-    "boxed": true,
-    "bid": "ch68-f33"
-   },
-   {
-    "type": "paragraph",
-    "text": "By far the most important means of releasing energy from glucose is initiated by _glycolysis_. The end products of glycolysis are then oxidized to provide energy. Glycolysis means splitting of the glucose molecule to form _two molecules of pyruvic acid_.",
-    "pdfPage": 800,
-    "boxed": true,
-    "bid": "ch68-f34"
-   },
-   {
-    "type": "paragraph",
-    "text": "Glycolysis occurs by 10 successive chemical reactions, shown in **Figure 68-5**. Each step is catalyzed by at least one specific protein enzyme. Note that glucose is first converted into fructose-1,6-diphosphate and then split into two three-carbon-atom molecules, glyceraldehyde-3phosphate, each of which is then converted through five additional steps into pyruvic acid.",
-    "pdfPage": 800,
-    "boxed": true,
-    "bid": "ch68-f35"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-68-05",
-    "bid": "ch68-f36"
-   },
-   {
-    "type": "paragraph",
-    "text": "Despite the many chemical reactions in the glycolytic series, only a small portion of the free energy in the glucose molecule is released at most steps. However, between the 1,3-diphosphoglyceric acid and the 3-phosphoglyceric acid stages, and again between the phosphoenolpyruvic acid and the pyruvic acid stages, the packets of energy released are greater than 12,000 calories per mole, the amount required to form ATP, and the reactions are coupled in such a way that ATP is formed. Thus, a total of 4 moles of ATP are formed for each mole of fructose-1,6-diphosphate that is split into pyruvic acid.",
-    "pdfPage": 800,
-    "lead": "Formation of ATP During Glycolysis.",
-    "boxed": true,
-    "bid": "ch68-f37"
-   },
-   {
-    "type": "paragraph",
-    "text": "Yet, 2 moles of ATP are required to phosphorylate the original glucose to form fructose-1,6-diphosphate before glycolysis can begin. Therefore, _the net gain in ATP molecules by the entire glycolytic process is only 2 moles for each mole of glucose utilized_. This amounts to 24,000 calories of energy that becomes transferred to ATP, but during glycolysis, a total of 56,000 calories of energy were lost from the original glucose, giving an overall _efficiency_ for ATP formation of only 43%. The remaining 57% of the energy is lost in the form of heat.",
-    "pdfPage": 800,
-    "boxed": true,
-    "bid": "ch68-f38"
-   },
-   {
-    "type": "paragraph",
-    "text": "The next stage in the degradation of glucose is a twostep conversion of the two pyruvic acid molecules (shown in **Figure 68-5)** into two molecules of _acetyl_",
-    "pdfPage": 800,
-    "boxed": true,
-    "bid": "ch68-f39"
-   },
-   {
-    "type": "paragraph",
-    "text": "_coenzyme A_ (acetyl-CoA), in accordance with the following reaction:",
-    "pdfPage": 801,
-    "boxed": true,
-    "bid": "ch68-f40"
-   },
-   {
-    "type": "paragraph",
-    "text": "Two carbon dioxide molecules and four hydrogen atoms are released from this reaction, while the remaining portions of the two pyruvic acid molecules combine with coenzyme A, a derivative of the vitamin pantothenic acid, to form two molecules of acetyl-CoA. In this conversion, no ATP is formed, but up to six molecules of ATP are formed when the four released hydrogen atoms are later oxidized, as discussed later.",
-    "pdfPage": 801,
-    "boxed": true,
-    "bid": "ch68-f41"
-   },
-   {
-    "type": "paragraph",
-    "text": "The next stage in the degradation of the glucose molecule is called the _citric acid cycle_ (also called the _tricarboxylic acid cycle_ or the _Krebs cycle_ in honor of Hans Krebs for his discovery of this cycle). The citric acid cycle is a sequence of chemical reactions in which the acetyl portion of acetyl- CoA is degraded to carbon dioxide and hydrogen atoms. These reactions all occur in the _matrix of mitochondria_. The released hydrogen atoms add to the number of these atoms that will subsequently be oxidized (as discussed later), releasing tremendous amounts of energy to form ATP.",
-    "pdfPage": 801,
-    "boxed": true,
-    "bid": "ch68-f42"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 68-6** shows the different stages of the chemical reactions in the citric acid cycle. The substances to the left are added during the chemical reactions, and the products of the chemical reactions are shown to the right. Note at the top of the column that the cycle begins with _oxaloacetic acid_, and at the bottom of the chain of reactions, _oxaloacetic acid_ is formed again. Thus, the cycle can continue repeatedly.",
-    "pdfPage": 801,
-    "boxed": true,
-    "bid": "ch68-f43"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-68-06",
-    "bid": "ch68-f44"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the initial stage of the citric acid cycle, _acetyl-CoA_ combines with _oxaloacetic acid_ to form _citric acid_. The coenzyme A portion of the acetyl-CoA is released and can be used repeatedly to form additional quantities of acetyl-CoA from pyruvic acid. The acetyl portion, however, becomes an integral part of the citric acid molecule. During the successive stages of the citric acid cycle, several molecules of water are added, as shown on the left in **Figure 68-6,** and _carbon dioxide_ and _hydrogen atoms_ are released at other stages in the cycle, as shown on the right in the figure.",
-    "pdfPage": 801,
-    "boxed": true,
-    "bid": "ch68-f45"
-   },
-   {
-    "type": "paragraph",
-    "text": "The net results of the entire citric acid cycle are provided in the explanation at the bottom of **Figure 68-6**, demonstrating that for each molecule of glucose originally metabolized, 2 acetyl-CoA molecules enter into the citric acid cycle, along with 6 molecules of water. These molecules are then degraded into 4 carbon dioxide molecules, 16 hydrogen atoms, and 2 molecules of coenzyme A. Two molecules of ATP are formed, as follows.",
-    "pdfPage": 801,
-    "boxed": true,
-    "bid": "ch68-f46"
-   },
-   {
-    "type": "paragraph",
-    "text": "The citric acid cycle itself does not cause a great amount of energy to be released; a molecule of ATP is formed in only one of the chemical reactions—during the change from αketoglutaric acid to succinic acid. Thus, for each molecule of glucose metabolized, two acetyl-CoA molecules pass through the citric acid cycle, each forming a molecule of ATP, or a total of two molecules of ATP formed.",
-    "pdfPage": 801,
-    "lead": "Formation of ATP in the Citric Acid Cycle.",
-    "boxed": true,
-    "bid": "ch68-f47"
-   },
-   {
-    "type": "paragraph",
-    "text": "points in this discussion, hydrogen atoms are released during different chemical reactions of the citric acid cycle—4 hydrogen atoms during glycolysis, 4 during formation of acetyl-CoA from pyruvic acid, and 16 in the citric acid cycle; _thus a total of 24 hydrogen atoms are released for each original molecule of glucose_. However, the hydrogen atoms are not simply turned loose in the intracellular fluid. Instead, they are released in packets of two, and in each case, the release is catalyzed by a specific protein enzyme called a _dehydrogenase_. Twenty of the 24 hydrogen atoms immediately combine with nicotinamide adenine dinucleotide (NAD+), a derivative of the vitamin niacin, in accordance with the following reaction:",
-    "pdfPage": 802,
-    "boxed": true,
-    "bid": "ch68-f48"
-   },
-   {
-    "type": "paragraph",
-    "text": "This reaction will not occur without intermediation of the specific dehydrogenase or without the availability of NAD+ to act as a hydrogen carrier. Both the free hydrogen ion and the hydrogen bound with NAD+ subsequently enter into multiple oxidative chemical reactions that form large quantities of ATP, as discussed later.",
-    "pdfPage": 802,
-    "boxed": true,
-    "bid": "ch68-f49"
-   },
-   {
-    "type": "paragraph",
-    "text": "The remaining 4 hydrogen atoms released during the breakdown of glucose—the 4 released during the citric acid cycle between the succinic and fumaric acid stages— combine with a specific dehydrogenase but are not subsequently released to NAD+. Instead, they pass directly from the dehydrogenase into the oxidative process.",
-    "pdfPage": 802,
-    "boxed": true,
-    "bid": "ch68-f50"
-   },
-   {
-    "type": "paragraph",
-    "text": "Referring again to the chemical reactions of the citric acid cycle, as well as to those for the formation of acetyl-CoA from pyruvic acid, we find that there are three stages in which carbon dioxide is released. To cause the release of carbon dioxide, other specific protein enzymes, called _decarboxylases_, split the carbon dioxide away from the substrate. The carbon dioxide is then dissolved in the body fluids and transported to the lungs, where it is expired from the body (see Chapter 41).",
-    "pdfPage": 802,
-    "lead": "Function of Decarboxylases in Causing Release of Carbon Dioxide.",
-    "boxed": true,
-    "bid": "ch68-f51"
-   },
-   {
-    "type": "paragraph",
-    "text": "Despite all the complexities of (1) glycolysis, (2) the citric acid cycle, (3) dehydrogenation, and (4) decarboxylation, pitifully small amounts of ATP are formed during all these processes—only 2 ATP molecules in the glycolysis scheme and another 2 in the citric acid cycle for each molecule of glucose metabolized. Instead, almost 90% of the total ATP created through glucose metabolism is formed during subsequent oxidation of the hydrogen atoms that were released at early stages of glucose degradation. Indeed, the principal function of all these earlier stages is to make the hydrogen of the glucose molecule available in forms that can be oxidized.",
-    "pdfPage": 802,
-    "boxed": true,
-    "bid": "ch68-f52"
-   },
-   {
-    "type": "paragraph",
-    "text": "Oxidation of hydrogen is accomplished, as illustrated in **Figure 68-7**, by a series of enzymatically catalyzed reactions _in the mitochondria_. These reactions (1) split each hydrogen atom into a hydrogen ion and an electron and (2)",
-    "pdfPage": 802,
-    "boxed": true,
-    "bid": "ch68-f53"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-68-07",
-    "bid": "ch68-f54"
-   },
-   {
-    "type": "paragraph",
-    "text": "use the electrons eventually to combine dissolved oxygen of the fluids with water molecules to form hydroxyl ions. Then the hydrogen and hydroxyl ions combine with each other to form water. During this sequence of oxidative reactions, tremendous quantities of energy are released to form ATP. Formation of ATP in this manner is called _oxidative phosphorylation_, which occurs entirely in the mitochondria by a highly specialized process called the _chemiosmotic mechanism_.",
-    "pdfPage": 802,
-    "boxed": true,
-    "bid": "ch68-f55"
-   },
-   {
-    "type": "paragraph",
-    "text": "The first step in oxidative phosphorylation in the mitochondria is to ionize the hydrogen atoms that have been removed from the food substrates. As described earlier, these hydrogen atoms are removed in pairs: one immediately becomes a hydrogen ion, H+, the other combines with NAD+ to form reduced nicotinamide adenine dinucleotide (NADH). The upper portion of **Figure 68-7** shows the subsequent fate of the NADH and H+. The initial effect is to release the other hydrogen atom from the NADH to form another hydrogen ion, H+; this process also reconstitutes NAD+ that will be reused repeatedly.",
-    "pdfPage": 802,
-    "lead": "Ionization of Hydrogen, the Electron Transport Chain, and Water Formation.",
-    "boxed": true,
-    "bid": "ch68-f56"
-   },
-   {
-    "type": "paragraph",
-    "text": "The electrons that are removed from the hydrogen atoms to cause the hydrogen ionization immediately enter an _electron transport chain of electron acceptors_ that are an integral part of the inner membrane (the shelf membrane) of the mitochondrion. The electron acceptors can be reversibly reduced or oxidized by accepting or giving up electrons. The important members of this electron transport chain include _flavoprotein_ (flavin mononucleotide), several",
-    "pdfPage": 802,
-    "boxed": true,
-    "bid": "ch68-f57"
-   },
-   {
-    "type": "paragraph",
-    "text": "_iron sulfide proteins, ubiquinone_, and _cytochromes B, C1, C, A,_ and _A3._ Each electron is shuttled from one of these acceptors to the next until it finally reaches cytochrome A3, which is called _cytochrome oxidase_ because it is capable of giving up 2 electrons and thus reducing elemental oxygen to form ionic oxygen, which then combines with hydrogen ions to form water.",
-    "pdfPage": 803,
-    "boxed": true,
-    "bid": "ch68-f58"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, **Figure 68-7** shows the transport of electrons through the electron chain and then their ultimate use by cytochrome oxidase to cause the formation of water molecules. During the transport of these electrons through the electron transport chain, energy is released that is used to cause the synthesis of ATP, as follows.",
-    "pdfPage": 803,
-    "boxed": true,
-    "bid": "ch68-f59"
-   },
-   {
-    "type": "paragraph",
-    "text": "As the electrons pass through the electron transport chain, large amounts of energy are released. This energy is used to pump hydrogen ions from the inner matrix of the mitochondrion (to the right in **Figure 68-7**) into the outer chamber between the inner and outer mitochondrial membranes (to the left). This process creates a high concentration of positively charged hydrogen ions in this chamber; it also creates a strong negative electrical potential in the inner matrix.",
-    "pdfPage": 803,
-    "lead": "Electron Transport Chain Releases Energy Used to Pump Hydrogen Ions Into the Outer Chamber of the Mitochondrion.",
-    "boxed": true,
-    "bid": "ch68-f60"
-   },
-   {
-    "type": "paragraph",
-    "text": "The next step in oxidative phosphorylation is to convert ADP into ATP. This conversion occurs in conjunction with a large protein molecule that protrudes all the way through the inner mitochondrial membrane and projects with a knoblike head into the inner mitochondrial matrix. This molecule is an ATPase, the physical nature of which is shown in **Figure 68-7**. It is called _ATP synthetase_.",
-    "pdfPage": 803,
-    "lead": "Formation of ATP.",
-    "boxed": true,
-    "bid": "ch68-f61"
-   },
-   {
-    "type": "paragraph",
-    "text": "The high concentration of positively charged hydrogen ions in the outer chamber and the large electrical potential difference across the inner membrane cause the hydrogen ions to flow into the inner mitochondrial matrix _through the substance of the ATPase molecule_. In doing so, energy derived from this hydrogen ion flow is used by ATPase to convert ADP into ATP by combining ADP with a free ionic phosphate radical (Pi), thus adding another high-energy phosphate bond to the molecule.",
-    "pdfPage": 803,
-    "boxed": true,
-    "bid": "ch68-f62"
-   },
-   {
-    "type": "paragraph",
-    "text": "The final step in the process is transfer of ATP from the inside of the mitochondrion back to the cell cytoplasm. This step occurs by facilitated diffusion outward through the inner membrane and then by simple diffusion through the permeable outer mitochondrial membrane. In turn, ADP is continually transferred in the other direction for continual conversion into ATP. _For each two electrons that pass through the entire electron transport chain (representing the ionization of two hydrogen atoms), up to three ATP molecules are synthesized_.",
-    "pdfPage": 803,
-    "boxed": true,
-    "bid": "ch68-f63"
-   },
-   {
-    "type": "paragraph",
-    "text": "We can now determine the total number of ATP molecules that, under optimal conditions, can be formed by the energy from one molecule of glucose. 1. \u0007During glycolysis, 4 molecules of ATP are formed and",
-    "pdfPage": 803,
-    "boxed": true,
-    "bid": "ch68-f64"
-   },
-   {
-    "type": "paragraph",
-    "text": "2 are expended to cause the initial phosphorylation of glucose to get the process going, giving a net gain of _2 molecules of ATP._",
-    "pdfPage": 803,
-    "boxed": true,
-    "bid": "ch68-f65"
-   },
-   {
-    "type": "paragraph",
-    "text": "2. \u0007During each revolution of the citric acid cycle, 1 molecule of ATP is formed. However, because each glucose molecule splits into 2 pyruvic acid molecules, there are 2 revolutions of the cycle for each molecule of glucose metabolized, giving a net production of _2 more molecules of ATP._ 3. \u0007During the entire schema of glucose breakdown, a total of 24 hydrogen atoms are released during glycolysis and during the citric acid cycle. Twenty of these atoms are oxidized in conjunction with the chemiosmotic mechanism shown in **Figure 68-7**, with the release of 3 ATP molecules per 2 atoms of hydrogen metabolized. This process gives an additional _30 ATP molecules._ 4. \u0007The remaining 4 hydrogen atoms are released by their dehydrogenase into the chemiosmotic oxidative schema in the mitochondrion beyond the first stage of **Figure 68-7.** Two ATP molecules are usually released for every 2 hydrogen atoms oxidized, thus giving a total of _4 more ATP molecules._ Now, adding all the ATP molecules formed, we find a maximum of _38 ATP molecules_ formed for each molecule of glucose degraded to carbon dioxide and water. Thus, 456,000 calories of energy can be stored in the form of ATP, whereas 686,000 calories are released during the complete oxidation of each gram-molecule of glucose. This outcome represents an overall maximum _efficiency_ of energy transfer of 66%. The remaining 34% of the energy becomes heat and, therefore, cannot be used by the cells to perform specific functions.",
-    "pdfPage": 803,
-    "boxed": true,
-    "bid": "ch68-f66"
-   },
-   {
-    "type": "paragraph",
-    "text": "Continual release of energy from glucose when the cells do not need energy would be an extremely wasteful process. Instead, glycolysis and the subsequent oxidation of hydrogen atoms are continually controlled in accordance with the need of the cells for ATP. This control is accomplished by multiple feedback control mechanisms within the chemical schemata. Among the more important of these mechanisms are the effects of cell concentrations of both ADP and ATP in controlling the rates of chemical reactions in the energy metabolism sequence.",
-    "pdfPage": 803,
-    "boxed": true,
-    "bid": "ch68-f67"
-   },
-   {
-    "type": "paragraph",
-    "text": "One important way in which ATP helps control energy metabolism is to inhibit the enzyme _phosphofructokinase_. Because this enzyme promotes the formation of fructose- 1,6-diphosphate, one of the initial steps in the glycolytic series of reactions, the net effect of excess cellular ATP is to slow or even stop glycolysis, which in turn stops most carbohydrate metabolism. Conversely, ADP (and AMP as well) causes the opposite change in this enzyme, greatly increasing its activity. Whenever ATP is used by the tissues for energizing a major fraction of almost all intracellular chemical reactions, this action reduces the ATP inhibition of the enzyme phosphofructokinase and at the same time increases its activity as a result of the excess ADP formed. Thus, the glycolytic process is set in motion, and the total cellular store of ATP is replenished.",
-    "pdfPage": 803,
-    "boxed": true,
-    "bid": "ch68-f68"
-   },
-   {
-    "type": "paragraph",
-    "text": "Another control linkage is the _citrate ion_ formed in the citric acid cycle. An excess of this ion also _strongly inhibits phosphofructokinase_, thus preventing the glycolytic process from getting ahead of the citric acid cycle’s ability to use the pyruvic acid formed during glycolysis.",
-    "pdfPage": 803,
-    "boxed": true,
-    "bid": "ch68-f69"
-   },
-   {
-    "type": "paragraph",
-    "text": "A third way by which the ATP-ADP-AMP system controls carbohydrate metabolism, as well as controlling energy release from fats and proteins, is the following: Referring to the various chemical reactions for energy release, we see that if all the ADP in the cell has already been converted into ATP, additional ATP simply cannot be formed. As a result, the entire sequence involved in the use of foodstuffs— glucose, fats, and proteins—to form ATP is stopped. Then, when ATP is used by the cell to energize the different physiological functions in the cell, the newly formed ADP and AMP turn on the energy processes again, and ADP and AMP are almost instantly returned to the ATP state. In this way, essentially a full store of ATP is automatically maintained, except during extreme cellular activity, such as very strenuous exercise.",
-    "pdfPage": 804,
-    "boxed": true,
-    "bid": "ch68-f70"
-   },
-   {
-    "type": "paragraph",
-    "text": "Occasionally, oxygen becomes either unavailable or insufficient, so oxidative phosphorylation cannot take place. Yet even under these conditions, a small amount of energy can still be released to the cells by the glycolysis stage of carbohydrate degradation, because the chemical reactions for the breakdown of glucose to pyruvic acid do not require oxygen.",
-    "pdfPage": 804,
-    "boxed": true,
-    "bid": "ch68-f71"
-   },
-   {
-    "type": "paragraph",
-    "text": "This process is extremely wasteful of glucose because only 24,000 calories of energy are used to form ATP for each molecule of glucose metabolized, which represents only a little over 3% of the total energy in the glucose molecule. Nevertheless, this release of glycolytic energy to the cells, which is called _anaerobic energy_, can be a lifesaving measure for up to a few minutes when oxygen becomes unavailable.",
-    "pdfPage": 804,
-    "boxed": true,
-    "bid": "ch68-f72"
-   },
-   {
-    "type": "paragraph",
-    "text": "The _law of mass action_ states that as the end products of a chemical reaction build up in a reacting medium, the rate of the reaction decreases, approaching zero. The two end products of the glycolytic reactions (see **Figure 68-5**) are (1) pyruvic acid and (2) hydrogen atoms combined with NAD+ to form NADH and H+. The buildup of either or both of these substances would stop the glycolytic process and prevent further formation of ATP. When their quantities begin to be excessive, these two end products react with each other to form lactic acid, in accordance with the following equation:",
-    "pdfPage": 804,
-    "lead": "Formation of Lactic Acid During Anaerobic Glycolysis Allows Release of Extra Anaerobic Energy.",
-    "boxed": true,
-    "bid": "ch68-f73"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, under anaerobic conditions, the major portion of the pyruvic acid is converted into lactic acid, which diffuses readily out of the cells into the extracellular fluids and even into the intracellular fluids of other less active cells. Therefore, lactic acid represents a type of “sinkhole” into which the glycolytic end products can disappear, thus allowing glycolysis to proceed far longer than would otherwise be possible. Indeed, glycolysis could proceed for only a few seconds without this conversion. Instead, it can proceed for several minutes, supplying the body with considerable extra quantities of ATP, even in the absence of respiratory oxygen.",
-    "pdfPage": 804,
-    "boxed": true,
-    "bid": "ch68-f74"
-   },
-   {
-    "type": "paragraph",
-    "text": "When a person begins to breathe oxygen again after a period of anaerobic metabolism, the lactic acid is rapidly reconverted to pyruvic acid and NADH plus H+. Large portions of these substances are immediately oxidized to form large quantities of ATP. This excess ATP then causes as much as 75% of the remaining excess pyruvic acid to be converted back into glucose.",
-    "pdfPage": 804,
-    "lead": "Reconversion of Lactic Acid to Pyruvic Acid When Oxygen Becomes Available Again.",
-    "boxed": true,
-    "bid": "ch68-f75"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, the large amount of lactic acid that forms during anaerobic glycolysis is not lost from the body because, when oxygen is available again, the lactic acid can be either reconverted to glucose or used directly for energy. By far the greatest portion of this reconversion occurs in the liver, but a small amount can also occur in other tissues.",
-    "pdfPage": 804,
-    "boxed": true,
-    "bid": "ch68-f76"
-   },
-   {
-    "type": "paragraph",
-    "text": "Heart muscle is especially capable of converting lactic acid to pyruvic acid and then using the pyruvic acid for energy. This process occurs to a great extent during heavy exercise, when large amounts of lactic acid are released into the blood from the skeletal muscles and consumed as an extra energy source by the heart.",
-    "pdfPage": 804,
-    "lead": "Use of Lactic Acid by the Heart for Energy.",
-    "boxed": true,
-    "bid": "ch68-f77"
-   },
-   {
-    "type": "paragraph",
-    "text": "In almost all the body’s muscles, essentially all the carbohydrates utilized for energy are degraded to pyruvic acid by glycolysis and then oxidized. However, this glycolytic scheme is not the only means by which glucose can be degraded and used to provide energy. A second important mechanism for breakdown and oxidation of glucose is called the _pentose phosphate pathway_ (or _phosphogluconate pathway_), which is responsible for _as much as 30% of the glucose breakdown in the liver and even more than this in fat cells_.",
-    "pdfPage": 804,
-    "boxed": true,
-    "bid": "ch68-f78"
-   },
-   {
-    "type": "paragraph",
-    "text": "This pathway is especially important because it can provide energy independently of all the enzymes of the citric acid cycle and therefore is an alternative pathway for energy metabolism when certain enzymatic abnormalities occur in cells. It has a special capacity for providing energy to multiple cellular synthetic processes.",
-    "pdfPage": 804,
-    "boxed": true,
-    "bid": "ch68-f79"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 68-8** shows most of the basic chemical reactions in the pentose phosphate pathway. It demonstrates that glucose, during several stages of conversion, can release one molecule of carbon dioxide and four atoms of hydrogen, with the resultant formation of a five-carbon sugar, d-ribulose. This substance can change progressively into several other five-, four-, seven-, and three-carbon sugars. Finally, various combinations of these sugars can resynthesize glucose. However, _only five molecules of glucose are resynthesized for every six molecules of glucose that initially enter into the reactions_. That is, the pentose phosphate pathway is a cyclical process in which one molecule of glucose is metabolized for each revolution of the cycle. Thus, by repeating the cycle again and again, all the glucose can eventually be converted into carbon dioxide and hydrogen, and the hydrogen can enter the oxidative phosphorylation pathway to form ATP; more often, however, it is used for the synthesis of fat or other substances, as follows.",
-    "pdfPage": 804,
-    "lead": "Release of Carbon Dioxide and Hydrogen by the Pentose Phosphate Pathway.",
-    "boxed": true,
-    "pdfPageEnd": 805,
-    "bid": "ch68-f80"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-68-08",
-    "bid": "ch68-f81"
-   },
-   {
-    "type": "paragraph",
-    "text": "The hydrogen released during the pentose phosphate cycle does not combine with NAD+ as in the glycolytic pathway but combines with nicotinamide adenine dinucleotide phosphate (NADP+), which is almost identical to NAD+ except for an extra phosphate radical, P. This difference is extremely significant because only hydrogen bound with NADP+ in the form of NADPH can be used for the synthesis of fats from carbohydrates (as discussed in Chapter 69) and for the synthesis of some other substances.",
-    "pdfPage": 805,
-    "lead": "Use of Hydrogen to Synthesize Fat; the Function of Nicotinamide Adenine Dinucleotide Phosphate.",
-    "boxed": true,
-    "bid": "ch68-f82"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the glycolytic pathway for using glucose becomes slowed because of cellular inactivity, the pentose phosphate pathway remains operative (mainly in the liver) to break down any excess glucose that continues to be transported into the cells, and NADPH becomes abundant to help convert acetyl-CoA, also derived from glucose, into long fatty acid chains. This is another way in which energy in the glucose molecule is used other than for the formation of ATP—in this case, _for the formation and storage of fat in the body_.",
-    "pdfPage": 805,
-    "boxed": true,
-    "bid": "ch68-f83"
-   },
-   {
-    "type": "paragraph",
-    "text": "When glucose is not immediately required for energy, the extra glucose that continually enters the cells is either stored as glycogen or converted into fat. Glucose is preferentially stored as glycogen until the cells have stored as much glycogen as they can—an amount sufficient to supply the energy needs of the body for only 12 to 24 hours. When the glycogen-storing cells (primarily liver and muscle cells) approach saturation with glycogen, the additional glucose is converted into fat in liver and fat cells and is stored as fat in the fat cells. Other steps in the chemistry of this conversion are discussed in Chapter 69.",
-    "pdfPage": 805,
-    "boxed": true,
-    "bid": "ch68-f84"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the body’s stores of carbohydrates decrease below normal, moderate quantities of glucose can be formed from _amino acids_ and the _glycerol_ portion of fat. This process is called _gluconeogenesis_.",
-    "pdfPage": 805,
-    "boxed": true,
-    "bid": "ch68-f85"
-   },
-   {
-    "type": "paragraph",
-    "text": "Gluconeogenesis is especially important in preventing excessive reductions in blood glucose concentration during fasting. Glucose is the primary substrate for energy in tissues such as the brain and the red blood cells, and adequate amounts of glucose must be present in the blood for several hours between meals. The liver plays a key role in maintaining blood glucose levels during fasting by converting its stored glycogen to glucose (glycogenolysis) and by synthesizing glucose, mainly from lactate and amino acids (gluconeogenesis). Approximately 25% of the liver’s glucose production during fasting is from gluconeogenesis, helping to provide a steady supply of glucose to the brain. During prolonged fasting, the kidneys also synthesize considerable amounts of glucose from amino acids and other precursors.",
-    "pdfPage": 805,
-    "boxed": true,
-    "bid": "ch68-f86"
-   },
-   {
-    "type": "paragraph",
-    "text": "About 60% of the amino acids in the body proteins can be converted easily into carbohydrates; the remaining 40% have chemical configurations that make this conversion difficult or impossible. Each amino acid is converted into glucose by a slightly different chemical process. For example, alanine can be converted directly into pyruvic acid simply by deamination; the pyruvic acid is then converted into glucose or stored glycogen. Several of the more complicated amino acids can be converted into different sugars that contain three-, four-, five-, or seven-carbon atoms. They can then enter the phosphogluconate pathway and eventually form glucose. Thus, by means of deamination plus several simple interconversions, many of the amino acids can become glucose. Similar interconversions can change glycerol into glucose or glycogen.",
-    "pdfPage": 805,
-    "boxed": true,
-    "bid": "ch68-f87"
-   },
-   {
-    "type": "paragraph",
-    "text": "Diminished carbohydrates in the cells and decreased blood sugar are the basic stimuli that increase the rate of gluconeogenesis. Diminished carbohydrates can directly reverse many of the glycolytic and phosphogluconate reactions, thus allowing conversion of deaminated amino acids and glycerol into carbohydrates. In addition, the hormone _cortisol_ is especially important in this regulation, as described in the following section.",
-    "pdfPage": 805,
-    "boxed": true,
-    "bid": "ch68-f88"
-   },
-   {
-    "type": "paragraph",
-    "text": "When normal quantities of carbohydrates are not available to the cells, the adenohypophysis, for reasons not completely understood, secretes increased quantities of the hormone _adrenocorticotropic_",
-    "pdfPage": 805,
-    "lead": "Effect of Adrenocorticotropic Hormone and Glucocor-ticoids on Gluconeogenesis.",
-    "boxed": true,
-    "bid": "ch68-f89"
-   },
-   {
-    "type": "paragraph",
-    "text": "_hormone_ (ACTH), also called _corticotropin_ or _adrenocorticotropin_. This secretion stimulates the adrenal cortex to produce large quantities of _glucocorticoid hormones_, especially _cortisol_. In turn, cortisol mobilizes proteins from essentially all cells of the body, making these proteins available in the form of amino acids in the body fluids. A high proportion of these amino acids immediately becomes deaminated in the liver and provides ideal substrates for conversion into glucose. Thus, one of the most important means by which gluconeogenesis is promoted is through the release of glucocorticoids from the adrenal cortex.",
-    "pdfPage": 806,
-    "boxed": true,
-    "bid": "ch68-f90"
-   },
-   {
-    "type": "paragraph",
-    "text": "The normal blood glucose concentration in a person who has not eaten a meal within the past 3 to 4 hours is about 90 mg/dl. After a meal containing large amounts of carbohydrates, this level seldom rises above 140 mg/dl unless the person has diabetes mellitus, which is discussed in Chapter 79.",
-    "pdfPage": 806,
-    "boxed": true,
-    "bid": "ch68-f91"
-   },
-   {
-    "type": "paragraph",
-    "text": "The regulation of blood glucose concentration is intimately related to the pancreatic hormones insulin and glucagon; this subject is discussed in detail in Chapter 79 in relation to the functions of these hormones.",
-    "pdfPage": 806,
-    "boxed": true,
-    "bid": "ch68-f92"
+    "text": "Bir misolda butun bölim",
+    "id": "ch68-bir-misolda-butun-bo-lim",
+    "bid": "ch68-o132"
+   },
+   {
+    "type": "paragraph",
+    "text": "Talaba tuşlikda palov yeb, şirin çoy içdi, keçqurun esa 3 km ga yugurdi.",
+    "bid": "ch68-o133"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Tuşlikdan keyin** qon glyukozasi 140 mg/dl dan oşmadi. Insulin GLUT4 ni membranaga çiqardi, glyukoza muşakka 10 barobardan köp tez kirdi va **geksokinaza** bilan glyukoza-6-fosfat bölib \"qulflandi\".",
+      "depth": 0
+     },
+     {
+      "text": "Jigar va muşak glyukozani **glikogen**ga yiğdi; omborlar tölgaç, ortiqçasi jigarda **pentozofosfat yöli** bergan NADPH yordamida **yoğga** aylandi.",
+      "depth": 0
+     },
+     {
+      "text": "**Darsda** ATP köp, ADP oz — **fosfofruktokinaza** tormozlangan, glyukoza bekorga yoqilmadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Startda** adrenalin → cAMP → **fosforilaza**: muşak glikogeni glikolizga ketdi; ADP va AMP köpayib, fosfofruktokinaza töliq oçildi.",
+      "depth": 0
+     },
+     {
+      "text": "**Aerob yuguriş**da piruvat atsetil-KoA ga ötib, **limon kislota siklida** yondi; 24 vodorod atomi **elektron zanjiri** orqali **ATP sintaza**ni aylantirdi — klassik hisobda 38, haqiqatda ≈30–32 ATP. Energiyaning ≈34 % i issiqlik bölib, talaba terladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Marra oldida** kislorod yetmay, **sut kislota** töplandi: glikoliz NAD⁺ ni qaytarib olib, yana bir neça daqiqa işladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Damda** yurak laktatni yoqdi, jigar uning köp qismini **glyukoneogenez** bilan glyukozaga qaytardi.",
+      "depth": 0
+     },
+     {
+      "text": "**Tunda** ovqatsiz qon şakari ≈90 mg/dl da turdi: avval glyukagon jigar glikogenini parçaladi, ertalabga yaqin alanin, laktat va glitserindan glyukoneogenez ulişi oşdi — miya va eritrotsitlar glyukozasiz qolmadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch68-o134"
    }
   ]
  },
  "glossary": [
   {
-   "id": "ch68-t-boglangan-coupled-reaksiyalar",
-   "termUz": "Boğlangan (coupled) reaksiyalar",
-   "original": null,
-   "contextUz": "Boğlangan (coupled) reaksiyalar: Uglevod, yoğ va oqsil hujayrada oksidlanib köp energiya beradi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch68-t-adenozintrifosfat-atp",
+   "termUz": "adenozintrifosfat (ATP)",
+   "original": "adenosine triphosphate",
+   "contextUz": "Hujayraning asosiy energiya taşuvçi molekulasi."
   },
   {
-   "id": "ch68-t-erkin-energiya-g",
-   "termUz": "Erkin energiya (ΔG)",
-   "original": null,
-   "contextUz": "Erkin energiya (ΔG): ovqat töliq oksidlanganda ajraladigan energiya, kal/mol da ifodalanadi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch68-t-yuqori-energiyali-bog",
+   "termUz": "yuqori energiyali boğ",
+   "original": "high-energy bond",
+   "contextUz": "Uzilganda köp energiya beradigan fosfat boği (~)."
   },
   {
-   "id": "ch68-t-yuqori-energiyali-boglar",
-   "termUz": "yuqori energiyali boğlar",
-   "original": null,
-   "contextUz": "Oxirgi ikki fosfat yuqori energiyali boğlar (∼) bilan boğlangan.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch68-t-erkin-energiya",
+   "termUz": "erkin energiya",
+   "original": "free energy",
+   "contextUz": "Oksidlanişda ajraladigan va iş bajara oladigan energiya (ΔG)."
   },
   {
-   "id": "ch68-t-glyukoza-fosfataza",
-   "termUz": "glyukoza fosfataza",
-   "original": null,
-   "contextUz": "Jigar qonga çiqarganda deyarli faqat glyukoza çiqadi, çunki jigarda köp glyukoza fosfataza bor: glyukoza-6-fosfat glyukoza va fosfatga parçalanadi, glyukoza qonga ötadi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-membrana-orqali-tashilish",
-   "termUz": "Membrana orqali taşiliş",
-   "original": null,
-   "contextUz": "Membrana orqali taşiliş:",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-yengillashtirilgan-diffuziya",
+   "id": "ch68-t-yengillas-tirilgan-diffuziya",
    "termUz": "yengillaştirilgan diffuziya",
-   "original": null,
-   "contextUz": "Oqsil taşuvçilar orqali yengillaştirilgan diffuziya bilan ötadi, faqat yuqori konsentratsiyadan pastga.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "facilitated diffusion",
+   "contextUz": "Taşuvçi oqsil yordamida, gradient böylab energiyasiz ötiş."
   },
   {
-   "id": "ch68-t-insulin",
-   "termUz": "Insulin",
-   "original": null,
-   "contextUz": "Insulin:",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-fosforillanish",
-   "termUz": "Fosforillaniş",
-   "original": null,
-   "contextUz": "Fosforillaniş:",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-glyukokinaza",
-   "termUz": "glyukokinaza",
-   "original": null,
-   "contextUz": "Jigarda glyukokinaza, boşqa hujayralarda geksokinaza katalizlaydi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch68-t-glyukoza-tas-uvc-isi",
+   "termUz": "glyukoza taşuvçisi",
+   "original": "glucose transporter (GLUT)",
+   "contextUz": "Glyukozani membranadan ötkazuvçi oqsil."
   },
   {
    "id": "ch68-t-geksokinaza",
    "termUz": "geksokinaza",
-   "original": null,
-   "contextUz": "Jigarda glyukokinaza, boşqa hujayralarda geksokinaza katalizlaydi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "hexokinase",
+   "contextUz": "Köp hujayralarda glyukozani glyukoza-6-fosfatga aylantiruvçi ferment."
+  },
+  {
+   "id": "ch68-t-glyukokinaza",
+   "termUz": "glyukokinaza",
+   "original": "glucokinase",
+   "contextUz": "Jigardagi glyukozani fosforlovçi ferment."
+  },
+  {
+   "id": "ch68-t-glyukoza-fosfataza",
+   "termUz": "glyukoza-fosfataza",
+   "original": "glucose phosphatase",
+   "contextUz": "Glyukoza-6-fosfatdan erkin glyukoza hosil qiluvçi ferment."
+  },
+  {
+   "id": "ch68-t-glikogen",
+   "termUz": "glikogen",
+   "original": "glycogen",
+   "contextUz": "Glyukozaning tarmoqlangan polimeri, zaxira uglevod."
   },
   {
    "id": "ch68-t-glikogenez",
-   "termUz": "Glikogenez",
-   "original": null,
-   "contextUz": "Glikogenez: glyukoza-6-fosfat → glyukoza-1-fosfat → uridin difosfat glyukoza → glikogen.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "glikogenez",
+   "original": "glycogenesis",
+   "contextUz": "Glyukozadan glikogen yiğiliş."
   },
   {
    "id": "ch68-t-glikogenoliz",
-   "termUz": "Glikogenoliz",
-   "original": null,
-   "contextUz": "Glikogenoliz: glikogenez reaksiyalarining teskarisi emas.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "glikogenoliz",
+   "original": "glycogenolysis",
+   "contextUz": "Glikogenning glyukozaga parçalanişi."
   },
   {
    "id": "ch68-t-fosforilaza",
    "termUz": "fosforilaza",
-   "original": null,
-   "contextUz": "Har bir şoxdagi glyukoza fosforilaza yordamida fosforillanib ajratiladi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "phosphorylase",
+   "contextUz": "Glikogendan glyukoza-1-fosfatni uzuvçi ferment."
   },
   {
-   "id": "ch68-t-epinefrin",
-   "termUz": "Epinefrin",
-   "original": null,
-   "contextUz": "Epinefrin va glyukagon cAMP orqali reaksiyalar kaskadini boşlab, fosforilazani faollaştiradi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-glyukagon",
-   "termUz": "glyukagon",
-   "original": null,
-   "contextUz": "Epinefrin va glyukagon cAMP orqali reaksiyalar kaskadini boşlab, fosforilazani faollaştiradi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-38-mol-atp",
-   "termUz": "38 mol ATP",
-   "original": null,
-   "contextUz": "Hujayralar glyukozani köp bosqiçda asta parçalaydi va 1 mol glyukozadan jami 38 mol ATP hosil qiladi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch68-t-siklik-amp",
+   "termUz": "siklik AMP",
+   "original": "cyclic AMP",
+   "contextUz": "Gormon signalini hujayra içiga uzatuvçi ikkilamçi vositaçi."
   },
   {
    "id": "ch68-t-glikoliz",
-   "termUz": "Glikoliz",
-   "original": null,
-   "contextUz": "Glikoliz glyukozaning ikki molekula piruvat ga parçalanişi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "glikoliz",
+   "original": "glycolysis",
+   "contextUz": "Glyukozaning ikki piruvat kislotaga parçalanişi."
   },
   {
-   "id": "ch68-t-piruvat",
-   "termUz": "piruvat",
-   "original": null,
-   "contextUz": "Glikoliz glyukozaning ikki molekula piruvat ga parçalanişi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch68-t-fosfofruktokinaza",
+   "termUz": "fosfofruktokinaza",
+   "original": "phosphofructokinase",
+   "contextUz": "Glikolizning asosiy boşqariluvçi fermenti."
   },
   {
-   "id": "ch68-t-sof-foyda-2-atp",
-   "termUz": "Sof foyda 2 ATP",
-   "original": null,
-   "contextUz": "Sof foyda 2 ATP.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch68-t-dioksiatseton-fosfat",
+   "termUz": "dioksiatseton-fosfat",
+   "original": "dihydroxyacetone phosphate",
+   "contextUz": "Fruktoza-1,6-difosfat bölinganda hosil böladigan uç uglerodli qand."
   },
   {
-   "id": "ch68-t-degidrogenazalar-va-nad",
-   "termUz": "Degidrogenazalar va NAD⁺",
-   "original": null,
-   "contextUz": "Degidrogenazalar va NAD⁺:",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch68-t-piruvat-kislota",
+   "termUz": "piruvat kislota",
+   "original": "pyruvic acid",
+   "contextUz": "Glikolizning uç uglerodli yakuniy mahsuloti."
+  },
+  {
+   "id": "ch68-t-atsetil-koa",
+   "termUz": "atsetil-KoA",
+   "original": "acetyl coenzyme A",
+   "contextUz": "Atsetil guruhi koenzim A ga ulangan molekula, siklga kiriş eşigi."
+  },
+  {
+   "id": "ch68-t-koenzim-a",
+   "termUz": "koenzim A",
+   "original": "coenzyme A",
+   "contextUz": "Pantoten kislota hosilasi, atsetil guruhini taşiydi."
+  },
+  {
+   "id": "ch68-t-limon-kislota-sikli",
+   "termUz": "limon kislota sikli",
+   "original": "citric acid (Krebs) cycle",
+   "contextUz": "Atsetil qismini CO₂ va vodorodga parçalovçi sikl."
+  },
+  {
+   "id": "ch68-t-oksaloatsetat-kislota",
+   "termUz": "oksaloatsetat kislota",
+   "original": "oxaloacetic acid",
+   "contextUz": "Siklni boşlab beruvçi va oxirida qayta hosil böluvçi modda."
+  },
+  {
+   "id": "ch68-t-degidrogenaza",
+   "termUz": "degidrogenaza",
+   "original": "dehydrogenase",
+   "contextUz": "Moddadan vodorod juftini ajratuvçi ferment."
+  },
+  {
+   "id": "ch68-t-dekarboksilaza",
+   "termUz": "dekarboksilaza",
+   "original": "decarboxylase",
+   "contextUz": "Moddadan CO₂ ni ajratuvçi ferment."
   },
   {
    "id": "ch68-t-nad",
    "termUz": "NAD⁺",
-   "original": "niatsin vitamini hosilasi",
-   "contextUz": "20 tasi NAD⁺ (niatsin vitamini hosilasi) bilan birikadi: 2H + NAD⁺ → NADH + H⁺.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-dekarboksilazalar",
-   "termUz": "Dekarboksilazalar",
-   "original": null,
-   "contextUz": "Dekarboksilazalar: CO₂ ni substratdan ajratadi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-vodorod-ionlanadi",
-   "termUz": "Vodorod ionlanadi",
-   "original": null,
-   "contextUz": "Mitoxondriyada böladi: Vodorod ionlanadi: Juft H dan biri darhol H⁺ böladi, ikkinçisi NAD⁺ bilan NADH hosil qiladi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-elektron-tashish-zanjiri",
-   "termUz": "Elektron taşiş zanjiri",
-   "original": null,
-   "contextUz": "Elektron taşiş zanjiri: Elektronlar mitoxondriya içki membranasidagi akseptorlar zanjiriga ötadi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-sitoxrom-a3-sitoxrom-oksidaza",
-   "termUz": "Sitoxrom A3 (sitoxrom oksidaza)",
-   "original": null,
-   "contextUz": "Sitoxrom A3 (sitoxrom oksidaza) 2 elektron berib kislorodni ionli kislorodga qaytaradi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-h-nasosi",
-   "termUz": "H⁺ nasosi",
-   "original": null,
-   "contextUz": "H⁺ nasosi: Zanjirda ajralgan energiya H⁺ ni matritsadan içki va taşqi membranalar orasidagi taşqi kameraga haydaydi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-atp-sintetaza",
-   "termUz": "ATP sintetaza",
-   "original": null,
-   "contextUz": "ATP sintetaza: Içki membranadan ötib, matritsaga tugmasimon boşi bilan çiqib turgan katta ATPaza oqsili.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-sof-2",
-   "termUz": "sof 2",
-   "original": null,
-   "contextUz": "Glikoliz: 4 ATP hosil böladi, 2 sarflanadi, sof 2.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-2-atp",
-   "termUz": "2 ATP",
-   "original": null,
-   "contextUz": "Krebs sikli: har aylanişda 1, bir glyukozaga 2 aylaniş, 2 ATP.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-30-atp",
-   "termUz": "30 ATP",
-   "original": null,
-   "contextUz": "24 H dan 20 tasi töliq xemiosmotik zanjirda: har 2 H ga 3 ATP, 30 ATP.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-4-atp",
-   "termUz": "4 ATP",
-   "original": null,
-   "contextUz": "Qolgan 4 H zanjirga birinçi bosqiçdan keyin kiradi: har 2 H ga 2 ATP, 4 ATP.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-jami-maksimal-38-atp",
-   "termUz": "Jami maksimal 38 ATP.",
-   "original": null,
-   "contextUz": "Jami maksimal 38 ATP. ATP da 456 000 kal saqlanadi, umumiy energiya 686 000 kal.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-66",
-   "termUz": "66%",
-   "original": null,
-   "contextUz": "Maksimal samaradorlik 66%, qolgan 34% issiqlik.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-fosfofruktokinaza",
-   "termUz": "Fosfofruktokinaza",
-   "original": "fruktoza-1,6-difosfat hosil qiluvchi ferment",
-   "contextUz": "Fosfofruktokinaza (fruktoza-1,6-difosfat hosil qiluvçi ferment): Ortiqça ATP uni tormozlaydi, glikoliz va uglevod metabolizmi sekinlaşadi yoki töxtaydi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-sitrat",
-   "termUz": "Sitrat",
-   "original": null,
-   "contextUz": "Sitrat ortiqça bölsa ham fosfofruktokinazani kuçli tormozlaydi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-laktat-hosil-bolishi",
-   "termUz": "Laktat hosil bölişi",
-   "original": null,
-   "contextUz": "Laktat hosil bölişi:",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-kislorod-qaytganda",
-   "termUz": "Kislorod qaytganda",
-   "original": null,
-   "contextUz": "Kislorod qaytganda:",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-yurak-mushagi",
-   "termUz": "Yurak muşagi",
-   "original": null,
-   "contextUz": "Yurak muşagi laktatni piruvatga aylantirib energiya uçun yaxşi işlatadi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "nicotinamide adenine dinucleotide",
+   "contextUz": "Niatsin hosilasi, vodorod taşuvçi koferment."
   },
   {
    "id": "ch68-t-nadp",
    "termUz": "NADP⁺",
-   "original": null,
-   "contextUz": "NADP⁺: vodorod NAD⁺ ga emas, NADP⁺ ga (qöşimça fosfat radikali bor) birikadi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "nicotinamide adenine dinucleotide phosphate",
+   "contextUz": "Qöşimça fosfatli vodorod taşuvçi; NADPH yoğ sintezida kerak."
   },
   {
-   "id": "ch68-t-boshqarish",
-   "termUz": "Boşqariş",
-   "original": null,
-   "contextUz": "Boşqariş:",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch68-t-oksidlovc-i-fosforillanis",
+   "termUz": "oksidlovçi fosforillaniş",
+   "original": "oxidative phosphorylation",
+   "contextUz": "Vodorod oksidlanişi energiyasi bilan ATP hosil bölişi."
   },
   {
-   "id": "ch68-t-acth-va-glyukokortikoidlar",
-   "termUz": "ACTH va glyukokortikoidlar",
-   "original": null,
-   "contextUz": "ACTH va glyukokortikoidlar: Uglevod yetişmaganda adenogipofiz (sababi töliq aniq emas) köproq ACTH ajratadi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch68-t-xemiosmotik-mexanizm",
+   "termUz": "xemiosmotik mexanizm",
+   "original": "chemiosmotic mechanism",
+   "contextUz": "H⁺ gradienti orqali ATP sintezi."
+  },
+  {
+   "id": "ch68-t-elektron-tas-is-zanjiri",
+   "termUz": "elektron taşiş zanjiri",
+   "original": "electron transport chain",
+   "contextUz": "Içki membranadagi elektron qabul qiluvçilar ketma-ketligi."
+  },
+  {
+   "id": "ch68-t-sitoxromoksidaza",
+   "termUz": "sitoxromoksidaza",
+   "original": "cytochrome oxidase",
+   "contextUz": "Elektronni kislorodga beruvçi oxirgi ferment (sitoxrom a₃)."
+  },
+  {
+   "id": "ch68-t-ubixinon",
+   "termUz": "ubixinon",
+   "original": "ubiquinone",
+   "contextUz": "Zanjirda elektron taşuvçi kiçik molekula (Q)."
+  },
+  {
+   "id": "ch68-t-atp-sintaza",
+   "termUz": "ATP sintaza",
+   "original": "ATP synthase",
+   "contextUz": "H⁺ oqimi energiyasi bilan ADP dan ATP yasovçi oqsil."
+  },
+  {
+   "id": "ch68-t-proton-sizis-i",
+   "termUz": "proton sizişi",
+   "original": "proton leak",
+   "contextUz": "H⁺ ning ATP sintazani çetlab matriksga qaytişi."
+  },
+  {
+   "id": "ch68-t-moki-tizimi",
+   "termUz": "moki tizimi",
+   "original": "shuttle",
+   "contextUz": "Sitoplazma NADH vodorodini mitoxondriyaga ötkazuvçi tizim."
+  },
+  {
+   "id": "ch68-t-anaerob-glikoliz",
+   "termUz": "anaerob glikoliz",
+   "original": "anaerobic glycolysis",
+   "contextUz": "Kislorodsiz glikoliz, oxirgi mahsuloti sut kislota."
+  },
+  {
+   "id": "ch68-t-sut-kislota-laktat",
+   "termUz": "sut kislota (laktat)",
+   "original": "lactic acid (lactate)",
+   "contextUz": "Piruvat va NADH dan hosil böladigan mahsulot."
+  },
+  {
+   "id": "ch68-t-massalar-ta-siri-qonuni",
+   "termUz": "massalar ta’siri qonuni",
+   "original": "law of mass action",
+   "contextUz": "Mahsulot töplansa reaksiya sekinlaşadi degan qoida."
+  },
+  {
+   "id": "ch68-t-kori-sikli",
+   "termUz": "Kori sikli",
+   "original": "Cori cycle",
+   "contextUz": "Laktatning jigarda glyukozaga aylanib, muşakka qaytişi."
+  },
+  {
+   "id": "ch68-t-pentozofosfat-yo-li",
+   "termUz": "pentozofosfat yöli",
+   "original": "pentose phosphate pathway",
+   "contextUz": "NADPH va pentozalar beruvçi glyukoza parçalaniş yöli."
+  },
+  {
+   "id": "ch68-t-glyukoneogenez",
+   "termUz": "glyukoneogenez",
+   "original": "gluconeogenesis",
+   "contextUz": "Uglevod bölmagan moddalardan glyukoza hosil bölişi."
+  },
+  {
+   "id": "ch68-t-deaminlanis",
+   "termUz": "deaminlaniş",
+   "original": "deamination",
+   "contextUz": "Aminokislotadan amin guruhini ajratiş."
   },
   {
    "id": "ch68-t-kortizol",
    "termUz": "kortizol",
-   "original": null,
-   "contextUz": "ACTH buyrak usti pöstloğidan glyukokortikoidlar, ayniqsa kortizol ajratadi.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch68-t-90-mg-dl",
-   "termUz": "90 mg/dl",
-   "original": null,
-   "contextUz": "3–4 soat ovqat yemagan odamda taxminan 90 mg/dl.",
-   "lessonId": "ch68",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "cortisol",
+   "contextUz": "Oqsilni safarbar qilib glyukoneogenezni kuçaytiruvçi gormon."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 797,
-   "printedPage": "792",
-   "text": "“Free Energy.” The amount of energy liberated by complete oxidation of a food is called the free energy of food oxidation and is generally represented by the symbol ΔG. Free energy is usually expressed in terms of calories per mole of substance"
-  },
-  {
-   "pdfPage": 797,
-   "printedPage": "792",
-   "text": "For this reason, ATP has been called the “energy currency” of the body, and it can be gained and spent repeatedly"
-  },
-  {
-   "pdfPage": 801,
-   "printedPage": "796",
-   "text": "UNIT XIII 2CH3 COOH + 2CoA O H2O HC COOH (cis-Aconitic acid) H2O H2C COOH HC COOH HOC COOH H (Isocitric acid) 2H Citric Acid Cycle (Krebs Cycle) H2C COOH The next stage in the degradation of the glucose molecule is called the citric acid cycle (also called the tricarboxylic acid cycle or the Krebs cycle in honor of Hans Krebs for his discovery of this cycle)"
-  },
-  {
-   "pdfPage": 802,
-   "printedPage": "797",
-   "text": "During this sequence of oxidative reactions, tremendous quantities of energy are released to form ATP. Formation of ATP in this manner is called oxidative phosphorylation, which occurs entirely in the mitochondria by a highly specialized process called the chemiosmotic mechanism"
-  },
-  {
-   "pdfPage": 803,
-   "printedPage": "798",
-   "text": "Each electron is shuttled from one of these acceptors to the next until it finally reaches cytochrome A3, which is called cytochrome oxidase because it is capable of giving up 2 electrons and thus reducing elemental oxygen to form ionic oxygen, which then combines with hydrogen ions to form water"
-  },
-  {
-   "pdfPage": 804,
-   "printedPage": "799",
-   "text": "Nevertheless, this release of glycolytic energy to the cells, which is called anaerobic energy, can be a lifesaving measure for up to a few minutes when oxygen becomes unavailable"
-  },
-  {
-   "pdfPage": 804,
-   "printedPage": "799",
-   "text": "A second important mechanism for breakdown and oxidation of glucose is called the pentose phosphate pathway (or phosphogluconate pathway), which is responsible for as much as 30% of the glucose breakdown in the liver and even more than this in fat cells"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 797,
-   "printedPage": "792",
-   "text": "For example, the amount of free energy liberated by complete oxidation of 1 mole (180 grams) of glucose is 686,000 calories"
-  },
-  {
-   "pdfPage": 797,
-   "printedPage": "792",
-   "text": "The last two phosphate radicals are connected with the remainder of the molecule by high-energy bonds, which are indicated by the symbol ∼. The amount of free energy in each of these high- energy bonds per mole of ATP is about 7300 calories under standard conditions and about 12,000 calories under the usual conditions of temperature and concentrations of the reactants in the body"
-  },
-  {
-   "pdfPage": 797,
-   "printedPage": "792",
-   "text": "Therefore, in the body, removal of each of the last two phosphate radicals liberates about 12,000 calories of energy"
-  },
-  {
-   "pdfPage": 798,
-   "printedPage": "793",
-   "text": "Normally, 90% or more of all the carbohydrates utilized by the body are for this purpose"
-  },
-  {
-   "pdfPage": 798,
-   "printedPage": "793",
-   "text": "Galactose-1-phosphate Uridine diphosphate galactose Uridine diphosphate glucose Glycogen Glucose-1-phosphate Glucose Fructose ATP ATP Glucose-6-phosphate Fructose-6-phosphate Central Role of Glucose in Carbohydrate Metabolism As explained in Chapter 66, the final products of carbohydrate digestion in the alimentary tract are almost entirely glucose, fructose, and galactose—with glucose representing, on average, about 80% of these products"
-  },
-  {
-   "pdfPage": 798,
-   "printedPage": "793",
-   "text": "Once again, it should be emphasized that more than 95% of all the monosaccharides that circulate in the blood are normally the final conversion product, glucose"
-  },
-  {
-   "pdfPage": 799,
-   "printedPage": "794",
-   "text": "Almost all cells of the body are capable of storing at least some glycogen, but certain cells can store large amounts, especially liver cells, which can store up to 5% to 8% of their weight as glycogen, and muscle cells, which can store up to 1% to 3% glycogen"
-  },
-  {
-   "pdfPage": 799,
-   "printedPage": "794",
-   "text": "The glycogen molecules can be polymerized to almost any molecular weight, with the average molecular weight being 5 million or greater; most of the glycogen precipitates in the form of solid granules"
-  },
-  {
-   "pdfPage": 800,
-   "printedPage": "795",
-   "text": "Glucose ATP Fructose-6-phosphate ATP Release of Energy From Glucose by the Glycolytic Pathway Because complete oxidation of 1 gram-mole of glucose releases 686,000 calories of energy and only 12,000 calories of energy are required to form 1 gram-mole of ATP, energy would be wasted if glucose were decomposed all at once into water and carbon dioxide while forming only a single ATP molecule"
-  },
-  {
-   "pdfPage": 800,
-   "printedPage": "795",
-   "text": "However, between the 1,3-diphosphoglyceric acid and the 3-phosphoglyceric acid stages, and again between the phosphoenolpyruvic acid and the pyruvic acid stages, the packets of energy released are greater than 12,000 calories per mole, the amount required to form ATP, and the reactions are coupled in such a way that ATP is formed"
-  },
-  {
-   "pdfPage": 800,
-   "printedPage": "795",
-   "text": "This amounts to 24,000 calories of energy that becomes transferred to ATP, but during glycolysis, a total of 56,000 calories of energy were lost from the original glucose, giving an overall efficiency for ATP formation of only 43%"
-  },
-  {
-   "pdfPage": 800,
-   "printedPage": "795",
-   "text": "The remaining 57% of the energy is lost in the form of heat"
-  },
-  {
-   "pdfPage": 802,
-   "printedPage": "797",
-   "text": "Instead, almost 90% of the total ATP created through glucose metabolism is formed during subsequent oxidation of the hydrogen atoms that were released at early stages of glucose degradation"
-  },
-  {
-   "pdfPage": 803,
-   "printedPage": "798",
-   "text": "Thus, 456,000 calories of energy can be stored in the form of ATP, whereas 686,000 calories are released during the complete oxidation of each gram-molecule of glucose"
-  },
-  {
-   "pdfPage": 803,
-   "printedPage": "798",
-   "text": "This outcome represents an overall maximum efficiency of energy transfer of 66%"
-  },
-  {
-   "pdfPage": 803,
-   "printedPage": "798",
-   "text": "The remaining 34% of the energy becomes heat and, therefore, cannot be used by the cells to perform specific functions"
-  },
-  {
-   "pdfPage": 804,
-   "printedPage": "799",
-   "text": "This process is extremely wasteful of glucose because only 24,000 calories of energy are used to form ATP for each molecule of glucose metabolized, which represents only a little over 3% of the total energy in the glucose molecule"
-  },
-  {
-   "pdfPage": 804,
-   "printedPage": "799",
-   "text": "When a person begins to breathe oxygen again after a period of anaerobic metabolism, the lactic acid is rapidly reconverted to pyruvic acid and NADH plus H+. Large portions of these substances are immediately oxidized to form large quantities of ATP. This excess ATP then causes as much as 75% of the remaining excess pyruvic acid to be converted back into glucose"
-  },
-  {
-   "pdfPage": 804,
-   "printedPage": "799",
-   "text": "A second important mechanism for breakdown and oxidation of glucose is called the pentose phosphate pathway (or phosphogluconate pathway), which is responsible for as much as 30% of the glucose breakdown in the liver and even more than this in fat cells"
-  },
-  {
-   "pdfPage": 805,
-   "printedPage": "800",
-   "text": "Approximately 25% of the liver’s glucose production during fasting is from gluconeogenesis, helping to provide a steady supply of glucose to the brain"
-  },
-  {
-   "pdfPage": 805,
-   "printedPage": "800",
-   "text": "About 60% of the amino acids in the body proteins can be converted easily into carbohydrates; the remaining 40% have chemical configurations that make this conversion difficult or impossible"
-  },
-  {
-   "pdfPage": 805,
-   "printedPage": "800",
-   "text": "Glucose is preferentially stored as glycogen until the cells have stored as much glycogen as they can—an amount sufficient to supply the energy needs of the body for only 12 to 24 hours"
-  },
-  {
-   "pdfPage": 806,
-   "printedPage": "801",
-   "text": "Blood Glucose The normal blood glucose concentration in a person who has not eaten a meal within the past 3 to 4 hours is about 90 mg/dl"
-  },
-  {
-   "pdfPage": 806,
-   "printedPage": "801",
-   "text": "After a meal containing large amounts of carbohydrates, this level seldom rises above 140 mg/dl unless the person has diabetes mellitus, which is discussed in Chapter 79"
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-68-01",
-  "gh14-fig-68-02",
-  "gh14-fig-68-03",
-  "gh14-fig-68-04",
-  "gh14-fig-68-05",
-  "gh14-fig-68-06",
-  "gh14-fig-68-07",
-  "gh14-fig-68-08"
+  "r-ch68-01",
+  "r-ch68-02",
+  "r-ch68-03",
+  "r-ch68-04",
+  "r-ch68-05",
+  "r-ch68-06",
+  "r-ch68-07",
+  "r-ch68-08",
+  "r-ch68-09",
+  "r-ch68-10",
+  "r-ch68-11",
+  "r-ch68-12"
  ],
- "estMinutes": 31,
+ "estMinutes": 20,
  "counts": {
-  "figures": 8,
-  "figuresIncluded": 8,
-  "terms": 43,
-  "words": 6282,
-  "unplacedInSummary": 8
+  "figures": 12,
+  "figuresIncluded": 12,
+  "terms": 41,
+  "words": 3682,
+  "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T13:59:02+00:00"
+ "importedAt": "2026-11-14T13:59:02+00:00",
+ "own": true
 }

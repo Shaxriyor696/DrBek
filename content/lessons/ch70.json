@@ -4,24 +4,16 @@
  "order": 3,
  "titleUz": "Oqsillar almaşinuvi",
  "titleOriginal": "Protein Metabolism",
- "subtitle": "*Protein Metabolism* — XIII bo‘lim (Metabolizm va harorat boshqaruvi), PDF 819–824",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (70), Boron (58), Netter (25–26)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 70,
   "unit": "XIII",
-  "pdfPages": [
-   819,
-   824
-  ],
-  "printedPages": [
-   814,
-   819
-  ],
-  "notesFile": "guyton-notes/ch70-protein-metabolism.md",
-  "summaryFile": "guyton-notes/summaries/ch70.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (70), Boron (58), Netter (25–26)"
  },
  "pdfPages": [
   819,
@@ -31,1184 +23,1471 @@
   814,
   819
  ],
- "outline": [],
+ "outline": [
+  {
+   "level": 2,
+   "title": "Kiriş",
+   "id": "ch70-kiris"
+  },
+  {
+   "level": 2,
+   "title": "Aminokislota va peptid boği",
+   "id": "ch70-aminokislota-va-peptid-bog-i"
+  },
+  {
+   "level": 2,
+   "title": "Qondagi aminokislotalar",
+   "id": "ch70-qondagi-aminokislotalar"
+  },
+  {
+   "level": 3,
+   "title": "Qança va qanday şaklda?",
+   "id": "ch70-qanc-a-va-qanday-s-aklda"
+  },
+  {
+   "level": 3,
+   "title": "Ovqatdan keyin nima böladi?",
+   "id": "ch70-ovqatdan-keyin-nima-bo-ladi"
+  },
+  {
+   "level": 3,
+   "title": "Hujayraga kiriş",
+   "id": "ch70-hujayraga-kiris"
+  },
+  {
+   "level": 3,
+   "title": "Buyrak bösaği",
+   "id": "ch70-buyrak-bo-sag-i"
+  },
+  {
+   "level": 2,
+   "title": "Aminokislotalar qayerda saqlanadi?",
+   "id": "ch70-aminokislotalar-qayerda-saqlanadi"
+  },
+  {
+   "level": 3,
+   "title": "Erkin emas — oqsil şaklida",
+   "id": "ch70-erkin-emas-oqsil-s-aklida"
+  },
+  {
+   "level": 3,
+   "title": "Qaytar almaşinuv",
+   "id": "ch70-qaytar-almas-inuv"
+  },
+  {
+   "level": 3,
+   "title": "Saqlaşning yuqori çegarasi",
+   "id": "ch70-saqlas-ning-yuqori-c-egarasi"
+  },
+  {
+   "level": 2,
+   "title": "Plazma oqsillari",
+   "id": "ch70-plazma-oqsillari"
+  },
+  {
+   "level": 3,
+   "title": "Jigarning \"zaxira quvvati\"",
+   "id": "ch70-jigarning-zaxira-quvvati"
+  },
+  {
+   "level": 3,
+   "title": "Plazma oqsillari — tez işlatiladigan zaxira",
+   "id": "ch70-plazma-oqsillari-tez-is-latiladigan-zaxira"
+  },
+  {
+   "level": 3,
+   "title": "Uç tomonlama muvozanat",
+   "id": "ch70-uc-tomonlama-muvozanat"
+  },
+  {
+   "level": 2,
+   "title": "Almaştirib bölmaydigan va almaştirsa böladigan aminokislotalar",
+   "id": "ch70-almas-tirib-bo-lmaydigan-va-almas-tirsa-bo-ladigan-aminokisl"
+  },
+  {
+   "level": 3,
+   "title": "Transaminlaniş",
+   "id": "ch70-transaminlanis"
+  },
+  {
+   "level": 2,
+   "title": "Aminokislotalarning parçalanişi",
+   "id": "ch70-aminokislotalarning-parc-alanis-i"
+  },
+  {
+   "level": 3,
+   "title": "Deaminlaniş",
+   "id": "ch70-deaminlanis"
+  },
+  {
+   "level": 3,
+   "title": "Moçevina hosil bölişi",
+   "id": "ch70-moc-evina-hosil-bo-lis-i"
+  },
+  {
+   "level": 3,
+   "title": "Deaminlangan aminokislotaning taqdiri",
+   "id": "ch70-deaminlangan-aminokislotaning-taqdiri"
+  },
+  {
+   "level": 2,
+   "title": "Oqsilga kunlik ehtiyoj",
+   "id": "ch70-oqsilga-kunlik-ehtiyoj"
+  },
+  {
+   "level": 3,
+   "title": "Majburiy oqsil yöqotişi",
+   "id": "ch70-majburiy-oqsil-yo-qotis-i"
+  },
+  {
+   "level": 3,
+   "title": "Töliq va töliq bölmagan oqsil",
+   "id": "ch70-to-liq-va-to-liq-bo-lmagan-oqsil"
+  },
+  {
+   "level": 3,
+   "title": "Oçlikda oqsil",
+   "id": "ch70-oc-likda-oqsil"
+  },
+  {
+   "level": 2,
+   "title": "Oqsil almaşinuvining gormonal boşqaruvi",
+   "id": "ch70-oqsil-almas-inuvining-gormonal-bos-qaruvi"
+  },
+  {
+   "level": 2,
+   "title": "Bir misolda butun bölim",
+   "id": "ch70-bir-misolda-butun-bo-lim"
+  }
+ ],
  "objectives": [
-  "Oqsillarning asosiy xossalari",
-  "Aminokislotalarni tashish va saqlash",
-  "Plazma oqsillari",
-  "Almashinmaydigan va almashinadigan aminokislotalar",
-  "Oqsillardan energiya uchun foydalanish",
-  "Majburiy oqsil parchalanishi",
-  "Oqsil almashinuvining gormonal boshqaruvi"
+  "Aminokislota tuzilişini, peptid boğini va oqsil zanjiri qanday yiğilişini tuşuntiriş",
+  "Qondagi aminokislotalar miqdori, ularning hujayraga kirişi va buyrakda qayta sörilişini tasvirlaş",
+  "Hujayra oqsillari, plazma aminokislotalari va plazma oqsillari orasidagi qaytar almaşinuvni izohlaş",
+  "Albumin, globulin va fibrinogenning vazifasi va hosil böliş joyini sanab beriş",
+  "Almaştirib bölmaydigan va almaştirsa böladigan aminokislotalarni farqlaş, transaminlaniş va B₆ vitaminining ahamiyatini tuşuntiriş",
+  "Deaminlaniş, moçevina hosil bölişi va deaminlangan aminokislotalar taqdirini tasvirlaş",
+  "Majburiy oqsil yöqotişi, töliq va töliq bölmagan oqsil, oçlikdagi oqsil sarfini izohlaş",
+  "Gormonlarning oqsil almaşinuviga ta’sirini soliştiriş"
  ],
  "blocks": {
   "simple": [
    {
     "type": "heading",
     "level": 2,
-    "text": "Asosiy ğoya",
-    "id": "ch70-s-0-asosiy-goya",
-    "bid": "ch70-u0"
-   },
-   {
-    "type": "paragraph",
-    "text": "Tana quruq moddasining taxminan 3/4 qismi oqsillardir (struktura oqsillari, fermentlar, nukleoproteinlar, O2 taşuvçilar, muşak qisqaruvçi oqsillari). Aminokislotalar qon, hujayra oqsillari va plazma oqsillari örtasida doimiy, qaytar muvozanatda almaşinadi. Hujayralar tölgaç, ortiqça aminokislotalar jigarda dezaminlanadi, azot moçevina körinişida çiqariladi, uglerod skeleti esa energiya, glyukoza yoki yoğga aylanadi.",
-    "bid": "ch70-u1"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Oqsillarning asosiy xossalari",
-    "id": "ch70-s-2-oqsillarning-asosiy-xossalari",
-    "bid": "ch70-u2"
+    "text": "Aminokislota va oqsil",
+    "id": "ch70-aminokislota-va-oqsil",
+    "bid": "ch70-s0"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Oqsillarda 20 ta aminokislota bor. Har birida kislotali guruh (–COOH) va azot (odatda –NH2 amino guruh) böladi.",
+      "text": "20 xil aminokislota; har birida –NH₂ va –COOH, farq — yon zanjir R da.",
       "depth": 0
      },
      {
-      "text": "**Peptid boği:** bir aminokislotaning amino azoti boşqasining karboksil uglerodi bilan boğlanadi, H+ va OH− suv hosil qiladi. Zanjir uçlarida yana amino va karboksil guruh qoladi, şuning uçun zanjir uzayaveradi.",
+      "text": "Peptid boği: –COOH + –NH₂ → –CO–NH– + H₂O. Örtaça oqsil ≈400 aminokislota.",
       "depth": 0
      },
      {
-      "text": "Eng kiçik oqsil odatda >20 aminokislota, örtaça ~400 ta; ba’zilari minglab.",
-      "depth": 0
-     },
-     {
-      "text": "Bir neçta peptid zanjirlari CO va NH guruhlari örtasidagi vodorod boğlari bilan birikadi; zanjirlar spiral yoki boşqa şaklda buklanadi.",
+      "text": "Tana quruq moddasining ≈3/4 qismi — oqsil.",
       "depth": 0
      }
     ],
-    "bid": "ch70-u3"
+    "bid": "ch70-s1"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-01",
+    "bid": "ch70-s2"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Aminokislotalarni taşiş va saqlaş",
-    "id": "ch70-s-4-aminokislotalarni-tashish-va-saqlash",
-    "bid": "ch70-u4"
+    "text": "Qon va hujayra",
+    "id": "ch70-qon-va-hujayra",
+    "bid": "ch70-s3"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Qondagi aminokislotalar:** 35–65 mg/dl (har biriga örtaça ~2 mg/dl). Kuçli kislota bölgani uçun asosan ionlaşgan holda böladi va qondagi manfiy ionlarning 2–3 mEq ini taşkil qiladi.",
+      "text": "Qonda aminokislota 35–65 mg/dl; ovqatdan keyin atigi bir neça mg/dl ga oşadi.",
       "depth": 0
      },
      {
-      "text": "Oşqozon-içakdan deyarli faqat aminokislotalar söriladi (polipeptid yoki butun oqsil kamdan-kam). Ovqatdan keyin qondagi daraja atigi bir neça mg/dl ga oşadi, çunki: (1) hazm/söriliş 2–3 soatga çöziladi; (2) qonga tuşgan aminokislotalar 5–10 daqiqada hujayralar, ayniqsa jigar tomonidan olinadi. Şunga qaramay almaşinuv tezligi juda yuqori: soatiga köp gramm oqsil aminokislota şaklida köçadi.",
+      "text": "Ortiqçasi 5–10 daqiqada hujayralarga (ayniqsa jigarga) ketadi.",
       "depth": 0
      },
      {
-      "text": "**Hujayraga kiriş:** molekulalar teşiklardan diffuziya qiliş uçun juda katta, şuning uçun faqat taşuvçilar orqali yengillaşgan yoki faol transport bilan ötadi.",
+      "text": "Hujayraga — faqat taşuvçilar orqali; buyrakda proksimal kanalçada qayta söriladi, bösaqdan oşsa — siydikka.",
       "depth": 0
      },
      {
-      "text": "**Buyrak ostonasi:** glomerulda filtrlangan aminokislotalar proksimal kanalçada ikkilamçi faol transport bilan qayta söriladi. Har bir tur uçun maksimal transport tezligi bor; plazmada juda köpayib ketsa, ortiği siydikka çiqadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Hujayrada saqlaş:** aminokislotalar mRNK va ribosomalar boşqaruvida darhol oqsilga aylanadi, şuning uçun erkin aminokislota konsentratsiyasi past. Köp hujayra oqsillari lizosomal fermentlar bilan tez parçalanib, aminokislotalar qonga qaytişi mumkin. Istisno: yadro xromosoma oqsillari va struktura oqsillari (kollagen, muşak qisqaruvçi oqsillari) bu teskari jarayonda deyarli qatnaşmaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Jigar (katta va maxsus tizimli) tez almaşinadigan oqsillarni köp saqlaydi; buyrak va içak şilliq qavati kamroq.",
-      "depth": 0
-     },
-     {
-      "text": "**Plazma darajasini boşqariş:** plazmadagi aminokislota kamaysa, hujayralardan çiqariladi, şu bilan har bir turning plazma konsentratsiyasi barqaror turadi.",
-      "depth": 0
-     },
-     {
-      "text": "Gormonlar: ösiş gormoni va insulin töqima oqsillarini oşiradi; glyukokortikoidlar plazma aminokislotalarini oşiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Bir töqima oqsilga muhtoj bölsa, qondan oladi, qon esa boşqa hujayralar (ayniqsa jigar) oqsillari parçalanişidan töldiriladi. Saraton hujayralari aminokislotalarni köp iste’mol qiladi va boşqa hujayralar oqsillarini keskin kamaytirib qöyişi mumkin.",
-      "depth": 0
-     },
-     {
-      "text": "**Yuqori çegara:** har bir hujayra turi ma’lum miqdordan ortiq oqsil saqlay olmaydi. Hamma tölgaç, ortiqça aminokislotalar energiya uçun parçalanadi yoki yoğ/glikogenga aylanadi.",
+      "text": "Saqlaş — erkin emas, oqsil şaklida; jigar asosiy \"ombor\". Kuniga ≈400 g oqsil yangilanadi; töqima : plazma oqsili ≈33 : 1.",
       "depth": 0
      }
     ],
-    "bid": "ch70-u5"
+    "bid": "ch70-s4"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-02",
+    "bid": "ch70-s5"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Plazma oqsillari",
-    "id": "ch70-s-6-plazma-oqsillari",
-    "bid": "ch70-u6"
+    "id": "ch70-plazma-oqsillari",
+    "bid": "ch70-s6"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Asosiy turlari: **albumin, globulin, fibrinogen**.",
+      "text": "Albumin — kolloid osmotik bosim; globulinlar — immunitet va taşiş; fibrinogen — qon ivişi.",
       "depth": 0
      },
      {
-      "text": "Albumin — kolloid osmotik bosim, kapillyardan plazma yöqolişini oldini oladi (16-bob).",
-      "depth": 1
-     },
-     {
-      "text": "Globulinlar — fermentativ funksiyalar va tabiiy hamda orttirilgan immunitet (35-bob).",
-      "depth": 1
-     },
-     {
-      "text": "Fibrinogen — qon ivişida fibrin iplariga polimerlanadi (37-bob).",
-      "depth": 1
-     },
-     {
-      "text": "**Hosil bölişi:** deyarli barça albumin va fibrinogen hamda globulinlarning 50–80% jigarda. Qolgani (asosan gamma-globulin, antitelolar) limfoid töqimada.",
+      "text": "Hammasi jigarda, faqat immunoglobulinlar — plazma hujayralarida. Jigar kuniga 30 g gaça hosil qiladi.",
       "depth": 0
      },
      {
-      "text": "Jigar 30 g/kun gaça plazma oqsili işlab çiqara oladi. Oğir kuyişda kuniga bir neça litr plazma yöqolişi, buyrak kasalligida siydik bilan oylab kuniga ~20 g oqsil yöqolişi jigar işlab çiqarişi bilan qoplanadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Jigar sirrozi:** jigar hujayralari fibroz töqimaga almaşadi → plazma oqsillari sintezi kamayadi → kolloid osmotik bosim pasayadi → umumiy şiş (25-bob).",
-      "depth": 0
-     },
-     {
-      "text": "**Aminokislota manbai sifatida:** töqimalar oqsilga muhtoj bölsa, makrofaglar plazma oqsillarini butunligiça pinotsitoz qilib, aminokislotalarga parçalaydi va qonga qaytaradi. Şu tarzda plazma oqsillari labil oqsil zaxirasi vazifasini bajaradi.",
-      "depth": 0
-     },
-     {
-      "text": "**Qaytar muvozanat (70-2-rasm):** plazma oqsillari ↔ plazma aminokislotalari ↔ töqima oqsillari. Radioaktiv izlovçilar böyiça kuniga ~400 g tana oqsili sintezlanib, parçalanadi. Oçlik yoki oğir kasallikda ham töqima/plazma oqsillari nisbati ~33:1 bölib qoladi.",
-      "depth": 0
-     },
-     {
-      "text": "Şuning uçun oğir, ötkir umumiy oqsil yetişmovçiligining eng samarali davolaridan biri — plazma oqsilini vena içiga quyiş. Bir neça kun yoki soat içida uning aminokislotalari hujayralarga tarqaladi.",
+      "text": "Makrofaglar plazma oqsilini yutib, aminokislotaga parçalaydi — tez işlatiladigan zaxira.",
       "depth": 0
      }
     ],
-    "bid": "ch70-u7"
+    "bid": "ch70-s7"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-03",
+    "bid": "ch70-s8"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Almaşinmaydigan va almaşinadigan aminokislotalar",
-    "id": "ch70-s-8-almashinmaydigan-va-almashinadigan-aminokislotalar",
-    "bid": "ch70-u8"
+    "text": "Sintez va parçalaniş",
+    "id": "ch70-sintez-va-parc-alanis",
+    "bid": "ch70-s9"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "10 tasi tanada sintezlanadi (almaşinadigan), 10 tasi sintezlanmaydi yoki yetarli sintezlanmaydi — **almaşinmaydigan (essential)**, ovqatdan olinişi şart. “Almaşinadigan” degani ular kerak emas degani emas, faqat ratsionda şart emas.",
+      "text": "10 ta almaştirib bölmaydigan, 10 ta almaştirsa böladigan aminokislota.",
       "depth": 0
      },
      {
-      "text": "Almaşinadigan aminokislotalar sintezi tegişli **α-keto kislotalar** hosil bölişiga boğliq. Masalan, glikolizda köp hosil böladigan piruvat — alaninning keto-kislota prekursori.",
+      "text": "Transaminlaniş: glutamat + piruvat ⇄ α-ketoglutarat + alanin; aminotransferaza + B₆.",
       "depth": 0
      },
      {
-      "text": "**Transaminlaniş:** amino guruh α-keto kislotaga ötadi, keto kislorod esa donorga. Masalan glutamat + piruvat → α-ketoglutarat + alanin (70-3-rasm). Amino guruh asparagin, aspartat va glutamindan ham ötişi mumkin.",
+      "text": "Deaminlaniş asosan jigarda; NH₃ → moçevina (faqat jigarda) → buyrak.",
       "depth": 0
      },
      {
-      "text": "**Glutamin** töqimalarda köp va amino guruhlar “ombori” vazifasini bajaradi. Reaksiyalar qaytar.",
-      "depth": 0
-     },
-     {
-      "text": "Transaminlanişni **aminotransferazalar** katalizlaydi. Ular piridoksin (vitamin B6) hosilalari; B6 bölmasa aminokislotalar yomon sintezlanadi va oqsil hosil bölişi buziladi.",
+      "text": "Keto kislota → ATP, glyukoza (18/20), yoğ va ketonlar (19/20).",
       "depth": 0
      }
     ],
-    "bid": "ch70-u9"
+    "bid": "ch70-s10"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-04",
+    "bid": "ch70-s11"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-05",
+    "bid": "ch70-s12"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-06",
+    "bid": "ch70-s13"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Oqsillardan energiya uçun foydalaniş",
-    "id": "ch70-s-10-oqsillardan-energiya-uchun-foydalanish",
-    "bid": "ch70-u10"
+    "text": "Ehtiyoj va boşqaruv",
+    "id": "ch70-ehtiyoj-va-bos-qaruv",
+    "bid": "ch70-s14"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Hujayralar tölgaç, ortiqça aminokislotalar energiya uçun parçalanadi yoki asosan yoğ, ikkinçi navbatda glikogen sifatida saqlanadi. Bu deyarli faqat jigarda böladi va dezaminlanişdan boşlanadi.",
+      "text": "Majburiy yöqotiş 20–30 g/kun; tavsiya 60–75 g/kun.",
       "depth": 0
      },
      {
-      "text": "**Dezaminlaniş** asosan transaminlaniş orqali: aminokislota + α-ketoglutarat → α-keto kislota + glutamat. Glutamat amino guruhni boşqa moddaga beradi yoki NH3 körinişida çiqaradi (NAD+ → NADH) va yana α-ketoglutaratga aylanadi, sikl takrorlanadi. Ortiqça aminokislotalar aminotransferazalarning köp miqdorda faollaşişini qözğatadi.",
+      "text": "Töliq bölmagan oqsilda bir aminokislota kam — qolganlari yoqilğiga ketadi.",
       "depth": 0
      },
      {
-      "text": "**Moçevina hosil bölişi (jigar):** 2NH3 + CO2 → moçevina + H2O. Bosqiçlari: ornitin + CO2 + NH3 → sitrullin; + NH3 → arginin; arginaza ta’sirida + H2O → moçevina + ornitin. Moçevina tana suyuqliklariga diffuziya qilib, buyrak orqali çiqariladi.",
+      "text": "Uglevod va yoğ — oqsilni tejovçilar; oçlik oxirida oqsil sarfi 125 g/kun gaça.",
       "depth": 0
      },
      {
-      "text": "Deyarli barça moçevina jigarda hosil böladi. Jigar bölmasa yoki oğir jigar kasalligida ammiak qonda töplanadi; u ayniqsa miya uçun juda zaharli va **jigar komasiga** olib kelişi mumkin.",
-      "depth": 0
-     },
-     {
-      "text": "**Dezaminlangan aminokislotalarning oksidlanişi:** keto kislota limon kislota sikliga kira oladigan moddaga aylanadi va asetil-KoA kabi energiya uçun parçalanadi. 1 g oqsildan hosil böladigan ATF 1 g glyukozadan biroz kamroq.",
-      "depth": 0
-     },
-     {
-      "text": "**Glyukoneogenez va ketogenez:** masalan, dezaminlangan alanin = piruvat; u glyukoza/glikogenga yoki asetil-KoA orqali yoğ kislotalariga aylanişi mumkin; ikki asetil-KoA asetoasetatni (keton tana) hosil qiladi. 20 dezaminlangan aminokislotadan 18 tasi glyukozaga, 19 tasi yoğ kislotalariga aylana oladi.",
+      "text": "Oşiradi: ösiş gormoni, insulin, testosteron (30–50 %), estrogen (kuçsiz). Glyukokortikoid — töqimada kamaytiradi, jigarda oşiradi. Tiroksin — ikki tomonga tezlaştiradi.",
       "depth": 0
      }
     ],
-    "bid": "ch70-u11"
+    "bid": "ch70-s15"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-07",
+    "bid": "ch70-s16"
+   }
+  ],
+  "full": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kiriş",
+    "id": "ch70-kiris",
+    "bid": "ch70-o0"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tanadagi quruq moddalarning (suvsiz qismining) taxminan **tördan uç qismi oqsil**. Muşakning qisqaruvçi iplari, fermentlar, gemoglobin, kollagen, antitelolar, membrana taşuvçilari, gormon retseptorlari — hammasi oqsil. Yoğ asosan \"yoqilği ombori\", uglevod \"tez yoqilği\" bölsa, oqsil — tananing **qurilişi va işçi kuçi**.",
+    "bid": "ch70-o1"
+   },
+   {
+    "type": "paragraph",
+    "text": "Şuning uçun oqsil almaşinuvining asosiy savollari boşqaça: oqsil qanday yiğiladi, qayerda saqlanadi, ortiqçasi nima böladi, tana uni qança vaqt tejay oladi va qaysi gormonlar bu muvozanatni boşqaradi. Bu bölimda şu savollarga ketma-ket javob beramiz.",
+    "bid": "ch70-o2"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Majburiy oqsil parçalanişi",
-    "id": "ch70-s-12-majburiy-oqsil-parchalanishi",
-    "bid": "ch70-u12"
+    "text": "Aminokislota va peptid boği",
+    "id": "ch70-aminokislota-va-peptid-bog-i",
+    "bid": "ch70-o3"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hamma oqsillar **aminokislotalardan** yiğilgan. Tana oqsillarida sezilarli miqdorda **20 xil** aminokislota uçraydi. Ularning hammasida ikkita umumiy belgi bor:",
+    "bid": "ch70-o4"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Oqsil yemagan odamda ham kuniga 20–30 g tana oqsili parçalanib oksidlanadi (**majburiy yöqotiş**). Şuning uçun kamida 20–30 g/kun oqsil kerak (muşak massasi, faollik, yoşga boğliq); xavfsizlik uçun odatda 60–75 g tavsiya etiladi.",
+      "text": "**karboksil guruhi (–COOH)** — molekulaga kislotalik xossasini beradi;",
       "depth": 0
      },
      {
-      "text": "Ratsion oqsilidagi aminokislotalar nisbati tana töqimalarinikiga yaqin bölişi kerak. Bitta almaşinmaydigan aminokislota kam bölsa, qolganlari ham işlatilmaydi, çunki hujayra oqsilni yo töliq sintezlaydi, yo umuman sintezlamaydi (3-bob). Işlatilmagan aminokislotalar dezaminlanib, oksidlanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Nisbati boşqaça oqsil **töliq bölmagan (partial/incomplete) oqsil** deyiladi va töliq oqsildan kam qimmatli.",
-      "depth": 0
-     },
-     {
-      "text": "**Oçlik:** majburiy 20–30 g dan taşqari, uglevod va yoğ mavjud ekan, energiya deyarli faqat ulardan olinadi. Bir neça hafta oçlikdan söng zaxiralar tugay boşlaganda, aminokislotalar tez dezaminlanadi, töqima oqsillari kuniga 125 g gaça parçalanadi va hujayra funksiyalari keskin yomonlaşadi. Şuning uçun uglevod va yoğlar **oqsilni tejovçilar (protein sparers)** deyiladi.",
+      "text": "**amin guruhi (–NH₂)** — azot atomi.",
       "depth": 0
      }
     ],
-    "bid": "ch70-u13"
+    "bid": "ch70-o5"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ikkalasi ham bitta markaziy uglerod atomiga boğlangan. Şu uglerodning qolgan ikki \"qöli\"dan biri vodorodni, ikkinçisi **yon zanjir (R)** ni uşlaydi. Aynan R har aminokislotada boşqa: glitsinda u bitta vodorod, triptofanda esa katta halqali tuzilma. 20 xil \"harf\" faqat R bilan farq qiladi.",
+    "bid": "ch70-o6"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Peptid boği.** Bir aminokislotaning –COOH guruhi ikkinçisining –NH₂ guruhi bilan birikadi. Karboksildan OH⁻, amindan H⁺ ajralib, ular **bir molekula suv** hosil qiladi; qolgan qismlar –CO–NH– boği bilan ulanadi. Muhim jihati: yangi, uzunroq molekulaning bir uçida yana erkin amin, ikkinçi uçida erkin karboksil qoladi. Demak, zanjirni ikki tomondan ham uzaytiriş mumkin — **peptid zanjiri** şunday ösadi.",
+    "bid": "ch70-o7"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-01",
+    "bid": "ch70-o8"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eng kiçik oqsilda ham odatda 20 dan ortiq aminokislota bor, yirik oqsillarda esa minglab. Örtaça oqsil molekulasi **≈400 aminokislotadan** iborat. Ba’zi oqsillar bir neça zanjirdan tuzilgan; zanjirlar bir-biri bilan, köpinça **CO va NH guruhlari orasidagi vodorod boğlari** bilan tutaşadi. Xuddi şu kuçlar bitta zanjirning spiral bölib buralişi va buklanişini ham uşlab turadi.",
+    "bid": "ch70-o9"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Peptid zanjirini munçoqlar şodasiga öxşatiş mumkin. Har munçoq — aminokislota, ip — peptid boği. Lekin şoda stol ustida töğri yotmaydi: munçoqlar orasidagi \"magnitçalar\" (vodorod boğlari) uni spiral va tugunlarga yiğadi. Oqsilning vazifasi aynan şu yiğilgan şaklga boğliq — şakl buzilsa (masalan, isitma juda yuqori bölsa yoki tuxum qaynatilganda), munçoqlar tartibi saqlansa ham oqsil işlamay qoladi.",
+    "bid": "ch70-o10"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Qondagi aminokislotalar",
+    "id": "ch70-qondagi-aminokislotalar",
+    "bid": "ch70-o11"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Qança va qanday şaklda?",
+    "id": "ch70-qanc-a-va-qanday-s-aklda",
+    "bid": "ch70-o12"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qonda erkin aminokislotalar miqdori **35–65 mg/dl**. 20 xilga bölsak, har biriga örtaça ≈2 mg/dl töğri keladi, lekin aslida ba’zilari köp, ba’zilari juda oz. Aminokislotalar nisbatan kuçli kislotalar bölgani uçun qonda asosan **ionlaşgan** holda yuradi va plazmadagi manfiy ionlarning taxminan **2–3 mEkv/l** ini taşkil qiladi. Qaysi aminokislota qança bölişi qisman yeyilgan oqsil turiga, qisman hujayralarning tanlab sintez qilişiga boğliq.",
+    "bid": "ch70-o13"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ovqatdan keyin nima böladi?",
+    "id": "ch70-ovqatdan-keyin-nima-bo-ladi",
+    "bid": "ch70-o14"
+   },
+   {
+    "type": "paragraph",
+    "text": "Içakdan qonga deyarli faqat **yakka aminokislotalar** ötadi; butun oqsil yoki uzun peptidlar juda kamdan-kam söriladi. Oqsilli ovqatdan keyin ham qondagi aminokislotalar atigi **bir neça mg/dl** ga oşadi. Buning ikki sababi bor:",
+    "bid": "ch70-o15"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Oqsil hazmi va sörilişi **2–3 soatga** çöziladi — qonga bir vaqtda oz-ozdan tuşadi.",
+      "depth": 0
+     },
+     {
+      "text": "Qonga tuşgan ortiqça aminokislotalar **5–10 daqiqada** hujayralarga, ayniqsa **jigarga**, sörib olinadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch70-o16"
+   },
+   {
+    "type": "paragraph",
+    "text": "Natijada qon va töqima suyuqligida aminokislotalar deyarli heç qaçon töplanib qolmaydi. Lekin aylaniş tezligi juda katta: har soatda aminokislota şaklida tananing bir joyidan ikkinçisiga **bir neça gramm** oqsil \"köçadi\".",
+    "bid": "ch70-o17"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Qondagi aminokislotalarni vokzaldagi yölovçilarga öxşatiş mumkin. Vokzal hamişa deyarli bir xil töla emas — poyezd kelişi bilan yölovçilar tezda şaharga tarqaladi. Kun davomida minglab odam ötsa ham, perronda har doim oz odam turadi. Aminokislotalar ham qonda \"turib qolmaydi\", tezda hujayralarga ketadi.",
+    "bid": "ch70-o18"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Hujayraga kiriş",
+    "id": "ch70-hujayraga-kiris",
+    "bid": "ch70-o19"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aminokislota molekulalari membrananing suvli teşiklaridan ötiş uçun juda katta. Şuning uçun ular hujayraga faqat **taşuvçi oqsillar** orqali — **yengillaştirilgan diffuziya** yoki **faol taşiş** bilan kiradi va çiqadi. Bu taşuvçilarning köpi Na⁺ gradienti energiyasidan foydalanadi (ikkilamçi faol taşiş).",
+    "bid": "ch70-o20"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Buyrak bösaği",
+    "id": "ch70-buyrak-bo-sag-i",
+    "bid": "ch70-o21"
+   },
+   {
+    "type": "paragraph",
+    "text": "Buyrak koptokçalarida aminokislotalar erkin filtrlanadi, keyin **proksimal kanalçada** ikkilamçi faol taşiş bilan deyarli töliq qayta söriladi. Lekin har taşuvçining **maksimal taşiş tezligi** bor. Agar biror aminokislota plazmada (demak, filtratda ham) haddan taşqari köpayib ketsa, taşuvçilar ulgurmaydi va ortiqçasi **siydikka** çiqadi. Bu glyukozaning buyrak bösağiga öxşaş: bösaqdan oşgan qism siydikda paydo böladi.",
+    "bid": "ch70-o22"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Aminokislotalar qayerda saqlanadi?",
+    "id": "ch70-aminokislotalar-qayerda-saqlanadi",
+    "bid": "ch70-o23"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Erkin emas — oqsil şaklida",
+    "id": "ch70-erkin-emas-oqsil-s-aklida",
+    "bid": "ch70-o24"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayraga kirgan aminokislotalar tezda **mRNK va ribosomalar** böşqaruvi ostida peptid boğlari bilan ulanib, **hujayra oqsillariga** aylanadi. Şuning uçun hujayra içidagi erkin aminokislotalar odatda kam: tana aminokislotalarni erkin holda emas, **tayyor oqsil** şaklida saqlaydi.",
+    "bid": "ch70-o25"
+   },
+   {
+    "type": "paragraph",
+    "text": "Lekin bu \"ombor\" qulflangan emas. Köp hujayra oqsillari **lizosoma fermentlari** ta’sirida tezda yana aminokislotalarga parçalanadi va ular qonga qaytib çiqadi. **Istisno:** yadrodagi **xromosoma oqsillari** va **struktura oqsillari** — kollagen, muşakning qisqaruvçi oqsillari. Ular bu tez almaşinuvda deyarli qatnaşmaydi; aks holda har oçlikda skelet va yurak tezda \"yeyilib\" ketardi.",
+    "bid": "ch70-o26"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zi a’zolar tez almaşinadigan oqsilni köproq saqlaydi. Eng muhimi — **jigar**: u katta va aminokislotalarni qayta işlovçi maxsus tizimlarga ega. Kamroq darajada **buyraklar** va **içak şilliq qavati** ham şunday \"ombor\" vazifasini bajaradi.",
+    "bid": "ch70-o27"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Qaytar almaşinuv",
+    "id": "ch70-qaytar-almas-inuv",
+    "bid": "ch70-o28"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plazmadagi biror aminokislota normadan kamaysa, hujayralar uni darhol qonga çiqaradi — şunday qilib har aminokislotaning plazmadagi miqdori ançagina barqaror saqlanadi. Aksinça, biror töqimaga oqsil kerak bölsa, u qondagi aminokislotalardan yangi oqsil sintez qiladi, qon esa boşqa hujayralar, ayniqsa jigar oqsillarining parçalanişi hisobiga töldiriladi.",
+    "bid": "ch70-o29"
+   },
+   {
+    "type": "paragraph",
+    "text": "Natijada tananing deyarli hamma hujayralaridagi **labil (tez almaşinuvçi) oqsillar** va plazma aminokislotalari orasida doimiy **muvozanat** bor. Bu muvozanatga gormonlar ham ta’sir qiladi: **ösiş gormoni** va **insulin** töqima oqsilini köpaytiradi, **glyukokortikoidlar** esa plazmadagi aminokislotalarni oşiradi.",
+    "bid": "ch70-o30"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Saraton kaxeksiyasi.** Ösma hujayralari aminokislotalarni juda faol iste’mol qiladi. Ular qondan aminokislota \"tortib\" olgan sari, muvozanat buzilmasligi uçun boşqa hujayralar öz oqsillarini parçalab qonga beradi. Şuning uçun saraton bemorlarida ovqat yetarli bölsa ham muşaklar va boşqa töqimalar oqsili keskin kamayib, bemor ozib ketadi.",
+    "bid": "ch70-o31"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Saqlaşning yuqori çegarasi",
+    "id": "ch70-saqlas-ning-yuqori-c-egarasi",
+    "bid": "ch70-o32"
+   },
+   {
+    "type": "paragraph",
+    "text": "Har hujayra turi faqat ma’lum miqdordagi oqsilni saqlay oladi. Hamma hujayralar öz çegarasiga yetgaç, qondagi ortiqça aminokislotalar endi oqsilga aylanmaydi: ular **parçalanib energiya beradi** yoki **yoğ va glikogenga** aylanib saqlanadi. Demak, \"qança köp oqsil yesam, şunça köp muşak böladi\" degan fikr xato: muşak faqat gormonlar va yuklama talab qilganda ösadi, ortiqça oqsil esa yoqilği yoki yoğga aylanadi.",
+    "bid": "ch70-o33"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Plazma oqsillari",
+    "id": "ch70-plazma-oqsillari",
+    "bid": "ch70-o34"
+   },
+   {
+    "type": "paragraph",
+    "text": "Plazmadagi oqsillarning uç asosiy turi bor:",
+    "bid": "ch70-o35"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Oqsil",
+     "Asosiy vazifasi",
+     "Qayerda hosil böladi"
+    ],
+    "rows": [
+     [
+      "**Albumin**",
+      "Plazmaning **kolloid osmotik bosimini** hosil qiladi — suyuqlikni kapillyarda uşlab turadi; köp moddalarni taşiydi",
+      "Deyarli butunlay **jigarda**"
+     ],
+     [
+      "**Globulinlar**",
+      "Fermentlik va taşiş vazifalari; tabiiy va ortirilgan **immunitet**",
+      "**50–80 %** i jigarda; qolgani — asosan **gamma-globulinlar** (antitelolar) — limfoid töqimada"
+     ],
+     [
+      "**Fibrinogen**",
+      "Qon ivişida uzun **fibrin iplariga** aylanib, laxta hosil qiladi",
+      "Deyarli butunlay **jigarda**"
+     ]
+    ],
+    "bid": "ch70-o36"
+   },
+   {
+    "type": "paragraph",
+    "text": "Demak, plazma oqsillarining köp qismini jigar yaratadi; faqat **immunoglobulinlar** (antitelolar) limfoid töqimadagi **plazma hujayralarida** sintez qilinadi.",
+    "bid": "ch70-o37"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-03",
+    "bid": "ch70-o38"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Jigarning \"zaxira quvvati\"",
+    "id": "ch70-jigarning-zaxira-quvvati",
+    "bid": "ch70-o39"
+   },
+   {
+    "type": "paragraph",
+    "text": "Jigar plazma oqsillarini juda tez işlab çiqara oladi — kuniga **30 g gaça**. Bu ayrim kasalliklarda hayotni saqlab qoladi:",
+    "bid": "ch70-o40"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "teri katta yuzada kuyganda, oçiq yara orqali kuniga bir neça litr plazma yöqotilişi mumkin;",
+      "depth": 0
+     },
+     {
+      "text": "oğir buyrak kasalligida bemor oylab har kuni siydik bilan **20 g gaça** plazma oqsili yöqotişi mumkin.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch70-o41"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ikkala holatda ham yöqotişni asosan jigar töldiradi.",
+    "bid": "ch70-o42"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Jigar sirrozi va şiş.** Sirrozda jigar hujayralarining köpi nobud bölib, örnini biriktiruvçi töqima egallaydi. Jigar albuminni kam işlab çiqaradi → plazmaning kolloid osmotik bosimi tuşadi → suyuqlik kapillyardan töqimaga ötib, **umumiy şiş** va qorin böşliğida suyuqlik (assit) paydo böladi. Şuning uçun qondagi albumin darajasi jigarning sintez vazifasini baholaşda muhim körsatkiç.",
+    "bid": "ch70-o43"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Plazma oqsillari — tez işlatiladigan zaxira",
+    "id": "ch70-plazma-oqsillari-tez-is-latiladigan-zaxira",
+    "bid": "ch70-o44"
+   },
+   {
+    "type": "paragraph",
+    "text": "Töqimalarda oqsil yetişmay qolsa, plazma oqsillari ularni tez töldiradi. Töqima **makrofaglari** butun plazma oqsilini **pinotsitoz** (endotsitoz) bilan yutadi, içida aminokislotalarga parçalaydi va ularni qonga qaytaradi. Bu aminokislotalardan istalgan töqima öziga kerakli oqsilni quradi. Demak, plazma oqsillari ham qon aylanişida yuruvçi **labil oqsil ombori**.",
+    "bid": "ch70-o45"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Uç tomonlama muvozanat",
+    "id": "ch70-uc-tomonlama-muvozanat",
+    "bid": "ch70-o46"
+   },
+   {
+    "type": "paragraph",
+    "text": "Şunday qilib, uçta \"hovuz\" bir-biri bilan doimiy almaşib turadi:",
+    "bid": "ch70-o47"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**töqima oqsillari** ⇄ **plazma aminokislotalari** (hujayralar oladi va qaytaradi);",
+      "depth": 0
+     },
+     {
+      "text": "**plazma aminokislotalari** → jigarda **plazma oqsillari**;",
+      "depth": 0
+     },
+     {
+      "text": "**plazma oqsillari** → makrofaglarda → yana **aminokislotalar**.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch70-o48"
+   },
+   {
+    "type": "paragraph",
+    "text": "Belgili atomlar (radioaktiv izotoplar) bilan qilingan tekşiruvlar körsatadiki, tanada kuniga taxminan **400 g** oqsil sintez qilinadi va xuddi şunça parçalanadi. Bu doimiy oqim ovqatdagi oqsildan ança köp — tana öz oqsilini tinimsiz \"qayta işlaydi\". Hatto oçlik yoki oğir kasallikda ham jami töqima oqsillarining jami plazma oqsillariga nisbati deyarli özgarmaydi — **≈33 : 1**.",
+    "bid": "ch70-o49"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-02",
+    "bid": "ch70-o50"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Bemor oğir jarohatdan keyin bir neça kun ovqat yeya olmadi va oqsil yetişmovçiligi rivojlandi. Unga vena içiga **plazma oqsili** quyildi. Bir neça soat — bir neça kun içida quyilgan albumin va globulinlar makrofaglarda aminokislotalarga parçalanib, butun tanadagi hujayralarga tarqaldi va ular undan kerakli yangi oqsillarni qurdi. Aynan şu qaytar muvozanat tufayli plazma oqsili quyiş oğir, ötkir oqsil yetişmovçiligida eng samarali usullardan biri hisoblanadi.",
+    "bid": "ch70-o51"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Almaştirib bölmaydigan va almaştirsa böladigan aminokislotalar",
+    "id": "ch70-almas-tirib-bo-lmaydigan-va-almas-tirsa-bo-ladigan-aminokisl",
+    "bid": "ch70-o52"
+   },
+   {
+    "type": "paragraph",
+    "text": "20 aminokislotaning 10 tasini hujayralar öz-özidan sintez qila oladi. Qolgan 10 tasini esa umuman sintez qilolmaydi yoki juda oz miqdorda hosil qiladi — ular **ovqat bilan kelişi şart**. Bularni **almaştirib bölmaydigan** (essensial) aminokislotalar deyiladi.",
+    "bid": "ch70-o53"
+   },
+   {
+    "type": "paragraph",
+    "text": "Diqqat: \"almaştirsa böladigan\" degani \"kerak emas\" degani emas. Oqsil qurişda 20 tasining hammasi kerak; faqat ikkinçi guruhni **ovqatda bölişi şart emas**, çunki tana ularni öz-özi yasaydi.",
+    "bid": "ch70-o54"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Almaştirib bölmaydigan (ovqat bilan kelişi şart)",
+     "Almaştirsa böladigan (tanada sintezlanadi)"
+    ],
+    "rows": [
+     [
+      "Arginin",
+      "Alanin"
+     ],
+     [
+      "Gistidin",
+      "Asparagin"
+     ],
+     [
+      "Izoleytsin",
+      "Asparagin kislota (aspartat)"
+     ],
+     [
+      "Leytsin",
+      "Glitsin"
+     ],
+     [
+      "Lizin",
+      "Glutamin"
+     ],
+     [
+      "Metionin",
+      "Glutamin kislota (glutamat)"
+     ],
+     [
+      "Fenilalanin",
+      "Prolin"
+     ],
+     [
+      "Treonin",
+      "Serin"
+     ],
+     [
+      "Triptofan",
+      "Sistein"
+     ],
+     [
+      "Valin",
+      "Tirozin"
+     ]
+    ],
+    "bid": "ch70-o55"
+   },
+   {
+    "type": "paragraph",
+    "text": "Boşqa manbalarda kattalar uçun **9 ta** almaştirib bölmaydigan aminokislota sanaladi: arginin \"şartli almaştirib bölmaydigan\" hisoblanadi — kattalar uni yetarli sintez qiladi, lekin tez ösayotgan bolada u yetmasligi mumkin.",
+    "bid": "ch70-o56"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Transaminlaniş",
+    "id": "ch70-transaminlanis",
+    "bid": "ch70-o57"
+   },
+   {
+    "type": "paragraph",
+    "text": "Almaştirsa böladigan aminokislota qanday hosil böladi? Avval unga mos **α-keto kislota** — \"aminsiz skelet\" kerak. Keyin boşqa aminokislotadan bu skeletga **amin guruhi köçiriladi**, keto kislorodi esa teskari tomonga ketadi. Bu jarayon **transaminlaniş** deyiladi.",
+    "bid": "ch70-o58"
+   },
+   {
+    "type": "paragraph",
+    "text": "Klassik misol: glikolizda köp hosil böladigan **piruvat kislota** — **alaninning** keto skeleti. Glutamat öz amin guruhini piruvatga beradi:",
+    "bid": "ch70-o59"
+   },
+   {
+    "type": "paragraph",
+    "text": "**glutamat + piruvat ⇄ α-ketoglutarat + alanin**",
+    "bid": "ch70-o60"
+   },
+   {
+    "type": "paragraph",
+    "text": "Amin guruhi donori sifatida glutamatdan taşqari **asparagin, aspartat** va **glutamin** ham işlaydi. Glutamin töqimalarda köp va uning asosiy vazifalaridan biri — **amin guruhlarining ombori** bölişi.",
+    "bid": "ch70-o61"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu reaksiyalar **qaytar** (⇄): sintezda amin guruhi skeletga köçsa, parçalanişda xuddi şu yöl bilan aminokislotadan olib ketiladi.",
+    "bid": "ch70-o62"
+   },
+   {
+    "type": "paragraph",
+    "text": "Transaminlanişni **aminotransferaza** fermentlari tezlaştiradi. Ular B guruhi vitamini — **piridoksin (B₆)** hosilasi **piridoksal fosfatni** kofaktor sifatida talab qiladi. B₆ yetişmasa, aminokislotalar yomon sintezlanadi va oqsil hosil bölişi normal bora olmaydi.",
+    "bid": "ch70-o63"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-04",
+    "bid": "ch70-o64"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Ikkita kitob javoni bor: birida kitob (amin guruhi) ortiqça, boşqasida böş öring (keto kislota) bor. Kutubxonaçi (aminotransferaza) kitobni bir javondan ikkinçisiga köçiradi. Lekin u faqat maxsus aravaça (piridoksal fosfat) bilan işlaydi. Aravaça bölmasa — kitoblar köçmaydi: B₆ yetişmovçiligida aynan şu holat böladi.",
+    "bid": "ch70-o65"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Aminokislotalarning parçalanişi",
+    "id": "ch70-aminokislotalarning-parc-alanis-i",
+    "bid": "ch70-o66"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Deaminlaniş",
+    "id": "ch70-deaminlanis",
+    "bid": "ch70-o67"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayralar oqsil bilan töliq tölgandan keyin ortiqça aminokislotalar energiya uçun parçalanadi yoki asosan **yoğ**, qisman **glikogen** şaklida saqlanadi. Bu parçalaniş deyarli butunlay **jigarda** böladi va **deaminlaniş** — amin guruhini olib taşlaş bilan boşlanadi.",
+    "bid": "ch70-o68"
+   },
+   {
+    "type": "paragraph",
+    "text": "Deaminlaniş asosan **transaminlaniş** orqali ketadi — ya’ni sintezning teskari yöli:",
+    "bid": "ch70-o69"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Aminokislota amin guruhini **α-ketoglutaratga** beradi → u **glutamatga** aylanadi, aminokislota esa öz **keto kislotasiga** aylanadi.",
+      "depth": 0
+     },
+     {
+      "text": "Glutamat amin guruhini boşqa moddaga beradi yoki **ammiak (NH₃)** şaklida ajratadi (oksidlovçi deaminlaniş) va yana α-ketoglutarat böladi.",
+      "depth": 0
+     },
+     {
+      "text": "α-ketoglutarat qaytadan 1-qadamga tayyor — sikl qayta-qayta aylanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch70-o70"
+   },
+   {
+    "type": "paragraph",
+    "text": "Jarayonni işga tuşiradigan narsa — aminokislotalarning ortiqçaligi: hujayralarda, ayniqsa jigarda, ular köpaygan sari **aminotransferazalar** ham köp miqdorda faollaşadi.",
+    "bid": "ch70-o71"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Moçevina hosil bölişi",
+    "id": "ch70-moc-evina-hosil-bo-lis-i",
+    "bid": "ch70-o72"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ammiak juda zaharli, şuning uçun u qonda erkin qolmaydi: deyarli hammasi **moçevinaga** aylantiriladi. Umumiy natija oddiy: ikki molekula ammiak va bir molekula CO₂ birikib, bir molekula moçevina hosil qiladi:",
+    "bid": "ch70-o73"
+   },
+   {
+    "type": "paragraph",
+    "text": "**2 NH₃ + CO₂ → moçevina + H₂O**",
+    "bid": "ch70-o74"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aslida bu bir neça bosqiçli **moçevina sikli** (ornitin sikli):",
+    "bid": "ch70-o75"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Mitoxondriyada ammoniy va bikarbonat (HCO₃⁻) birikib **karbamoilfosfat** hosil qiladi.",
+      "depth": 0
+     },
+     {
+      "text": "Karbamoilfosfat **ornitin** bilan birikib **sitrullin** böladi.",
+      "depth": 0
+     },
+     {
+      "text": "Sitrullinga ikkinçi azot qöşiladi — bu azot **aspartatdan** keladi; **argininosuksinat** hosil böladi va u **argininga** aylanadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Arginaza** arginindan **moçevinani** ajratadi va yana **ornitin** qoladi — sikl yopiladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch70-o76"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-05",
+    "bid": "ch70-o77"
+   },
+   {
+    "type": "paragraph",
+    "text": "Odam tanasidagi deyarli **hamma moçevina jigarda** sintezlanadi. Hosil bölgan moçevina jigar hujayralaridan tana suyuqliklariga diffuziya qiladi va **buyraklar** orqali siydik bilan çiqariladi. Moçevina zaharli emas, suvda yaxşi eriydi — ammiakni xavfsiz \"qadoqlaş\" usuli.",
+    "bid": "ch70-o78"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Kuniga 100 g oqsil yeydigan, vazni barqaror odamni olaylik. U yangi muşak qurmayapti, demak, yeyilgan oqsil azotining deyarli hammasi tanadan çiqişi kerak. Oqsil massasining ≈16 % i azot: 100 g oqsil ≈16 g azot. Bu azotning asosiy qismi jigarda moçevinaga aylanib, siydik bilan çiqadi. Agar bu odam yuqori oqsilli parhezga ötib, kuniga 200 g oqsil yesa, siydikdagi moçevina ham taxminan ikki barobar köpayadi — ortiqça oqsil muşakka emas, asosan moçevina va yoqilğiga ketadi.",
+    "bid": "ch70-o79"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Jigar ensefalopatiyasi (jigar komasi).** Jigar oğir zararlanganda yoki qon jigarni çetlab ötganda (portal-kaval şunt) ammiak moçevinaga aylanmaydi va qonda töplanadi. Ammiak ayniqsa **miyaga** zaharli: avval uyquçanlik, çalkaşlik, qöl titraşi (\"qanot qoqiş\"), keyin koma rivojlanadi. Davolaşda içakdagi ammiak manbalarini kamaytiradilar: içak bakteriyalari oqsildan ammiak hosil qilgani uçun laktuloza beriladi (içak muhitini kislotali qilib, ammiakni çiqarib yuboradi) va içakni tozalaydigan antibiotiklar qöllanadi.",
+    "bid": "ch70-o80"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Deaminlangan aminokislotaning taqdiri",
+    "id": "ch70-deaminlangan-aminokislotaning-taqdiri",
+    "bid": "ch70-o81"
+   },
+   {
+    "type": "paragraph",
+    "text": "Amin guruhi ketgaç, aminokislotadan **uglerod skeleti — keto kislota** qoladi. Uning uç yöli bor.",
+    "bid": "ch70-o82"
+   },
+   {
+    "type": "paragraph",
+    "text": "**1. Energiya.** Köp keto kislotalar **limon kislota (Krebs) sikliga** kira oladigan moddaga aylanadi va xuddi uglevod va yoğdan kelgan atsetil-KoA kabi oksidlanib, **ATP** beradi. Bir gramm oqsil oksidlanganda hosil böladigan ATP bir gramm glyukozanikidan biroz kam.",
+    "bid": "ch70-o83"
+   },
+   {
+    "type": "paragraph",
+    "text": "**2. Glyukoneogenez.** Ayrim keto kislotalar jigar glyukoza sintezida işlatadigan moddalarning aynan özi. Masalan, deaminlangan **alanin — bu piruvat kislota**; undan **glyukoza** yoki **glikogen** hosil böladi. Aminokislotadan glyukoza yoki glikogen hosil bölişi **glyukoneogenez** deyiladi.",
+    "bid": "ch70-o84"
+   },
+   {
+    "type": "paragraph",
+    "text": "**3. Ketogenez.** Piruvat **atsetil-KoA** ga aylanişi mumkin; atsetil-KoA dan **yoğ kislotalari** yiğiladi, ikki molekula atsetil-KoA esa **atsetoatsetat kislotani** — keton tanaçalaridan birini — hosil qiladi. Aminokislotaning keto kislotalar yoki yoğ kislotalariga aylanişi **ketogenez** deyiladi.",
+    "bid": "ch70-o85"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Yöl",
+     "Natija",
+     "20 aminokislotadan neçtasi mumkin"
+    ],
+    "rows": [
+     [
+      "Oksidlaniş",
+      "Krebs sikli → ATP",
+      "Köpçiligi"
+     ],
+     [
+      "Glyukoneogenez",
+      "Glyukoza, glikogen",
+      "**18 tasi**"
+     ],
+     [
+      "Ketogenez",
+      "Yoğ kislotalari, keton tanaçalari",
+      "**19 tasi**"
+     ]
+    ],
+    "bid": "ch70-o86"
+   },
+   {
+    "type": "paragraph",
+    "text": "Faqat ketogen bölgan, ya’ni glyukoza bera olmaydigan aminokislotalar — **leytsin va lizin**.",
+    "bid": "ch70-o87"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-06",
+    "bid": "ch70-o88"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Uydan eski mebelni olib çiqiş kerak. Avval undagi temir mixlarni (azotni) suğurib olasiz — ular alohida qutiga (moçevina → siydik) ketadi. Qolgan yoğoç (uglerod skeleti) bilan esa uç iş qiliş mumkin: peçka yoqiş (ATP), yangi narsa yasaş (glyukoza) yoki omborga taxlab qöyiş (yoğ). Mixni suğurmasdan yoğoçni yoqib bölmaydi — xuddi şunday, deaminlanişsiz aminokislota yoqilği bölolmaydi.",
+    "bid": "ch70-o89"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Oqsilga kunlik ehtiyoj",
+    "id": "ch70-oqsilga-kunlik-ehtiyoj",
+    "bid": "ch70-o90"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Majburiy oqsil yöqotişi",
+    "id": "ch70-majburiy-oqsil-yo-qotis-i",
+    "bid": "ch70-o91"
+   },
+   {
+    "type": "paragraph",
+    "text": "Odam umuman oqsil yemasa ham, tana oqsillarining bir qismi har kuni aminokislotalarga parçalanib, deaminlanadi va oksidlanadi. Bu **kuniga 20–30 g** oqsilni taşkil qiladi va **majburiy oqsil yöqotişi** deyiladi. Demak, tana oqsilini kamaytirmaslik uçun kuniga kamida 20–30 g oqsil yeyiş kerak. Lekin bu miqdor muşak massasi, faollik va yoşga boğliq, şuning uçun xavfsizlik uçun odatda kuniga **60–75 g** oqsil tavsiya qilinadi.",
+    "bid": "ch70-o92"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch70-07",
+    "bid": "ch70-o93"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Töliq va töliq bölmagan oqsil",
+    "id": "ch70-to-liq-va-to-liq-bo-lmagan-oqsil",
+    "bid": "ch70-o94"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yeyilgan oqsil töliq foydali bölişi uçun undagi aminokislotalar nisbati tana oqsillaridagi nisbatga yaqin bölişi kerak. Sababi: hujayra oqsilni **yo butunlay quradi, yo umuman qurmaydi** — yarim zanjir bilan töxtab qolmaydi. Agar bitta almaştirib bölmaydigan aminokislota kam bölsa, qolganlari ham işlatilmay qoladi va ular deaminlanib, yoqilğiga ketadi.",
+    "bid": "ch70-o95"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aminokislota tarkibi tana oqsilidan farq qiladigan oqsil **töliq bölmagan** (qisman) **oqsil** deyiladi va ovqat sifatida **töliq oqsildan** qimmatsizroq. Odatda hayvon oqsillari (tuxum, sut, göşt) töliqroq, ayrim ösimlik oqsillari esa qaysidir aminokislotaga kambağal.",
+    "bid": "ch70-o96"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Bitta oqsil zanjirini yasaş uçun A, B, C harflaridan iborat 100 harfli söz terişingiz kerak, unda har harfdan 30–40 ta bor. Sizga 1000 ta A, 1000 ta B va atigi 30 ta C berildi. Siz faqat **bitta** söz tera olasiz — qolgan minglab A va B \"keraksiz\" bölib qoladi. Hujayrada ham şunday: makkajöxori oqsilida lizin va triptofan kam; faqat şunday oqsil yeyilsa, qolgan aminokislotalarning köpi oqsilga emas, yoqilğiga ketadi. Turli manbalarni aralaştiriş (masalan, don va dukkakli — guruç va nöxat) bu kamçilikni töldiradi.",
+    "bid": "ch70-o97"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Kvaşiorkor va gipoalbuminemik şiş.** Kaloriya bir oz bölsa-da, oqsil juda kam ovqat yeydigan bolada (masalan, faqat kraxmalli bötqa) jigar yetarli albumin sintez qilolmaydi. Plazma kolloid osmotik bosimi tuşadi va suyuqlik töqimaga ötadi: oyoq va yuzda **şiş**, qorin kattalaşadi, jigar yoğlanadi, teri va soç özgaradi, immunitet susayadi. Bola \"toliq\" körinişi mumkin, lekin şişning ostida muşak ozib ketgan böladi. Davolaş — ehtiyotkorlik bilan, bosqiçma-bosqiç töliq oqsilli ovqatlantiriş.",
+    "bid": "ch70-o98"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Oçlikda oqsil",
+    "id": "ch70-oc-likda-oqsil",
+    "bid": "ch70-o99"
+   },
+   {
+    "type": "paragraph",
+    "text": "Majburiy 20–30 g dan taşqari, tana energiya uçun uglevod va yoğ bor ekan, asosan **şularni** yoqadi. Şuning uçun uglevod va yoğlar **oqsilni tejovçilar** deyiladi.",
+    "bid": "ch70-o100"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oçlik bosqiçlarini quyidagiça tasavvur qiliş mumkin:",
+    "bid": "ch70-o101"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Bosqiç",
+     "Asosiy yoqilği",
+     "Oqsil sarfi"
+    ],
+    "rows": [
+     [
+      "Birinçi 1–2 kun",
+      "Jigar glikogeni tugaydi; glyukoneogenez uçun muşak oqsili köproq parçalanadi",
+      "Nisbatan yuqori"
+     ],
+     [
+      "Bir neça kundan bir neça haftagaça",
+      "Yoğ; jigar keton tanaçalari hosil qiladi, miya ham ketonlarni işlata boşlaydi",
+      "Kamayadi — oqsil tejaladi"
+     ],
+     [
+      "Yoğ zaxirasi tugaganda (bir neça hafta keyin)",
+      "Qolgan yagona manba — oqsil",
+      "Keskin oşadi, kuniga **125 g gaça**"
+     ]
+    ],
+    "bid": "ch70-o102"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oxirgi bosqiçda qondagi aminokislotalar tez deaminlanib oksidlanadi, töqima oqsillari kuniga 125 g gaça parçalanadi va hujayra vazifalari tez yomonlaşadi. Bu bosqiçda nafas muşaklari ham zaiflaşadi, odatda öpka asoratlari ölimga olib keladi.",
+    "bid": "ch70-o103"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** 70 kg li odam suvdan boşqa heç narsa yemayapti. Birinçi kunlarda glikogen tugagaç, miya glyukoza talab qiladi va u asosan muşak aminokislotalaridan olinadi — oqsil sarfi oşadi. Taxminan bir haftadan keyin jigar köp keton tanaçalari işlab çiqaradi, miya ularga ötadi va oqsil sarfi kamayadi — tana \"tejaş rejimiga\" ötadi. Lekin yoğ zaxirasi tugaganda (bu ozğin odamda ertaroq, semiz odamda keçroq böladi) oqsil sarfi yana keskin oşadi va holat hayot uçun xavfli böladi.",
+    "bid": "ch70-o104"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Oqsil almaşinuvining gormonal boşqaruvi",
-    "id": "ch70-s-14-oqsil-almashinuvining-gormonal-boshqaruvi",
-    "bid": "ch70-u14"
+    "id": "ch70-oqsil-almas-inuvining-gormonal-bos-qaruvi",
+    "bid": "ch70-o105"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Ösiş gormoni:** hujayra oqsillarini oşiradi; ehtimoliy mexanizm — membranadan aminokislota transportini oşiriş, DNK/RNK transkripsiya va translyatsiyasini tezlaştiriş, töqima oqsillari oksidlanişini kamaytiriş.",
-      "depth": 0
-     },
-     {
-      "text": "**Insulin:** töliq yetişmasa oqsil sintezi deyarli nolga tuşadi. Ba’zi aminokislotalarning hujayraga kirişini tezlaştiradi, oqsil parçalanişini kamaytiradi va glyukoza mavjudligini oşirib, aminokislotalarga energiya ehtiyojini kamaytiradi.",
-      "depth": 0
-     },
-     {
-      "text": "**Glyukokortikoidlar:** köp töqimalarda (jigardan taşqari) oqsilni kamaytiradi, plazma aminokislotalarini oşiradi; bu jigarga hujayra oqsillari va plazma oqsillarini köproq sintezlaş imkonini beradi.",
-      "depth": 0
-     },
-     {
-      "text": "**Testosteron:** töqimalarda, ayniqsa muşak qisqaruvçi oqsillarida oqsil töplanişini 30–50% ga oşiradi. Ösiş gormonidan farqi: ösiş gormoni töqimalarni deyarli çeksiz östiradi, testosteron esa muşaklarni faqat bir neça oy kattalaştiradi, söng maksimumga yetib töxtaydi.",
-      "depth": 0
-     },
-     {
-      "text": "**Estrogen:** oqsil töplanişiga ança kuçsizroq ta’sir qiladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Tiroksin:** bilvosita, hujayra metabolizmini oşirib ta’sir qiladi. Uglevod va yoğ yetarli bölmasa, oqsillarni tez parçalab energiya uçun işlatadi; yetarli bölsa va aminokislotalar köp bölsa, oqsil sintezini oşirişi mumkin. Ösayotgan organizmda tiroksin yetişmasa oqsil sintezi kamayib, ösiş kuçli töxtaydi. Asosan anabolik va katabolik reaksiyalarning umumiy tezligini oşiradi.",
-      "depth": 0
-     }
+    "type": "table",
+    "header": [
+     "Gormon",
+     "Oqsilga ta’siri",
+     "Izoh"
     ],
-    "bid": "ch70-u15"
+    "rows": [
+     [
+      "**Ösiş gormoni**",
+      "Töqima oqsilini **oşiradi**",
+      "Aminokislotalarni hujayraga köproq kiritadi, DNK/RNK transkripsiyasi va translyatsiyasini tezlaştiradi, oqsil oksidlanişini kamaytiradi; töqimalarni deyarli çeksiz östiradi"
+     ],
+     [
+      "**Insulin**",
+      "Oqsil sintezini **oşiradi**",
+      "Insulin töliq bölmasa, sintez deyarli **nolga** tuşadi; ayrim aminokislotalarni hujayraga kiritadi, parçalanişni kamaytiradi, glyukozani köpaytirib aminokislotani energiyadan \"ozod qiladi\""
+     ],
+     [
+      "**Glyukokortikoidlar**",
+      "Köp töqimalarda oqsilni **kamaytiradi**, **jigar** va **plazma** oqsillarini oşiradi",
+      "Jigardan taşqari oqsillar parçalanadi → plazmada aminokislotalar oşadi → jigar ulardan öz oqsillari va plazma oqsillarini quradi"
+     ],
+     [
+      "**Testosteron**",
+      "Oqsil töplanişini, ayniqsa muşak qisqaruvçi oqsillarini **30–50 %** ga oşiradi",
+      "Ta’siri faqat bir neça oy: muşak maksimumga yetgaç, gormon berilaversa ham ösiş töxtaydi"
+     ],
+     [
+      "**Estrogen**",
+      "Biroz oqsil töplanişiga olib keladi",
+      "Testosteronnikidan ançagina kuçsiz"
+     ],
+     [
+      "**Tiroksin**",
+      "Bilvosita, ikki tomonlama",
+      "Hujayra metabolizmini tezlaştiradi: uglevod va yoğ yetmasa oqsilni tez parçalaydi; ular yetarli va aminokislotalar ortiqça bölsa, oqsil sintezini oşiradi. Ösayotgan organizmda tiroksin yetişmasa — oqsil sintezi kamayib, ösiş keskin susayadi"
+     ]
+    ],
+    "bid": "ch70-o106"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ösiş gormoni va testosteron farqini eslab qoliş uçun: ösiş gormoni — \"qurilişni davom ettiradigan pudratçi\", testosteron esa \"faqat muşak qismini rejadagi hajmgaça kattalaştiradigan\" usta; reja bajarilgaç, usta töxtaydi.",
+    "bid": "ch70-o107"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Buyrak yetişmovçiligida oqsil.** Surunkali buyrak yetişmovçiligida moçevina va boşqa azotli çiqindilar siydik bilan yaxşi çiqmaydi va qonda töplanadi (uremiya). Şuning uçun bemorga oqsil **meyorida** — ortiqça emas, lekin majburiy yöqotişni qoplaydigan, sifatli, töliq oqsil beriladi: ortiqça oqsil faqat moçevina hosil qiladi. Aksinça, nefrotik sindromda siydik bilan kuniga 20 g gaça oqsil yöqotilib, gipoalbuminemiya va şiş paydo böladi — bu holatda oqsil yöqotişini hisobga olib ovqatlantiriş kerak.",
+    "bid": "ch70-o108"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Uzoq muddatli glyukokortikoid davosi.** Prednizolon kabi dorilarni oylab qabul qilayotgan bemorlarda muşak oqsili parçalanadi: qöl-oyoq muşaklari ingiçkalaşadi, zinadan çiqiş qiyinlaşadi, teri yupqalaşib, yaralar sekin bitadi. Bir vaqtda plazmada aminokislotalar va jigar glyukoneogenezi oşadi — qonda şakar ham kötariladi.",
+    "bid": "ch70-o109"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Klinik nuqtalar",
-    "id": "ch70-s-16-klinik-nuqtalar",
-    "bid": "ch70-u16"
+    "text": "Bir misolda butun bölim",
+    "id": "ch70-bir-misolda-butun-bo-lim",
+    "bid": "ch70-o110"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aziz — 25 yaşli talaba, sport zaliga qatnay boşladi va kuniga 100 g oqsil yeydi.",
+    "bid": "ch70-o111"
    },
    {
     "type": "list",
-    "ordered": false,
+    "ordered": true,
     "items": [
      {
-      "text": "Jigar sirrozi → gipoalbuminemiya → umumiy şiş.",
+      "text": "Tuşlikdagi göşt oqsili içakda aminokislotalargaça parçalanib, 2–3 soat davomida oz-ozdan qonga ötdi. Qondagi aminokislotalar 35–65 mg/dl dan atigi bir neça mg/dl ga oşdi: ortiqçasini 5–10 daqiqada hujayralar, ayniqsa jigar, sörib oldi.",
       "depth": 0
      },
      {
-      "text": "Oğir jigar kasalligi → ammiak töplanişi → jigar komasi.",
+      "text": "Ovqatdan keyin ajralgan **insulin** aminokislotalarni muşakka kiritdi va oqsil parçalanişini kamaytirdi. Mahalliy yuklama va **testosteron** muşak oqsili töplanişini quvvatladi.",
       "depth": 0
      },
      {
-      "text": "Kuyiş va nefrotik holatlarda katta oqsil yöqotişini jigar sintezi qoplaydi.",
+      "text": "Göştda 10 ta almaştirib bölmaydigan aminokislotaning hammasi bor edi — bu **töliq oqsil**, şuning uçun hujayralar undan töliq zanjirlar qurdi. Almaştirsa böladigan alaninni Azizning jigari glyukoza parçalanişidan qolgan piruvatdan, glutamat amin guruhi yordamida, **transaminlaniş** bilan özi yasadi — bunda B₆ hosilasi piridoksal fosfat kerak böldi.",
       "depth": 0
      },
      {
-      "text": "Ötkir oğir oqsil yetişmovçiligida plazma oqsili quyiş samarali.",
+      "text": "Muşak oqsilga \"töygaç\" ortiqça aminokislotalar jigarda **deaminlandi**: amin guruhi ammiakka, ammiak esa moçevina sikli orqali **moçevinaga** aylanib, siydik bilan çiqdi. Uglerod skeletlarining bir qismi Krebs siklida yondi, bir qismi glyukoza va glikogenga, bir qismi yoğga aylandi.",
       "depth": 0
      },
      {
-      "text": "B6 yetişmovçiligi transaminlanişni buzadi.",
+      "text": "Qonda doimiy uç tomonlama almaşinuv davom etdi: jigar kuniga grammlab albumin va fibrinogen işlab çiqardi, makrofaglar eski plazma oqsillarini yutib, aminokislotalarni qonga qaytardi; butun tanada kuniga ≈400 g oqsil yangilandi.",
       "depth": 0
      },
      {
-      "text": "Saraton töqimasi boşqa töqimalar oqsillarini kamaytirib yuborişi mumkin.",
+      "text": "Imtihon kunlari Aziz stress tufayli kam ovqatlandi: **glyukokortikoidlar** muşak oqsilini parçalab, aminokislotalarni jigarga yubordi. Agar u uzoq vaqt oqsilsiz qolganda, har kuni 20–30 g majburiy yöqotiş davom etardi — şuning uçun unga kuniga 60–75 g dan kam bölmagan oqsil tavsiya qilinadi.",
       "depth": 0
      }
     ],
-    "bid": "ch70-u17"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch70-s-18-bogliqlik",
-    "bid": "ch70-u18"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "3-bob (oqsil sintezi), 4-bob (membrana transporti), 16 va 25-boblar (kolloid osmotik bosim, şiş), 35-bob (immunitet), 37-bob (iviş), 68–69-boblar (uglevod va yoğ almaşinuvi), 71-bob (jigar), 76–81-boblar (gormonlar).",
-      "depth": 0
-     }
-    ],
-    "bid": "ch70-u19"
-   }
-  ],
-  "full": [
-   {
-    "type": "paragraph",
-    "text": "About three-quarters of the body solids are proteins. These proteins include structural proteins, enzymes, nucleoproteins, proteins that transport oxygen, proteins of the muscle that cause muscle contraction, and many other types that perform specific intracellular and extra cellular functions throughout the body.",
-    "pdfPage": 819,
-    "bid": "ch70-f0"
+    "bid": "ch70-o112"
    },
    {
     "type": "paragraph",
-    "text": "The basic chemical properties that explain the diverse functions of proteins are so extensive that they constitute a major portion of the entire discipline of biochemistry. For this reason, the current discussion is confined to a few specific aspects of protein metabolism that are important as background for other discussions in this text.",
-    "pdfPage": 819,
-    "bid": "ch70-f1"
-   },
-   {
-    "type": "paragraph",
-    "text": "The principal constituents of proteins are amino acids. Twenty of these amino acids are present in the body pro teins in significant quantities. **Figure 70-1**, which shows the chemical formulas of these 20 amino acids, demon strates that they all have two features in common; each amino acid has an acidic group (–COOH) and a nitrogen atom attached to the molecule, usually represented by the amino group (–NH2).",
-    "pdfPage": 819,
-    "boxed": true,
-    "bid": "ch70-f2"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-70-01",
-    "bid": "ch70-f3"
-   },
-   {
-    "type": "paragraph",
-    "text": "The amino ac ids of proteins are aggregated into long chains by means of _peptide linkages_. The chemical nature of this linkage is demonstrated by the following reaction:",
-    "pdfPage": 819,
-    "lead": "Peptide Linkages and Peptide Chains.",
-    "boxed": true,
-    "bid": "ch70-f4"
-   },
-   {
-    "type": "paragraph",
-    "text": "Note in this reaction that the nitrogen of the amino radical of one amino acid bonds with the carbon of the carboxyl radical of the other amino acid. A hydrogen ion is released from the amino radical, and a hydroxyl ion is released from the carboxyl radical; these two ions com bine to form a molecule of water. After the peptide linkage has been formed, an amino radical and a carboxyl radical are still at opposite ends of the new, longer molecule. Each of these radicals is capable of combining with additional amino acids to form a _peptide chain_. Some complicated protein molecules have many thousands of amino acids combined by peptide linkages, and even the smallest pro tein molecule usually has more than 20 amino acids com bined by peptide linkages. The average is about 400 amino acids.",
-    "pdfPage": 819,
-    "boxed": true,
-    "bid": "ch70-f5"
-   },
-   {
-    "type": "paragraph",
-    "text": "Some protein molecules are composed of several peptide chains rather than a single chain, and these chains are bound to one an other by other linkages, often by _hydrogen bonding_ between the CO and NH radicals of the peptides, as follows:",
-    "pdfPage": 819,
-    "lead": "Other Linkages in Protein Molecules.",
-    "boxed": true,
-    "bid": "ch70-f6"
-   },
-   {
-    "type": "paragraph",
-    "text": "Many peptide chains are coiled or folded, and the suc cessive coils or folds are held in a tight spiral or in other shapes by similar hydrogen bonding and other forces.",
-    "pdfPage": 819,
-    "boxed": true,
-    "bid": "ch70-f7"
-   },
-   {
-    "type": "paragraph",
-    "text": "The normal concentration of amino acids in the blood is between 35 and 65 mg/dl, which is an average of about 2 mg/dl for each of the 20 amino acids, although some are present in far greater amounts than are others. Because the amino acids are relatively strong acids, they exist in the blood principally in the ionized state, as a result of the re moval of one hydrogen atom from the NH2 radical. They actually account for 2 to 3 milliequivalents of the negative ions in the blood. The precise distribution of the different amino acids in the blood depends to some extent on the types of proteins eaten, but the concentrations of at least some individual amino acids are regulated by selective syn thesis in the different cells.",
-    "pdfPage": 819,
-    "boxed": true,
-    "bid": "ch70-f8"
-   },
-   {
-    "type": "paragraph",
-    "text": "The products of protein digestion and absorption in the gastrointestinal tract are almost entirely amino acids; only rarely are polypeptides or whole protein molecules ab sorbed from the digestive tract into the blood. Soon after a meal, the amino acid concentration in a person’s blood rises, but the increase is usually only a few milligrams per deciliter, for two reasons: First, protein digestion and ab sorption are usually extended over 2 to 3 hours, which al lows only small quantities of amino acids to be absorbed at a time. Second, after entering the blood, the additional amino acids are absorbed within 5 to 10 minutes by cells throughout the body, especially by the liver. Therefore, large concentrations of amino acids almost never accumulate in the blood and tissue fluids. Nevertheless, the turnover rate of the amino acids is so rapid that many grams of proteins can be carried from one part of the body to another in the form of amino acids each hour.",
-    "pdfPage": 820,
-    "lead": "Fate of Amino Acids Absorbed From the Gastrointestinal Tract.",
-    "boxed": true,
-    "bid": "ch70-f9"
-   },
-   {
-    "type": "paragraph",
-    "text": "The molecules of all the amino acids are much too large to diffuse readily through the pores of the cell membranes. Therefore, significant quantities of amino acids can move either inward or outward through the membranes only by facilitated transport or active transport using carrier mech anisms. The nature of some of the carrier mechanisms is not completely understood, but a few are discussed in Chapter 4.",
-    "pdfPage": 820,
-    "lead": "Active Transport of Amino Acids Into the Cells.",
-    "boxed": true,
-    "pdfPageEnd": 821,
-    "bid": "ch70-f10"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the kidneys, the different amino acids that are filtered by the glomerular capillaries can be reabsorbed through the proximal tubu lar epithelium by _secondary active transport_, which returns them to the blood. However, as is true of other active trans port mechanisms in the renal tubules, there is an upper limit to the rate at which each type of amino acid can be transported. For this reason, when the concentration of a particular type of amino acid becomes too high in the plasma and glomerular filtrate, the excess that cannot be actively reabsorbed is lost into the urine.",
-    "pdfPage": 821,
-    "lead": "Renal Threshold for Amino Acids.",
-    "boxed": true,
-    "bid": "ch70-f11"
-   },
-   {
-    "type": "paragraph",
-    "text": "After entry into tissue cells, amino acids combine with one another by peptide linkages, under the direction of the cell’s messenger RNA and ribosomal system, to form cellular proteins. Therefore, the concentration of free amino acids inside most cells usually remains low, and storage of large quantities of free amino acids does not occur in the cells; instead, they are stored mainly in the form of actual pro teins. However, many of these intracellular proteins can be rapidly decomposed again into amino acids under the in fluence of intracellular lysosomal digestive enzymes. These amino acids can then be transported back out of the cell into the blood. Special exceptions to this reversal process are the proteins in the chromosomes of the nucleus and the structural proteins such as collagen and muscle contractile proteins. These proteins do not participate significantly in this reverse digestion and transport back out of the cells.",
-    "pdfPage": 821,
-    "boxed": true,
-    "bid": "ch70-f12"
-   },
-   {
-    "type": "paragraph",
-    "text": "Some tissues of the body participate in the storage of amino acids to a greater extent than do others. For exam ple, the liver, which is a large organ and has special sys tems for processing amino acids, can store large quantities of rapidly exchangeable proteins, which is also true of the kidneys and the intestinal mucosa to a lesser extent.",
-    "pdfPage": 821,
-    "boxed": true,
-    "bid": "ch70-f13"
-   },
-   {
-    "type": "paragraph",
-    "text": "Whenever plasma amino acid concentrations fall below normal levels, the re quired amino acids are transported out of the cells to re plenish their supply in the plasma. In this way, the plasma concentration of each type of amino acid is maintained at a reasonably constant value. Some of the hormones secreted by the endocrine glands are able to alter the balance between tissue proteins and circulating amino acids. For example, growth hormone and insulin increase the formation of tis sue proteins, whereas adrenocortical glucocorticoid hor mones increase the concentration of plasma amino acids.",
-    "pdfPage": 821,
-    "lead": "Amino Acid Release From Cells as a Means of Regulating Plasma Amino Acid Concentration.",
-    "boxed": true,
-    "bid": "ch70-f14"
-   },
-   {
-    "type": "paragraph",
-    "text": "Because cellular proteins in the liver (and, to a much less extent, in other tissues) can be synthe sized rapidly from plasma amino acids, and because many of these proteins can be degraded and returned to the plas ma almost as rapidly, constant interchange and equilibrium occurs between the plasma amino acids and labile proteins in virtually all cells of the body. For example, if a particu lar tissue requires proteins, it can synthesize new proteins from amino acids of the blood; in turn, blood amino acids are replenished by degradation of proteins from other cells of the body, especially from liver cells. These effects are particularly noticeable in relation to protein synthesis in cancer cells. Cancer cells are often prolific users of amino acids; therefore, the proteins of the other cells can become markedly depleted.",
-    "pdfPage": 821,
-    "lead": "Reversible Equilibrium Between the Proteins in Different Parts of the Body.",
-    "boxed": true,
-    "bid": "ch70-f15"
-   },
-   {
-    "type": "paragraph",
-    "text": "Each type of cell has an upper limit with regard to the amount of proteins it can store. After all the cells have reached their limits, the excess amino acids still in the circulation are degraded into other products and used for energy, as discussed subse quently, or they are converted to fat or glycogen and stored in these forms.",
-    "pdfPage": 821,
-    "lead": "Upper Limit for the Storage of Proteins.",
-    "boxed": true,
-    "bid": "ch70-f16"
-   },
-   {
-    "type": "paragraph",
-    "text": "The major types of protein present in the plasma are _albu min, globulin_, and _fibrinogen_.",
-    "pdfPage": 821,
-    "boxed": true,
-    "bid": "ch70-f17"
-   },
-   {
-    "type": "paragraph",
-    "text": "A major function of _albumin_ is to provide _colloid os motic pressure_ in the plasma, which prevents plasma loss from the capillaries, as discussed in Chapter 16.",
-    "pdfPage": 821,
-    "boxed": true,
-    "bid": "ch70-f18"
-   },
-   {
-    "type": "paragraph",
-    "text": "The _globulins_ perform several _enzymatic functions_ in the plasma, but equally important, they are principally respon sible for both the natural and acquired _immunity_ of the body against invading organisms, as discussed in Chapter 35.",
-    "pdfPage": 821,
-    "boxed": true,
-    "bid": "ch70-f19"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Fibrinogen_ polymerizes into long fibrin threads during blood coagulation, thereby _forming blood clots_ that help repair leaks in the circulatory system, as discussed in Chapter 37.",
-    "pdfPage": 821,
-    "boxed": true,
-    "bid": "ch70-f20"
-   },
-   {
-    "type": "paragraph",
-    "text": "Essentially all the albumin and fibrinogen of the plasma proteins, as well as 50% to 80% of the globulins, are formed in the liver. The remaining globulins, which are formed almost entirely in lymphoid tissues, are mainly gamma globulins that consti tute antibodies used in the immune system.",
-    "pdfPage": 821,
-    "lead": "Formation of the Plasma Proteins.",
-    "boxed": true,
-    "bid": "ch70-f21"
-   },
-   {
-    "type": "paragraph",
-    "text": "The rate of plasma protein formation by the liver can be extremely high—as much as 30 g/day. Certain disease conditions cause rapid loss of plasma proteins; for example, severe burns that denude large surface areas of the skin can cause the loss of several liters of plasma through the denud ed areas each day. The rapid production of plasma proteins by the liver is valuable in preventing death in such states. Occasionally, a person with severe renal disease loses as much as 20 grams of plasma protein in the urine each day for months, and this plasma protein is continually replaced mainly by liver production of the required proteins.",
-    "pdfPage": 821,
-    "boxed": true,
-    "bid": "ch70-f22"
-   },
-   {
-    "type": "paragraph",
-    "text": "In persons with _cirrhosis of the liver_, large numbers of liver cells are destroyed and replaced by fibrous tis sue, causing a reduction in the liver’s ability to synthesize plasma proteins. As discussed in Chapter 25, liver cirrhosis leads to decreased plasma colloid osmotic pressure, which causes generalized edema.",
-    "pdfPage": 821,
-    "boxed": true,
-    "bid": "ch70-f23"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the tissues become depleted of proteins, the plasma proteins can act as a source of rapid replacement. Indeed, whole plasma proteins can be imbibed in toto by tissue macrophages through the process of pinocytosis; once in these cells, they are split into amino acids that are transported back into the blood and used throughout the body to build cellular proteins wherever they are needed. In this way, the plasma proteins function as a labile protein storage medium and represent a readily available source of amino acids whenever a particular tissue requires them.",
-    "pdfPage": 821,
-    "lead": "Plasma Proteins as a Source of Amino Acids for the Tissues.",
-    "boxed": true,
-    "bid": "ch70-f24"
-   },
-   {
-    "type": "paragraph",
-    "text": "As shown in **Figure 70-2**, a con stant state of equilibrium exists among the plasma proteins, the amino acids of the plasma, and the tissue proteins. On the basis of radioactive tracer studies, it has been estimated that normally about 400 grams of body protein are synthe sized and degraded each day as part of the continual state of flux of amino acids, which demonstrates the general princi ple of reversible exchange of amino acids among the differ ent proteins of the body. Even during starvation or severe debilitating diseases, the ratio of total tissue proteins to to tal plasma proteins in the body remains relatively constant at about 33:1.",
-    "pdfPage": 822,
-    "lead": "Reversible Equilibrium Between the Plasma Proteins and the Tissue Proteins.",
-    "boxed": true,
-    "bid": "ch70-f25"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-70-02",
-    "bid": "ch70-f26"
-   },
-   {
-    "type": "paragraph",
-    "text": "Because of this reversible equilibrium between plasma proteins and the other proteins of the body, one of the most effective therapies for severe, acute whole-body protein de ficiency is intravenous transfusion of plasma protein. With in a few days, or sometimes within hours, the amino acids of administered protein are distributed throughout the cells of the body to form new proteins as needed.",
-    "pdfPage": 822,
-    "boxed": true,
-    "bid": "ch70-f27"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ten of the amino acids normally present in animal proteins can be synthesized in the cells, whereas the other 10 either cannot be synthesized or are synthesized in quantities too small to supply the body’s needs. This second group of amino ac ids that cannot be synthesized is called the _essential amino acids_. Use of the word “essential” does not mean that the other 10 “nonessential” amino acids are not required for the formation of proteins but only that the others are _not essen tial in the diet_ because they can be synthesized in the body.",
-    "pdfPage": 822,
-    "lead": "Essential and Nonessential Amino Acids.",
-    "boxed": true,
-    "bid": "ch70-f28"
-   },
-   {
-    "type": "paragraph",
-    "text": "Synthesis of the nonessential amino acids depends mainly on the formation of appropriate α-keto acids, which are the precursors of the respective amino acids. For ex ample, _pyruvic acid_, which is formed in large quantities during the glycolytic breakdown of glucose, is the keto acid precursor of the amino acid _alanine_. Then, by the process of _transamination_, an amino radical is transferred to the α-keto acid, and the keto oxygen is transferred to the do nor of the amino radical. This reaction is shown in **Figure 70-3**. Note that alanine is formed after the amino radical is transferred to the pyruvic acid from glutamic acid. Amino radicals can be transferred from _asparagine, aspartic acid,_ and _glutamine_. Glutamine is present in the tissues in large quantities, and one of its principal functions is to serve as an amino radical storehouse.",
-    "pdfPage": 822,
-    "boxed": true,
-    "bid": "ch70-f29"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-70-03",
-    "bid": "ch70-f30"
-   },
-   {
-    "type": "paragraph",
-    "text": "Note also that the reactions are reversible so that trans fer of amino groups can also occur during degradation of amino acids, as discussed later.",
-    "pdfPage": 822,
-    "boxed": true,
-    "bid": "ch70-f31"
-   },
-   {
-    "type": "paragraph",
-    "text": "Transamination is promoted by several enzymes, among which are the _aminotransferases_, which are deriva tives of pyridoxine, one of the B vitamins (B6). Without this vitamin, the amino acids are poorly synthesized, and pro tein formation cannot proceed normally.",
-    "pdfPage": 822,
-    "boxed": true,
-    "bid": "ch70-f32"
-   },
-   {
-    "type": "paragraph",
-    "text": "Once the cells are filled to their limits with stored protein, any additional amino acids in the body fluids are degraded and used for energy or are stored mainly as fat or second arily as glycogen. This degradation occurs almost entirely in the liver, and it begins with _deamination_, which is ex plained in the following section.",
-    "pdfPage": 822,
-    "boxed": true,
-    "bid": "ch70-f33"
-   },
-   {
-    "type": "paragraph",
-    "text": "Deamination occurs mainly by _transamination_, which means transfer of the amino group to some accep tor substance. This process is the reverse of the process for synthesis of amino acids, which was previously explained.",
-    "pdfPage": 822,
-    "lead": "Deamination—Removal of Amino Groups From Amino Acids.",
-    "boxed": true,
-    "bid": "ch70-f34"
-   },
-   {
-    "type": "paragraph",
-    "text": "The greatest amount of deamination occurs according to the following transamination schema:",
-    "pdfPage": 822,
-    "boxed": true,
-    "bid": "ch70-f35"
-   },
-   {
-    "type": "paragraph",
-    "text": "Note from this illustration that the amino group from the amino acid is transferred to α-ketoglutaric acid, which then becomes glutamic acid. The glutamic acid can then transfer the amino group to other substances or release it in the form of ammonia (NH3). In the process of losing the amino group, the glutamic acid once again becomes α-ketoglutaric acid, so the cycle can be repeated again and again. To initiate this process, the excess amino acids in the cells, especially in the liver, induce activation of large quan tities of _aminotransferases_, the enzymes responsible for ini tiating most deamination.",
-    "pdfPage": 822,
-    "boxed": true,
-    "pdfPageEnd": 823,
-    "bid": "ch70-f36"
-   },
-   {
-    "type": "paragraph",
-    "text": "The ammonia released during deamination of amino acids is removed from the blood almost entirely by conversion into urea. Two mol ecules of ammonia (NH3) and one molecule of carbon di oxide (CO2) combine in the following net reaction:",
-    "pdfPage": 823,
-    "lead": "Urea Formation by the Liver.",
-    "boxed": true,
-    "bid": "ch70-f37"
-   },
-   {
-    "type": "paragraph",
-    "text": "Essentially all urea formed in the human body is synthe sized in the liver. In the absence of the liver or in persons with serious liver disease, ammonia accumulates in the blood. This accumulation of ammonia is extremely toxic, especially to the brain, and can lead to a state called _hepatic coma_.",
-    "pdfPage": 823,
-    "boxed": true,
-    "bid": "ch70-f38"
-   },
-   {
-    "type": "paragraph",
-    "text": "The stages in the formation of urea are essentially the following:",
-    "pdfPage": 823,
-    "boxed": true,
-    "bid": "ch70-f39"
-   },
-   {
-    "type": "paragraph",
-    "text": "After its formation, the urea diffuses from the liver cells into the body fluids and is excreted by the kidneys.",
-    "pdfPage": 823,
-    "boxed": true,
-    "bid": "ch70-f40"
-   },
-   {
-    "type": "paragraph",
-    "text": "Once amino acids have been deaminated, the resulting keto acids can, in most cases, be oxidized to release energy for metabolic purposes. This oxidation usually involves two successive processes: 1. \u0007The keto acid is changed into an appropriate chemi cal substance that can enter the citric acid cycle. 2. \u0007This substance is degraded by the cycle and used for energy in the same manner that acetyl coenzyme A (acetyl-CoA) derived from carbohydrate and lipid me tabolism is used, as explained in Chapters 68 and 69. In general, the amount of adenosine triphosphate formed for each gram of protein that is oxidized is slightly less than that formed for each gram of glucose that is oxi dized.",
-    "pdfPage": 823,
-    "lead": "Oxidation of Deaminated Amino Acids.",
-    "boxed": true,
-    "bid": "ch70-f41"
-   },
-   {
-    "type": "paragraph",
-    "text": "Certain deaminat ed amino acids are similar to the substrates normally used by the cells, mainly the liver cells, to synthesize glucose or fatty acids. For example, deaminated alanine is pyruvic acid, which can be converted into either glucose or gly cogen. Alternatively, it can be converted into acetyl-CoA, which can then be polymerized into fatty acids. Also, two molecules of acetyl-CoA can condense to form acetoacetic acid, which is one of the ketone bodies, as explained in Chapter 69.",
-    "pdfPage": 823,
-    "lead": "Gluconeogenesis and Ketogenesis.",
-    "boxed": true,
-    "bid": "ch70-f42"
-   },
-   {
-    "type": "paragraph",
-    "text": "The conversion of amino acids into glucose or glycogen is called _gluconeogenesis_, and the conversion of amino acids into keto acids or fatty acids is called _ketogenesis_. Of the 20 deaminated amino acids, 18 have chemical structures that allow them to be converted into glucose, and 19 of them can be converted into fatty acids.",
-    "pdfPage": 823,
-    "boxed": true,
-    "bid": "ch70-f43"
-   },
-   {
-    "type": "paragraph",
-    "text": "When a person eats no proteins, a certain proportion of body proteins is degraded into amino acids and then deaminated and oxidized. This process involves 20 to 30 grams of protein each day, which is called the _obligatory loss of proteins._ There fore, to prevent net loss of protein from the body, the average person must ingest a minimum of 20 to 30 grams of protein each day, although this amount depends on multiple factors, including muscle mass, activity, and age; to be on the safe side, a minimum of 60 to 75 grams is usually recommended.",
-    "pdfPage": 823,
-    "boxed": true,
-    "bid": "ch70-f44"
-   },
-   {
-    "type": "paragraph",
-    "text": "The ratios of the different amino acids in the dietary protein must be about the same as the ratios in the body tissues if the entire dietary protein is to be fully usable to form new tissue proteins. If one particular type of essen tial amino acid is low in concentration, the others become unusable because cells synthesize either whole proteins or none at all, as explained in Chapter 3 in relation to protein synthesis. The unusable amino acids are deaminated and oxidized. A protein that has a ratio of amino acids differ ent from that of the average body protein is called a _partial protein_ or an _incomplete protein_, and such a protein is less valuable for nutrition than is a _complete protein_.",
-    "pdfPage": 823,
-    "boxed": true,
-    "bid": "ch70-f45"
-   },
-   {
-    "type": "paragraph",
-    "text": "Except for the 20 to 30 grams of obligatory protein degradation each day, the body uses almost entirely carbohydrates or fats for energy, as long as they are available. However, after several weeks of starvation, when the quantities of stored carbo hydrates and fats begin to run out, the amino acids of the blood are rapidly deaminated and oxidized for energy. From this point on, the proteins of the tissues degrade rapidly—as much as 125 grams daily—and, as a result, cellular functions deteriorate precipitously. Because carbohydrate and fat uti lization for energy normally occurs in preference to protein utilization, carbohydrates and fats are called _protein sparers_.",
-    "pdfPage": 823,
-    "lead": "Effect of Starvation on Protein Degradation.",
-    "boxed": true,
-    "bid": "ch70-f46"
-   },
-   {
-    "type": "paragraph",
-    "text": "Growth hormone causes the tissue proteins to increase. The precise mechanism by which this increase occurs is not fully understood, but it is believed to result mainly from increased transport of amino acids through the cell membranes, acceleration of the DNA and RNA transcription and translation processes for protein synthe sis, and decreased oxidation of tissue proteins.",
-    "pdfPage": 823,
-    "lead": "Growth Hormone Increases the Synthesis of Cellular Proteins.",
-    "boxed": true,
-    "bid": "ch70-f47"
-   },
-   {
-    "type": "paragraph",
-    "text": "Total lack of insulin reduces protein synthesis to almost zero. Insulin ac celerates transport of some amino acids into cells, which could be the stimulus for protein synthesis. Also, insulin re duces protein degradation and increases the availability of glucose to the cells, so the need for amino acids for energy is correspondingly reduced.",
-    "pdfPage": 823,
-    "lead": "Insulin Is Necessary for Protein Synthesis.",
-    "boxed": true,
-    "bid": "ch70-f48"
-   },
-   {
-    "type": "paragraph",
-    "text": "Glucocorticoids secreted by the adrenal cor tex _decrease_ the quantity of protein in _most_ tissues while increasing amino acid concentration in the plasma, as well as increasing _liver proteins and plasma proteins._ Gluco corticoids increase the rate of breakdown of extrahepatic proteins, thereby making increased quantities of amino acids available in the body fluids. This allows the liver to synthesize increased quantities of hepatic cellular proteins and plasma proteins.",
-    "pdfPage": 823,
-    "lead": "Glucocorticoids Increase Breakdown of Most Tissue Proteins.",
-    "boxed": true,
-    "pdfPageEnd": 824,
-    "bid": "ch70-f49"
-   },
-   {
-    "type": "paragraph",
-    "text": "Testosterone, the male sex hormone, causes in creased deposition of protein in tissues throughout the body, especially the contractile proteins of the muscles (a 30%−50% increase). The mechanism of this effect is unknown, but it is definitely different from the effect of growth hormone, in the following way: Growth hormone causes tissues to continue growing almost indefinitely, whereas testosterone causes the muscles and, to a much lesser extent, some other protein tissues to enlarge for only several months. Once the muscles and other pro tein tissues have reached a maximum, despite continued administration of testosterone, further protein deposi tion ceases.",
-    "pdfPage": 824,
-    "lead": "Testosterone Increases Protein Deposition in Tissues.",
-    "boxed": true,
-    "bid": "ch70-f50"
-   },
-   {
-    "type": "paragraph",
-    "text": "Estrogen, the principal female sex hormone, also causes some deposition of protein, but the effect of estrogen is much less compared with that of testosterone.",
-    "pdfPage": 824,
-    "lead": "Estrogen.",
-    "boxed": true,
-    "bid": "ch70-f51"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thyroxine in directly affects protein metabolism by increasing metabo lism of the cells. If insufficient carbohydrates and fats are available for energy, thyroxine causes rapid degradation of proteins and uses them for energy. Conversely, if adequate quantities of carbohydrates and fats are available and excess amino acids are also available in the extracellular fluid, thy roxine can actually increase the rate of protein synthesis. In growing animals or human beings, deficiency of thyroxine causes growth to be greatly inhibited because of lack of pro tein synthesis. In essence, it is believed that thyroxine has little specific effect on protein metabolism but does have an important general effect by increasing the rates of both normal anabolic and normal catabolic protein reactions.",
-    "pdfPage": 824,
-    "lead": "Thyroxine Increases Metabolism of Cells.",
-    "boxed": true,
-    "bid": "ch70-f52"
+    "text": "Bitta tuşlik misolida biz oqsil almaşinuvining hamma halqasini kördik: aminokislota oqimi, saqlaş, almaşinuv, sintez, parçalaniş va gormonal boşqaruv.",
+    "bid": "ch70-o113"
    }
   ]
  },
  "glossary": [
   {
-   "id": "ch70-t-peptid-bogi",
-   "termUz": "Peptid boği",
-   "original": null,
-   "contextUz": "Peptid boği: bir aminokislotaning amino azoti boşqasining karboksil uglerodi bilan boğlanadi, H+ va OH− suv hosil qiladi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-aminokislota",
+   "termUz": "aminokislota",
+   "original": "amino acid",
+   "contextUz": "Amin va karboksil guruhi bor, oqsilning tuzilma birligi."
   },
   {
-   "id": "ch70-t-qondagi-aminokislotalar",
-   "termUz": "Qondagi aminokislotalar",
-   "original": null,
-   "contextUz": "Qondagi aminokislotalar: 35–65 mg/dl (har biriga örtaça ~2 mg/dl).",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-amin-guruhi",
+   "termUz": "amin guruhi",
+   "original": "amino group",
+   "contextUz": "–NH₂; aminokislotadagi azotli guruh."
   },
   {
-   "id": "ch70-t-hujayraga-kirish",
-   "termUz": "Hujayraga kiriş",
-   "original": null,
-   "contextUz": "Hujayraga kiriş: molekulalar teşiklardan diffuziya qiliş uçun juda katta, şuning uçun faqat taşuvçilar orqali yengillaşgan yoki faol transport bilan ötadi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-karboksil-guruhi",
+   "termUz": "karboksil guruhi",
+   "original": "carboxyl group",
+   "contextUz": "–COOH; aminokislotaning kislotali guruhi."
   },
   {
-   "id": "ch70-t-buyrak-ostonasi",
-   "termUz": "Buyrak ostonasi",
-   "original": null,
-   "contextUz": "Buyrak ostonasi: glomerulda filtrlangan aminokislotalar proksimal kanalçada ikkilamçi faol transport bilan qayta söriladi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-yon-zanjir",
+   "termUz": "yon zanjir",
+   "original": "side chain (R group)",
+   "contextUz": "Aminokislotalarni bir-biridan farqlovçi qism."
   },
   {
-   "id": "ch70-t-hujayrada-saqlash",
-   "termUz": "Hujayrada saqlaş",
-   "original": null,
-   "contextUz": "Hujayrada saqlaş: aminokislotalar mRNK va ribosomalar boşqaruvida darhol oqsilga aylanadi, şuning uçun erkin aminokislota konsentratsiyasi past.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-peptid-bog-i",
+   "termUz": "peptid boği",
+   "original": "peptide bond",
+   "contextUz": "–CO–NH– boği; ikki aminokislota orasida suv ajralib hosil böladi."
   },
   {
-   "id": "ch70-t-plazma-darajasini-boshqarish",
-   "termUz": "Plazma darajasini boşqariş",
-   "original": null,
-   "contextUz": "Plazma darajasini boşqariş: plazmadagi aminokislota kamaysa, hujayralardan çiqariladi, şu bilan har bir turning plazma konsentratsiyasi barqaror turadi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-peptid-zanjiri",
+   "termUz": "peptid zanjiri",
+   "original": "peptide chain",
+   "contextUz": "Peptid boğlari bilan ulangan aminokislotalar ketma-ketligi."
   },
   {
-   "id": "ch70-t-yuqori-chegara",
-   "termUz": "Yuqori çegara",
-   "original": null,
-   "contextUz": "Yuqori çegara: har bir hujayra turi ma’lum miqdordan ortiq oqsil saqlay olmaydi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-vodorod-bog-i",
+   "termUz": "vodorod boği",
+   "original": "hydrogen bond",
+   "contextUz": "CO va NH guruhlari orasidagi kuçsiz boğ; oqsil şaklini uşlaydi."
   },
   {
-   "id": "ch70-t-albumin-globulin-fibrinogen",
-   "termUz": "albumin, globulin, fibrinogen",
-   "original": null,
-   "contextUz": "Asosiy turlari: albumin, globulin, fibrinogen.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-labil-oqsil",
+   "termUz": "labil oqsil",
+   "original": "labile protein",
+   "contextUz": "Tez parçalanib, qayta sintez qilinadigan oqsil."
   },
   {
-   "id": "ch70-t-hosil-bolishi",
-   "termUz": "Hosil bölişi",
-   "original": null,
-   "contextUz": "Hosil bölişi: deyarli barça albumin va fibrinogen hamda globulinlarning 50–80% jigarda.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-plazma-oqsillari",
+   "termUz": "plazma oqsillari",
+   "original": "plasma proteins",
+   "contextUz": "Albumin, globulinlar va fibrinogen."
   },
   {
-   "id": "ch70-t-jigar-sirrozi",
-   "termUz": "Jigar sirrozi",
-   "original": null,
-   "contextUz": "Jigar sirrozi: jigar hujayralari fibroz töqimaga almaşadi → plazma oqsillari sintezi kamayadi → kolloid osmotik bosim pasayadi → umumiy şiş (25-bob).",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-albumin",
+   "termUz": "albumin",
+   "original": "albumin",
+   "contextUz": "Kolloid osmotik bosimni hosil qiluvçi asosiy plazma oqsili."
   },
   {
-   "id": "ch70-t-aminokislota-manbai-sifatida",
-   "termUz": "Aminokislota manbai sifatida",
-   "original": null,
-   "contextUz": "Aminokislota manbai sifatida: töqimalar oqsilga muhtoj bölsa, makrofaglar plazma oqsillarini butunligiça pinotsitoz qilib, aminokislotalarga parçalaydi va qonga qaytaradi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-globulin",
+   "termUz": "globulin",
+   "original": "globulin",
+   "contextUz": "Taşiş, ferment va immunitet vazifasidagi plazma oqsillari."
   },
   {
-   "id": "ch70-t-qaytar-muvozanat-70-2-rasm",
-   "termUz": "Qaytar muvozanat (70-2-rasm)",
-   "original": null,
-   "contextUz": "Qaytar muvozanat (70-2-rasm): plazma oqsillari ↔ plazma aminokislotalari ↔ töqima oqsillari.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-gamma-globulin",
+   "termUz": "gamma-globulin",
+   "original": "gamma globulin",
+   "contextUz": "Antitelolar; limfoid töqimada hosil böladi."
   },
   {
-   "id": "ch70-t-almashinmaydigan-essential",
-   "termUz": "almaşinmaydigan (essential)",
-   "original": null,
-   "contextUz": "10 tasi tanada sintezlanadi (almaşinadigan), 10 tasi sintezlanmaydi yoki yetarli sintezlanmaydi — almaşinmaydigan (essential), ovqatdan olinişi şart.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-fibrinogen",
+   "termUz": "fibrinogen",
+   "original": "fibrinogen",
+   "contextUz": "Qon ivişida fibringa aylanuvçi plazma oqsili."
   },
   {
-   "id": "ch70-t-keto-kislotalar",
-   "termUz": "α-keto kislotalar",
-   "original": null,
-   "contextUz": "Almaşinadigan aminokislotalar sintezi tegişli α-keto kislotalar hosil bölişiga boğliq.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-kolloid-osmotik-bosim",
+   "termUz": "kolloid osmotik bosim",
+   "original": "colloid osmotic pressure",
+   "contextUz": "Plazma oqsillari hosil qiluvçi, suvni tomirda uşlovçi bosim."
   },
   {
-   "id": "ch70-t-transaminlanish",
-   "termUz": "Transaminlaniş",
-   "original": null,
-   "contextUz": "Transaminlaniş: amino guruh α-keto kislotaga ötadi, keto kislorod esa donorga.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-pinotsitoz",
+   "termUz": "pinotsitoz",
+   "original": "pinocytosis",
+   "contextUz": "Hujayraning suyuqlik va eritilgan moddalarni pufakça bilan yutişi."
+  },
+  {
+   "id": "ch70-t-makrofag",
+   "termUz": "makrofag",
+   "original": "macrophage",
+   "contextUz": "Plazma oqsillarini yutib aminokislotaga parçalovçi hujayra."
+  },
+  {
+   "id": "ch70-t-almas-tirib-bo-lmaydigan-aminokislota",
+   "termUz": "almaştirib bölmaydigan aminokislota",
+   "original": "essential amino acid",
+   "contextUz": "Tanada sintezlanmaydi, ovqat bilan kelişi şart."
+  },
+  {
+   "id": "ch70-t-almas-tirsa-bo-ladigan-aminokislota",
+   "termUz": "almaştirsa böladigan aminokislota",
+   "original": "nonessential amino acid",
+   "contextUz": "Tanada keto kislotadan sintezlanadi."
+  },
+  {
+   "id": "ch70-t-α-keto-kislota",
+   "termUz": "α-keto kislota",
+   "original": "α-keto acid",
+   "contextUz": "Aminokislotaning aminsiz uglerod skeleti."
+  },
+  {
+   "id": "ch70-t-transaminlanis",
+   "termUz": "transaminlaniş",
+   "original": "transamination",
+   "contextUz": "Amin guruhini bir moddadan boşqasiga köçiriş."
+  },
+  {
+   "id": "ch70-t-aminotransferaza",
+   "termUz": "aminotransferaza",
+   "original": "aminotransferase",
+   "contextUz": "Transaminlanişni tezlaştiruvçi ferment."
+  },
+  {
+   "id": "ch70-t-piridoksal-fosfat",
+   "termUz": "piridoksal fosfat",
+   "original": "pyridoxal phosphate",
+   "contextUz": "B₆ vitaminining faol şakli, aminotransferaza kofaktori."
   },
   {
    "id": "ch70-t-glutamin",
-   "termUz": "Glutamin",
-   "original": null,
-   "contextUz": "Glutamin töqimalarda köp va amino guruhlar “ombori” vazifasini bajaradi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "glutamin",
+   "original": "glutamine",
+   "contextUz": "Amin guruhlarining töqimadagi asosiy ombori."
   },
   {
-   "id": "ch70-t-aminotransferazalar",
-   "termUz": "aminotransferazalar",
-   "original": null,
-   "contextUz": "Transaminlanişni aminotransferazalar katalizlaydi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-deaminlanis",
+   "termUz": "deaminlaniş",
+   "original": "deamination",
+   "contextUz": "Aminokislotadan amin guruhini olib taşlaş."
   },
   {
-   "id": "ch70-t-dezaminlanish",
-   "termUz": "Dezaminlaniş",
-   "original": null,
-   "contextUz": "Dezaminlaniş asosan transaminlaniş orqali: aminokislota + α-ketoglutarat → α-keto kislota + glutamat.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-ammiak",
+   "termUz": "ammiak",
+   "original": "ammonia",
+   "contextUz": "NH₃; deaminlaniş mahsuloti, miyaga zaharli."
   },
   {
-   "id": "ch70-t-mochevina-hosil-bolishi-jigar",
-   "termUz": "Moçevina hosil bölişi (jigar)",
-   "original": null,
-   "contextUz": "Moçevina hosil bölişi (jigar): 2NH3 + CO2 → moçevina + H2O.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-moc-evina",
+   "termUz": "moçevina",
+   "original": "urea",
+   "contextUz": "Ammiakdan jigarda hosil böladigan zaharsiz azot çiqindisi."
   },
   {
-   "id": "ch70-t-jigar-komasiga",
-   "termUz": "jigar komasiga",
-   "original": null,
-   "contextUz": "Jigar bölmasa yoki oğir jigar kasalligida ammiak qonda töplanadi; u ayniqsa miya uçun juda zaharli va jigar komasiga olib kelişi mumkin.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-moc-evina-sikli",
+   "termUz": "moçevina sikli",
+   "original": "urea (ornithine) cycle",
+   "contextUz": "Ornitin–sitrullin–arginin orqali moçevina hosil qiluvçi sikl."
   },
   {
-   "id": "ch70-t-dezaminlangan-aminokislotalarning-oksidlanishi",
-   "termUz": "Dezaminlangan aminokislotalarning oksidlanişi",
-   "original": null,
-   "contextUz": "Dezaminlangan aminokislotalarning oksidlanişi: keto kislota limon kislota sikliga kira oladigan moddaga aylanadi va asetil-KoA kabi energiya uçun parçalanadi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-arginaza",
+   "termUz": "arginaza",
+   "original": "arginase",
+   "contextUz": "Arginindan moçevina ajratuvçi ferment."
   },
   {
-   "id": "ch70-t-glyukoneogenez-va-ketogenez",
-   "termUz": "Glyukoneogenez va ketogenez",
-   "original": null,
-   "contextUz": "Glyukoneogenez va ketogenez: masalan, dezaminlangan alanin = piruvat; u glyukoza/glikogenga yoki asetil-KoA orqali yoğ kislotalariga aylanişi mumkin; ikki asetil-KoA asetoasetatni (keton tana) hosil qiladi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-jigar-komasi",
+   "termUz": "jigar komasi",
+   "original": "hepatic coma",
+   "contextUz": "Qonda ammiak töplanişidan kelib çiqqan miya faoliyati buzilişi."
   },
   {
-   "id": "ch70-t-majburiy-yoqotish",
-   "termUz": "majburiy yöqotiş",
-   "original": null,
-   "contextUz": "Oqsil yemagan odamda ham kuniga 20–30 g tana oqsili parçalanib oksidlanadi (majburiy yöqotiş).",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-glyukoneogenez",
+   "termUz": "glyukoneogenez",
+   "original": "gluconeogenesis",
+   "contextUz": "Aminokislotadan glyukoza yoki glikogen hosil bölişi."
   },
   {
-   "id": "ch70-t-toliq-bolmagan-partial-incomplete-oqsil",
-   "termUz": "töliq bölmagan (partial/incomplete) oqsil",
-   "original": null,
-   "contextUz": "Nisbati boşqaça oqsil töliq bölmagan (partial/incomplete) oqsil deyiladi va töliq oqsildan kam qimmatli.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-ketogenez",
+   "termUz": "ketogenez",
+   "original": "ketogenesis",
+   "contextUz": "Aminokislotadan keto kislotalar yoki yoğ kislotalari hosil bölişi."
   },
   {
-   "id": "ch70-t-ochlik",
-   "termUz": "Oçlik",
-   "original": null,
-   "contextUz": "Oçlik: majburiy 20–30 g dan taşqari, uglevod va yoğ mavjud ekan, energiya deyarli faqat ulardan olinadi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-majburiy-oqsil-yo-qotis-i",
+   "termUz": "majburiy oqsil yöqotişi",
+   "original": "obligatory loss of proteins",
+   "contextUz": "Oqsilsiz ovqatda ham kuniga 20–30 g oqsil parçalanişi."
   },
   {
-   "id": "ch70-t-oqsilni-tejovchilar-protein-sparers",
-   "termUz": "oqsilni tejovçilar (protein sparers)",
-   "original": null,
-   "contextUz": "Şuning uçun uglevod va yoğlar oqsilni tejovçilar (protein sparers) deyiladi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-to-liq-oqsil",
+   "termUz": "töliq oqsil",
+   "original": "complete protein",
+   "contextUz": "Aminokislota nisbati tana oqsiliga yaqin oqsil."
   },
   {
-   "id": "ch70-t-osish-gormoni",
-   "termUz": "Ösiş gormoni",
-   "original": null,
-   "contextUz": "Ösiş gormoni: hujayra oqsillarini oşiradi; ehtimoliy mexanizm — membranadan aminokislota transportini oşiriş, DNK/RNK transkripsiya va translyatsiyasini tezlaştiriş, töqima oqsillari oksidlanişini kamaytiriş.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-to-liq-bo-lmagan-oqsil",
+   "termUz": "töliq bölmagan oqsil",
+   "original": "partial (incomplete) protein",
+   "contextUz": "Biror almaştirib bölmaydigan aminokislotasi kam oqsil."
   },
   {
-   "id": "ch70-t-insulin",
-   "termUz": "Insulin",
-   "original": null,
-   "contextUz": "Insulin: töliq yetişmasa oqsil sintezi deyarli nolga tuşadi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch70-t-oqsilni-tejovc-ilar",
+   "termUz": "oqsilni tejovçilar",
+   "original": "protein sparers",
+   "contextUz": "Uglevod va yoğlar; ular bor ekan oqsil yoqilmaydi."
+  },
+  {
+   "id": "ch70-t-kvas-iorkor",
+   "termUz": "kvaşiorkor",
+   "original": "kwashiorkor",
+   "contextUz": "Oqsil yetişmovçiligidan gipoalbuminemiya va şiş bilan keçuvçi kasallik."
+  },
+  {
+   "id": "ch70-t-kaxeksiya",
+   "termUz": "kaxeksiya",
+   "original": "cachexia",
+   "contextUz": "Kasallik tufayli muşak va oqsilning keskin kamayişi."
+  },
+  {
+   "id": "ch70-t-o-sis-gormoni",
+   "termUz": "ösiş gormoni",
+   "original": "growth hormone",
+   "contextUz": "Töqima oqsilini oşiruvçi gormon."
   },
   {
    "id": "ch70-t-glyukokortikoidlar",
-   "termUz": "Glyukokortikoidlar",
-   "original": null,
-   "contextUz": "Glyukokortikoidlar: köp töqimalarda (jigardan taşqari) oqsilni kamaytiradi, plazma aminokislotalarini oşiradi; bu jigarga hujayra oqsillari va plazma oqsillarini köproq sintezlaş imkonini beradi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch70-t-testosteron",
-   "termUz": "Testosteron",
-   "original": null,
-   "contextUz": "Testosteron: töqimalarda, ayniqsa muşak qisqaruvçi oqsillarida oqsil töplanişini 30–50% ga oşiradi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch70-t-estrogen",
-   "termUz": "Estrogen",
-   "original": null,
-   "contextUz": "Estrogen: oqsil töplanişiga ança kuçsizroq ta’sir qiladi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch70-t-tiroksin",
-   "termUz": "Tiroksin",
-   "original": null,
-   "contextUz": "Tiroksin: bilvosita, hujayra metabolizmini oşirib ta’sir qiladi.",
-   "lessonId": "ch70",
-   "topicId": "13",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "glyukokortikoidlar",
+   "original": "glucocorticoids",
+   "contextUz": "Töqima oqsilini parçalab, jigar va plazma oqsilini oşiruvçi gormonlar."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 822,
-   "printedPage": "817",
-   "text": "This second group of amino acids that cannot be synthesized is called the essential amino acids"
-  },
-  {
-   "pdfPage": 823,
-   "printedPage": "818",
-   "text": "The conversion of amino acids into glucose or glycogen is called gluconeogenesis, and the conversion of amino acids into keto acids or fatty acids is called ketogenesis"
-  },
-  {
-   "pdfPage": 823,
-   "printedPage": "818",
-   "text": "This process involves 20 to 30 grams of protein each day, which is called the obligatory loss of proteins"
-  },
-  {
-   "pdfPage": 823,
-   "printedPage": "818",
-   "text": "A protein that has a ratio of amino acids different from that of the average body protein is called a partial protein or an incomplete protein, and such a protein is less valuable for nutrition than is a complete protein"
-  },
-  {
-   "pdfPage": 823,
-   "printedPage": "818",
-   "text": "Because carbohydrate and fat utilization for energy normally occurs in preference to protein utilization, carbohydrates and fats are called protein sparers"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 819,
-   "printedPage": "814",
-   "text": "A hydrogen ion Blood Amino Acids The normal concentration of amino acids in the blood is between 35 and 65 mg/dl, which is an average of about 2 mg/dl for each of the 20 amino acids, although some are present in far greater amounts than are others"
-  },
-  {
-   "pdfPage": 820,
-   "printedPage": "815",
-   "text": "Soon after a meal, the amino acid concentration in a person’s blood rises, but the increase is usually only a few milligrams per deciliter, for two reasons: First, protein digestion and absorption are usually extended over 2 to 3 hours, which allows only small quantities of amino acids to be absorbed at a time"
-  },
-  {
-   "pdfPage": 820,
-   "printedPage": "815",
-   "text": "Second, after entering the blood, the additional 866 amino acids are absorbed within 5 to 10 minutes by cells throughout the body, especially by the liver"
-  },
-  {
-   "pdfPage": 821,
-   "printedPage": "816",
-   "text": "Essentially all the albumin and fibrinogen of the plasma proteins, as well as 50% to 80% of the globulins, are formed in the liver"
-  },
-  {
-   "pdfPage": 821,
-   "printedPage": "816",
-   "text": "The rate of plasma protein formation by the liver can be extremely high—as much as 30 g/day"
-  },
-  {
-   "pdfPage": 821,
-   "printedPage": "816",
-   "text": "Occasionally, a person with severe renal disease loses as much as 20 grams of plasma protein in the urine each day for months, and this plasma protein is continually replaced mainly by liver production of the required proteins"
-  },
-  {
-   "pdfPage": 822,
-   "printedPage": "817",
-   "text": "On the basis of radioactive tracer studies, it has been estimated that normally about 400 grams of body protein are synthesized and degraded each day as part of the continual state of flux of amino acids, which demonstrates the general principle of reversible exchange of amino acids among the different proteins of the body"
-  },
-  {
-   "pdfPage": 823,
-   "printedPage": "818",
-   "text": "This process involves 20 to 30 grams of protein each day, which is called the obligatory loss of proteins"
-  },
-  {
-   "pdfPage": 823,
-   "printedPage": "818",
-   "text": "Therefore, to prevent net loss of protein from the body, the average person must ingest a minimum of 20 to 30 grams of protein each day, although this amount depends on multiple factors, including muscle mass, activity, and age; to be on the safe side, a minimum of 60 to 75 grams is usually recommended"
-  },
-  {
-   "pdfPage": 823,
-   "printedPage": "818",
-   "text": "Except for the 20 to 30 grams of obligatory protein degradation each day, the body uses almost entirely carbohydrates or fats for energy, as long as they are available"
-  },
-  {
-   "pdfPage": 823,
-   "printedPage": "818",
-   "text": "From this point on, the proteins of the tissues degrade rapidly—as much as 125 grams daily—and, as a result, cellular functions deteriorate precipitously"
-  },
-  {
-   "pdfPage": 824,
-   "printedPage": "819",
-   "text": "Testosterone, the male sex hormone, causes in- creased deposition of protein in tissues throughout the body, especially the contractile proteins of the muscles (a 30%−50% increase)"
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-70-01",
-  "gh14-fig-70-02",
-  "gh14-fig-70-03"
+  "r-ch70-01",
+  "r-ch70-03",
+  "r-ch70-02",
+  "r-ch70-04",
+  "r-ch70-05",
+  "r-ch70-06",
+  "r-ch70-07"
  ],
  "estMinutes": 18,
  "counts": {
-  "figures": 3,
-  "figuresIncluded": 3,
-  "terms": 32,
-  "words": 3564,
-  "unplacedInSummary": 3
+  "figures": 7,
+  "figuresIncluded": 7,
+  "terms": 39,
+  "words": 3155,
+  "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T13:59:02+00:00"
+ "importedAt": "2026-11-14T13:59:02+00:00",
+ "own": true
 }
