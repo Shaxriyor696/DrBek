@@ -2,26 +2,18 @@
  "id": "ch66",
  "topicId": "12",
  "order": 4,
- "titleUz": "Oşqozon-içak yölida hazm va söriliş",
+ "titleUz": "Hazm va söriliş",
  "titleOriginal": "Digestion and Absorption in the Gastrointestinal Tract",
- "subtitle": "*Digestion and Absorption in the Gastrointestinal Tract* — XII bo‘lim, PDF 780–789",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (66), Boron (44, 45), Costanzo (8), Ganong (26, 27)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 66,
   "unit": "XII",
-  "pdfPages": [
-   780,
-   789
-  ],
-  "printedPages": [
-   775,
-   784
-  ],
-  "notesFile": "guyton-notes/ch66-digestion-and-absorption-in-the-gastrointestinal-tract.md",
-  "summaryFile": "guyton-notes/summaries/ch66.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (66), Boron (44, 45), Costanzo (8), Ganong (26, 27)"
  },
  "pdfPages": [
   780,
@@ -33,2548 +25,1398 @@
  ],
  "outline": [
   {
-   "level": 1,
-   "title": "DIGESTION OF VARIOUS FOODS BY HYDROLYSIS",
-   "pdfPage": 780,
-   "printedPage": "775",
-   "id": "ch66-h-digestion-of-various-foods-by-hydrolysis"
+   "level": 2,
+   "title": "Kiriş",
+   "id": "ch66-kiris"
   },
   {
    "level": 2,
-   "title": "Hydrolysis of Carbohydrates",
-   "pdfPage": 780,
-   "printedPage": "775",
-   "id": "ch66-h-hydrolysis-of-carbohydrates"
+   "title": "Hazmning yagona kimyosi — gidroliz",
+   "id": "ch66-hazmning-yagona-kimyosi-gidroliz"
   },
   {
    "level": 2,
-   "title": "Hydrolysis of Fats",
-   "pdfPage": 780,
-   "printedPage": "775",
-   "id": "ch66-h-hydrolysis-of-fats"
+   "title": "Uglevodlar hazmi",
+   "id": "ch66-uglevodlar-hazmi"
   },
   {
    "level": 2,
-   "title": "Hydrolysis of Proteins",
-   "pdfPage": 780,
-   "printedPage": "775",
-   "id": "ch66-h-hydrolysis-of-proteins"
+   "title": "Oqsillar hazmi",
+   "id": "ch66-oqsillar-hazmi"
   },
   {
    "level": 2,
-   "title": "Digestion of Carbohydrates",
-   "pdfPage": 780,
-   "printedPage": "775",
-   "id": "ch66-h-digestion-of-carbohydrates"
+   "title": "Yoğlar hazmi",
+   "id": "ch66-yog-lar-hazmi"
   },
   {
    "level": 3,
-   "title": "Carbohydrate Foods of the Diet",
-   "pdfPage": 780,
-   "printedPage": "775",
-   "id": "ch66-h-carbohydrate-foods-of-the-diet"
+   "title": "1-qadam: emulsiyalaş",
+   "id": "ch66-1-qadam-emulsiyalas"
   },
   {
    "level": 3,
-   "title": "Digestion of Carbohydrates Begins in the Mouth and Stomach",
-   "pdfPage": 780,
-   "printedPage": "775",
-   "id": "ch66-h-digestion-of-carbohydrates-begins-in-the-mouth-and-stomach"
+   "title": "2-qadam: lipaza",
+   "id": "ch66-2-qadam-lipaza"
+  },
+  {
+   "level": 3,
+   "title": "3-qadam: mitsellalar",
+   "id": "ch66-3-qadam-mitsellalar"
   },
   {
    "level": 2,
-   "title": "Digestion of Carbohydrates in the Small Intestine",
-   "pdfPage": 781,
-   "printedPage": "776",
-   "id": "ch66-h-digestion-of-carbohydrates-in-the-small-intestine"
+   "title": "Sörilişning umumiy qoidalari",
+   "id": "ch66-so-rilis-ning-umumiy-qoidalari"
   },
   {
    "level": 3,
-   "title": "Digestion by Pancreatic Amylase",
-   "pdfPage": 781,
-   "printedPage": "776",
-   "id": "ch66-h-digestion-by-pancreatic-amylase"
+   "title": "Qayerda söriladi?",
+   "id": "ch66-qayerda-so-riladi"
   },
   {
    "level": 3,
-   "title": "Hydrolysis of Disaccharides and Small Glucose Polymers Into Monosaccharides by Intestinal Epithelial Enzymes",
-   "pdfPage": 781,
-   "printedPage": "776",
-   "id": "ch66-h-hydrolysis-of-disaccharides-and-small-glucose-polymers-into-"
+   "title": "Söriluvçi yuza",
+   "id": "ch66-so-riluvc-i-yuza"
+  },
+  {
+   "level": 3,
+   "title": "Vorsinka tuzilişi",
+   "id": "ch66-vorsinka-tuzilis-i"
+  },
+  {
+   "level": 3,
+   "title": "Nima va qança söriladi?",
+   "id": "ch66-nima-va-qanc-a-so-riladi"
   },
   {
    "level": 2,
-   "title": "Digestion of Proteins",
-   "pdfPage": 781,
-   "printedPage": "776",
-   "id": "ch66-h-digestion-of-proteins"
+   "title": "Suv va tuzlarning sörilişi",
+   "id": "ch66-suv-va-tuzlarning-so-rilis-i"
   },
   {
    "level": 3,
-   "title": "Proteins of the Diet",
-   "pdfPage": 781,
-   "printedPage": "776",
-   "id": "ch66-h-proteins-of-the-diet"
+   "title": "Suv — faqat osmos bilan",
+   "id": "ch66-suv-faqat-osmos-bilan"
   },
   {
    "level": 3,
-   "title": "Digestion of Proteins in the Stomach",
-   "pdfPage": 781,
-   "printedPage": "776",
-   "id": "ch66-h-digestion-of-proteins-in-the-stomach"
+   "title": "Natriy",
+   "id": "ch66-natriy"
   },
   {
    "level": 3,
-   "title": "Most Protein Digestion Results From Actions of Pancreatic Proteolytic Enzymes",
-   "pdfPage": 782,
-   "printedPage": "777",
-   "id": "ch66-h-most-protein-digestion-results-from-actions-of-pancreatic-pr"
+   "title": "Xlor va bikarbonat",
+   "id": "ch66-xlor-va-bikarbonat"
   },
   {
    "level": 3,
-   "title": "Digestion of Peptides by Peptidases in the Enterocytes That Line the Small Intestinal Villi",
-   "pdfPage": 782,
-   "printedPage": "777",
-   "id": "ch66-h-digestion-of-peptides-by-peptidases-in-the-enterocytes-that-"
+   "title": "Kripta sekretsiyasi va vabo",
+   "id": "ch66-kripta-sekretsiyasi-va-vabo"
+  },
+  {
+   "level": 3,
+   "title": "Boşqa ionlar",
+   "id": "ch66-bos-qa-ionlar"
   },
   {
    "level": 2,
-   "title": "Digestion of Fats",
-   "pdfPage": 782,
-   "printedPage": "777",
-   "id": "ch66-h-digestion-of-fats"
+   "title": "Ozuqa moddalarining sörilişi",
+   "id": "ch66-ozuqa-moddalarining-so-rilis-i"
   },
   {
    "level": 3,
-   "title": "Fats of the Diet",
-   "pdfPage": 782,
-   "printedPage": "777",
-   "id": "ch66-h-fats-of-the-diet"
+   "title": "Monosaxaridlar",
+   "id": "ch66-monosaxaridlar"
   },
   {
    "level": 3,
-   "title": "Digestion of Fats Occurs Mainly in the Small Intestine",
-   "pdfPage": 783,
-   "printedPage": "778",
-   "id": "ch66-h-digestion-of-fats-occurs-mainly-in-the-small-intestine"
+   "title": "Aminokislotalar va peptidlar",
+   "id": "ch66-aminokislotalar-va-peptidlar"
   },
   {
    "level": 3,
-   "title": "The First Step in Fat Digestion Is Emulsification by Bile Acids and Lecithin",
-   "pdfPage": 783,
-   "printedPage": "778",
-   "id": "ch66-h-the-first-step-in-fat-digestion-is-emulsification-by-bile-ac"
-  },
-  {
-   "level": 3,
-   "title": "Triglycerides Are Digested by Pancreatic Lipase",
-   "pdfPage": 783,
-   "printedPage": "778",
-   "id": "ch66-h-triglycerides-are-digested-by-pancreatic-lipase"
-  },
-  {
-   "level": 3,
-   "title": "End Products of Fat Digestion Are Free Fatty Acids",
-   "pdfPage": 783,
-   "printedPage": "778",
-   "id": "ch66-h-end-products-of-fat-digestion-are-free-fatty-acids"
-  },
-  {
-   "level": 3,
-   "title": "Bile Salts Form Micelles That Accelerate Fat Digestion",
-   "pdfPage": 783,
-   "printedPage": "778",
-   "id": "ch66-h-bile-salts-form-micelles-that-accelerate-fat-digestion"
-  },
-  {
-   "level": 3,
-   "title": "Digestion of Cholesterol Esters and Phospholipids",
-   "pdfPage": 783,
-   "printedPage": "778",
-   "id": "ch66-h-digestion-of-cholesterol-esters-and-phospholipids"
-  },
-  {
-   "level": 1,
-   "title": "Basic Principles of Gastrointestinal Absorption",
-   "pdfPage": 784,
-   "printedPage": "779",
-   "id": "ch66-h-basic-principles-of-gastrointestinal-absorption"
+   "title": "Yoğlar",
+   "id": "ch66-yog-lar"
   },
   {
    "level": 2,
-   "title": "Anatomical Basis of Absorption",
-   "pdfPage": 784,
-   "printedPage": "779",
-   "id": "ch66-h-anatomical-basis-of-absorption"
-  },
-  {
-   "level": 3,
-   "title": "Folds of Kerckring, Villi, and Microvilli Increase the Mucosal Absorptive Area by Nearly 1000-Fold",
-   "pdfPage": 784,
-   "printedPage": "779",
-   "id": "ch66-h-folds-of-kerckring-villi-and-microvilli-increase-the-mucosal"
-  },
-  {
-   "level": 1,
-   "title": "Absorption in the Small Intestine",
-   "pdfPage": 785,
-   "printedPage": "780",
-   "id": "ch66-h-absorption-in-the-small-intestine"
+   "title": "Kunlik suyuqlik balansi",
+   "id": "ch66-kunlik-suyuqlik-balansi"
   },
   {
    "level": 2,
-   "title": "Isosmotic Absorption of Water",
-   "pdfPage": 785,
-   "printedPage": "780",
-   "id": "ch66-h-isosmotic-absorption-of-water"
+   "title": "Qaysi modda qayerda söriladi?",
+   "id": "ch66-qaysi-modda-qayerda-so-riladi"
   },
   {
    "level": 2,
-   "title": "Absorption of Ions",
-   "pdfPage": 785,
-   "printedPage": "780",
-   "id": "ch66-h-absorption-of-ions"
+   "title": "Yöğon içakda söriliş va najas hosil bölişi",
+   "id": "ch66-yo-g-on-ic-akda-so-rilis-va-najas-hosil-bo-lis-i"
   },
   {
    "level": 3,
-   "title": "Sodium Is Actively Transported Through the Intestinal Membrane",
-   "pdfPage": 785,
-   "printedPage": "780",
-   "id": "ch66-h-sodium-is-actively-transported-through-the-intestinal-membra"
+   "title": "Bakteriyalar",
+   "id": "ch66-bakteriyalar"
   },
   {
    "level": 3,
-   "title": "Osmosis of the Water",
-   "pdfPage": 786,
-   "printedPage": "781",
-   "id": "ch66-h-osmosis-of-the-water"
-  },
-  {
-   "level": 3,
-   "title": "Aldosterone Greatly Enhances Sodium Absorption",
-   "pdfPage": 786,
-   "printedPage": "781",
-   "id": "ch66-h-aldosterone-greatly-enhances-sodium-absorption"
-  },
-  {
-   "level": 3,
-   "title": "Absorption of Chloride Ions in the Small Intestine",
-   "pdfPage": 786,
-   "printedPage": "781",
-   "id": "ch66-h-absorption-of-chloride-ions-in-the-small-intestine"
-  },
-  {
-   "level": 3,
-   "title": "Absorption of Bicarbonate Ions in the Duodenum and Jejunum",
-   "pdfPage": 786,
-   "printedPage": "781",
-   "id": "ch66-h-absorption-of-bicarbonate-ions-in-the-duodenum-and-jejunum"
-  },
-  {
-   "level": 3,
-   "title": "Secretion of Bicarbonate and Absorption of Chloride Ions in the Ileum and Large Intestine",
-   "pdfPage": 786,
-   "printedPage": "781",
-   "id": "ch66-h-secretion-of-bicarbonate-and-absorption-of-chloride-ions-in-"
-  },
-  {
-   "level": 3,
-   "title": "Active Absorption of Calcium, Iron, Potassium, Magnesium, and Phosphate",
-   "pdfPage": 787,
-   "printedPage": "782",
-   "id": "ch66-h-active-absorption-of-calcium-iron-potassium-magnesium-and-ph"
+   "title": "Najas tarkibi",
+   "id": "ch66-najas-tarkibi"
   },
   {
    "level": 2,
-   "title": "Absorption of Nutrients",
-   "pdfPage": 787,
-   "printedPage": "782",
-   "id": "ch66-h-absorption-of-nutrients"
-  },
-  {
-   "level": 3,
-   "title": "Carbohydrates Are Mainly Absorbed as Monosaccharides",
-   "pdfPage": 787,
-   "printedPage": "782",
-   "id": "ch66-h-carbohydrates-are-mainly-absorbed-as-monosaccharides"
-  },
-  {
-   "level": 4,
-   "title": "Glucose Is Transported by a Sodium CoTransport Mechanism",
-   "pdfPage": 787,
-   "printedPage": "782",
-   "id": "ch66-h-glucose-is-transported-by-a-sodium-cotransport-mechanism"
-  },
-  {
-   "level": 4,
-   "title": "Absorption of Other Monosaccharides",
-   "pdfPage": 788,
-   "printedPage": "783",
-   "id": "ch66-h-absorption-of-other-monosaccharides"
-  },
-  {
-   "level": 3,
-   "title": "Absorption of Proteins as Dipeptides, Tripeptides, or Amino Acids",
-   "pdfPage": 788,
-   "printedPage": "783",
-   "id": "ch66-h-absorption-of-proteins-as-dipeptides-tripeptides-or-amino-ac"
-  },
-  {
-   "level": 3,
-   "title": "Absorption of Fats",
-   "pdfPage": 788,
-   "printedPage": "783",
-   "id": "ch66-h-absorption-of-fats"
-  },
-  {
-   "level": 4,
-   "title": "Direct Absorption of Fatty Acids Into the Portal Blood",
-   "pdfPage": 788,
-   "printedPage": "783",
-   "id": "ch66-h-direct-absorption-of-fatty-acids-into-the-portal-blood"
-  },
-  {
-   "level": 1,
-   "title": "Absorption in the Large Intestine: Formation of Feces",
-   "pdfPage": 788,
-   "printedPage": "783",
-   "id": "ch66-h-absorption-in-the-large-intestine-formation-of-feces"
-  },
-  {
-   "level": 2,
-   "title": "Absorption and Secretion of Electrolytes and Water",
-   "pdfPage": 789,
-   "printedPage": "784",
-   "id": "ch66-h-absorption-and-secretion-of-electrolytes-and-water"
-  },
-  {
-   "level": 2,
-   "title": "Maximum Absorption Capacity of the Large Intestine",
-   "pdfPage": 789,
-   "printedPage": "784",
-   "id": "ch66-h-maximum-absorption-capacity-of-the-large-intestine"
-  },
-  {
-   "level": 2,
-   "title": "Composition of the Feces",
-   "pdfPage": 789,
-   "printedPage": "784",
-   "id": "ch66-h-composition-of-the-feces"
+   "title": "Bir misolda butun bölim",
+   "id": "ch66-bir-misolda-butun-bo-lim"
   }
  ],
  "objectives": [
-  "Hazm — gidroliz",
-  "Uglevodlar hazmi",
-  "Oqsillar hazmi",
-  "Yog‘lar hazmi",
-  "So‘rilishning asoslari",
-  "Ingichka ichakda so‘rilish",
-  "Ionlar so‘rilishi",
-  "Ozuqalar so‘rilishi",
-  "Yo‘g‘on ichakda so‘rilish va najas hosil bo‘lishi"
+  "Gidroliz uç asosiy ozuqa moddasining umumiy hazm yöli ekanini tuşuntiriş",
+  "Uglevod, oqsil va yoğlar hazmining bosqiçlari va fermentlarini sanab beriş",
+  "Emulsiyalaş va mitsella hosil bölişining ahamiyatini izohlaş",
+  "Ingiçka içakning söriluvçi yuzasi va vorsinka tuzilişini tasvirlaş",
+  "Na⁺, Cl⁻, HCO₃⁻ va suvning sörilişini tuşuntiriş",
+  "Monosaxaridlar, aminokislotalar va yoğlarning söriliş mexanizmlarini soliştiriş",
+  "Kunlik suyuqlik balansi va yöğon içakda najas hosil bölişini tasvirlaş"
  ],
  "blocks": {
   "simple": [
    {
     "type": "heading",
     "level": 2,
-    "text": "Asosiy ğoya",
-    "id": "ch66-s-0-asosiy-goya",
-    "bid": "ch66-u0"
-   },
-   {
-    "type": "paragraph",
-    "text": "Asosiy ozuqalar (uglevodlar, yoğlar, oqsillar) tabiiy şaklda şilliq qavatdan sörilmaydi. Ular avval kiçik birikmalargaça hazm qilinişi kerak.",
-    "bid": "ch66-u1"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Hazm — gidroliz",
-    "id": "ch66-s-2-hazm-gidroliz",
-    "bid": "ch66-u2"
+    "text": "Hazm",
+    "id": "ch66-hazm",
+    "bid": "ch66-s0"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Uçala ozuqa turi kondensatsiya bilan hosil bölgan: bir birlikdan H⁺, keyingisidan OH⁻ olinib, suv ajralgan.",
+      "text": "Hamma hazm — gidroliz: suv qaytariladi, boğ uziladi.",
       "depth": 0
      },
      {
-      "text": "Hazm buning teskarisi, **gidroliz**: R″–R′ + H₂O → (ferment) → R″OH + R′H.",
+      "text": "Uglevod: amilaza → maltoza; çötkasimon hoşiyada laktaza, saxaraza, maltaza, α-dekstrinaza → monosaxaridlar (80 % glyukoza).",
       "depth": 0
      },
      {
-      "text": "**Uglevodlar:** fermentlar H⁺ va OH⁻ ni qaytarib, monosaxaridlarni ajratadi.",
-      "depth": 1
+      "text": "Oqsil: pepsin (10–20 %, kollagen) → tripsin, ximotripsin, karboksipolipeptidaza, elastaza → peptidazalar → >99 % aminokislota.",
+      "depth": 0
      },
      {
-      "text": "**Yoğlar:** triglitserid (1 glitserin va 3 yoğ kislotasi, 3 molekula suv ajralgan) 3 molekula suv bilan parçalanadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Oqsillar:** peptid boğlar gidroliz bilan uziladi.",
-      "depth": 1
-     },
-     {
-      "text": "Kimyo hamma uçun bir xil. Faqat fermentlar turi farq qiladi. Barça hazm fermentlari oqsillar.",
+      "text": "Yoğ: emulsiya (öt tuzlari, letsitin) → lipaza → 2 yoğ kislotasi + 2-monoglitserid → mitsella (3–6 nm).",
       "depth": 0
      }
     ],
-    "bid": "ch66-u3"
+    "bid": "ch66-s1"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-01",
+    "bid": "ch66-s2"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-02",
+    "bid": "ch66-s3"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-03",
+    "bid": "ch66-s4"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Söriliş yuzasi",
+    "id": "ch66-so-rilis-yuzasi",
+    "bid": "ch66-s5"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Burmalar ×3, vorsinkalar ×10, mikrovorsinkalar ×20 → ≈1000 barobar, >250 m².",
+      "depth": 0
+     },
+     {
+      "text": "Suvda eruvçilar → qon → darvoza venasi; yoğ → markaziy limfa tomiri.",
+      "depth": 0
+     },
+     {
+      "text": "Oşqozon deyarli sörmaydi (alkogol, aspirin — ozroq).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch66-s6"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-04",
+    "bid": "ch66-s7"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-05",
+    "bid": "ch66-s8"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Suv va tuzlar",
+    "id": "ch66-suv-va-tuzlar",
+    "bid": "ch66-s9"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Suv faqat osmos bilan; tuz qayerga borsa, suv şu yerga.",
+      "depth": 0
+     },
+     {
+      "text": "Na⁺: bazolateral Na⁺–K⁺-ATFaza (hujayrada ≈50 mEkv/l); SGLT1, Na⁺–aminokislota, Na⁺–H⁺.",
+      "depth": 0
+     },
+     {
+      "text": "Aldosteron Na⁺ sörilişini oşiradi, ayniqsa yöğon içakda.",
+      "depth": 0
+     },
+     {
+      "text": "Vabo: cAMP ↑ → CFTR → Cl⁻, Na⁺, suv; 5–10 l/kun. Davo: tuz + glyukozali eritma.",
+      "depth": 0
+     },
+     {
+      "text": "Ca²⁺ (D vitamini, paratgormon) va temir faol söriladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch66-s10"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-06",
+    "bid": "ch66-s11"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-12",
+    "bid": "ch66-s12"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ozuqa sörilişi",
+    "id": "ch66-ozuqa-so-rilis-i",
+    "bid": "ch66-s13"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Glyukoza, galaktoza — SGLT1 (Na⁺); fruktoza — GLUT5; qonga — GLUT2.",
+      "depth": 0
+     },
+     {
+      "text": "Aminokislota — Na⁺ bilan; di-/tripeptid — PepT1 (H⁺).",
+      "depth": 0
+     },
+     {
+      "text": "Yoğ: mitselladan hujayraga → triglitserid → xilomikron → limfa. Qisqa zanjirlilar → qon.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch66-s14"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-07",
+    "bid": "ch66-s15"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-08",
+    "bid": "ch66-s16"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-09",
+    "bid": "ch66-s17"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Balans va yöğon içak",
+    "id": "ch66-balans-va-yo-g-on-ic-ak",
+    "bid": "ch66-s18"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Kiradi ≈8 l; ingiçka içak ≈6,5 l, yöğon ≈1,4 l söradi; najasda ≈0,1 l.",
+      "depth": 0
+     },
+     {
+      "text": "Temir — ön ikki barmoqli, B₁₂ va öt tuzlari — yonboş içak oxiri.",
+      "depth": 0
+     },
+     {
+      "text": "Yöğon içak 5–8 l gaça söra oladi; bakteriyalar K vitamini hosil qiladi.",
+      "depth": 0
+     },
+     {
+      "text": "Najas: 3/4 suv; rang — sterkobilin.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch66-s19"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-10",
+    "bid": "ch66-s20"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-11",
+    "bid": "ch66-s21"
+   }
+  ],
+  "full": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kiriş",
+    "id": "ch66-kiris",
+    "bid": "ch66-o0"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tanamiz uglevod, yoğ va oqsil bilan yaşaydi, lekin ularni tabiiy holida söra olmaydi: non böşliği, göşt tolasi yoki yoğ tomçisi içak devoridan ötmaydi. Avval ular kiçik bölaklarga — monosaxarid, aminokislota, yoğ kislotasi va monoglitseridga parçalanişi kerak. Bu bölimda **parçalaş (hazm)** va **qonga olib kiriş (söriliş)** jarayonlarini köramiz.",
+    "bid": "ch66-o1"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Hazmning yagona kimyosi — gidroliz",
+    "id": "ch66-hazmning-yagona-kimyosi-gidroliz",
+    "bid": "ch66-o2"
+   },
+   {
+    "type": "paragraph",
+    "text": "Uç xil ozuqa moddasi bir xil usul bilan yiğilgan: kiçik molekulalar bir-biriga **kondensatsiya** bilan ulanadi — biridan H⁺, boşqasidan OH⁻ ajralib, suv hosil böladi.",
+    "bid": "ch66-o3"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Polisaxarid va disaxaridlar — monosaxaridlardan.",
+      "depth": 0
+     },
+     {
+      "text": "Triglitserid — bitta glitserin va uçta yoğ kislotasidan (uç molekula suv ajralib).",
+      "depth": 0
+     },
+     {
+      "text": "Oqsil — aminokislotalardan, **peptid boğlari** orqali.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch66-o4"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hazm buning aksi: fermentlar suvning H⁺ va OH⁻ ini qaytarib, boğni uzadi. Bu **gidroliz**. Demak, hazm kimyosi oddiy — farq faqat har boğni qaysi ferment uzişida. Hamma hazm fermentlari oqsil.",
+    "bid": "ch66-o5"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Ozuqa — munçoqlardan terilgan marjon. Har munçoq orasida \"suv tugun\" bor. Ferment şu tugunni yeçadi va munçoqlar alohida böladi. Faqat alohida munçoq — monomer — içak devoridan öta oladi.",
+    "bid": "ch66-o6"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Uglevodlar hazmi",
-    "id": "ch66-s-4-uglevodlar-hazmi",
-    "bid": "ch66-u4"
+    "id": "ch66-uglevodlar-hazmi",
+    "bid": "ch66-o7"
    },
    {
     "type": "paragraph",
-    "text": "**Asosiy manbalar:**",
-    "bid": "ch66-u5"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Saxaroza:** qamiş şakari, disaxarid.",
-      "depth": 0
-     },
-     {
-      "text": "**Laktoza:** sut şakari, disaxarid.",
-      "depth": 0
-     },
-     {
-      "text": "**Kraxmallar:** deyarli barça ösimlik ovqatlaridagi, ayniqsa kartoşka va donlardagi yirik polisaxaridlar.",
-      "depth": 0
-     },
-     {
-      "text": "Oz miqdorda: amiloza, glikogen, alkogol, sut kislotasi, piruvat, pektinlar, dekstrinlar, göştdagi uglevod hosilalari.",
-      "depth": 0
-     },
-     {
-      "text": "**Selluloza** köp, lekin odamda uni parçalovçi ferment yöq, şuning uçun ozuqa emas.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u6"
+    "text": "Ovqatdagi asosiy uglevodlar uçta: **saxaroza** (oddiy şakar), **laktoza** (sut şakari) va **kraxmal** (kartoşka, don mahsulotlari). Ozroq miqdorda amiloza, glikogen, pektinlar, dekstrinlar va boşqalar ham bor. **Sellyuloza** ham uglevod, lekin odamda uni parçalaydigan ferment yöq — u ozuqa emas.",
+    "bid": "ch66-o8"
    },
    {
     "type": "paragraph",
-    "text": "**Oğiz va oşqozon:**",
-    "bid": "ch66-u7"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Sölakdagi **ptialin** (α-amilaza, asosan quloq oldi bezidan) kraxmalni maltoza va 3–9 glyukozali polimerlarga parçalaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Ovqat oğizda qisqa turadi, yutilgunça kraxmalning 5% dan köpi hazm bölmaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Oşqozon tanasi va fundusida şira bilan aralaşmagunça 1 soatgaça davom etadi. pH 4.0 dan pastda amilaza işlamaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Şunga qaramay, aralaşgunça kraxmalning 30–40% gaça hazm böladi, asosan maltozagaça.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u8"
+    "text": "**Oğiz va oşqozon.** Sölakdagi **ptialin** (α-amilaza) kraxmalni **maltozaga** va 3–9 ta glyukozadan iborat kiçik polimerlarga bölaydi. Ovqat oğizda qisqa turgani uçun yutilguniça kraxmalning 5 % idan köpi parçalanmaydi. Lekin oşqozonning yuqori qismida ovqat hali şira bilan aralaşmagan bir soatgaça amilaza işlayveradi. pH 4 dan pastga tuşgaç u töxtaydi. Ortaça kraxmalning **30–40 %** i şu yerda parçalanib ulguradi.",
+    "bid": "ch66-o9"
    },
    {
     "type": "paragraph",
-    "text": "**Me’da osti bezi amilazasi:**",
-    "bid": "ch66-u9"
+    "text": "**Ingiçka içak.** **Pankreas amilazasi** sölak amilazasi bilan bir xil işlaydi, lekin bir neça barobar kuçliroq. Ximus ön ikki barmoqli içakka tuşgaç **15–30 daqiqada** deyarli hamma uglevod maltoza va kiçik glyukoza polimerlarigaça parçalanadi.",
+    "bid": "ch66-o10"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Sölak amilazasiga öxşaş, lekin bir neça baravar kuçli.",
-      "depth": 0
-     },
-     {
-      "text": "Ximus ön ikki barmoqli içakka tuşgandan 15–30 daqiqada deyarli barça uglevodlar hazm böladi. Ön ikki barmoqli yoki yuqori oç içakdan ötgunça deyarli hammasi maltoza va kiçik glyukoza polimerlariga aylanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Rasm 66-1 böyiça kraxmal hazmining 20–40% ptialin, 50–80% me’da osti bezi amilazasi hisobiga.",
-      "depth": 0
-     }
+    "type": "paragraph",
+    "text": "**Çötkasimon hoşiya.** Oxirgi bosqiç içak böşliğida emas, enterotsitlar **mikrovorsinkalari membranasida**. U yerda tört ferment bor:",
+    "bid": "ch66-o11"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Ferment",
+     "Substrat",
+     "Mahsulot"
     ],
-    "bid": "ch66-u10"
+    "rows": [
+     [
+      "**Laktaza**",
+      "Laktoza",
+      "Glyukoza + galaktoza"
+     ],
+     [
+      "**Saxaraza**",
+      "Saxaroza",
+      "Glyukoza + fruktoza"
+     ],
+     [
+      "**Maltaza**",
+      "Maltoza",
+      "Glyukoza + glyukoza"
+     ],
+     [
+      "**α-dekstrinaza**",
+      "Kiçik glyukoza polimerlari",
+      "Glyukoza"
+     ]
+    ],
+    "bid": "ch66-o12"
+   },
+   {
+    "type": "paragraph",
+    "text": "Disaxaridlar enterotsitga tegişi bilan parçalanadi va hosil bölgan monosaxaridlar darhol söriladi. Odatiy ovqatda kraxmal ustun bölgani uçun yakuniy mahsulotlarning **80 % dan köpi glyukoza**, galaktoza va fruktozaning har biri odatda 10 % dan kam.",
+    "bid": "ch66-o13"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-66-01",
-    "bid": "ch66-u11"
+    "imageId": "r-ch66-01",
+    "bid": "ch66-o14"
    },
    {
     "type": "paragraph",
-    "text": "**Ingiçka içak epiteliy fermentlari:**",
-    "bid": "ch66-u12"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Vorsinkalar enterotsitlarining mikrovorsinkali çötkasimon hoşiyasida törtta ferment: **laktaza, saxaraza, maltaza, α-dekstrinaza**. Disaxaridlar şu hujayralarga tekkanda hazm böladi.",
-      "depth": 0
-     },
-     {
-      "text": "Laktoza → galaktoza + glyukoza.",
-      "depth": 1
-     },
-     {
-      "text": "Saxaroza → fruktoza + glyukoza.",
-      "depth": 1
-     },
-     {
-      "text": "Maltoza va kiçik polimerlar → glyukoza.",
-      "depth": 1
-     },
-     {
-      "text": "Yakuniy mahsulotlar suvda eriydigan monosaxaridlar, darhol darvoza venasi qoniga söriladi.",
-      "depth": 0
-     },
-     {
-      "text": "Oddiy ratsionda glyukoza 80% dan köp. Galaktoza va fruktoza har biri kamdan-kam 10% dan oşadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u13"
+    "boxed": true,
+    "text": "🩺 **Laktoza kötarolmaslik.** Köp kattalarda laktaza bolalikdan keyin kamayadi. Sut içilganda laktoza parçalanmaydi: (1) u osmotik faol bölgani uçun içakka suv tortadi — diareya; (2) yöğon içakda bakteriyalar uni bijğitib, gaz va kislotalar hosil qiladi — qorin dam bölişi, quldiraş. Qatiq va pişloqda laktoza kam, şuning uçun ular köpinça yaxşi kötariladi.",
+    "bid": "ch66-o15"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Oqsillar hazmi",
-    "id": "ch66-s-14-oqsillar-hazmi",
-    "bid": "ch66-u14"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Oqsillar peptid boğlar bilan boğlangan aminokislota zanjirlari. Xossalari aminokislotalar turi va ketma-ketligiga boğliq (70-bob).",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u15"
+    "id": "ch66-oqsillar-hazmi",
+    "bid": "ch66-o16"
    },
    {
     "type": "paragraph",
-    "text": "**Oşqozonda pepsin:**",
-    "bid": "ch66-u16"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Eng faol pH 2.0–3.0, pH 5.0 dan yuqorida işlamaydi.",
-      "depth": 0
-     },
-     {
-      "text": "HCl pH 0.8 da ajraladi, lekin aralaşgandan keyin örtaça pH 2.0–3.0 böladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Kollagenni hazm qila oladi.** Kollagen göştning hujayralararo biriktiruvçi töqimasida asosiy oqsil, boşqa fermentlar unga kam ta’sir qiladi.",
-      "depth": 0
-     },
-     {
-      "text": "Kollagen hazm bölmasa, boşqa fermentlar göştga kira olmaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Pepsin yetişmaganda göşt yomon hazm böladi.",
-      "depth": 1
-     },
-     {
-      "text": "Pepsin faqat boşlaydi: umumiy oqsil hazmining 10–20% i. Mahsulotlari proteozalar, peptonlar va bir neçta polipeptidlar.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u17"
+    "text": "Oqsil — peptid boğlari bilan ulangan aminokislotalar zanjiri. Uni parçalaş tört bosqiçda boradi.",
+    "bid": "ch66-o17"
    },
    {
     "type": "paragraph",
-    "text": "**Asosiy hazm me’da osti bezi fermentlari bilan** (ön ikki barmoqli va oç içak):",
-    "bid": "ch66-u18"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Tripsin va ximotripsin oqsillarni kiçik polipeptidlarga parçalaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Karboksipolipeptidaza karboksil uçidan aminokislotalarni ajratadi.",
-      "depth": 0
-     },
-     {
-      "text": "Proelastaza elastazaga aylanadi va göştni uşlab turuvçi elastin tolalarini hazm qiladi.",
-      "depth": 0
-     },
-     {
-      "text": "Bu bosqiçda oqsilning oz qismigina aminokislotagaça yetadi. Köpi dipeptid va tripeptid bölib qoladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u19"
+    "text": "**1. Oşqozon — pepsin.** Pepsin pH 2,0–3,0 da eng faol, pH 5 dan yuqorida işlamaydi. Parietal hujayra kislotasi (pH ≈0,8) oşqozon mazmuni bilan aralaşib, pH ni aynan pepsin uçun qulay 2–3 ga tuşiradi. Pepsin oqsil hazmining atigi **10–20 %** ini bajaradi — oqsilni proteoza, pepton va polipeptidlarga bölaydi. Lekin uning noyob qobiliyati bor: **kollagenni** parçalaydi. Kollagen göştdagi biriktiruvçi töqimaning asosiy oqsili; u parçalanmasa, boşqa fermentlar göşt içiga yaxşi kira olmaydi.",
+    "bid": "ch66-o18"
    },
    {
     "type": "paragraph",
-    "text": "**Enterotsit peptidazalari** (asosan ön ikki barmoqli va oç içak):",
-    "bid": "ch66-u20"
+    "text": "**2. Içak böşliği — pankreas fermentlari.** Oqsil hazmining asosiy qismi ön ikki barmoqli va oç içakda böladi:",
+    "bid": "ch66-o19"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Har bir hujayrada yuzlab mikrovorsinkali çötkasimon hoşiya bor. Membranasidan taşqariga çiqib turgan peptidazalar içak suyuqligiga tegadi.",
+      "text": "**tripsin** va **ximotripsin** oqsilni kiçik polipeptidlarga bölaydi;",
       "depth": 0
      },
      {
-      "text": "Eng muhimlari **aminopolipeptidaza** va bir neça **dipeptidazalar**. Ular katta polipeptidlarni tri- va dipeptidlarga, ba’zilarini aminokislotalarga parçalaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Aminokislotalar, di- va tripeptidlar mikrovorsinka membranasidan oson ötadi.",
+      "text": "**karboksipolipeptidaza** polipeptidning karboksil uçidan aminokislotalarni birma-bir uzadi;",
       "depth": 0
      },
      {
-      "text": "Sitozoldagi boşqa peptidazalar qolgan boğlarni daqiqalar içida parçalaydi. Aminokislotalar hujayraning narigi tomonidan qonga ötadi.",
-      "depth": 0
-     },
-     {
-      "text": "Sörilgan yakuniy mahsulotlarning 99% dan köpi alohida aminokislotalar. Peptidlar kam, butun oqsil juda kam söriladi. Butun oqsil molekulalari ba’zan oğir allergik yoki immun buzilişlar çaqiradi (35-bob).",
+      "text": "**elastaza** (proelastazadan) göştni uşlab turgan elastin tolalarini parçalaydi.",
       "depth": 0
      }
     ],
-    "bid": "ch66-u21"
+    "bid": "ch66-o20"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu bosqiçda faqat ozgina qismi aminokislotagaça yetadi; köpi **di- va tripeptid** bölib qoladi.",
+    "bid": "ch66-o21"
+   },
+   {
+    "type": "paragraph",
+    "text": "**3. Çötkasimon hoşiya — peptidazalar.** Mikrovorsinkalar membranasida **aminopolipeptidaza** va bir neça **dipeptidaza** bor. Ular qolgan polipeptidlarni tri- va dipeptidlarga, ba’zilarini aminokislotalargaça bölaydi. Bular enterotsitga oson kiradi.",
+    "bid": "ch66-o22"
+   },
+   {
+    "type": "paragraph",
+    "text": "**4. Enterotsit içi.** Sitoplazmadagi boşqa peptidazalar bir neça daqiqada qolgan di- va tripeptidlarni **yakka aminokislotalarga** parçalaydi.",
+    "bid": "ch66-o23"
+   },
+   {
+    "type": "paragraph",
+    "text": "Natijada sörilgan oqsil mahsulotlarining **99 % dan köpi** yakka aminokislota. Butun oqsil molekulasi juda kamdan-kam söriladi — lekin şu oz miqdor ham ba’zan allergik reaksiyalarga sabab bölişi mumkin.",
+    "bid": "ch66-o24"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-02",
+    "bid": "ch66-o25"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Nega hazm bunça köp bosqiçli?** Har ferment faqat ma’lum boğni uzadi: tripsin bir xil aminokislotalar yonidagi boğni, ximotripsin boşqasini, karboksipolipeptidaza zanjir uçini. Turli \"qayçilar\" birga işlagandagina uzun zanjir tez va töliq maydalanadi.",
+    "bid": "ch66-o26"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Yoğlar hazmi",
-    "id": "ch66-s-22-yoglar-hazmi",
-    "bid": "ch66-u22"
+    "id": "ch66-yog-lar-hazmi",
+    "bid": "ch66-o27"
    },
    {
     "type": "paragraph",
-    "text": "**Ratsiondagi yoğlar:**",
-    "bid": "ch66-u23"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Eng köpi **neytral yoğlar (triglitseridlar):** glitserin va 3 ta yoğ kislotasi. Hayvon ovqatida köp, ösimlik ovqatida kam.",
-      "depth": 0
-     },
-     {
-      "text": "Oz miqdorda fosfolipidlar, xolesterol va xolesterol efirlari.",
-      "depth": 0
-     },
-     {
-      "text": "Fosfolipid va xolesterol efirlarida yoğ kislotasi bor.",
-      "depth": 0
-     },
-     {
-      "text": "Xolesterolda yoğ kislotasi yöq, lekin yoğlarga öxşaş xossalarga ega, yoğdan hosil böladi va şunday metabolizmga uçraydi. Şuning uçun ovqatlaniş nuqtai nazaridan yoğ hisoblanadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u24"
+    "text": "Ovqatdagi yoğlarning eng köpi — **triglitseridlar** (neytral yoğ): glitserin \"boşi\" va uçta yoğ kislotasi \"dumi\". Ozroq fosfolipidlar, xolesterin va xolesterin efirlari ham bor. Xolesterinda yoğ kislotasi yöq, lekin xossalari va almaşinuvi yoğnikiga öxşaşgani uçun ovqatlaniş nuqtai nazaridan yoğ hisoblanadi.",
+    "bid": "ch66-o28"
    },
    {
     "type": "paragraph",
-    "text": "**Oşqozonda:** til bezlari ajratib sölak bilan yutiladigan **til lipazasi** triglitseridlarning 10% dan kamini hazm qiladi, ahamiyati kam. Deyarli barça yoğ hazmi ingiçka içakda.",
-    "bid": "ch66-u25"
+    "text": "Til bezlaridan ajralgan **til lipazasi** oşqozonda yoğning 10 % dan kamini parçalaydi — ahamiyati kiçik. Deyarli butun yoğ hazmi **ingiçka içakda** böladi.",
+    "bid": "ch66-o29"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "1-qadam: emulsiyalaş",
+    "id": "ch66-1-qadam-emulsiyalas",
+    "bid": "ch66-o30"
    },
    {
     "type": "paragraph",
-    "text": "**1-qadam: emulsiyalaş**",
-    "bid": "ch66-u26"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Oşqozondagi çayqalişdan boşlanadi. Asosan ön ikki barmoqli içakda öt ta’sirida böladi.",
-      "depth": 0
-     },
-     {
-      "text": "Ötda ferment yöq, lekin köp öt tuzlari va fosfolipid **letsitin** bor. Ayniqsa letsitin emulsiyalaş uçun juda muhim.",
-      "depth": 0
-     },
-     {
-      "text": "Mexanizm:",
-      "depth": 0
-     },
-     {
-      "text": "Bu molekulalarning qutbli qismi suvda, qolgan qismi yoğda yaxşi eriydi.",
-      "depth": 1
-     },
-     {
-      "text": "Yoğda eriydigan qismi tomçi sirtiga kiradi, qutbli qismi taşqariga çiqib suvda eriydi.",
-      "depth": 1
-     },
-     {
-      "text": "Natijada sirt tarangligi keskin pasayadi.",
-      "depth": 1
-     },
-     {
-      "text": "Sirt tarangligi past bölgan aralaşmaydigan suyuqlik çayqalganda osongina mayda tomçilarga bölinadi. Uy kimyoviy yuvuvçi vositalari ham şunday işlaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Emulsiyalangan zarralar örtaça diametri 1 µm dan kiçik. Umumiy sirt yuzasi 1000 baravargaça ortadi.",
-      "depth": 0
-     },
-     {
-      "text": "Lipazalar suvda eriydi va faqat sirtga ta’sir qiladi, şuning uçun emulsiyalaş juda muhim.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u27"
+    "text": "Lipaza suvda eriydi va yoğ tomçisiga faqat **yuzasidan** hujum qila oladi. Katta tomçining yuzasi kiçik — demak, avval uni maydalaş kerak. Bu **emulsiyalaş**.",
+    "bid": "ch66-o31"
    },
    {
     "type": "paragraph",
-    "text": "**2-qadam: me’da osti bezi lipazasi**",
-    "bid": "ch66-u28"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Şirada juda köp, yetib borgan barça triglitseridlarni 1 daqiqada hazm qila oladi.",
-      "depth": 0
-     },
-     {
-      "text": "Enterotsitlarda **enterik lipaza** ham bor, lekin odatda kerak bölmaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Mahsulotlar: erkin yoğ kislotalari va **2-monogliseridlar**.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u29"
+    "text": "Emulsiyalaş oşqozonda aralaştiriş bilan boşlanadi, köp qismi esa ön ikki barmoqli içakda **öt** ta’sirida böladi. Ötda ferment yöq, lekin **öt tuzlari** va ayniqsa fosfolipid **letsitin** bor. Ularning bir uçi suvda (qutbli qism), boşqa uçi yoğda eriydi. Yoğda eruvçi qismi tomçi yuzasiga kirib, qutbli qismi suvga qarab turadi. Bu tomçining yuza tarangligini keskin kamaytiradi — içak harakati uni osonlikça mayda tomçilarga bölib yuboradi.",
+    "bid": "ch66-o32"
    },
    {
     "type": "paragraph",
-    "text": "**Mitsellalar hazmni tezlaştiradi:**",
-    "bid": "ch66-u30"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Gidroliz juda qaytar jarayon. Yonida monogliseridlar va yoğ kislotalari töplanib qolsa, hazm tez töxtaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Öt tuzlari bu mahsulotlarni hosil bölişi bilan deyarli bir tezlikda olib ketadi.",
-      "depth": 0
-     },
-     {
-      "text": "Konsentratsiya yetarli bölsa, öt tuzlari **mitsellalar** hosil qiladi: diametri 3–6 nm, 20–40 molekuladan iborat sferik yoki silindrik globulalar.",
-      "depth": 0
-     },
-     {
-      "text": "Steroid yadrosi yoğda eriydi va hazm mahsulotlarini örab, markazda kiçik yoğ tomçisi hosil qiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Manfiy zaryadli qutbli guruhlar taşqariga qaraydi. Mitsella suvda eriydi va yoğ sörilgunça barqaror turadi.",
-      "depth": 1
-     },
-     {
-      "text": "Mitsellalar monogliseridlar va yoğ kislotalarini çötkasimon hoşiyagaça taşiydi. U yerda ular söriladi, öt tuzlari esa ximusga qaytib qayta-qayta işlatiladi (“ferrying”).",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u31"
+    "text": "Emulsiyadan keyin tomçilar diametri **1 mkm dan kiçik** — umumiy yuza **1000 barobargaça** oşadi.",
+    "bid": "ch66-o33"
    },
    {
     "type": "paragraph",
-    "text": "**Xolesterol efirlari va fosfolipidlar:**",
-    "bid": "ch66-u32"
+    "text": "**Misol.** Yoğli likopçani suv bilan yuvsangiz, yoğ katta doğ bölib qoladi. Idiş yuvuvçi vosita qöşsangiz, yoğ mayda zarralarga bölinib, suvda tarqaladi. Öt tuzlari va letsitin içakdagi \"idiş yuvuvçi vosita\".",
+    "bid": "ch66-o34"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Ovqatdagi xolesterolning köpi xolesterol efirlari şaklida (erkin xolesterol + 1 yoğ kislotasi).",
-      "depth": 0
-     },
-     {
-      "text": "Me’da osti bezining ikki lipazasi gidrolizlaydi:",
-      "depth": 0
-     },
-     {
-      "text": "**Xolesterol efir gidrolazasi** xolesterol efirini.",
-      "depth": 1
-     },
-     {
-      "text": "**Fosfolipaza A2** fosfolipidni.",
-      "depth": 1
-     },
-     {
-      "text": "Mitsellalar erkin xolesterol va fosfolipid mahsulotlarini ham taşiydi. Ularsiz xolesterol deyarli umuman sörilmaydi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u33"
+    "type": "heading",
+    "level": 3,
+    "text": "2-qadam: lipaza",
+    "id": "ch66-2-qadam-lipaza",
+    "bid": "ch66-o35"
+   },
+   {
+    "type": "paragraph",
+    "text": "Eng muhim ferment — **pankreas lipazasi**. U pankreas şirasida şunça köpki, yeta oladigan hamma triglitseridni 1 daqiqada parçalaydi. Lipaza triglitseridning ikki çetki dumini kesadi, örtadagisi glitserinda qoladi:",
+    "bid": "ch66-o36"
+   },
+   {
+    "type": "paragraph",
+    "text": "**triglitserid → 2 ta erkin yoğ kislotasi + 2-monoglitserid**",
+    "bid": "ch66-o37"
+   },
+   {
+    "type": "paragraph",
+    "text": "(Lipaza öt tuzlari qoplagan tomçiga **kolipaza** yordamida yopişadi.) Xolesterin efirlarini **xolesterin efir gidrolazasi**, fosfolipidlarni **fosfolipaza A₂** parçalaydi.",
+    "bid": "ch66-o38"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "3-qadam: mitsellalar",
+    "id": "ch66-3-qadam-mitsellalar",
+    "bid": "ch66-o39"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gidroliz qaytar reaksiya: mahsulotlar tomçi atrofida töplansa, hazm töxtaydi. Bu yerda öt tuzlarining ikkinçi vazifasi işga tuşadi — **mitsellalar**.",
+    "bid": "ch66-o40"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mitsella — 20–40 ta öt tuzi molekulasidan iborat, diametri **3–6 nm** li mayda şar. Öt tuzining yoğda eruvçi sterol qismi içkariga, manfiy zaryadli qutbli qismi taşqariga qaraydi. Mitsella içiga **yoğ kislotalari, monoglitseridlar, xolesterin** va boşqa lipidlar kiradi; taşqi zaryadli qobiq esa butun şarni suvda eritib turadi.",
+    "bid": "ch66-o41"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mitsellalar bu mahsulotlarni hazm joyidan olib ketadi (hazm töxtamaydi) va enterotsitlarning çötkasimon hoşiyasigaça \"**parom**\" kabi taşiydi. U yerda lipidlar hujayraga kiradi, öt tuzlari esa ximusga qaytib, yangi yuk oladi. Xolesterin deyarli faqat mitsella orqali söriladi.",
+    "bid": "ch66-o42"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-03",
+    "bid": "ch66-o43"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Sörilişning asoslari",
-    "id": "ch66-s-34-sorilishning-asoslari",
-    "bid": "ch66-u34"
+    "text": "Sörilişning umumiy qoidalari",
+    "id": "ch66-so-rilis-ning-umumiy-qoidalari",
+    "bid": "ch66-o44"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Kunlik söriladigan suyuqlik: iste’mol qilingan suyuqlik (taxminan 1.5 l) va sekretsiyalar (taxminan 7 l), jami 8–9 l.",
-      "depth": 0
-     },
-     {
-      "text": "Taxminan 1.5 l dan taşqari hammasi ingiçka içakda söriladi.",
-      "depth": 1
-     },
-     {
-      "text": "Ileotsekal klapan orqali yöğon içakka kuniga faqat taxminan 1.5 l ötadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Oşqozon yomon söradi:** vorsinkasimon söruvçi membranasi yöq va hujayralar orasida ziç birikmalar. Faqat lipidda yaxşi eriydigan moddalar oz miqdorda söriladi: alkogol, ba’zi dorilar (aspirin).",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u35"
+    "type": "heading",
+    "level": 3,
+    "text": "Qayerda söriladi?",
+    "id": "ch66-qayerda-so-riladi",
+    "bid": "ch66-o45"
    },
    {
     "type": "paragraph",
-    "text": "**Söriliş yuzasini oşiruvçi tuzilmalar:**",
-    "bid": "ch66-u36"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Kerckring burmalari** (valvulae conniventes): yuzani taxminan 3 baravar oşiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Içakni deyarli töliq aylana böylab öraydi.",
-      "depth": 1
-     },
-     {
-      "text": "Ayniqsa ön ikki barmoqli va oç içakda yaxşi rivojlangan, böşliqqa 8 mm gaça çiqadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Vorsinkalar:** ileotsekal klapangaça millionlab, taxminan 1 mm baland. Yuzani yana 10 baravar oşiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Yuqori ingiçka içakda şunçalik ziçki, köp joyda bir-biriga tegadi. Distal qismda siyrakroq.",
-      "depth": 1
-     },
-     {
-      "text": "**Mikrovorsinkalar (çötkasimon hoşiya):** har bir hujayrada 1000 tagaça, uzunligi 1 µm, diametri 0.1 µm. Yuzani yana kamida 20 baravar oşiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Hammasi birga yuzani taxminan 1000 baravar oşiradi. Butun ingiçka içak uçun 250 m² yoki köproq, taxminan tennis korti maydoniga teng.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u37"
+    "text": "Kuniga içaklar **8–9 litr** suyuqlikni söriş kerak: ≈1,5 l içilgan suyuqlik va ≈7 l şiralar. Uning köp qismi ingiçka içakda sörilib, yöğon içakka ≈1,5 l ötadi.",
+    "bid": "ch66-o46"
    },
    {
     "type": "paragraph",
-    "text": "**Vorsinka tuzilişi:**",
-    "bid": "ch66-u38"
+    "text": "**Oşqozon** — yomon söruvçi a’zo: unda vorsinkalar yöq, epiteliy hujayralari orasidagi tutaşmalar juda ziç. Faqat yoğda yaxşi eriydigan oz moddalar — **alkogol** va ayrim dorilar (masalan, aspirin) — ozroq söriladi.",
+    "bid": "ch66-o47"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Söriluvçi yuza",
+    "id": "ch66-so-riluvc-i-yuza",
+    "bid": "ch66-o48"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ingiçka içak yuzasi uç poğona bilan kattalaştirilgan:",
+    "bid": "ch66-o49"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Tuzilma",
+     "Tavsifi",
+     "Yuzani oşiradi"
+    ],
+    "rows": [
+     [
+      "**Kerkring burmalari**",
+      "Halqasimon burmalar, 8 mm gaça; ön ikki barmoqli va oç içakda yaxşi rivojlangan",
+      "≈3 barobar"
+     ],
+     [
+      "**Vorsinkalar**",
+      "≈1 mm li börtiqlar; yuqori qismda bir-biriga tegib turadi",
+      "≈10 barobar"
+     ],
+     [
+      "**Mikrovorsinkalar**",
+      "Har hujayrada 1000 tagaça, uzunligi ≈1 mkm, eni 0,1 mkm",
+      "≈20 barobar"
+     ],
+     [
+      "**Jami**",
+      "",
+      "**≈1000 barobar** — 250 m² dan ortiq, tennis korti çamasida"
+     ]
+    ],
+    "bid": "ch66-o50"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-04",
+    "bid": "ch66-o51"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mikrovorsinkalar içidagi **aktin iplari** ritmik qisqarib, ularni doim harakatda uşlaydi — yuzaga doim yangi suyuqlik tegib turadi. Oz miqdordagi moddalar **pinotsitoz** bilan ham söriladi.",
+    "bid": "ch66-o52"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Vorsinka tuzilişi",
+    "id": "ch66-vorsinka-tuzilis-i",
+    "bid": "ch66-o53"
+   },
+   {
+    "type": "paragraph",
+    "text": "Har vorsinka içida: epiteliy ostida **bazal membrana**, kapillyar töri, ularni ta’minlovçi **arteriola** va olib ketuvçi **venula**, markazda esa **markaziy limfa tomiri** va silliq muşak tolalari. Bu tuzilişning mantiqi oddiy:",
+    "bid": "ch66-o54"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Darvoza venasi qoniga suyuqlik va erigan moddalarni söriş uçun qulay qon tomir tizimi.",
+      "text": "suvda eruvçi moddalar (monosaxaridlar, aminokislotalar, tuzlar) → kapillyarlar → darvoza venasi → jigar;",
       "depth": 0
      },
      {
-      "text": "Limfaga söriş uçun **markaziy limfa tomiri** (central lacteal).",
-      "depth": 0
-     },
-     {
-      "text": "**Pinotsitoz pufakçalari:** enterotsit membranasining botib uzilgan qismlari. Oz miqdordagi moddalar şu yöl bilan söriladi.",
-      "depth": 0
-     },
-     {
-      "text": "Mikrovorsinkalardagi aktin filamentlari ritmik qisqarib ularni doim harakatlantiradi va yangi suyuqlikka tegib turişini ta’minlaydi.",
+      "text": "yoğlar (xilomikron şaklida) → markaziy limfa tomiri → kökrak limfa yöli → umumiy qon.",
       "depth": 0
      }
     ],
-    "bid": "ch66-u39"
+    "bid": "ch66-o55"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-05",
+    "bid": "ch66-o56"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Nima va qança söriladi?",
+    "id": "ch66-nima-va-qanc-a-so-riladi",
+    "bid": "ch66-o57"
+   },
+   {
+    "type": "paragraph",
+    "text": "Har kuni ingiçka içak bir neça yuz gramm uglevod, 100 g va undan köp yoğ, 50–100 g aminokislota, 50–100 g ion va 7–8 l suv söradi. Uning **imkoniyati** esa ançagina katta: kuniga bir neça kilogramm uglevod, 500 g yoğ, 500–700 g oqsil va 20 l va undan köp suv. Bu katta zaxira — içakning bir qismi olib taşlanganda ham odam ovqatni yaxşi söraveradi.",
+    "bid": "ch66-o58"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Ingiçka içakda söriliş",
-    "id": "ch66-s-40-ingichka-ichakda-sorilish",
-    "bid": "ch66-u40"
+    "text": "Suv va tuzlarning sörilişi",
+    "id": "ch66-suv-va-tuzlarning-so-rilis-i",
+    "bid": "ch66-o59"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Har kuni söriladi:",
-      "depth": 0
-     },
-     {
-      "text": "Bir neça yuz g uglevod.",
-      "depth": 1
-     },
-     {
-      "text": "100 g yoki köproq yoğ.",
-      "depth": 1
-     },
-     {
-      "text": "50–100 g aminokislota.",
-      "depth": 1
-     },
-     {
-      "text": "50–100 g ion.",
-      "depth": 1
-     },
-     {
-      "text": "7–8 l suv.",
-      "depth": 1
-     },
-     {
-      "text": "Maksimal imkoniyat ança katta:",
-      "depth": 0
-     },
-     {
-      "text": "Bir neça kg uglevod.",
-      "depth": 1
-     },
-     {
-      "text": "500 g yoğ.",
-      "depth": 1
-     },
-     {
-      "text": "500–700 g oqsil.",
-      "depth": 1
-     },
-     {
-      "text": "20 l yoki köproq suv.",
-      "depth": 1
-     },
-     {
-      "text": "Yöğon içak yana köproq suv va ion söra oladi, lekin ozuqani juda kam.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u41"
+    "type": "heading",
+    "level": 3,
+    "text": "Suv — faqat osmos bilan",
+    "id": "ch66-suv-faqat-osmos-bilan",
+    "bid": "ch66-o60"
    },
    {
     "type": "paragraph",
-    "text": "**Suv izosmotik söriladi:**",
-    "bid": "ch66-u42"
+    "text": "Suv uçun maxsus nasos yöq: u membranadan faqat **diffuziya** bilan, osmos qonunlariga böysunib ötadi. Ximus suyuq bölsa, suv qonga ötadi. Aksinça, oşqozondan **giperosmotik** ximus tuşsa, suv qondan içakka ötadi va bir neça daqiqada ximus plazma bilan izoosmotik böladi.",
+    "bid": "ch66-o61"
+   },
+   {
+    "type": "paragraph",
+    "text": "Demak, \"suvni söriş\" amalda **tuzni söriş** demakdir: qayerga tuz borsa, suv ham şu yerga ergaşadi.",
+    "bid": "ch66-o62"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Natriy",
+    "id": "ch66-natriy",
+    "bid": "ch66-o63"
+   },
+   {
+    "type": "paragraph",
+    "text": "Içak şiralari bilan kuniga 20–30 g natriy ajraladi, ovqat bilan yana 5–8 g keladi. Najas orqali yöqotmaslik uçun içak kuniga **25–35 g** natriy söriş kerak — bu tanadagi jami natriyning ≈1/7 qismi. Normada najasda 0,5 % dan kami qoladi. Şuning uçun kuçli diareyada natriy zaxirasi bir neça soatda xavfli darajagaça kamayişi mumkin.",
+    "bid": "ch66-o64"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mexanizm:",
+    "bid": "ch66-o65"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Na⁺–K⁺-ATFaza** hujayraning asos-yon (bazolateral) membranasida Na⁺ ni hujayralararo böşliqqa çiqaradi — hujayra içida Na⁺ **≈50 mEkv/l** gaça tuşadi.",
+      "depth": 0
+     },
+     {
+      "text": "Ximusda Na⁺ ≈142 mEkv/l. Na⁺ bu tik gradient böylab çötkasimon hoşiya orqali hujayraga kiradi — öz kanallari va taşuvçilar orqali:",
+      "depth": 0
+     },
+     {
+      "text": "**SGLT1** (Na⁺–glyukoza kotransporteri);",
+      "depth": 1
+     },
+     {
+      "text": "**Na⁺–aminokislota** kotransporterlari;",
+      "depth": 1
+     },
+     {
+      "text": "**Na⁺–H⁺ almaştirgiç**.",
+      "depth": 1
+     },
+     {
+      "text": "Hujayralararo böşliqda ion konsentratsiyasi oşadi → **suv osmos** bilan ergaşadi: qisman hujayra orqali, köp qismi hujayralar orasidagi **ziç tutaşmalar** orqali. Suyuqlik vorsinka qoniga ötadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch66-o66"
+   },
+   {
+    "type": "paragraph",
+    "text": "Butun jarayonning \"dvigateli\" — bazolateral **Na⁺–K⁺-ATFaza**. Glyukoza va aminokislotalar ham uning energiyasi hisobiga söriladi (**ikkilamçi faol taşiş**).",
+    "bid": "ch66-o67"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-06",
+    "bid": "ch66-o68"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Aldosteron.** Suvsizlanişda buyrak usti bezi pöstlogi köp aldosteron ajratadi. 1–3 soatda u içak epiteliysida Na⁺ sörilişining barça mexanizmlarini kuçaytiradi; ortidan Cl⁻ va suv ham köproq söriladi. Bu ayniqsa **yöğon içakda** muhim: najas bilan tuz va suv deyarli yöqotilmaydi. Buyrakdagi ta’siri bilan bir xil maqsad — tuz va suvni tejaş.",
+    "bid": "ch66-o69"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Xlor va bikarbonat",
+    "id": "ch66-xlor-va-bikarbonat",
+    "bid": "ch66-o70"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Cl⁻** ingiçka içakning yuqori qismida asosan **diffuziya** bilan söriladi: Na⁺ sörilganda böşliq manfiy, hujayralararo böşliq musbat böladi va Cl⁻ Na⁺ ortidan \"ergaşadi\". Yonboş va yöğon içakda Cl⁻ çötkasimon hoşiyadagi **Cl⁻–HCO₃⁻ almaştirgiç** orqali ham kiradi.",
+    "bid": "ch66-o71"
+   },
+   {
+    "type": "paragraph",
+    "text": "**HCO₃⁻** ning köpi ön ikki barmoqli içakka pankreas şirasi va öt bilan tuşadi va uni qaytarib oliş kerak. U bilvosita söriladi: Na⁺ sörilişida Na⁺–H⁺ almaştirgiç böşliqqa H⁺ çiqaradi → H⁺ + HCO₃⁻ → H₂CO₃ → CO₂ + H₂O. CO₂ qonga sörilib, öpkadan çiqadi. Bu buyrak kanalçasidagi mexanizm bilan bir xil.",
+    "bid": "ch66-o72"
+   },
+   {
+    "type": "paragraph",
+    "text": "Aksinça, **yonboş va yöğon içak** HCO₃⁻ ni böşliqqa **çiqaradi** (Cl⁻ ga almaşib). Bu işqor yöğon içakdagi bakteriyalar hosil qilgan kislotalarni neytrallaydi.",
+    "bid": "ch66-o73"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Kripta sekretsiyasi va vabo",
+    "id": "ch66-kripta-sekretsiyasi-va-vabo",
+    "bid": "ch66-o74"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kriptalar tubidagi yoş hujayralar böşliqqa **NaCl va suv ajratadi**, vorsinkadagi katta hujayralar esa uni qayta söradi — bu ximusdagi moddalarni sörişga yordam beruvçi suv oqimini hosil qiladi (65-bölim).",
+    "bid": "ch66-o75"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Vabo toksini** şu sekretsiyani haddan taşqari kuçaytiradi:",
+    "bid": "ch66-o76"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Toksin böligi kripta hujayrasiga kiradi va G-oqsilni doim faol holda qoldiradi.",
+      "depth": 0
+     },
+     {
+      "text": "**cAMP** keskin oşadi → köp sonli **CFTR** xlor kanallari oçiladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Cl⁻** hujayradan kriptaga oqadi, ortidan **Na⁺** va **suv** ketadi.",
+      "depth": 0
+     },
+     {
+      "text": "Kuniga **5–10 litr** suyuqlik va tuz yöqotiladi. Oğir bemorlar 1–5 kun içida faqat suvsizlanişdan ölişi mumkin.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch66-o77"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu suyuqlik bakteriyalarni yuvib ketadi va kasallikka qarşi kuraşişda foydali, lekin \"yaxşi narsaning ortiqçasi\" halokatli.",
+    "bid": "ch66-o78"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-12",
+    "bid": "ch66-o79"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Oğiz orqali regidratatsiya.** Vaboda kripta \"kran\"i oçiq, lekin vorsinkadagi **SGLT1** sağlom qoladi. Agar suvga tuz bilan birga **glyukoza** qöşilsa, SGLT1 Na⁺ va glyukozani birga söradi, ortidan suv ham söriladi. Şunday oddiy eritma — tuz, şakar va toza suv — butun dunyoda millionlab bolalarni diareyadan qutqargan. Tuzsiz şirin içimlik yoki tuzsiz suv bu ta’sirni bermaydi.",
+    "bid": "ch66-o80"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Boşqa ionlar",
+    "id": "ch66-bos-qa-ionlar",
+    "bid": "ch66-o81"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Faqat diffuziya bilan, osmos qonunlariga böysunadi.",
+      "text": "**Kalsiy** — asosan ön ikki barmoqli içakda faol söriladi. Miqdorini **paratgormon** va **D vitamini** boşqaradi: paratgormon D vitaminini faollaştiradi, faol D vitamini esa kalsiy sörilişini keskin oşiradi.",
       "depth": 0
      },
      {
-      "text": "Ximus suyultirilgan bölsa, suv deyarli faqat osmos bilan vorsinka qoniga söriladi.",
+      "text": "**Temir** — ham faol söriladi; miqdori tananing ehtiyojiga, ayniqsa gemoglobin hosil bölişiga qarab boşqariladi (33-bölim).",
       "depth": 0
      },
      {
-      "text": "Teskari yönalişda ham ötişi mumkin. Masalan, giperosmotik eritma ön ikki barmoqli içakka tuşsa, daqiqalar içida plazmadan suv ötib, ximusni izosmotik qiladi.",
+      "text": "**Kaliy, magniy, fosfat** ham faol söriladi.",
       "depth": 0
      }
     ],
-    "bid": "ch66-u43"
+    "bid": "ch66-o82"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bir valentli ionlar oson va köp söriladi; ikki valentlilar — oz. Masalan, kalsiyning maksimal sörilişi natriynikidan ≈50 barobar kam. Yaxşiyamki, tanaga ular oz miqdorda kerak.",
+    "bid": "ch66-o83"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Ionlar sörilişi",
-    "id": "ch66-s-44-ionlar-sorilishi",
-    "bid": "ch66-u44"
+    "text": "Ozuqa moddalarining sörilişi",
+    "id": "ch66-ozuqa-moddalarining-so-rilis-i",
+    "bid": "ch66-o84"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Monosaxaridlar",
+    "id": "ch66-monosaxaridlar",
+    "bid": "ch66-o85"
    },
    {
     "type": "paragraph",
-    "text": "**Natriy faol taşiladi:**",
-    "bid": "ch66-u45"
+    "text": "Uglevodlar deyarli faqat monosaxarid şaklida söriladi. Sörilgan uglevod kaloriyalarining **80 % dan köpi glyukoza**, qolgani galaktoza (sutdan) va fruktoza (şakardan).",
+    "bid": "ch66-o86"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Glyukoza va galaktoza** — **SGLT1** orqali, Na⁺ bilan birga (**ikkilamçi faol taşiş**):",
+    "bid": "ch66-o87"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Bazolateral Na⁺–K⁺-ATFaza hujayra içidagi Na⁺ ni kamaytiradi.",
+      "depth": 0
+     },
+     {
+      "text": "Böşliqdagi Na⁺ SGLT1 ga birikadi, lekin SGLT1 Na⁺ ni faqat **glyukoza ham birikkanda** ötkazadi — ikkalasi birga hujayraga kiradi (2 Na⁺ + 1 glyukoza). Na⁺ öz gradienti böylab \"pastga tuşadi\" va glyukozani \"sudrab\" kiritadi.",
+      "depth": 0
+     },
+     {
+      "text": "Hujayradan qonga glyukoza bazolateral **GLUT2** orqali yengillaştirilgan diffuziya bilan çiqadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch66-o88"
+   },
+   {
+    "type": "paragraph",
+    "text": "Na⁺ taşilmasa, glyukoza deyarli sörilmaydi.",
+    "bid": "ch66-o89"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Fruktoza** — Na⁺ siz: böşliqdan **GLUT5**, qonga **GLUT2** orqali yengillaştirilgan diffuziya bilan. Bir qismi hujayrada fosforlanib, glyukozaga aylanadi. Na⁺ ga boğlanmagani uçun fruktoza glyukozadan ikki barobar sekin söriladi.",
+    "bid": "ch66-o90"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-07",
+    "bid": "ch66-o91"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** SGLT1 — ikki örinli aylanma eşik: faqat ikki yölovçi (Na⁺ va glyukoza) birga kirganda aylanadi. Na⁺ \"pastga\" — içkariga ketişni juda xohlaydi va glyukozani ham itarib kiritadi. Na⁺ ni hujayradan tinimsiz çiqarib turuvçi qorovul — Na⁺–K⁺-ATFaza; u bölmasa, Na⁺ ning \"xohişi\" yöqoladi va eşik töxtaydi.",
+    "bid": "ch66-o92"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Aminokislotalar va peptidlar",
+    "id": "ch66-aminokislotalar-va-peptidlar",
+    "bid": "ch66-o93"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oqsil mahsulotlari asosan **di- va tripeptid** hamda yakka aminokislota şaklida enterotsitga kiradi:",
+    "bid": "ch66-o94"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Içak sekretsiyalarida kuniga 20–30 g Na ajraladi, ovqat bilan 5–8 g kiradi.",
+      "text": "**Aminokislotalar** — köpinça **Na⁺ bilan kotransport**: glyukoza kabi, Na⁺ gradienti energiyasi hisobiga. Ba’zilari yengillaştirilgan diffuziya bilan.",
       "depth": 0
      },
      {
-      "text": "Şuning uçun içak kuniga 25–35 g Na sörişi kerak. Bu tanadagi barça Na ning taxminan 1/7 qismi.",
+      "text": "**Di- va tripeptidlar** — **PepT1** orqali **H⁺ bilan** birga. H⁺ gradientini çötkasimon hoşiyadagi Na⁺–H⁺ almaştirgiç yaratadi — oxir-oqibat bu ham Na⁺–K⁺-ATFazaga boğliq.",
       "depth": 0
      },
      {
-      "text": "Oğir diareyada Na zaxirasi bir neça soatda halokatli darajagaça kamayişi mumkin.",
+      "text": "Hujayra içida **peptidazalar** peptidlarni aminokislotalarga parçalaydi, aminokislotalar qonga çiqadi.",
       "depth": 0
-     },
-     {
-      "text": "Normada içakdagi Na ning 0.5% dan kami najas bilan yöqoladi.",
-      "depth": 0
-     },
-     {
-      "text": "Na qand va aminokislotalar sörilişida ham muhim.",
-      "depth": 0
-     },
-     {
-      "text": "Mexanizm öt pufagi va buyrak kanalçalaridagiga öxşaş (4 va 28-boblar):",
-      "depth": 0
-     },
-     {
-      "text": "**Bazolateral Na⁺-K⁺ ATPaza** Na ni hujayradan paratsellyulyar böşliqqa faol çiqaradi. Hujayra içidagi Na taxminan 50 mEq/L gaça tuşadi.",
-      "depth": 1
-     },
-     {
-      "text": "Ximusda Na taxminan 142 mEq/L, plazmaga teng. Na tik elektrokimyoviy gradient böylab çötkasimon hoşiya orqali hujayraga kiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Qisman Cl⁻ bilan birga söriladi. Cl⁻ asosan Na⁺ ning musbat zaryadi bilan passiv tortiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Çötkasimon hoşiyadagi taşuvçilar:",
-      "depth": 1
-     },
-     {
-      "text": "SGLT1 (natriy-glyukoza kotransporteri 1).",
-      "depth": 2
-     },
-     {
-      "text": "Natriy-aminokislota kotransporterlari.",
-      "depth": 2
-     },
-     {
-      "text": "Natriy-vodorod almaştirgiçi.",
-      "depth": 2
-     },
-     {
-      "text": "Ular qöşimça Na beradi va glyukoza hamda aminokislotalarning ikkilamçi faol sörilişini ta’minlaydi. Energiya manbai bazolateral Na⁺-K⁺ ATPaza.",
-      "depth": 1
      }
     ],
-    "bid": "ch66-u46"
+    "bid": "ch66-o95"
    },
    {
     "type": "paragraph",
-    "text": "**Suv osmosi:**",
-    "bid": "ch66-u47"
+    "text": "Aminokislota va peptidlar uçun kamida 10 xil taşuvçi oqsil topilgan — çunki ularning xossalari juda xilma-xil.",
+    "bid": "ch66-o96"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Paratsellyulyar böşliqda ionlar konsentratsiyasi ortib, katta osmotik gradient hosil böladi.",
-      "depth": 0
-     },
-     {
-      "text": "Suv ikki yöl bilan ötadi:",
-      "depth": 0
-     },
-     {
-      "text": "Paratsellyulyar: apikal ziç birikmalar orqali.",
-      "depth": 1
-     },
-     {
-      "text": "Transtsellyulyar: hujayra orqali.",
-      "depth": 1
-     },
-     {
-      "text": "Suyuqlik paratsellyulyar böşliqlardan vorsinka qoniga oqadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u48"
+    "type": "figure",
+    "imageId": "r-ch66-08",
+    "bid": "ch66-o97"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Yoğlar",
+    "id": "ch66-yog-lar",
+    "bid": "ch66-o98"
    },
    {
     "type": "paragraph",
-    "text": "**Aldosteron Na sörilişini keskin oşiradi:**",
-    "bid": "ch66-u49"
+    "text": "Mitsellalar diametri atigi 3–6 nm va taşqi qobiği zaryadli — şuning uçun ular ximusda erigan holda yuradi. Ular mikrovorsinkalar orasiga kirib boradi va:",
+    "bid": "ch66-o99"
    },
    {
     "type": "list",
-    "ordered": false,
+    "ordered": true,
     "items": [
      {
-      "text": "Suvsizlanişda buyrak usti pöstloği köp aldosteron ajratadi.",
+      "text": "**Yoğ kislotalari va monoglitseridlar** mitselladan çiqib, membrana orqali **diffuziya** bilan hujayraga kiradi (ular membrana lipidlarida eriydi).",
       "depth": 0
      },
      {
-      "text": "1–3 soat içida Na sörilişining barça ferment va taşiş mexanizmlari faollaşadi. Cl⁻, suv va boşqa moddalar sörilişi ham ikkilamçi ortadi.",
+      "text": "**Öt tuzlari böşliqda qoladi** va keyingi \"reys\"ga ketadi.",
       "depth": 0
      },
      {
-      "text": "Ayniqsa yöğon içakda muhim: najas bilan deyarli NaCl va oz suv yöqoladi.",
+      "text": "Hujayra içida **silliq endoplazmatik törda** yoğ kislotasi va monoglitseriddan qaytadan **triglitserid** yiğiladi.",
       "depth": 0
      },
      {
-      "text": "Buyrakdagi ta’siri bilan bir xil vazifani bajaradi.",
+      "text": "Golji kompleksida triglitserid, xolesterin va fosfolipidlar **apoB-48** oqsili bilan qoplanib, **xilomikron** hosil böladi.",
+      "depth": 0
+     },
+     {
+      "text": "Xilomikronlar ekzotsitoz bilan hujayra asosidan çiqib, katta bölgani uçun kapillyarga emas, **markaziy limfa tomiriga** kiradi va **kökrak limfa yöli** orqali umumiy qonga quyiladi.",
       "depth": 0
      }
     ],
-    "bid": "ch66-u50"
+    "bid": "ch66-o100"
    },
    {
     "type": "paragraph",
-    "text": "**Xlorid:**",
-    "bid": "ch66-u51"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Yuqori ingiçka içakda tez va asosan diffuziya bilan:",
-      "depth": 0
-     },
-     {
-      "text": "Na sörilişi ximusda elektromanfiylik, paratsellyulyar böşliqda elektromusbatlik hosil qiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Cl⁻ şu gradient böylab Na ortidan boradi.",
-      "depth": 1
-     },
-     {
-      "text": "Yonboş va yöğon içak qismlarida çötkasimon hoşiyadagi **Cl⁻-HCO₃⁻ almaştirgiçi** orqali ham söriladi. Hujayradan bazolateral xlor kanallari orqali çiqadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u52"
+    "text": "Mitsellalar yetarli bölganda yoğning **≈97 %** i söriladi; ular bölmasa — atigi **40–50 %**.",
+    "bid": "ch66-o101"
    },
    {
     "type": "paragraph",
-    "text": "**Bikarbonat (ön ikki barmoqli va oç içak):**",
-    "bid": "ch66-u53"
+    "text": "**Istisno:** **qisqa va örta zanjirli** yoğ kislotalari (masalan, sariyoğdagi) suvda yaxşiroq eriydi va triglitseridga qayta yiğilmaydi. Ular hujayradan töğridan-töğri **kapillyar qoniga**, ya’ni darvoza venasiga ötadi.",
+    "bid": "ch66-o102"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Me’da osti bezi şirasi va öt bilan köp HCO₃⁻ tuşgani uçun qayta sörilişi kerak.",
-      "depth": 0
-     },
-     {
-      "text": "Bilvosita yöl bilan:",
-      "depth": 0
-     },
-     {
-      "text": "Na sörilganda uning bir qismiga almaşinib H⁺ çiqariladi.",
-      "depth": 1
-     },
-     {
-      "text": "H⁺ HCO₃⁻ bilan H₂CO₃ hosil qiladi, u suv va CO₂ ga ajraladi.",
-      "depth": 1
-     },
-     {
-      "text": "Suv ximusda qoladi, CO₂ qonga söriladi va öpka orqali çiqadi.",
-      "depth": 1
-     },
-     {
-      "text": "Bu “HCO₃⁻ ning faol sörilişi” deyiladi, buyrak kanalçalaridagi mexanizm bilan bir xil (31-bob).",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u54"
+    "type": "figure",
+    "imageId": "r-ch66-09",
+    "bid": "ch66-o103"
    },
    {
     "type": "paragraph",
-    "text": "**Yonboş va yöğon içakda HCO₃⁻ sekretsiyasi:**",
-    "bid": "ch66-u55"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Vorsinka yuzalari epiteliysi Cl⁻ sörilişiga almaştirib HCO₃⁻ ajratadi.",
-      "depth": 0
-     },
-     {
-      "text": "Bu yöğon içakdagi bakteriyalar hosil qiladigan kislotali mahsulotlarni neytrallaydi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u56"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Diareyada haddan taşqari sekretsiya:**",
-    "bid": "ch66-u57"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Epiteliy burmalari orasidagi çuqurliklarda doimiy bölinib turadigan yetilmagan hujayralar bor.",
-      "depth": 0
-     },
-     {
-      "text": "Ular hali çuqurlikda turganda NaCl va suv ajratadi.",
-      "depth": 1
-     },
-     {
-      "text": "Taşqaridagi eski hujayralar buni qayta söradi. Bu oqim hazm mahsulotlarini söriş uçun suyuq muhit beradi.",
-      "depth": 1
-     },
-     {
-      "text": "**Vabo toksini** va ayrim boşqa diareya bakteriyalarining toksinlari bu sekretsiyani keskin oşiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Qayta sörilişdan köp bölib, kuniga 5–10 l suv va NaCl yöqoladi.",
-      "depth": 1
-     },
-     {
-      "text": "Köp oğir bemorlar faqat suyuqlik yöqotişidan 1–5 kunda öladi.",
-      "depth": 1
-     },
-     {
-      "text": "Mexanizm:",
-      "depth": 0
-     },
-     {
-      "text": "Toksin subbirligi epiteliy hujayrasiga kiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Ortiqça cAMP hosil böladi va juda köp xlor kanallari oçiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Cl⁻ hujayradan kriptalarga tez oqadi.",
-      "depth": 1
-     },
-     {
-      "text": "Na nasosi faollaşib, Na ham Cl⁻ ortidan kriptalarga çiqadi.",
-      "depth": 1
-     },
-     {
-      "text": "Ortiqça NaCl qondan suvni osmos bilan tortadi.",
-      "depth": 1
-     },
-     {
-      "text": "Suyuqlik bakteriyalarni yuvadi va kasallikka qarşi foydali, lekin ortiqçasi oğir suvsizlaniş bilan öldiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Köp hollarda juda köp NaCl eritmasi yuborib hayot saqlab qolinadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u58"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Ca, Fe, K, Mg, fosfat faol söriladi:**",
-    "bid": "ch66-u59"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Kalsiy:** asosan ön ikki barmoqli içakda, tananing kunlik ehtiyojiga aniq mos holda.",
-      "depth": 0
-     },
-     {
-      "text": "Asosiy boşqaruvçilar paratgormon va D vitamini.",
-      "depth": 1
-     },
-     {
-      "text": "Paratgormon D vitaminini faollaştiradi, faol D vitamini Ca sörilişini keskin oşiradi (80-bob).",
-      "depth": 1
-     },
-     {
-      "text": "**Temir:** ingiçka içakda faol söriladi va ehtiyojga mos boşqariladi, ayniqsa gemoglobin uçun (33-bob).",
-      "depth": 0
-     },
-     {
-      "text": "**K, Mg, fosfat** va ehtimol boşqa ionlar ham faol söriladi.",
-      "depth": 0
-     },
-     {
-      "text": "Bir valentli ionlar oson va köp söriladi. Ikki valentlilar odatda oz söriladi: Ca ning maksimal sörilişi Na ning normal sörilişidan atigi 1/50 qismi. Baxtimizga, ular kam kerak.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u60"
+    "boxed": true,
+    "text": "🩺 **Steatoreya — yoğ najasda.** Najas yoğli, yaltiroq, sassiq va hojatxonada suv yuzasida suzib yursa — yoğ sörilmayapti. Sabab bölişi mumkin: (1) **pankreas lipazasi yetişmasligi** (surunkali pankreatit, mukovistsidoz), (2) **öt tuzlari kamligi** (öt yöli tiqilişi, yonboş içak rezeksiyasi), (3) **şilliq qavat kasalligi** (seliakiya). Yoğ bilan birga yoğda eriydigan **A, D, E, K vitaminlari** ham yöqotiladi.",
+    "bid": "ch66-o104"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Ozuqalar sörilişi",
-    "id": "ch66-s-61-ozuqalar-sorilishi",
-    "bid": "ch66-u61"
+    "text": "Kunlik suyuqlik balansi",
+    "id": "ch66-kunlik-suyuqlik-balansi",
+    "bid": "ch66-o105"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Kiriş",
+     "l/kun"
+    ],
+    "rows": [
+     [
+      "Içilgan suyuqlik",
+      "1,5"
+     ],
+     [
+      "Sölak",
+      "1,0"
+     ],
+     [
+      "Oşqozon şirasi",
+      "1,5"
+     ],
+     [
+      "Öt",
+      "1,0"
+     ],
+     [
+      "Pankreas şirasi",
+      "1,0"
+     ],
+     [
+      "Ingiçka içak şirasi (Brunner bilan)",
+      "2,0"
+     ],
+     [
+      "**Jami**",
+      "**≈8**"
+     ]
+    ],
+    "bid": "ch66-o106"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Söriliş va çiqiş",
+     "l/kun"
+    ],
+    "rows": [
+     [
+      "Ingiçka içakda söriladi",
+      "≈6,5"
+     ],
+     [
+      "Yöğon içakda söriladi",
+      "≈1,4"
+     ],
+     [
+      "Najas bilan çiqadi",
+      "≈0,1"
+     ]
+    ],
+    "bid": "ch66-o107"
    },
    {
     "type": "paragraph",
-    "text": "**Uglevodlar asosan monosaxarid şaklida:**",
-    "bid": "ch66-u62"
+    "text": "Ya’ni içakka tuşgan suyuqlikning **≈99 %** i qaytib söriladi. Içilgan suvdan beş barobar köp suyuqlik har kuni tanadan içakka çiqadi va qaytadi — şuning uçun diareya va qusiş tez suvsizlanişga olib keladi.",
+    "bid": "ch66-o108"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Disaxarid sifatida oz, kattaroq birikma sifatida deyarli umuman sörilmaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Glyukoza sörilgan uglevod kaloriyalarining 80% dan köpini taşkil qiladi, çunki eng köp uglevod ovqati bölgan kraxmalning yakuniy mahsuloti.",
-      "depth": 0
-     },
-     {
-      "text": "Qolgan 20% deyarli faqat galaktoza (sutdan) va fruktoza (qamiş şakaridan).",
-      "depth": 0
-     },
-     {
-      "text": "Deyarli barçasi ikkilamçi faol taşiş bilan söriladi.",
-      "depth": 0
-     }
+    "type": "figure",
+    "imageId": "r-ch66-10",
+    "bid": "ch66-o109"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Qaysi modda qayerda söriladi?",
+    "id": "ch66-qaysi-modda-qayerda-so-riladi",
+    "bid": "ch66-o110"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Bölim",
+     "Asosan nima söriladi"
     ],
-    "bid": "ch66-u63"
+    "rows": [
+     [
+      "Ön ikki barmoqli içak",
+      "**Temir**, kalsiy, folat"
+     ],
+     [
+      "Oç içak",
+      "Uglevodlar, aminokislotalar, yoğlar (asosiy qismi)"
+     ],
+     [
+      "Yonboş içak oxiri",
+      "**B₁₂ vitamini** (içki omil bilan), **öt tuzlari**"
+     ],
+     [
+      "Yöğon içak",
+      "Suv, Na⁺, qisqa zanjirli yoğ kislotalari; bakteriyalar K vitamini hosil qiladi"
+     ]
+    ],
+    "bid": "ch66-o111"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch66-11",
+    "bid": "ch66-o112"
    },
    {
     "type": "paragraph",
-    "text": "**Glyukoza — Na bilan kotransport:**",
-    "bid": "ch66-u64"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Na taşilmasa, glyukoza deyarli umuman sörilmaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Ikki bosqiç:",
-      "depth": 0
-     },
-     {
-      "text": "Bazolateral membranada Na faol çiqariladi va hujayra içida Na kamayadi.",
-      "depth": 1
-     },
-     {
-      "text": "Böşliqdagi Na çötkasimon hoşiya orqali ikkilamçi faol taşiş bilan kiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Na **SGLT1** ga boğlanadi, lekin SGLT1 glyukozaga ham boğlanmagunça taşimaydi.",
-      "depth": 2
-     },
-     {
-      "text": "Ikkalasi boğlangaç birga hujayraga ötadi. Hujayradagi past Na Na ni “tortadi”, glyukoza esa u bilan birga kiradi.",
-      "depth": 2
-     },
-     {
-      "text": "Hujayra içida **GLUT2** glyukozani bazolateral membranadan paratsellyulyar böşliqqa va qonga yengillaştirilgan diffuziya bilan çiqaradi.",
-      "depth": 0
-     },
-     {
-      "text": "Xulosa: harakatlantiruvçi kuç bazolateral membranadagi dastlabki faol Na taşilişi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u65"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Boşqa monosaxaridlar:**",
-    "bid": "ch66-u66"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Galaktoza:** glyukoza bilan deyarli bir xil mexanizm, SGLT1 (luminal) va GLUT2 (bazolateral).",
-      "depth": 0
-     },
-     {
-      "text": "**Fruktoza:**",
-      "depth": 0
-     },
-     {
-      "text": "Na kotransporti yöq, butun epiteliy orqali yengillaştirilgan diffuziya bilan ötadi.",
-      "depth": 1
-     },
-     {
-      "text": "Kirişi **GLUT5**, çiqişi GLUT2 orqali.",
-      "depth": 1
-     },
-     {
-      "text": "Bir qismi hujayrada fosforillanib glyukozaga aylanadi va glyukoza sifatida qonga ötadi.",
-      "depth": 1
-     },
-     {
-      "text": "Umumiy taşiliş tezligi glyukoza yoki galaktozaning taxminan yarmi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch66-u67"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Oqsillar di-, tripeptid yoki aminokislota şaklida:**",
-    "bid": "ch66-u68"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Köpi Na kotransporti bilan, glyukozaga öxşab taşiladi.",
-      "depth": 0
-     },
-     {
-      "text": "Peptid yoki aminokislota mikrovorsinka membranasidagi maxsus oqsilga boğlanadi. Bu oqsil taşişdan oldin Na boğlanişini talab qiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Na elektrokimyoviy gradient böylab içkariga ötib, aminokislota yoki peptidni özi bilan tortadi.",
-      "depth": 1
-     },
-     {
-      "text": "Bir neçta aminokislota Na siz, fruktoza kabi yengillaştirilgan diffuziya bilan maxsus oqsillar orqali ötadi.",
-      "depth": 0
-     },
-     {
-      "text": "Kamida 10 xil taşuvçi oqsil bor, çunki aminokislota va peptidlarning boğlaniş xossalari xilma-xil.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u69"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Yoğlar:**",
-    "bid": "ch66-u70"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Monogliseridlar va erkin yoğ kislotalari öt mitsellalarining markaziy lipid qismida eriydi.",
-      "depth": 0
-     },
-     {
-      "text": "Mitsellalar 3–6 nm va zaryadli bölgani uçun ximusda eriydi.",
-      "depth": 1
-     },
-     {
-      "text": "Ular çötkasimon hoşiya yuzasiga taşiladi va harakatlanayotgan mikrovorsinkalar orasiga kiradi.",
-      "depth": 1
-     },
-     {
-      "text": "U yerda yoğ kislotalari va monogliseridlar mitselladan darhol hujayraga diffuziyalanadi, çunki hujayra membranasida ham eriydi.",
-      "depth": 0
-     },
-     {
-      "text": "Mitsellalar ximusda qolib, qayta-qayta işlaydi (“ferrying”).",
-      "depth": 0
-     },
-     {
-      "text": "Mitsellalar köp bölsa, yoğning taxminan 97% söriladi.",
-      "depth": 1
-     },
-     {
-      "text": "Mitsellalarsiz faqat 40–50%.",
-      "depth": 1
-     },
-     {
-      "text": "Hujayra içida silliq endoplazmatik törda asosan yangi triglitseridlarga aylanadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Xilomikronlar** şaklida hujayra asosidan çiqadi.",
-      "depth": 1
-     },
-     {
-      "text": "Kökrak limfa yöli orqali yuqoriga oqib, qonga quyiladi.",
-      "depth": 1
-     },
-     {
-      "text": "**Qisqa va örta zanjirli yoğ kislotalari** (masalan, sariyoğdan):",
-      "depth": 0
-     },
-     {
-      "text": "Oz miqdorda töğridan-töğri darvoza venasi qoniga söriladi.",
-      "depth": 1
-     },
-     {
-      "text": "Ular suvda köproq eriydi va endoplazmatik törda köpinça triglitseridga qayta aylanmaydi, şuning uçun vorsinka kapillyarlariga diffuziyalanadi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch66-u71"
+    "text": "**Nega bu jadval klinikada kerak?** Qaysi bölim zararlanganini bilsangiz, nima yetişmasligini oldindan aytasiz. Yonboş içak olib taşlangan bemorga B₁₂ inyeksiya kerak; ön ikki barmoqli içak çetlab ötilgan (bariatrik operatsiya) bemorda temir va kalsiy yetişmovçiligi kutiladi.",
+    "bid": "ch66-o113"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Yöğon içakda söriliş va najas hosil bölişi",
-    "id": "ch66-s-72-yogon-ichakda-sorilish-va-najas-hosil-bolishi",
-    "bid": "ch66-u72"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Kuniga taxminan 1500 ml ximus ileotsekal klapandan ötadi.",
-      "depth": 0
-     },
-     {
-      "text": "Suv va elektrolitlarning köpi yöğon içakda söriladi, najas bilan odatda 100 ml dan kam suyuqlik çiqadi.",
-      "depth": 1
-     },
-     {
-      "text": "Deyarli barça ionlar söriladi, najasda faqat 1–5 mEq Na va Cl qoladi.",
-      "depth": 1
-     },
-     {
-      "text": "Sörilişning köpi proksimal yarmida, şuning uçun u **söruvçi kolon** deyiladi. Distal qism asosan qulay vaqtgaça najasni saqlaydi, **saqlovçi kolon**.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u73"
+    "id": "ch66-yo-g-on-ic-akda-so-rilis-va-najas-hosil-bo-lis-i",
+    "bid": "ch66-o114"
    },
    {
     "type": "paragraph",
-    "text": "**Elektrolitlar va suv:**",
-    "bid": "ch66-u74"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Na faol sörilişi yuqori, hosil bölgan potensial Cl⁻ ni ham söradi.",
-      "depth": 0
-     },
-     {
-      "text": "Ziç birikmalar ingiçka içakdagidan ança ziç.",
-      "depth": 0
-     },
-     {
-      "text": "Ionlarning qaytib diffuziyasi deyarli yöq.",
-      "depth": 1
-     },
-     {
-      "text": "Na ança töliqroq, ya’ni yuqoriroq konsentratsiya gradientiga qarşi söriladi. Aldosteron köp bölsa, ayniqsa kuçli.",
-      "depth": 1
-     },
-     {
-      "text": "Distal ingiçka içak kabi HCO₃⁻ ni teng miqdordagi Cl⁻ ga almaştirib ajratadi. HCO₃⁻ bakteriyalarning kislotali mahsulotlarini neytrallaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Na va Cl sörilişi osmotik gradient hosil qiladi va suv söriladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u75"
+    "text": "Kuniga ileotsekal qopqoq orqali ≈**1500 ml** ximus ötadi. Suv va ionlarning deyarli hammasi sörilib, najas bilan **100 ml dan kam** suyuqlik va atigi 1–5 mEkv Na⁺ va Cl⁻ çiqadi.",
+    "bid": "ch66-o115"
    },
    {
     "type": "paragraph",
-    "text": "**Maksimal imkoniyat:** kuniga 5–8 l suyuqlik va elektrolit.",
-    "bid": "ch66-u76"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Ileotsekal klapan orqali va yöğon içak sekretsiyasi bilan kelgan umumiy miqdor bundan oşsa, ortiği diareya bölib çiqadi.",
-      "depth": 0
-     },
-     {
-      "text": "Vabo va ayrim boşqa bakterial toksinlar terminal yonboş içak va yöğon içak kriptalaridan kuniga 10 l yoki köproq sekretsiya çaqiradi. Bu oğir, ba’zan ölimga olib keluvçi diareya.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u77"
+    "text": "Söriliş asosan yöğon içakning **birinçi yarmida** (\"söruvçi kolon\"), ikkinçi yarmi esa saqlaydi (\"saqlovçi kolon\").",
+    "bid": "ch66-o116"
    },
    {
     "type": "paragraph",
-    "text": "**Bakteriyalar faoliyati:**",
-    "bid": "ch66-u78"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Söruvçi kolonda normada ham köp bakteriyalar bor, ayniqsa içak tayoqçalari.",
-      "depth": 0
-     },
-     {
-      "text": "Oz miqdorda sellulozani hazm qilib, bir neça kaloriya beradi. Ötxör hayvonlarda bu muhim, odamda ahamiyatsiz.",
-      "depth": 0
-     },
-     {
-      "text": "Hosil qiladigan moddalar:",
-      "depth": 0
-     },
-     {
-      "text": "**K vitamini.** Ayniqsa muhim, çunki ovqatdagi miqdor normal qon ivişi uçun yetarli emas.",
-      "depth": 1
-     },
-     {
-      "text": "**B12 vitamini**, tiamin, riboflavin.",
-      "depth": 1
-     },
-     {
-      "text": "Gazlar (CO₂, vodorod, metan): yel (flatus) hosil qiladi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch66-u79"
+    "text": "**Yöğon içak nega Na⁺ ni yaxşi söradi?** Uning epiteliy hujayralari orasidagi tutaşmalar ingiçka içaknikidan ançagina **ziçroq**. Ionlar orqaga sizmaydi, şuning uçun yöğon içak Na⁺ ni ança katta konsentratsiya farqiga qarşi ham töliq söra oladi — ayniqsa aldosteron köp bölganda. Bir vaqtda Cl⁻ ga almaşib HCO₃⁻ çiqaradi, u bakteriyalarning kislotali mahsulotlarini neytrallaydi.",
+    "bid": "ch66-o117"
    },
    {
     "type": "paragraph",
-    "text": "**Najas tarkibi:**",
-    "bid": "ch66-u80"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Taxminan 3/4 suv, 1/4 quruq modda.",
-      "depth": 0
-     },
-     {
-      "text": "Quruq moddaning tarkibi:",
-      "depth": 0
-     },
-     {
-      "text": "Taxminan 30% ölik bakteriyalar.",
-      "depth": 1
-     },
-     {
-      "text": "10–20% yoğ.",
-      "depth": 1
-     },
-     {
-      "text": "10–20% anorganik moddalar.",
-      "depth": 1
-     },
-     {
-      "text": "2–3% oqsil.",
-      "depth": 1
-     },
-     {
-      "text": "Taxminan 30% hazm bölmagan dağal qoldiqlar va hazm şiralarining quruq tarkibiy qismlari (öt pigmenti, köçgan epiteliy hujayralari).",
-      "depth": 1
-     },
-     {
-      "text": "Jigarrang rangi bilirubin hosilalari **sterkobilin va urobilin** dan.",
-      "depth": 0
-     },
-     {
-      "text": "Hidi asosan bakteriyalar faoliyati mahsulotlaridan: indol, skatol, merkaptanlar, vodorod sulfid. Bu odamning içak florasi va ovqat turiga qarab farq qiladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u81"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Klinik nuqtalar",
-    "id": "ch66-s-82-klinik-nuqtalar",
-    "bid": "ch66-u82"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Selluloza odam uçun ozuqa emas.",
-      "depth": 0
-     },
-     {
-      "text": "Pepsin yetişmasa, göşt yomon hazm böladi.",
-      "depth": 0
-     },
-     {
-      "text": "Butun oqsil sörilişi allergiya çaqirişi mumkin.",
-      "depth": 0
-     },
-     {
-      "text": "Öt mitsellalari bölmasa, yoğning faqat 40–50% söriladi, xolesterol deyarli sörilmaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Oğir diareyada Na tez yöqoladi.",
-      "depth": 0
-     },
-     {
-      "text": "Vabo: cAMP va xlor kanallari orqali kuniga 5–10 l yöqotiş. NaCl eritmasi bilan davolanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Aldosteron içakda ham Na va suvni tejaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Ca sörilişi paratgormon va D vitaminiga boğliq.",
-      "depth": 0
-     },
-     {
-      "text": "K vitamini qisman içak bakteriyalaridan keladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch66-u83"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch66-s-84-bogliqlik",
-    "bid": "ch66-u84"
-   },
-   {
-    "type": "paragraph",
-    "text": "4 (membrana orqali taşiliş), 28, 31 (buyrak), 33 (temir, B12), 35 (allergiya), 65 (sekretsiyalar, ö tuzlari), 67 (malabsorbsiya, diareya), 68–70 (uglevod, yoğ, oqsil metabolizmi), 77 (aldosteron), 80 (Ca, D vitamini).",
-    "bid": "ch66-u85"
-   }
-  ],
-  "full": [
-   {
-    "type": "paragraph",
-    "text": "The major foods on which the body lives (with the excep tion of small quantities of substances such as vitamins and minerals) are _carbohydrates, fats,_ and _proteins._ They gen erally cannot be absorbed in their natural forms through the gastrointestinal mucosa, and for this reason, they are useless as nutrients without preliminary digestion. This chapter discusses the processes by which carbohydrates, fats, and proteins are digested into small enough com pounds for absorption and the mechanisms by which the digestive end products, as well as water, electrolytes, and other substances, are absorbed.",
-    "pdfPage": 780,
-    "bid": "ch66-f0"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "DIGESTION OF VARIOUS FOODS BY HYDROLYSIS",
-    "pdfPage": 780,
-    "id": "ch66-h-digestion-of-various-foods-by-hydrolysis",
-    "bid": "ch66-f1"
-   },
-   {
-    "type": "paragraph",
-    "text": "Almost all the carbohy drates of the diet are either large _polysaccharides_ or _di saccharides,_ which are combinations of _monosaccharides_ bound to one another by _condensation._ This phenomenon means that a hydrogen ion (H+) has been removed from one of the monosaccharides, and a hydroxyl ion (OH−) has been removed from the next one. The two monosaccha rides then combine with each other at these sites of remov al, and the H+ and OH− then combine to form water (H2O).",
-    "pdfPage": 780,
-    "lead": "Hydrolysis of Carbohydrates.",
-    "anchor": "ch66-h-hydrolysis-of-carbohydrates",
-    "bid": "ch66-f2"
-   },
-   {
-    "type": "paragraph",
-    "text": "When carbohydrates are digested, this process is reversed, and the carbohydrates are converted into mono saccharides. Specific enzymes in the digestive juices of the gastrointestinal tract return the H+ and OH− from H2O to the polysaccharides and thereby separate the monosac charides from each other. This process, called _hydrolysis,_ is the following (in which R′′-R′ is a disaccharide):",
-    "pdfPage": 780,
-    "bid": "ch66-f3"
-   },
-   {
-    "type": "paragraph",
-    "text": "Almost the entire fat portion of the diet consists of triglycerides (neutral fats), which are com binations of three _fatty acid_ molecules condensed with a single _glycerol_ molecule. During condensation, three mol ecules of water are removed.",
-    "pdfPage": 780,
-    "lead": "Hydrolysis of Fats.",
-    "anchor": "ch66-h-hydrolysis-of-fats",
-    "bid": "ch66-f4"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Hydrolysis_ (digestion) of the triglycerides consists of the reverse process: the fat-digesting enzymes return three molecules of water to the triglyceride molecule and thereby split the fatty acid molecules away from the glycerol.",
-    "pdfPage": 780,
-    "bid": "ch66-f5"
-   },
-   {
-    "type": "paragraph",
-    "text": "Proteins are formed from multi ple _amino acids_ that are bound together by _peptide link ages._ At each linkage, a OH− has been removed from one amino acid and a H+ has been removed from the succeed ing one; thus, the successive amino acids in the protein chain are also bound together by condensation, and di gestion occurs by the reverse effect: hydrolysis. That is, the proteolytic enzymes return H+ and OH− from water molecules to the protein molecules to split them into their constituent amino acids.",
-    "pdfPage": 780,
-    "lead": "Hydrolysis of Proteins.",
-    "anchor": "ch66-h-hydrolysis-of-proteins",
-    "bid": "ch66-f6"
-   },
-   {
-    "type": "paragraph",
-    "text": "Therefore, the chemistry of digestion is simple because, in the case of all three major types of food, the same basic process of _hydrolysis_ is involved. The only difference lies in the types of enzymes required to promote the hydroly sis reactions for each type of food.",
-    "pdfPage": 780,
-    "bid": "ch66-f7"
-   },
-   {
-    "type": "paragraph",
-    "text": "All the digestive enzymes are proteins. Their secretion by the different gastrointestinal glands was discussed in Chapter 65.",
-    "pdfPage": 780,
-    "bid": "ch66-f8"
+    "text": "Yöğon içak kuniga köpi bilan **5–8 litr** suyuqlik söra oladi. Undan köp tuşsa (ileotsekal qopqoqdan yoki öz sekretsiyasidan), ortiqçasi **diareya** bölib çiqadi. Vabo yoki boşqa infeksiya toksinlari yonboş va yöğon içak kriptalarini kuniga 10 l va undan köp suyuqlik ajratişga majbur qiladi.",
+    "bid": "ch66-o118"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "DIGESTION OF CARBOHYDRATES",
-    "pdfPage": 780,
-    "id": "ch66-h-digestion-of-carbohydrates",
-    "bid": "ch66-f9"
+    "text": "Bakteriyalar",
+    "id": "ch66-bakteriyalar",
+    "bid": "ch66-o119"
    },
    {
     "type": "paragraph",
-    "text": "Only three major sources of carbohydrates exist in the normal human diet. They are _sucrose,_ which is the disaccharide known popu larly as cane sugar; _lactose,_ which is a disaccharide found in milk; and _starches,_ which are large polysaccharides present in almost all nonanimal foods, particularly in po tatoes and different types of grains. Other carbohydrates ingested to a slight extent are _amylose, glycogen, alcohol, lactic acid, pyruvic acid, pectins, dextrins,_ and minor quantities of _carbohydrate derivatives in meats._",
-    "pdfPage": 780,
-    "lead": "Carbohydrate Foods of the Diet.",
-    "anchor": "ch66-h-carbohydrate-foods-of-the-diet",
-    "bid": "ch66-f10"
+    "text": "Söruvçi kolonda normada köp bakteriyalar yaşaydi. Ular:",
+    "bid": "ch66-o120"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "ozgina **sellyulozani** parçalab, bir oz qöşimça kaloriya beradi (oddiy odamda ahamiyati kiçik, ötxörlarda katta);",
+      "depth": 0
+     },
+     {
+      "text": "**K vitamini**, B₁₂, tiamin, riboflavin hosil qiladi. K vitamini ayniqsa muhim: ovqatdagi miqdori normal qon ivişi uçun yetarli emas;",
+      "depth": 0
+     },
+     {
+      "text": "gazlar hosil qiladi — CO₂, vodorod va metan.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch66-o121"
    },
    {
     "type": "paragraph",
-    "text": "The diet also contains a large amount of _cellulose_, which is a carbohydrate. However, enzymes capable of hydrolyz ing cellulose are not secreted in the human digestive tract. Consequently, cellulose cannot be considered a food for humans.",
-    "pdfPage": 780,
-    "bid": "ch66-f11"
-   },
-   {
-    "type": "paragraph",
-    "text": "When food is chewed, it is mixed with saliva, which contains the digestive enzyme _ptyalin_ (an _α-amylase_) secreted mainly by the parotid glands. This enzyme hydrolyzes starch into the disaccharide _maltose_ and other small polymers of glucose that contain three to nine glucose molecules, as shown in **Figure 66-1**. How ever, the food remains in the mouth only a short time, so probably not more than 5% of all the starches become hydrolyzed by the time the food is swallowed.",
-    "pdfPage": 780,
-    "lead": "Digestion of Carbohydrates Begins in the Mouth and Stomach.",
-    "pdfPageEnd": 781,
-    "anchor": "ch66-h-digestion-of-carbohydrates-begins-in-the-mouth-and-stomach",
-    "bid": "ch66-f12"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-66-01",
-    "bid": "ch66-f13"
-   },
-   {
-    "type": "paragraph",
-    "text": "Starch digestion sometimes continues in the body and fundus of the stomach for as long as 1 hour before the food becomes mixed with the stomach secretions. Activ ity of the salivary amylase is then blocked by acid of the gastric secretions because the amylase is essentially inac tive as an enzyme once the pH of the medium falls below about 4.0. Nevertheless, on average, before food and its accompanying saliva become completely mixed with the gastric secretions, as much as 30% to 40% of the starches will have been hydrolyzed, mainly to form _maltose._",
-    "pdfPage": 781,
-    "bid": "ch66-f14"
+    "boxed": true,
+    "text": "🩺 **Antibiotik va qon ivişi.** Uzoq muddat keng ta’sirli antibiotik içgan, yaxşi ovqatlanmayotgan bemorda içak bakteriyalari yöqoladi va K vitamini kamayadi. Natijada qon ivişi susayadi — ayniqsa varfarin olayotganlarda qon ketiş xavfi oşadi.",
+    "bid": "ch66-o122"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "DIGESTION OF CARBOHYDRATES IN THE SMALL INTESTINE",
-    "pdfPage": 781,
-    "id": "ch66-h-digestion-of-carbohydrates-in-the-small-intestine",
-    "bid": "ch66-f15"
+    "text": "Najas tarkibi",
+    "id": "ch66-najas-tarkibi",
+    "bid": "ch66-o123"
    },
    {
     "type": "paragraph",
-    "text": "Pancreatic secretion, like saliva, contains a large quantity of α-amylase that is almost identical in its function to the α-amylase of saliva but is several times as powerful. Therefore, within 15 to 30 minutes after the chyme empties from the stomach into the duodenum and mixes with pancreatic juice, virtually all the carbohydrates will have become digested.",
-    "pdfPage": 781,
-    "lead": "Digestion by Pancreatic Amylase.",
-    "anchor": "ch66-h-digestion-by-pancreatic-amylase",
-    "bid": "ch66-f16"
+    "text": "Najasning ≈3/4 qismi **suv**, ≈1/4 qismi quruq modda. Quruq moddaning ≈30 % i **ölik bakteriyalar**, 10–20 % i yoğ, 10–20 % i anorganik moddalar, 2–3 % i oqsil va ≈30 % i hazm bölmagan ösimlik tolalari, öt pigmentlari va tökilgan epiteliy hujayralari.",
+    "bid": "ch66-o124"
    },
    {
     "type": "paragraph",
-    "text": "In general, the carbohydrates are almost totally con verted into _maltose_ and/or _other small glucose polymers_ before passing beyond the duodenum or upper jejunum.",
-    "pdfPage": 781,
-    "bid": "ch66-f17"
+    "text": "Najasning **jigarrang** rangini bilirubin mahsulotlari — **sterkobilin** va **urobilin** beradi. Hidi bakteriyalar mahsulotlaridan — indol, skatol, merkaptanlar va vodorod sulfid. Uning darajasi har odamning bakterial florasi va ovqatiga boğliq.",
+    "bid": "ch66-o125"
    },
    {
     "type": "paragraph",
-    "text": "The _enterocytes_ lining the villi of the small in testine contain four enzymes (_lactase_, _sucrase_, _maltase_, and _α_-_dextrinase_), which are capable of splitting the di saccharides lactose, sucrose, and maltose, plus other small glucose polymers, into their constituent monosaccha rides. These enzymes are located _in the enterocytes_ cov ering _the intestinal microvilli brush border,_ so the disac charides are digested as they come in contact with these enterocytes.",
-    "pdfPage": 781,
-    "lead": "Hydrolysis of Disaccharides and Small Glucose Polymers Into Monosaccharides by Intestinal Epithelial Enzymes.",
-    "anchor": "ch66-h-hydrolysis-of-disaccharides-and-small-glucose-polymers-into-",
-    "bid": "ch66-f18"
-   },
-   {
-    "type": "paragraph",
-    "text": "Lactose splits into a molecule of _galactose_ and a mol ecule of _glucose._ Sucrose splits into a molecule of _fruc tose_ and a molecule of _glucose._ Maltose and other small glucose polymers all split into _multiple molecules of glu cose_. Thus, the final products of carbohydrate digestion are all monosaccharides. They are all water soluble and are absorbed immediately into the portal blood.",
-    "pdfPage": 781,
-    "bid": "ch66-f19"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the ordinary diet, which contains far more starches than all other carbohydrates combined, glucose repre sents more than 80% of the final products of carbohydrate digestion, and galactose and fructose each seldom repre sent more than 10%.",
-    "pdfPage": 781,
-    "bid": "ch66-f20"
-   },
-   {
-    "type": "paragraph",
-    "text": "The major steps in carbohydrate digestion are summa rized in **Figure 66-1.**",
-    "pdfPage": 781,
-    "bid": "ch66-f21"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "DIGESTION OF PROTEINS",
-    "pdfPage": 781,
-    "id": "ch66-h-digestion-of-proteins",
-    "bid": "ch66-f22"
-   },
-   {
-    "type": "paragraph",
-    "text": "Dietary proteins are chemically long chains of amino acids bound together by _peptide linkages._ A typical linkage is the following:",
-    "pdfPage": 781,
-    "lead": "Proteins of the Diet.",
-    "anchor": "ch66-h-proteins-of-the-diet",
-    "bid": "ch66-f23"
-   },
-   {
-    "type": "paragraph",
-    "text": "The characteristics of each protein are determined by the types of amino acids in the protein molecule and by the sequential arrangements of these amino acids. The physical and chemical characteristics of different proteins important in human tissues are discussed in Chapter 70.",
-    "pdfPage": 781,
-    "bid": "ch66-f24"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Pepsin,_ an im portant peptic enzyme of the stomach, is most active at a pH of 2.0 to 3.0 and is inactive at a pH above about 5.0. Consequently, for this enzyme to cause digestion of protein, the stomach juices must be acidic. As explained in Chapter 65, the gastric glands secrete a large quantity of hydrochloric acid. This hydrochloric acid is secreted by the parietal (oxyntic) cells in the glands at a pH of about 0.8, but by the time it is mixed with the stomach contents and with secretions from the non-oxyntic glan dular cells of the stomach, the pH then averages around",
-    "pdfPage": 781,
-    "lead": "Digestion of Proteins in the Stomach.",
-    "anchor": "ch66-h-digestion-of-proteins-in-the-stomach",
-    "bid": "ch66-f25"
-   },
-   {
-    "type": "paragraph",
-    "text": "2.0 to 3.0, a highly favorable range of acidity for pepsin activity.",
-    "pdfPage": 782,
-    "bid": "ch66-f26"
-   },
-   {
-    "type": "paragraph",
-    "text": "One of the important features of pepsin digestion is its ability to digest the protein _collagen,_ an albuminoid type of protein that is affected little by other digestive enzymes. Collagen is a major constituent of the intercellular connec tive tissue of meats; therefore, for the digestive enzymes to penetrate meats and digest the other meat proteins, it is necessary that the collagen fibers be digested. Conse quently, in people who lack pepsin in the stomach juices, the ingested meats are less well penetrated by the other digestive enzymes and, therefore, may be poorly digested.",
-    "pdfPage": 782,
-    "bid": "ch66-f27"
-   },
-   {
-    "type": "paragraph",
-    "text": "As shown in **Figure 66-2**, pepsin only initiates the pro cess of protein digestion, usually providing only 10% to 20% of the total protein digestion to convert the protein to proteoses, peptones, and a few polypeptides. This split ting of proteins occurs as a result of hydrolysis at the pep tide linkages between amino acids.",
-    "pdfPage": 782,
-    "bid": "ch66-f28"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-66-02",
-    "bid": "ch66-f29"
-   },
-   {
-    "type": "paragraph",
-    "text": "Most protein digestion oc curs in the upper small intestine, in the duodenum and jejunum, under the influence of proteolytic enzymes from pancreatic secretion. Immediately upon entering the small intestine from the stomach, the partial breakdown products of the protein foods are attacked by the major proteolytic pancreatic enzymes _trypsin, chymotrypsin, carboxypolypeptidase,_ and _elastase,_ as shown in **Figure 66-2.** Both trypsin and chymotrypsin split proteins into small polypeptides; carboxypolypeptidase then cleaves individual amino acids from the carboxyl ends of the polypeptides. _Proelastase,_ in turn, is converted into _elas tase,_ which then digests elastin fibers that partially hold meats together.",
-    "pdfPage": 782,
-    "lead": "Most Protein Digestion Results From Actions of Pancreatic Proteolytic Enzymes.",
-    "anchor": "ch66-h-most-protein-digestion-results-from-actions-of-pancreatic-pr",
-    "bid": "ch66-f30"
-   },
-   {
-    "type": "paragraph",
-    "text": "Only small percentages of the proteins are digested all the way to their constituent amino acids by the pancreatic juices. Most remain as dipeptides and tripeptides.",
-    "pdfPage": 782,
-    "bid": "ch66-f31"
-   },
-   {
-    "type": "paragraph",
-    "text": "The last diges tive stage of proteins in the intestinal lumen is achieved by enterocytes that line the villi of the small intestine, mainly in the duodenum and jejunum. These cells have a _brush border_ that consists of hundreds of _microvilli_ projecting from the surface of each cell. In the membrane of each of these microvilli are multiple _peptidases_ that protrude through the membranes to the exterior, where they come in contact with the intestinal fluids.",
-    "pdfPage": 782,
-    "lead": "Digestion of Peptides by Peptidases in the Enterocytes That Line the Small Intestinal Villi.",
-    "anchor": "ch66-h-digestion-of-peptides-by-peptidases-in-the-enterocytes-that-",
-    "bid": "ch66-f32"
-   },
-   {
-    "type": "paragraph",
-    "text": "Two types of peptidase enzymes are especially impor tant, _aminopolypeptidase_ and several _dipeptidases._ They split the remaining larger polypeptides into tripeptides and dipeptides and a few into amino acids. The amino acids, dipeptides, and tripeptides are easily transported through the microvillar membrane to the interior of the enterocyte.",
-    "pdfPage": 782,
-    "bid": "ch66-f33"
-   },
-   {
-    "type": "paragraph",
-    "text": "Finally, inside the cytosol of the enterocyte are multiple other peptidases that are specific for the remaining types of linkages between amino acids. Within minutes, virtually all the last dipeptides and tripeptides are digested to the final stage to form single amino acids, which then pass on through to the other side of the enterocyte and thence into the blood.",
-    "pdfPage": 782,
-    "bid": "ch66-f34"
-   },
-   {
-    "type": "paragraph",
-    "text": "More than 99% of the final protein digestive products that are absorbed are individual amino acids, with only rare absorption of peptides and very rare absorption of whole protein molecules. Even these few absorbed molecules of whole protein can sometimes cause serious allergic or immunologic disturbances, as discussed in Chapter 35.",
-    "pdfPage": 782,
-    "bid": "ch66-f35"
-   },
-   {
-    "type": "paragraph",
-    "text": "By far the most abundant fats of the diet are the neutral fats, also known as _triglycerides,_ each molecule of which is composed of a glycerol nucleus and three fatty acid side chains, as shown in **Figure 66-3**. Neutral fat is a major constituent in food of animal origin but much less so in food of plant origin.",
-    "pdfPage": 782,
-    "lead": "Fats of the Diet.",
-    "anchor": "ch66-h-fats-of-the-diet",
-    "bid": "ch66-f36"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-66-03",
-    "bid": "ch66-f37"
-   },
-   {
-    "type": "paragraph",
-    "text": "Small quantities of phospholipids, cholesterol, and cholesterol esters are also present in the usual diet. The phospholipids and cholesterol esters contain fatty acid and therefore can be considered fats. Cholesterol is a sterol compound that contains no fatty acid, but it does exhibit some of the physical and chemical characteristics of fats. In addition, it is derived from fats and is metabo lized similarly to fats. Therefore, cholesterol is considered, from a dietary point of view, to be a fat.",
-    "pdfPage": 782,
-    "bid": "ch66-f38"
-   },
-   {
-    "type": "paragraph",
-    "text": "A small amount of triglycerides is digested _in the stomach_ by _lingual lipase_ secreted by lingual glands in the mouth and swallowed with the saliva. This amount of digestion is less than 10% and is generally unimportant. Instead, essentially all fat digestion occurs in the small in testine, as follows.",
-    "pdfPage": 783,
-    "lead": "Digestion of Fats Occurs Mainly in the Small Intestine.",
-    "anchor": "ch66-h-digestion-of-fats-occurs-mainly-in-the-small-intestine",
-    "bid": "ch66-f39"
-   },
-   {
-    "type": "paragraph",
-    "text": "The first step in fat digestion is to physically break the fat globules into small sizes so that the water-soluble digestive enzymes can act on the globule surfaces. This process is called _emulsification of the fat,_ and it begins by agitation in the stomach to mix the fat with the products of stomach digestion.",
-    "pdfPage": 783,
-    "lead": "The First Step in Fat Digestion Is Emulsification by Bile Acids and Lecithin.",
-    "anchor": "ch66-h-the-first-step-in-fat-digestion-is-emulsification-by-bile-ac",
-    "bid": "ch66-f40"
-   },
-   {
-    "type": "paragraph",
-    "text": "Most of the emulsification then occurs in the duode num under the influence of _bile,_ the liver secretion that does not contain any digestive enzymes. However, bile does contain a large quantity of _bile salts,_ as well as the phospholipid _lecithin._ Both of these substances, _but espe cially the lecithin,_ are extremely important for emulsifi cation of the fat. The polar parts (i.e., the points where ionization occurs in water) of the bile salts and lecithin molecules are highly soluble in water, whereas most of the remaining portions of their molecules are highly soluble in fat. Therefore, the fat-soluble portions of these liver secretions dissolve in the surface layer of the fat globules, with the polar portions projecting. The polar projections, in turn, are soluble in the surrounding watery fluids, which greatly decreases the interfacial tension of the fat and makes it soluble as well.",
-    "pdfPage": 783,
-    "bid": "ch66-f41"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the interfacial tension of a globule of nonmiscible fluid is low, this non-miscible fluid, upon agita tion, can be broken up into many tiny particles far more easily than it can when the interfacial tension is great. Consequently, a major function of the bile salts and leci thin in the bile is to make the fat globules readily frag mentable by agitation with the water in the small bowel. This action is the same as that of many detergents that are widely used in household cleaners for removing grease.",
-    "pdfPage": 783,
-    "bid": "ch66-f42"
-   },
-   {
-    "type": "paragraph",
-    "text": "Each time the diameters of the fat globules are sig nificantly decreased as a result of agitation in the small intestine, the total surface area of the fat increases many fold. Because the average diameter of the fat particles in the intestine after emulsification has occurred is less than 1 micrometer, this represents an increase of as much as 1000-fold in total surface areas of the fats caused by the emulsification process.",
-    "pdfPage": 783,
-    "bid": "ch66-f43"
-   },
-   {
-    "type": "paragraph",
-    "text": "The lipase enzymes are water-soluble and can attack the fat globules only on their surfaces. Consequently, this detergent function of bile salts and lecithin is very impor tant for digestion of fats.",
-    "pdfPage": 783,
-    "bid": "ch66-f44"
-   },
-   {
-    "type": "paragraph",
-    "text": "By far the most important enzyme for digestion of the triglyc erides is _pancreatic lipase,_ present in enormous quanti ties in pancreatic juice, enough to digest within 1 minute all triglycerides that it can reach. The enterocytes of the small intestine contain additional lipase, known as _enteric lipase,_ but it is usually not needed.",
-    "pdfPage": 783,
-    "lead": "Triglycerides Are Digested by Pancreatic Lipase.",
-    "anchor": "ch66-h-triglycerides-are-digested-by-pancreatic-lipase",
-    "bid": "ch66-f45"
-   },
-   {
-    "type": "paragraph",
-    "text": "Most of the triglycerides of the diet are split by pancreatic lipase into _free fatty acids_ and _2-monoglycerides,_ as shown in **Figure 66-4**.",
-    "pdfPage": 783,
-    "lead": "End Products of Fat Digestion Are Free Fatty Acids.",
-    "anchor": "ch66-h-end-products-of-fat-digestion-are-free-fatty-acids",
-    "bid": "ch66-f46"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-66-04",
-    "bid": "ch66-f47"
-   },
-   {
-    "type": "paragraph",
-    "text": "The hydrolysis of triglycerides is a highly revers ible process; therefore, accumulation of monoglycerides and free fatty acids in the vicinity of digesting fats quickly blocks further digestion. However, the bile salts play the additional important role of removing the monoglycerides and free fatty acids from the vicinity of the digesting fat globules almost as rapidly as these end products of diges tion are formed. This process occurs in the following way.",
-    "pdfPage": 783,
-    "lead": "Bile Salts Form Micelles That Accelerate Fat Digestion.",
-    "anchor": "ch66-h-bile-salts-form-micelles-that-accelerate-fat-digestion",
-    "bid": "ch66-f48"
-   },
-   {
-    "type": "paragraph",
-    "text": "When bile salts are of a high enough concentration in water, they have the propensity to form _micelles,_ which are small spherical, cylindrical globules 3 to 6 nanometers in diameter composed of 20 to 40 molecules of bile salt. These micelles develop because each bile salt molecule is composed of a sterol nucleus that is highly fat-soluble and a polar group that is highly water-soluble. The sterol nucleus encompasses the fat digestate, forming a small fat globule in the middle of a resulting micelle, with polar groups of bile salts projecting outward to cover the sur face of the micelle. Because these polar groups are neg atively charged, they allow the entire micelle globule to dissolve in the water of the digestive fluids and to remain in stable solution until the fat is absorbed into the blood.",
-    "pdfPage": 783,
-    "bid": "ch66-f49"
-   },
-   {
-    "type": "paragraph",
-    "text": "The bile salt micelles also act as a transport medium to carry the monoglycerides and free fatty acids, both of which would otherwise be relatively insoluble, to the brush borders of the intestinal epithelial cells. There the mono glycerides and free fatty acids are absorbed into the blood, as discussed later, but the bile salts are released back into the chyme to be used again and again for this “ferrying” process.",
-    "pdfPage": 783,
-    "bid": "ch66-f50"
-   },
-   {
-    "type": "paragraph",
-    "text": "Most cholesterol in the diet is in the form of cholesterol esters, which are combinations of free cholesterol and one molecule of fatty acid. Phospholipids also contain fatty acid within their molecules. Both the cholesterol esters and the phospholipids are hydrolyzed by two other lipases in the pancreatic secretion that free the fatty acids—the enzyme _cholesterol ester hydrolase_ to hydrolyze the cho lesterol ester, and _phospholipase A2_ to hydrolyze the phos pholipid.",
-    "pdfPage": 783,
-    "lead": "Digestion of Cholesterol Esters and Phospholipids.",
-    "anchor": "ch66-h-digestion-of-cholesterol-esters-and-phospholipids",
-    "bid": "ch66-f51"
-   },
-   {
-    "type": "paragraph",
-    "text": "The bile salt micelles play the same role in “ferrying” free cholesterol and phospholipid molecule digestates that they play in ferrying monoglycerides and free fatty acids. Indeed, essentially no cholesterol is absorbed with out this function of the micelles.",
-    "pdfPage": 784,
-    "bid": "ch66-f52"
+    "text": "**Misol.** Öt yöli toş bilan töliq tiqilgan bemorning najasi **oqarib** ketadi — \"loydek\" böladi. Sababi: içakka bilirubin tuşmaydi, demak, sterkobilin ham hosil bölmaydi. Bir vaqtda bilirubin qonga qaytib, teri sarğayadi va siydik töq rangga kiradi.",
+    "bid": "ch66-o126"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "BASIC PRINCIPLES OF GASTROINTESTINAL ABSORPTION",
-    "pdfPage": 784,
-    "id": "ch66-h-basic-principles-of-gastrointestinal-absorption",
-    "bid": "ch66-f53"
+    "text": "Bir misolda butun bölim",
+    "id": "ch66-bir-misolda-butun-bo-lim",
+    "bid": "ch66-o127"
    },
    {
     "type": "paragraph",
-    "text": "We suggest that the reader review the basic principles of cell membrane transport of substances discussed in Chapter 4. The following paragraphs present specialized applications of these transport processes during gastroin testinal absorption.",
-    "pdfPage": 784,
-    "bid": "ch66-f54"
+    "text": "Talaba tuşlikda bir kosa sutli guruç bötqasi va bir bölak göştli somsa yedi.",
+    "bid": "ch66-o128"
    },
    {
-    "type": "paragraph",
-    "text": "The total quantity of fluid that must be absorbed each day by the intestines is equal to the ingested fluid (≈1.5 liters) plus that secreted in the various gastrointestinal secre tions (≈7 liters), which comes to a total of 8 to 9 liters. All but about 1.5 liters of this fluid is absorbed in the small intestine, leaving only 1.5 liters to pass through the ileoce cal valve into the colon each day.",
-    "pdfPage": 784,
-    "lead": "ANATOMICAL BASIS OF ABSORPTION",
-    "anchor": "ch66-h-anatomical-basis-of-absorption",
-    "bid": "ch66-f55"
-   },
-   {
-    "type": "paragraph",
-    "text": "The stomach is a poor absorptive area of the gastro intestinal tract because it lacks the typical villus type of absorptive membrane, and also because the junctions between the epithelial cells are tight junctions. Only a few highly lipid-soluble substances, such as alcohol and some drugs (e.g., aspirin) can be absorbed in small quantities.",
-    "pdfPage": 784,
-    "bid": "ch66-f56"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 66-5** demonstrates the absorptive surface of the small in testinal mucosa, showing many folds called _valvulae con niventes_ (or _folds of Kerckring_), which increase the surface area of the absorptive mucosa about threefold. These folds extend circularly most of the way around the intestine and are especially well developed in the duodenum and jeju num, where they often protrude up to 8 millimeters into the lumen.",
-    "pdfPage": 784,
-    "lead": "Folds of Kerckring, Villi, and Microvilli Increase the Mucosal Absorptive Area by Nearly 1000-Fold.",
-    "anchor": "ch66-h-folds-of-kerckring-villi-and-microvilli-increase-the-mucosal",
-    "bid": "ch66-f57"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-66-05",
-    "bid": "ch66-f58"
-   },
-   {
-    "type": "paragraph",
-    "text": "Also located on the epithelial surface of the small intes tine all the way down to the ileocecal valve are millions of small _villi._ These villi project about 1 millimeter from the surface of the mucosa, as shown on the surfaces of the valvulae conniventes in **Figure 66-5** and in individual detail in **Figure 66-6**. The villi lie so close to one another in the upper small intestine that they touch in most areas, but their distribution is less profuse in the distal small intestine. The presence of villi on the mucosal surface enhances the total absorptive area another 10-fold.",
-    "pdfPage": 784,
-    "pdfPageEnd": 785,
-    "bid": "ch66-f59"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-66-06",
-    "bid": "ch66-f60"
-   },
-   {
-    "type": "paragraph",
-    "text": "Finally, each intestinal epithelial cell on each villus is characterized by a _brush border,_ consisting of as many as 1000 _microvilli_ that are 1 micrometer in length and 0.1 micrometer in diameter and protrude into the intestinal chyme. These microvilli are shown in the electron micro graph in **Figure 66-7**. This brush border increases the surface area exposed to the intestinal materials at least another 20-fold.",
-    "pdfPage": 785,
-    "bid": "ch66-f61"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-66-07",
-    "bid": "ch66-f62"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, the combination of the folds of Kerckring, the villi, and the microvilli increases the total absorptive area of the mucosa perhaps 1000-fold, making a tremendous total area of 250 or more square meters for the entire small intestine—about the surface area of a tennis court.",
-    "pdfPage": 785,
-    "bid": "ch66-f63"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 66-6**_A_ shows in longitudinal section the general organization of the villus, emphasizing (1) the advanta geous arrangement of the vascular system for absorption of fluid and dissolved material into the portal blood and (2) the arrangement of the _“central lacteal”_ lymph ves sel for absorption into the lymph. **Figure 66-6**_B_ shows a cross section of the villus, and **Figure 66-7** shows many small _pinocytic vesicles,_ which are pinched-off portions of infolded enterocyte membrane forming vesicles of absorbed fluids that have been entrapped. Small amounts of substances are absorbed by this physical process of _pinocytosis._",
-    "pdfPage": 785,
-    "bid": "ch66-f64"
-   },
-   {
-    "type": "paragraph",
-    "text": "Extending from the epithelial cell body into each micro villus of the brush border are multiple _actin filaments_ that contract rhythmically to cause continual movement of the microvilli, keeping them constantly exposed to new quan tities of intestinal fluid.",
-    "pdfPage": 785,
-    "bid": "ch66-f65"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "ABSORPTION IN THE SMALL INTESTINE",
-    "pdfPage": 785,
-    "id": "ch66-h-absorption-in-the-small-intestine",
-    "bid": "ch66-f66"
-   },
-   {
-    "type": "paragraph",
-    "text": "Absorption from the small intestine each day consists of several hundred grams of carbohydrates, 100 or more grams of fat, 50 to 100 grams of amino acids, 50 to 100 grams of ions, and 7 to 8 liters of water. The absorptive _capacity_ of the normal small intestine is far greater than this; each day as much as several kilograms of carbohy drates, 500 grams of fat, 500 to 700 grams of proteins, and 20 or more liters of water can be absorbed. The _large_ intestine can absorb still more water and ions, although it can absorb very few nutrients.",
-    "pdfPage": 785,
-    "bid": "ch66-f67"
-   },
-   {
-    "type": "paragraph",
-    "text": "Water is transported through the intestinal membrane entirely by _diffusion._ Furthermore, this diffusion obeys the usual laws of osmosis. Therefore, when the chyme is dilute enough, water is absorbed through the intestinal mucosa into the blood of the villi almost entirely by osmosis.",
-    "pdfPage": 785,
-    "lead": "ISOSMOTIC ABSORPTION OF WATER",
-    "anchor": "ch66-h-isosmotic-absorption-of-water",
-    "bid": "ch66-f68"
-   },
-   {
-    "type": "paragraph",
-    "text": "Conversely, water can also be transported in the oppo site direction—from plasma into the chyme. This type of transport occurs especially when hyperosmotic solutions are discharged from the stomach into the duodenum. Within minutes, sufficient water usually will be transferred by osmosis to make the chyme isosmotic with the plasma.",
-    "pdfPage": 785,
-    "bid": "ch66-f69"
-   },
-   {
-    "type": "paragraph",
-    "text": "Twenty to 30 grams of sodium are se creted in the intestinal secretions each day. In addition, the average person eats 5 to 8 grams of sodium each day. Therefore, to prevent net loss of sodium into the feces, the intestines must absorb 25 to 35 grams of sodium each day, which is equal to about one-seventh of all the sodium present in the body.",
-    "pdfPage": 785,
-    "lead": "Sodium Is Actively Transported Through the Intestinal Membrane.",
-    "anchor": "ch66-h-sodium-is-actively-transported-through-the-intestinal-membra",
-    "bid": "ch66-f70"
-   },
-   {
-    "type": "paragraph",
-    "text": "Whenever significant amounts of intestinal secretions are lost to the exterior, as in extreme diarrhea, the sodium reserves of the body can sometimes be depleted to lethal levels within hours. Normally, however, less than 0.5% of the intestinal sodium is lost in the feces each day because it is rapidly absorbed through the intestinal mucosa. Sodium also plays an important role in helping to absorb sugars and amino acids, as subsequent discussions reveal.",
-    "pdfPage": 785,
-    "bid": "ch66-f71"
-   },
-   {
-    "type": "paragraph",
-    "text": "The basic mechanism of sodium absorption from the intestine is shown in **Figure 66-8**. The principles of this mechanism, discussed in Chapter 4, are also essentially the same as for absorption of sodium from the gallbladder and renal tubules, as discussed in Chapter 28.",
-    "pdfPage": 785,
-    "bid": "ch66-f72"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-66-08",
-    "bid": "ch66-f73"
-   },
-   {
-    "type": "paragraph",
-    "text": "Sodium absorption is powered by active transport of sodium from inside the epithelial cells through the basal and lateral walls of these cells into paracellular spaces. This active transport obeys the usual laws of active trans port. It requires energy, and the energy process is cata lyzed by appropriate adenosine triphosphatase (ATPase) enzymes in the cell membrane (see Chapter 4). Part of the sodium is absorbed along with chloride ions; in fact, the negatively charged chloride ions are mainly passively “dragged” by the positive electrical charges of the sodium ions.",
-    "pdfPage": 785,
-    "bid": "ch66-f74"
-   },
-   {
-    "type": "paragraph",
-    "text": "Active transport of sodium through the basolateral membranes of the cell reduces the sodium concentration inside the cell to a low value (≈50 mEq/L). Because the sodium concentration in the chyme is normally about 142 mEq/L (i.e., about equal to that in plasma), sodium moves down this steep electrochemical gradient from the chyme through the brush border of the epithelial cell into the epithelial cell cytoplasm. Sodium is also co-transported through the brush border membrane by several specific carrier proteins, including the following: (1) the sodiumglucose co-transporter 1 (SGLT1); (2) sodium–amino acid co-transporters; and (3) the sodium-hydrogen exchanger. These transporters function similarly as in the renal tubules, described in Chapter 28, and provide still more sodium ions to be transported by the epithelial cells into the interstitial fluid and paracellular spaces. At the same time, they also provide secondary active absorp tion of glucose and amino acids, powered by the active sodium-potassium (Na+-K+) ATPase pump on the baso lateral membrane.",
-    "pdfPage": 785,
-    "pdfPageEnd": 786,
-    "bid": "ch66-f75"
-   },
-   {
-    "type": "paragraph",
-    "text": "The next step in the transport process is osmosis of water by transcellular and paracellu lar pathways. This osmosis occurs because a large osmotic gradient has been created by the elevated concentration of ions in the paracellular space. Much of this osmosis occurs through the tight junctions between the apical borders of the epithelial cells (the paracellular pathway), but much also occurs through the cells themselves—the transcellular pathway. Osmotic movement of water cre ates flow of fluid into and through the paracellular spaces and, finally, into the circulating blood of the villus.",
-    "pdfPage": 786,
-    "lead": "Osmosis of the Water.",
-    "anchor": "ch66-h-osmosis-of-the-water",
-    "bid": "ch66-f76"
-   },
-   {
-    "type": "paragraph",
-    "text": "When a person becomes dehydrated, large amounts of aldosterone are secreted by the cortices of the adrenal glands. Within 1 to 3 hours this aldos terone causes increased activation of the enzyme and transport mechanisms for all aspects of sodium ab sorption by the intestinal epithelium. The increased sodium absorption in turn causes secondary increases in absorption of chloride ions, water, and some other substances.",
-    "pdfPage": 786,
-    "lead": "Aldosterone Greatly Enhances Sodium Absorption.",
-    "anchor": "ch66-h-aldosterone-greatly-enhances-sodium-absorption",
-    "bid": "ch66-f77"
-   },
-   {
-    "type": "paragraph",
-    "text": "This effect of aldosterone is especially important in the colon because it allows virtually no loss of sodium chlo ride in the feces and also little water loss. Thus, the func tion of aldosterone in the intestinal tract is the same as that achieved by aldosterone in the renal tubules, which also serves to conserve sodium chloride and water in the body when a person becomes depleted of sodium chlo ride and dehydrated.",
-    "pdfPage": 786,
-    "bid": "ch66-f78"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the upper part of the small intestine, chloride ion absorption is rapid and occurs mainly by diffusion (i.e., absorption of sodium ions through the epithelium cre ates electronegativity in the chyme and electropositivity in the paracellular spaces between the epithelial cells). Chloride ions then move along this electrical gradient to “follow” the sodium ions. Chloride is also absorbed across the brush border membrane of parts of the ileum and large intestine by a brush border membrane chloridebicarbonate exchanger (see **Figure 66-8**). Chloride exits the cell on the basolateral membrane through chloride channels.",
-    "pdfPage": 786,
-    "lead": "Absorption of Chloride Ions in the Small Intestine.",
-    "anchor": "ch66-h-absorption-of-chloride-ions-in-the-small-intestine",
-    "bid": "ch66-f79"
-   },
-   {
-    "type": "paragraph",
-    "text": "Often large quantities of bicarbonate ions (HCO3−) must be reabsorbed from the upper small intestine because large amounts of HCO3− have been secreted into the duodenum in both pancreatic secre tion and bile. The HCO3− is absorbed in an indirect way as follows: When sodium ions are absorbed, moderate amounts of H+ are secreted into the lumen of the gut in exchange for some of the sodium. These H+, in turn, combine with the HCO3− to form carbonic acid (H2CO3), which then dissociates to form water and carbon dioxide (CO2). The water remains as part of the chyme in the intestines, but the CO2 is readily absorbed into the blood and subsequently expired through the lungs. This pro cess is the so-called “active absorption of HCO3−.” It is the same mechanism that occurs in the tubules of the kidneys (see Chapter 31).",
-    "pdfPage": 786,
-    "lead": "Absorption of Bicarbonate Ions in the Duodenum and Jejunum.",
-    "anchor": "ch66-h-absorption-of-bicarbonate-ions-in-the-duodenum-and-jejunum",
-    "bid": "ch66-f80"
-   },
-   {
-    "type": "paragraph",
-    "text": "The epithelial cells on the surfaces of the villi in the ileum, as well as on all surfaces of the large intestine, have a special capability of secreting HCO3− in exchange for absorption of chloride ions (see **Figure 66-8**). This ca pability is important because it provides alkaline HCO3− that neutralizes acid products formed by bacteria in the large intestine.",
-    "pdfPage": 786,
-    "lead": "Secretion of Bicarbonate and Absorption of Chloride Ions in the Ileum and Large Intestine.",
-    "anchor": "ch66-h-secretion-of-bicarbonate-and-absorption-of-chloride-ions-in-",
-    "bid": "ch66-f81"
-   },
-   {
-    "type": "paragraph",
-    "text": "Immature epithelial cells that continually divide to form new epithelial cells are found deep in the spaces between the intestinal epithelial folds. These new epithelial cells spread outward over the luminal surfaces of the intestines. While still in the deep folds, the epithelial cells secrete sodium chloride and water into the intestinal lumen. This secretion, in turn, is reabsorbed by the older epithelial cells outside the folds, thus providing flow of wa ter for absorbing intestinal digestates.",
-    "pdfPage": 787,
-    "lead": "Extreme Secretion of Chloride Ions, Sodium Ions, and Water From the Large Intestine Epithelium in Some Types of Diarrhea.",
-    "boxed": true,
-    "bid": "ch66-f82"
-   },
-   {
-    "type": "paragraph",
-    "text": "The _toxins of cholera_ and of some other types of diar rheal bacteria can stimulate the epithelial fold secretion so greatly that this secretion often becomes much greater than can be reabsorbed, thus sometimes causing a loss of 5 to 10 liters of water and sodium chloride as _diarrhea_ each day. Within 1 to 5 days, many severely affected patients die of this loss of fluid alone.",
-    "pdfPage": 787,
-    "boxed": true,
-    "bid": "ch66-f83"
-   },
-   {
-    "type": "paragraph",
-    "text": "Extreme diarrheal secretion is initiated by entry of a subu nit of cholera toxin into the epithelial cells. This subunit stim ulates formation of excess cyclic adenosine monophosphate, which opens tremendous numbers of chloride channels, al lowing chloride ions to flow rapidly from inside the cell into the intestinal crypts. In turn, this action is believed to activate a sodium pump that pumps sodium ions into the crypts to go along with the chloride ions. Finally, all this extra sodium chloride causes extreme osmosis of water from the blood, thus providing rapid flow of fluid along with the salt. All this excess fluid washes away most of the bacteria and is of value in combating the disease, but too much of a good thing can be lethal because of serious dehydration of the whole body that might ensue. In most instances, the life of a person with cholera can be saved by the administration of tremendous amounts of sodium chloride solution to make up for the loss.",
-    "pdfPage": 787,
-    "boxed": true,
-    "bid": "ch66-f84"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Calcium ions_ are actively ab sorbed into the blood, especially from the duodenum, and the amount of calcium ion absorption is exactly controlled to supply the daily need of the body for calcium. One im portant factor controlling calcium absorption is _parathy roid hormone_ secreted by the parathyroid glands, and an other is _vitamin D._ Parathyroid hormone activates vitamin D, and the activated vitamin D in turn greatly enhances cal cium absorption. These effects are discussed in Chapter 80.",
-    "pdfPage": 787,
-    "lead": "Active Absorption of Calcium, Iron, Potassium, Magnesium, and Phosphate.",
-    "anchor": "ch66-h-active-absorption-of-calcium-iron-potassium-magnesium-and-ph",
-    "bid": "ch66-f85"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Iron ions_ are also actively absorbed from the small intestine. The principles of iron absorption and regulation of its absorption in proportion to the body’s need for iron, especially for the formation of hemoglobin, are discussed in Chapter 33.",
-    "pdfPage": 787,
-    "bid": "ch66-f86"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Potassium, magnesium, phosphate,_ and probably _still other ions_ can also be actively absorbed through the intestinal mucosa. In general, the monovalent ions are absorbed with ease and in great quantities. Bivalent ions are normally absorbed in only small amounts; for exam ple, maximum absorption of calcium ions is only 1⁄50th as great as the normal absorption of sodium ions. Fortu nately, only small quantities of the bivalent ions are nor mally required daily by the body.",
-    "pdfPage": 787,
-    "bid": "ch66-f87"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "ABSORPTION OF NUTRIENTS",
-    "pdfPage": 787,
-    "id": "ch66-h-absorption-of-nutrients",
-    "bid": "ch66-f88"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Carbohydrates Are Mainly Absorbed as Monosaccharides",
-    "pdfPage": 787,
-    "id": "ch66-h-carbohydrates-are-mainly-absorbed-as-monosaccharides",
-    "bid": "ch66-f89"
-   },
-   {
-    "type": "paragraph",
-    "text": "Essentially all the carbohydrates in food are absorbed in the form of monosaccharides; only a small fraction is absorbed as disaccharides and almost none is absorbed as larger carbohy drate compounds. By far the most abundant of the absorbed monosaccharides is _glucose,_ which usually accounts for more than 80% of the carbohydrate calories absorbed. The reason for this high percentage is that glucose is the final diges tion product of our most abundant carbohydrate food, the starches. The remaining 20% of absorbed monosaccharides is composed almost entirely of _galactose_ and _fructose_—the galactose derived from milk and the fructose as one of the monosaccharides digested from cane sugar.",
-    "pdfPage": 787,
-    "bid": "ch66-f90"
-   },
-   {
-    "type": "paragraph",
-    "text": "Virtually all the monosaccharides are absorbed by a secondary active transport process. We will first discuss the absorption of glucose.",
-    "pdfPage": 787,
-    "bid": "ch66-f91"
-   },
-   {
-    "type": "paragraph",
-    "text": "In the absence of sodium transport through the intestinal membrane, virtually no glucose can be ab sorbed because glucose absorption occurs in a co-transport mode with active transport of sodium (**Figure 66-9**).",
-    "pdfPage": 787,
-    "lead": "Glucose Is Transported by a Sodium Co-Transport Mechanism.",
-    "bid": "ch66-f92"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-66-09",
-    "bid": "ch66-f93"
-   },
-   {
-    "type": "paragraph",
-    "text": "The transport of sodium and glucose through the intes tinal membrane occurs in two stages. First is active trans port of sodium ions through the basolateral membranes of the intestinal epithelial cells into the interstitial fluid, thereby depleting sodium inside the epithelial cells. Sec ond, a decrease of sodium inside the cells causes sodium from the intestinal lumen to move through the brush bor der of the epithelial cells to the cell interiors by a process of _secondary active transport_. That is, a sodium ion combines with a transport protein, SGLT1, which will not transport sodium to the cell interior until SGLT1 also combines with glucose. Intestinal glucose also combines simultane ously with SGLT1 and both the sodium ion and glucose molecule are then transported together to the interior of the cell. Thus, the low concentration of sodium inside the cell literally “drags” sodium to the interior of the cell, and glucose is dragged along with it. Once inside the epithe lial cell, another transport protein, glucose transporter 2 (GLUT2) facilitates diffusion of the glucose through the cell’s basolateral membrane into the paracellular space and from there into the blood (see **Figure 66-9**).",
-    "pdfPage": 787,
-    "pdfPageEnd": 788,
-    "bid": "ch66-f94"
-   },
-   {
-    "type": "paragraph",
-    "text": "To summarize, it is the initial active transport of sodium through the basolateral membranes of the intes tinal epithelial cells that provides the eventual force for moving glucose through the membranes as well.",
-    "pdfPage": 788,
-    "bid": "ch66-f95"
-   },
-   {
-    "type": "paragraph",
-    "text": "Galactose is transported by almost exactly the same mechanism as glu cose, using the SGLT1 and GLUT2 transporters to cross the luminal and basolateral membranes, respectively (see **Figure 66-9**). Fructose transport does not occur by the sodium cotransport mechanism. Instead, fructose is transported by facilitated diffusion all the way through the intestinal epithe lium and is not coupled with sodium transport. Transport of fructose from the intestinal lumen to the cell interior is facilitated by GLUT5 and exit of fructose from the cell to the paracellular space is facilitated by GLUT2 (see **Figure 66-9**).",
-    "pdfPage": 788,
-    "lead": "Absorption of Other Monosaccharides.",
-    "anchor": "ch66-h-absorption-of-other-monosaccharides",
-    "bid": "ch66-f96"
-   },
-   {
-    "type": "paragraph",
-    "text": "Some of the fructose, upon entering the cell, becomes phosphorylated. It is then converted to glucose and finally transported in the form of glucose the rest of the way into the blood. Because fructose is not co-transported with sodium, its overall rate of transport is only about one-half that of glucose or galactose.",
-    "pdfPage": 788,
-    "bid": "ch66-f97"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Absorption of Proteins as Dipeptides, Tripeptides, or Amino Acids",
-    "pdfPage": 788,
-    "id": "ch66-h-absorption-of-proteins-as-dipeptides-tripeptides-or-amino-ac",
-    "bid": "ch66-f98"
-   },
-   {
-    "type": "paragraph",
-    "text": "As explained earlier, most proteins, after digestion, are absorbed through the luminal membranes of the intestinal epithelial cells in the form of dipeptides, tripeptides, and a few free amino acids. The energy for most of this transport is supplied by a sodium co-transport mechanism in the same way that sodium co-transport of glucose occurs. That is, most peptide or amino acid molecules bind in the cell’s microvillus membrane with a specific transport protein that requires sodium binding before transport can occur. After binding, the sodium ion then moves down its electrochemi cal gradient to the interior of the cell and pulls the amino acid or peptide along with it. This process is called _co-transport_ (or _secondary active transport_) _of the amino acids and pep tides_ (see **Figure 66-8**). A few amino acids do not require this sodium co-transport mechanism but instead are trans ported by special membrane transport proteins in the same way that fructose is transported, by facilitated diffusion.",
-    "pdfPage": 788,
-    "bid": "ch66-f99"
-   },
-   {
-    "type": "paragraph",
-    "text": "At least 10 different types of transport proteins for amino acids and peptides have been found in the intestinal epithelial cells. This multiplicity of transport proteins is required because of the diverse binding properties of different amino acids and peptides.",
-    "pdfPage": 788,
-    "bid": "ch66-f100"
-   },
-   {
-    "type": "paragraph",
-    "text": "Earlier in this chapter, we pointed out that when fats are digested to form monoglycerides and free fatty acids, both of these digestive end products first become dissolved in the central lipid portions of _bile micelles._ Because the molecular dimensions of these micelles are only 3 to 6 nanometers in diameter, and because of their highly charged exterior, they are soluble in chyme. In this form, the monoglycerides and free fatty acids are carried to the surfaces of the microvilli of the intestinal cell brush border and then penetrate into the recesses among the moving, agitating microvilli. Here, both the monoglycerides and fatty acids diffuse immediately out of the micelles and into the interior of the epithelial cells, which is possible because the lipids are also soluble in the epithelial cell membrane. This process leaves the bile micelles still in the chyme, where they function again and again to help absorb still more monoglycerides and fatty acids.",
-    "pdfPage": 788,
-    "bid": "ch66-f101"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, the micelles perform a “ferrying” function that is highly important for fat absorption. In the presence of an abundance of bile micelles, about 97% of the fat is absorbed; in the absence of the bile micelles, only 40% to 50% can be absorbed. After entering the epithelial cell, the fatty acids and monoglycerides are taken up by the cell’s smooth endo plasmic reticulum. Here, they are mainly used to form new triglycerides that are subsequently released in the form of _chylomicrons_ through the base of the epithelial cell, to flow upward through the thoracic lymph duct and empty into the circulating blood.",
-    "pdfPage": 788,
-    "bid": "ch66-f102"
-   },
-   {
-    "type": "paragraph",
-    "text": "Small quantities of short- and medium-chain fatty acids, such as those from butterfat, are absorbed directly into the portal blood rather than being converted into triglycerides and absorbed by way of the lymphatics. The cause of this difference between short- and long-chain fatty acid absorp tion is that the short-chain fatty acids are more water solu ble and mostly are not reconverted into triglycerides by the endoplasmic reticulum. This phenomenon allows diffusion of these short-chain fatty acids from the intestinal epithelial cells directly into the capillary blood of the intestinal villi.",
-    "pdfPage": 788,
-    "lead": "Direct Absorption of Fatty Acids Into the Portal Blood.",
-    "anchor": "ch66-h-direct-absorption-of-fatty-acids-into-the-portal-blood",
-    "bid": "ch66-f103"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "ABSORPTION IN THE LARGE INTESTINE: FORMATION OF FECES",
-    "pdfPage": 788,
-    "id": "ch66-h-absorption-in-the-large-intestine-formation-of-feces",
-    "bid": "ch66-f104"
-   },
-   {
-    "type": "paragraph",
-    "text": "About 1500 ml of chyme normally pass through the ileocecal valve into the large intestine each day. Most of the water and electrolytes in this chyme are absorbed in the colon, usually leaving less than 100 ml of fluid to be excreted in the feces. Also, essentially all the ions are absorbed, leaving only 1 to 5 mEq each of sodium and chloride ions to be lost in the feces.",
-    "pdfPage": 788,
-    "bid": "ch66-f105"
-   },
-   {
-    "type": "paragraph",
-    "text": "Most of the absorption in the large intestine occurs in the proximal half of the colon, giving this portion the name _absorbing colon,_ whereas the distal colon functions principally for feces storage until a propitious time for feces excretion and is therefore called the _storage colon._",
-    "pdfPage": 788,
-    "bid": "ch66-f106"
-   },
-   {
-    "type": "paragraph",
-    "text": "The mucosa of the large intestine, like that of the small intestine, has a high capability for active absorption of so dium, and the electrical potential gradient created by so dium absorption causes chloride absorption as well. The tight junctions between the epithelial cells of the large intestinal epithelium are much tighter than those of the small intestine. This characteristic prevents significant amounts of back-diffusion of ions through these junc tions, thus allowing the large intestinal mucosa to absorb sodium ions far more completely—that is, against a much higher concentration gradient—than can occur in the small intestine. This is especially true when large quan tities of aldosterone are available because aldosterone greatly enhances sodium transport capability.",
-    "pdfPage": 789,
-    "lead": "Absorption and Secretion of Electrolytes and Water.",
-    "anchor": "ch66-h-absorption-and-secretion-of-electrolytes-and-water",
-    "bid": "ch66-f107"
-   },
-   {
-    "type": "paragraph",
-    "text": "In addition, as occurs in the distal portion of the small intestine, the mucosa of _the large intestine secretes HCO3_− while it simultaneously absorbs an equal number of chloride ions in an exchange transport process (already described). The _HCO3−_ helps neutralize the acidic end products of bacterial action in the large intestine.",
-    "pdfPage": 789,
-    "bid": "ch66-f108"
-   },
-   {
-    "type": "paragraph",
-    "text": "Absorption of sodium and chloride ions creates an osmotic gradient across the large intestinal mucosa, which in turn causes absorption of water.",
-    "pdfPage": 789,
-    "bid": "ch66-f109"
-   },
-   {
-    "type": "paragraph",
-    "text": "The large intestine can absorb a maximum of 5 to 8 liters of fluid and electrolytes each day. When the total quantity entering the large intestine through the ileocecal valve or by way of large intestine secretion exceeds this amount, the excess appears in the feces as diarrhea. As noted earlier, toxins from cholera or certain other bacte rial infections often cause the crypts in the terminal ileum and large intestine to secrete 10 or more liters of fluid each day, leading to severe and sometimes lethal diarrhea.",
-    "pdfPage": 789,
-    "lead": "Maximum Absorption Capacity of the Large Intestine.",
-    "anchor": "ch66-h-maximum-absorption-capacity-of-the-large-intestine",
-    "bid": "ch66-f110"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Numerous bacteria, espe cially colon bacilli, are present even normally in the absorb ing colon._ They are capable of digesting small amounts of cellulose, in this way providing a few calories of extra nu trition for the body. In herbivorous animals, this source of energy is significant, although it is of negligible importance in human beings.",
-    "pdfPage": 789,
-    "lead": "Bacterial Action in the Colon.",
-    "boxed": true,
-    "bid": "ch66-f111"
-   },
-   {
-    "type": "paragraph",
-    "text": "Other substances formed as a result of bacterial activity are vitamin K, vitamin B12, thiamine, riboflavin, and vari ous gases that contribute to _flatus_ in the colon, especially CO2, hydrogen gas, and methane. The bacteria-formed vi tamin K is especially important because the amount of this vitamin in the daily ingested foods is normally insufficient to maintain adequate blood coagulation.",
-    "pdfPage": 789,
-    "boxed": true,
-    "bid": "ch66-f112"
-   },
-   {
-    "type": "paragraph",
-    "text": "The feces normally are about three-fourths _water_ and one-fourth _solid mat ter_ that is composed of about 30% _dead bacteria,_ 10% to 20% _fat,_ 10% to 20% _inorganic matter,_ 2% to 3% _pro tein,_ and 30% _undigested roughage_ from the food and dried constituents of digestive juices, such as bile pig ment and sloughed epithelial cells. The brown color of feces is caused by stercobilin and _urobilin,_ derivatives of bilirubin. The odor is caused principally by products of bacterial action; these products vary from one person to another, depending on each person’s colonic bacterial flora and on the type of food eaten. The actual odorif erous products include _indole, skatole, mercaptans,_ and _hydrogen sulfide._",
-    "pdfPage": 789,
-    "lead": "Composition of the Feces.",
-    "anchor": "ch66-h-composition-of-the-feces",
-    "bid": "ch66-f113"
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Oğizda **ptialin** guruç kraxmalini parçalay boşladi va oşqozonning yuqori qismida yana bir soatgaça işladi.",
+      "depth": 0
+     },
+     {
+      "text": "Oşqozonda **pepsin** somsa göştining kollagenini parçaladi — boşqa fermentlarga yöl oçildi.",
+      "depth": 0
+     },
+     {
+      "text": "Ön ikki barmoqli içakda **pankreas amilazasi** 15–30 daqiqada qolgan kraxmalni maltozagaça bölib taşladi; **tripsin, ximotripsin, elastaza** göşt oqsilini peptidlarga bölaydi.",
+      "depth": 0
+     },
+     {
+      "text": "**Öt tuzlari va letsitin** somsa yoğini emulsiyaladi, **lipaza** uni yoğ kislotalari va 2-monoglitseridga parçaladi, **mitsellalar** ularni hoşiyagaça olib bordi.",
+      "depth": 0
+     },
+     {
+      "text": "Çötkasimon hoşiyada **maltaza** va **laktaza** (sut uçun) monosaxaridlar hosil qildi. Glyukoza va galaktoza **SGLT1** orqali Na⁺ bilan, qonga **GLUT2** orqali ötdi.",
+      "depth": 0
+     },
+     {
+      "text": "Peptidlar **PepT1** orqali kirib, hujayra içida aminokislotalarga parçalandi va darvoza venasiga ötdi.",
+      "depth": 0
+     },
+     {
+      "text": "Yoğ hujayrada qayta triglitseridga yiğilib, **xilomikron** bölib limfaga ketdi — ovqatdan bir neça soat keyin qon plazmasi biroz xira tortdi.",
+      "depth": 0
+     },
+     {
+      "text": "Hammasi ortidan Na⁺ va suv söriladi; yöğon içakka yetib kelgan qoldiqdan ham suv sörilib, najas hosil böldi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch66-o129"
    }
   ]
  },
@@ -2582,985 +1424,134 @@
   {
    "id": "ch66-t-gidroliz",
    "termUz": "gidroliz",
-   "original": null,
-   "contextUz": "Hazm buning teskarisi, gidroliz: R″–R′ + H₂O → (ferment) → R″OH + R′H.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "hydrolysis",
+   "contextUz": "Suv qöşib, kimyoviy boğni uziş."
   },
   {
-   "id": "ch66-t-uglevodlar",
-   "termUz": "Uglevodlar",
-   "original": null,
-   "contextUz": "Uglevodlar: fermentlar H⁺ va OH⁻ ni qaytarib, monosaxaridlarni ajratadi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-c-o-tkasimon-hos-iya",
+   "termUz": "çötkasimon hoşiya",
+   "original": "brush border",
+   "contextUz": "Enterotsit yuzasidagi mikrovorsinkalar qatlami."
   },
   {
-   "id": "ch66-t-yoglar",
-   "termUz": "Yoğlar",
-   "original": null,
-   "contextUz": "Yoğlar: triglitserid (1 glitserin va 3 yoğ kislotasi, 3 molekula suv ajralgan) 3 molekula suv bilan parçalanadi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-laktaza",
+   "termUz": "laktaza",
+   "original": "lactase",
+   "contextUz": "Laktozani glyukoza va galaktozaga parçalovçi ferment."
   },
   {
-   "id": "ch66-t-oqsillar",
-   "termUz": "Oqsillar",
-   "original": null,
-   "contextUz": "Oqsillar: peptid boğlar gidroliz bilan uziladi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-pepsin",
+   "termUz": "pepsin",
+   "original": "pepsin",
+   "contextUz": "Kislotali muhitda işlovçi oşqozon proteazasi."
   },
   {
-   "id": "ch66-t-asosiy-manbalar",
-   "termUz": "Asosiy manbalar",
-   "original": null,
-   "contextUz": "Asosiy manbalar:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-emulsiyalas",
+   "termUz": "emulsiyalaş",
+   "original": "emulsification",
+   "contextUz": "Yoğ tomçisini mayda zarralarga böliş."
   },
   {
-   "id": "ch66-t-saxaroza",
-   "termUz": "Saxaroza",
-   "original": null,
-   "contextUz": "Saxaroza: qamiş şakari, disaxarid.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-mitsella",
+   "termUz": "mitsella",
+   "original": "micelle",
+   "contextUz": "Öt tuzlari va lipidlardan iborat 3–6 nm li zarra."
   },
   {
-   "id": "ch66-t-laktoza",
-   "termUz": "Laktoza",
-   "original": null,
-   "contextUz": "Laktoza: sut şakari, disaxarid.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-2-monoglitserid",
+   "termUz": "2-monoglitserid",
+   "original": "2-monoglyceride",
+   "contextUz": "Lipaza ta’siridan keyin qolgan, örta yoğ kislotali glitserin."
   },
   {
-   "id": "ch66-t-kraxmallar",
-   "termUz": "Kraxmallar",
-   "original": null,
-   "contextUz": "Kraxmallar: deyarli barça ösimlik ovqatlaridagi, ayniqsa kartoşka va donlardagi yirik polisaxaridlar.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-selluloza",
-   "termUz": "Selluloza",
-   "original": null,
-   "contextUz": "Selluloza köp, lekin odamda uni parçalovçi ferment yöq, şuning uçun ozuqa emas.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-ogiz-va-oshqozon",
-   "termUz": "Oğiz va oşqozon",
-   "original": null,
-   "contextUz": "Oğiz va oşqozon:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-ptialin",
-   "termUz": "ptialin",
-   "original": "α-amilaza, asosan quloq oldi bezidan",
-   "contextUz": "Sölakdagi ptialin (α-amilaza, asosan quloq oldi bezidan) kraxmalni maltoza va 3–9 glyukozali polimerlarga parçalaydi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-meda-osti-bezi-amilazasi",
-   "termUz": "Me’da osti bezi amilazasi",
-   "original": null,
-   "contextUz": "Me’da osti bezi amilazasi:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-ingichka-ichak-epiteliy-fermentlari",
-   "termUz": "Ingiçka içak epiteliy fermentlari",
-   "original": null,
-   "contextUz": "Ingiçka içak epiteliy fermentlari:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-laktaza-saxaraza-maltaza-dekstrinaza",
-   "termUz": "laktaza, saxaraza, maltaza, α-dekstrinaza",
-   "original": null,
-   "contextUz": "Vorsinkalar enterotsitlarining mikrovorsinkali çötkasimon hoşiyasida törtta ferment: laktaza, saxaraza, maltaza, α-dekstrinaza.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-oshqozonda-pepsin",
-   "termUz": "Oşqozonda pepsin",
-   "original": null,
-   "contextUz": "Oşqozonda pepsin:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-kollagenni-hazm-qila-oladi",
-   "termUz": "Kollagenni hazm qila oladi.",
-   "original": null,
-   "contextUz": "Kollagenni hazm qila oladi. Kollagen göştning hujayralararo biriktiruvçi töqimasida asosiy oqsil, boşqa fermentlar unga kam ta’sir qiladi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-asosiy-hazm-meda-osti-bezi-fermentlari-bilan",
-   "termUz": "Asosiy hazm me’da osti bezi fermentlari bilan",
-   "original": "o‘n ikki barmoqli va och ichak",
-   "contextUz": "Asosiy hazm me’da osti bezi fermentlari bilan (ön ikki barmoqli va oç içak):",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-enterotsit-peptidazalari",
-   "termUz": "Enterotsit peptidazalari",
-   "original": "asosan o‘n ikki barmoqli va och ichak",
-   "contextUz": "Enterotsit peptidazalari (asosan ön ikki barmoqli va oç içak):",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-aminopolipeptidaza",
-   "termUz": "aminopolipeptidaza",
-   "original": null,
-   "contextUz": "Eng muhimlari aminopolipeptidaza va bir neça dipeptidazalar.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-dipeptidazalar",
-   "termUz": "dipeptidazalar",
-   "original": null,
-   "contextUz": "Eng muhimlari aminopolipeptidaza va bir neça dipeptidazalar.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-ratsiondagi-yoglar",
-   "termUz": "Ratsiondagi yoğlar",
-   "original": null,
-   "contextUz": "Ratsiondagi yoğlar:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-neytral-yoglar-triglitseridlar",
-   "termUz": "neytral yoğlar (triglitseridlar)",
-   "original": null,
-   "contextUz": "Eng köpi neytral yoğlar (triglitseridlar): glitserin va 3 ta yoğ kislotasi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-oshqozonda",
-   "termUz": "Oşqozonda",
-   "original": null,
-   "contextUz": "Oşqozonda: til bezlari ajratib sölak bilan yutiladigan til lipazasi triglitseridlarning 10% dan kamini hazm qiladi, ahamiyati kam.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-til-lipazasi",
-   "termUz": "til lipazasi",
-   "original": null,
-   "contextUz": "Oşqozonda: til bezlari ajratib sölak bilan yutiladigan til lipazasi triglitseridlarning 10% dan kamini hazm qiladi, ahamiyati kam.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-1-qadam-emulsiyalash",
-   "termUz": "1-qadam: emulsiyalaş",
-   "original": null,
-   "contextUz": "1-qadam: emulsiyalaş",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-letsitin",
-   "termUz": "letsitin",
-   "original": null,
-   "contextUz": "Ötda ferment yöq, lekin köp öt tuzlari va fosfolipid letsitin bor.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-2-qadam-meda-osti-bezi-lipazasi",
-   "termUz": "2-qadam: me’da osti bezi lipazasi",
-   "original": null,
-   "contextUz": "2-qadam: me’da osti bezi lipazasi",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-enterik-lipaza",
-   "termUz": "enterik lipaza",
-   "original": null,
-   "contextUz": "Enterotsitlarda enterik lipaza ham bor, lekin odatda kerak bölmaydi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-2-monogliseridlar",
-   "termUz": "2-monogliseridlar",
-   "original": null,
-   "contextUz": "Mahsulotlar: erkin yoğ kislotalari va 2-monogliseridlar.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-mitsellalar-hazmni-tezlashtiradi",
-   "termUz": "Mitsellalar hazmni tezlaştiradi",
-   "original": null,
-   "contextUz": "Mitsellalar hazmni tezlaştiradi:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-mitsellalar",
-   "termUz": "mitsellalar",
-   "original": null,
-   "contextUz": "Konsentratsiya yetarli bölsa, öt tuzlari mitsellalar hosil qiladi: diametri 3–6 nm, 20–40 molekuladan iborat sferik yoki silindrik globulalar.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-xolesterol-efirlari-va-fosfolipidlar",
-   "termUz": "Xolesterol efirlari va fosfolipidlar",
-   "original": null,
-   "contextUz": "Xolesterol efirlari va fosfolipidlar:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-xolesterol-efir-gidrolazasi",
-   "termUz": "Xolesterol efir gidrolazasi",
-   "original": null,
-   "contextUz": "Me’da osti bezining ikki lipazasi gidrolizlaydi: Xolesterol efir gidrolazasi xolesterol efirini.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-fosfolipaza-a2",
-   "termUz": "Fosfolipaza A2",
-   "original": null,
-   "contextUz": "Fosfolipaza A2 fosfolipidni.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-oshqozon-yomon-soradi",
-   "termUz": "Oşqozon yomon söradi",
-   "original": null,
-   "contextUz": "Oşqozon yomon söradi: vorsinkasimon söruvçi membranasi yöq va hujayralar orasida ziç birikmalar.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-sorilish-yuzasini-oshiruvchi-tuzilmalar",
-   "termUz": "Söriliş yuzasini oşiruvçi tuzilmalar",
-   "original": null,
-   "contextUz": "Söriliş yuzasini oşiruvçi tuzilmalar:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-kerckring-burmalari",
-   "termUz": "Kerckring burmalari",
-   "original": "valvulae conniventes",
-   "contextUz": "Kerckring burmalari (valvulae conniventes): yuzani taxminan 3 baravar oşiradi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-vorsinkalar",
-   "termUz": "Vorsinkalar",
-   "original": null,
-   "contextUz": "Vorsinkalar: ileotsekal klapangaça millionlab, taxminan 1 mm baland.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-mikrovorsinkalar-chotkasimon-hoshiya",
-   "termUz": "Mikrovorsinkalar (çötkasimon hoşiya)",
-   "original": null,
-   "contextUz": "Mikrovorsinkalar (çötkasimon hoşiya): har bir hujayrada 1000 tagaça, uzunligi 1 µm, diametri 0.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-vorsinka-tuzilishi",
-   "termUz": "Vorsinka tuzilişi",
-   "original": null,
-   "contextUz": "Vorsinka tuzilişi:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-kerkring-burmalari",
+   "termUz": "Kerkring burmalari",
+   "original": "folds of Kerckring",
+   "contextUz": "Ingiçka içakning halqasimon burmalari."
   },
   {
    "id": "ch66-t-markaziy-limfa-tomiri",
    "termUz": "markaziy limfa tomiri",
    "original": "central lacteal",
-   "contextUz": "Limfaga söriş uçun markaziy limfa tomiri (central lacteal).",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-pinotsitoz-pufakchalari",
-   "termUz": "Pinotsitoz pufakçalari",
-   "original": null,
-   "contextUz": "Pinotsitoz pufakçalari: enterotsit membranasining botib uzilgan qismlari.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-suv-izosmotik-soriladi",
-   "termUz": "Suv izosmotik söriladi",
-   "original": null,
-   "contextUz": "Suv izosmotik söriladi:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-natriy-faol-tashiladi",
-   "termUz": "Natriy faol taşiladi",
-   "original": null,
-   "contextUz": "Natriy faol taşiladi:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-bazolateral-na-k-atpaza",
-   "termUz": "Bazolateral Na⁺-K⁺ ATPaza",
-   "original": null,
-   "contextUz": "Mexanizm öt pufagi va buyrak kanalçalaridagiga öxşaş (4 va 28-boblar): Bazolateral Na⁺-K⁺ ATPaza Na ni hujayradan paratsellyulyar böşliqqa faol çiqaradi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-suv-osmosi",
-   "termUz": "Suv osmosi",
-   "original": null,
-   "contextUz": "Suv osmosi:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-aldosteron-na-sorilishini-keskin-oshiradi",
-   "termUz": "Aldosteron Na sörilişini keskin oşiradi",
-   "original": null,
-   "contextUz": "Aldosteron Na sörilişini keskin oşiradi:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-xlorid",
-   "termUz": "Xlorid",
-   "original": null,
-   "contextUz": "Xlorid:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-cl-hco-almashtirgichi",
-   "termUz": "Cl⁻-HCO₃⁻ almaştirgiçi",
-   "original": null,
-   "contextUz": "Yonboş va yöğon içak qismlarida çötkasimon hoşiyadagi Cl⁻-HCO₃⁻ almaştirgiçi orqali ham söriladi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-bikarbonat-on-ikki-barmoqli-va-och-ichak",
-   "termUz": "Bikarbonat (ön ikki barmoqli va oç içak)",
-   "original": null,
-   "contextUz": "Bikarbonat (ön ikki barmoqli va oç içak):",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-yonbosh-va-yogon-ichakda-hco-sekretsiyasi",
-   "termUz": "Yonboş va yöğon içakda HCO₃⁻ sekretsiyasi",
-   "original": null,
-   "contextUz": "Yonboş va yöğon içakda HCO₃⁻ sekretsiyasi:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-diareyada-haddan-tashqari-sekretsiya",
-   "termUz": "Diareyada haddan taşqari sekretsiya",
-   "original": null,
-   "contextUz": "Diareyada haddan taşqari sekretsiya:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-vabo-toksini",
-   "termUz": "Vabo toksini",
-   "original": null,
-   "contextUz": "Vabo toksini va ayrim boşqa diareya bakteriyalarining toksinlari bu sekretsiyani keskin oşiradi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-ca-fe-k-mg-fosfat-faol-soriladi",
-   "termUz": "Ca, Fe, K, Mg, fosfat faol söriladi",
-   "original": null,
-   "contextUz": "Ca, Fe, K, Mg, fosfat faol söriladi:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-kalsiy",
-   "termUz": "Kalsiy",
-   "original": null,
-   "contextUz": "Kalsiy: asosan ön ikki barmoqli içakda, tananing kunlik ehtiyojiga aniq mos holda.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-temir",
-   "termUz": "Temir",
-   "original": null,
-   "contextUz": "Temir: ingiçka içakda faol söriladi va ehtiyojga mos boşqariladi, ayniqsa gemoglobin uçun (33-bob).",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-k-mg-fosfat",
-   "termUz": "K, Mg, fosfat",
-   "original": null,
-   "contextUz": "K, Mg, fosfat va ehtimol boşqa ionlar ham faol söriladi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-uglevodlar-asosan-monosaxarid-shaklida",
-   "termUz": "Uglevodlar asosan monosaxarid şaklida",
-   "original": null,
-   "contextUz": "Uglevodlar asosan monosaxarid şaklida:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-glyukoza-na-bilan-kotransport",
-   "termUz": "Glyukoza — Na bilan kotransport",
-   "original": null,
-   "contextUz": "Glyukoza — Na bilan kotransport:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "contextUz": "Vorsinka markazidagi, yoğni olib ketuvçi limfa tomiri."
   },
   {
    "id": "ch66-t-sglt1",
    "termUz": "SGLT1",
-   "original": null,
-   "contextUz": "Na SGLT1 ga boğlanadi, lekin SGLT1 glyukozaga ham boğlanmagunça taşimaydi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-glut2",
-   "termUz": "GLUT2",
-   "original": null,
-   "contextUz": "Hujayra içida GLUT2 glyukozani bazolateral membranadan paratsellyulyar böşliqqa va qonga yengillaştirilgan diffuziya bilan çiqaradi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-boshqa-monosaxaridlar",
-   "termUz": "Boşqa monosaxaridlar",
-   "original": null,
-   "contextUz": "Boşqa monosaxaridlar:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-galaktoza",
-   "termUz": "Galaktoza",
-   "original": null,
-   "contextUz": "Galaktoza: glyukoza bilan deyarli bir xil mexanizm, SGLT1 (luminal) va GLUT2 (bazolateral).",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-fruktoza",
-   "termUz": "Fruktoza",
-   "original": null,
-   "contextUz": "Fruktoza: Na kotransporti yöq, butun epiteliy orqali yengillaştirilgan diffuziya bilan ötadi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "sodium-glucose cotransporter 1",
+   "contextUz": "Na⁺ bilan glyukoza va galaktozani kirituvçi taşuvçi."
   },
   {
    "id": "ch66-t-glut5",
    "termUz": "GLUT5",
-   "original": null,
-   "contextUz": "Kirişi GLUT5, çiqişi GLUT2 orqali.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "glucose transporter 5",
+   "contextUz": "Fruktozani kirituvçi taşuvçi."
   },
   {
-   "id": "ch66-t-oqsillar-di-tripeptid-yoki-aminokislota-shaklida",
-   "termUz": "Oqsillar di-, tripeptid yoki aminokislota şaklida",
-   "original": null,
-   "contextUz": "Oqsillar di-, tripeptid yoki aminokislota şaklida:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-glut2",
+   "termUz": "GLUT2",
+   "original": "glucose transporter 2",
+   "contextUz": "Monosaxaridlarni hujayradan qonga çiqaruvçi taşuvçi."
   },
   {
-   "id": "ch66-t-xilomikronlar",
-   "termUz": "Xilomikronlar",
-   "original": null,
-   "contextUz": "Xilomikronlar şaklida hujayra asosidan çiqadi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-pept1",
+   "termUz": "PepT1",
+   "original": "peptide transporter 1",
+   "contextUz": "Di- va tripeptidlarni H⁺ bilan kirituvçi taşuvçi."
   },
   {
-   "id": "ch66-t-qisqa-va-orta-zanjirli-yog-kislotalari",
-   "termUz": "Qisqa va örta zanjirli yoğ kislotalari",
-   "original": "masalan, sariyog‘dan",
-   "contextUz": "Qisqa va örta zanjirli yoğ kislotalari (masalan, sariyoğdan): Oz miqdorda töğridan-töğri darvoza venasi qoniga söriladi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-xilomikron",
+   "termUz": "xilomikron",
+   "original": "chylomicron",
+   "contextUz": "Enterotsitda hosil bölib limfaga ötadigan lipoprotein zarra."
   },
   {
-   "id": "ch66-t-soruvchi-kolon",
-   "termUz": "söruvçi kolon",
-   "original": null,
-   "contextUz": "Sörilişning köpi proksimal yarmida, şuning uçun u söruvçi kolon deyiladi.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-ikkilamc-i-faol-tas-is",
+   "termUz": "ikkilamçi faol taşiş",
+   "original": "secondary active transport",
+   "contextUz": "Na⁺ gradienti energiyasi hisobiga moddani taşiş."
   },
   {
-   "id": "ch66-t-saqlovchi-kolon",
-   "termUz": "saqlovçi kolon",
-   "original": null,
-   "contextUz": "Distal qism asosan qulay vaqtgaça najasni saqlaydi, saqlovçi kolon.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-steatoreya",
+   "termUz": "steatoreya",
+   "original": "steatorrhea",
+   "contextUz": "Najasda ortiqça yoğ bölişi."
   },
   {
-   "id": "ch66-t-elektrolitlar-va-suv",
-   "termUz": "Elektrolitlar va suv",
-   "original": null,
-   "contextUz": "Elektrolitlar va suv:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-maksimal-imkoniyat",
-   "termUz": "Maksimal imkoniyat",
-   "original": null,
-   "contextUz": "Maksimal imkoniyat: kuniga 5–8 l suyuqlik va elektrolit.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-bakteriyalar-faoliyati",
-   "termUz": "Bakteriyalar faoliyati",
-   "original": null,
-   "contextUz": "Bakteriyalar faoliyati:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-k-vitamini",
-   "termUz": "K vitamini.",
-   "original": null,
-   "contextUz": "Hosil qiladigan moddalar: K vitamini. Ayniqsa muhim, çunki ovqatdagi miqdor normal qon ivişi uçun yetarli emas.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-b12-vitamini",
-   "termUz": "B12 vitamini",
-   "original": null,
-   "contextUz": "B12 vitamini, tiamin, riboflavin.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-najas-tarkibi",
-   "termUz": "Najas tarkibi",
-   "original": null,
-   "contextUz": "Najas tarkibi:",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch66-t-sterkobilin-va-urobilin",
-   "termUz": "sterkobilin va urobilin",
-   "original": null,
-   "contextUz": "Jigarrang rangi bilirubin hosilalari sterkobilin va urobilin dan.",
-   "lessonId": "ch66",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch66-t-sterkobilin",
+   "termUz": "sterkobilin",
+   "original": "stercobilin",
+   "contextUz": "Najasga jigarrang beruvçi bilirubin mahsuloti."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 783,
-   "printedPage": "778",
-   "text": "This process is called emulsification of the fat, and it begins by agitation in the stomach to mix the fat with the products of stomach digestion"
-  },
-  {
-   "pdfPage": 788,
-   "printedPage": "783",
-   "text": "This process is called co-transport (or secondary active transport) of the amino acids and peptides (see Figure 66-8)"
-  },
-  {
-   "pdfPage": 788,
-   "printedPage": "783",
-   "text": "Most of the absorption in the large intestine occurs in the proximal half of the colon, giving this portion the name absorbing colon, whereas the distal colon functions principally for feces storage until a propitious time for feces excretion and is therefore called the storage colon. 831 UNIT XII with glucose"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 781,
-   "printedPage": "776",
-   "text": "UNIT XII Gastrointestinal Physiology Starches Ptyalin (saliva): 20%-40% Pancreatic amylase: 50%-80% Lactose Maltose and 3 to 9 glucose polymers Lactase (intestine) Maltase and \u001f-dextrinase (intestine) Figure 66-1"
-  },
-  {
-   "pdfPage": 781,
-   "printedPage": "776",
-   "text": "In the ordinary diet, which contains far more starches than all other carbohydrates combined, glucose represents more than 80% of the final products of carbohydrate digestion, and galactose and fructose each seldom represent more than 10%"
-  },
-  {
-   "pdfPage": 781,
-   "printedPage": "776",
-   "text": "Therefore, within 15 to 30 minutes after the chyme empties from the stomach into the duodenum and mixes with pancreatic juice, virtually all the carbohydrates will have become digested"
-  },
-  {
-   "pdfPage": 781,
-   "printedPage": "776",
-   "text": "However, the food remains in the mouth only a short time, so probably not more than 5% of all the starches become hydrolyzed by the time the food is swallowed"
-  },
-  {
-   "pdfPage": 781,
-   "printedPage": "776",
-   "text": "Nevertheless, on average, before food and its accompanying saliva become completely mixed with the gastric secretions, as much as 30% to 40% of the starches will have been hydrolyzed, mainly to form maltose"
-  },
-  {
-   "pdfPage": 782,
-   "printedPage": "777",
-   "text": "As shown in Figure 66-2, pepsin only initiates the process of protein digestion, usually providing only 10% to 20% of the total protein digestion to convert the protein to proteoses, peptones, and a few polypeptides"
-  },
-  {
-   "pdfPage": 782,
-   "printedPage": "777",
-   "text": "More than 99% of the final protein digestive products that are absorbed are individual amino acids, with only rare absorption of peptides and very rare absorption of whole protein molecules"
-  },
-  {
-   "pdfPage": 783,
-   "printedPage": "778",
-   "text": "This amount of digestion is less than 10% and is generally unimportant"
-  },
-  {
-   "pdfPage": 783,
-   "printedPage": "778",
-   "text": "Because the average diameter of the fat particles in the intestine after emulsification has occurred is less than 1 micrometer, this represents an increase of as much as 1000-fold in total surface areas of the fats caused by the emulsification process"
-  },
-  {
-   "pdfPage": 783,
-   "printedPage": "778",
-   "text": "When bile salts are of a high enough concentration in water, they have the propensity to form micelles, which are small spherical, cylindrical globules 3 to 6 nanometers in diameter composed of 20 to 40 molecules of bile salt"
-  },
-  {
-   "pdfPage": 784,
-   "printedPage": "779",
-   "text": "ANATOMICAL BASIS OF ABSORPTION The total quantity of fluid that must be absorbed each day by the intestines is equal to the ingested fluid (≈1.5 liters) plus that secreted in the various gastrointestinal secretions (≈7 liters), which comes to a total of 8 to 9 liters"
-  },
-  {
-   "pdfPage": 784,
-   "printedPage": "779",
-   "text": "All but about 1.5 liters of this fluid is absorbed in the small intestine, leaving only 1.5 liters to pass through the ileocecal valve into the colon each day"
-  },
-  {
-   "pdfPage": 785,
-   "printedPage": "780",
-   "text": "The presence of villi on the mucosal surface enhances the total absorptive area another 10-fold"
-  },
-  {
-   "pdfPage": 785,
-   "printedPage": "780",
-   "text": "This brush border increases the surface area exposed to the intestinal materials at least another 20-fold"
-  },
-  {
-   "pdfPage": 785,
-   "printedPage": "780",
-   "text": "Thus, the combination of the folds of Kerckring, the villi, and the microvilli increases the total absorptive area of the mucosa perhaps 1000-fold, making a tremendous total area of 250 or more square meters for the entire small intestine—about the surface area of a tennis court"
-  },
-  {
-   "pdfPage": 785,
-   "printedPage": "780",
-   "text": "ABSORPTION IN THE SMALL INTESTINE Absorption from the small intestine each day consists of several hundred grams of carbohydrates, 100 or more grams of fat, 50 to 100 grams of amino acids, 50 to 100 grams of ions, and 7 to 8 liters of water"
-  },
-  {
-   "pdfPage": 785,
-   "printedPage": "780",
-   "text": "The absorptive capacity of the normal small intestine is far greater than 828 this; each day as much as several kilograms of carbohydrates, 500 grams of fat, 500 to 700 grams of proteins, and 20 or more liters of water can be absorbed"
-  },
-  {
-   "pdfPage": 785,
-   "printedPage": "780",
-   "text": "Twenty to 30 grams of sodium are se- creted in the intestinal secretions each day"
-  },
-  {
-   "pdfPage": 785,
-   "printedPage": "780",
-   "text": "In addition, the average person eats 5 to 8 grams of sodium each day"
-  },
-  {
-   "pdfPage": 785,
-   "printedPage": "780",
-   "text": "Therefore, to prevent net loss of sodium into the feces, the intestines must absorb 25 to 35 grams of sodium each day, which is equal to about one-seventh of all the sodium present in the body"
-  },
-  {
-   "pdfPage": 785,
-   "printedPage": "780",
-   "text": "Normally, however, less than 0.5% of the intestinal sodium is lost in the feces each day because it is rapidly absorbed through the intestinal mucosa"
-  },
-  {
-   "pdfPage": 785,
-   "printedPage": "780",
-   "text": "Active transport of sodium through the basolateral membranes of the cell reduces the sodium concentration inside the cell to a low value (≈50 mEq/L)"
-  },
-  {
-   "pdfPage": 786,
-   "printedPage": "781",
-   "text": "Within 1 to 3 hours this aldosterone causes increased activation of the enzyme and transport mechanisms for all aspects of sodium absorption by the intestinal epithelium"
-  },
-  {
-   "pdfPage": 787,
-   "printedPage": "782",
-   "text": "The toxins of cholera and of some other types of diarrheal bacteria can stimulate the epithelial fold secretion so greatly that this secretion often becomes much greater than can be reabsorbed, thus sometimes causing a loss of 5 to 10 liters of water and sodium chloride as diarrhea each day"
-  },
-  {
-   "pdfPage": 787,
-   "printedPage": "782",
-   "text": "Within 1 to 5 days, many severely affected patients die of this loss of fluid alone"
-  },
-  {
-   "pdfPage": 787,
-   "printedPage": "782",
-   "text": "By far the most abundant of the absorbed monosaccharides is glucose, which usually accounts for more than 80% of the carbohydrate calories absorbed"
-  },
-  {
-   "pdfPage": 787,
-   "printedPage": "782",
-   "text": "The remaining 20% of absorbed monosaccharides is composed almost entirely of galactose and fructose—the galactose derived from milk and the fructose as one of the monosaccharides digested from cane sugar"
-  },
-  {
-   "pdfPage": 788,
-   "printedPage": "783",
-   "text": "Because the molecular dimensions of these micelles are only 3 to 6 nanometers in diameter, and because of their highly charged exterior, they are soluble in chyme"
-  },
-  {
-   "pdfPage": 788,
-   "printedPage": "783",
-   "text": "In the presence of an abundance of bile micelles, about 97% of the fat is absorbed; in the absence of the bile micelles, only 40% to 50% can be absorbed"
-  },
-  {
-   "pdfPage": 788,
-   "printedPage": "783",
-   "text": "ABSORPTION IN THE LARGE INTESTINE: FORMATION OF FECES About 1500 ml of chyme normally pass through the ileocecal valve into the large intestine each day"
-  },
-  {
-   "pdfPage": 788,
-   "printedPage": "783",
-   "text": "Most of the water and electrolytes in this chyme are absorbed in the colon, usually leaving less than 100 ml of fluid to be excreted in the feces"
-  },
-  {
-   "pdfPage": 788,
-   "printedPage": "783",
-   "text": "Also, essentially all the ions are absorbed, leaving only 1 to 5 mEq each of sodium and chloride ions to be lost in the feces"
-  },
-  {
-   "pdfPage": 789,
-   "printedPage": "784",
-   "text": "The large intestine can absorb a maximum of 5 to 8 liters of fluid and electrolytes each day"
-  },
-  {
-   "pdfPage": 789,
-   "printedPage": "784",
-   "text": "The feces normally are about three-fourths water and one-fourth solid matter that is composed of about 30% dead bacteria, 10% to 20% fat, 10% to 20% inorganic matter, 2% to 3% protein, and 30% undigested roughage from the food and dried constituents of digestive juices, such as bile pigment and sloughed epithelial cells"
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-66-01",
-  "gh14-fig-66-02",
-  "gh14-fig-66-03",
-  "gh14-fig-66-04",
-  "gh14-fig-66-05",
-  "gh14-fig-66-06",
-  "gh14-fig-66-07",
-  "gh14-fig-66-08",
-  "gh14-fig-66-09"
+  "r-ch66-01",
+  "r-ch66-02",
+  "r-ch66-03",
+  "r-ch66-04",
+  "r-ch66-05",
+  "r-ch66-06",
+  "r-ch66-12",
+  "r-ch66-07",
+  "r-ch66-08",
+  "r-ch66-09",
+  "r-ch66-10",
+  "r-ch66-11"
  ],
- "estMinutes": 33,
+ "estMinutes": 16,
  "counts": {
-  "figures": 9,
-  "figuresIncluded": 9,
-  "terms": 77,
-  "words": 6678,
-  "unplacedInSummary": 8
+  "figures": 12,
+  "figuresIncluded": 12,
+  "terms": 17,
+  "words": 2921,
+  "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T13:59:02+00:00"
+ "importedAt": "2026-11-14T13:59:02+00:00",
+ "own": true
 }

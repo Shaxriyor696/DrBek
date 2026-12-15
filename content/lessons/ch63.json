@@ -2,26 +2,18 @@
  "id": "ch63",
  "topicId": "12",
  "order": 1,
- "titleUz": "Oşqozon-içak funksiyasining umumiy tamoyillari — harakat, nerv boşqaruvi va qon aylanişi",
+ "titleUz": "Oşqozon-içak faoliyatining umumiy tamoyillari: harakat, nerv boşqaruvi va qon aylaniş",
  "titleOriginal": "General Principles of Gastrointestinal Function—Motility, Nervous Control, and Blood Circulation",
- "subtitle": "*General Principles of Gastrointestinal Function—Motility, Nervous Control, and Blood Circulation* — XII bo‘lim, PDF 744–753",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (63), Boron (41), Costanzo (8), Ganong (25)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 63,
   "unit": "XII",
-  "pdfPages": [
-   744,
-   753
-  ],
-  "printedPages": [
-   739,
-   748
-  ],
-  "notesFile": "guyton-notes/ch63-general-principles-of-gastrointestinal-functionmotility-nerv.md",
-  "summaryFile": "guyton-notes/summaries/ch63.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (63), Boron (41), Costanzo (8), Ganong (25)"
  },
  "pdfPages": [
   744,
@@ -33,2412 +25,1209 @@
  ],
  "outline": [
   {
-   "level": 1,
-   "title": "GENERAL PRINCIPLES OF GASTROINTESTINAL MOTILITY",
-   "pdfPage": 744,
-   "printedPage": "739",
-   "id": "ch63-h-general-principles-of-gastrointestinal-motility"
+   "level": 2,
+   "title": "Kiriş",
+   "id": "ch63-kiris"
   },
   {
    "level": 2,
-   "title": "Physiologic Anatomy of the Gastrointestinal Wall",
-   "pdfPage": 744,
-   "printedPage": "739",
-   "id": "ch63-h-physiologic-anatomy-of-the-gastrointestinal-wall"
+   "title": "Içak devorining tuzilişi",
+   "id": "ch63-ic-ak-devorining-tuzilis-i"
   },
   {
    "level": 3,
-   "title": "Gastrointestinal Smooth Muscle Functions as a Syncytium",
-   "pdfPage": 744,
-   "printedPage": "739",
-   "id": "ch63-h-gastrointestinal-smooth-muscle-functions-as-a-syncytium"
+   "title": "Silliq muşak — bir butun tizim",
+   "id": "ch63-silliq-mus-ak-bir-butun-tizim"
   },
   {
    "level": 2,
-   "title": "Electrical Activity of Gastrointestinal Smooth Muscle",
-   "pdfPage": 744,
-   "printedPage": "739",
-   "id": "ch63-h-electrical-activity-of-gastrointestinal-smooth-muscle"
+   "title": "Elektr faollik: sekin tölqinlar va spayklar",
+   "id": "ch63-elektr-faollik-sekin-to-lqinlar-va-spayklar"
   },
   {
    "level": 3,
-   "title": "“Slow Waves” Caused by Undulating Changes in Resting Membrane Potential",
-   "pdfPage": 744,
-   "printedPage": "739",
-   "id": "ch63-h-slow-waves-caused-by-undulating-changes-in-resting-membrane-"
-  },
-  {
-   "level": 3,
-   "title": "Spike Potentials",
-   "pdfPage": 745,
-   "printedPage": "740",
-   "id": "ch63-h-spike-potentials"
-  },
-  {
-   "level": 3,
-   "title": "Changes in Voltage of the Resting Membrane Potential",
-   "pdfPage": 746,
-   "printedPage": "741",
-   "id": "ch63-h-changes-in-voltage-of-the-resting-membrane-potential"
-  },
-  {
-   "level": 3,
-   "title": "Entry of Calcium Ions Causes Smooth Muscle Contraction",
-   "pdfPage": 746,
-   "printedPage": "741",
-   "id": "ch63-h-entry-of-calcium-ions-causes-smooth-muscle-contraction"
-  },
-  {
-   "level": 3,
-   "title": "Tonic Contraction of Some Gastrointestinal Smooth Muscle",
-   "pdfPage": 746,
-   "printedPage": "741",
-   "id": "ch63-h-tonic-contraction-of-some-gastrointestinal-smooth-muscle"
-  },
-  {
-   "level": 1,
-   "title": "Neural Control of Gastrointestinal Function—Enteric Nervous System",
-   "pdfPage": 746,
-   "printedPage": "741",
-   "id": "ch63-h-neural-control-of-gastrointestinal-function-enteric-nervous-"
+   "title": "Tinç potensialni nima siljitadi?",
+   "id": "ch63-tinc-potensialni-nima-siljitadi"
   },
   {
    "level": 2,
-   "title": "DIFFERENCES BETWEEN THE MYENTERIC AND SUBMUCOSAL PLEXUSES",
-   "pdfPage": 747,
-   "printedPage": "742",
-   "id": "ch63-h-differences-between-the-myenteric-and-submucosal-plexuses"
+   "title": "Enteral nerv tizimi — \"içakdagi miya\"",
+   "id": "ch63-enteral-nerv-tizimi-ic-akdagi-miya"
+  },
+  {
+   "level": 3,
+   "title": "Neyromediatorlar",
+   "id": "ch63-neyromediatorlar"
+  },
+  {
+   "level": 3,
+   "title": "Taşqi nervlar: gaz va tormoz",
+   "id": "ch63-tas-qi-nervlar-gaz-va-tormoz"
+  },
+  {
+   "level": 3,
+   "title": "Sezuvçi tolalar",
+   "id": "ch63-sezuvc-i-tolalar"
   },
   {
    "level": 2,
-   "title": "TYPES OF NEUROTRANSMITTERS SECRETED BY ENTERIC NEURONS",
-   "pdfPage": 747,
-   "printedPage": "742",
-   "id": "ch63-h-types-of-neurotransmitters-secreted-by-enteric-neurons"
+   "title": "Oşqozon-içak reflekslari",
+   "id": "ch63-os-qozon-ic-ak-reflekslari"
   },
   {
    "level": 2,
-   "title": "Autonomic Control of the Gastrointestinal Tract",
-   "pdfPage": 747,
-   "printedPage": "742",
-   "id": "ch63-h-autonomic-control-of-the-gastrointestinal-tract"
-  },
-  {
-   "level": 3,
-   "title": "Parasympathetic Stimulation Increases Activity of the Enteric Nervous System",
-   "pdfPage": 747,
-   "printedPage": "742",
-   "id": "ch63-h-parasympathetic-stimulation-increases-activity-of-the-enteri"
-  },
-  {
-   "level": 3,
-   "title": "Sympathetic Stimulation Usually Inhibits Gastrointestinal Tract Activity",
-   "pdfPage": 748,
-   "printedPage": "743",
-   "id": "ch63-h-sympathetic-stimulation-usually-inhibits-gastrointestinal-tr"
-  },
-  {
-   "level": 3,
-   "title": "Afferent Sensory Nerve Fibers From the Gut",
-   "pdfPage": 748,
-   "printedPage": "743",
-   "id": "ch63-h-afferent-sensory-nerve-fibers-from-the-gut"
-  },
-  {
-   "level": 3,
-   "title": "Gastrointestinal Reflexes",
-   "pdfPage": 748,
-   "printedPage": "743",
-   "id": "ch63-h-gastrointestinal-reflexes"
-  },
-  {
-   "level": 1,
-   "title": "Hormonal Control of Gastrointestinal Motility",
-   "pdfPage": 748,
-   "printedPage": "743",
-   "id": "ch63-h-hormonal-control-of-gastrointestinal-motility"
-  },
-  {
-   "level": 1,
-   "title": "Functional Movements in the Gastrointestinal Tract",
-   "pdfPage": 750,
-   "printedPage": "745",
-   "id": "ch63-h-functional-movements-in-the-gastrointestinal-tract"
+   "title": "Gormonal boşqaruv",
+   "id": "ch63-gormonal-bos-qaruv"
   },
   {
    "level": 2,
-   "title": "PROPULSIVE MOVEMENTS—PERISTALSIS",
-   "pdfPage": 750,
-   "printedPage": "745",
-   "id": "ch63-h-propulsive-movements-peristalsis"
+   "title": "Ovqatni siljitiş va aralaştiriş",
+   "id": "ch63-ovqatni-siljitis-va-aralas-tiris"
   },
   {
    "level": 3,
-   "title": "Function of the Myenteric Plexus in Peristalsis",
-   "pdfPage": 750,
-   "printedPage": "745",
-   "id": "ch63-h-function-of-the-myenteric-plexus-in-peristalsis"
+   "title": "Peristaltika",
+   "id": "ch63-peristaltika"
   },
   {
    "level": 3,
-   "title": "Peristaltic Waves Move Toward the Anus With Downstream Receptive Relaxation—“Law of the Gut”",
-   "pdfPage": 750,
-   "printedPage": "745",
-   "id": "ch63-h-peristaltic-waves-move-toward-the-anus-with-downstream-recep"
+   "title": "Segmentatsiya",
+   "id": "ch63-segmentatsiya"
   },
   {
    "level": 2,
-   "title": "SEGMENTATION CONTRACTIONS—MIXING MOVEMENTS",
-   "pdfPage": 750,
-   "printedPage": "745",
-   "id": "ch63-h-segmentation-contractions-mixing-movements"
-  },
-  {
-   "level": 1,
-   "title": "Gastrointestinal Blood Flow—Splanchnic Circulation",
-   "pdfPage": 751,
-   "printedPage": "746",
-   "id": "ch63-h-gastrointestinal-blood-flow-splanchnic-circulation"
-  },
-  {
-   "level": 2,
-   "title": "ANATOMY OF THE GASTROINTESTINAL BLOOD SUPPLY",
-   "pdfPage": 751,
-   "printedPage": "746",
-   "id": "ch63-h-anatomy-of-the-gastrointestinal-blood-supply"
-  },
-  {
-   "level": 2,
-   "title": "EFFECT OF GUT ACTIVITY AND METABOLIC FACTORS ON GASTROINTESTINAL BLOOD FLOW",
-   "pdfPage": 751,
-   "printedPage": "746",
-   "id": "ch63-h-effect-of-gut-activity-and-metabolic-factors-on-gastrointest"
+   "title": "Oşqozon-içak qon aylanişi",
+   "id": "ch63-os-qozon-ic-ak-qon-aylanis-i"
   },
   {
    "level": 3,
-   "title": "Mechanisms of Increased Blood Flow During Gastrointestinal Activity",
-   "pdfPage": 751,
-   "printedPage": "746",
-   "id": "ch63-h-mechanisms-of-increased-blood-flow-during-gastrointestinal-a"
+   "title": "Qon oqimini nima oşiradi?",
+   "id": "ch63-qon-oqimini-nima-os-iradi"
   },
   {
    "level": 3,
-   "title": "“Countercurrent” Blood Flow in the Villi",
-   "pdfPage": 752,
-   "printedPage": "747",
-   "id": "ch63-h-countercurrent-blood-flow-in-the-villi"
+   "title": "Vorsinkadagi qarşi oqim",
+   "id": "ch63-vorsinkadagi-qars-i-oqim"
+  },
+  {
+   "level": 3,
+   "title": "Nerv boşqaruvi",
+   "id": "ch63-nerv-bos-qaruvi"
   },
   {
    "level": 2,
-   "title": "NERVOUS CONTROL OF GASTROINTESTINAL BLOOD FLOW",
-   "pdfPage": 753,
-   "printedPage": "748",
-   "id": "ch63-h-nervous-control-of-gastrointestinal-blood-flow"
-  },
-  {
-   "level": 3,
-   "title": "Importance of Nervous Depression of Gastrointestinal Blood Flow When Other Parts of the Body Need Extra Blood Flow",
-   "pdfPage": 753,
-   "printedPage": "748",
-   "id": "ch63-h-importance-of-nervous-depression-of-gastrointestinal-blood-f"
+   "title": "Bir misolda butun bölim",
+   "id": "ch63-bir-misolda-butun-bo-lim"
   }
  ],
  "objectives": [
-  "Devor tuzilishi va silliq mushak",
-  "Elektr faolligi",
-  "Enterik nerv tizimi",
-  "Avtonom boshqaruv",
-  "Oshqozon-ichak reflekslari",
-  "Gormonal boshqaruv (Jadval 63-1)",
-  "Funksional harakatlar",
-  "Splanxnik qon aylanishi"
+  "Hazm yölining asosiy vazifalarini va qismlarini sanab beriş",
+  "Içak devori qavatlarini va ulardagi nerv çigallarini tasvirlaş",
+  "Sekin tölqinlar va spayk potensiallar farqini tuşuntiriş",
+  "Enteral nerv tizimi hamda simpatik va parasimpatik ta’sirlarni soliştiriş",
+  "Uç darajali oşqozon-içak reflekslariga misol keltiriş",
+  "Asosiy oşqozon-içak gormonlarining manbai, stimuli va ta’sirini aytib beriş",
+  "Peristaltika va segmentatsiyani farqlaş",
+  "Splanxnik qon aylanişi, darvoza venasi va vorsinkadagi qarşi oqimni izohlaş"
  ],
  "blocks": {
   "simple": [
    {
     "type": "heading",
     "level": 2,
-    "text": "Asosiy ğoya",
-    "id": "ch63-s-0-asosiy-goya",
-    "bid": "ch63-u0"
-   },
-   {
-    "type": "paragraph",
-    "text": "Ovqat hazm qiliş yöli tanani doimiy ravişda suv, elektrolitlar, vitaminlar va oziq moddalar bilan ta’minlaydi. Buning uçun beşta narsa kerak:",
-    "bid": "ch63-u1"
+    "text": "Hazm yöli va devori",
+    "id": "ch63-hazm-yo-li-va-devori",
+    "bid": "ch63-s0"
    },
    {
     "type": "list",
-    "ordered": true,
+    "ordered": false,
     "items": [
      {
-      "text": "Ovqatni yöl böylab harakatlantiriş.",
+      "text": "Beş iş: siljitiş, şira ajratiş, söriş, qon bilan taşiş, boşqariş.",
       "depth": 0
      },
      {
-      "text": "Hazm şiralarini ajratiş va ovqatni parçalaş.",
+      "text": "Devor: seroz → böylama muşak → **mienterik çigal** → halqa muşak → şilliq osti (Meyssner çigali) → şilliq qavat.",
       "depth": 0
      },
      {
-      "text": "Mahsulotlarni söriş.",
-      "depth": 0
-     },
-     {
-      "text": "Sörilgan moddalarni qon bilan olib ketiş.",
-      "depth": 0
-     },
-     {
-      "text": "Bularning hammasini mahalliy, nerv va gormonal boşqariş.",
+      "text": "Silliq muşak tirqişli birikmalar bilan ulangan — sinsitiy kabi işlaydi.",
       "depth": 0
      }
     ],
-    "bid": "ch63-u2"
+    "bid": "ch63-s1"
    },
    {
-    "type": "paragraph",
-    "text": "Har bir bölim öz vazifasiga moslaşgan: qizilöngaç ötkazadi, oşqozon saqlaydi, ingiçka içak hazm qiladi va söradi.",
-    "bid": "ch63-u3"
+    "type": "figure",
+    "imageId": "r-ch63-01",
+    "bid": "ch63-s2"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-02",
+    "bid": "ch63-s3"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Devor tuzilişi va silliq muşak",
-    "id": "ch63-s-4-devor-tuzilishi-va-silliq-mushak",
-    "bid": "ch63-u4"
+    "text": "Elektr faollik",
+    "id": "ch63-elektr-faollik",
+    "bid": "ch63-s4"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Devor qavatlari taşqaridan içkariga:",
+      "text": "Sekin tölqinlar: 5–15 mV; oşqozon 3, ön ikki barmoqli içak 12, yonboş içak 8–9 marta/daqiqa; Kaxal hujayralari hosil qiladi.",
       "depth": 0
      },
      {
-      "text": "Seroza.",
-      "depth": 1
-     },
-     {
-      "text": "Uzunasiga muşak.",
-      "depth": 1
-     },
-     {
-      "text": "Aylana muşak.",
-      "depth": 1
-     },
-     {
-      "text": "Submukoza.",
-      "depth": 1
-     },
-     {
-      "text": "Şilliq qavat (içida mukozal muşak bor).",
-      "depth": 1
-     },
-     {
-      "text": "Muşak tolalari 200–500 µm uzunlikda, 2–10 µm diametrda. 1000 tagaça tola bir dastaga töplangan.",
+      "text": "Spayklar: −40 mV dan oşganda; Ca²⁺–Na⁺ kanallari; Ca²⁺ qisqariş beradi.",
       "depth": 0
      },
      {
-      "text": "Dasta içidagi tolalar köp sonli **gap junction** lar bilan boğlangan. Signal dasta böylab tez, yon tomonga sekinroq ötadi.",
+      "text": "Depolyarizatsiya: çöziliş, atsetilxolin, gormonlar. Giperpolyarizatsiya: noradrenalin, simpatik.",
       "depth": 0
-     },
-     {
-      "text": "Dastalar köp joyda qöşilib ketgani uçun har bir qavat **sinsitiy** kabi işlaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Potensial har tomonga tarqaladi. Masofa qözğaluvçanlikka boğliq: bir neça mm dan butun içak uzunligigaça.",
-      "depth": 1
-     },
-     {
-      "text": "Uzunasiga va aylana qavat orasida ham boğlaniş bor, biri qözğalsa ikkinçisi ham qözğaladi.",
-      "depth": 1
      }
     ],
-    "bid": "ch63-u5"
+    "bid": "ch63-s5"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-03",
+    "bid": "ch63-s6"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Elektr faolligi",
-    "id": "ch63-s-6-elektr-faolligi",
-    "bid": "ch63-u6"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Sekin tölqinlar:**",
-    "bid": "ch63-u7"
+    "text": "Nerv boşqaruvi",
+    "id": "ch63-nerv-bos-qaruvi",
+    "bid": "ch63-s7"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Harakat potensiali emas, tinçlik potensialining tölqinsimon özgarişi. Kattaligi 5–15 mV.",
+      "text": "Enteral tizim: >100 mln neyron. Mienterik — harakat, şilliq osti — sekretsiya va qon oqimi.",
       "depth": 0
      },
      {
-      "text": "Çastotasi bölimga qarab:",
+      "text": "Parasimpatik (vagus; S2–S4 çanoq nervi) — qözğatadi. Simpatik (T5–L2) — tormozlaydi.",
       "depth": 0
      },
      {
-      "text": "Oşqozon tanasi: taxminan 3/min.",
-      "depth": 1
-     },
-     {
-      "text": "Ön ikki barmoqli içak: 12/min gaça.",
-      "depth": 1
-     },
-     {
-      "text": "Terminal yonboş içak: 8–9/min.",
-      "depth": 1
-     },
-     {
-      "text": "Qisqariş ritmi ham şunga mos.",
-      "depth": 1
-     },
-     {
-      "text": "Kelib çiqişi: **Cajal interstitsial hujayralari** (ICC) yurgizuvçi vazifasini bajaradi.",
+      "text": "Vagus tolalarining ≈80 % i sezuvçi.",
       "depth": 0
      },
      {
-      "text": "Muşak qavatlari orasida tarmoq hosil qiladi, muşak hujayralari bilan sinapsga öxşaş kontaktlar qiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Davriy oçiladigan maxsus kanallar içkariga yönalgan (pacemaker) oqim hosil qiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Sekin tölqinlar özi odatda qisqariş çaqirmaydi (oşqozon bundan mustasno bölişi mumkin). Ular spayklarni qözğatadi.",
+      "text": "Reflekslar: devor içida; prevertebral tugun orqali (gastrokolik, enterogastral, kolonoileal); MNT orqali (vagovagal, oğriq, defekatsiya).",
       "depth": 0
      }
     ],
-    "bid": "ch63-u8"
+    "bid": "ch63-s8"
    },
    {
-    "type": "paragraph",
-    "text": "**Spayk potensiallari:**",
-    "bid": "ch63-u9"
+    "type": "figure",
+    "imageId": "r-ch63-04",
+    "bid": "ch63-s9"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Haqiqiy harakat potensiallari.",
-      "depth": 0
-     },
-     {
-      "text": "Membrana −40 mV dan musbatroq bölganda, ya’ni sekin tölqin çöqqisida paydo böladi. Normal tinçlik potensiali −50 dan −60 mV gaça.",
-      "depth": 0
-     },
-     {
-      "text": "Çöqqi qança baland bölsa, spayk çastotasi şunça yuqori: 1–10/s.",
-      "depth": 0
-     },
-     {
-      "text": "Har biri 10–20 ms davom etadi, yirik nerv tolalaridagidan 10–40 baravar uzoq.",
-      "depth": 0
-     },
-     {
-      "text": "Mexanizm: sekin oçilib-yopiladigan **kalsiy-natriy kanallari**. Ular köp Ca²⁺ va oz Na⁺ ötkazadi, şuning uçun potensial uzoq davom etadi va qisqariş uçun Ca²⁺ kiradi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch63-u10"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Tinçlik potensiali darajasi** (örtaça taxminan −56 mV):",
-    "bid": "ch63-u11"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Depolyarizatsiya** (qözğaluvçanlik oşadi):",
-      "depth": 0
-     },
-     {
-      "text": "Çöziliş.",
-      "depth": 1
-     },
-     {
-      "text": "Parasimpatik nervlardan ACh.",
-      "depth": 1
-     },
-     {
-      "text": "Ayrim gormonlar.",
-      "depth": 1
-     },
-     {
-      "text": "**Giperpolyarizatsiya** (qözğaluvçanlik kamayadi):",
-      "depth": 0
-     },
-     {
-      "text": "Norepinefrin yoki epinefrin.",
-      "depth": 1
-     },
-     {
-      "text": "Simpatik stimulyatsiya.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch63-u12"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Ca²⁺ va qisqariş:**",
-    "bid": "ch63-u13"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Ca²⁺ kalmodulin orqali miozinni faollaştiradi (8-bob).",
-      "depth": 0
-     },
-     {
-      "text": "Sekin tölqinlarda faqat Na⁺ kiradi, Ca²⁺ asosan spayklar paytida kiradi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch63-u14"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Tonik qisqariş:**",
-    "bid": "ch63-u15"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Uzluksiz, daqiqalar yoki soatlab davom etadi. Sekin tölqin ritmiga boğliq emas.",
-      "depth": 0
-     },
-     {
-      "text": "Sabablari:",
-      "depth": 0
-     },
-     {
-      "text": "Töxtovsiz takrorlanuvçi spayklar.",
-      "depth": 1
-     },
-     {
-      "text": "Gormonlar tufayli doimiy qisman depolyarizatsiya.",
-      "depth": 1
-     },
-     {
-      "text": "Membrana potensialiga boğliq bölmagan Ca²⁺ kirişi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch63-u16"
+    "type": "figure",
+    "imageId": "r-ch63-05",
+    "bid": "ch63-s10"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Enterik nerv tizimi",
-    "id": "ch63-s-17-enterik-nerv-tizimi",
-    "bid": "ch63-u17"
+    "text": "Gormonlar",
+    "id": "ch63-gormonlar",
+    "bid": "ch63-s11"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Qizilöngaçdan anusgaça devor içida joylaşgan. 100 mln dan ortiq neyron bor, orqa miyadagidan köp.",
+      "text": "Gastrin (G, antrum) — kislota ↑. XSK (I) — öt pufagi, ferment, oşqozon böşalişi ↓.",
       "depth": 0
      },
      {
-      "text": "**Myenterik (Auerbaç) çigali** uzunasiga va aylana muşak orasida. Asosan harakatni boşqaradi.",
-      "depth": 0
-     },
-     {
-      "text": "Butun içak böylab çözilgan çiziqli zanjir.",
-      "depth": 1
-     },
-     {
-      "text": "Stimulyatsiya qilinganda:",
-      "depth": 1
-     },
-     {
-      "text": "Devor tonusi ortadi.",
-      "depth": 2
-     },
-     {
-      "text": "Ritmik qisqarişlar kuçayadi.",
-      "depth": 2
-     },
-     {
-      "text": "Ritm biroz tezlaşadi.",
-      "depth": 2
-     },
-     {
-      "text": "Qözğaliş tölqinlari tezroq ötadi, peristaltika tezlaşadi.",
-      "depth": 2
-     },
-     {
-      "text": "Ba’zi neyronlari tormozlovçi (ehtimol VIP yoki boşqa peptid). Ular pilorik sfinkter va ileotsekal klapan kabi sfinkterlarni böşaştiradi.",
-      "depth": 1
-     },
-     {
-      "text": "**Submukozal (Meissner) çigali** asosan sekretsiya, söriliş va mahalliy qon oqimini boşqaradi. Epiteliydan kelgan signallarni birlaştiradi va submukozal muşak orqali şilliq qavat burmalanişini boşqaradi.",
-      "depth": 0
-     },
-     {
-      "text": "Enterik tizim mustaqil işlay oladi. Simpatik va parasimpatik tolalar uni kuçaytiradi yoki tormozlaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Sezgi tolalari epiteliy va devordan ikkala çigalga, prevertebral ganglionlarga, orqa miyaga va vagus orqali miya ustuniga boradi.",
+      "text": "Sekretin (S, pH < 4,5) — HCO₃⁻ ↑. GIP — insulin ↑. Motilin — oçlikda har ≈90 daqiqada tozalovçi tölqin.",
       "depth": 0
      }
     ],
-    "bid": "ch63-u18"
+    "bid": "ch63-s12"
    },
    {
-    "type": "paragraph",
-    "text": "**Mediatorlar** (25 dan ortiq): ACh, NE, ATP, serotonin, dopamin, CCK, P moddasi, VIP, somatostatin, leu- va met-enkefalin, bombezin, NPY, NO.",
-    "bid": "ch63-u19"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "ACh köpinça qözğatadi.",
-      "depth": 0
-     },
-     {
-      "text": "NE va qondan keladigan epinefrin deyarli doim tormozlaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Qolganlari aralaş ta’sirli.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch63-u20"
+    "type": "figure",
+    "imageId": "r-ch63-06",
+    "bid": "ch63-s13"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Avtonom boşqaruv",
-    "id": "ch63-s-21-avtonom-boshqaruv",
-    "bid": "ch63-u21"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Parasimpatik** enterik tizimni faollaştiradi:",
-    "bid": "ch63-u22"
+    "text": "Harakat turlari",
+    "id": "ch63-harakat-turlari",
+    "bid": "ch63-s14"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Kranial qismi** deyarli butunlay vagus orqali. Qizilöngaç, oşqozon va me’da osti bezini möl, içakni yöğon içakning yarmigaça kamroq ta’minlaydi. Oğiz va halqumga ham oz tolalar boradi.",
+      "text": "Peristaltika: orqada qisqariş (atsetilxolin), oldinda böşaşiş (VIP, NO); \"içak qonuni\" — anus tomonga.",
       "depth": 0
      },
      {
-      "text": "**Sakral qismi** S2–S4 dan tos nervlari orqali yöğon içakning distal yarmi va anusgaça boradi.",
-      "depth": 0
-     },
-     {
-      "text": "Sigmasimon içak, töğri içak va anus ayniqsa boy ta’minlangan.",
-      "depth": 1
-     },
-     {
-      "text": "Defekatsiya reflekslarida qatnaşadi (64-bob).",
-      "depth": 1
-     },
-     {
-      "text": "Postganglionar neyronlar myenterik va submukozal çigallarda joylaşgan.",
+      "text": "Segmentatsiya: 5–30 s lik halqalar, aralaştiradi, siljitmaydi.",
       "depth": 0
      }
     ],
-    "bid": "ch63-u23"
+    "bid": "ch63-s15"
    },
    {
-    "type": "paragraph",
-    "text": "**Simpatik** odatda tormozlaydi:",
-    "bid": "ch63-u24"
+    "type": "figure",
+    "imageId": "r-ch63-07",
+    "bid": "ch63-s16"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Qon aylaniş",
+    "id": "ch63-qon-aylanis",
+    "bid": "ch63-s17"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "T5–L2 dan çiqadi. Postganglionar neyronlar celiac va mezenterial ganglionlarda.",
+      "text": "Içak qoni → darvoza venasi → jigar → jigar venalari → pastki kavak vena. Yoğ — limfa orqali.",
       "depth": 0
      },
      {
-      "text": "Butun yölni deyarli bir tekis ta’minlaydi, parasimpatik kabi oğiz va anus atrofida töplanmagan.",
+      "text": "Jigarga ≈1350 ml/daqiqa: darvoza ≈1050, arteriya ≈300.",
       "depth": 0
      },
      {
-      "text": "Ta’sir yöllari:",
+      "text": "Ovqatdan keyin oqim ↑ (8 barobargaça): peptidlar, kininlar, O₂ ↓, adenozin.",
       "depth": 0
      },
      {
-      "text": "Töğridan-töğri silliq muşakni biroz tormozlaydi (mukozal muşakni esa qözğatadi).",
-      "depth": 1
+      "text": "Vorsinkada qarşi oqim: O₂ ning 80 % gaçasi qisqa yöl bilan ketadi; şokda vorsinka uçi nobud böladi.",
+      "depth": 0
      },
      {
-      "text": "Asosan butun enterik tizim neyronlarini tormozlaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Kuçli simpatik stimulyatsiya ovqat harakatini butunlay töxtatişi mumkin.",
+      "text": "Simpatik: tomir torayadi; venalardan 200–400 ml qon çiqaradi.",
       "depth": 0
      }
     ],
-    "bid": "ch63-u25"
+    "bid": "ch63-s18"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-08",
+    "bid": "ch63-s19"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-09",
+    "bid": "ch63-s20"
+   }
+  ],
+  "full": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kiriş",
+    "id": "ch63-kiris",
+    "bid": "ch63-o0"
    },
    {
     "type": "paragraph",
-    "text": "**Afferent tolalar:**",
-    "bid": "ch63-u26"
+    "text": "Kuniga bir neça marta ovqatlanamiz, lekin tana ozuqani **uzluksiz** oladi. Buning uçun hazm yöli beş işni birga bajaradi: (1) ovqatni yöl böylab siljitadi, (2) şira ajratib, uni parçalaydi, (3) suv, tuz, vitamin va ozuqa parçalarini söradi, (4) sörilgan moddani qon bilan olib ketadi va (5) bularning hammasini nerv va gormonlar orqali boşqaradi.",
+    "bid": "ch63-o1"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hazm yölini bitta uzun **zavod konveyeri** deb tasavvur qiling. Har bölimda öz ustaxonasi bor: qizilöngaç faqat taşiydi, oşqozon vaqtinça saqlaydi va maydalaydi, ingiçka içak parçalaydi va söradi, yöğon içak suvni qaytarib oladi va çiqindini saqlaydi. Bölimlar orasidagi **sfinkterlar** — konveyerdagi eşiklar: ular ovqatni keyingi ustaxonaga kerakli tezlikda ötkazadi.",
+    "bid": "ch63-o2"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-01",
+    "bid": "ch63-o3"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu bölimda butun yölga taalluqli umumiy qoidalarni köramiz: devor qanday tuzilgan, muşak nega ritm bilan qisqaradi, uni kim boşqaradi va qon qayerdan kelib, qayerga ketadi. Keyingi bölimlarda har qismni alohida örganamiz.",
+    "bid": "ch63-o4"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Içak devorining tuzilişi",
+    "id": "ch63-ic-ak-devorining-tuzilis-i",
+    "bid": "ch63-o5"
+   },
+   {
+    "type": "paragraph",
+    "text": "Içak devori taşqaridan içkariga beş qavatdan iborat:",
+    "bid": "ch63-o6"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Qavat",
+     "Tarkibi",
+     "Vazifasi"
+    ],
+    "rows": [
+     [
+      "Seroz qavat",
+      "Yupqa biriktiruvçi töqima va mezoteliy",
+      "Içakni silliq qilib, qorin böşliğida sirpanişiga yordam beradi"
+     ],
+     [
+      "Böylama muşak",
+      "Içak böylab yotgan silliq muşak",
+      "Qisqarganda içak qisqaradi"
+     ],
+     [
+      "Halqa muşak",
+      "Içakni aylanib yotgan silliq muşak",
+      "Qisqarganda içak torayadi"
+     ],
+     [
+      "Şilliq osti qavati",
+      "Tomirlar, limfa va nerv çigali",
+      "Taşiş va mahalliy boşqaruv"
+     ],
+     [
+      "Şilliq qavat",
+      "Epiteliy, bezlar va yupqa muşak plastinkasi",
+      "Şira ajratiş va söriş"
+     ]
+    ],
+    "bid": "ch63-o7"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ikki muşak qavati orasida **mienterik (Auerbax) çigal**, şilliq osti qavatida esa **şilliq osti (Meyssner) çigali** joylaşgan. Ularning joyini adaştirmaslik uçun oddiy qoida: harakatni boşqaruvçi çigal **muşaklar orasida**, şira ajratişni boşqaruvçi çigal **şilliq qavatga yaqin**.",
+    "bid": "ch63-o8"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-02",
+    "bid": "ch63-o9"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Silliq muşak — bir butun tizim",
+    "id": "ch63-silliq-mus-ak-bir-butun-tizim",
+    "bid": "ch63-o10"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bitta silliq muşak tolasi juda kiçik: uzunligi 200–500 mkm, yöğonligi 2–10 mkm. Tolalar mingtagaça bölib, bir-biriga parallel tutamlarga yiğilgan va **tirqişli birikmalar** (gap junction) bilan elektrik ulangan. Ionlar bir hujayradan boşqasiga oson ötadi.",
+    "bid": "ch63-o11"
+   },
+   {
+    "type": "paragraph",
+    "text": "Natijada har bir muşak qavati **sinsitiy** kabi işlaydi: bir joyda paydo bölgan qözğaliş har tomonga tarqaladi. Qançalik uzoqqa yetişi muşakning qözğaluvçanligiga boğliq: ba’zan bir neça millimetr, ba’zan esa içakning katta qismi böylab.",
+    "bid": "ch63-o12"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Nega bu muhim?** Agar har tola özi alohida qisqarsa, içak \"titrab\" qolar edi, ovqat esa joyidan qimirlamasdi. Sinsitiy xuddi qöl-qöl uşlagan odamlar qatoriga öxşaydi: birinçisi turtilsa, turtki butun qator böylab ötadi.",
+    "bid": "ch63-o13"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Elektr faollik: sekin tölqinlar va spayklar",
+    "id": "ch63-elektr-faollik-sekin-to-lqinlar-va-spayklar",
+    "bid": "ch63-o14"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oşqozon-içak silliq muşagi deyarli hamişa \"tebranib\" turadi. Membranada ikki xil elektr hodisa bor.",
+    "bid": "ch63-o15"
+   },
+   {
+    "type": "paragraph",
+    "text": "**1. Sekin tölqinlar.** Bu harakat potensiali emas, balki tinç potensialning sekin, tölqinsimon kötarilib-tuşişi. Balandligi 5–15 mV. Ularni muşak qavatlari orasidagi maxsus hujayralar — **Kaxal interstitsial hujayralari** hosil qiladi: ular yurakdagi sinus tuguniga öxşab, **ritm beruvçi** (peysmeyker) vazifasini bajaradi.",
+    "bid": "ch63-o16"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tölqin tezligi bölimga qarab har xil:",
+    "bid": "ch63-o17"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Bölim",
+     "Sekin tölqin, daqiqasiga"
+    ],
+    "rows": [
+     [
+      "Oşqozon tanasi",
+      "≈3"
+     ],
+     [
+      "Ön ikki barmoqli içak",
+      "≈12"
+     ],
+     [
+      "Yonboş içak oxiri",
+      "8–9"
+     ]
+    ],
+    "bid": "ch63-o18"
+   },
+   {
+    "type": "paragraph",
+    "text": "Demak, oşqozon daqiqasiga ≈3 marta, ön ikki barmoqli içak esa 12 martagaça qisqara oladi — tezroq emas.",
+    "bid": "ch63-o19"
+   },
+   {
+    "type": "paragraph",
+    "text": "**2. Spayk potensiallar.** Bular haqiqiy harakat potensiallari. Tinç potensial −50 dan −60 mV gaça, ortaça ≈ −56 mV. Sekin tölqin çöqqisi **−40 mV dan** musbatroq bölganda uning ustida spayklar paydo böladi. Tölqin qançalik baland kötarilsa, spayk şunça köp: soniyasiga 1 tadan 10 tagaça.",
+    "bid": "ch63-o20"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ikki muhim farq bor. Birinçidan, spayklar nerv tolasidagidan 10–40 barobar uzoq davom etadi (10–20 ms). Sababi — ularni tez Na⁺ kanallari emas, **sekin kalsiy-natriy kanallari** hosil qiladi. Ikkinçidan, aynan spayk paytida hujayraga köp **Ca²⁺** kiradi, Ca²⁺ esa kalmodulin orqali miozinni faollaştirib, qisqarişni boşlaydi. Sekin tölqin paytida asosan Na⁺ kiradi, şuning uçun u özi odatda qisqariş bermaydi (oşqozondan taşqari).",
+    "bid": "ch63-o21"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Sekin tölqin — dengizdagi tölqinlar, bösağa — qirğoqdagi tösiq, spayk — tösiqdan oşib tuşgan suv sepilmasi. Tölqin past bölsa, tösiqdan oşmaydi, qirğoq quruq qoladi (qisqariş yöq). Dengiz kötarilsa (depolyarizatsiya), har tölqin tösiqdan oşadi va sepilma köpayadi.",
+    "bid": "ch63-o22"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-03",
+    "bid": "ch63-o23"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Tinç potensialni nima siljitadi?",
+    "id": "ch63-tinc-potensialni-nima-siljitadi",
+    "bid": "ch63-o24"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Depolyarizatsiya (qözğaluvçanlik ↑)",
+     "Giperpolyarizatsiya (qözğaluvçanlik ↓)"
+    ],
+    "rows": [
+     [
+      "Muşakning çözilişi",
+      "Noradrenalin"
+     ],
+     [
+      "Parasimpatik nervlardan atsetilxolin",
+      "Adrenalin"
+     ],
+     [
+      "Ayrim oşqozon-içak gormonlari",
+      "Simpatik nerv qözğalişi"
+     ]
+    ],
+    "bid": "ch63-o25"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zi bölimlar, masalan sfinkterlar, ritm bilan emas, **tonik** — daqiqalab va soatlab uzluksiz qisqarib turadi. Bunga uzluksiz spayklar, gormonlar keltirgan doimiy qisman depolyarizatsiya yoki hujayraga Ca²⁺ ning boşqa yöllar bilan kirişi sabab böladi.",
+    "bid": "ch63-o26"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Enteral nerv tizimi — \"içakdagi miya\"",
+    "id": "ch63-enteral-nerv-tizimi-ic-akdagi-miya",
+    "bid": "ch63-o27"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hazm yölining öz nerv tizimi bor. U qizilöngaçdan anusgaça içak devorida yotadi va **100 milliondan ortiq** neyronni öz içiga oladi — bu butun orqa miyadagidan köp. Şuning uçun uni ba’zan \"ikkinçi miya\" deyişadi.",
+    "bid": "ch63-o28"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Çigal",
+     "Joyi",
+     "Asosan nimani boşqaradi"
+    ],
+    "rows": [
+     [
+      "Mienterik (Auerbax)",
+      "Böylama va halqa muşak orasida",
+      "**Harakatni**: tonus, qisqariş kuçi va tezligi, tölqinning tarqaliş tezligi"
+     ],
+     [
+      "Şilliq osti (Meyssner)",
+      "Şilliq osti qavatida",
+      "**Sekretsiya, söriliş** va mahalliy qon oqimini"
+     ]
+    ],
+    "bid": "ch63-o29"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mienterik çigal faqat qözğatmaydi. Uning ayrim neyronlari tormozlovçi modda — **VIP** yoki boşqa peptid ajratadi. Bu signal ayniqsa sfinkterlarni — pilorus va ileotsekal sfinkterni — böşaştiriş uçun kerak.",
+    "bid": "ch63-o30"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-04",
+    "bid": "ch63-o31"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Neyromediatorlar",
+    "id": "ch63-neyromediatorlar",
+    "bid": "ch63-o32"
+   },
+   {
+    "type": "paragraph",
+    "text": "Enteral neyronlarda 25 dan ortiq mediator topilgan: atsetilxolin, noradrenalin, ATF, serotonin, dofamin, XSK, P modda, VIP, somatostatin, enkefalinlar, bombezin, neyropeptid Y, azot oksidi (NO) va boşqalar. Eslab qoliş uçun asosiy qoida:",
+    "bid": "ch63-o33"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Tanalari enterik tizimda yoki orqa ildiz ganglionlarida.",
+      "text": "**Atsetilxolin** — köpinça qözğatadi.",
       "depth": 0
      },
      {
-      "text": "Ta’sirlovçilar: şilliq qavat ta’sirlanişi, ortiqça çöziliş, maxsus kimyoviy moddalar.",
+      "text": "**Noradrenalin** (va qondan kelgan adrenalin) — deyarli hamişa tormozlaydi.",
       "depth": 0
      },
      {
-      "text": "Vagus tolalarining 80% afferent. Ular uzunçoq miyaga boradi va u yerdan vagal reflekslar qaytadi.",
+      "text": "**VIP va NO** — böşaştiradi (ayniqsa sfinkterlarni).",
       "depth": 0
      }
     ],
-    "bid": "ch63-u27"
+    "bid": "ch63-o34"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Taşqi nervlar: gaz va tormoz",
+    "id": "ch63-tas-qi-nervlar-gaz-va-tormoz",
+    "bid": "ch63-o35"
+   },
+   {
+    "type": "paragraph",
+    "text": "Enteral tizim mustaqil işlay oladi, lekin taşqi nervlar uning \"ovozini\" kuçaytiradi yoki pasaytiradi.",
+    "bid": "ch63-o36"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Parasimpatik** tolalar ikki manbadan keladi:",
+    "bid": "ch63-o37"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Boş qismi** — deyarli butunlay **vagus** orqali: qizilöngaç, oşqozon, me’da osti bezi va yöğon içakning birinçi yarmigaça.",
+      "depth": 0
+     },
+     {
+      "text": "**Dumğaza qismi** — orqa miyaning **S2–S4** segmentlaridan **çanoq nervlari** orqali yöğon içakning ikkinçi yarmidan anusgaça. Sigmasimon, töğri içak va anus soha ayniqsa boy — bu tolalar defekatsiya refleksi uçun kerak.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch63-o38"
+   },
+   {
+    "type": "paragraph",
+    "text": "Parasimpatik postganglionar neyronlar çigallarning özida yotadi. Ular butun enteral tizimni qözğatadi.",
+    "bid": "ch63-o39"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Simpatik** tolalar orqa miyaning **T5–L2** segmentlaridan çiqib, qorin (çölyak) va tutqiç tugunlarida ulanadi va butun yölga tarqaladi. Uçlaridan noradrenalin ajraladi. Ta’siri asosan **enteral neyronlarni tormozlaş** orqali, ozroq esa muşakka bevosita. Kuçli simpatik qözğaliş ovqat harakatini butunlay töxtatib qöyişi mumkin.",
+    "bid": "ch63-o40"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Nega bunday taqsimot?** Ovqatdan keyin xotirjam ötirganimizda parasimpatik ustun — \"dam ol va hazm qil\". Xavf yoki kuçli jismoniy yuklama paytida simpatik ustun — hazm keyinga qoldiriladi, qon muşaklarga yuboriladi.",
+    "bid": "ch63-o41"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Sezuvçi tolalar",
+    "id": "ch63-sezuvc-i-tolalar",
+    "bid": "ch63-o42"
+   },
+   {
+    "type": "paragraph",
+    "text": "Sezuvçi nerv uçlari (1) şilliq qavat ta’sirlanişi, (2) içakning ortiqça çözilişi va (3) içakdagi ayrim kimyoviy moddalar bilan qözğaladi. Qiziq fakt: **vagus tolalarining ≈80 % i** sezuvçi, ya’ni miyaga axborot olib boradi. Uzunçoq miya bu axborotga javoban vagus orqali buyruq qaytaradi — bu **vagovagal refleks**.",
+    "bid": "ch63-o43"
    },
    {
     "type": "heading",
     "level": 2,
     "text": "Oşqozon-içak reflekslari",
-    "id": "ch63-s-28-oshqozon-ichak-reflekslari",
-    "bid": "ch63-u28"
+    "id": "ch63-os-qozon-ic-ak-reflekslari",
+    "bid": "ch63-o44"
+   },
+   {
+    "type": "paragraph",
+    "text": "Reflekslar uç darajada yopiladi:",
+    "bid": "ch63-o45"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Daraja",
+     "Misollar"
+    ],
+    "rows": [
+     [
+      "1. Devor içida (faqat enteral tizim)",
+      "Sekretsiya, peristaltika, aralaştiruvçi qisqarişlar, mahalliy tormozlaniş"
+     ],
+     [
+      "2. Prevertebral simpatik tugun orqali",
+      "**Gastrokolik** — oşqozon töldi, yöğon içak böşaşga undaydi; **enterogastral** — içakdan oşqozon harakati va sekretsiyasi tormozlanadi; **kolonoileal** — yöğon içakdan yonboş içak böşalişi tormozlanadi"
+     ],
+     [
+      "3. Orqa miya yoki miya ustuni orqali",
+      "**Vagovagal** reflekslar (oşqozon va ön ikki barmoqli içak ⇄ miya ustuni); oğriq reflekslari (butun yöl tormozlanadi); **defekatsiya** reflekslari"
+     ]
+    ],
+    "bid": "ch63-o46"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-05",
+    "bid": "ch63-o47"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Kiçkina bola nonuşta qilib bölişi bilan hojatxonaga yuguradi. Bu — **gastrokolik refleks**: töla oşqozon yöğon içakka \"joy böşat\" degan signal yuboradi. Kattalarda ham u bor, faqat kuçsizroq.",
+    "bid": "ch63-o48"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Operatsiyadan keyingi içak falaji.** Qorin operatsiyasidan keyin bir neça kun içak \"jim\" qoladi: gaz çiqmaydi, qorin dam böladi. Sabablardan biri — oğriq va ta’sirlanişdan kuçaygan simpatik tormozlaniş (3-darajali refleks). Erta yuriş, oğriqni yaxşi qoldiriş va opioidlarni ortiqça bermaslik tiklanişni tezlaştiradi.",
+    "bid": "ch63-o49"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Gormonal boşqaruv",
+    "id": "ch63-gormonal-bos-qaruv",
+    "bid": "ch63-o50"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oşqozon-içak gormonlari şilliq qavatdagi endokrin hujayralardan qonga ajraladi va nişondagi hujayra retseptoriga ta’sir qiladi. Ular nerv aloqalari kesilganda ham işlayveradi — demak, haqiqiy gormon. Ularning asosiy roli sekretsiyani boşqariş (65-bölim), lekin harakatga ham ta’sir qiladi.",
+    "bid": "ch63-o51"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Gormon",
+     "Qayerdan",
+     "Nima qözğatadi",
+     "Asosiy ta’siri"
+    ],
+    "rows": [
+     [
+      "**Gastrin**",
+      "Oşqozon antrumidagi G hujayralar",
+      "Oşqozon çözilişi, oqsil parçalari, vagusdan GRP",
+      "Oşqozon kislotasini oşiradi, şilliq qavat ösişini qözğatadi"
+     ],
+     [
+      "**Xoletsistokinin (XSK)**",
+      "Ön ikki barmoqli va oç içakdagi I hujayralar",
+      "Yoğ kislotalari, monoglitseridlar (ozroq oqsil)",
+      "Öt pufagini qisqartiradi, pankreas fermentlarini oşiradi, oşqozon böşalişini sekinlaştiradi, iştahani pasaytiradi"
+     ],
+     [
+      "**Sekretin**",
+      "Ön ikki barmoqli içakdagi S hujayralar",
+      "Kislotali ximus (pH < 4,5)",
+      "Pankreasdan HCO₃⁻ ajralişini oşiradi; harakatga ta’siri kuçsiz"
+     ],
+     [
+      "**GIP**",
+      "Yuqori ingiçka içak (K hujayralar)",
+      "Yoğ, aminokislota, ozroq glyukoza",
+      "Insulin ajralişini oşiradi; oşqozon harakatini biroz sekinlaştiradi"
+     ],
+     [
+      "**Motilin**",
+      "Oşqozon va yuqori ön ikki barmoqli içak",
+      "Oçlik (davriy ajraladi)",
+      "Oç holatda har ≈90 daqiqada tozalovçi harakat tölqinini qözğatadi"
+     ]
+    ],
+    "bid": "ch63-o52"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-06",
+    "bid": "ch63-o53"
+   },
+   {
+    "type": "paragraph",
+    "text": "**XSK ning mantiqi.** Yoğli ovqat içakka tuşdi. Yoğni hazm qiliş uçun öt va lipaza kerak, ularga esa vaqt kerak. XSK bir vaqtning özida öt pufagini böşatadi, pankreasdan ferment çaqiradi va oşqozon \"eşigini\" sekinroq oçadi. Natijada yoğ kiçik-kiçik ulişlarda keladi — xuddi oşxonada pişirib ulgurilgançagina yangi buyurtma qabul qilinganidek.",
+    "bid": "ch63-o54"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Gastrinoma (Zollinger–Ellison sindromi).** Pankreas yoki ön ikki barmoqli içakdagi ösma köp gastrin ajratadi. Oşqozon tinimsiz köp kislota çiqaradi: içakning hatto pastki qismlarida ham, davolanişga bös bermaydigan köp yaralar, diareya paydo böladi.",
+    "bid": "ch63-o55"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Ovqatni siljitiş va aralaştiriş",
+    "id": "ch63-ovqatni-siljitis-va-aralas-tiris",
+    "bid": "ch63-o56"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hazm yölida ikki asosiy harakat bor: **siljituvçi** (ovqatni hazm va söriliş uçun mos tezlikda oldinga suradi) va **aralaştiruvçi** (ovqatni şira bilan yaxşilab aralaştiradi).",
+    "bid": "ch63-o57"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Peristaltika",
+    "id": "ch63-peristaltika",
+    "bid": "ch63-o58"
+   },
+   {
+    "type": "paragraph",
+    "text": "Içak atrofida qisqariş halqasi paydo böladi va oldinga siljiydi. Bu barmoqlar bilan tiş pastasi trubkasini siqib, barmoqni oldinga surişga öxşaydi: halqa oldidagi hamma narsa oldinga suriladi.",
+    "bid": "ch63-o59"
+   },
+   {
+    "type": "paragraph",
+    "text": "Odatiy stimul — **içakning çözilişi**. Bir joyda ovqat töplanib, devorni çözsa, enteral tizim bu joydan **2–3 sm orqada** qisqariş halqasini hosil qiladi. Halqa ovqatni anus tomonga 5–10 sm surib, söngra sönadi. Bir vaqtda ovqat **oldidagi** devor bir neça santimetr böşaşadi — **qabul qiluvçi böşaşiş**. Natijada ovqatni orqaga emas, oldinga suriş osonroq.",
+    "bid": "ch63-o60"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Ovqat orqasida",
+     "Ovqat oldida"
+    ],
+    "rows": [
+     [
+      "Qisqariş: atsetilxolin, P modda",
+      "Böşaşiş: VIP, NO"
+     ]
+    ],
+    "bid": "ch63-o61"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu majmua **peristaltik (mienterik) refleks**, uning faqat anus tomonga yönalgani esa **\"içak qonuni\"** deyiladi. U faqat mienterik çigal bor joyda işlaydi: çigal tuğma yöq bölsa yoki atropin bilan xolinergik uçlar tösilsa, peristaltika susayadi yoki yöqoladi.",
+    "bid": "ch63-o62"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Nega peristaltika orqaga ketmaydi?** Mienterik çigal anus tomonga \"qutblangan\": halqa ovqatning oğiz tomonida qisqaradi, anus tomonida esa böşaşadi. Oğiz tomonga ketgan tölqin tez sönadi.",
+    "bid": "ch63-o63"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Segmentatsiya",
+    "id": "ch63-segmentatsiya",
+    "bid": "ch63-o64"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zi paytlarda içakning har bir neça santimetrida qisqa — 5–30 soniyalik — **halqasimon tortilişlar** paydo böladi. Keyin ular yöqolib, oraliqdagi yangi joylarda paydo böladi. Ovqat \"kesiladi\" va \"qirqiladi\", şira bilan aralaşadi, lekin deyarli oldinga siljimaydi.",
+    "bid": "ch63-o65"
+   },
+   {
+    "type": "paragraph",
+    "text": "Agar oldinda sfinkter yopiq bölsa, peristaltik tölqin ham ovqatni oldinga sura olmay, uni faqat aralaştiradi. Oşqozon antrumida aynan şunday böladi (64-bölim).",
+    "bid": "ch63-o66"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-07",
+    "bid": "ch63-o67"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Xirşprung kasalligi.** Yöğon içak oxirida tuğma mienterik çigal yöq bölsa, u qism böşaşa olmaydi va peristaltikani ötkazmaydi. Ovqat qoldiqlari yuqorida töplanadi, içak juda kengayadi (megakolon). Çaqaloqda mekoniy keç çiqadi, qorin dam böladi. Batafsil — 67-bölimda.",
+    "bid": "ch63-o68"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Oşqozon-içak qon aylanişi",
+    "id": "ch63-os-qozon-ic-ak-qon-aylanis-i",
+    "bid": "ch63-o69"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oşqozon, içaklar, taloq va me’da osti bezining qon aylanişi birgalikda **splanxnik qon aylaniş** deyiladi. Uning asosiy xususiyati: bu a’zolardan oqib çiqqan butun qon töğridan-töğri yurakka emas, avval **darvoza venasi** orqali **jigarga** boradi. Jigar sinusoidlaridan ötib, **jigar venalari** orqali pastki kavak venaga quyiladi.",
+    "bid": "ch63-o70"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Nega aynan jigar orqali?** Jigar — içakdan çiqqan qon uçun \"bojxona\". Sinusoidlarni qoplagan retikuloendotelial (Kupffer) hujayralar içakdan ötib qolgan bakteriya va zarralarni uşlab qoladi. Jigar hujayralari esa sörilgan ozuqa moddalarining **50–75 % ini** vaqtinça saqlaydi va qayta işlaydi.",
+    "bid": "ch63-o71"
+   },
+   {
+    "type": "paragraph",
+    "text": "Muhim istisno: sörilgan **yoğlarning deyarli hammasi** darvoza venasiga emas, **limfaga** tuşadi va kökrak limfa yöli orqali umumiy qonga quyiladi — jigarni çetlab ötadi.",
+    "bid": "ch63-o72"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Arteriya",
+     "Nimani ta’minlaydi"
+    ],
+    "rows": [
+     [
+      "Qorin stvoli (çölyak arteriya)",
+      "Oşqozon, jigar, taloq, ön ikki barmoqli içak boşi"
+     ],
+     [
+      "Yuqori tutqiç arteriyasi",
+      "Ingiçka içak va yöğon içakning birinçi yarmi"
+     ],
+     [
+      "Pastki tutqiç arteriyasi",
+      "Yöğon içakning oxirgi qismi va töğri içak"
+     ]
+    ],
+    "bid": "ch63-o73"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tutqiç arteriyalari içakka yetguniça **arkalar** — bir-biriga ulangan yoylar hosil qiladi. Devorga kirgaç, arteriyalar içakni ikki tomondan aylanib, tutqiçga qarama-qarşi tomonda uçraşadi. Ulardan muşak qavatlariga, vorsinkalarga va şilliq osti tomirlariga mayda tarmoqlar ketadi.",
+    "bid": "ch63-o74"
+   },
+   {
+    "type": "paragraph",
+    "text": "Jigarga daqiqasiga ≈1350 ml qon keladi: undan ≈1050 ml darvoza venasi orqali, ≈300 ml jigar arteriyasi orqali.",
+    "bid": "ch63-o75"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-08",
+    "bid": "ch63-o76"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Qon oqimini nima oşiradi?",
+    "id": "ch63-qon-oqimini-nima-os-iradi",
+    "bid": "ch63-o77"
+   },
+   {
+    "type": "paragraph",
+    "text": "Normada har bölimdagi qon oqimi **mahalliy faollikka** mos. Faol söriliş paytida vorsinkalar va şilliq osti qavatida oqim **8 barobargaça** oşadi. Ovqatdan keyin oqim keskin kötarilib, 2–4 soat içida tinç darajaga qaytadi. Sabablar:",
+    "bid": "ch63-o78"
    },
    {
     "type": "list",
     "ordered": true,
     "items": [
      {
-      "text": "**Faqat enterik tizim içida:** sekretsiya, peristaltika, aralaştiruvçi qisqarişlar, mahalliy tormozlaniş.",
+      "text": "Hazm paytida şilliq qavatdan tomir kengaytiruvçi peptidlar ajraladi: XSK, VIP, gastrin, sekretin.",
       "depth": 0
      },
      {
-      "text": "**Prevertebral simpatik ganglionlar orqali:**",
+      "text": "Bezlar şira bilan birga devorga ikki kuçli tomir kengaytiruvçi kinin — **kallidin va bradikinin** çiqaradi.",
       "depth": 0
      },
      {
-      "text": "Gastrokolik refleks: oşqozon yöğon içakni böşatadi.",
-      "depth": 1
-     },
-     {
-      "text": "Enterogastral reflekslar: ingiçka va yöğon içak oşqozon harakati va sekretsiyasini tormozlaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Kolonoileal refleks: yöğon içak yonboş içak böşaşini tormozlaydi.",
-      "depth": 1
-     },
-     {
-      "text": "**Orqa miya yoki miya ustuni orqali:**",
+      "text": "Faollik oşganda devorda **O₂ kamayadi** — bu oqimni 50–100 % oşiradi. O₂ kamayişi **adenozinni** 4 barobargaça köpaytiradi, u ham tomirni kengaytiradi.",
       "depth": 0
-     },
-     {
-      "text": "Oşqozon va ön ikki barmoqli içakdan vagus orqali oşqozonni boşqariş.",
-      "depth": 1
-     },
-     {
-      "text": "Oğriq reflekslari butun yölni tormozlaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Defekatsiya reflekslari: yöğon va töğri içakdan orqa miyaga va qaytib.",
-      "depth": 1
      }
     ],
-    "bid": "ch63-u29"
+    "bid": "ch63-o79"
    },
    {
     "type": "heading",
-    "level": 2,
-    "text": "Gormonal boşqaruv (Jadval 63-1)",
-    "id": "ch63-s-30-gormonal-boshqaruv-jadval-63-1",
-    "bid": "ch63-u30"
+    "level": 3,
+    "text": "Vorsinkadagi qarşi oqim",
+    "id": "ch63-vorsinkadagi-qars-i-oqim",
+    "bid": "ch63-o80"
    },
    {
     "type": "paragraph",
-    "text": "Gormonlar portal qonga çiqadi. Ta’siri nerv aloqalari kesilgandan keyin ham saqlanadi.",
-    "bid": "ch63-u31"
-   },
-   {
-    "type": "table",
-    "header": [
-     "Gormon",
-     "Ajraliş stimuli",
-     "Qayerda",
-     "Ta’siri"
-    ],
-    "rows": [
-     [
-      "**Gastrin**",
-      "Oqsil, cho‘zilish, nerv (kislota tormozlaydi)",
-      "Antrum, o‘n ikki barmoqli, och ichak G hujayralari",
-      "Oshqozon kislotasi, shilliq qavat o‘sishi"
-     ],
-     [
-      "**CCK**",
-      "Oqsil, yog‘, kislota",
-      "O‘n ikki barmoqli, och, yonbosh ichak I hujayralari",
-      "Me’da osti bezi fermentlari va HCO₃⁻, o‘t pufagi qisqarishi, ekzokrin bez o‘sishi; oshqozon bo‘shashini tormozlaydi"
-     ],
-     [
-      "**Sekretin**",
-      "Kislota, yog‘",
-      "S hujayralari",
-      "Pepsin, me’da osti bezi va o‘t HCO₃⁻, ekzokrin bez o‘sishi; gastrin va kislotani tormozlaydi"
-     ],
-     [
-      "**GIP** (glucose-dependent insulinotropic peptide)",
-      "Oqsil, yog‘, uglevod",
-      "O‘n ikki barmoqli va och ichak K hujayralari",
-      "Insulin ajralishi; oshqozon kislotasini tormozlaydi"
-     ],
-     [
-      "**Motilin**",
-      "Yog‘, kislota, nerv",
-      "O‘n ikki barmoqli va och ichak M hujayralari",
-      "Oshqozon va ichak harakati"
-     ]
-    ],
-    "bid": "ch63-u32"
+    "text": "Vorsinkaga kiruvçi arteriola va undan çiquvçi venula bir-biriga juda yaqin va **qarama-qarşi yönalişda** yotadi. Şuning uçun kislorodning bir qismi arterioladan vorsinka uçiga yetmay, töğridan-töğri qöşni venulaga diffuziyalanadi. Bu \"qisqa yöl\" bilan O₂ ning **80 % gaça** ketişi mumkin. Buyrakdagi töğri tomirlarning qarşi oqim tizimiga öxşaydi (29-bölim).",
+    "bid": "ch63-o81"
    },
    {
     "type": "paragraph",
-    "text": "Harakatga ta’sirlari sekretor ta’siridan kamroq muhim. Asosiylari:",
-    "bid": "ch63-u33"
+    "text": "Normada bu zararsiz. Lekin **şokda** içakka qon keskin kamaysa, vorsinka uçi kislorodsiz qoladi va birinçi bölib nobud böladi. Köp içak kasalliklarida vorsinkalarning qisqarib, söriliş kamayişining bir sababi şu.",
+    "bid": "ch63-o82"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch63-09",
+    "bid": "ch63-o83"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Nerv boşqaruvi",
+    "id": "ch63-nerv-bos-qaruvi",
+    "bid": "ch63-o84"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Parasimpatik** qözğaliş oşqozon va yöğon içak oxirida qon oqimini oşiradi, lekin bu bezlar faollaşganining natijasi, bevosita ta’sir emas.",
+    "bid": "ch63-o85"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Simpatik** qözğaliş arteriolalarni kuçli toraytiradi va oqimni keskin kamaytiradi. Bir neça daqiqadan keyin oqim deyarli normaga qaytadi — bu **avtoregulyator \"qoçiş\"**: işemiyada töplangan mahalliy tomir kengaytiruvçilar simpatik buyruqni yengadi.",
+    "bid": "ch63-o86"
+   },
+   {
+    "type": "paragraph",
+    "text": "Simpatik toraytirişning foydasi bor:",
+    "bid": "ch63-o87"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Gastrin:** stimuli ovqat bilan boğliq: çöziliş, oqsil mahsulotlari, vagus paytida şilliq qavat nervlari ajratadigan gastrin-releasing peptid. Asosiy vazifasi kislota va şilliq qavat ösişi.",
+      "text": "Oğir jismoniy yuklamada splanxnik qon vaqtinça muşak va yurakka yuboriladi.",
       "depth": 0
      },
      {
-      "text": "**CCK:** asosan yoğ hazm mahsulotlari (yoğ kislotalari, monogliseridlar) ta’sirida ajraladi.",
+      "text": "Şokda miya va yurakni qutqariş uçun içak qoni soatlab juda kamaytirilişi mumkin.",
       "depth": 0
      },
      {
-      "text": "Öt pufagini kuçli qisqartiradi, öt yoğlarni emulsiyalaydi.",
-      "depth": 1
-     },
-     {
-      "text": "Oşqozonni mö’tadil tormozlaydi, yoğ hazmiga vaqt qoladi.",
-      "depth": 1
-     },
-     {
-      "text": "Duodenal afferentlar va vagus orqali iştahani bosadi (72-bob).",
-      "depth": 1
-     },
-     {
-      "text": "**Sekretin:** birinçi kaşf etilgan gormon. Kislotali şira ön ikki barmoqli içakka tuşganda ajraladi. Harakatga kuçsiz ta’sir qiladi, HCO₃⁻ ajratib kislotani neytrallaydi.",
+      "text": "Simpatik nervlar katta hajmli içak va tutqiç **venalarini** ham toraytiradi. Qon yöqotilganda bu umumiy qon aylanişiga **200–400 ml** qöşimça qon beradi.",
       "depth": 0
-     },
-     {
-      "text": "**GIP:** asosan yoğ kislotalari va aminokislotalar, kamroq uglevod ta’sirida ajraladi.",
-      "depth": 0
-     },
-     {
-      "text": "Içak tölib qolganda oşqozon böşaşini sekinlaştiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Bundan ham past konsentratsiyada insulinni qözğatadi.",
-      "depth": 1
-     },
-     {
-      "text": "**Motilin:** oç qoringa oşqozon va ön ikki barmoqli içakdan ajraladi.",
-      "depth": 0
-     },
-     {
-      "text": "Ma’lum yagona vazifasi harakatni oşiriş.",
-      "depth": 1
-     },
-     {
-      "text": "Har taxminan 90 daqiqada **interdigestiv mioelektrik komplekslar** çaqiradi.",
-      "depth": 1
-     },
-     {
-      "text": "Ovqatdan keyin töxtaydi.",
-      "depth": 1
      }
     ],
-    "bid": "ch63-u34"
+    "bid": "ch63-o88"
    },
    {
-    "type": "figure",
-    "imageId": "gh14-tab-63-01",
-    "bid": "ch63-u35"
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Mezenterial işemiya.** Keksa, yurak hilpillovçi aritmiyasi bor odamda kutilmaganda kuçli qorin oğriği boşlandi, lekin qorinni paypaslaganda deyarli heç narsa topilmaydi. Bu yuqori tutqiç arteriyasi tromb bilan tiqilganining klassik belgisi bölişi mumkin: \"oğriq körikdan kuçli\". Vorsinka uçlari birinçi bölib nobud böladi, keyin butun devor. Vaqt bilan kurşiş kerak — tezkor KT-angiografiya.",
+    "bid": "ch63-o89"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Funksional harakatlar",
-    "id": "ch63-s-36-funksional-harakatlar",
-    "bid": "ch63-u36"
+    "text": "Bir misolda butun bölim",
+    "id": "ch63-bir-misolda-butun-bo-lim",
+    "bid": "ch63-o90"
    },
    {
     "type": "paragraph",
-    "text": "Ikki xil harakat bor: oldinga suruvçi va aralaştiruvçi.",
-    "bid": "ch63-u37"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Peristaltika:**",
-    "bid": "ch63-u38"
+    "text": "Talaba tuşlikda palov yedi va darsga ötirdi.",
+    "bid": "ch63-o91"
    },
    {
     "type": "list",
-    "ordered": false,
+    "ordered": true,
     "items": [
      {
-      "text": "Qisqaruvçi halqa paydo bölib, oldinga siljiydi. Barmoqlar bilan nayçani siqib oldinga surişga öxşaydi.",
+      "text": "Ovqat oşqozonni çözdi. Sekin tölqinlar daqiqasiga 3 marta, vagus esa atsetilxolin orqali muşakni depolyarizatsiya qildi — tölqin çöqqilari −40 mV dan oşib, spayklar va qisqariş boşlandi.",
       "depth": 0
      },
      {
-      "text": "Köp sinsitial silliq muşak naylarining xossasi: öt yöllari, bez yöllari, siydik yöllarida ham bor.",
+      "text": "Antrumda G hujayralar **gastrin** ajratdi. Ön ikki barmoqli içakka yoğli ximus yetgaç, I hujayralar **XSK** ajratdi: öt pufagi qisqardi, oşqozon böşalişi sekinlaşdi.",
       "depth": 0
      },
      {
-      "text": "Stimullari:",
+      "text": "Ingiçka içakda **segmentatsiya** palovni şira bilan aralaştirdi, **peristaltika** esa uni sekin oldinga surdi. Mienterik çigal ovqat orqasida qisqariş, oldida böşaşişni boşqardi.",
       "depth": 0
      },
      {
-      "text": "Asosiysi çöziliş: enterik tizim töplangan joydan 2–3 sm orqada halqa hosil qiladi.",
-      "depth": 1
-     },
-     {
-      "text": "Şilliq qavatning kimyoviy yoki fizik ta’sirlanişi.",
-      "depth": 1
-     },
-     {
-      "text": "Kuçli parasimpatik signallar.",
-      "depth": 1
-     },
-     {
-      "text": "Myenterik çigal tuğma yöq bölsa yoki atropin bilan bloklansa, peristaltika kuçsiz yoki yöq.",
+      "text": "Söriliş boşlangaç, vorsinkalarda qon oqimi bir neça barobar oşdi. Uglevod va oqsil parçalari darvoza venasi orqali jigarga, yoğlar esa limfa orqali ketdi.",
       "depth": 0
      },
      {
-      "text": "**“Içak qonuni”:**",
+      "text": "Oşqozon töliq bölgani **gastrokolik refleksni** uyğotdi — yöğon içakda massaviy harakat boşlandi.",
       "depth": 0
      },
      {
-      "text": "Oğiz tomonga qarab peristaltika tez sönadi, anus tomonga davom etadi.",
-      "depth": 1
-     },
-     {
-      "text": "Sababi myenterik çigal anus tomonga “qutblangan”.",
-      "depth": 1
-     },
-     {
-      "text": "Halqa çözilgan joyning oğiz tomonida boşlanadi va mazmunni 5–10 sm itaradi.",
-      "depth": 1
-     },
-     {
-      "text": "Pastroqda **receptive relaxation** (qabul qiluvçi böşaşiş) böladi.",
-      "depth": 1
-     },
-     {
-      "text": "Peristaltik (myenterik) refleks va anus tomonga yönaliş birga “law of the gut” deyiladi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch63-u39"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Aralaştiriş:**",
-    "bid": "ch63-u40"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Sfinkter yopiq bölsa, peristaltika mazmunni oldinga surmay, faqat çayqatadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Segmentatsiya qisqarişlari:** har bir neça sm da 5–30 soniyalik toraymalar. Keyin boşqa joylarda paydo bölib, mazmunni “maydalaydi” va “kesadi”.",
+      "text": "Dars oxirida kutilmagan imtihon e’lon qilindi. Simpatik qözğaliş hazmni bir oz sekinlaştirdi va içak qonining bir qismini boşqa a’zolarga yönaltirdi.",
       "depth": 0
      }
     ],
-    "bid": "ch63-u41"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Splanxnik qon aylanişi",
-    "id": "ch63-s-42-splanxnik-qon-aylanishi",
-    "bid": "ch63-u42"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Içak, taloq, me’da osti bezi va jigar qon oqimini öz içiga oladi.",
-      "depth": 0
-     },
-     {
-      "text": "Içak, taloq va me’da osti bezidan kelgan qon **darvoza venasi** orqali jigarga boradi. Jigar sinusoidlaridan ötib, jigar venalari orqali pastki kovak venaga quyiladi.",
-      "depth": 0
-     },
-     {
-      "text": "Jigar sinusoidlaridagi retikuloendotelial hujayralar bakteriya va zarralarni uşlab qoladi.",
-      "depth": 0
-     },
-     {
-      "text": "Suvda eriydigan oziq moddalarning (uglevod, oqsil) 50–75% jigarda vaqtinça saqlanadi va qayta işlanadi (68–72-boblar).",
-      "depth": 0
-     },
-     {
-      "text": "Yoğlar asosan limfa va kökrak yöli orqali jigarni çetlab ötadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch63-u43"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Anatomiya:**",
-    "bid": "ch63-u44"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Celiac arteriya oşqozonni, yuqori va pastki mezenterial arteriyalar içaklarni yoysimon tizim orqali ta’minlaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Devorda arteriyalar içakni ikki tomondan aylanib, qarama-qarşi tomonda uçraşadi. Ulardan mayda tomirlar muşak, vorsinkalar va submukozaga kiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Vorsinkada arteriola va venula halqasimon kapillyarlar bilan boğlangan. Arteriolalar juda muskulli va oqimni faol boşqaradi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch63-u45"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Faollik va oqim:**",
-    "bid": "ch63-u46"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Oqim mahalliy faollikka mos keladi. Faol sörilişda vorsinkalar va submukozada 8 baravargaça ortadi.",
-      "depth": 0
-     },
-     {
-      "text": "Ovqatdan keyin oqim köpayadi va 2–4 soatda tinç holatga qaytadi.",
-      "depth": 0
-     },
-     {
-      "text": "Mexanizmlari:",
-      "depth": 0
-     },
-     {
-      "text": "Şilliq qavatdan vazodilatator peptid gormonlar: CCK, VIP, gastrin, sekretin.",
-      "depth": 1
-     },
-     {
-      "text": "Bezlardan **kallidin va bradikinin** kininlari.",
-      "depth": 1
-     },
-     {
-      "text": "Devorda O₂ kamayişi oqimni 50–100% oşiradi. Adenozin 4 baravargaça ortadi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch63-u47"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Vorsinkada qarama-qarşi oqim (countercurrent):**",
-    "bid": "ch63-u48"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Arteriola va venula yonma-yon, qarama-qarşi yönalişda. O₂ ning 80% gaça uçiga yetmay arterioladan venulaga ötib ketadi.",
-      "depth": 0
-     },
-     {
-      "text": "Buyrakdagi vasa rectaga öxşaydi (29-bob).",
-      "depth": 0
-     },
-     {
-      "text": "Şokda vorsinka uçlari yoki butun vorsinka işemik nekrozga uçraşi mumkin. Köp içak kasalliklarida vorsinkalar yassilanib, söriliş keskin kamayadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch63-u49"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Nerv boşqaruvi:**",
-    "bid": "ch63-u50"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Parasimpatik (oşqozon va pastki yöğon içak) sekretsiya bilan birga oqimni oşiradi. Bu bez faolligi orqali ikkilamçi ta’sir.",
-      "depth": 0
-     },
-     {
-      "text": "Simpatik arteriolalarni kuçli toraytiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Bir neça daqiqadan keyin **autoregulyator qoçiş** (autoregulatory escape) yuz beradi: işemiyaning metabolik vazodilatatorlari simpatik toraytirişni yengadi.",
-      "depth": 1
-     },
-     {
-      "text": "Ahamiyati:",
-      "depth": 1
-     },
-     {
-      "text": "Oğir maşqda skelet muşagi va yurakka qon yönaltiriş uçun splanxnik oqim qisqa muddatga töxtatiladi.",
-      "depth": 2
-     },
-     {
-      "text": "Şokda miya va yurakni saqlaş uçun soatlab kamaytiriladi.",
-      "depth": 2
-     },
-     {
-      "text": "Içak va mezenterial venalarni toraytirib, gemorragik şokda 200–400 ml qonni umumiy qon aylanişiga qöşadi.",
-      "depth": 1
-     }
-    ],
-    "bid": "ch63-u51"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Klinik nuqtalar",
-    "id": "ch63-s-52-klinik-nuqtalar",
-    "bid": "ch63-u52"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Myenterik çigal tuğma yöqligi: peristaltika bölmaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Atropin peristaltikani bloklaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Şok vorsinkalar nekroziga, kasalliklar vorsinkalar yassilanişi va malabsorbsiyaga olib keladi.",
-      "depth": 0
-     },
-     {
-      "text": "Kuçli simpatik faollik ovqat harakatini töxtatadi.",
-      "depth": 0
-     },
-     {
-      "text": "Gemorragik şokda splanxnik venalar qon zaxirasi böladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch63-u53"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch63-s-54-bogliqlik",
-    "bid": "ch63-u54"
-   },
-   {
-    "type": "paragraph",
-    "text": "8 (silliq muşak), 29 (countercurrent), 61 (avtonom tizim), 64 (harakat), 65 (sekretsiya), 66 (söriliş), 68–72 (metabolizm), 72 (iştaha, CCK), 79 (insulin, GIP).",
-    "bid": "ch63-u55"
-   }
-  ],
-  "full": [
-   {
-    "type": "paragraph",
-    "text": "The alimentary tract provides the body with a continual supply of water, electrolytes, vitamins, and nutrients, which requires the following: (1) movement of food through the alimentary tract; (2) secretion of digestive juices and digestion of the food; (3) absorption of water, various electrolytes, vitamins, and digestive products; (4) circulation of blood through the gastrointestinal organs to carry away the absorbed substances; and (5) control of all these functions by local, nervous, and hormonal systems.",
-    "pdfPage": 744,
-    "bid": "ch63-f0"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 63-1** shows the entire alimentary tract. Each part is adapted to its specific functions— some parts to simple passage of food, such as the esophagus; others to temporary storage of food, such as the stomach; and others to digestion and absorption, such as the small intestine. In this chapter we discuss the basic principles of function in the entire alimentary tract, and in subsequent chapters the specific functions of different segments of the tract will be addressed.",
-    "pdfPage": 744,
-    "bid": "ch63-f1"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-63-01",
-    "bid": "ch63-f2"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "GENERAL PRINCIPLES OF GASTROIN- TESTINAL MOTILITY",
-    "pdfPage": 744,
-    "id": "ch63-h-general-principles-of-gastroin-testinal-motility",
-    "bid": "ch63-f3"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "Physiologic Anatomy of the Gastrointestinal Wall",
-    "pdfPage": 744,
-    "id": "ch63-h-physiologic-anatomy-of-the-gastrointestinal-wall",
-    "bid": "ch63-f4"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 63-2** shows a typical cross section of the intestinal wall, including the following layers from the outer surface inward: (1) the _serosa,_ (2) a _longitudinal smooth muscle layer,_ (3) a _circular smooth muscle layer,_ (4) the _submucosa,_ and (5) the _mucosa._ In addition, sparse bundles of smooth muscle fibers, the _mucosal muscle,_ lie in the deeper layers of the mucosa. The motor functions of the gut are performed by the different layers of smooth muscle.",
-    "pdfPage": 744,
-    "bid": "ch63-f5"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-63-02",
-    "bid": "ch63-f6"
-   },
-   {
-    "type": "paragraph",
-    "text": "The general characteristics of smooth muscle and its function are discussed in Chapter 8, which should be reviewed as a background for the following sections of this chapter.",
-    "pdfPage": 744,
-    "bid": "ch63-f7"
-   },
-   {
-    "type": "paragraph",
-    "text": "The individual smooth muscle fibers in the gastrointestinal tract are 200 to 500 micrometers in length and 2 to 10 micrometers in diameter, and they are arranged in bundles of as many as 1000 parallel fibers. In the _longitudinal muscle layer,_ the bundles extend longitudinally down the intestinal tract; in the _circular muscle layer,_ they extend around the gut.",
-    "pdfPage": 744,
-    "lead": "Gastrointestinal Smooth Muscle Functions as a Syn-cytium.",
-    "bid": "ch63-f8"
-   },
-   {
-    "type": "paragraph",
-    "text": "Within each bundle, the muscle fibers are electrically connected with one another through large numbers of _gap junctions_ that allow low-resistance movement of ions from one muscle cell to the next. Therefore, electrical signals that initiate muscle contractions can travel readily from one fiber to the next within each bundle but more rapidly along the length of the bundle than sideways.",
-    "pdfPage": 744,
-    "bid": "ch63-f9"
-   },
-   {
-    "type": "paragraph",
-    "text": "Each bundle of smooth muscle fibers is partly separated from the next by loose connective tissue; however, the muscle bundles fuse with one another at many points, so in reality each muscle layer represents a branching latticework of smooth muscle bundles. Therefore, each muscle layer functions as a _syncytium;_ that is, when an action potential is elicited anywhere within the muscle mass, it generally travels in all directions in the muscle. The distance that it travels depends on the excitability of the muscle; sometimes it stops after only a few millimeters, and at other times it travels many centimeters or even the entire length and breadth of the intestinal tract.",
-    "pdfPage": 744,
-    "bid": "ch63-f10"
-   },
-   {
-    "type": "paragraph",
-    "text": "Also, because a few connections exist between the longitudinal and circular muscle layers, excitation of one of these layers often excites the other as well.",
-    "pdfPage": 744,
-    "bid": "ch63-f11"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "Electrical Activity of Gastrointestinal Smooth Muscle",
-    "pdfPage": 744,
-    "id": "ch63-h-electrical-activity-of-gastrointestinal-smooth-muscle",
-    "bid": "ch63-f12"
-   },
-   {
-    "type": "paragraph",
-    "text": "The smooth muscle of the gastrointestinal tract is excited by almost continual slow, intrinsic electrical activity along the membranes of the muscle fibers. This activity has two basic types of electrical waves: (1) _slow waves_ and (2) _spikes,_ both of which are shown in **Figure 63-3**. In addition, the voltage of the resting membrane potential of the gastrointestinal smooth muscle can change to different levels, which can also have important effects in controlling motor activity of the gastrointestinal tract.",
-    "pdfPage": 744,
-    "bid": "ch63-f13"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-63-03",
-    "bid": "ch63-f14"
-   },
-   {
-    "type": "paragraph",
-    "text": "Most gastrointestinal contractions occur rhythmically, and this rhythm is determined mainly by the frequency of so-called “slow waves” of smooth muscle membrane potential. These waves, shown in **Figure 63-3,** are not action potentials. Instead, they are slow, undulating changes in the resting membrane potential. Their intensity usually varies between 5 and 15 millivolts, and their frequency ranges in different parts of the human gastrointestinal tract from 3 to 12/min—about 3 in the body of the stomach, as much as 12 in the duodenum, and about 8 or 9 in the terminal ileum. Therefore, the rhythm of contraction of the body of the stomach, the duodenum, and the ileum is usually about 3/min, about 12/min, and 8 to 9/ min, respectively.",
-    "pdfPage": 744,
-    "lead": "“Slow Waves” Caused by Undulating Changes in Resting Membrane Potential.",
-    "pdfPageEnd": 745,
-    "anchor": "ch63-h-slow-waves-caused-by-undulating-changes-in-resting-membrane-",
-    "bid": "ch63-f15"
-   },
-   {
-    "type": "paragraph",
-    "text": "The precise cause of the slow waves is not completely understood, although they appear to be caused by complex interactions among the smooth muscle cells and specialized cells, called the _interstitial cells of Cajal,_ which are believed to act as _electrical pacemakers_ for smooth muscle cells. These interstitial cells form a network with each other and are interposed between the smooth muscle layers, with synaptic-like contacts to smooth muscle cells. The interstitial cells of Cajal undergo cyclic changes in membrane potential due to unique ion channels that periodically open and produce inward (pacemaker) currents that may generate slow wave activity.",
-    "pdfPage": 745,
-    "bid": "ch63-f16"
-   },
-   {
-    "type": "paragraph",
-    "text": "The slow waves usually do not by themselves cause muscle contraction in most parts of the gastrointestinal tract, _except perhaps in the stomach._ Instead, they mainly excite the appearance of intermittent spike potentials, and the spike potentials in turn actually excite the muscle contraction.",
-    "pdfPage": 745,
-    "bid": "ch63-f17"
-   },
-   {
-    "type": "paragraph",
-    "text": "The spike potentials are true action potentials. They occur automatically when the resting membrane potential of the gastrointestinal smooth muscle becomes more positive than about −40 millivolts (the normal resting membrane potential in the smooth muscle fibers of the gut is between −50 and −60 millivolts). Note in **Figure 63-3** that each time the peaks of the slow waves temporarily become more positive than −40 millivolts, spike potentials appear on these peaks. The higher the slow wave potential rises, the greater the frequency of the spike potentials, usually ranging between 1 and 10 spikes per second. The spike potentials last 10 to 40 times as long in gastrointestinal muscle as the action potentials in large nerve fibers, with each gastrointestinal spike lasting as long as 10 to 20 milliseconds.",
-    "pdfPage": 745,
-    "lead": "Spike Potentials.",
-    "anchor": "ch63-h-spike-potentials",
-    "bid": "ch63-f18"
-   },
-   {
-    "type": "paragraph",
-    "text": "Another important difference between the action potentials of the gastrointestinal smooth muscle and those of nerve fibers is the manner in which they are generated. In nerve fibers, the action potentials are caused almost entirely by rapid entry of sodium ions through sodium channels to the interior of the fibers. In gastrointestinal smooth muscle fibers, the channels responsible for the action potentials are somewhat different; they allow especially large numbers of calcium ions to enter along with smaller numbers of sodium ions and therefore are called _calcium-sodium channels._ These channels are much slower to open and close than are the rapid sodium channels of large nerve fibers. The slowness of opening and closing of the calcium-sodium channels accounts for the long duration of the action potentials. Also, the movement of large amounts of calcium ions to the interior of the muscle fiber during the action potential plays a special role in causing the intestinal muscle fibers to contract, as we discuss shortly.",
-    "pdfPage": 745,
-    "pdfPageEnd": 746,
-    "bid": "ch63-f19"
-   },
-   {
-    "type": "paragraph",
-    "text": "In addition to the slow waves and spike potentials, the baseline voltage level of the smooth muscle resting membrane potential can also change. Under normal conditions, the resting membrane potential averages about −56 millivolts, but multiple factors can change this level. When the potential becomes less negative, which is called _depolarization_ of the membrane, the muscle fibers become more excitable. When the potential becomes more negative, which is called _hyperpolarization,_ the fibers become less excitable.",
-    "pdfPage": 746,
-    "lead": "Changes in Voltage of the Resting Membrane Poten-tial.",
-    "bid": "ch63-f20"
-   },
-   {
-    "type": "paragraph",
-    "text": "Factors that depolarize the membrane—that is, make it more excitable—are (1) _stretching_ of the muscle, (2) stimulation by _acetylcholine_ released from the endings of _parasympathetic nerves,_ and (3) stimulation by several _specific gastrointestinal hormones._",
-    "pdfPage": 746,
-    "bid": "ch63-f21"
-   },
-   {
-    "type": "paragraph",
-    "text": "Important factors that make the membrane potential more negative—that is, that hyperpolarize the membrane and make the muscle fibers less excitable—are (1) the effect of _norepinephrine_ or _epinephrine_ on the fiber membrane and (2) stimulation of the sympathetic nerves that secrete mainly norepinephrine at their endings.",
-    "pdfPage": 746,
-    "bid": "ch63-f22"
-   },
-   {
-    "type": "paragraph",
-    "text": "Smooth muscle contraction occurs in response to entry of calcium ions into the muscle fiber. As explained in Chapter 8, calcium ions act through a calmodulin control mechanism to activate the myosin filaments in the fiber, causing attractive forces to develop between the myosin filaments and the actin filaments, thereby causing the muscle to contract.",
-    "pdfPage": 746,
-    "lead": "Entry of Calcium Ions Causes Smooth Muscle Contrac-tion.",
-    "bid": "ch63-f23"
-   },
-   {
-    "type": "paragraph",
-    "text": "The slow waves do not cause calcium ions to enter the smooth muscle fiber (they only cause entry of sodium ions). Therefore, the slow waves by themselves usually do not cause muscle contraction. Instead, it is during the spike potentials, generated at the peaks of the slow waves, that significant quantities of calcium ions enter the fibers and cause most of the contraction.",
-    "pdfPage": 746,
-    "bid": "ch63-f24"
-   },
-   {
-    "type": "paragraph",
-    "text": "Some smooth muscle of the gastrointestinal tract exhibits _tonic contraction_ as well as, or instead of, rhythmic contractions. Tonic contraction is continuous; it is not associated with the basic electrical rhythm of the slow waves but often lasts several minutes or even hours. The tonic contraction may increase or decrease in intensity but it continues.",
-    "pdfPage": 746,
-    "lead": "Tonic Contraction of Some Gastrointestinal Smooth Muscle.",
-    "anchor": "ch63-h-tonic-contraction-of-some-gastrointestinal-smooth-muscle",
-    "bid": "ch63-f25"
-   },
-   {
-    "type": "paragraph",
-    "text": "Tonic contraction is sometimes caused by continuous repetitive spike potentials—the greater the frequency, the greater the degree of contraction. At other times, tonic contraction is caused by hormones or other factors that bring about continuous partial depolarization of the smooth muscle membrane without causing action potentials. A third cause of tonic contraction is continuous entry of calcium ions into the interior of the cell brought about in ways not associated with changes in membrane potential. The details of these mechanisms are still unclear.",
-    "pdfPage": 746,
-    "bid": "ch63-f26"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "NEURAL CONTROL OF GASTROINTESTINAL FUNCTION— ENTERIC NERVOUS SYSTEM",
-    "pdfPage": 746,
-    "id": "ch63-h-neural-control-of-gastrointestinal-function-enteric-nervous-",
-    "bid": "ch63-f27"
-   },
-   {
-    "type": "paragraph",
-    "text": "The gastrointestinal tract has a nervous system all its own called the _enteric nervous system._ It lies entirely in the wall of the gut, beginning in the esophagus and extending all the way to the anus. The number of neurons in this enteric system is greater than 100 million, more than the number in the entire spinal cord. This highly developed enteric nervous system is especially important in controlling gastrointestinal movements and secretion.",
-    "pdfPage": 746,
-    "bid": "ch63-f28"
-   },
-   {
-    "type": "paragraph",
-    "text": "The enteric nervous system is composed mainly of two plexuses, shown in **Figure 63-4**: (1) an outer plexus lying between the longitudinal and circular muscle layers, called the _myenteric plexus_ or _Auerbach’s plexus;_ and (2) an inner plexus, called the _submucosal plexus_ or _Meissner’s plexus,_ which lies in the submucosa. The nervous connections within and between these two plexuses are also shown in **Figure 63-4.**",
-    "pdfPage": 746,
-    "bid": "ch63-f29"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-63-04",
-    "bid": "ch63-f30"
-   },
-   {
-    "type": "paragraph",
-    "text": "The myenteric plexus controls mainly the gastrointestinal movements, and the submucosal plexus controls mainly gastrointestinal secretion and local blood flow.",
-    "pdfPage": 746,
-    "bid": "ch63-f31"
-   },
-   {
-    "type": "paragraph",
-    "text": "In **Figure 63-4,** note especially the extrinsic sympathetic and parasympathetic fibers that connect to both the myenteric and submucosal plexuses. Although the enteric nervous system can function independently of these extrinsic nerves, stimulation by the parasympathetic and sympathetic systems can greatly enhance or inhibit gastrointestinal functions, as we discuss later.",
-    "pdfPage": 746,
-    "bid": "ch63-f32"
-   },
-   {
-    "type": "paragraph",
-    "text": "Also shown in **Figure 63-4** are sensory nerve endings that originate in the gastrointestinal epithelium or gut wall and send afferent fibers to both plexuses of the enteric system, as well as (1) to the prevertebral ganglia of the sympathetic nervous system, (2) the spinal cord, and (3) in the vagus nerves, all the way to the brain stem. These sensory nerves can elicit local reflexes within the gut wall and still other reflexes that are relayed to the gut from either the prevertebral ganglia or the basal regions of the brain.",
-    "pdfPage": 746,
-    "bid": "ch63-f33"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "DIFFERENCES BETWEEN THE MYENTERIC AND SUBMUCOSAL PLEXUSES",
-    "pdfPage": 747,
-    "id": "ch63-h-differences-between-the-myenteric-and-submucosal-plexuses",
-    "bid": "ch63-f34"
-   },
-   {
-    "type": "paragraph",
-    "text": "The _myenteric plexus_ consists mostly of a linear chain of many interconnecting neurons that extends the entire length of the gastrointestinal tract. A section of this chain is shown in **Figure 63-4**.",
-    "pdfPage": 747,
-    "bid": "ch63-f35"
-   },
-   {
-    "type": "paragraph",
-    "text": "Because the myenteric plexus extends all the way along the intestinal wall and lies between the longitudinal and circular layers of intestinal smooth muscle, it is concerned mainly with controlling muscle activity along the length of the gut. When this plexus is stimulated, its principal effects are as follows: (1) increased tonic contraction, or “tone,” of the gut wall; (2) increased intensity of the rhythmic contractions; (3) slightly increased rate of the rhythm of contraction; and (4) increased velocity of conduction of excitatory waves along the gut wall, causing more rapid movement of the gut peristaltic waves.",
-    "pdfPage": 747,
-    "bid": "ch63-f36"
-   },
-   {
-    "type": "paragraph",
-    "text": "The _myenteric plexus_ should not be considered entirely excitatory because some of its neurons are _inhibitory;_ their fiber endings secrete an inhibitory transmitter, possibly _vasoactive intestinal polypeptide_ or some other inhibitory peptide. The resulting inhibitory signals are especially useful for inhibiting some of the intestinal sphincter muscles that impede movement of food along successive segments of the gastrointestinal tract, such as the _pyloric sphincter,_ which controls emptying of the stomach into the duodenum, and the _sphincter of the ileocecal valve,_ which controls emptying from the small intestine into the cecum.",
-    "pdfPage": 747,
-    "bid": "ch63-f37"
-   },
-   {
-    "type": "paragraph",
-    "text": "The _submucosal plexus,_ in contrast to the myenteric plexus, is mainly concerned with controlling function in the inner wall of each minute segment of the intestine. For example, many sensory signals originate from the gastrointestinal epithelium and are then integrated in the submucosal plexus to help control local _intestinal secretion,_ local _absorption,_ and local _contraction of the submucosal muscle_ that causes various degrees of infolding of the gastrointestinal mucosa.",
-    "pdfPage": 747,
-    "bid": "ch63-f38"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "TYPES OF NEUROTRANSMITTERS SECRETED BY ENTERIC NEURONS",
-    "pdfPage": 747,
-    "id": "ch63-h-types-of-neurotransmitters-secreted-by-enteric-neurons",
-    "bid": "ch63-f39"
-   },
-   {
-    "type": "paragraph",
-    "text": "Researchers have identified more than 25 potential neurotransmitter substances that are released by the nerve endings of different types of enteric neurons, including the following: (1) _acetylcholine,_ (2) _norepinephrine_, (3) _adenosine triphosphate,_ (4) _serotonin,_ (5) _dopamine,_ (6) _cholecystokinin,_ (7) _substance P,_ (8) _vasoactive intestinal polypeptide,_ (9) _somatostatin,_ (10) _leu-enkephalin,_ (11) _met-enkephalin,_ (12) _bombesin_, (13) neuropeptide Y, and (14) nitric oxide. The specific functions of many of these substances are not known well enough to justify discussion here other than to point out the following characteristics.",
-    "pdfPage": 747,
-    "bid": "ch63-f40"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Acetylcholine_ most often excites gastrointestinal activity. _Norepinephrine_ almost always inhibits gastrointestinal activity, as does _epinephrine,_ which reaches the gastrointestinal tract mainly via the blood after it is secreted by the adrenal medullae into the circulation. The other aforementioned transmitter substances are a mixture of excitatory and inhibitory agents, some of which we will discuss in Chapter 64.",
-    "pdfPage": 747,
-    "bid": "ch63-f41"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "AUTONOMIC CONTROL OF THE GASTROINTESTINAL TRACT",
-    "pdfPage": 747,
-    "id": "ch63-h-autonomic-control-of-the-gastrointestinal-tract",
-    "bid": "ch63-f42"
-   },
-   {
-    "type": "paragraph",
-    "text": "The parasympathetic supply to the gut is divided into _cranial_ and _sacral divisions,_ which were discussed in Chapter 61.",
-    "pdfPage": 747,
-    "lead": "Parasympathetic Stimulation Increases Activity of the Enteric Nervous System.",
-    "anchor": "ch63-h-parasympathetic-stimulation-increases-activity-of-the-enteri",
-    "bid": "ch63-f43"
-   },
-   {
-    "type": "paragraph",
-    "text": "Except for a few parasympathetic fibers to the mouth and pharyngeal regions of the alimentary tract, the _cranial_",
-    "pdfPage": 747,
-    "bid": "ch63-f44"
-   },
-   {
-    "type": "paragraph",
-    "text": "_parasympathetic_ nerve fibers are almost entirely in the _vagus nerves._ These fibers provide extensive innervation to the esophagus, stomach, and pancreas and somewhat less to the intestines down through the first half of the large intestine.",
-    "pdfPage": 748,
-    "bid": "ch63-f45"
-   },
-   {
-    "type": "paragraph",
-    "text": "The _sacral parasympathetics_ originate in the second, third, and fourth sacral segments of the spinal cord and pass through the _pelvic nerves_ to the distal half of the large intestine and all the way to the anus. The sigmoidal, rectal, and anal regions are considerably better supplied with parasympathetic fibers than are the other intestinal areas. These fibers function especially to execute the defecation reflexes, discussed in Chapter 64.",
-    "pdfPage": 748,
-    "bid": "ch63-f46"
-   },
-   {
-    "type": "paragraph",
-    "text": "The _postganglionic neurons_ of the gastrointestinal parasympathetic system are located mainly in the myenteric and submucosal plexuses. Stimulation of these parasympathetic nerves generally increases activity of the entire enteric nervous system, which in turn enhances activity of most gastrointestinal functions.",
-    "pdfPage": 748,
-    "bid": "ch63-f47"
-   },
-   {
-    "type": "paragraph",
-    "text": "The sympathetic fibers to the gastrointestinal tract originate in the spinal cord between segments T5 and L2. Most of the preganglionic fibers that innervate the gut, after leaving the cord, enter the _sympathetic chains_ that lie lateral to the spinal column, and many of these fibers then pass on through the chains to outlying ganglia such as to the _celiac ganglion_ and various _mesenteric ganglia_. Most of the _postganglionic sympathetic neuron bodies_ are in these ganglia, and postganglionic fibers then spread through postganglionic sympathetic nerves to all parts of the gut. The sympathetics innervate essentially all of the gastrointestinal tract, rather than being more extensive nearest the oral cavity and anus, as is true of the parasympathetics. The sympathetic nerve endings secrete mainly _norepinephrine._",
-    "pdfPage": 748,
-    "lead": "Sympathetic Stimulation Usually Inhibits Gastroin-testinal Tract Activity.",
-    "bid": "ch63-f48"
-   },
-   {
-    "type": "paragraph",
-    "text": "In general, stimulation of the sympathetic nervous system _inhibits_ activity of the gastrointestinal tract, causing many effects opposite to those of the parasympathetic system. It exerts its effects in two ways: (1) to a slight extent by direct effect of secreted norepinephrine to inhibit intestinal tract smooth muscle (except the mucosal muscle, which it excites) and (2) to a major extent by an inhibitory effect of norepinephrine on the neurons of the entire enteric nervous system.",
-    "pdfPage": 748,
-    "bid": "ch63-f49"
-   },
-   {
-    "type": "paragraph",
-    "text": "Strong stimulation of the sympathetic system can inhibit motor movements of the gut so greatly that this can literally block movement of food through the gastrointestinal tract.",
-    "pdfPage": 748,
-    "bid": "ch63-f50"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Afferent Sensory Nerve Fibers From the Gut",
-    "pdfPage": 748,
-    "id": "ch63-h-afferent-sensory-nerve-fibers-from-the-gut",
-    "bid": "ch63-f51"
-   },
-   {
-    "type": "paragraph",
-    "text": "Many afferent sensory nerve fibers innervate the gut. Some of the nerve fibers have their cell bodies in the enteric nervous system, and some have them in the dorsal root ganglia of the spinal cord. These sensory nerves can be stimulated by (1) irritation of the gut mucosa,",
-    "pdfPage": 748,
-    "bid": "ch63-f52"
-   },
-   {
-    "type": "paragraph",
-    "text": "(2) excessive gut distention, or (3) the presence of specific chemical substances in the gut. Signals transmitted through the fibers can then cause _excitation_ or, under other conditions, _inhibition_ of intestinal movements or intestinal secretion.",
-    "pdfPage": 748,
-    "bid": "ch63-f53"
-   },
-   {
-    "type": "paragraph",
-    "text": "In addition, other sensory signals from the gut go all the way to multiple areas of the spinal cord and even to the brain stem. For example, 80% of the nerve fibers in the vagus nerves are afferent rather than efferent. These afferent fibers transmit sensory signals from the gastrointestinal tract into the brain medulla which, in turn, initiates vagal reflex signals that return to the gastrointestinal tract to control many of its functions.",
-    "pdfPage": 748,
-    "bid": "ch63-f54"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Gastrointestinal Reflexes",
-    "pdfPage": 748,
-    "id": "ch63-h-gastrointestinal-reflexes",
-    "bid": "ch63-f55"
-   },
-   {
-    "type": "paragraph",
-    "text": "The anatomical arrangement of the enteric nervous system and its connections with the sympathetic and parasympathetic systems support three types of gastrointestinal reflexes that are essential to gastrointestinal control. 1. \u0007_Reflexes that are integrated entirely within the gut wall enteric nervous system._ These reflexes include, for example, those that control much gastrointestinal secretion, peristalsis, mixing contractions, local inhibitory effects, and so forth. 2. \u0007_Reflexes from the gut to the prevertebral sympathetic ganglia and then back to the gastrointestinal tract._ These reflexes transmit signals long distances to other areas of the gastrointestinal tract, such as signals from the stomach to cause evacuation of the colon (the _gastrocolic reflex_), signals from the colon and small intestine to inhibit stomach motility and stomach secretion (the _enterogastric reflexes_), and reflexes from the colon to inhibit emptying of ileal contents into the colon (the _colonoileal reflex_). 3. \u0007_Reflexes from the gut to the spinal cord or brain stem and then back to the gastrointestinal tract._ These reflexes include especially the following: (1) reflexes from the stomach and duodenum to the brain stem and back to the stomach—via the vagus nerves— to control gastric motor and secretory activity; (2) pain reflexes that cause general inhibition of the entire gastrointestinal tract; and (3) defecation reflexes that travel from the colon and rectum to the spinal cord and back again to produce the powerful colonic, rectal, and abdominal contractions required for defecation (the _defecation reflexes_).",
-    "pdfPage": 748,
-    "bid": "ch63-f56"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "HORMONAL CONTROL OF GASTROINTESTINAL MOTILITY",
-    "pdfPage": 748,
-    "id": "ch63-h-hormonal-control-of-gastrointestinal-motility",
-    "bid": "ch63-f57"
-   },
-   {
-    "type": "paragraph",
-    "text": "The gastrointestinal hormones are released into the portal circulation and exert physiological actions on target cells with specific receptors for the hormone. The effects of the hormones persist even after all nervous connections between the site of release and the site of action have been severed. **Table 63-1** outlines the actions of each gastrointestinal hormone, as well as the stimuli for secretion and sites at which secretion takes place.",
-    "pdfPage": 748,
-    "pdfPageEnd": 749,
-    "bid": "ch63-f58"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-tab-63-01",
-    "bid": "ch63-f59"
-   },
-   {
-    "type": "paragraph",
-    "text": "In Chapter 65, we discuss the extreme importance of several hormones for controlling gastrointestinal secretion. Most of these same hormones also affect motility in some parts of the gastrointestinal tract. Although the motility effects are usually less important than the secretory effects of the hormones, some of the more important motility effects are described in the following paragraphs.",
-    "pdfPage": 749,
-    "bid": "ch63-f60"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Gastrin_ is secreted by the “G” cells of the _antrum of the stomach_ in response to stimuli associated with ingestion of a meal, such as distention of the stomach, the products of proteins, and _gastrin-releasing peptide,_ which is released by the nerves of the gastric mucosa during vagal stimulation. The primary actions of gastrin are (1) _stimulation of gastric acid secretion_ and (2) _stimulation of growth of the gastric mucosa._",
-    "pdfPage": 749,
-    "bid": "ch63-f61"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Cholecystokinin_ (CCK) is secreted by “I” cells in the _mucosa of the duodenum and jejunum_ mainly in response to digestive products of fat, fatty acids, and monoglycerides in the intestinal contents. This hormone strongly contracts the gallbladder, expelling bile into the small intestine, where the bile, in turn, plays important roles in emulsifying fatty substances and allowing them to be digested and absorbed. CCK also inhibits stomach contraction moderately. Therefore, at the same time that this hormone causes emptying of the gallbladder, it also slows the emptying of food from the stomach to give adequate time for digestion of the fats in the upper intestinal tract.",
-    "pdfPage": 749,
-    "bid": "ch63-f62"
-   },
-   {
-    "type": "paragraph",
-    "text": "CCK also inhibits appetite to prevent overeating during meals by stimulating sensory afferent nerve fibers in the duodenum; these fibers, in turn, send signals by way of the vagus nerve to inhibit feeding centers in the brain as discussed in Chapter 72.",
-    "pdfPage": 749,
-    "bid": "ch63-f63"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Secretin,_ the first gastrointestinal hormone discovered, is secreted by the “S” cells in the _mucosa of the duodenum_ in response to acidic gastric juice emptying into the duodenum from the pylorus of the stomach. Secretin has a mild effect on motility of the gastrointestinal tract and acts to promote pancreatic secretion of bicarbonate, which in turn helps to neutralize acid in the small intestine.",
-    "pdfPage": 749,
-    "bid": "ch63-f64"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Glucose-dependent insulinotropic peptide (also called gastric inhibitory peptide_ [GIP]) is secreted by the _mucosa of the upper small intestine,_ mainly in response to fatty acids and amino acids but to a lesser extent in response to carbohydrate. It has a mild effect in decreasing motor activity of the stomach and therefore slows emptying of gastric contents into the duodenum when the upper small intestine is already overloaded with food products. Glucose-dependent insulinotropic peptide, at blood levels even lower than those needed to inhibit gastric motility, also stimulates insulin secretion.",
-    "pdfPage": 749,
-    "bid": "ch63-f65"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Motilin_ is secreted by the stomach and _upper duodenum_ during fasting, and the only known function of this hormone is to _increase gastrointestinal motility_. Motilin is released cyclically and stimulates waves of gastrointestinal motility called _interdigestive myoelectric complexes_ that move through the stomach and small intestine every",
-    "pdfPage": 749,
-    "bid": "ch63-f66"
-   },
-   {
-    "type": "paragraph",
-    "text": "90 minutes in a person who has fasted. Motilin secretion is inhibited after ingestion of food by mechanisms that are not fully understood.",
-    "pdfPage": 750,
-    "bid": "ch63-f67"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "FUNCTIONAL MOVEMENTS IN THE GASTROINTESTINAL TRACT",
-    "pdfPage": 750,
-    "id": "ch63-h-functional-movements-in-the-gastrointestinal-tract",
-    "bid": "ch63-f68"
-   },
-   {
-    "type": "paragraph",
-    "text": "Two types of movements occur in the gastrointestinal tract: (1) _propulsive movements,_ which cause food to move forward along the tract at an appropriate rate to accommodate digestion and absorption, and (2) _mixing movements_, which keep the intestinal contents thoroughly mixed at all times.",
-    "pdfPage": 750,
-    "bid": "ch63-f69"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "PROPULSIVE MOVEMENTS—PERISTALSIS",
-    "pdfPage": 750,
-    "id": "ch63-h-propulsive-movements-peristalsis",
-    "bid": "ch63-f70"
-   },
-   {
-    "type": "paragraph",
-    "text": "The basic propulsive movement of the gastrointestinal tract is _peristalsis,_ which is illustrated in **Figure 63-5**_A_. A contractile ring appears around the gut and then moves forward; this mechanism is analogous to putting one’s fingers around a thin distended tube, then constricting the fingers and sliding them forward along the tube. Any material in front of the contractile ring is moved forward.",
-    "pdfPage": 750,
-    "bid": "ch63-f71"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-63-05",
-    "bid": "ch63-f72"
-   },
-   {
-    "type": "paragraph",
-    "text": "Peristalsis is an inherent property of many syncytial smooth muscle tubes; stimulation at any point in the gut can cause a contractile ring to appear in the circular muscle, and this ring then spreads along the gut tube. (Peristalsis also occurs in the bile ducts, glandular ducts, ureters, and many other smooth muscle tubes of the body.)",
-    "pdfPage": 750,
-    "bid": "ch63-f73"
-   },
-   {
-    "type": "paragraph",
-    "text": "The usual stimulus for intestinal peristalsis is _distention of the gut._ That is, if a large amount of food collects at any point in the gut, stretching of the gut wall stimulates the enteric nervous system to contract the gut wall 2 to 3 centimeters behind this point, and a contractile ring appears that initiates a peristaltic movement. Other stimuli that can initiate peristalsis include chemical or physical irritation of the epithelial lining in the gut. Also, strong parasympathetic nervous signals to the gut will elicit strong peristalsis.",
-    "pdfPage": 750,
-    "bid": "ch63-f74"
-   },
-   {
-    "type": "paragraph",
-    "text": "Peristalsis occurs only weakly or not at all in any portion of the gastrointestinal tract that has congenital absence of the myenteric plexus. Also, it is greatly depressed or completely blocked in the entire gut when a person is treated with atropine to paralyze the cholinergic nerve endings of the myenteric plexus. Therefore, _effectual_ peristalsis requires an active myenteric plexus.",
-    "pdfPage": 750,
-    "lead": "Function of the Myenteric Plexus in Peristalsis.",
-    "anchor": "ch63-h-function-of-the-myenteric-plexus-in-peristalsis",
-    "bid": "ch63-f75"
-   },
-   {
-    "type": "paragraph",
-    "text": "Peristalsis, theoretically, can occur in either direction from a stimulated point, but it normally dies out rapidly in the orad (toward the mouth) direction while continuing for a considerable distance toward the anus. The exact cause of this directional transmission of peristalsis is uncertain, although it probably results mainly from the fact that the myenteric plexus is “polarized” in the anal direction, which can be explained as follows.",
-    "pdfPage": 750,
-    "lead": "Peristaltic Waves Move Toward the Anus With Down-stream Receptive Relaxation—“Law of the Gut.”",
-    "bid": "ch63-f76"
-   },
-   {
-    "type": "paragraph",
-    "text": "When a segment of the intestinal tract is excited by distention and thereby initiates peristalsis, the contractile ring causing the peristalsis normally begins on the orad side of the distended segment and moves toward the distended segment, pushing the intestinal contents in the anal direction for 5 to 10 centimeters before dying out (Video 63-1). At the same time, the gut sometimes relaxes several centimeters downstream toward the anus, which is called “receptive relaxation,” thus allowing the food to be propelled more easily toward the anus than toward the mouth.",
-    "pdfPage": 750,
-    "bid": "ch63-f77"
-   },
-   {
-    "type": "paragraph",
-    "text": "This complex pattern does not occur in the absence of the myenteric plexus. Therefore, the complex is called the _myenteric reflex_ or the _peristaltic reflex._ The peristaltic reflex plus the anal direction of movement of the peristalsis is called the “law of the gut.”",
-    "pdfPage": 750,
-    "bid": "ch63-f78"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "SEGMENTATION CONTRACTIONS— MIXING MOVEMENTS",
-    "pdfPage": 750,
-    "id": "ch63-h-segmentation-contractions-mixing-movements",
-    "bid": "ch63-f79"
-   },
-   {
-    "type": "paragraph",
-    "text": "Mixing movements differ in different parts of the alimentary tract. In some areas, the peristaltic contractions cause most of the mixing. This is especially true when forward progression of the intestinal contents is blocked by a sphincter so that a peristaltic wave can then only churn the intestinal contents, rather than propelling them forward. At other times, _local intermittent segmentation contractions_ occur every few centimeters in the gut wall (see **Figure 63-5**_B_**)**. These constrictions usually last only 5 to 30 seconds; new constrictions then occur at other points in the gut, thus “chopping” and “shearing” the contents first here and then there. These peristaltic and constrictive movements are modified in different parts of the gastrointestinal tract for proper propulsion and mixing, as discussed for each portion of the tract in Chapter 64.",
-    "pdfPage": 750,
-    "pdfPageEnd": 751,
-    "bid": "ch63-f80"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "GASTROINTESTINAL BLOOD FLOW— SPLANCHNIC CIRCULATION",
-    "pdfPage": 751,
-    "id": "ch63-h-gastrointestinal-blood-flow-splanchnic-circulation",
-    "bid": "ch63-f81"
-   },
-   {
-    "type": "paragraph",
-    "text": "The blood vessels of the gastrointestinal system are part of a more extensive system called the _splanchnic circulation,_ shown in **Figure 63-6**. It includes the blood flow through the gut plus blood flows through the spleen, pancreas, and liver. The design of this system is such that all the blood that courses through the gut, spleen, and pancreas then flows immediately into the liver by way of the _portal vein._ In the liver, the blood passes through millions of minute _liver sinusoids_ and finally leaves the liver via _hepatic veins_ that empty into the vena cava of the general circulation. This flow of blood through the liver, before it empties into the vena cava, allows the _reticuloendothelial cells_ that line the liver sinusoids to remove bacteria and other particulate matter that might enter the blood from the gastrointestinal tract, thus preventing direct transport of potentially harmful agents into the remainder of the body.",
-    "pdfPage": 751,
-    "bid": "ch63-f82"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-63-06",
-    "bid": "ch63-f83"
-   },
-   {
-    "type": "paragraph",
-    "text": "The _nonfat_, _water-soluble nutrients_ absorbed from the gut (e.g., carbohydrates and proteins) are transported in the portal venous blood to the same liver sinusoids. Here, both the reticuloendothelial cells and the principal parenchymal cells of the liver, the _hepatic cells,_ absorb and store temporarily from 50% to 75% of the nutrients. Also, much chemical intermediary processing of these nutrients occurs in the liver cells. These nutritional functions of the liver are discussed in Chapters 68 through 72. Almost all of the _fats_ absorbed from the intestinal tract _are not carried in the portal blood_ but instead are absorbed into the intestinal lymphatics and then conducted to the systemic circulating blood by way of the _thoracic duct,_ bypassing the liver.",
-    "pdfPage": 751,
-    "bid": "ch63-f84"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "ANATOMY OF THE GASTROINTESTINAL BLOOD SUPPLY",
-    "pdfPage": 751,
-    "id": "ch63-h-anatomy-of-the-gastrointestinal-blood-supply",
-    "bid": "ch63-f85"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 63-7** shows the general features of the arterial blood supply to the gut, including the superior mesenteric and inferior mesenteric arteries supplying the walls of the small and large intestines via an arching arterial system. Not shown in the figure is the celiac artery, which provides a similar blood supply to the stomach.",
-    "pdfPage": 751,
-    "bid": "ch63-f86"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-63-07",
-    "bid": "ch63-f87"
-   },
-   {
-    "type": "paragraph",
-    "text": "On entering the wall of the gut, the arteries branch and send smaller arteries circling in both directions around the gut, with the tips of these arteries meeting on the side of the gut wall opposite the mesenteric attachment. From the circling arteries, still much smaller arteries penetrate into the intestinal wall and spread (1) along the muscle bundles, (2) into the intestinal villi, and (3) into submucosal vessels beneath the epithelium to serve the secretory and absorptive functions of the gut.",
-    "pdfPage": 751,
-    "bid": "ch63-f88"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 63-8** shows the special organization of the blood flow through an intestinal villus, including a small arteriole and venule that interconnect with a system of multiple looping capillaries. The walls of the arterioles are highly muscular and highly active in controlling villus blood flow.",
-    "pdfPage": 751,
-    "bid": "ch63-f89"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-63-08",
-    "bid": "ch63-f90"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "EFFECT OF GUT ACTIVITY AND METABOLIC FACTORS ON GASTROINTESTINAL BLOOD FLOW",
-    "pdfPage": 751,
-    "id": "ch63-h-effect-of-gut-activity-and-metabolic-factors-on-gastrointest",
-    "bid": "ch63-f91"
-   },
-   {
-    "type": "paragraph",
-    "text": "Under normal conditions, the blood flow in each area of the gastrointestinal tract, as well as in each layer of the gut wall, is directly related to the level of local activity. For example, during active absorption of nutrients, blood flow in the villi and adjacent regions of the submucosa increases as much as eightfold. Likewise, blood flow in the muscle layers of the intestinal wall increases with increased motor activity in the gut. After a meal, the motor activity, secretory activity, and absorptive activity all increase; likewise, the blood flow increases greatly but then decreases back to the resting level over another 2 to 4 hours.",
-    "pdfPage": 751,
-    "bid": "ch63-f92"
-   },
-   {
-    "type": "paragraph",
-    "text": "Although the precise causes of the increased blood flow during increased gastrointestinal activity are still unclear, some facts are known.",
-    "pdfPage": 751,
-    "lead": "Mechanisms of Increased Blood Flow During Gastro-intestinal Activity.",
-    "bid": "ch63-f93"
-   },
-   {
-    "type": "paragraph",
-    "text": "First, several vasodilator substances are released from the mucosa of the intestinal tract during the digestive process. Most of these substances are peptide hormones, including _cholecystokinin, vasoactive intestinal peptide, gastrin,_ and _secretin._ These same hormones control specific motor and secretory activities of the gut, as discussed in Chapters 64 and 65.",
-    "pdfPage": 752,
-    "bid": "ch63-f94"
-   },
-   {
-    "type": "paragraph",
-    "text": "Second, some of the gastrointestinal glands also release into the gut wall two kinins, _kallidin_ and _bradykinin,_ at the same time that they secrete other substances into the lumen. These kinins are powerful vasodilators that are believed to cause much of the increased mucosal vasodilation that occurs along with secretion.",
-    "pdfPage": 752,
-    "bid": "ch63-f95"
-   },
-   {
-    "type": "paragraph",
-    "text": "Third, _decreased oxygen concentration_ in the gut wall can increase intestinal blood flow at least 50% to 100%; therefore, the increased mucosal and gut wall metabolic rate during gut activity probably lowers the oxygen concentration enough to cause much of the vasodilation. The decrease in oxygen can also lead to as much as a fourfold increase of _adenosine,_ a well-known vasodilator that could be responsible for much of the increased flow.",
-    "pdfPage": 752,
-    "bid": "ch63-f96"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, the increased blood flow during increased gastrointestinal activity is probably a combination of many of the aforementioned factors plus still others yet undiscovered.",
-    "pdfPage": 752,
-    "bid": "ch63-f97"
-   },
-   {
-    "type": "paragraph",
-    "text": "Note in **Figure 63-8** that the arterial flow into the villus and the venous flow out of the villus are in directions opposite to each other and that the vessels lie in close apposition to each other. Because of this vascular arrangement, much of the blood oxygen diffuses out of the arterioles directly into the adjacent venules without ever being carried in the blood to the tips of the villi. As much as 80% of the oxygen may take this short-circuit route and is therefore not available for local metabolic functions of the villi. This type of countercurrent mechanism in the villi is analogous to the countercurrent mechanism in the vasa recta of the kidney medulla, which was discussed in Chapter 29.",
-    "pdfPage": 752,
-    "lead": "“Countercurrent” Blood Flow in the Villi.",
-    "anchor": "ch63-h-countercurrent-blood-flow-in-the-villi",
-    "bid": "ch63-f98"
-   },
-   {
-    "type": "paragraph",
-    "text": "Under normal conditions, this shunting of oxygen from the arterioles to the venules is not harmful to the villi, but in disease conditions in which blood flow to the gut becomes greatly curtailed, such as in circulatory shock, the oxygen deficit in the tips of the villi can become so great that the villus tip or even the whole villus undergoes ischemic death and disintegrates. For this reason and other reasons, in many gastrointestinal diseases the villi become seriously blunted, leading to greatly diminished intestinal absorptive capacity.",
-    "pdfPage": 752,
-    "pdfPageEnd": 753,
-    "bid": "ch63-f99"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "NERVOUS CONTROL OF GASTROINTESTINAL BLOOD FLOW",
-    "pdfPage": 753,
-    "id": "ch63-h-nervous-control-of-gastrointestinal-blood-flow",
-    "bid": "ch63-f100"
-   },
-   {
-    "type": "paragraph",
-    "text": "Stimulation of the parasympathetic nerves going to the _stomach_ and _lower colon_ increases local blood flow at the same time that it increases glandular secretion. This increased flow probably results secondarily from the increased glandular activity, not as a direct effect of the nervous stimulation.",
-    "pdfPage": 753,
-    "bid": "ch63-f101"
-   },
-   {
-    "type": "paragraph",
-    "text": "Sympathetic stimulation, by contrast, has a direct effect on essentially all the gastrointestinal tract to cause intense vasoconstriction of the arterioles and greatly decreased blood flow. After a few minutes of this vasoconstriction, the flow often returns to near normal by means of a mechanism called “autoregulatory escape.” That is, the local metabolic vasodilator mechanisms that are elicited by ischemia override the sympathetic vasoconstriction, returning toward normal the necessary nutrient blood flow to the gastrointestinal glands and muscle.",
-    "pdfPage": 753,
-    "bid": "ch63-f102"
-   },
-   {
-    "type": "paragraph",
-    "text": "A major value of sympathetic vasoconstriction in the gut is that it allows shutoff of gastrointestinal and other splanchnic blood flow for short periods during heavy exercise when the skeletal muscle and heart need increased flow. Also, in circulatory shock, when all the body’s vital tissues are in danger of cellular death for lack of blood flow—especially the brain and the heart— sympathetic stimulation can decrease splanchnic blood flow to very little for many hours.",
-    "pdfPage": 753,
-    "lead": "Importance of Nervous Depression of Gastrointesti-nal Blood Flow When Other Parts of the Body Need Extra Blood Flow.",
-    "bid": "ch63-f103"
-   },
-   {
-    "type": "paragraph",
-    "text": "Sympathetic stimulation also causes strong vasoconstriction of the large-volume _intestinal_ and _mesenteric veins._ This vasoconstriction decreases the volume of these veins, thereby displacing large amounts of blood into other parts of the circulation. In persons experiencing hemorrhagic shock or other states of low blood volume, this mechanism can provide as much as 200 to 400 ml of extra blood to sustain the general circulation.",
-    "pdfPage": 753,
-    "bid": "ch63-f104"
+    "bid": "ch63-o92"
    }
   ]
  },
  "glossary": [
   {
-   "id": "ch63-t-gap-junction",
-   "termUz": "gap junction",
-   "original": null,
-   "contextUz": "Dasta içidagi tolalar köp sonli gap junction lar bilan boğlangan.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch63-t-enteral-nerv-tizimi",
+   "termUz": "enteral nerv tizimi",
+   "original": "enteric nervous system",
+   "contextUz": "Içak devoridagi mustaqil neyronlar tarmoği."
+  },
+  {
+   "id": "ch63-t-mienterik-c-igal",
+   "termUz": "mienterik çigal",
+   "original": "myenteric (Auerbach’s) plexus",
+   "contextUz": "Ikki muşak qavati orasidagi, harakatni boşqaruvçi çigal."
+  },
+  {
+   "id": "ch63-t-s-illiq-osti-c-igali",
+   "termUz": "şilliq osti çigali",
+   "original": "submucosal (Meissner’s) plexus",
+   "contextUz": "Sekretsiya, söriliş va qon oqimini boşqaruvçi çigal."
+  },
+  {
+   "id": "ch63-t-sekin-to-lqin",
+   "termUz": "sekin tölqin",
+   "original": "slow wave",
+   "contextUz": "Silliq muşak membranasi potensialining ritmik, sekin tebranişi."
+  },
+  {
+   "id": "ch63-t-spayk-potensial",
+   "termUz": "spayk potensial",
+   "original": "spike potential",
+   "contextUz": "Sekin tölqin çöqqisida paydo böladigan haqiqiy harakat potensiali."
+  },
+  {
+   "id": "ch63-t-kaxal-interstitsial-hujayrasi",
+   "termUz": "Kaxal interstitsial hujayrasi",
+   "original": "interstitial cell of Cajal",
+   "contextUz": "Sekin tölqinlarni hosil qiluvçi peysmeyker hujayra."
   },
   {
    "id": "ch63-t-sinsitiy",
    "termUz": "sinsitiy",
-   "original": null,
-   "contextUz": "Dastalar köp joyda qöşilib ketgani uçun har bir qavat sinsitiy kabi işlaydi.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-sekin-tolqinlar",
-   "termUz": "Sekin tölqinlar",
-   "original": null,
-   "contextUz": "Sekin tölqinlar:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-cajal-interstitsial-hujayralari",
-   "termUz": "Cajal interstitsial hujayralari",
-   "original": "ICC",
-   "contextUz": "Kelib çiqişi: Cajal interstitsial hujayralari (ICC) yurgizuvçi vazifasini bajaradi.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-spayk-potensiallari",
-   "termUz": "Spayk potensiallari",
-   "original": null,
-   "contextUz": "Spayk potensiallari:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-kalsiy-natriy-kanallari",
-   "termUz": "kalsiy-natriy kanallari",
-   "original": null,
-   "contextUz": "Mexanizm: sekin oçilib-yopiladigan kalsiy-natriy kanallari.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-tinchlik-potensiali-darajasi",
-   "termUz": "Tinçlik potensiali darajasi",
-   "original": "o‘rtacha taxminan −56 mV",
-   "contextUz": "Tinçlik potensiali darajasi (örtaça taxminan −56 mV):",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-depolyarizatsiya",
-   "termUz": "Depolyarizatsiya",
-   "original": "qo‘zg‘aluvchanlik oshadi",
-   "contextUz": "Depolyarizatsiya (qözğaluvçanlik oşadi): Çöziliş.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-giperpolyarizatsiya",
-   "termUz": "Giperpolyarizatsiya",
-   "original": "qo‘zg‘aluvchanlik kamayadi",
-   "contextUz": "Giperpolyarizatsiya (qözğaluvçanlik kamayadi): Norepinefrin yoki epinefrin.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-ca-va-qisqarish",
-   "termUz": "Ca²⁺ va qisqariş",
-   "original": null,
-   "contextUz": "Ca²⁺ va qisqariş:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-tonik-qisqarish",
-   "termUz": "Tonik qisqariş",
-   "original": null,
-   "contextUz": "Tonik qisqariş:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-myenterik-auerbach-chigali",
-   "termUz": "Myenterik (Auerbaç) çigali",
-   "original": null,
-   "contextUz": "Myenterik (Auerbaç) çigali uzunasiga va aylana muşak orasida.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-submukozal-meissner-chigali",
-   "termUz": "Submukozal (Meissner) çigali",
-   "original": null,
-   "contextUz": "Submukozal (Meissner) çigali asosan sekretsiya, söriliş va mahalliy qon oqimini boşqaradi.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-mediatorlar",
-   "termUz": "Mediatorlar",
-   "original": "25 dan ortiq",
-   "contextUz": "Mediatorlar (25 dan ortiq): ACh, NE, ATP, serotonin, dopamin, CCK, P moddasi, VIP, somatostatin, leu- va met-enkefalin, bombezin, NPY, NO.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-parasimpatik",
-   "termUz": "Parasimpatik",
-   "original": null,
-   "contextUz": "Parasimpatik enterik tizimni faollaştiradi:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-kranial-qismi",
-   "termUz": "Kranial qismi",
-   "original": null,
-   "contextUz": "Kranial qismi deyarli butunlay vagus orqali.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-sakral-qismi",
-   "termUz": "Sakral qismi",
-   "original": null,
-   "contextUz": "Sakral qismi S2–S4 dan tos nervlari orqali yöğon içakning distal yarmi va anusgaça boradi.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-simpatik",
-   "termUz": "Simpatik",
-   "original": null,
-   "contextUz": "Simpatik odatda tormozlaydi:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-afferent-tolalar",
-   "termUz": "Afferent tolalar",
-   "original": null,
-   "contextUz": "Afferent tolalar:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-faqat-enterik-tizim-ichida",
-   "termUz": "Faqat enterik tizim içida",
-   "original": null,
-   "contextUz": "Faqat enterik tizim içida: sekretsiya, peristaltika, aralaştiruvçi qisqarişlar, mahalliy tormozlaniş.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-prevertebral-simpatik-ganglionlar-orqali",
-   "termUz": "Prevertebral simpatik ganglionlar orqali",
-   "original": null,
-   "contextUz": "Prevertebral simpatik ganglionlar orqali: Gastrokolik refleks: oşqozon yöğon içakni böşatadi.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-orqa-miya-yoki-miya-ustuni-orqali",
-   "termUz": "Orqa miya yoki miya ustuni orqali",
-   "original": null,
-   "contextUz": "Orqa miya yoki miya ustuni orqali: Oşqozon va ön ikki barmoqli içakdan vagus orqali oşqozonni boşqariş.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-gastrin",
-   "termUz": "Gastrin",
-   "original": null,
-   "contextUz": "Gormon Ajraliş stimuli Qayerda Ta’siri Gastrin Oqsil, çöziliş, nerv (kislota tormozlaydi) Antrum, ön ikki barmoqli, oç içak G hujayralari Oşqozon kislotasi, şilliq qavat ösişi CCK Oqsil, yoğ, kislota Ön ikki barmoqli, oç, yonboş içak I hujayralari Me’da osti bezi fermentlari va HCO₃⁻, öt pufagi qisqarişi, ekzokrin bez ösişi; oşqozon böşaşini tormozlaydi Sekretin",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-cck",
-   "termUz": "CCK",
-   "original": null,
-   "contextUz": "Gormon Ajraliş stimuli Qayerda Ta’siri Gastrin Oqsil, çöziliş, nerv (kislota tormozlaydi) Antrum, ön ikki barmoqli, oç içak G hujayralari Oşqozon kislotasi, şilliq qavat ösişi CCK Oqsil, yoğ, kislota Ön ikki barmoqli, oç, yonboş içak I hujayralari Me’da osti bezi fermentlari va HCO₃⁻, öt pufagi qisqarişi, ekzokrin bez ösişi; oşqozon böşaşini tormozlaydi Sekretin",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-sekretin",
-   "termUz": "Sekretin",
-   "original": null,
-   "contextUz": "Gormon Ajraliş stimuli Qayerda Ta’siri Gastrin Oqsil, çöziliş, nerv (kislota tormozlaydi) Antrum, ön ikki barmoqli, oç içak G hujayralari Oşqozon kislotasi, şilliq qavat ösişi CCK Oqsil, yoğ, kislota Ön ikki barmoqli, oç, yonboş içak I hujayralari Me’da osti bezi fermentlari va HCO₃⁻, öt pufagi qisqarişi, ekzokrin bez ösişi; oşqozon böşaşini tormozlaydi Sekretin",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-gip",
-   "termUz": "GIP",
-   "original": "glucose-dependent insulinotropic peptide",
-   "contextUz": "Gormon Ajraliş stimuli Qayerda Ta’siri Gastrin Oqsil, çöziliş, nerv (kislota tormozlaydi) Antrum, ön ikki barmoqli, oç içak G hujayralari Oşqozon kislotasi, şilliq qavat ösişi CCK Oqsil, yoğ, kislota Ön ikki barmoqli, oç, yonboş içak I hujayralari Me’da osti bezi fermentlari va HCO₃⁻, öt pufagi qisqarişi, ekzokrin bez ösişi; oşqozon böşaşini tormozlaydi Sekretin",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-motilin",
-   "termUz": "Motilin",
-   "original": null,
-   "contextUz": "Gormon Ajraliş stimuli Qayerda Ta’siri Gastrin Oqsil, çöziliş, nerv (kislota tormozlaydi) Antrum, ön ikki barmoqli, oç içak G hujayralari Oşqozon kislotasi, şilliq qavat ösişi CCK Oqsil, yoğ, kislota Ön ikki barmoqli, oç, yonboş içak I hujayralari Me’da osti bezi fermentlari va HCO₃⁻, öt pufagi qisqarişi, ekzokrin bez ösişi; oşqozon böşaşini tormozlaydi Sekretin",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-interdigestiv-mioelektrik-komplekslar",
-   "termUz": "interdigestiv mioelektrik komplekslar",
-   "original": null,
-   "contextUz": "Har taxminan 90 daqiqada interdigestiv mioelektrik komplekslar çaqiradi.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "syncytium",
+   "contextUz": "Elektrik ulangan, bir butun kabi işlaydigan hujayralar majmui."
   },
   {
    "id": "ch63-t-peristaltika",
-   "termUz": "Peristaltika",
-   "original": null,
-   "contextUz": "Peristaltika:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "termUz": "peristaltika",
+   "original": "peristalsis",
+   "contextUz": "Içakni böylab siljiydigan qisqariş halqasi."
   },
   {
-   "id": "ch63-t-ichak-qonuni",
-   "termUz": "“Içak qonuni”",
-   "original": null,
-   "contextUz": "“Içak qonuni”: Oğiz tomonga qarab peristaltika tez sönadi, anus tomonga davom etadi.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch63-t-segmentatsiya",
+   "termUz": "segmentatsiya",
+   "original": "segmentation",
+   "contextUz": "Aralaştiruvçi, joyini almaştiradigan halqasimon qisqarişlar."
   },
   {
-   "id": "ch63-t-receptive-relaxation",
-   "termUz": "receptive relaxation",
-   "original": "qabul qiluvchi bo‘shashish",
-   "contextUz": "Pastroqda receptive relaxation (qabul qiluvçi böşaşiş) böladi.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch63-t-qabul-qiluvc-i-bo-s-as-is",
+   "termUz": "qabul qiluvçi böşaşiş",
+   "original": "receptive relaxation",
+   "contextUz": "Ovqat oldidagi devorning böşaşişi."
   },
   {
-   "id": "ch63-t-aralashtirish",
-   "termUz": "Aralaştiriş",
-   "original": null,
-   "contextUz": "Aralaştiriş:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch63-t-gastrokolik-refleks",
+   "termUz": "gastrokolik refleks",
+   "original": "gastrocolic reflex",
+   "contextUz": "Oşqozon töliqligi yöğon içak harakatini qözğatişi."
   },
   {
-   "id": "ch63-t-segmentatsiya-qisqarishlari",
-   "termUz": "Segmentatsiya qisqarişlari",
-   "original": null,
-   "contextUz": "Segmentatsiya qisqarişlari: har bir neça sm da 5–30 soniyalik toraymalar.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch63-t-enterogastral-refleks",
+   "termUz": "enterogastral refleks",
+   "original": "enterogastric reflex",
+   "contextUz": "Içakdan oşqozon harakati va sekretsiyasining tormozlanişi."
+  },
+  {
+   "id": "ch63-t-gastrin",
+   "termUz": "gastrin",
+   "original": "gastrin",
+   "contextUz": "Antrum G hujayralari gormoni; kislota ajralişini oşiradi."
+  },
+  {
+   "id": "ch63-t-xoletsistokinin",
+   "termUz": "xoletsistokinin",
+   "original": "cholecystokinin",
+   "contextUz": "I hujayra gormoni; öt pufagini qisqartiradi."
+  },
+  {
+   "id": "ch63-t-sekretin",
+   "termUz": "sekretin",
+   "original": "secretin",
+   "contextUz": "S hujayra gormoni; pankreasdan bikarbonat ajratadi."
+  },
+  {
+   "id": "ch63-t-motilin",
+   "termUz": "motilin",
+   "original": "motilin",
+   "contextUz": "Oçlikda tozalovçi harakat tölqinlarini qözğatuvçi gormon."
+  },
+  {
+   "id": "ch63-t-splanxnik-qon-aylanis",
+   "termUz": "splanxnik qon aylaniş",
+   "original": "splanchnic circulation",
+   "contextUz": "Içak, taloq, pankreas va jigar qon aylanişi."
   },
   {
    "id": "ch63-t-darvoza-venasi",
    "termUz": "darvoza venasi",
-   "original": null,
-   "contextUz": "Içak, taloq va me’da osti bezidan kelgan qon darvoza venasi orqali jigarga boradi.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "portal vein",
+   "contextUz": "Içak qonini jigarga olib boruvçi vena."
   },
   {
-   "id": "ch63-t-anatomiya",
-   "termUz": "Anatomiya",
-   "original": null,
-   "contextUz": "Anatomiya:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-faollik-va-oqim",
-   "termUz": "Faollik va oqim",
-   "original": null,
-   "contextUz": "Faollik va oqim:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-kallidin-va-bradikinin",
-   "termUz": "kallidin va bradikinin",
-   "original": null,
-   "contextUz": "Bezlardan kallidin va bradikinin kininlari.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-vorsinkada-qarama-qarshi-oqim-countercurrent",
-   "termUz": "Vorsinkada qarama-qarşi oqim (countercurrent)",
-   "original": null,
-   "contextUz": "Vorsinkada qarama-qarşi oqim (countercurrent):",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-nerv-boshqaruvi",
-   "termUz": "Nerv boşqaruvi",
-   "original": null,
-   "contextUz": "Nerv boşqaruvi:",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch63-t-autoregulyator-qochish",
-   "termUz": "autoregulyator qoçiş",
+   "id": "ch63-t-avtoregulyator-qoc-is",
+   "termUz": "avtoregulyator qoçiş",
    "original": "autoregulatory escape",
-   "contextUz": "Bir neça daqiqadan keyin autoregulyator qoçiş (autoregulatory escape) yuz beradi: işemiyaning metabolik vazodilatatorlari simpatik toraytirişni yengadi.",
-   "lessonId": "ch63",
-   "topicId": "12",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "contextUz": "Simpatik toraytirişdan keyin oqimning mahalliy omillar bilan tiklanişi."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 745,
-   "printedPage": "740",
-   "text": "The precise cause of the slow waves is not completely understood, although they appear to be caused by complex interactions among the smooth muscle cells and specialized cells, called the interstitial cells of Cajal, which are believed to act as electrical pacemakers for smooth muscle cells"
-  },
-  {
-   "pdfPage": 746,
-   "printedPage": "741",
-   "text": "When the potential becomes less negative, which is called depolarization of the membrane, the muscle fibers become more excitable"
-  },
-  {
-   "pdfPage": 746,
-   "printedPage": "741",
-   "text": "When the potential becomes more negative, which is called hyperpolarization, the fibers become less excitable"
-  },
-  {
-   "pdfPage": 746,
-   "printedPage": "741",
-   "text": "The gastrointestinal tract has a nervous system all its own called the enteric nervous system"
-  },
-  {
-   "pdfPage": 746,
-   "printedPage": "741",
-   "text": "The enteric nervous system is composed mainly of two plexuses, shown in Figure 63-4: (1) an outer plexus lying between the longitudinal and circular muscle layers, called the myenteric plexus or Auerbach’s plexus; and (2) an inner plexus, called the submucosal plexus or Meissner’s plexus, which lies in the submucosa"
-  },
-  {
-   "pdfPage": 746,
-   "printedPage": "741",
-   "text": "In gastrointestinal smooth muscle fibers, the channels responsible for the action potentials are somewhat different; they allow especially large numbers of calcium ions to enter along with smaller numbers of sodium ions and therefore are called calcium-sodium channels"
-  },
-  {
-   "pdfPage": 750,
-   "printedPage": "745",
-   "text": "At the same time, the gut sometimes relaxes several centimeters downstream toward the anus, which is called “receptive relaxation,” thus allowing the food to be propelled more easily toward the anus than toward the mouth"
-  },
-  {
-   "pdfPage": 750,
-   "printedPage": "745",
-   "text": "Therefore, the complex is called the myenteric reflex or the peristaltic reflex"
-  },
-  {
-   "pdfPage": 750,
-   "printedPage": "745",
-   "text": "The peristaltic reflex plus the anal direction of movement of the peristalsis is called the “law of the gut.” SEGMENTATION CONTRACTIONS— MIXING MOVEMENTS Mixing movements differ in different parts of the alimentary tract"
-  },
-  {
-   "pdfPage": 751,
-   "printedPage": "746",
-   "text": "GASTROINTESTINAL BLOOD FLOW— SPLANCHNIC CIRCULATION The blood vessels of the gastrointestinal system are part of a more extensive system called the splanchnic circulation, shown in Figure 63-6"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 744,
-   "printedPage": "739",
-   "text": "The individual smooth muscle fibers in the gas- trointestinal tract are 200 to 500 micrometers in length and 2 to 10 micrometers in diameter, and they are ar- ranged in bundles of as many as 1000 parallel fibers"
-  },
-  {
-   "pdfPage": 745,
-   "printedPage": "740",
-   "text": "Their intensity usually varies between 5 and 15 millivolts, and their frequency ranges in different parts of the human gastrointestinal tract from 3 to 12/min—about 3 in the body of the stomach, as much as 12 in the duodenum, and about 8 or 9 in the terminal ileum"
-  },
-  {
-   "pdfPage": 745,
-   "printedPage": "740",
-   "text": "Note the slow waves, the spike potentials, total depolarization, and hyperpolarization, all of which occur under different physiological conditions of the intestine. eum is usually about 3/min, about 12/min, and 8 to 9/ min, respectively"
-  },
-  {
-   "pdfPage": 745,
-   "printedPage": "740",
-   "text": "They occur automatically when the resting membrane potential of the gastrointestinal smooth muscle becomes more positive than about −40 millivolts (the normal resting membrane potential in the smooth muscle fibers of the gut is between −50 and −60 millivolts)"
-  },
-  {
-   "pdfPage": 745,
-   "printedPage": "740",
-   "text": "Note in Figure 63-3 that each time the peaks of the slow waves temporarily become more positive than −40 millivolts, spike potentials appear on these peaks"
-  },
-  {
-   "pdfPage": 745,
-   "printedPage": "740",
-   "text": "The spike potentials last 10 to 40 times as long in gastrointestinal muscle as the action potentials in large nerve fibers, with each gastrointestinal spike lasting as long as 10 to 20 milliseconds"
-  },
-  {
-   "pdfPage": 746,
-   "printedPage": "741",
-   "text": "Under normal conditions, the resting membrane potential averages about −56 millivolts, but multiple factors can change this level"
-  },
-  {
-   "pdfPage": 746,
-   "printedPage": "741",
-   "text": "The number of neurons in this enteric system is greater than 100 million, more than the number in the entire spinal cord"
-  },
-  {
-   "pdfPage": 748,
-   "printedPage": "743",
-   "text": "For example, 80% of the nerve fibers in the vagus nerves are afferent rather than efferent"
-  },
-  {
-   "pdfPage": 750,
-   "printedPage": "745",
-   "text": "Chapter 63 General Principles of Gastrointestinal Function—Motility, Nervous Control, and Blood Circulation 90 minutes in a person who has fasted"
-  },
-  {
-   "pdfPage": 751,
-   "printedPage": "746",
-   "text": "These constrictions usually last only 5 to 30 seconds; new constrictions then occur at other points in the gut, thus “chopping” and “shearing” the contents first here and then there"
-  },
-  {
-   "pdfPage": 751,
-   "printedPage": "746",
-   "text": "Here, both the reticuloendothelial cells and the principal parenchymal cells of the liver, the hepatic cells, absorb and store temporarily from 50% to 75% of the nutrients"
-  },
-  {
-   "pdfPage": 751,
-   "printedPage": "746",
-   "text": "After a meal, the motor activity, secretory activity, and absorptive activity all increase; likewise, the blood flow increases greatly but then decreases back to the resting level over another 2 to 4 hours"
-  },
-  {
-   "pdfPage": 752,
-   "printedPage": "747",
-   "text": "Third, decreased oxygen concentration in the gut wall can increase intestinal blood flow at least 50% to 100%; therefore, the increased mucosal and gut wall metabolic rate during gut activity probably lowers the oxygen concentration enough to cause much of the vasodilation"
-  },
-  {
-   "pdfPage": 752,
-   "printedPage": "747",
-   "text": "As much as 80% of the oxygen may take this short-circuit route and is therefore not available for local metabolic functions of the villi"
-  },
-  {
-   "pdfPage": 753,
-   "printedPage": "748",
-   "text": "In persons experiencing hemorrhagic shock or other states of low blood volume, this mechanism can provide as much as 200 to 400 ml of extra blood to sustain the general circulation."
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-63-01",
-  "gh14-fig-63-02",
-  "gh14-fig-63-03",
-  "gh14-fig-63-04",
-  "gh14-fig-63-05",
-  "gh14-fig-63-06",
-  "gh14-fig-63-07",
-  "gh14-fig-63-08",
-  "gh14-tab-63-01"
+  "r-ch63-01",
+  "r-ch63-02",
+  "r-ch63-03",
+  "r-ch63-04",
+  "r-ch63-05",
+  "r-ch63-06",
+  "r-ch63-07",
+  "r-ch63-08",
+  "r-ch63-09"
  ],
- "estMinutes": 28,
+ "estMinutes": 12,
  "counts": {
   "figures": 9,
   "figuresIncluded": 9,
-  "terms": 40,
-  "words": 5550,
-  "unplacedInSummary": 8
+  "terms": 19,
+  "words": 2213,
+  "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T13:59:02+00:00"
+ "importedAt": "2026-11-14T13:59:02+00:00",
+ "own": true
 }

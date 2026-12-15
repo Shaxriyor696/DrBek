@@ -1,544 +1,3432 @@
 {
- "origin": "Claude (DrStudy sessiyasi) — kitobning özbekça izohlari (Guyton & Hall, 14-naşr) asosida, 2026-11-17. Ekspert tekşiruvi kerak.",
+ "origin": "Claude (iMedu sessiyasi) — iMedu’ning öz matni (Guyton, Netter, Costanzo, Boron asosida) böyiça, 2026-12-09. Ekspert tekşiruvi kerak.",
  "questions": [
   {
    "id": "q12-c63-01",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch63",
-   "stem": "Oşqozon-içak devorining muşak qavatlari nima uçun sinsitiy kabi işlaydi?",
+   "stem": "Mienterik (Auerbax) çigal içak devorining qayerida joylaşgan?",
    "options": [
     {
      "id": "q12-c63-01-a",
-     "text": "Tolalar köp sonli tirqişli birikmalar (gap junctions) bilan boğlangan"
+     "text": "Böylama va halqa muşak qavatlari orasida"
     },
     {
      "id": "q12-c63-01-b",
-     "text": "Har bir tola alohida nerv bilan innervatsiyalangan"
+     "text": "Şilliq qavatning muşak plastinkasida"
     },
     {
      "id": "q12-c63-01-c",
-     "text": "Tolalar skelet muşagidan iborat"
+     "text": "Seroz qavat ostida"
     },
     {
      "id": "q12-c63-01-d",
-     "text": "Tolalarda yadro yöq"
+     "text": "Şilliq osti qavatida"
     }
    ],
    "answerOptionId": "q12-c63-01-a",
-   "explanation": "Dasta içidagi tolalar gap junction lar bilan boğlangan, dastalar qöşilib ketgan — potensial har tomonga tarqaladi.",
-   "difficulty": "medium",
+   "explanation": "Harakatni boşqaruvçi mienterik çigal ikki muşak qavati orasida, şilliq osti çigali esa şilliq osti qavatida yotadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch63",
     "topicId": "12",
-    "blockId": "ch63-u5",
-    "printedPage": 739,
-    "pdfPage": 744,
-    "basis": "summary_uz"
+    "blockId": "ch63-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c63-02",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch63",
-   "stem": "Sekin tölqinlarni hosil qiluvçi yurgizuvçi (pacemaker) hujayralar qaysilar?",
+   "stem": "Oşqozon-içak silliq muşagi nima uçun sinsitiy kabi işlaydi?",
    "options": [
     {
      "id": "q12-c63-02-a",
-     "text": "Qadahsimon hujayralar"
+     "text": "Har bir tola alohida nerv tolasi bilan innervatsiya qilingan"
     },
     {
      "id": "q12-c63-02-b",
-     "text": "Cajal interstitsial hujayralari"
+     "text": "Tolalar tirqişli birikmalar bilan elektrik ulangan"
     },
     {
      "id": "q12-c63-02-c",
-     "text": "Parietal hujayralar"
+     "text": "Tolalarda Ca²⁺ kanallari yöq"
     },
     {
      "id": "q12-c63-02-d",
-     "text": "Enteroendokrin hujayralar"
+     "text": "Muşak tolalari bir-biridan biriktiruvçi töqima bilan töliq ajratilgan"
     }
    ],
    "answerOptionId": "q12-c63-02-b",
-   "explanation": "Cajal interstitsial hujayralari muşak qavatlari orasida tarmoq hosil qilib, sekin tölqinlarni yaratadi.",
+   "explanation": "Tirqişli birikmalar orqali ionlar bir hujayradan boşqasiga oson ötadi va qözğaliş butun qavatga tarqaladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch63",
     "topicId": "12",
-    "blockId": "ch63-u8",
-    "printedPage": 739,
-    "pdfPage": 744,
-    "basis": "summary_uz"
+    "blockId": "ch63-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c63-03",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch63",
-   "stem": "Oşqozon tanasida sekin tölqinlar çastotasi taxminan qança?",
+   "stem": "Oşqozon-içak muşagida sekin tölqinlarni qaysi hujayralar hosil qiladi?",
    "options": [
     {
      "id": "q12-c63-03-a",
-     "text": "~60/min"
+     "text": "Mienterik çigalning sezuvçi neyronlari"
     },
     {
      "id": "q12-c63-03-b",
-     "text": "~3/min"
+     "text": "Kaxal interstitsial hujayralari"
     },
     {
      "id": "q12-c63-03-c",
-     "text": "~12/min"
+     "text": "Enteroxromaffin hujayralar"
     },
     {
      "id": "q12-c63-03-d",
-     "text": "~1/soat"
+     "text": "Şilliq osti çigalining glial hujayralari"
     }
    ],
    "answerOptionId": "q12-c63-03-b",
-   "explanation": "Oşqozon tanasida ~3/min, ön ikki barmoqli içakda 12/min gaça, terminal yonboş içakda 8–9/min.",
+   "explanation": "Kaxal hujayralari muşak qavatlari orasida tarmoq hosil qilib, peysmeyker vazifasini bajaradi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch63",
     "topicId": "12",
-    "blockId": "ch63-u8",
-    "printedPage": 739,
-    "pdfPage": 744,
-    "basis": "summary_uz"
+    "blockId": "ch63-o16",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c63-04",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch63",
-   "stem": "Oşqozon-içak silliq muşagida spayk potensiallarining asosiy ionlari qaysilar?",
+   "stem": "Oşqozon tanasida sekin tölqinlar daqiqasiga taxminan neça marta takrorlanadi?",
    "options": [
     {
      "id": "q12-c63-04-a",
-     "text": "Cl⁻ ionlari"
+     "text": "≈30"
     },
     {
      "id": "q12-c63-04-b",
-     "text": "Faqat tez Na⁺ kanallari"
+     "text": "≈12"
     },
     {
      "id": "q12-c63-04-c",
-     "text": "Köp Ca²⁺ va oz Na⁺ (sekin kalsiy-natriy kanallari)"
+     "text": "≈3"
     },
     {
      "id": "q12-c63-04-d",
-     "text": "Faqat K⁺"
+     "text": "8–9"
     }
    ],
    "answerOptionId": "q12-c63-04-c",
-   "explanation": "Sekin Ca²⁺-Na⁺ kanallari tufayli spayklar 10–20 ms davom etadi va qisqariş uçun Ca²⁺ kiradi.",
-   "difficulty": "hard",
+   "explanation": "Oşqozonda ≈3, ön ikki barmoqli içakda ≈12, yonboş içak oxirida 8–9 marta/daqiqa.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch63",
     "topicId": "12",
-    "blockId": "ch63-u10",
-    "printedPage": 739,
-    "pdfPage": 744,
-    "basis": "summary_uz"
+    "blockId": "ch63-o17",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c63-05",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch63",
-   "stem": "Parasimpatik nervlardan ajraladigan atsetilxolin içak muşagiga qanday ta’sir qiladi?",
+   "stem": "Ön ikki barmoqli içak daqiqasiga 12 martadan ortiq qisqara olmaydi. Buning sababi nima?",
    "options": [
     {
      "id": "q12-c63-05-a",
-     "text": "Ta’sir qilmaydi"
+     "text": "Ön ikki barmoqli içakda Ca²⁺ kam"
     },
     {
      "id": "q12-c63-05-b",
-     "text": "Giperpolyarizatsiya qiladi"
+     "text": "Simpatik nervlar uni tormozlab turadi"
     },
     {
      "id": "q12-c63-05-c",
-     "text": "Muşakni butunlay falajlaydi"
+     "text": "Atsetilxolin u yerda ajralmaydi"
     },
     {
      "id": "q12-c63-05-d",
-     "text": "Depolyarizatsiya qilib qözğaluvçanlikni oşiradi"
+     "text": "Qisqariş ritmini sekin tölqinlar çastotasi belgilaydi"
     }
    ],
    "answerOptionId": "q12-c63-05-d",
-   "explanation": "Çöziliş, ACh va ayrim gormonlar membranani depolyarizatsiya qilib qözğaluvçanlikni oşiradi.",
-   "difficulty": "easy",
+   "explanation": "Spayklar va qisqariş sekin tölqin çöqqisida paydo böladi, şuning uçun tölqin çastotasi maksimal ritmni belgilaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch63",
     "topicId": "12",
-    "blockId": "ch63-u12",
-    "printedPage": 739,
-    "pdfPage": 744,
-    "basis": "summary_uz"
+    "blockId": "ch63-o19",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-06",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Sekin tölqin çöqqisi qaysi bösağadan musbatroq bölganda uning ustida spayk potensiallar paydo böladi?",
+   "options": [
+    {
+     "id": "q12-c63-06-a",
+     "text": "≈ −40 mV"
+    },
+    {
+     "id": "q12-c63-06-b",
+     "text": "≈ 0 mV"
+    },
+    {
+     "id": "q12-c63-06-c",
+     "text": "≈ −70 mV"
+    },
+    {
+     "id": "q12-c63-06-d",
+     "text": "≈ −56 mV"
+    }
+   ],
+   "answerOptionId": "q12-c63-06-a",
+   "explanation": "Tinç potensial ortaça −56 mV; −40 mV dan oşgan çöqqilarda spayklar hosil böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o20",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-07",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Nima uçun sekin tölqinlar özi odatda qisqariş bermaydi, spayklar esa beradi?",
+   "options": [
+    {
+     "id": "q12-c63-07-a",
+     "text": "Sekin tölqinlar membranani giperpolyarizatsiya qiladi"
+    },
+    {
+     "id": "q12-c63-07-b",
+     "text": "Spayklar miozinni bevosita fosforlaydi"
+    },
+    {
+     "id": "q12-c63-07-c",
+     "text": "Sekin tölqinlar faqat nerv tolalarida tarqaladi"
+    },
+    {
+     "id": "q12-c63-07-d",
+     "text": "Spayk paytida hujayraga köp Ca²⁺ kiradi, sekin tölqinda esa asosan Na⁺"
+    }
+   ],
+   "answerOptionId": "q12-c63-07-d",
+   "explanation": "Qisqariş Ca²⁺–kalmodulin orqali boşlanadi; Ca²⁺ asosan spayk paytida sekin kalsiy-natriy kanallari orqali kiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o21",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-08",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Quyidagilardan qaysi biri oşqozon-içak silliq muşagini giperpolyarizatsiya qiladi?",
+   "options": [
+    {
+     "id": "q12-c63-08-a",
+     "text": "Atsetilxolin"
+    },
+    {
+     "id": "q12-c63-08-b",
+     "text": "Muşakning çözilişi"
+    },
+    {
+     "id": "q12-c63-08-c",
+     "text": "Noradrenalin"
+    },
+    {
+     "id": "q12-c63-08-d",
+     "text": "Gastrin"
+    }
+   ],
+   "answerOptionId": "q12-c63-08-c",
+   "explanation": "Noradrenalin va adrenalin membranani manfiyroq qilib, qözğaluvçanlikni kamaytiradi; qolganlari depolyarizatsiya qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o25",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-09",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Enteral nerv tizimida taxminan neça neyron bor?",
+   "options": [
+    {
+     "id": "q12-c63-09-a",
+     "text": "≈10 milliard"
+    },
+    {
+     "id": "q12-c63-09-b",
+     "text": "100 milliondan ortiq"
+    },
+    {
+     "id": "q12-c63-09-c",
+     "text": "≈10 ming"
+    },
+    {
+     "id": "q12-c63-09-d",
+     "text": "≈1 million"
+    }
+   ],
+   "answerOptionId": "q12-c63-09-b",
+   "explanation": "Enteral tizimdagi neyronlar soni butun orqa miyadagidan ham köp.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o28",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-10",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Şilliq osti (Meyssner) çigali asosan nimani boşqaradi?",
+   "options": [
+    {
+     "id": "q12-c63-10-a",
+     "text": "Içakning peristaltik tölqinlarini"
+    },
+    {
+     "id": "q12-c63-10-b",
+     "text": "Sfinkterlarning tonik qisqarişini"
+    },
+    {
+     "id": "q12-c63-10-c",
+     "text": "Qusiş refleksini"
+    },
+    {
+     "id": "q12-c63-10-d",
+     "text": "Sekretsiya, söriliş va mahalliy qon oqimini"
+    }
+   ],
+   "answerOptionId": "q12-c63-10-d",
+   "explanation": "Mienterik çigal harakatni, şilliq osti çigali esa içak devorining içki qismidagi funksiyalarni boşqaradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o29",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-11",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Mienterik çigalning tormozlovçi neyronlari qaysi moddani ajratib, ayniqsa sfinkterlarni böşaştiradi?",
+   "options": [
+    {
+     "id": "q12-c63-11-a",
+     "text": "P modda"
+    },
+    {
+     "id": "q12-c63-11-b",
+     "text": "Atsetilxolin"
+    },
+    {
+     "id": "q12-c63-11-c",
+     "text": "Gastrin"
+    },
+    {
+     "id": "q12-c63-11-d",
+     "text": "VIP"
+    }
+   ],
+   "answerOptionId": "q12-c63-11-d",
+   "explanation": "Tormozlovçi neyronlar VIP (va NO) ajratadi; bu pilorus va ileotsekal sfinkterni böşaştiriş uçun kerak.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-12",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Yöğon içakning ikkinçi yarmiga parasimpatik tolalar qaysi nervlar orqali keladi?",
+   "options": [
+    {
+     "id": "q12-c63-12-a",
+     "text": "Jinsiy (pudendal) nerv orqali"
+    },
+    {
+     "id": "q12-c63-12-b",
+     "text": "T5–L2 segmentlaridan simpatik zanjir orqali"
+    },
+    {
+     "id": "q12-c63-12-c",
+     "text": "Vagus nervi orqali"
+    },
+    {
+     "id": "q12-c63-12-d",
+     "text": "S2–S4 segmentlaridan çanoq nervlari orqali"
+    }
+   ],
+   "answerOptionId": "q12-c63-12-d",
+   "explanation": "Vagus yöğon içakning birinçi yarmigaça yetadi; ikkinçi yarmini dumğaza parasimpatik tolalari ta’minlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o38",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-13",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Simpatik nervlar oşqozon-içak harakatini asosan qanday yöl bilan tormozlaydi?",
+   "options": [
+    {
+     "id": "q12-c63-13-a",
+     "text": "Noradrenalin bilan enteral neyronlarni tormozlab"
+    },
+    {
+     "id": "q12-c63-13-b",
+     "text": "Silliq muşakni bevosita qisqartirib"
+    },
+    {
+     "id": "q12-c63-13-c",
+     "text": "Sekin tölqinlar çastotasini oşirib"
+    },
+    {
+     "id": "q12-c63-13-d",
+     "text": "Atsetilxolin ajralişini oşirib"
+    }
+   ],
+   "answerOptionId": "q12-c63-13-a",
+   "explanation": "Noradrenalin muşakka bevosita ozroq ta’sir qiladi; asosiy ta’sir enteral nerv tizimini tormozlaş orqali.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o40",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-14",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Vagus nervi tolalarining taxminan qança qismi sezuvçi (afferent) tolalar?",
+   "options": [
+    {
+     "id": "q12-c63-14-a",
+     "text": "≈30 %"
+    },
+    {
+     "id": "q12-c63-14-b",
+     "text": "≈50 %"
+    },
+    {
+     "id": "q12-c63-14-c",
+     "text": "≈10 %"
+    },
+    {
+     "id": "q12-c63-14-d",
+     "text": "≈80 %"
+    }
+   ],
+   "answerOptionId": "q12-c63-14-d",
+   "explanation": "Vagus tolalarining köpi miyaga axborot olib boradi; bu vagovagal reflekslar uçun asos.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o43",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-15",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Ovqatdan keyin yöğon içakning böşaşga \"undalişi\" qaysi refleks bilan tuşuntiriladi?",
+   "options": [
+    {
+     "id": "q12-c63-15-a",
+     "text": "Gastrokolik refleks"
+    },
+    {
+     "id": "q12-c63-15-b",
+     "text": "Vagovagal refleks"
+    },
+    {
+     "id": "q12-c63-15-c",
+     "text": "Kolonoileal refleks"
+    },
+    {
+     "id": "q12-c63-15-d",
+     "text": "Enterogastral refleks"
+    }
+   ],
+   "answerOptionId": "q12-c63-15-a",
+   "explanation": "Oşqozonning töliqligi prevertebral tugun orqali yöğon içak harakatini qözğatadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o48",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-16",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Enterogastral refleks qaysi darajada yopiladi?",
+   "options": [
+    {
+     "id": "q12-c63-16-a",
+     "text": "Gipotalamus orqali"
+    },
+    {
+     "id": "q12-c63-16-b",
+     "text": "Faqat miya qobiği orqali"
+    },
+    {
+     "id": "q12-c63-16-c",
+     "text": "Faqat devor içidagi enteral tizimda"
+    },
+    {
+     "id": "q12-c63-16-d",
+     "text": "Prevertebral simpatik tugunlar orqali"
+    }
+   ],
+   "answerOptionId": "q12-c63-16-d",
+   "explanation": "Gastrokolik, enterogastral va kolonoileal reflekslar prevertebral simpatik tugunlar orqali ötadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-17",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Xoletsistokinin (XSK) ajralişining asosiy stimuli nima?",
+   "options": [
+    {
+     "id": "q12-c63-17-a",
+     "text": "Kislotali ximus"
+    },
+    {
+     "id": "q12-c63-17-b",
+     "text": "Yoğ kislotalari va monoglitseridlar"
+    },
+    {
+     "id": "q12-c63-17-c",
+     "text": "Oşqozon çözilişi"
+    },
+    {
+     "id": "q12-c63-17-d",
+     "text": "Oçlik"
+    }
+   ],
+   "answerOptionId": "q12-c63-17-b",
+   "explanation": "XSK ön ikki barmoqli va oç içakdagi I hujayralardan asosan yoğ mahsulotlari ta’sirida ajraladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-18",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Sekretinni qaysi hujayralar ajratadi va asosiy stimuli nima?",
+   "options": [
+    {
+     "id": "q12-c63-18-a",
+     "text": "Oşqozondagi ECL hujayralar; gastrin"
+    },
+    {
+     "id": "q12-c63-18-b",
+     "text": "Antrumdagi G hujayralar; oqsil parçalari"
+    },
+    {
+     "id": "q12-c63-18-c",
+     "text": "Oç içakdagi I hujayralar; yoğ kislotalari"
+    },
+    {
+     "id": "q12-c63-18-d",
+     "text": "Ön ikki barmoqli içakdagi S hujayralar; kislotali ximus"
+    }
+   ],
+   "answerOptionId": "q12-c63-18-d",
+   "explanation": "Sekretin pH < 4,5 bölgan ximusga javoban ajralib, pankreasdan HCO₃⁻ oqimini oşiradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-19",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Oç holatda har ≈90 daqiqada ötadigan tozalovçi harakat tölqinlarini qaysi gormon qözğatadi?",
+   "options": [
+    {
+     "id": "q12-c63-19-a",
+     "text": "Sekretin"
+    },
+    {
+     "id": "q12-c63-19-b",
+     "text": "Motilin"
+    },
+    {
+     "id": "q12-c63-19-c",
+     "text": "GIP"
+    },
+    {
+     "id": "q12-c63-19-d",
+     "text": "Gastrin"
+    }
+   ],
+   "answerOptionId": "q12-c63-19-b",
+   "explanation": "Motilin oçlikda davriy ajraladi; ovqat yeyilganda uning ajralişi tormozlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o52",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-20",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Peristaltik qisqariş halqasi odatda qayerda paydo böladi?",
+   "options": [
+    {
+     "id": "q12-c63-20-a",
+     "text": "Çözilgan joydan 2–3 sm orqada (oğiz tomonda)"
+    },
+    {
+     "id": "q12-c63-20-b",
+     "text": "Faqat sfinkter yonida"
+    },
+    {
+     "id": "q12-c63-20-c",
+     "text": "Çözilgan joydan 10 sm oldinda (anus tomonda)"
+    },
+    {
+     "id": "q12-c63-20-d",
+     "text": "Çözilgan joyning aynan özida"
+    }
+   ],
+   "answerOptionId": "q12-c63-20-a",
+   "explanation": "Halqa ovqatning oğiz tomonida qisqarib uni anus tomonga suradi, oldindagi devor esa böşaşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o60",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-21",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Peristaltik refleks va uning faqat anus tomonga yönalgani birga nima deyiladi?",
+   "options": [
+    {
+     "id": "q12-c63-21-a",
+     "text": "Gastrokolik refleks"
+    },
+    {
+     "id": "q12-c63-21-b",
+     "text": "Avtoregulyator qoçiş"
+    },
+    {
+     "id": "q12-c63-21-c",
+     "text": "\"Içak qonuni\""
+    },
+    {
+     "id": "q12-c63-21-d",
+     "text": "Segmentatsiya"
+    }
+   ],
+   "answerOptionId": "q12-c63-21-c",
+   "explanation": "Peristaltik (mienterik) refleks va anus tomonga yönaliş \"içak qonuni\" deb ataladi; u mienterik çigalni talab qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o62",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-22",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Segmentatsiyaning asosiy vazifasi nima?",
+   "options": [
+    {
+     "id": "q12-c63-22-a",
+     "text": "Ovqatni tez oldinga suriş"
+    },
+    {
+     "id": "q12-c63-22-b",
+     "text": "Sfinkterlarni yopiş"
+    },
+    {
+     "id": "q12-c63-22-c",
+     "text": "Ovqatni şira bilan aralaştiriş"
+    },
+    {
+     "id": "q12-c63-22-d",
+     "text": "Gaz çiqariş"
+    }
+   ],
+   "answerOptionId": "q12-c63-22-c",
+   "explanation": "Segmentatsiya halqalari joyini almaştirib turadi — ovqat aralaşadi, lekin deyarli siljimaydi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o65",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-23",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Içakda sörilgan yoğlarning deyarli hammasi qaysi yöl bilan umumiy qonga tuşadi?",
+   "options": [
+    {
+     "id": "q12-c63-23-a",
+     "text": "Jigar arteriyasi orqali"
+    },
+    {
+     "id": "q12-c63-23-b",
+     "text": "Darvoza venasi orqali jigarga"
+    },
+    {
+     "id": "q12-c63-23-c",
+     "text": "Töğridan-töğri pastki kavak venaga"
+    },
+    {
+     "id": "q12-c63-23-d",
+     "text": "Limfa va kökrak limfa yöli orqali, jigarni çetlab ötib"
+    }
+   ],
+   "answerOptionId": "q12-c63-23-d",
+   "explanation": "Suvda eruvçi moddalar darvoza venasiga, yoğlar esa limfaga tuşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o72",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-24",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Jigarga keladigan ≈1350 ml/daqiqa qonning qança qismi darvoza venasi orqali keladi?",
+   "options": [
+    {
+     "id": "q12-c63-24-a",
+     "text": "≈1350 ml, hammasi"
+    },
+    {
+     "id": "q12-c63-24-b",
+     "text": "≈300 ml"
+    },
+    {
+     "id": "q12-c63-24-c",
+     "text": "≈675 ml"
+    },
+    {
+     "id": "q12-c63-24-d",
+     "text": "≈1050 ml"
+    }
+   ],
+   "answerOptionId": "q12-c63-24-d",
+   "explanation": "≈1050 ml darvoza venasi orqali, ≈300 ml jigar arteriyasi orqali keladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o75",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-25",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Nima uçun şokda vorsinka uçi birinçi bölib nobud böladi?",
+   "options": [
+    {
+     "id": "q12-c63-25-a",
+     "text": "Vorsinka uçida kapillyarlar yöq"
+    },
+    {
+     "id": "q12-c63-25-b",
+     "text": "Qarşi oqim tufayli O₂ ning köp qismi arterioladan töğri venulaga ötib, uçga kam yetadi"
+    },
+    {
+     "id": "q12-c63-25-c",
+     "text": "Simpatik nervlar faqat vorsinka uçini toraytiradi"
+    },
+    {
+     "id": "q12-c63-25-d",
+     "text": "Vorsinka uçi limfa bilan ta’minlanadi"
+    }
+   ],
+   "answerOptionId": "q12-c63-25-b",
+   "explanation": "Arteriola va venula yaqin va qarama-qarşi yönalgan; O₂ ning 80 % gaçasi \"qisqa yöl\" bilan ketadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o81",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-26",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Qon yöqotilganda simpatik qözğaliş içak va tutqiç venalarini toraytirib, umumiy qon aylanişiga qança qöşimça qon berişi mumkin?",
+   "options": [
+    {
+     "id": "q12-c63-26-a",
+     "text": "50 ml"
+    },
+    {
+     "id": "q12-c63-26-b",
+     "text": "1–2 l"
+    },
+    {
+     "id": "q12-c63-26-c",
+     "text": "200–400 ml"
+    },
+    {
+     "id": "q12-c63-26-d",
+     "text": "20–40 ml"
+    }
+   ],
+   "answerOptionId": "q12-c63-26-c",
+   "explanation": "Katta hajmli splanxnik venalar toraysa, 200–400 ml qon umumiy aylanişga ötadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o88",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c63-27",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch63",
+   "stem": "Simpatik vazokonstriksiyadan bir neça daqiqa keyin içak qon oqimining qayta tiklanişi nima deyiladi?",
+   "options": [
+    {
+     "id": "q12-c63-27-a",
+     "text": "Qarşi oqim"
+    },
+    {
+     "id": "q12-c63-27-b",
+     "text": "Qabul qiluvçi böşaşiş"
+    },
+    {
+     "id": "q12-c63-27-c",
+     "text": "Avtoregulyator qoçiş"
+    },
+    {
+     "id": "q12-c63-27-d",
+     "text": "Reaktiv giperemiya yetişmovçiligi"
+    }
+   ],
+   "answerOptionId": "q12-c63-27-c",
+   "explanation": "Işemiyada töplangan mahalliy tomir kengaytiruvçilar simpatik buyruqni yengadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch63",
+    "topicId": "12",
+    "blockId": "ch63-o86",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c64-01",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch64",
-   "stem": "Çaynaş qanday ahamiyatga ega?",
+   "stem": "Çaynaş refleksida luqma oğizga tuşgaç birinçi bölib nima böladi?",
    "options": [
     {
      "id": "q12-c64-01-a",
-     "text": "Faqat yutişni osonlaştiradi, hazmga ta’siri yöq"
+     "text": "Sölak ajralişi töxtaydi"
     },
     {
      "id": "q12-c64-01-b",
-     "text": "Selluloza pöstini buzadi va zarraçalar yuzasini oşirib hazmni tezlaştiradi"
+     "text": "Çaynaş muşaklari refleks bilan tormozlanib, pastki jağ tuşadi"
     },
     {
      "id": "q12-c64-01-c",
-     "text": "Yoğlarni emulsiyalaydi"
+     "text": "Yutiş refleksi boşlanadi"
     },
     {
      "id": "q12-c64-01-d",
-     "text": "Oqsillarni töliq hazm qiladi"
+     "text": "Jağ muşaklari darhol qisqarib tişlarni yopadi"
     }
    ],
    "answerOptionId": "q12-c64-01-b",
-   "explanation": "Fermentlar faqat zarraça yuzasiga ta’sir qiladi; maydalaş yuzani oşiradi.",
+   "explanation": "Jağning tuşişi çöziliş refleksini uyğotadi va jağ qayta kötariladi — aylana takrorlanadi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch64",
     "topicId": "12",
-    "blockId": "ch64-u4",
-    "printedPage": 749,
-    "pdfPage": 754,
-    "basis": "summary_uz"
+    "blockId": "ch64-o6",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c64-02",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch64",
-   "stem": "Yutişning qaysi bosqiçi ixtiyoriy?",
+   "stem": "Çaynaşning hazm uçun asosiy ahamiyati nimada?",
    "options": [
     {
      "id": "q12-c64-02-a",
-     "text": "Oğiz (birinçi) bosqiçi"
+     "text": "Zarralar yuzasini oşirib, fermentlar ta’sirini tezlaştiradi"
     },
     {
      "id": "q12-c64-02-b",
-     "text": "Halqum bosqiçi"
+     "text": "Fermentlarni faollaştiradi"
     },
     {
      "id": "q12-c64-02-c",
-     "text": "Qizilöngaç bosqiçi"
+     "text": "Oqsilni aminokislotalargaça parçalaydi"
     },
     {
      "id": "q12-c64-02-d",
-     "text": "Barça bosqiçlari"
+     "text": "Oşqozon kislotasini neytrallaydi"
     }
    ],
    "answerOptionId": "q12-c64-02-a",
-   "explanation": "Til luqmani halqumga surgandan keyin jarayon deyarli butunlay avtomatik böladi.",
+   "explanation": "Fermentlar faqat zarra yuzasiga ta’sir qiladi; maydalaş yuzani oşiradi va sellyuloza qobiqni yoradi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch64",
     "topicId": "12",
-    "blockId": "ch64-u7",
-    "printedPage": 749,
-    "pdfPage": 754,
-    "basis": "summary_uz"
+    "blockId": "ch64-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c64-03",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch64",
-   "stem": "Yutişda ovqatning traxeyaga tuşişining oldini oluvçi eng muhim omil qaysi?",
+   "stem": "Yutişning qaysi bosqiçi ixtiyoriy?",
    "options": [
     {
      "id": "q12-c64-03-a",
-     "text": "Yumşoq tanglayning kötarilişi"
+     "text": "Halqum bosqiçi"
     },
     {
      "id": "q12-c64-03-b",
-     "text": "Tilning harakati"
+     "text": "Qizilöngaç bosqiçi"
     },
     {
      "id": "q12-c64-03-c",
-     "text": "Ovoz boylamlarining kuçli yaqinlaşişi (yopilişi)"
+     "text": "Oğiz bosqiçi"
     },
     {
      "id": "q12-c64-03-d",
-     "text": "Qizilöngaç peristaltikasi"
+     "text": "Hammasi ixtiyoriy"
     }
    ],
    "answerOptionId": "q12-c64-03-c",
-   "explanation": "Ovoz boylamlari yoki ularni yaqinlaştiruvçi muşaklar yemirilsa böğiliş bölişi mumkin.",
-   "difficulty": "medium",
+   "explanation": "Til luqmani ixtiyoriy ravişda halqumga suradi; şundan keyin yutiş refleks bilan davom etadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch64",
     "topicId": "12",
-    "blockId": "ch64-u9",
-    "printedPage": 749,
-    "pdfPage": 754,
-    "basis": "summary_uz"
+    "blockId": "ch64-o12",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c64-04",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch64",
-   "stem": "Yutişlar orasida yuqori qizilöngaç sfinkteri qanday holatda böladi?",
+   "stem": "Yutişda ovqat traxeyaga tuşmasligida eng muhim omil qaysi?",
    "options": [
     {
      "id": "q12-c64-04-a",
-     "text": "Ritmik oçilib-yopiladi"
+     "text": "Yuqori qizilöngaç sfinkterining böşaşişi"
     },
     {
      "id": "q12-c64-04-b",
-     "text": "Töliq böşaşgan"
+     "text": "Yumşoq tanglayning kötarilişi"
     },
     {
      "id": "q12-c64-04-c",
-     "text": "Doimo oçiq"
+     "text": "Til ildizining orqaga surilişi"
     },
     {
      "id": "q12-c64-04-d",
-     "text": "Kuçli qisqargan — havo qizilöngaçga kirmaydi"
+     "text": "Ovoz boylamlarining ziç yopilişi"
     }
    ],
    "answerOptionId": "q12-c64-04-d",
-   "explanation": "Sfinkter faqat yutiş paytida böşaşadi; boşqa vaqtda nafasda havo qizilöngaçga kirmasligi uçun qisqargan turadi.",
+   "explanation": "Epiglottis ovqatni ovoz boylamlariga yaqinlaştirmaydi, lekin asosiy himoya — boylamlarning yopilişi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch64",
     "topicId": "12",
-    "blockId": "ch64-u9",
-    "printedPage": 749,
-    "pdfPage": 754,
-    "basis": "summary_uz"
+    "blockId": "ch64-o15",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c64-05",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch64",
-   "stem": "Yutişning halqum bosqiçi qança davom etadi?",
+   "stem": "Halqum bosqiçida yumşoq tanglayning kötarilişi nimaga xizmat qiladi?",
    "options": [
     {
      "id": "q12-c64-05-a",
-     "text": "2 soniyadan kam"
+     "text": "Ovqatning burun böşliğiga qaytişining oldini oladi"
     },
     {
      "id": "q12-c64-05-b",
-     "text": "1 daqiqa"
+     "text": "Qizilöngaçni oçadi"
     },
     {
      "id": "q12-c64-05-c",
-     "text": "5 daqiqa"
+     "text": "Sölak ajralişini kuçaytiradi"
     },
     {
      "id": "q12-c64-05-d",
-     "text": "10 soniya"
+     "text": "Traxeyani yopadi"
     }
    ],
    "answerOptionId": "q12-c64-05-a",
-   "explanation": "Halqum nafas va yutiş uçun umumiy, şuning uçun u faqat bir neça soniyaga ovqat yöliga aylanadi.",
-   "difficulty": "hard",
+   "explanation": "Yumşoq tanglay burunning orqa teşiklarini yopadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch64",
     "topicId": "12",
-    "blockId": "ch64-u8",
-    "printedPage": 749,
-    "pdfPage": 754,
-    "basis": "summary_uz"
+    "blockId": "ch64-o15",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-06",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Yutiş markazi qayerda joylaşgan?",
+   "options": [
+    {
+     "id": "q12-c64-06-a",
+     "text": "Uzunçoq miya va Varoliy köprigining pastki qismida"
+    },
+    {
+     "id": "q12-c64-06-b",
+     "text": "Miya qobiğining harakat sohasida"
+    },
+    {
+     "id": "q12-c64-06-c",
+     "text": "Gipotalamusda"
+    },
+    {
+     "id": "q12-c64-06-d",
+     "text": "Orqa miyaning böyin qismida"
+    }
+   ],
+   "answerOptionId": "q12-c64-06-a",
+   "explanation": "Markaz yutişni ketma-ket boşqaradi va yutiş paytida nafas markazini qisqa tormozlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o17",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-07",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Birlamçi peristaltik tölqin qizilöngaçni qança vaqtda ötadi?",
+   "options": [
+    {
+     "id": "q12-c64-07-a",
+     "text": "8–10 soniyada"
+    },
+    {
+     "id": "q12-c64-07-b",
+     "text": "3–5 daqiqada"
+    },
+    {
+     "id": "q12-c64-07-c",
+     "text": "1–2 soniyada"
+    },
+    {
+     "id": "q12-c64-07-d",
+     "text": "30–60 soniyada"
+    }
+   ],
+   "answerOptionId": "q12-c64-07-a",
+   "explanation": "Tik turganda ovqat oğirlik kuçi yordamida biroz tezroq — 5–8 soniyada tuşadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-08",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Qizilöngaçda ikkilamçi peristaltikani nima qözğatadi?",
+   "options": [
+    {
+     "id": "q12-c64-08-a",
+     "text": "Yuqori sfinkterning yopilişi"
+    },
+    {
+     "id": "q12-c64-08-b",
+     "text": "Gastrinning ajralişi"
+    },
+    {
+     "id": "q12-c64-08-c",
+     "text": "Oşqozon kislotasining qaytişi"
+    },
+    {
+     "id": "q12-c64-08-d",
+     "text": "Qolgan luqmaning qizilöngaçni çözişi"
+    }
+   ],
+   "answerOptionId": "q12-c64-08-d",
+   "explanation": "Birlamçi tölqin ötkaza olmagan ovqat devorni çözadi va yangi tölqin boşlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-09",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Qizilöngaçning qaysi qismi köndalang-tarğil muşakdan iborat?",
+   "options": [
+    {
+     "id": "q12-c64-09-a",
+     "text": "Butun qizilöngaç"
+    },
+    {
+     "id": "q12-c64-09-b",
+     "text": "Yuqori uçdan bir qismi"
+    },
+    {
+     "id": "q12-c64-09-c",
+     "text": "Faqat pastki sfinkter"
+    },
+    {
+     "id": "q12-c64-09-d",
+     "text": "Pastki uçdan ikki qismi"
+    }
+   ],
+   "answerOptionId": "q12-c64-09-b",
+   "explanation": "Yuqori 1/3 köndalang-tarğil (IX va X nervlar), pastki 2/3 silliq muşak (vagus mienterik çigal orqali).",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o23",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-10",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Pastki qizilöngaç sfinkterining tinç holatdagi bosimi taxminan qança?",
+   "options": [
+    {
+     "id": "q12-c64-10-a",
+     "text": "≈100 mm sim. ust."
+    },
+    {
+     "id": "q12-c64-10-b",
+     "text": "0 mm sim. ust."
+    },
+    {
+     "id": "q12-c64-10-c",
+     "text": "≈3 mm sim. ust."
+    },
+    {
+     "id": "q12-c64-10-d",
+     "text": "≈30 mm sim. ust."
+    }
+   ],
+   "answerOptionId": "q12-c64-10-d",
+   "explanation": "Sfinkter tonik qisqargan holda turadi va yutiş tölqini oldidan böşaşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o26",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-11",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Qorin bosimi oşganda (yöğaliş, yuriş) kislotaning qizilöngaçga qaytmasligiga nima yordam beradi?",
+   "options": [
+    {
+     "id": "q12-c64-11-a",
+     "text": "Yuqori qizilöngaç sfinkterining yopilişi"
+    },
+    {
+     "id": "q12-c64-11-b",
+     "text": "Sölakning yutilişi"
+    },
+    {
+     "id": "q12-c64-11-c",
+     "text": "Qizilöngaçning oşqozonga ozgina kirib turgan qismining qopqoq kabi siqilişi"
+    },
+    {
+     "id": "q12-c64-11-d",
+     "text": "Oşqozonning peristaltik tölqinlari"
+    }
+   ],
+   "answerOptionId": "q12-c64-11-c",
+   "explanation": "Qorin bosimi qizilöngaçning qorin içidagi qismini siqadi va qopqoq kabi yopadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o28",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-12",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Ovqat tuşganda oşqozon tanasi bosim oşmasdan kengayişini qaysi mexanizm ta’minlaydi?",
+   "options": [
+    {
+     "id": "q12-c64-12-a",
+     "text": "Gastrinning ajralişi"
+    },
+    {
+     "id": "q12-c64-12-b",
+     "text": "Antrumning kuçli qisqarişi"
+    },
+    {
+     "id": "q12-c64-12-c",
+     "text": "Pilorusning oçilişi"
+    },
+    {
+     "id": "q12-c64-12-d",
+     "text": "Vagovagal refleks orqali muşak tonusining pasayişi"
+    }
+   ],
+   "answerOptionId": "q12-c64-12-d",
+   "explanation": "Böşaşgan oşqozon 0,8–1,5 l gaça ovqat siğdiradi, bu çegaragaça bosim deyarli oşmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o35",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-13",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Antrumdagi massaning qisqariş halqasi orasidan orqaga — oşqozon tanasiga otilişi nima deyiladi?",
+   "options": [
+    {
+     "id": "q12-c64-13-a",
+     "text": "Pilorik nasos"
+    },
+    {
+     "id": "q12-c64-13-b",
+     "text": "Massaviy harakat"
+    },
+    {
+     "id": "q12-c64-13-c",
+     "text": "Segmentatsiya"
+    },
+    {
+     "id": "q12-c64-13-d",
+     "text": "Retropulsiya"
+    }
+   ],
+   "answerOptionId": "q12-c64-13-d",
+   "explanation": "Pilorus teşigi kiçik bölgani uçun massa orqaga qaytadi — bu oşqozondagi eng muhim aralaştiruvçi mexanizm.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-14",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Oşqozonda aralaştiruvçi tölqinlar qança vaqt oraliğida boşlanadi?",
+   "options": [
+    {
+     "id": "q12-c64-14-a",
+     "text": "Har 2–3 daqiqada"
+    },
+    {
+     "id": "q12-c64-14-b",
+     "text": "Har 90 daqiqada"
+    },
+    {
+     "id": "q12-c64-14-c",
+     "text": "Har 15–20 soniyada"
+    },
+    {
+     "id": "q12-c64-14-d",
+     "text": "Har 1–2 soniyada"
+    }
+   ],
+   "answerOptionId": "q12-c64-14-c",
+   "explanation": "Ritmni oşqozon sekin tölqinlari (daqiqasiga ≈3) belgilaydi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o38",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-15",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Pilorusdan asosan qanday kattalikdagi zarralar ötadi?",
+   "options": [
+    {
+     "id": "q12-c64-15-a",
+     "text": "1 sm gaça"
+    },
+    {
+     "id": "q12-c64-15-b",
+     "text": "2 mm dan kiçik"
+    },
+    {
+     "id": "q12-c64-15-c",
+     "text": "5 mm dan katta"
+    },
+    {
+     "id": "q12-c64-15-d",
+     "text": "Faqat suyuqlik, zarralar umuman ötmaydi"
+    }
+   ],
+   "answerOptionId": "q12-c64-15-b",
+   "explanation": "Katta bölaklar qaytadan aralaştirişga qaytariladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o41",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-16",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Oşqozon böşalişini sekinlaştiruvçi enterogastral refleksni quyidagilardan qaysi biri qözğatmaydi?",
+   "options": [
+    {
+     "id": "q12-c64-16-a",
+     "text": "Oşqozon devorining çözilişi"
+    },
+    {
+     "id": "q12-c64-16-b",
+     "text": "Oqsil parçalanişi mahsulotlari"
+    },
+    {
+     "id": "q12-c64-16-c",
+     "text": "Ximusning gipertonikligi"
+    },
+    {
+     "id": "q12-c64-16-d",
+     "text": "Ön ikki barmoqli içakda pH ning 3,5–4 dan pastga tuşişi"
+    }
+   ],
+   "answerOptionId": "q12-c64-16-a",
+   "explanation": "Oşqozon çözilişi aksinça böşalişni tezlaştiradi; qolganlari ön ikki barmoqli içakdan tormozlaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o53",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-17",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Oşqozon böşalişini sekinlaştiruvçi eng kuçli gormon qaysi?",
+   "options": [
+    {
+     "id": "q12-c64-17-a",
+     "text": "Insulin"
+    },
+    {
+     "id": "q12-c64-17-b",
+     "text": "Motilin"
+    },
+    {
+     "id": "q12-c64-17-c",
+     "text": "Gastrin"
+    },
+    {
+     "id": "q12-c64-17-d",
+     "text": "XSK"
+    }
+   ],
+   "answerOptionId": "q12-c64-17-d",
+   "explanation": "XSK asosan yoğga javoban ajraladi va gastrin kuçaytirgan oşqozon harakatini tösadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o56",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-18",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Qaysi ovqat oşqozondan eng sekin böşaladi?",
+   "options": [
+    {
+     "id": "q12-c64-18-a",
+     "text": "Suyuqlik"
+    },
+    {
+     "id": "q12-c64-18-b",
+     "text": "Yoğ"
+    },
+    {
+     "id": "q12-c64-18-c",
+     "text": "Uglevod"
+    },
+    {
+     "id": "q12-c64-18-d",
+     "text": "Oqsil"
+    }
+   ],
+   "answerOptionId": "q12-c64-18-b",
+   "explanation": "Yoğ XSK ni çaqiradi va eng sekin hazm böladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o57",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-19",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Oşqozon yoki pilorus olib taşlangan bemorda ovqatdan 15–30 daqiqa keyin yurak urişi, terlaş va diareya paydo bölişining sababi nima?",
+   "options": [
+    {
+     "id": "q12-c64-19-a",
+     "text": "Öt pufagining qisqarmasligi"
+    },
+    {
+     "id": "q12-c64-19-b",
+     "text": "Gipertonik ximusning birdan içakka tuşib, suv tortişi"
+    },
+    {
+     "id": "q12-c64-19-c",
+     "text": "Kislotaning qizilöngaçga qaytişi"
+    },
+    {
+     "id": "q12-c64-19-d",
+     "text": "Motilin ortiqça ajralişi"
+    }
+   ],
+   "answerOptionId": "q12-c64-19-b",
+   "explanation": "Pilorus \"eşigi\" yöqolganda gipertonik ximus tez tuşadi va içakka suv tortiladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o61",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-20",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Yonboş içak oxirida segmentatsiyaning maksimal tezligi qança?",
+   "options": [
+    {
+     "id": "q12-c64-20-a",
+     "text": "≈3 marta/daqiqa"
+    },
+    {
+     "id": "q12-c64-20-b",
+     "text": "≈30 marta/daqiqa"
+    },
+    {
+     "id": "q12-c64-20-c",
+     "text": "8–9 marta/daqiqa"
+    },
+    {
+     "id": "q12-c64-20-d",
+     "text": "≈12 marta/daqiqa"
+    }
+   ],
+   "answerOptionId": "q12-c64-20-c",
+   "explanation": "Maksimal tezlikni sekin tölqinlar belgilaydi: ön ikki barmoqli içakda ≈12, yonboş içakda 8–9.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o65",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-21",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Ximus pilorusdan ileotsekal qopqoqqaça taxminan qança vaqtda yetadi?",
+   "options": [
+    {
+     "id": "q12-c64-21-a",
+     "text": "2–3 kunda"
+    },
+    {
+     "id": "q12-c64-21-b",
+     "text": "12–24 soatda"
+    },
+    {
+     "id": "q12-c64-21-c",
+     "text": "3–5 soatda"
+    },
+    {
+     "id": "q12-c64-21-d",
+     "text": "10–20 daqiqada"
+    }
+   ],
+   "answerOptionId": "q12-c64-21-c",
+   "explanation": "Peristaltik tölqinlar kuçsiz va qisqa, şuning uçun sof siljiş atigi ≈1 sm/daqiqa.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-22",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Migratsiyalovçi motor kompleksning qaysi fazasi kuçli tozalovçi qisqarişlardan iborat?",
+   "options": [
+    {
+     "id": "q12-c64-22-a",
+     "text": "II faza"
+    },
+    {
+     "id": "q12-c64-22-b",
+     "text": "III faza"
+    },
+    {
+     "id": "q12-c64-22-c",
+     "text": "I faza"
+    },
+    {
+     "id": "q12-c64-22-d",
+     "text": "Ovqatdan keyingi faza"
+    }
+   ],
+   "answerOptionId": "q12-c64-22-b",
+   "explanation": "I — tinç, II — tartibsiz, III — 5–10 daqiqalik kuçli ritmik qisqarişlar.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o77",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-23",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Oğir yuqumli diareyada ta’sirlovçi ximusni bir neça daqiqada yöğon içakka \"supurib\" taşlovçi harakat nima deyiladi?",
+   "options": [
+    {
+     "id": "q12-c64-23-a",
+     "text": "Segmentatsiya"
+    },
+    {
+     "id": "q12-c64-23-b",
+     "text": "Gaustral qisqariş"
+    },
+    {
+     "id": "q12-c64-23-c",
+     "text": "Peristaltik otiliş"
+    },
+    {
+     "id": "q12-c64-23-d",
+     "text": "Retropulsiya"
+    }
+   ],
+   "answerOptionId": "q12-c64-23-c",
+   "explanation": "Şilliq qavatning kuçli ta’sirlanişi uzoqqa ketuvçi kuçli peristaltik tölqinlarni çaqiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o73",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-24",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Ileotsekal qopqoq köriçakdan qança teskari bosimga çiday oladi?",
+   "options": [
+    {
+     "id": "q12-c64-24-a",
+     "text": "200 mm sim. ust."
+    },
+    {
+     "id": "q12-c64-24-b",
+     "text": "5–6 sm suv ust."
+    },
+    {
+     "id": "q12-c64-24-c",
+     "text": "Kamida 50–60 sm suv ust."
+    },
+    {
+     "id": "q12-c64-24-d",
+     "text": "Teskari bosimga umuman çidamaydi"
+    }
+   ],
+   "answerOptionId": "q12-c64-24-c",
+   "explanation": "Yonboş içak köriçakka börtib kirgani uçun bosim oşganda lablar siqilib yopiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o81",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-25",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Köriçak çözilganda ileotsekal sfinkter va yonboş içakda nima böladi?",
+   "options": [
+    {
+     "id": "q12-c64-25-a",
+     "text": "Sfinkter böşaşadi, peristaltika tormozlanadi"
+    },
+    {
+     "id": "q12-c64-25-b",
+     "text": "Sfinkter böşaşadi, peristaltika kuçayadi"
+    },
+    {
+     "id": "q12-c64-25-c",
+     "text": "Özgariş bölmaydi"
+    },
+    {
+     "id": "q12-c64-25-d",
+     "text": "Sfinkter qattiqroq qisqaradi, yonboş içak peristaltikasi tormozlanadi"
+    }
+   ],
+   "answerOptionId": "q12-c64-25-d",
+   "explanation": "Köriçakdan keladigan reflekslar köriçakka yangi ximus ötişini keçiktiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o83",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-26",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Yöğon içak kuniga qança najas qoldiradi?",
+   "options": [
+    {
+     "id": "q12-c64-26-a",
+     "text": "10–20 ml"
+    },
+    {
+     "id": "q12-c64-26-b",
+     "text": "80–200 ml"
+    },
+    {
+     "id": "q12-c64-26-c",
+     "text": "500–800 ml"
+    },
+    {
+     "id": "q12-c64-26-d",
+     "text": "1–2 l"
+    }
+   ],
+   "answerOptionId": "q12-c64-26-b",
+   "explanation": "Gaustralar najasni \"ağdarib\", suyuqlikni asta-sekin söradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o89",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-27",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Yöğon içakda massaviy harakat odatda kuniga neça marta böladi?",
+   "options": [
+    {
+     "id": "q12-c64-27-a",
+     "text": "Har soatda"
+    },
+    {
+     "id": "q12-c64-27-b",
+     "text": "Haftada bir marta"
+    },
+    {
+     "id": "q12-c64-27-c",
+     "text": "1–3 marta"
+    },
+    {
+     "id": "q12-c64-27-d",
+     "text": "10–15 marta"
+    }
+   ],
+   "answerOptionId": "q12-c64-27-c",
+   "explanation": "Seriya 10–30 daqiqa davom etadi, köpinça nonuştadan keyingi birinçi soatda.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o93",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-28",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Taşqi anal sfinkterni qaysi nerv boşqaradi?",
+   "options": [
+    {
+     "id": "q12-c64-28-a",
+     "text": "Simpatik tutqiç nervlari"
+    },
+    {
+     "id": "q12-c64-28-b",
+     "text": "Jinsiy (pudendal) nerv"
+    },
+    {
+     "id": "q12-c64-28-c",
+     "text": "Çanoq nervi"
+    },
+    {
+     "id": "q12-c64-28-d",
+     "text": "Vagus"
+    }
+   ],
+   "answerOptionId": "q12-c64-28-b",
+   "explanation": "Taşqi sfinkter skelet muşagi; somatik pudendal nerv orqali ixtiyoriy boşqariladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o99",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-29",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Defekatsiyani kuçli jarayonga aylantiruvçi parasimpatik refleks yoyi qanday ötadi?",
+   "options": [
+    {
+     "id": "q12-c64-29-a",
+     "text": "Töğri içak → T5–L2 → simpatik nervlar"
+    },
+    {
+     "id": "q12-c64-29-b",
+     "text": "Faqat mienterik çigal içida"
+    },
+    {
+     "id": "q12-c64-29-c",
+     "text": "Töğri içak → orqa miyaning S2–S4 segmentlari → çanoq nervlari"
+    },
+    {
+     "id": "q12-c64-29-d",
+     "text": "Töğri içak → vagus → uzunçoq miya → vagus"
+    }
+   ],
+   "answerOptionId": "q12-c64-29-c",
+   "explanation": "Bu refleks peristaltikani kuçaytirib, içki sfinkterni böşaştiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o103",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c64-30",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch64",
+   "stem": "Defekatsiya istagini doim bosib yuradigan odamda nima rivojlanadi?",
+   "options": [
+    {
+     "id": "q12-c64-30-a",
+     "text": "Içki sfinkterning falaji"
+    },
+    {
+     "id": "q12-c64-30-b",
+     "text": "Reflekslar susayib, surunkali qabziyat"
+    },
+    {
+     "id": "q12-c64-30-c",
+     "text": "Massaviy harakat kuçayişi"
+    },
+    {
+     "id": "q12-c64-30-d",
+     "text": "Diareya"
+    }
+   ],
+   "answerOptionId": "q12-c64-30-b",
+   "explanation": "Sun’iy qözğatilgan refleks tabiiysidek samarali emas; tabiiy reflekslar vaqt ötib susayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch64",
+    "topicId": "12",
+    "blockId": "ch64-o106",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c65-01",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch65",
-   "stem": "Oşqozon-içak bezlarining ikki asosiy vazifasi qaysilar?",
+   "stem": "Hazm yöliga kuniga taxminan qança şira ajraladi?",
    "options": [
     {
      "id": "q12-c65-01-a",
-     "text": "Faqat suv va tuz ajratiş"
+     "text": "≈2 litr"
     },
     {
      "id": "q12-c65-01-b",
-     "text": "Vitamin sintezi va safro ajratiş"
+     "text": "≈20 litr"
     },
     {
      "id": "q12-c65-01-c",
-     "text": "Gormonlar va qon hujayralarini işlab çiqariş"
+     "text": "≈1 litr"
     },
     {
      "id": "q12-c65-01-d",
-     "text": "Hazm fermentlarini va himoya qiluvçi şilliq (mukus) ajratiş"
+     "text": "≈7 litr"
     }
    ],
    "answerOptionId": "q12-c65-01-d",
-   "explanation": "Fermentlar oğizdan yonboş içak oxirigaça, şilliq esa oğizdan anusgaça ajraladi.",
+   "explanation": "Içilgan suvdan bir neça barobar köp; deyarli hammasi qayta söriladi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch65",
     "topicId": "12",
-    "blockId": "ch65-u2",
-    "printedPage": 759,
-    "pdfPage": 764,
-    "basis": "summary_uz"
+    "blockId": "ch65-o2",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c65-02",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch65",
-   "stem": "Parasimpatik stimulyatsiya oşqozon-içak bezlariga qanday ta’sir qiladi?",
+   "stem": "Quyidagi şiralardan qaysi biri kislotali?",
    "options": [
     {
      "id": "q12-c65-02-a",
-     "text": "Ta’sir qilmaydi"
+     "text": "Brunner bezlari şirasi"
     },
     {
      "id": "q12-c65-02-b",
-     "text": "Sekretsiyani töxtatadi"
+     "text": "Pankreas şirasi"
     },
     {
      "id": "q12-c65-02-c",
-     "text": "Deyarli doim sekretsiyani oşiradi"
+     "text": "Oşqozon şirasi"
     },
     {
      "id": "q12-c65-02-d",
-     "text": "Faqat yöğon içakka ta’sir qiladi"
+     "text": "Öt"
     }
    ],
    "answerOptionId": "q12-c65-02-c",
-   "explanation": "Parasimpatik (IX, X va tos nervlari) sekretsiyani oşiradi; simpatik esa möl sekretsiyani vazokonstriksiya orqali kamaytirişi mumkin.",
+   "explanation": "Oşqozondan taşqari barça hazm şiralari neytral yoki işqoriy.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch65",
     "topicId": "12",
-    "blockId": "ch65-u8",
-    "printedPage": 759,
-    "pdfPage": 764,
-    "basis": "summary_uz"
+    "blockId": "ch65-o4",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c65-03",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch65",
-   "stem": "Bez hujayrasida sekretor pufakçalarning ekzotsitozini nima qözğatadi?",
+   "stem": "Parasimpatik nerv kuçli sekretsiya çaqirib turganda simpatik qözğaliş qöşilsa, sekretsiya odatda qanday özgaradi?",
    "options": [
     {
      "id": "q12-c65-03-a",
-     "text": "K⁺ çiqişi"
+     "text": "Bir neça barobar oşadi"
     },
     {
      "id": "q12-c65-03-b",
-     "text": "Nerv yoki gormon signali tufayli Ca²⁺ kirişi"
+     "text": "Kamayadi, çunki bezlarga keladigan qon kamayadi"
     },
     {
      "id": "q12-c65-03-c",
-     "text": "ATP ning tugaşi"
+     "text": "Faqat ferment tarkibi özgaradi"
     },
     {
      "id": "q12-c65-03-d",
-     "text": "Glyukoza kirişi"
+     "text": "Özgarmaydi"
     }
    ],
    "answerOptionId": "q12-c65-03-b",
-   "explanation": "Signal kelganda Ca²⁺ kiradi, pufakçalar apikal membrana bilan qöşilib taşqariga çiqadi.",
-   "difficulty": "medium",
+   "explanation": "Simpatik ta’sir özi ozgina oşiradi, lekin tomirlarni toraytirib, kuçli sekretsiyani susaytiradi.",
+   "difficulty": "hard",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch65",
     "topicId": "12",
-    "blockId": "ch65-u10",
-    "printedPage": 759,
-    "pdfPage": 764,
-    "basis": "summary_uz"
+    "blockId": "ch65-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c65-04",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch65",
-   "stem": "Ingiçka içakdagi çuqurçalar qanday nomlanadi?",
+   "stem": "Sekretor pufakçalarning membranaga qöşilib, mazmunini çiqarişini (ekzotsitoz) qaysi ion boşlaydi?",
    "options": [
     {
      "id": "q12-c65-04-a",
-     "text": "Atsinuslar"
+     "text": "Cl⁻"
     },
     {
      "id": "q12-c65-04-b",
-     "text": "Brunner bezlari"
+     "text": "Na⁺"
     },
     {
      "id": "q12-c65-04-c",
-     "text": "Lieberkühn kriptalari"
+     "text": "Ca²⁺"
     },
     {
      "id": "q12-c65-04-d",
-     "text": "Oksintik bezlar"
+     "text": "K⁺"
     }
    ],
    "answerOptionId": "q12-c65-04-c",
-   "explanation": "Ingiçka içak çuqurçalari Lieberkühn kriptalari deyiladi; ular içida maxsus sekretor hujayralar bor.",
+   "explanation": "Signal membrananing Ca²⁺ ötkazuvçanligini oşiradi, kirgan Ca²⁺ ekzotsitozni boşlaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch65",
     "topicId": "12",
-    "blockId": "ch65-u6",
-    "printedPage": 759,
-    "pdfPage": 764,
-    "basis": "summary_uz"
+    "blockId": "ch65-o13",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-05",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Sölakdagi kraxmalni parçalovçi ferment qaysi?",
+   "options": [
+    {
+     "id": "q12-c65-05-a",
+     "text": "Ptialin (α-amilaza)"
+    },
+    {
+     "id": "q12-c65-05-b",
+     "text": "Pepsin"
+    },
+    {
+     "id": "q12-c65-05-c",
+     "text": "Tripsin"
+    },
+    {
+     "id": "q12-c65-05-d",
+     "text": "Lipaza"
+    }
+   ],
+   "answerOptionId": "q12-c65-05-a",
+   "explanation": "Ptialin seroz sekret tarkibida, asosan quloq oldi bezidan ajraladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-06",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Sölak nima uçun gipotonik böladi?",
+   "options": [
+    {
+     "id": "q12-c65-06-a",
+     "text": "Nayçada tuz söriladi, lekin suv deyarli sörilmaydi"
+    },
+    {
+     "id": "q12-c65-06-b",
+     "text": "Sölakda oqsil yöq"
+    },
+    {
+     "id": "q12-c65-06-c",
+     "text": "Nayçada köp suv qöşiladi"
+    },
+    {
+     "id": "q12-c65-06-d",
+     "text": "Atsinus faqat suv ajratadi"
+    }
+   ],
+   "answerOptionId": "q12-c65-06-a",
+   "explanation": "Na⁺ va Cl⁻ nayçada sörilib, nayça devori suvni ötkazmagani uçun sölak suyulib qoladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o29",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-07",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Sölak nayçasida qaysi ionlar sekretsiya qilinadi?",
+   "options": [
+    {
+     "id": "q12-c65-07-a",
+     "text": "Na⁺ va Cl⁻"
+    },
+    {
+     "id": "q12-c65-07-b",
+     "text": "Ca²⁺ va Mg²⁺"
+    },
+    {
+     "id": "q12-c65-07-c",
+     "text": "H⁺ va Cl⁻"
+    },
+    {
+     "id": "q12-c65-07-d",
+     "text": "K⁺ va HCO₃⁻"
+    }
+   ],
+   "answerOptionId": "q12-c65-07-d",
+   "explanation": "Na⁺ va Cl⁻ söriladi, K⁺ va HCO₃⁻ esa nayçaga çiqariladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-08",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Sölak juda tez ajralganda uning tarkibi qanday özgaradi?",
+   "options": [
+    {
+     "id": "q12-c65-08-a",
+     "text": "NaCl köpayib plazmaga yaqinlaşadi, çunki nayça uni qayta işlab ulgurmaydi"
+    },
+    {
+     "id": "q12-c65-08-b",
+     "text": "HCO₃⁻ butunlay yöqoladi"
+    },
+    {
+     "id": "q12-c65-08-c",
+     "text": "NaCl yanada kamayadi"
+    },
+    {
+     "id": "q12-c65-08-d",
+     "text": "K⁺ 20 barobar oşadi"
+    }
+   ],
+   "answerOptionId": "q12-c65-08-a",
+   "explanation": "Oqim tezlaşganda nayçadagi söriliş töliqsiz qoladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-09",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Quloq oldi bezini qaysi nerv innervatsiya qiladi?",
+   "options": [
+    {
+     "id": "q12-c65-09-a",
+     "text": "XII nerv"
+    },
+    {
+     "id": "q12-c65-09-b",
+     "text": "V nerv"
+    },
+    {
+     "id": "q12-c65-09-c",
+     "text": "VII nerv (yuqori sölak yadrosidan)"
+    },
+    {
+     "id": "q12-c65-09-d",
+     "text": "IX nerv (pastki sölak yadrosidan)"
+    }
+   ],
+   "answerOptionId": "q12-c65-09-d",
+   "explanation": "Yuqori yadro VII nerv orqali jağ osti va til osti bezlarini, pastki yadro IX nerv orqali quloq oldi bezini boşqaradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o39",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-10",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Qaysi ta’m sölak ajralişini ayniqsa kuçli oşiradi?",
+   "options": [
+    {
+     "id": "q12-c65-10-a",
+     "text": "Taxir"
+    },
+    {
+     "id": "q12-c65-10-b",
+     "text": "Ta’msiz suv"
+    },
+    {
+     "id": "q12-c65-10-c",
+     "text": "Şirin"
+    },
+    {
+     "id": "q12-c65-10-d",
+     "text": "Nordon"
+    }
+   ],
+   "answerOptionId": "q12-c65-10-d",
+   "explanation": "Nordon ta’m sölakni tinç holatdagidan 8–20 barobar köpaytiradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o40",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-11",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Oşqozonning parietal hujayralari nimani ajratadi?",
+   "options": [
+    {
+     "id": "q12-c65-11-a",
+     "text": "HCl va içki omil"
+    },
+    {
+     "id": "q12-c65-11-b",
+     "text": "Pepsinogen"
+    },
+    {
+     "id": "q12-c65-11-c",
+     "text": "Gastrin"
+    },
+    {
+     "id": "q12-c65-11-d",
+     "text": "Gistamin"
+    }
+   ],
+   "answerOptionId": "q12-c65-11-a",
+   "explanation": "Pepsinogenni boş hujayralar, gastrinni G hujayralar, gistaminni ECL hujayralar ajratadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o51",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-12",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Parietal hujayra ajratgan kislotaning pH i taxminan qança?",
+   "options": [
+    {
+     "id": "q12-c65-12-a",
+     "text": "≈5,0"
+    },
+    {
+     "id": "q12-c65-12-b",
+     "text": "≈0,8"
+    },
+    {
+     "id": "q12-c65-12-c",
+     "text": "≈3,5"
+    },
+    {
+     "id": "q12-c65-12-d",
+     "text": "≈7,0"
+    }
+   ],
+   "answerOptionId": "q12-c65-12-b",
+   "explanation": "Bu pH da H⁺ konsentratsiyasi arterial qondagidan ≈3 million barobar yuqori.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o54",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-13",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Parietal hujayrada H⁺ ni kanalçaga çiqaruvçi asosiy nasos qaysi?",
+   "options": [
+    {
+     "id": "q12-c65-13-a",
+     "text": "H⁺–K⁺-ATFaza"
+    },
+    {
+     "id": "q12-c65-13-b",
+     "text": "Ca²⁺-ATFaza"
+    },
+    {
+     "id": "q12-c65-13-c",
+     "text": "Na⁺–K⁺-ATFaza"
+    },
+    {
+     "id": "q12-c65-13-d",
+     "text": "Na⁺–H⁺ almaştirgiç"
+    }
+   ],
+   "answerOptionId": "q12-c65-13-a",
+   "explanation": "Proton nasosi H⁺ ni K⁺ ga almaştirib kanalçaga çiqaradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o55",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-14",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Ovqatdan keyin siydik biroz işqoriylaşişining sababi nima?",
+   "options": [
+    {
+     "id": "q12-c65-14-a",
+     "text": "Parietal hujayra har bir H⁺ ga bitta HCO₃⁻ ni qonga çiqaradi"
+    },
+    {
+     "id": "q12-c65-14-b",
+     "text": "Buyrak H⁺ ni köproq çiqaradi"
+    },
+    {
+     "id": "q12-c65-14-c",
+     "text": "Sölak yutiladi"
+    },
+    {
+     "id": "q12-c65-14-d",
+     "text": "Pankreas şirasi qonga sörilib ketadi"
+    }
+   ],
+   "answerOptionId": "q12-c65-14-a",
+   "explanation": "Qon tomondagi Cl⁻–HCO₃⁻ almaştirgiç HCO₃⁻ ni qonga çiqaradi — \"işqoriy tölqin\".",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o59",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-15",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Pepsinogen pepsinga qanday aylanadi?",
+   "options": [
+    {
+     "id": "q12-c65-15-a",
+     "text": "Enterokinaza ta’sirida"
+    },
+    {
+     "id": "q12-c65-15-b",
+     "text": "Tripsin ta’sirida"
+    },
+    {
+     "id": "q12-c65-15-c",
+     "text": "Öt tuzlari ta’sirida"
+    },
+    {
+     "id": "q12-c65-15-d",
+     "text": "HCl ga tegişi bilan"
+    }
+   ],
+   "answerOptionId": "q12-c65-15-d",
+   "explanation": "Kislotada pepsinogen parçalanib, faol pepsinga aylanadi; pepsin pH 5 dan yuqorida işlamaydi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o62",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-16",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Gastrin parietal hujayrani asosan qaysi yöl bilan qözğatadi?",
+   "options": [
+    {
+     "id": "q12-c65-16-a",
+     "text": "ECL hujayralardan gistamin ajratib"
+    },
+    {
+     "id": "q12-c65-16-b",
+     "text": "Pepsinogen orqali"
+    },
+    {
+     "id": "q12-c65-16-c",
+     "text": "Somatostatin ajratib"
+    },
+    {
+     "id": "q12-c65-16-d",
+     "text": "Vagusni qözğatib"
+    }
+   ],
+   "answerOptionId": "q12-c65-16-a",
+   "explanation": "Kislota hosil bölişi ECL hujayralar ajratgan gistamin miqdoriga töğridan-töğri boğliq.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o71",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-17",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Antrumda pH 3 dan pastga tuşganda gastrin ajralişi qanday mexanizm bilan kamayadi?",
+   "options": [
+    {
+     "id": "q12-c65-17-a",
+     "text": "Vagus atsetilxolin ajratadi"
+    },
+    {
+     "id": "q12-c65-17-b",
+     "text": "Pepsin gastrinni parçalaydi"
+    },
+    {
+     "id": "q12-c65-17-c",
+     "text": "D hujayralar somatostatin ajratib, G hujayralarni tösadi"
+    },
+    {
+     "id": "q12-c65-17-d",
+     "text": "ECL hujayralar gistamin ajratadi"
+    }
+   ],
+   "answerOptionId": "q12-c65-17-c",
+   "explanation": "Bu manfiy teskari aloqa kislotaning ortiqça hosil bölişini töxtatadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o73",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-18",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Nima uçun omeprazol kislotani famotidindan kuçliroq kamaytiradi?",
+   "options": [
+    {
+     "id": "q12-c65-18-a",
+     "text": "U uçala signal yöli yetib boradigan proton nasosining özini tösadi"
+    },
+    {
+     "id": "q12-c65-18-b",
+     "text": "U kislotani neytrallaydi"
+    },
+    {
+     "id": "q12-c65-18-c",
+     "text": "U gastrin ajralişini töxtatadi"
+    },
+    {
+     "id": "q12-c65-18-d",
+     "text": "U faqat gistamin retseptorini tösadi"
+    }
+   ],
+   "answerOptionId": "q12-c65-18-a",
+   "explanation": "Famotidin faqat H₂ yölini yopadi; omeprazol umumiy \"jömrak\" — H⁺–K⁺-ATFazani bloklaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o75",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-19",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Ovqatlanişdagi oşqozon sekretsiyasining eng katta qismi (≈60 %) qaysi fazaga töğri keladi?",
+   "options": [
+    {
+     "id": "q12-c65-19-a",
+     "text": "Içak fazasi"
+    },
+    {
+     "id": "q12-c65-19-b",
+     "text": "Boş fazasi"
+    },
+    {
+     "id": "q12-c65-19-c",
+     "text": "Oraliq (interdigestiv) davr"
+    },
+    {
+     "id": "q12-c65-19-d",
+     "text": "Oşqozon fazasi"
+    }
+   ],
+   "answerOptionId": "q12-c65-19-d",
+   "explanation": "Boş fazasi ≈30 %, oşqozon fazasi ≈60 %, içak fazasi ≈10 %.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o79",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-20",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Oşqozon sekretsiyasining boş fazasi qaysi nerv orqali amalga oşadi?",
+   "options": [
+    {
+     "id": "q12-c65-20-a",
+     "text": "Til osti nervi"
+    },
+    {
+     "id": "q12-c65-20-b",
+     "text": "Vagus"
+    },
+    {
+     "id": "q12-c65-20-c",
+     "text": "Çanoq nervi"
+    },
+    {
+     "id": "q12-c65-20-d",
+     "text": "Simpatik nervlar"
+    }
+   ],
+   "answerOptionId": "q12-c65-20-b",
+   "explanation": "Ovqatni köriş, hidlaş, ta’mi va u haqda öylaş signallari vagus orqali oşqozonga keladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o78",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-21",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Pankreas fermentlarini asosan qaysi tuzilmalar ajratadi?",
+   "options": [
+    {
+     "id": "q12-c65-21-a",
+     "text": "Nayçalar"
+    },
+    {
+     "id": "q12-c65-21-b",
+     "text": "Langergans oroqçalari"
+    },
+    {
+     "id": "q12-c65-21-c",
+     "text": "Brunner bezlari"
+    },
+    {
+     "id": "q12-c65-21-d",
+     "text": "Atsinuslar"
+    }
+   ],
+   "answerOptionId": "q12-c65-21-d",
+   "explanation": "Atsinuslar ferment, nayçalar esa NaHCO₃ eritmasini ajratadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o15",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-22",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Tripsinogenni içakda faollaştiruvçi ferment qaysi?",
+   "options": [
+    {
+     "id": "q12-c65-22-a",
+     "text": "Lipaza"
+    },
+    {
+     "id": "q12-c65-22-b",
+     "text": "Ximotripsin"
+    },
+    {
+     "id": "q12-c65-22-c",
+     "text": "Enterokinaza"
+    },
+    {
+     "id": "q12-c65-22-d",
+     "text": "Pepsin"
+    }
+   ],
+   "answerOptionId": "q12-c65-22-c",
+   "explanation": "Enterokinaza tripsinogenni tripsinga aylantiradi, tripsin esa qolgan fermentlarni faollaştiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o96",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-23",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Pankreasni öz fermentlaridan himoya qiluvçi asosiy modda qaysi?",
+   "options": [
+    {
+     "id": "q12-c65-23-a",
+     "text": "Enterokinaza"
+    },
+    {
+     "id": "q12-c65-23-b",
+     "text": "Kolipaza"
+    },
+    {
+     "id": "q12-c65-23-c",
+     "text": "Sekretin"
+    },
+    {
+     "id": "q12-c65-23-d",
+     "text": "Tripsin ingibitori"
+    }
+   ],
+   "answerOptionId": "q12-c65-23-d",
+   "explanation": "Tripsin boşqa fermentlarni faollaştirgani uçun bitta ingibitor hammasini \"qulfda\" uşlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o97",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-24",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Pankreas nayçasida HCO₃⁻ ning böşliqqa çiqişi qaysi kanal orqali Cl⁻ qaytişiga boğliq?",
+   "options": [
+    {
+     "id": "q12-c65-24-a",
+     "text": "ENaC"
+    },
+    {
+     "id": "q12-c65-24-b",
+     "text": "SGLT1"
+    },
+    {
+     "id": "q12-c65-24-c",
+     "text": "Akvaporin"
+    },
+    {
+     "id": "q12-c65-24-d",
+     "text": "CFTR"
+    }
+   ],
+   "answerOptionId": "q12-c65-24-d",
+   "explanation": "Cl⁻–HCO₃⁻ almaştirgiç uçun Cl⁻ CFTR orqali böşliqqa qaytib turişi kerak; mukovistsidozda u buzilgan.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o103",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-25",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Sekretinning pankreasga asosiy ta’siri nima?",
+   "options": [
+    {
+     "id": "q12-c65-25-a",
+     "text": "Tripsinogenni faollaştiriş"
+    },
+    {
+     "id": "q12-c65-25-b",
+     "text": "Nayçalardan köp suv va NaHCO₃ ajratiş"
+    },
+    {
+     "id": "q12-c65-25-c",
+     "text": "Atsinuslardan köp ferment ajratiş"
+    },
+    {
+     "id": "q12-c65-25-d",
+     "text": "Insulin ajralişini oşiriş"
+    }
+   ],
+   "answerOptionId": "q12-c65-25-b",
+   "explanation": "Sekretin HCO₃⁻ ga boy (145 mEkv/l gaça) suyuqlik çaqiradi, fermentlarni esa XSK va vagus kuçaytiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o110",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-26",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Ovqatdan keyingi pankreas fermentlarining taxminan qança qismi XSK hisobiga ajraladi?",
+   "options": [
+    {
+     "id": "q12-c65-26-a",
+     "text": "5–10 %"
+    },
+    {
+     "id": "q12-c65-26-b",
+     "text": "≈100 %"
+    },
+    {
+     "id": "q12-c65-26-c",
+     "text": "≈20 %"
+    },
+    {
+     "id": "q12-c65-26-d",
+     "text": "70–80 %"
+    }
+   ],
+   "answerOptionId": "q12-c65-26-d",
+   "explanation": "Boş fazasida vagus ≈20 %, oşqozon fazasida 5–10 % beradi; asosiy qismi — XSK.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o113",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-27",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Jigar kuniga qança öt ajratadi?",
+   "options": [
+    {
+     "id": "q12-c65-27-a",
+     "text": "100–200 ml"
+    },
+    {
+     "id": "q12-c65-27-b",
+     "text": "2–3 l"
+    },
+    {
+     "id": "q12-c65-27-c",
+     "text": "600–1000 ml"
+    },
+    {
+     "id": "q12-c65-27-d",
+     "text": "30–60 ml"
+    }
+   ],
+   "answerOptionId": "q12-c65-27-c",
+   "explanation": "Öt pufagining hajmi esa atigi 30–60 ml.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o119",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-28",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Öt pufagi hajmi 30–60 ml bölsa ham, 12 soatlik ötni qanday siğdiradi?",
+   "options": [
+    {
+     "id": "q12-c65-28-a",
+     "text": "Ötni jigarga qaytarib yuboradi"
+    },
+    {
+     "id": "q12-c65-28-b",
+     "text": "Na⁺, Cl⁻ va suvni sörib, ötni 5–20 barobar quyuqlaştiradi"
+    },
+    {
+     "id": "q12-c65-28-c",
+     "text": "Öt tuzlarini parçalaydi"
+    },
+    {
+     "id": "q12-c65-28-d",
+     "text": "Ötni doimiy ravişda içakka quyadi"
+    }
+   ],
+   "answerOptionId": "q12-c65-28-b",
+   "explanation": "Pufak devori Na⁺ ni faol söradi, ortidan Cl⁻ va suv ketadi; öt tuzlari va xolesterin qoladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o124",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-29",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Öt pufagini qisqartiruvçi eng kuçli stimul nima?",
+   "options": [
+    {
+     "id": "q12-c65-29-a",
+     "text": "Sekretin"
+    },
+    {
+     "id": "q12-c65-29-b",
+     "text": "XSK"
+    },
+    {
+     "id": "q12-c65-29-c",
+     "text": "Gastrin"
+    },
+    {
+     "id": "q12-c65-29-d",
+     "text": "Simpatik qözğaliş"
+    }
+   ],
+   "answerOptionId": "q12-c65-29-b",
+   "explanation": "XSK ni asosan yoğli ovqat çaqiradi; u bir vaqtda Oddi sfinkterini ham böşaştiradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o128",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-30",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Öt tuzlarining qança qismi içakdan qayta sörilib, jigarga qaytadi?",
+   "options": [
+    {
+     "id": "q12-c65-30-a",
+     "text": "≈94 %"
+    },
+    {
+     "id": "q12-c65-30-b",
+     "text": "100 %"
+    },
+    {
+     "id": "q12-c65-30-c",
+     "text": "≈50 %"
+    },
+    {
+     "id": "q12-c65-30-d",
+     "text": "≈10 %"
+    }
+   ],
+   "answerOptionId": "q12-c65-30-a",
+   "explanation": "Ular asosan yonboş içak oxirida faol taşiş bilan söriladi va ≈17 marta aylanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o133",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-31",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Öt tuzlari bölmasa, yeyilgan yoğning qança qismi najas bilan yöqolişi mumkin?",
+   "options": [
+    {
+     "id": "q12-c65-31-a",
+     "text": "1–2 %"
+    },
+    {
+     "id": "q12-c65-31-b",
+     "text": "90 % dan köp"
+    },
+    {
+     "id": "q12-c65-31-c",
+     "text": "40 % gaça"
+    },
+    {
+     "id": "q12-c65-31-d",
+     "text": "Yöqolmaydi"
+    }
+   ],
+   "answerOptionId": "q12-c65-31-c",
+   "explanation": "Öt tuzlari mitsella hosil qilib, yoğ mahsulotlarini şilliq qavatga taşiydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o132",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-32",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Yonboş içak oxiri olib taşlangan bemorda xologen diareya nima uçun boşlanadi?",
+   "options": [
+    {
+     "id": "q12-c65-32-a",
+     "text": "Sörilmagan öt tuzlari yöğon içakka ötib, suv ajralişini qözğatadi"
+    },
+    {
+     "id": "q12-c65-32-b",
+     "text": "Gastrin köp ajraladi"
+    },
+    {
+     "id": "q12-c65-32-c",
+     "text": "Laktaza yetişmaydi"
+    },
+    {
+     "id": "q12-c65-32-d",
+     "text": "Pankreas lipazasi yöqoladi"
+    }
+   ],
+   "answerOptionId": "q12-c65-32-a",
+   "explanation": "Öt tuzlari faol söriladigan joy yöqolgan; ular yöğon içakni ta’sirlaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o137",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-33",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Xolesterin toşi hosil bölişiga quyidagilardan qaysi biri olib kelmaydi?",
+   "options": [
+    {
+     "id": "q12-c65-33-a",
+     "text": "Ötda xolesterinning ortiqçaligi"
+    },
+    {
+     "id": "q12-c65-33-b",
+     "text": "Ötda öt tuzlari va letsitinning köpligi"
+    },
+    {
+     "id": "q12-c65-33-c",
+     "text": "Öt pufagining sust böşalişi"
+    },
+    {
+     "id": "q12-c65-33-d",
+     "text": "Pufak yalliğlanişi"
+    }
+   ],
+   "answerOptionId": "q12-c65-33-b",
+   "explanation": "Öt tuzlari va letsitin xolesterinni mitsellalarda eritib turadi; ularning kamligi toş xavfini oşiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o139",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-34",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Toş Fater sörğiçini tiqsa, sariqlikdan taşqari qaysi asorat kutiladi?",
+   "options": [
+    {
+     "id": "q12-c65-34-a",
+     "text": "Axalaziya"
+    },
+    {
+     "id": "q12-c65-34-b",
+     "text": "Ötkir pankreatit"
+    },
+    {
+     "id": "q12-c65-34-c",
+     "text": "Megakolon"
+    },
+    {
+     "id": "q12-c65-34-d",
+     "text": "Pernitsioz anemiya"
+    }
+   ],
+   "answerOptionId": "q12-c65-34-b",
+   "explanation": "Sörğiçda pankreas yöli ham umumiy öt yöliga qöşiladi; sekret töplanadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o143",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-35",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Brunner bezlarining asosiy vazifasi nima?",
+   "options": [
+    {
+     "id": "q12-c65-35-a",
+     "text": "Fermentlar ajratiş"
+    },
+    {
+     "id": "q12-c65-35-b",
+     "text": "Yoğni emulsiyalaş"
+    },
+    {
+     "id": "q12-c65-35-c",
+     "text": "Gastrin ajratiş"
+    },
+    {
+     "id": "q12-c65-35-d",
+     "text": "Ön ikki barmoqli içakni kislotadan himoya qiluvçi işqoriy şilliq ajratiş"
+    }
+   ],
+   "answerOptionId": "q12-c65-35-d",
+   "explanation": "Brunner bezlarini simpatik qözğaliş tormozlaydi — bu ön ikki barmoqli içak yarasiga moyillik bilan boğliq bölişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o147",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-36",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Liberkyun kriptalari kuniga qança suyuqlik ajratadi?",
+   "options": [
+    {
+     "id": "q12-c65-36-a",
+     "text": "≈1800 ml"
+    },
+    {
+     "id": "q12-c65-36-b",
+     "text": "≈5 l"
+    },
+    {
+     "id": "q12-c65-36-c",
+     "text": "≈200 ml"
+    },
+    {
+     "id": "q12-c65-36-d",
+     "text": "≈50 ml"
+    }
+   ],
+   "answerOptionId": "q12-c65-36-a",
+   "explanation": "Bu deyarli sof hujayradan taşqari suyuqlik, pH 7,5–8,0; u vorsinkalarda qayta söriladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o152",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-37",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Ingiçka içakning disaxaridaza va peptidaza fermentlari qayerda ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q12-c65-37-a",
+     "text": "Pankreas yölida"
+    },
+    {
+     "id": "q12-c65-37-b",
+     "text": "Oşqozonda"
+    },
+    {
+     "id": "q12-c65-37-c",
+     "text": "Içak böşliğidagi şirada erkin holda"
+    },
+    {
+     "id": "q12-c65-37-d",
+     "text": "Enterotsitlarning çötkasimon hoşiyasida"
+    }
+   ],
+   "answerOptionId": "q12-c65-37-d",
+   "explanation": "Toza içak şirasida ferment deyarli yöq; fermentlar mikrovorsinkalar membranasida.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o154",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c65-38",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch65",
+   "stem": "Ingiçka içak enterotsitining umri taxminan qança?",
+   "options": [
+    {
+     "id": "q12-c65-38-a",
+     "text": "≈5 soat"
+    },
+    {
+     "id": "q12-c65-38-b",
+     "text": "≈120 kun"
+    },
+    {
+     "id": "q12-c65-38-c",
+     "text": "≈1 yil"
+    },
+    {
+     "id": "q12-c65-38-d",
+     "text": "≈5 kun"
+    }
+   ],
+   "answerOptionId": "q12-c65-38-d",
+   "explanation": "Kripta tubidagi hujayralar tinimsiz bölinib, vorsinka uçiga köçadi va tökilib ketadi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch65",
+    "topicId": "12",
+    "blockId": "ch65-o156",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c66-01",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch66",
-   "stem": "Ozuqalarning hazm bölişi qanday kimyoviy jarayon?",
+   "stem": "Uglevod, oqsil va yoğlarning hazmi qaysi umumiy kimyoviy jarayonga asoslangan?",
    "options": [
     {
      "id": "q12-c66-01-a",
@@ -558,320 +3446,2534 @@
     }
    ],
    "answerOptionId": "q12-c66-01-c",
-   "explanation": "Ozuqalar kondensatsiya bilan hosil bölgan; hazm buning teskarisi — suv qöşilişi bilan parçalaniş (gidroliz).",
+   "explanation": "Fermentlar suvning H⁺ va OH⁻ ini qaytarib, boğlarni uzadi.",
    "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch66",
     "topicId": "12",
-    "blockId": "ch66-u3",
-    "printedPage": 775,
-    "pdfPage": 780,
-    "basis": "summary_uz"
+    "blockId": "ch66-o5",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c66-02",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch66",
-   "stem": "Nima uçun selluloza odam uçun ozuqa emas?",
+   "stem": "Nima uçun sellyuloza odam uçun ozuqa emas?",
    "options": [
     {
      "id": "q12-c66-02-a",
-     "text": "Selluloza suvda erimaydi"
+     "text": "U suvda erimaydi"
     },
     {
      "id": "q12-c66-02-b",
-     "text": "Selluloza oşqozonda parçalanadi"
+     "text": "U oşqozonda parçalanib ketadi"
     },
     {
      "id": "q12-c66-02-c",
-     "text": "Odamda uni parçalovçi ferment yöq"
+     "text": "Odamda uni parçalaydigan ferment yöq"
     },
     {
      "id": "q12-c66-02-d",
-     "text": "Selluloza zaharli"
+     "text": "U faqat yöğon içakda söriladi"
     }
    ],
    "answerOptionId": "q12-c66-02-c",
-   "explanation": "Selluloza köp bölsa ham, odamda uni parçalovçi ferment yöq.",
-   "difficulty": "medium",
+   "explanation": "Sellyuloza uglevod, lekin hazm fermentlari uni gidroliz qila olmaydi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch66",
     "topicId": "12",
-    "blockId": "ch66-u6",
-    "printedPage": 775,
-    "pdfPage": 780,
-    "basis": "summary_uz"
+    "blockId": "ch66-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c66-03",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch66",
-   "stem": "Sölak amilazasi (ptialin) qaysi pH dan pastda işlamaydi?",
+   "stem": "Ovqat oşqozon şirasi bilan aralaşguniça sölak amilazasi kraxmalning taxminan qança qismini parçalab ulguradi?",
    "options": [
     {
      "id": "q12-c66-03-a",
-     "text": "pH 2,0 dan pastda"
+     "text": "100 %"
     },
     {
      "id": "q12-c66-03-b",
-     "text": "pH 8,0 dan pastda"
+     "text": "80–90 %"
     },
     {
      "id": "q12-c66-03-c",
-     "text": "pH 4,0 dan pastda"
+     "text": "30–40 %"
     },
     {
      "id": "q12-c66-03-d",
-     "text": "pH 7,0 dan pastda"
+     "text": "1–2 %"
     }
    ],
    "answerOptionId": "q12-c66-03-c",
-   "explanation": "Şunga qaramay, oşqozon şirasi bilan aralaşgunça kraxmalning 30–40% gaça hazm böladi.",
+   "explanation": "pH 4 dan pastga tuşgaç amilaza töxtaydi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch66",
     "topicId": "12",
-    "blockId": "ch66-u8",
-    "printedPage": 775,
-    "pdfPage": 780,
-    "basis": "summary_uz"
+    "blockId": "ch66-o9",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c66-04",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch66",
-   "stem": "Laktaza laktozani qaysi monosaxaridlarga parçalaydi?",
+   "stem": "Ximus ön ikki barmoqli içakka tuşgaç uglevodlar qança vaqtda deyarli butunlay maltoza va kiçik polimerlargaça parçalanadi?",
    "options": [
     {
      "id": "q12-c66-04-a",
-     "text": "Galaktoza va glyukoza"
+     "text": "15–30 daqiqada"
     },
     {
      "id": "q12-c66-04-b",
-     "text": "Fruktoza va glyukoza"
+     "text": "2–3 soatda"
     },
     {
      "id": "q12-c66-04-c",
-     "text": "Riboza va glyukoza"
+     "text": "12 soatda"
     },
     {
      "id": "q12-c66-04-d",
-     "text": "Ikki molekula glyukoza"
+     "text": "1–2 daqiqada"
     }
    ],
    "answerOptionId": "q12-c66-04-a",
-   "explanation": "Laktoza → galaktoza + glyukoza; saxaroza → fruktoza + glyukoza; maltoza → glyukoza.",
-   "difficulty": "medium",
+   "explanation": "Pankreas amilazasi sölak amilazasidan bir neça barobar kuçli.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch66",
     "topicId": "12",
-    "blockId": "ch66-u13",
-    "printedPage": 775,
-    "pdfPage": 780,
-    "basis": "summary_uz"
+    "blockId": "ch66-o10",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c66-05",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch66",
-   "stem": "Kraxmal hazmining asosiy qismi qaysi ferment hisobiga böladi?",
+   "stem": "Laktoza parçalanganda nima hosil böladi?",
    "options": [
     {
      "id": "q12-c66-05-a",
-     "text": "Sölak ptialini (80–100%)"
+     "text": "Glyukoza va fruktoza"
     },
     {
      "id": "q12-c66-05-b",
-     "text": "Lipaza"
+     "text": "Galaktoza va fruktoza"
     },
     {
      "id": "q12-c66-05-c",
-     "text": "Pepsin"
+     "text": "Ikki molekula glyukoza"
     },
     {
      "id": "q12-c66-05-d",
-     "text": "Me’da osti bezi amilazasi (50–80%)"
+     "text": "Glyukoza va galaktoza"
     }
    ],
    "answerOptionId": "q12-c66-05-d",
-   "explanation": "Rasm 66-1 böyiça kraxmal hazmining 20–40% ptialin, 50–80% me’da osti bezi amilazasi hisobiga.",
-   "difficulty": "hard",
+   "explanation": "Saxaroza — glyukoza va fruktoza, maltoza — ikki glyukoza beradi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch66",
     "topicId": "12",
-    "blockId": "ch66-u10",
-    "printedPage": 775,
-    "pdfPage": 780,
-    "basis": "summary_uz"
+    "blockId": "ch66-o12",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-06",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Laktaza yetişmovçiligida sut içilganda diareya bölişining asosiy sababi nima?",
+   "options": [
+    {
+     "id": "q12-c66-06-a",
+     "text": "Laktoza pankreas fermentlarini tösadi"
+    },
+    {
+     "id": "q12-c66-06-b",
+     "text": "Parçalanmagan laktoza osmotik faol bölib, içakka suv tortadi"
+    },
+    {
+     "id": "q12-c66-06-c",
+     "text": "Laktoza içak devorini yaralaydi"
+    },
+    {
+     "id": "q12-c66-06-d",
+     "text": "Laktoza öt ajralişini töxtatadi"
+    }
+   ],
+   "answerOptionId": "q12-c66-06-b",
+   "explanation": "Yöğon içakda bakteriyalar laktozani bijğitib, gaz va kislota ham hosil qiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o15",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-07",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Pepsinning noyob qobiliyati nima?",
+   "options": [
+    {
+     "id": "q12-c66-07-a",
+     "text": "Oqsilni töliq aminokislotalarga parçalaş"
+    },
+    {
+     "id": "q12-c66-07-b",
+     "text": "Yoğni emulsiyalaş"
+    },
+    {
+     "id": "q12-c66-07-c",
+     "text": "Göştdagi kollagenni parçalaş"
+    },
+    {
+     "id": "q12-c66-07-d",
+     "text": "Kraxmalni parçalaş"
+    }
+   ],
+   "answerOptionId": "q12-c66-07-c",
+   "explanation": "Kollagen parçalanmasa, boşqa fermentlar göşt içiga yaxşi kira olmaydi; pepsin oqsil hazmining atigi 10–20 % ini bajaradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o18",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-08",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Polipeptidning karboksil uçidan aminokislotalarni birma-bir uzadigan pankreas fermenti qaysi?",
+   "options": [
+    {
+     "id": "q12-c66-08-a",
+     "text": "Ximotripsin"
+    },
+    {
+     "id": "q12-c66-08-b",
+     "text": "Karboksipolipeptidaza"
+    },
+    {
+     "id": "q12-c66-08-c",
+     "text": "Tripsin"
+    },
+    {
+     "id": "q12-c66-08-d",
+     "text": "Elastaza"
+    }
+   ],
+   "answerOptionId": "q12-c66-08-b",
+   "explanation": "Tripsin va ximotripsin oqsilni kiçik polipeptidlarga bölaydi, karboksipolipeptidaza zanjir uçini kesadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o20",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-09",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Qonga sörilgan oqsil mahsulotlarining qança qismi yakka aminokislotalar?",
+   "options": [
+    {
+     "id": "q12-c66-09-a",
+     "text": "Hammasi peptid şaklida"
+    },
+    {
+     "id": "q12-c66-09-b",
+     "text": "99 % dan köpi"
+    },
+    {
+     "id": "q12-c66-09-c",
+     "text": "≈50 %"
+    },
+    {
+     "id": "q12-c66-09-d",
+     "text": "≈10 %"
+    }
+   ],
+   "answerOptionId": "q12-c66-09-b",
+   "explanation": "Di- va tripeptidlar enterotsit içida aminokislotalarga parçalanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o24",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-10",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Emulsiyalaş yoğning umumiy yuzasini taxminan neça barobar oşiradi?",
+   "options": [
+    {
+     "id": "q12-c66-10-a",
+     "text": "1000 barobargaça"
+    },
+    {
+     "id": "q12-c66-10-b",
+     "text": "10 barobar"
+    },
+    {
+     "id": "q12-c66-10-c",
+     "text": "2 barobar"
+    },
+    {
+     "id": "q12-c66-10-d",
+     "text": "1 million barobar"
+    }
+   ],
+   "answerOptionId": "q12-c66-10-a",
+   "explanation": "Emulsiyadan keyin tomçilar diametri 1 mkm dan kiçik böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o33",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-11",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Yoğ emulsiyalanişida öt tarkibidagi qaysi moddalar asosiy rol öynaydi?",
+   "options": [
+    {
+     "id": "q12-c66-11-a",
+     "text": "Bilirubin va xolesterin"
+    },
+    {
+     "id": "q12-c66-11-b",
+     "text": "Na⁺ va HCO₃⁻"
+    },
+    {
+     "id": "q12-c66-11-c",
+     "text": "Öt tuzlari va letsitin"
+    },
+    {
+     "id": "q12-c66-11-d",
+     "text": "Lipaza va kolipaza"
+    }
+   ],
+   "answerOptionId": "q12-c66-11-c",
+   "explanation": "Ularning bir uçi suvda, boşqasi yoğda eriydi — tomçining yuza tarangligi kamayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o32",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-12",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Pankreas lipazasi triglitseridni nimalarga parçalaydi?",
+   "options": [
+    {
+     "id": "q12-c66-12-a",
+     "text": "3 ta yoğ kislotasi va glitserin"
+    },
+    {
+     "id": "q12-c66-12-b",
+     "text": "Xolesterin va yoğ kislotasi"
+    },
+    {
+     "id": "q12-c66-12-c",
+     "text": "Glyukoza va glitserin"
+    },
+    {
+     "id": "q12-c66-12-d",
+     "text": "2 ta erkin yoğ kislotasi va 2-monoglitserid"
+    }
+   ],
+   "answerOptionId": "q12-c66-12-d",
+   "explanation": "Lipaza ikki çetki dumni kesadi, örtadagisi glitserinda qoladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o37",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-13",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Mitsellaning diametri taxminan qança?",
+   "options": [
+    {
+     "id": "q12-c66-13-a",
+     "text": "3–6 nm"
+    },
+    {
+     "id": "q12-c66-13-b",
+     "text": "1 mm"
+    },
+    {
+     "id": "q12-c66-13-c",
+     "text": "100 nm"
+    },
+    {
+     "id": "q12-c66-13-d",
+     "text": "1 mkm"
+    }
+   ],
+   "answerOptionId": "q12-c66-13-a",
+   "explanation": "Kiçik ölçami va zaryadli qobiği tufayli mitsellalar ximusda erigan holda yuradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o41",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-14",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Mitsellalar yoğ hazmini qanday tezlaştiradi?",
+   "options": [
+    {
+     "id": "q12-c66-14-a",
+     "text": "Hazm mahsulotlarini tomçi atrofidan olib ketib, gidrolizning töxtab qolişiga yöl qöymaydi"
+    },
+    {
+     "id": "q12-c66-14-b",
+     "text": "Lipazani faollaştirib"
+    },
+    {
+     "id": "q12-c66-14-c",
+     "text": "Triglitseridni özi parçalab"
+    },
+    {
+     "id": "q12-c66-14-d",
+     "text": "Yoğni darvoza venasiga taşib"
+    }
+   ],
+   "answerOptionId": "q12-c66-14-a",
+   "explanation": "Gidroliz qaytar reaksiya; mahsulotlar töplansa, hazm töxtaydi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o40",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-15",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Nima uçun oşqozon yomon söruvçi a’zo?",
+   "options": [
+    {
+     "id": "q12-c66-15-a",
+     "text": "Uning şilliq qavati juda yupqa"
+    },
+    {
+     "id": "q12-c66-15-b",
+     "text": "Vorsinkalari yöq va epiteliy tutaşmalari juda ziç"
+    },
+    {
+     "id": "q12-c66-15-c",
+     "text": "Unda suv bölmaydi"
+    },
+    {
+     "id": "q12-c66-15-d",
+     "text": "Unda qon tomirlari yöq"
+    }
+   ],
+   "answerOptionId": "q12-c66-15-b",
+   "explanation": "Faqat alkogol va aspirin kabi yoğda eruvçi moddalar ozroq söriladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-16",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Kerkring burmalari, vorsinkalar va mikrovorsinkalar birga söriluvçi yuzani taxminan neça barobar oşiradi?",
+   "options": [
+    {
+     "id": "q12-c66-16-a",
+     "text": "≈30 barobar"
+    },
+    {
+     "id": "q12-c66-16-b",
+     "text": "≈100 barobar"
+    },
+    {
+     "id": "q12-c66-16-c",
+     "text": "≈10 000 barobar"
+    },
+    {
+     "id": "q12-c66-16-d",
+     "text": "≈1000 barobar"
+    }
+   ],
+   "answerOptionId": "q12-c66-16-d",
+   "explanation": "3 × 10 × 20 ≈ 600–1000 barobar; jami 250 m² dan ortiq.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o50",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-17",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Içakda suv qanday söriladi?",
+   "options": [
+    {
+     "id": "q12-c66-17-a",
+     "text": "Pinotsitoz bilan"
+    },
+    {
+     "id": "q12-c66-17-b",
+     "text": "Faqat osmos bilan, tuz ortidan"
+    },
+    {
+     "id": "q12-c66-17-c",
+     "text": "Na⁺–K⁺-ATFaza orqali bevosita"
+    },
+    {
+     "id": "q12-c66-17-d",
+     "text": "Suv nasosi orqali faol"
+    }
+   ],
+   "answerOptionId": "q12-c66-17-b",
+   "explanation": "Suv uçun nasos yöq; tuz qayerga borsa, suv şu yerga ergaşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o61",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-18",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Içakda Na⁺, glyukoza va aminokislotalar sörilişining \"dvigateli\" nima?",
+   "options": [
+    {
+     "id": "q12-c66-18-a",
+     "text": "CFTR kanali"
+    },
+    {
+     "id": "q12-c66-18-b",
+     "text": "Apikal SGLT1"
+    },
+    {
+     "id": "q12-c66-18-c",
+     "text": "Bazolateral Na⁺–K⁺-ATFaza"
+    },
+    {
+     "id": "q12-c66-18-d",
+     "text": "Na⁺–H⁺ almaştirgiç"
+    }
+   ],
+   "answerOptionId": "q12-c66-18-c",
+   "explanation": "U hujayra içida Na⁺ ni ≈50 mEkv/l gaça tuşirib, Na⁺ gradientini yaratadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o67",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-19",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Suvsizlanişda aldosteron içakda qanday ta’sir qiladi?",
+   "options": [
+    {
+     "id": "q12-c66-19-a",
+     "text": "Içak harakatini töxtatadi"
+    },
+    {
+     "id": "q12-c66-19-b",
+     "text": "Faqat K⁺ sörilişini oşiradi"
+    },
+    {
+     "id": "q12-c66-19-c",
+     "text": "Na⁺ sörilişini kuçaytiradi, ayniqsa yöğon içakda"
+    },
+    {
+     "id": "q12-c66-19-d",
+     "text": "Na⁺ sekretsiyasini oşiradi"
+    }
+   ],
+   "answerOptionId": "q12-c66-19-c",
+   "explanation": "1–3 soatda Na⁺ söriliş mexanizmlarini faollaştiradi; ortidan Cl⁻ va suv söriladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o69",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-20",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Nima uçun yonboş va yöğon içak HCO₃⁻ ni böşliqqa çiqaradi?",
+   "options": [
+    {
+     "id": "q12-c66-20-a",
+     "text": "Bakteriyalar hosil qilgan kislotalarni neytrallaş uçun"
+    },
+    {
+     "id": "q12-c66-20-b",
+     "text": "Oşqozon kislotasini neytrallaş uçun"
+    },
+    {
+     "id": "q12-c66-20-c",
+     "text": "Kalsiy sörilişini oşiriş uçun"
+    },
+    {
+     "id": "q12-c66-20-d",
+     "text": "Yoğ hazmi uçun"
+    }
+   ],
+   "answerOptionId": "q12-c66-20-a",
+   "explanation": "HCO₃⁻ Cl⁻ ga almaşib çiqariladi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o73",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-21",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Vabo toksini kripta hujayrasida qaysi moddani keskin oşiradi?",
+   "options": [
+    {
+     "id": "q12-c66-21-a",
+     "text": "cAMP"
+    },
+    {
+     "id": "q12-c66-21-b",
+     "text": "Ca²⁺ ni kamaytiradi"
+    },
+    {
+     "id": "q12-c66-21-c",
+     "text": "Insulin"
+    },
+    {
+     "id": "q12-c66-21-d",
+     "text": "Aldosteron"
+    }
+   ],
+   "answerOptionId": "q12-c66-21-a",
+   "explanation": "cAMP CFTR xlor kanallarini oçadi; Cl⁻ ortidan Na⁺ va suv kriptaga oqadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o77",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-22",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Nima uçun vabo diareyasida glyukoza-tuzli eritma suv yöqotişni kamaytiradi?",
+   "options": [
+    {
+     "id": "q12-c66-22-a",
+     "text": "Glyukoza kripta sekretsiyasini töxtatadi"
+    },
+    {
+     "id": "q12-c66-22-b",
+     "text": "Glyukoza toksinni zararsizlantiradi"
+    },
+    {
+     "id": "q12-c66-22-c",
+     "text": "Vorsinkadagi SGLT1 sağlom qolib, Na⁺ va glyukoza bilan birga suvni söradi"
+    },
+    {
+     "id": "q12-c66-22-d",
+     "text": "Tuz vabo bakteriyalarini öldiradi"
+    }
+   ],
+   "answerOptionId": "q12-c66-22-c",
+   "explanation": "Kripta \"kran\"i oçiq bölsa ham, SGLT1 orqali söriliş işlayveradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o80",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-23",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Içakda kalsiy sörilişini qaysi omil keskin oşiradi?",
+   "options": [
+    {
+     "id": "q12-c66-23-a",
+     "text": "Aldosteron"
+    },
+    {
+     "id": "q12-c66-23-b",
+     "text": "Sekretin"
+    },
+    {
+     "id": "q12-c66-23-c",
+     "text": "Insulin"
+    },
+    {
+     "id": "q12-c66-23-d",
+     "text": "Faol D vitamini (paratgormon ta’sirida)"
+    }
+   ],
+   "answerOptionId": "q12-c66-23-d",
+   "explanation": "Paratgormon D vitaminini faollaştiradi, faol D vitamini kalsiy sörilişini oşiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o82",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-24",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Glyukoza enterotsitga qaysi taşuvçi orqali kiradi?",
+   "options": [
+    {
+     "id": "q12-c66-24-a",
+     "text": "SGLT1 (Na⁺ bilan birga)"
+    },
+    {
+     "id": "q12-c66-24-b",
+     "text": "GLUT5"
+    },
+    {
+     "id": "q12-c66-24-c",
+     "text": "PepT1"
+    },
+    {
+     "id": "q12-c66-24-d",
+     "text": "GLUT2"
+    }
+   ],
+   "answerOptionId": "q12-c66-24-a",
+   "explanation": "GLUT2 glyukozani hujayradan qonga çiqaradi; GLUT5 fruktozani kiritadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o89",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-25",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Fruktozaning sörilişi glyukozanikidan qanday farq qiladi?",
+   "options": [
+    {
+     "id": "q12-c66-25-a",
+     "text": "Na⁺ siz, GLUT5 orqali yengillaştirilgan diffuziya bilan kiradi"
+    },
+    {
+     "id": "q12-c66-25-b",
+     "text": "U ham SGLT1 orqali Na⁺ bilan kiradi"
+    },
+    {
+     "id": "q12-c66-25-c",
+     "text": "U faqat limfaga söriladi"
+    },
+    {
+     "id": "q12-c66-25-d",
+     "text": "U disaxarid şaklida söriladi"
+    }
+   ],
+   "answerOptionId": "q12-c66-25-a",
+   "explanation": "Na⁺ ga boğlanmagani uçun fruktoza glyukozadan ikki barobar sekin söriladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o90",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-26",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Di- va tripeptidlar enterotsitga qaysi taşuvçi orqali kiradi?",
+   "options": [
+    {
+     "id": "q12-c66-26-a",
+     "text": "PepT1 (H⁺ bilan birga)"
+    },
+    {
+     "id": "q12-c66-26-b",
+     "text": "GLUT5"
+    },
+    {
+     "id": "q12-c66-26-c",
+     "text": "CFTR"
+    },
+    {
+     "id": "q12-c66-26-d",
+     "text": "SGLT1"
+    }
+   ],
+   "answerOptionId": "q12-c66-26-a",
+   "explanation": "H⁺ gradientini Na⁺–H⁺ almaştirgiç yaratadi; hujayra içida peptidlar aminokislotalarga parçalanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o95",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-27",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Yoğ kislotalari va monoglitseridlar enterotsitga kirganda öt tuzlari bilan nima böladi?",
+   "options": [
+    {
+     "id": "q12-c66-27-a",
+     "text": "Xilomikron tarkibiga kiradi"
+    },
+    {
+     "id": "q12-c66-27-b",
+     "text": "Böşliqda qolib, yangi lipidlarni taşişga qaytadi"
+    },
+    {
+     "id": "q12-c66-27-c",
+     "text": "Hujayraga birga kirib, limfaga ötadi"
+    },
+    {
+     "id": "q12-c66-27-d",
+     "text": "Jigarda emas, şu hujayrada parçalanadi"
+    }
+   ],
+   "answerOptionId": "q12-c66-27-b",
+   "explanation": "Öt tuzlari keyinçalik yonboş içak oxirida söriladi (enterogepatik aylaniş).",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o100",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-28",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Nima uçun xilomikronlar qon kapillyariga emas, limfa tomiriga ötadi?",
+   "options": [
+    {
+     "id": "q12-c66-28-a",
+     "text": "Kapillyarlarda yoğ parçalanadi"
+    },
+    {
+     "id": "q12-c66-28-b",
+     "text": "Ular juda katta, limfa tomiri esa ularni ötkaza oladi"
+    },
+    {
+     "id": "q12-c66-28-c",
+     "text": "Kapillyarlar faqat glyukozani ötkazadi"
+    },
+    {
+     "id": "q12-c66-28-d",
+     "text": "Limfada lipaza bor"
+    }
+   ],
+   "answerOptionId": "q12-c66-28-b",
+   "explanation": "Xilomikronlar markaziy limfa tomiri va kökrak limfa yöli orqali umumiy qonga tuşadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o100",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-29",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Qaysi yoğ kislotalari limfani çetlab, töğridan-töğri darvoza venasiga ötadi?",
+   "options": [
+    {
+     "id": "q12-c66-29-a",
+     "text": "Xolesterin efirlari"
+    },
+    {
+     "id": "q12-c66-29-b",
+     "text": "Fosfolipidlar"
+    },
+    {
+     "id": "q12-c66-29-c",
+     "text": "Qisqa va örta zanjirli yoğ kislotalari"
+    },
+    {
+     "id": "q12-c66-29-d",
+     "text": "Uzun zanjirli yoğ kislotalari"
+    }
+   ],
+   "answerOptionId": "q12-c66-29-c",
+   "explanation": "Ular suvda yaxşiroq eriydi va triglitseridga qayta yiğilmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o102",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-30",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Mitsellalar yöq bölsa, yoğning taxminan qança qismi söriladi?",
+   "options": [
+    {
+     "id": "q12-c66-30-a",
+     "text": "≈80 %"
+    },
+    {
+     "id": "q12-c66-30-b",
+     "text": "≈5 %"
+    },
+    {
+     "id": "q12-c66-30-c",
+     "text": "≈97 %"
+    },
+    {
+     "id": "q12-c66-30-d",
+     "text": "40–50 %"
+    }
+   ],
+   "answerOptionId": "q12-c66-30-d",
+   "explanation": "Mitsellalar yetarli bölganda yoğning ≈97 % i söriladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o101",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-31",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Kuniga içakka tuşadigan ≈8 l suyuqlikning taxminan qança qismi ingiçka içakda söriladi?",
+   "options": [
+    {
+     "id": "q12-c66-31-a",
+     "text": "≈6,5 l"
+    },
+    {
+     "id": "q12-c66-31-b",
+     "text": "≈8 l, hammasi"
+    },
+    {
+     "id": "q12-c66-31-c",
+     "text": "≈1,4 l"
+    },
+    {
+     "id": "q12-c66-31-d",
+     "text": "≈0,1 l"
+    }
+   ],
+   "answerOptionId": "q12-c66-31-a",
+   "explanation": "Yöğon içak ≈1,4 l söradi, najas bilan ≈0,1 l çiqadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o107",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-32",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "B₁₂ vitamini va öt tuzlari asosan qayerda söriladi?",
+   "options": [
+    {
+     "id": "q12-c66-32-a",
+     "text": "Oşqozonda"
+    },
+    {
+     "id": "q12-c66-32-b",
+     "text": "Yonboş içak oxirida"
+    },
+    {
+     "id": "q12-c66-32-c",
+     "text": "Yöğon içakda"
+    },
+    {
+     "id": "q12-c66-32-d",
+     "text": "Ön ikki barmoqli içakda"
+    }
+   ],
+   "answerOptionId": "q12-c66-32-b",
+   "explanation": "Temir va kalsiy esa asosan ön ikki barmoqli içakda söriladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-33",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Yöğon içak nima uçun Na⁺ ni katta konsentratsiya farqiga qarşi ham töliq söra oladi?",
+   "options": [
+    {
+     "id": "q12-c66-33-a",
+     "text": "Unda SGLT1 köp"
+    },
+    {
+     "id": "q12-c66-33-b",
+     "text": "Epiteliy hujayralari orasidagi tutaşmalar ingiçka içaknikidan ziçroq"
+    },
+    {
+     "id": "q12-c66-33-c",
+     "text": "Unda Na⁺–K⁺-ATFaza yöq"
+    },
+    {
+     "id": "q12-c66-33-d",
+     "text": "Unda vorsinkalar köp"
+    }
+   ],
+   "answerOptionId": "q12-c66-33-b",
+   "explanation": "Ionlar orqaga sizmaydi; aldosteron bu qobiliyatni yana kuçaytiradi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o117",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-34",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Yöğon içak kuniga eng köpi bilan qança suyuqlik söra oladi?",
+   "options": [
+    {
+     "id": "q12-c66-34-a",
+     "text": "1,5 l"
+    },
+    {
+     "id": "q12-c66-34-b",
+     "text": "5–8 l"
+    },
+    {
+     "id": "q12-c66-34-c",
+     "text": "20 l"
+    },
+    {
+     "id": "q12-c66-34-d",
+     "text": "0,5 l"
+    }
+   ],
+   "answerOptionId": "q12-c66-34-b",
+   "explanation": "Undan köp tuşsa, ortiqçasi diareya bölib çiqadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o118",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-35",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Yöğon içak bakteriyalari hosil qiladigan vitaminlardan qaysi biri qon ivişi uçun ayniqsa muhim?",
+   "options": [
+    {
+     "id": "q12-c66-35-a",
+     "text": "K vitamini"
+    },
+    {
+     "id": "q12-c66-35-b",
+     "text": "A vitamini"
+    },
+    {
+     "id": "q12-c66-35-c",
+     "text": "C vitamini"
+    },
+    {
+     "id": "q12-c66-35-d",
+     "text": "D vitamini"
+    }
+   ],
+   "answerOptionId": "q12-c66-35-a",
+   "explanation": "Ovqatdagi K vitamini miqdori normal qon ivişi uçun yetarli emas.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o121",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c66-36",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch66",
+   "stem": "Najasga jigarrang tusni nima beradi?",
+   "options": [
+    {
+     "id": "q12-c66-36-a",
+     "text": "Temir"
+    },
+    {
+     "id": "q12-c66-36-b",
+     "text": "Xolesterin"
+    },
+    {
+     "id": "q12-c66-36-c",
+     "text": "Sterkobilin va urobilin"
+    },
+    {
+     "id": "q12-c66-36-d",
+     "text": "Ölik bakteriyalar"
+    }
+   ],
+   "answerOptionId": "q12-c66-36-c",
+   "explanation": "Ular bilirubindan hosil böladi; öt yöli tiqilsa, najas oqaradi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch66",
+    "topicId": "12",
+    "blockId": "ch66-o125",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c67-01",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch67",
-   "stem": "Axalaziyada nima sodir böladi?",
+   "stem": "Nima uçun operatsiyadan oldin bir neça soat ovqat yeyilmaydi?",
    "options": [
     {
      "id": "q12-c67-01-a",
-     "text": "Qizilöngaç peristaltikasi kuçayadi"
+     "text": "Oşqozon narkozda yorilib ketadi"
     },
     {
      "id": "q12-c67-01-b",
-     "text": "Yuqori sfinkter doim oçiq qoladi"
+     "text": "Narkoz oşqozon kislotasini oşiradi"
     },
     {
      "id": "q12-c67-01-c",
-     "text": "Oşqozon şirasi qizilöngaçga qaytadi"
+     "text": "Ovqat narkoz dorilarini parçalaydi"
     },
     {
      "id": "q12-c67-01-d",
-     "text": "Yutişda pastki qizilöngaç sfinkteri böşaşmaydi va ovqat oşqozonga ötmaydi"
+     "text": "Narkoz yutiş refleksini töxtatib, qusuq massasi traxeyaga tortilişi mumkin"
     }
    ],
    "answerOptionId": "q12-c67-01-d",
-   "explanation": "Sabab qizilöngaç pastki 2/3 qismidagi myenterik çigal şikasti; qizilöngaç kengayib megaezofagus hosil böladi.",
+   "explanation": "Narkozdagi bemor qusuqni yutiş örniga nafas yöliga tortib, bögilib qolişi mumkin.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch67",
     "topicId": "12",
-    "blockId": "ch67-u9",
-    "printedPage": 785,
-    "pdfPage": 790,
-    "basis": "summary_uz"
+    "blockId": "ch67-o6",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c67-02",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch67",
-   "stem": "Gastritni keltirib çiqaruvçi eng köp uçraydigan ta’sirlovçi moddalar qaysilar?",
+   "stem": "Axalaziyada asosiy buziliş nima?",
    "options": [
     {
      "id": "q12-c67-02-a",
-     "text": "Ortiqça alkogol va aspirin"
+     "text": "Yutiş paytida pastki qizilöngaç sfinkteri böşaşmaydi"
     },
     {
      "id": "q12-c67-02-b",
-     "text": "Glyukoza va oqsil"
+     "text": "Pastki sfinkter doim böş"
     },
     {
      "id": "q12-c67-02-c",
-     "text": "Suv va tuz"
+     "text": "Oşqozon kislota ajratmaydi"
     },
     {
      "id": "q12-c67-02-d",
-     "text": "Vitamin C va temir"
+     "text": "Yuqori sfinkter yopilmaydi"
     }
    ],
    "answerOptionId": "q12-c67-02-a",
-   "explanation": "Ular şilliq bezlari va epiteliy ziç birikmalaridan iborat himoya tösiğini buzadi; köp hollarda sabab surunkali bakterial infeksiya.",
-   "difficulty": "medium",
+   "explanation": "Ovqat qizilöngaçda turib qoladi va qizilöngaç kengayadi.",
+   "difficulty": "easy",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch67",
     "topicId": "12",
-    "blockId": "ch67-u12",
-    "printedPage": 785,
-    "pdfPage": 790,
-    "basis": "summary_uz"
+    "blockId": "ch67-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c67-03",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch67",
-   "stem": "Çuqur anesteziyada qanday xavf yuzaga keladi?",
+   "stem": "Axalaziyaning sababi nima?",
    "options": [
     {
      "id": "q12-c67-03-a",
-     "text": "Yutiş refleksi bloklangani uçun qusuq traxeyaga tortilib, böğiliş mumkin"
+     "text": "Pastki qizilöngaç mienterik çigalidagi böşaştiruvçi neyronlarning yöqolişi"
     },
     {
      "id": "q12-c67-03-b",
-     "text": "Içak töliq falajlanib yoriladi"
+     "text": "Oşqozonda kislotaning köpligi"
     },
     {
      "id": "q12-c67-03-c",
-     "text": "Oşqozon şirasi işlab çiqarilişi keskin oşadi"
+     "text": "Vagus nervining kuçli qözğalişi"
     },
     {
      "id": "q12-c67-03-d",
-     "text": "Qizilöngaç spazmga uçraydi"
+     "text": "H. pylori infeksiyasi"
     }
    ],
    "answerOptionId": "q12-c67-03-a",
-   "explanation": "Bemor qusuqni qayta yutiş örniga traxeyaga tortib olişi va böğilib ölişi mumkin.",
-   "difficulty": "hard",
+   "explanation": "VIP va NO ajratuvçi neyronlar yöq — qabul qiluvçi böşaşiş signali kelmaydi.",
+   "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch67",
     "topicId": "12",
-    "blockId": "ch67-u7",
-    "printedPage": 785,
-    "pdfPage": 790,
-    "basis": "summary_uz"
+    "blockId": "ch67-o8",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   },
   {
    "id": "q12-c67-04",
-   "version": 1,
+   "version": 2,
    "topicId": "12",
    "lessonId": "ch67",
-   "stem": "\"Oşqozon tösiği\"ni nimalar taşkil qiladi?",
+   "stem": "Oğir axalaziyada qizilöngaç qança ovqat siğdira oladigan darajada kengayişi mumkin?",
    "options": [
     {
      "id": "q12-c67-04-a",
-     "text": "Faqat oşqozon muşak qavati"
+     "text": "10 ml"
     },
     {
      "id": "q12-c67-04-b",
-     "text": "Oşqozon şirasidagi pepsin"
+     "text": "100 ml"
     },
     {
      "id": "q12-c67-04-c",
-     "text": "Yopişqoq şilliq ajratuvçi hujayralar va epiteliy hujayralari orasidagi ziç birikmalar"
+     "text": "1 litrgaça"
     },
     {
      "id": "q12-c67-04-d",
-     "text": "Qon tomirlari"
+     "text": "5 litr"
     }
    ],
    "answerOptionId": "q12-c67-04-c",
-   "explanation": "Normada şu tösiq tufayli oşqozondan qonga töğridan-töğri söriliş juda kam.",
+   "explanation": "Turib qolgan ovqat çiriydi, infeksiyalanadi va şilliq qavatda yaralar paydo böladi.",
    "difficulty": "medium",
    "source": {
-    "bookId": "guyton-hall-14",
+    "bookId": "imedu-own",
     "lessonId": "ch67",
     "topicId": "12",
-    "blockId": "ch67-u14",
-    "printedPage": 785,
-    "pdfPage": 790,
-    "basis": "summary_uz"
+    "blockId": "ch67-o10",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-05",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Oşqozon tösiği nimalardan iborat?",
+   "options": [
+    {
+     "id": "q12-c67-05-a",
+     "text": "Pilorus va kardiya sfinkterlari"
+    },
+    {
+     "id": "q12-c67-05-b",
+     "text": "Yopişqoq şilliq va epiteliy hujayralari orasidagi ziç tutaşmalar"
+    },
+    {
+     "id": "q12-c67-05-c",
+     "text": "Pankreas bikarbonati va öt"
+    },
+    {
+     "id": "q12-c67-05-d",
+     "text": "Kislotali muhit va pepsin"
+    }
+   ],
+   "answerOptionId": "q12-c67-05-b",
+   "explanation": "Bu tösiq H⁺ ning epiteliyga sizişiga yöl qöymaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o21",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-06",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Gastritda nima uçun \"yomon aylana\" boşlanadi?",
+   "options": [
+    {
+     "id": "q12-c67-06-a",
+     "text": "Pepsin faolligi yöqoladi"
+    },
+    {
+     "id": "q12-c67-06-b",
+     "text": "Gastrit kislota ajralişini töxtatadi"
+    },
+    {
+     "id": "q12-c67-06-c",
+     "text": "Şilliq ortiqça ajralib, bezlarni bekitadi"
+    },
+    {
+     "id": "q12-c67-06-d",
+     "text": "Tösiq ötkazuvçan bölib, kirgan H⁺ epiteliyni yana zararlaydi va ötkazuvçanlik yana oşadi"
+    }
+   ],
+   "answerOptionId": "q12-c67-06-d",
+   "explanation": "Zarar → ötkazuvçanlik ↑ → köproq kislota kiradi → köproq zarar; oxiri yara.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o22",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-07",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Axlorgidriya qaçon tasdiqlanadi?",
+   "options": [
+    {
+     "id": "q12-c67-07-a",
+     "text": "Maksimal stimuldan keyin ham oşqozon şirasi pH i 6,5 dan pastga tuşmasa"
+    },
+    {
+     "id": "q12-c67-07-b",
+     "text": "Pepsinogen köp ajralsa"
+    },
+    {
+     "id": "q12-c67-07-c",
+     "text": "pH 2 dan past bölsa"
+    },
+    {
+     "id": "q12-c67-07-d",
+     "text": "Gastrin kam bölsa"
+    }
+   ],
+   "answerOptionId": "q12-c67-07-a",
+   "explanation": "Kislota bölmasa, pepsin ham odatda ajralmaydi yoki işlamaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o25",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-08",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Içki omil bölmasa, B₁₂ ning qança qismi söriladi?",
+   "options": [
+    {
+     "id": "q12-c67-08-a",
+     "text": "≈1/50 qismi"
+    },
+    {
+     "id": "q12-c67-08-b",
+     "text": "Yarmi"
+    },
+    {
+     "id": "q12-c67-08-c",
+     "text": "≈9/10 qismi"
+    },
+    {
+     "id": "q12-c67-08-d",
+     "text": "Hammasi"
+    }
+   ],
+   "answerOptionId": "q12-c67-08-a",
+   "explanation": "Natijada suyak iligida eritrotsitlar yetilmaydi — pernitsioz anemiya.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o28",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-09",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Içki omil–B₁₂ kompleksi qayerda söriladi?",
+   "options": [
+    {
+     "id": "q12-c67-09-a",
+     "text": "Yonboş içak oxirida"
+    },
+    {
+     "id": "q12-c67-09-b",
+     "text": "Oşqozonda"
+    },
+    {
+     "id": "q12-c67-09-c",
+     "text": "Ön ikki barmoqli içakda"
+    },
+    {
+     "id": "q12-c67-09-d",
+     "text": "Yöğon içakda"
+    }
+   ],
+   "answerOptionId": "q12-c67-09-a",
+   "explanation": "Kompleks yonboş içak oxiridagi maxsus retseptorlarga birikadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o27",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-10",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Pernitsioz anemiyada B₁₂ ni odatda inyeksiya bilan berişning sababi nima?",
+   "options": [
+    {
+     "id": "q12-c67-10-a",
+     "text": "Muammo ovqatdagi B₁₂ miqdorida emas, sörilişda — içki omil yöq"
+    },
+    {
+     "id": "q12-c67-10-b",
+     "text": "Inyeksiya arzonroq"
+    },
+    {
+     "id": "q12-c67-10-c",
+     "text": "Tabletka oşqozon kislotasida parçalanadi"
+    },
+    {
+     "id": "q12-c67-10-d",
+     "text": "B₁₂ faqat jigarda faollaşadi"
+    }
+   ],
+   "answerOptionId": "q12-c67-10-a",
+   "explanation": "Içki omilsiz B₁₂ deyarli sörilmaydi; inyeksiya içakni çetlab ötadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o30",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-11",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Peptik yara eng köp qayerda uçraydi?",
+   "options": [
+    {
+     "id": "q12-c67-11-a",
+     "text": "Pilorusdan bir neça santimetr içida — ön ikki barmoqli içak boşida"
+    },
+    {
+     "id": "q12-c67-11-b",
+     "text": "Qizilöngaçning yuqori qismida"
+    },
+    {
+     "id": "q12-c67-11-c",
+     "text": "Yöğon içakda"
+    },
+    {
+     "id": "q12-c67-11-d",
+     "text": "Yonboş içak oxirida"
+    }
+   ],
+   "answerOptionId": "q12-c67-11-a",
+   "explanation": "Kamroq — oşqozon kiçik egriligida, qizilöngaç pastida va operatsiya qilingan tutaşuvda.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o33",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-12",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Peptik yara qanday holatda paydo böladi?",
+   "options": [
+    {
+     "id": "q12-c67-12-a",
+     "text": "Öt ajralişi töxtaganda"
+    },
+    {
+     "id": "q12-c67-12-b",
+     "text": "Kislota-pepsin hujumi şilliq qavat himoyasidan ustun kelganda"
+    },
+    {
+     "id": "q12-c67-12-c",
+     "text": "Faqat pankreas şirasi köpayganda"
+    },
+    {
+     "id": "q12-c67-12-d",
+     "text": "Faqat kislota kam ajralganda"
+    }
+   ],
+   "answerOptionId": "q12-c67-12-b",
+   "explanation": "Yara ortiqça hujum yoki kuçsiz himoya natijasida paydo böladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o36",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-13",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Peptik yarali odamlarning kamida qança qismida H. pylori infeksiyasi topiladi?",
+   "options": [
+    {
+     "id": "q12-c67-13-a",
+     "text": "100 %"
+    },
+    {
+     "id": "q12-c67-13-b",
+     "text": "25 %"
+    },
+    {
+     "id": "q12-c67-13-c",
+     "text": "75 %"
+    },
+    {
+     "id": "q12-c67-13-d",
+     "text": "5 %"
+    }
+   ],
+   "answerOptionId": "q12-c67-13-c",
+   "explanation": "Davolanmasa, infeksiya butun umr saqlanişi mumkin.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o42",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-14",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "H. pylori şilliq qatlamni qanday buzadi?",
+   "options": [
+    {
+     "id": "q12-c67-14-a",
+     "text": "Ammiak ajratib şilliqni suyultiradi va uni teşib ötadi"
+    },
+    {
+     "id": "q12-c67-14-b",
+     "text": "Prostaglandin hosil qiladi"
+    },
+    {
+     "id": "q12-c67-14-c",
+     "text": "Pepsinogen ajratadi"
+    },
+    {
+     "id": "q12-c67-14-d",
+     "text": "Bikarbonat ajratadi"
+    }
+   ],
+   "answerOptionId": "q12-c67-14-a",
+   "explanation": "Natijada kislota va pepsin epiteliyga yetib, devorni hazm qila boşlaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o43",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-15",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Aspirin va boşqa NYAQD yara xavfini qaysi qöşimça mexanizm bilan oşiradi?",
+   "options": [
+    {
+     "id": "q12-c67-15-a",
+     "text": "Himoyaçi prostaglandinlar hosil bölişini tösadi"
+    },
+    {
+     "id": "q12-c67-15-b",
+     "text": "Pankreas bikarbonatini oşiradi"
+    },
+    {
+     "id": "q12-c67-15-c",
+     "text": "Gastrin ajralişini töxtatadi"
+    },
+    {
+     "id": "q12-c67-15-d",
+     "text": "H. pylori ni yöq qiladi"
+    }
+   ],
+   "answerOptionId": "q12-c67-15-a",
+   "explanation": "Ular tösiqni ham bevosita buzadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o45",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-16",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Peptik yarani davolaşning ikki asosiy çorasi qaysi?",
+   "options": [
+    {
+     "id": "q12-c67-16-a",
+     "text": "Faqat parhez"
+    },
+    {
+     "id": "q12-c67-16-b",
+     "text": "Faqat operatsiya"
+    },
+    {
+     "id": "q12-c67-16-c",
+     "text": "Antatsidlar va vitaminlar"
+    },
+    {
+     "id": "q12-c67-16-d",
+     "text": "Antibiotiklar va kislotani kamaytiruvçi dorilar"
+    }
+   ],
+   "answerOptionId": "q12-c67-16-d",
+   "explanation": "H₂-blokatorlar kislotani 70–80 % kamaytiradi, proton nasosi ingibitorlari esa yanada kuçli.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o47",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-17",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Pankreas şirasi içakka tuşmasa, yoğning qança qismi sörilmay qolişi mumkin?",
+   "options": [
+    {
+     "id": "q12-c67-17-a",
+     "text": "1–2 %"
+    },
+    {
+     "id": "q12-c67-17-b",
+     "text": "60 % gaça"
+    },
+    {
+     "id": "q12-c67-17-c",
+     "text": "100 %"
+    },
+    {
+     "id": "q12-c67-17-d",
+     "text": "10 %"
+    }
+   ],
+   "answerOptionId": "q12-c67-17-b",
+   "explanation": "Oqsil va uglevodlarning ham uçdan bir — yarmi sörilmaydi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o55",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-18",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Ötkir pankreatitning eng köp uçraydigan ikki sababi qaysi?",
+   "options": [
+    {
+     "id": "q12-c67-18-a",
+     "text": "Gluten va laktoza"
+    },
+    {
+     "id": "q12-c67-18-b",
+     "text": "H. pylori va aspirin"
+    },
+    {
+     "id": "q12-c67-18-c",
+     "text": "Vabo va enterit"
+    },
+    {
+     "id": "q12-c67-18-d",
+     "text": "Alkogolni ortiqça içiş va Fater sörğiçining öt toşi bilan tiqilişi"
+    }
+   ],
+   "answerOptionId": "q12-c67-18-d",
+   "explanation": "Bu ikki sabab barça holatlarning 75 % dan köpini taşkil qiladi.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o58",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-19",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Ötkir pankreatitda bezning öz-özini hazm qilişi nima bilan boşlanadi?",
+   "options": [
+    {
+     "id": "q12-c67-19-a",
+     "text": "Enterokinaza bezga qaytib kiradi"
+    },
+    {
+     "id": "q12-c67-19-b",
+     "text": "Töplangan tripsinogen tripsin ingibitorini yengib, bez içida tripsinga aylanadi"
+    },
+    {
+     "id": "q12-c67-19-c",
+     "text": "Pepsin pankreasga ötadi"
+    },
+    {
+     "id": "q12-c67-19-d",
+     "text": "Öt tuzlari bezni eritadi"
+    }
+   ],
+   "answerOptionId": "q12-c67-19-b",
+   "explanation": "Tripsin qolgan fermentlarni faollaştiradi — musbat teskari aloqa.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o60",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-20",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Seliakiyani qaysi modda qözğatadi?",
+   "options": [
+    {
+     "id": "q12-c67-20-a",
+     "text": "Laktoza"
+    },
+    {
+     "id": "q12-c67-20-b",
+     "text": "Saxaroza"
+    },
+    {
+     "id": "q12-c67-20-c",
+     "text": "Kazein"
+    },
+    {
+     "id": "q12-c67-20-d",
+     "text": "Gluten"
+    }
+   ],
+   "answerOptionId": "q12-c67-20-d",
+   "explanation": "Gluten buğdoy, javdar va arpada bor.",
+   "difficulty": "easy",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o67",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-21",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Oğir seliakiyada ingiçka içak şilliq qavatida qanday özgariş böladi?",
+   "options": [
+    {
+     "id": "q12-c67-21-a",
+     "text": "Vorsinkalar kalta tortadi yoki yöqoladi, kriptalar çuqurlaşadi"
+    },
+    {
+     "id": "q12-c67-21-b",
+     "text": "Kriptalar yöqoladi"
+    },
+    {
+     "id": "q12-c67-21-c",
+     "text": "Vorsinkalar uzayadi"
+    },
+    {
+     "id": "q12-c67-21-d",
+     "text": "Şilliq qavat qalinlaşib, söriliş oşadi"
+    }
+   ],
+   "answerOptionId": "q12-c67-21-a",
+   "explanation": "Söriliş yuzasi keskin kamayadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o68",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-22",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Spruda najasdagi yoğ asosan yoğ kislotalari tuzlari şaklida bölişi nimani körsatadi?",
+   "options": [
+    {
+     "id": "q12-c67-22-a",
+     "text": "Yoğ umuman hazm bölmagan"
+    },
+    {
+     "id": "q12-c67-22-b",
+     "text": "Yoğ hazm bölgan, lekin sörilmagan"
+    },
+    {
+     "id": "q12-c67-22-c",
+     "text": "Pankreas lipazasi yöq"
+    },
+    {
+     "id": "q12-c67-22-d",
+     "text": "Öt ortiqça ajralgan"
+    }
+   ],
+   "answerOptionId": "q12-c67-22-b",
+   "explanation": "Muammo hazmda emas, sörilişda.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o73",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-23",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Oğir malabsorbsiyada kalsiy sörilmasligi qanday oqibatga olib keladi?",
+   "options": [
+    {
+     "id": "q12-c67-23-a",
+     "text": "Osteomalyatsiya"
+    },
+    {
+     "id": "q12-c67-23-b",
+     "text": "Pernitsioz anemiya"
+    },
+    {
+     "id": "q12-c67-23-c",
+     "text": "Qon ivişi buzilişi"
+    },
+    {
+     "id": "q12-c67-23-d",
+     "text": "Gipoglikemiya"
+    }
+   ],
+   "answerOptionId": "q12-c67-23-a",
+   "explanation": "K vitamini yetişmasligi qon ivişini, B₁₂ va folat yetişmasligi makrotsitar anemiyani keltiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o75",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-24",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Xirşprung kasalligining sababi nima?",
+   "options": [
+    {
+     "id": "q12-c67-24-a",
+     "text": "Gluten sezgirligi"
+    },
+    {
+     "id": "q12-c67-24-b",
+     "text": "Yöğon içak bölagida mienterik çigal gangliy hujayralarining tuğma yöqligi"
+    },
+    {
+     "id": "q12-c67-24-c",
+     "text": "Pastki qizilöngaç sfinkterining böşaşmasligi"
+    },
+    {
+     "id": "q12-c67-24-d",
+     "text": "Yöğon içakda bakteriyalarning köpligi"
+    }
+   ],
+   "answerOptionId": "q12-c67-24-b",
+   "explanation": "Bu bölakda refleks va kuçli peristaltika yöq, u spazmda turadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o83",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-25",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Xirşprung kasalligida qaysi qism kasal hisoblanadi va olib taşlanadi?",
+   "options": [
+    {
+     "id": "q12-c67-25-a",
+     "text": "Ingiçka içak"
+    },
+    {
+     "id": "q12-c67-25-b",
+     "text": "Gangliysiz tor bölak"
+    },
+    {
+     "id": "q12-c67-25-c",
+     "text": "Kengaygan yuqori bölak"
+    },
+    {
+     "id": "q12-c67-25-d",
+     "text": "Butun yöğon içak"
+    }
+   ],
+   "answerOptionId": "q12-c67-25-b",
+   "explanation": "Kengaygan qism — \"sağlom\", u faqat yuqorida najas töplangani uçun kengaygan.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o84",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-26",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Vabo toksini kuniga qança suyuqlik ajralişiga olib kelişi mumkin?",
+   "options": [
+    {
+     "id": "q12-c67-26-a",
+     "text": "50 litr"
+    },
+    {
+     "id": "q12-c67-26-b",
+     "text": "2 litr"
+    },
+    {
+     "id": "q12-c67-26-c",
+     "text": "10–12 litr"
+    },
+    {
+     "id": "q12-c67-26-d",
+     "text": "0,5 litr"
+    }
+   ],
+   "answerOptionId": "q12-c67-26-c",
+   "explanation": "Yöğon içak esa eng köpi bilan 6–8 litr söra oladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o89",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-27",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Psixogen (hayajon) diareyaning sababi nima?",
+   "options": [
+    {
+     "id": "q12-c67-27-a",
+     "text": "Parasimpatik qözğalişning kuçayişi"
+    },
+    {
+     "id": "q12-c67-27-b",
+     "text": "Simpatik qözğalişning kuçayişi"
+    },
+    {
+     "id": "q12-c67-27-c",
+     "text": "Laktaza yetişmovçiligi"
+    },
+    {
+     "id": "q12-c67-27-d",
+     "text": "Vabo toksini"
+    }
+   ],
+   "answerOptionId": "q12-c67-27-a",
+   "explanation": "Parasimpatik qözğaliş yöğon içak oxirida harakatni va şilliq ajralişini oşiradi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o90",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-28",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Yarali kolitda massaviy harakatlar qanday özgaradi?",
+   "options": [
+    {
+     "id": "q12-c67-28-a",
+     "text": "Odatdagi 10–30 daqiqa örniga kun böyi davom etadi"
+    },
+    {
+     "id": "q12-c67-28-b",
+     "text": "Butunlay yöqoladi"
+    },
+    {
+     "id": "q12-c67-28-c",
+     "text": "Haftada bir marta böladi"
+    },
+    {
+     "id": "q12-c67-28-d",
+     "text": "Faqat tunda böladi"
+    }
+   ],
+   "answerOptionId": "q12-c67-28-a",
+   "explanation": "Sekretsiya ham oşadi — takroriy diareya.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o91",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-29",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Area postrema (xemoretseptor zona) yemirilsa, qaysi qusiş töxtaydi?",
+   "options": [
+    {
+     "id": "q12-c67-29-a",
+     "text": "Oşqozon ta’sirlanişidan qusiş"
+    },
+    {
+     "id": "q12-c67-29-b",
+     "text": "Hammasi"
+    },
+    {
+     "id": "q12-c67-29-c",
+     "text": "Dorilar (masalan, apomorfin, morfin) keltirgan qusiş"
+    },
+    {
+     "id": "q12-c67-29-d",
+     "text": "Ön ikki barmoqli içak çözilişidan qusiş"
+    }
+   ],
+   "answerOptionId": "q12-c67-29-c",
+   "explanation": "Oşqozon-içakdan kelgan signallar boşqa yöl bilan qusiş markaziga yetadi.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o99",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-30",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Qusişdan oldin boşlanadigan antiperistaltika qanday tezlikda tarqaladi?",
+   "options": [
+    {
+     "id": "q12-c67-30-a",
+     "text": "1 sm/daqiqa"
+    },
+    {
+     "id": "q12-c67-30-b",
+     "text": "2–3 mm/soat"
+    },
+    {
+     "id": "q12-c67-30-c",
+     "text": "1 m/s"
+    },
+    {
+     "id": "q12-c67-30-d",
+     "text": "2–3 sm/s"
+    }
+   ],
+   "answerOptionId": "q12-c67-30-d",
+   "explanation": "U 3–5 daqiqada ingiçka içak pastki qismining köp mazmunini oşqozonga qaytarişi mumkin.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o102",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-31",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Qusiş aktida oşqozon mazmunini taşqariga itaruvçi asosiy kuç nima?",
+   "options": [
+    {
+     "id": "q12-c67-31-a",
+     "text": "Qizilöngaç peristaltikasi"
+    },
+    {
+     "id": "q12-c67-31-b",
+     "text": "Ovoz yoriğining yopilişi"
+    },
+    {
+     "id": "q12-c67-31-c",
+     "text": "Diafragma va qorin muşaklarining siqişi"
+    },
+    {
+     "id": "q12-c67-31-d",
+     "text": "Oşqozonning kuçli peristaltikasi"
+    }
+   ],
+   "answerOptionId": "q12-c67-31-c",
+   "explanation": "Bir vaqtda pastki qizilöngaç sfinkteri töliq böşaşadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o106",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-32",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Pilorus tutilişida doimiy qusiş qanday kislota-işqor buzilişiga olib keladi?",
+   "options": [
+    {
+     "id": "q12-c67-32-a",
+     "text": "Metabolik atsidoz"
+    },
+    {
+     "id": "q12-c67-32-b",
+     "text": "Respirator atsidoz"
+    },
+    {
+     "id": "q12-c67-32-c",
+     "text": "Metabolik alkaloz"
+    },
+    {
+     "id": "q12-c67-32-d",
+     "text": "Özgariş bölmaydi"
+    }
+   ],
+   "answerOptionId": "q12-c67-32-c",
+   "explanation": "Faqat oşqozon şirasi qusiladi — köp HCl yöqotiladi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-33",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Ingiçka içakning yuqori qismi tutilganda kislota-işqor holati nima uçun deyarli neytral qoladi?",
+   "options": [
+    {
+     "id": "q12-c67-33-a",
+     "text": "Kislota ham, işqor ham yöqotilmaydi"
+    },
+    {
+     "id": "q12-c67-33-b",
+     "text": "Faqat suv yöqotiladi"
+    },
+    {
+     "id": "q12-c67-33-c",
+     "text": "Oşqozon kislotasi va içak işqori teng miqdorda qusiladi"
+    },
+    {
+     "id": "q12-c67-33-d",
+     "text": "Buyraklar darhol tuzatadi"
+    }
+   ],
+   "answerOptionId": "q12-c67-33-c",
+   "explanation": "Lekin suv va tuz yöqotiş katta — kuçli suvsizlaniş.",
+   "difficulty": "hard",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-34",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Yöğon içak oxiri tutilganda qusiş nima uçun keç boşlanadi?",
+   "options": [
+    {
+     "id": "q12-c67-34-a",
+     "text": "Yöğon içak bir hafta va undan köp najas siğdira oladi"
+    },
+    {
+     "id": "q12-c67-34-b",
+     "text": "Ximus yöğon içakka yetmaydi"
+    },
+    {
+     "id": "q12-c67-34-c",
+     "text": "Yöğon içak şirasi kislotali"
+    },
+    {
+     "id": "q12-c67-34-d",
+     "text": "Yöğon içakda qusiş refleksi yöq"
+    }
+   ],
+   "answerOptionId": "q12-c67-34-a",
+   "explanation": "Faqat yöğon içak töliq tölgaç ximus ötmay qoladi va kuçli qusiş boşlanadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o111",
+    "basis": "own_uz"
+   },
+   "status": "needs_review"
+  },
+  {
+   "id": "q12-c67-35",
+   "version": 2,
+   "topicId": "12",
+   "lessonId": "ch67",
+   "stem": "Yöğon içakka kuniga taxminan qança gaz kiradi yoki hosil böladi?",
+   "options": [
+    {
+     "id": "q12-c67-35-a",
+     "text": "30 litr"
+    },
+    {
+     "id": "q12-c67-35-b",
+     "text": "50 ml"
+    },
+    {
+     "id": "q12-c67-35-c",
+     "text": "0,6 litr"
+    },
+    {
+     "id": "q12-c67-35-d",
+     "text": "7–10 litr"
+    }
+   ],
+   "answerOptionId": "q12-c67-35-d",
+   "explanation": "Anus orqali atigi ≈0,6 litr çiqadi; qolgani qonga sörilib, öpka orqali çiqadi.",
+   "difficulty": "medium",
+   "source": {
+    "bookId": "imedu-own",
+    "lessonId": "ch67",
+    "topicId": "12",
+    "blockId": "ch67-o119",
+    "basis": "own_uz"
    },
    "status": "needs_review"
   }

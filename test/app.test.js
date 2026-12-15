@@ -64,16 +64,16 @@ test('content: 15 topics, aliases resolve, own lessons serve own figures', async
 
 test('full Uzbek translation is served aligned to book blocks', async () => {
   const { c } = await newUser(app.base);
-  const l = await c.get('/api/lessons/ch63');
+  const l = await c.get('/api/lessons/ch68');
   const tr = l.data.translation;
-  assert.ok(tr, 'ch63 translation present');
+  assert.ok(tr, 'ch68 translation present');
   const paras = l.data.lesson.blocks.full.filter((b) => b.type !== 'figure');
   for (const b of paras) assert.ok(tr.blocks[b.bid]?.text, `missing ${b.bid}`);
   assert.ok(l.data.figures[0].captionUz);
-  const s = await c.get('/api/search?q=peristaltika&type=text');
+  const s = await c.get('/api/search?q=glyukoza&type=text');
   assert.ok(s.data.results.some((r) => r.type === 'translation'));
-  assert.match(tr.blocks['ch63-f0'].text, /[öğşç]/u);
-  const search = async (q) => (await c.get(`/api/search?topic=12&type=text&q=${encodeURIComponent(q)}`)).data.results;
+  assert.match(tr.blocks['ch68-f0'].text, /[öğşç]/u);
+  const search = async (q) => (await c.get(`/api/search?topic=13&type=text&q=${encodeURIComponent(q)}`)).data.results;
   const oldSpelling = await search('qo‘zg‘alish');
   const newSpelling = await search('qözğaliş');
   assert.ok(newSpelling.some((r) => r.type === 'translation'));
