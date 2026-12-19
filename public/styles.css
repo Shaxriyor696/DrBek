@@ -1466,3 +1466,22 @@ svg.i.nav-ic, .nav a:hover svg.nav-ic, .nav a[aria-current="page"] svg.nav-ic { 
   .book-fig.own .fig-btn { position: relative; }
   .book-fig.own .fig-btn::after { content: "⤢ Kattalaştiriş"; position: absolute; right: 8px; bottom: 6px; font-size: 11px; line-height: 1; padding: 5px 8px; border-radius: 999px; background: rgba(4, 48, 63, .72); color: #fff; pointer-events: none; }
 }
+
+/* reading background choice (reader toolbar + settings) */
+.bg-wrap { position: relative; display: inline-flex; }
+.bg-dot { width: 20px; height: 20px; border-radius: 50%; border: 1.5px solid #9AA9A7; display: block; }
+.bg-pop { position: absolute; top: calc(100% + 6px); left: 50%; transform: translateX(-50%); z-index: 40; background: #fff; border: 1px solid var(--border); border-radius: 14px; padding: 10px 12px; box-shadow: 0 8px 24px rgba(16, 40, 38, .14); white-space: nowrap; }
+.bg-swatches { display: flex; gap: 10px; flex-wrap: wrap; }
+.bg-pop .bg-swatches { flex-wrap: nowrap; }
+.bg-swatch { width: 40px; height: 40px; border-radius: 50%; border: 1.5px solid #C9D3D2; cursor: pointer; padding: 0; flex: none; }
+.bg-swatch[aria-pressed="true"] { outline: 3px solid var(--primary); outline-offset: 2px; }
+.obj-card { background: #F7FBFA; }
+.card.reading[data-bg="bej"] { background: #EFE8DC; }
+.card.reading[data-bg="pushti"] { background: #F5EEF0; }
+.card.reading[data-bg="sepia"] { background: #F2E7D5; }
+.card.reading[data-bg] .obj-card,
+.card.reading[data-bg] .prose .boxed { background: rgba(255, 255, 255, .45); }
+.card.reading[data-bg] .tabs { background: rgba(255, 255, 255, .5); }
+.card.reading[data-bg] .tabs button[aria-selected="true"] { background: #fff; }
+.card.reading[data-bg] .banner.info { background: rgba(255, 255, 255, .5); }
+.card.reading[data-bg] .icon-btn { background: rgba(255, 255, 255, .55); }
