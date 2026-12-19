@@ -1,6 +1,6 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=mxqosmk9';
-import { get } from '../api.js?v=mxqosmk9';
-import { bookmarkButton, openFigure } from '../common.js?v=mxqosmk9';
+import { h, icon, mount, emptyBox } from '../ui.js?v=mxus81x3';
+import { get } from '../api.js?v=mxus81x3';
+import { bookmarkButton, openFigure } from '../common.js?v=mxus81x3';
 
 const authorsShort = (a) => (a.length > 2 ? `${a.slice(0, 2).join(', ')} va boşq.` : a.join(', '));
 const coverOf = (b, cls = 'book-cover') => (b.coverUrl

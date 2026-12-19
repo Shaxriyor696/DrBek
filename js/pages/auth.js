@@ -1,6 +1,6 @@
-import { h, icon, mount, toast } from '../ui.js?v=mxqosmk9';
-import { post, patch } from '../api.js?v=mxqosmk9';
-import { loadMe, state } from '../main.js?v=mxqosmk9';
+import { h, icon, mount, toast } from '../ui.js?v=mxus81x3';
+import { post, patch } from '../api.js?v=mxus81x3';
+import { loadMe, state } from '../main.js?v=mxus81x3';
 
 function layout(title, sub, form, which) {
   return h('div', { class: 'auth' },

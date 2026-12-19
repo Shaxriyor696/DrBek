@@ -1,6 +1,6 @@
 // Shared client helpers: bookmark toggling, figure lightbox, status badges.
-import { h, icon, inline, toast } from './ui.js?v=mxqosmk9';
-import { get, post, del } from './api.js?v=mxqosmk9';
+import { h, icon, inline, toast } from './ui.js?v=mxus81x3';
+import { get, post, del } from './api.js?v=mxus81x3';
 
 // Toggle a bookmark. POST is idempotent (returns the existing one), so removal = POST then DELETE.
 export async function toggleBookmark(btn, { targetType, targetId, title, snippet, meta }, saved) {
@@ -94,4 +94,31 @@ export function figureBlock(f, onOpen) {
       f.url ? h('img', { src: f.url, alt: f.altTextUz || f.originalCaption || figLabel(f), loading: 'lazy', width: f.dimensions?.[0], height: f.dimensions?.[1] }) : h('div', { class: 'empty small' }, icon('image'), 'Rasm kesib olinmagan — kitob sahifasini oçing')),
     h('figcaption', {}, h('b', {}, `${figLabel(f)}. `), f.captionUz ? inline(f.captionUz) : (f.originalCaption || '').replace(/^(Figure|Table)\s*\d+-\d+\.?\s*/, ''),
       own ? null : h('span', { class: 'xs muted', style: { display: 'block' } }, `Kitob, ${f.printedPageLabel ?? '—'}-bet · `, f.reviewStatus === 'approved' ? 'tasdiqlangan' : 'tekşirilişi kerak')));
+}
+
+// ---------------------------------------------------------------- reading background
+export const READER_BGS = [
+  { id: 'white', name: 'Oq', color: '#FFFFFF' },
+  { id: 'bej', name: 'Och bej', color: '#EFE8DC' },
+  { id: 'pushti', name: 'Och pushti-kulrang', color: '#F5EEF0' },
+  { id: 'sepia', name: 'Yumşoq sepiya', color: '#F2E7D5' },
+];
+export function getReaderBg() {
+  try { const v = localStorage.getItem('ds-reader-bg'); return READER_BGS.some((b) => b.id === v) ? v : 'white'; } catch { return 'white'; }
+}
+export function setReaderBg(id) {
+  try { localStorage.setItem('ds-reader-bg', id); } catch { /* */ }
+}
+export function applyReaderBg(el, id = getReaderBg()) {
+  if (id === 'white') el.removeAttribute('data-bg'); else el.setAttribute('data-bg', id);
+}
+// Row of round colour swatches; onPick(id) is called after the choice is saved.
+export function readerBgSwatches(onPick) {
+  let cur = getReaderBg();
+  const btns = READER_BGS.map((b) => h('button', {
+    type: 'button', class: 'bg-swatch', title: b.name, 'aria-label': `Fon: ${b.name}`, 'aria-pressed': String(b.id === cur),
+    style: { background: b.color },
+    onclick: () => { cur = b.id; setReaderBg(cur); btns.forEach((x, i) => x.setAttribute('aria-pressed', String(READER_BGS[i].id === cur))); onPick?.(cur); },
+  }));
+  return h('div', { class: 'bg-swatches', role: 'group', 'aria-label': 'Öqiş foni' }, btns);
 }

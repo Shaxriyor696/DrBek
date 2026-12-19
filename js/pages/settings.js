@@ -1,6 +1,7 @@
-import { h, icon, mount, toast } from '../ui.js?v=mxqosmk9';
-import { patch, post } from '../api.js?v=mxqosmk9';
-import { loadMe, logout, navigate } from '../main.js?v=mxqosmk9';
+import { h, icon, mount, toast } from '../ui.js?v=mxus81x3';
+import { patch, post } from '../api.js?v=mxus81x3';
+import { loadMe, logout, navigate } from '../main.js?v=mxus81x3';
+import { READER_BGS, getReaderBg, readerBgSwatches } from '../common.js?v=mxus81x3';
 
 const DIRS = ['Davolaş işi', 'Pediatriya', 'Stomatologiya', 'Tibbiy profilaktika', 'Farmatsiya', 'Hamşiralik işi', 'Boşqa'];
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
@@ -43,9 +44,14 @@ export function settings({ el, state }) {
       h('button', { type: 'button', class: 'btn lg', onclick: () => { settings({ el, state }); } }, 'Bekor qiliş')));
 
   const fontPrev = h('p', { class: 'prose', style: { margin: 0, fontSize: `${p.readerFont || 18}px` } }, 'Yurak sikli — yurakning bir urişidan keyingi urişigaça bölgan jarayonlar ketma-ketligi.');
+  const bgPrev = h('div', { class: 'card pad prose', style: { margin: 0, maxWidth: 'none', fontSize: '17px', background: READER_BGS.find((b) => b.id === getReaderBg()).color } }, 'Yurak qonni öpkaga va tananing qolgan qismlariga haydaydi.');
   const readingTab = h('div', { class: 'stack' }, h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Öqiş sozlamalari'),
     h('p', { class: 'muted', style: { margin: 0 } }, 'Şrift ölçami barça darslarda qöllanadi; darsdagi A− / A+ tugmalari ham şu sozlamani özgartiradi.'),
     h('div', { class: 'card pad', style: { background: '#F7FBFA' } }, fontPrev),
+    h('h3', { style: { margin: '6px 0 0' } }, 'Öqiş foni'),
+    h('p', { class: 'muted', style: { margin: 0 } }, 'Darslardagi matn orqasidagi rangni tanlang. Darsdagi doiraçali tugma ham şu sozlamani özgartiradi.'),
+    bgPrev,
+    readerBgSwatches((id) => { bgPrev.style.background = READER_BGS.find((b) => b.id === id).color; toast(`Fon: ${READER_BGS.find((b) => b.id === id).name}`); }),
     h('p', { class: 'small muted', style: { margin: 0 } }, 'Oxirgi öqilgan joy avtomatik eslab qolinadi. Faqat faol öqiş vaqti statistikaga yoziladi.'));
   const toggle = (key, def, title, text, ic) => {
     let on = lsGet(key, def);
