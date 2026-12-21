@@ -62,21 +62,19 @@ test('content: 15 topics, aliases resolve, own lessons serve own figures', async
   assert.equal(img.status, 200); assert.equal(img.res.headers.get('content-type'), 'image/webp');
 });
 
-test('full Uzbek translation is served aligned to book blocks', async () => {
+test('own lesson text is served in the new alphabet and is searchable', async () => {
   const { c } = await newUser(app.base);
   const l = await c.get('/api/lessons/ch75');
-  const tr = l.data.translation;
-  assert.ok(tr, 'ch75 translation present');
-  const paras = l.data.lesson.blocks.full.filter((b) => b.type !== 'figure');
-  for (const b of paras) assert.ok(tr.blocks[b.bid]?.text, `missing ${b.bid}`);
+  assert.equal(l.data.lesson.own, true);
+  const paras = l.data.lesson.blocks.full.filter((b) => b.type === 'paragraph');
+  assert.ok(paras.length > 20);
+  assert.ok(paras.some((b) => /[öğşçÖĞŞÇ]/u.test(b.text)));
+  assert.ok(paras.every((b) => !/sh|ch|o‘|g‘/.test(b.text.replace(/\b[A-Z][a-z]*(?:sh|ch)[a-z]*\b/g, ''))));
   assert.ok(l.data.figures[0].captionUz);
-  const s = await c.get('/api/search?q=gormon&type=text');
-  assert.ok(s.data.results.some((r) => r.type === 'translation'));
-  assert.match(tr.blocks['ch75-f0'].text, /[öğşçÖĞŞÇ]/u);
   const search = async (q) => (await c.get(`/api/search?topic=14&type=text&q=${encodeURIComponent(q)}`)).data.results;
-  const oldSpelling = await search('qo‘zg‘alish');
-  const newSpelling = await search('qözğaliş');
-  assert.ok(newSpelling.some((r) => r.type === 'translation'));
+  const oldSpelling = await search('boshqaruv');
+  const newSpelling = await search('boşqaruv');
+  assert.ok(newSpelling.length > 0);
   assert.deepEqual(newSpelling.map((r) => r.id), oldSpelling.map((r) => r.id));
 });
 

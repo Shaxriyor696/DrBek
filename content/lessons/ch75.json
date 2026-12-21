@@ -4,24 +4,16 @@
  "order": 1,
  "titleUz": "Endokrinologiyaga kiriş",
  "titleOriginal": "Introduction to Endocrinology",
- "subtitle": "*Introduction to Endocrinology* — XIV bo‘lim (Endokrinologiya va ko‘payish), PDF 866–878",
+ "subtitle": "iMedu matni · manbalar: Guyton & Hall (75), Boron (47), Costanzo (9)",
  "contentVersion": "2026-11-14.1",
  "status": "in_review",
- "translationStatus": "machine_assisted",
+ "translationStatus": "own",
  "source": {
   "bookId": "guyton-hall-14",
   "chapter": 75,
   "unit": "XIV",
-  "pdfPages": [
-   866,
-   878
-  ],
-  "printedPages": [
-   861,
-   873
-  ],
-  "notesFile": "guyton-notes/ch75-introduction-to-endocrinology.md",
-  "summaryFile": "guyton-notes/summaries/ch75.md"
+  "kind": "own",
+  "sources": "Guyton & Hall (75), Boron (47), Costanzo (9)"
  },
  "pdfPages": [
   866,
@@ -33,2311 +25,1950 @@
  ],
  "outline": [
   {
-   "level": 1,
-   "title": "Coordination of Body Functions by Chemical Messengers",
-   "pdfPage": 866,
-   "printedPage": "861",
-   "id": "ch75-h-coordination-of-body-functions-by-chemical-messengers"
-  },
-  {
-   "level": 1,
-   "title": "Chemical Structure and Synthesis of Hormones",
-   "pdfPage": 866,
-   "printedPage": "861",
-   "id": "ch75-h-chemical-structure-and-synthesis-of-hormones"
+   "level": 2,
+   "title": "Kiriş",
+   "id": "ch75-kiris"
   },
   {
    "level": 2,
-   "title": "Polypeptide and Protein Hormones Are Stored in Secretory Vesicles Until Needed",
-   "pdfPage": 867,
-   "printedPage": "862",
-   "id": "ch75-h-polypeptide-and-protein-hormones-are-stored-in-secretory-ves"
+   "title": "Endokrin tizim xaritasi",
+   "id": "ch75-endokrin-tizim-xaritasi"
   },
   {
    "level": 2,
-   "title": "Steroid Hormones Are Usually Synthesized From Cholesterol and Are Not Stored",
-   "pdfPage": 867,
-   "printedPage": "862",
-   "id": "ch75-h-steroid-hormones-are-usually-synthesized-from-cholesterol-an"
+   "title": "Xabar yetkazişning olti yöli",
+   "id": "ch75-xabar-yetkazis-ning-olti-yo-li"
   },
   {
    "level": 2,
-   "title": "Amine Hormones Are Derived From Tyrosine",
-   "pdfPage": 867,
-   "printedPage": "862",
-   "id": "ch75-h-amine-hormones-are-derived-from-tyrosine"
+   "title": "Gormonlarning kimyoviy tuzilişi",
+   "id": "ch75-gormonlarning-kimyoviy-tuzilis-i"
   },
   {
-   "level": 1,
-   "title": "HORMONE SECRETION, TRANSPORT, AND CLEARANCE FROM THE BLOOD",
-   "pdfPage": 870,
-   "printedPage": "865",
-   "id": "ch75-h-hormone-secretion-transport-and-clearance-from-the-blood"
+   "level": 3,
+   "title": "Uç sinf",
+   "id": "ch75-uc-sinf"
+  },
+  {
+   "level": 3,
+   "title": "Peptid gormon qanday tuğiladi?",
+   "id": "ch75-peptid-gormon-qanday-tug-iladi"
+  },
+  {
+   "level": 3,
+   "title": "Steroidlar — xolesterindan",
+   "id": "ch75-steroidlar-xolesterindan"
+  },
+  {
+   "level": 3,
+   "title": "Tirozin hosilalari",
+   "id": "ch75-tirozin-hosilalari"
   },
   {
    "level": 2,
-   "title": "Hormone Secretion After a Stimulus and Duration of Action of Different Hormones",
-   "pdfPage": 870,
-   "printedPage": "865",
-   "id": "ch75-h-hormone-secretion-after-a-stimulus-and-duration-of-action-of"
+   "title": "Sekretsiya, taşiliş va tozalaniş",
+   "id": "ch75-sekretsiya-tas-ilis-va-tozalanis"
+  },
+  {
+   "level": 3,
+   "title": "Har gormonning öz tezligi",
+   "id": "ch75-har-gormonning-o-z-tezligi"
+  },
+  {
+   "level": 3,
+   "title": "Qonda taşiliş",
+   "id": "ch75-qonda-tas-ilis"
+  },
+  {
+   "level": 3,
+   "title": "Metabolik klirens",
+   "id": "ch75-metabolik-klirens"
+  },
+  {
+   "level": 3,
+   "title": "Teskari aloqa",
+   "id": "ch75-teskari-aloqa"
+  },
+  {
+   "level": 3,
+   "title": "Ritmlar",
+   "id": "ch75-ritmlar"
   },
   {
    "level": 2,
-   "title": "Concentrations of Hormones in the Circulating Blood and Hormonal Secretion Rates",
-   "pdfPage": 870,
-   "printedPage": "865",
-   "id": "ch75-h-concentrations-of-hormones-in-the-circulating-blood-and-horm"
+   "title": "Gormon hujayraga qanday ta’sir qiladi",
+   "id": "ch75-gormon-hujayraga-qanday-ta-sir-qiladi"
+  },
+  {
+   "level": 3,
+   "title": "Retseptorlar",
+   "id": "ch75-retseptorlar"
+  },
+  {
+   "level": 3,
+   "title": "Retseptorlar soni özgarib turadi",
+   "id": "ch75-retseptorlar-soni-o-zgarib-turadi"
+  },
+  {
+   "level": 3,
+   "title": "Retseptor faollaşgandan keyin: tört asosiy yöl",
+   "id": "ch75-retseptor-faollas-gandan-keyin-to-rt-asosiy-yo-l"
+  },
+  {
+   "level": 3,
+   "title": "Ikkilamçi vositaçilar",
+   "id": "ch75-ikkilamc-i-vositac-ilar"
+  },
+  {
+   "level": 3,
+   "title": "Genlarga ta’sir qiluvçi gormonlar",
+   "id": "ch75-genlarga-ta-sir-qiluvc-i-gormonlar"
   },
   {
    "level": 2,
-   "title": "Feedback Control of Hormone Secretion",
-   "pdfPage": 870,
-   "printedPage": "865",
-   "id": "ch75-h-feedback-control-of-hormone-secretion"
+   "title": "Gormonlarni ölçaş",
+   "id": "ch75-gormonlarni-o-lc-as"
   },
   {
    "level": 3,
-   "title": "Negative Feedback Prevents Overactivity of Hormone Systems",
-   "pdfPage": 870,
-   "printedPage": "865",
-   "id": "ch75-h-negative-feedback-prevents-overactivity-of-hormone-systems"
+   "title": "Radioimmunoanaliz",
+   "id": "ch75-radioimmunoanaliz"
   },
   {
    "level": 3,
-   "title": "Surges of Hormones Can Occur With Positive Feedback",
-   "pdfPage": 870,
-   "printedPage": "865",
-   "id": "ch75-h-surges-of-hormones-can-occur-with-positive-feedback"
-  },
-  {
-   "level": 3,
-   "title": "Cyclical Variations Occur in Hormone Release",
-   "pdfPage": 870,
-   "printedPage": "865",
-   "id": "ch75-h-cyclical-variations-occur-in-hormone-release"
+   "title": "ELISA",
+   "id": "ch75-elisa"
   },
   {
    "level": 2,
-   "title": "TRANSPORT OF HORMONES IN THE BLOOD",
-   "pdfPage": 870,
-   "printedPage": "865",
-   "id": "ch75-h-transport-of-hormones-in-the-blood"
-  },
-  {
-   "level": 3,
-   "title": "“Clearance” of Hormones From the Blood",
-   "pdfPage": 871,
-   "printedPage": "866",
-   "id": "ch75-h-clearance-of-hormones-from-the-blood"
-  },
-  {
-   "level": 1,
-   "title": "MECHANISMS OF ACTION OF HORMONES",
-   "pdfPage": 871,
-   "printedPage": "866",
-   "id": "ch75-h-mechanisms-of-action-of-hormones"
-  },
-  {
-   "level": 2,
-   "title": "Hormone Receptors and their Activation",
-   "pdfPage": 871,
-   "printedPage": "866",
-   "id": "ch75-h-hormone-receptors-and-their-activation"
-  },
-  {
-   "level": 3,
-   "title": "The Number and Sensitivity of Hormone Receptors Are Regulated",
-   "pdfPage": 872,
-   "printedPage": "867",
-   "id": "ch75-h-the-number-and-sensitivity-of-hormone-receptors-are-regulate"
-  },
-  {
-   "level": 2,
-   "title": "INTRACELLULAR SIGNALING AFTER HORMONE RECEPTOR ACTIVATION",
-   "pdfPage": 872,
-   "printedPage": "867",
-   "id": "ch75-h-intracellular-signaling-after-hormone-receptor-activation"
-  },
-  {
-   "level": 3,
-   "title": "Ion Channel–Linked Receptors",
-   "pdfPage": 872,
-   "printedPage": "867",
-   "id": "ch75-h-ion-channel-linked-receptors"
-  },
-  {
-   "level": 3,
-   "title": "G Protein–Linked Hormone Receptors",
-   "pdfPage": 872,
-   "printedPage": "867",
-   "id": "ch75-h-g-protein-linked-hormone-receptors"
-  },
-  {
-   "level": 3,
-   "title": "Enzyme-Linked Hormone Receptors",
-   "pdfPage": 873,
-   "printedPage": "868",
-   "id": "ch75-h-enzyme-linked-hormone-receptors"
-  },
-  {
-   "level": 3,
-   "title": "Intracellular Hormone Receptors and Activation of Genes",
-   "pdfPage": 874,
-   "printedPage": "869",
-   "id": "ch75-h-intracellular-hormone-receptors-and-activation-of-genes"
-  },
-  {
-   "level": 2,
-   "title": "SECOND MESSENGER MECHANISMS FOR MEDIATING INTRACELLULAR HORMONAL FUNCTIONS",
-   "pdfPage": 874,
-   "printedPage": "869",
-   "id": "ch75-h-second-messenger-mechanisms-for-mediating-intracellular-horm"
-  },
-  {
-   "level": 3,
-   "title": "Adenylyl Cyclase–cAMP Second Messenger System",
-   "pdfPage": 874,
-   "printedPage": "869",
-   "id": "ch75-h-adenylyl-cyclase-camp-second-messenger-system"
-  },
-  {
-   "level": 3,
-   "title": "Cell Membrane Phospholipid Second Messenger System",
-   "pdfPage": 875,
-   "printedPage": "870",
-   "id": "ch75-h-cell-membrane-phospholipid-second-messenger-system"
-  },
-  {
-   "level": 3,
-   "title": "Calcium-Calmodulin Second Messenger System",
-   "pdfPage": 876,
-   "printedPage": "871",
-   "id": "ch75-h-calcium-calmodulin-second-messenger-system"
-  },
-  {
-   "level": 2,
-   "title": "Hormones that Act Mainly on the Genetic Machinery of the Cell",
-   "pdfPage": 876,
-   "printedPage": "871",
-   "id": "ch75-h-hormones-that-act-mainly-on-the-genetic-machinery-of-the-cel"
-  },
-  {
-   "level": 3,
-   "title": "Steroid Hormones Increase Protein Synthesis",
-   "pdfPage": 876,
-   "printedPage": "871",
-   "id": "ch75-h-steroid-hormones-increase-protein-synthesis"
-  },
-  {
-   "level": 3,
-   "title": "Thyroid Hormones Increase Gene Transcription in the Cell Nucleus",
-   "pdfPage": 876,
-   "printedPage": "871",
-   "id": "ch75-h-thyroid-hormones-increase-gene-transcription-in-the-cell-nuc"
+   "title": "Bir misolda butun bölim",
+   "id": "ch75-bir-misolda-butun-bo-lim"
   }
  ],
  "objectives": [
-  "Kimyoviy xabarchilar turlari",
-  "Asosiy bezlar va gormonlar (75-1-jadval)",
-  "Gormonlarning kimyoviy tuzilishi va sintezi",
-  "Sekretsiya, tashilish va qondan tozalanish",
-  "Teskari aloqa bilan boshqarish",
-  "Qonda tashilish",
-  "Gormonlarning qondan “tozalanishi”",
-  "Ta’sir mexanizmlari — retseptorlar",
-  "Hujayra ichi signalizatsiya",
-  "Ikkilamchi xabarchilar",
-  "Asosan genetik mexanizmga ta’sir qiluvchi gormonlar",
-  "Qonda gormon konsentratsiyasini o‘lchash"
+  "Kimyoviy xabarçilarning olti turini (neyromediator, endokrin, neyroendokrin, parakrin, autokrin, sitokin) farqlaş",
+  "Asosiy endokrin bezlar va ularning gormonlarini sanab beriş",
+  "Gormonlarning uç kimyoviy sinfi, ularning sintezi, saqlanişi va sekretsiyasini soliştiriş",
+  "Gormonlarning qonda taşilişi, metabolik klirensi va yarim yaşaş davrini tuşuntiriş",
+  "Manfiy va musbat teskari aloqa hamda ritmik sekretsiyani izohlaş",
+  "Retseptorlar joylaşuvi, ularning soni va sezgirligi boşqarilişini (down- va up-regulyatsiya) tasvirlaş",
+  "G-oqsil, ferment bilan boğlangan va hujayra içidagi retseptorlar hamda cAMP, IP₃/DAG, Ca²⁺–kalmodulin ikkilamçi vositaçilarini tuşuntiriş",
+  "Gormonlarni ölçaş usullari — radioimmunoanaliz va ELISA prinsipini örganiş"
  ],
  "blocks": {
   "simple": [
    {
     "type": "heading",
     "level": 2,
-    "text": "Asosiy ğoya",
-    "id": "ch75-s-0-asosiy-goya",
-    "bid": "ch75-u0"
+    "text": "Kimyoviy xabarçilar va bezlar",
+    "id": "ch75-kimyoviy-xabarc-ilar-va-bezlar",
+    "bid": "ch75-s0"
    },
    {
-    "type": "paragraph",
-    "text": "Hujayra, töqima va a’zolar faoliyati bir neça kimyoviy xabarçi tizimlari orqali muvofiqlaştiriladi. Gormonlar uç kimyoviy sinfga bölinadi (oqsil/peptid, steroid, tirozin hosilalari), juda kiçik konsentratsiyalarda işlaydi, asosan manfiy teskari aloqa bilan boşqariladi va nişon hujayradagi öziga xos retseptorlar orqali ta’sir qiladi: membrana retseptorlari ikkilamçi xabarçilar (cAMP, Ca²⁺-kalmodulin, fosfolipid mahsulotlari) yoki fermentlar orqali, hujayra içi retseptorlari esa genlar transkripsiyasi orqali.",
-    "bid": "ch75-u1"
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Neyromediator — sinaps orqali; endokrin va neyroendokrin gormon — qon orqali uzoqqa; parakrin — qöşni boşqa hujayraga; autokrin — özini ajratgan hujayraga; sitokinlar — har uç yöl bilan.",
+      "depth": 0
+     },
+     {
+      "text": "Bezlar: gipotalamus, gipofiz, epifiz, qalqonsimon va uning oldi bezlari, timus, yurak, oşqozon, içak, jigar, buyrak usti bezi, buyrak, oşqozon osti bezi, yoğ töqimasi, jinsiy bezlar; homiladorlikda platsenta.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-s1"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-01",
+    "bid": "ch75-s2"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-02",
+    "bid": "ch75-s3"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Kimyoviy xabarçilar turlari",
-    "id": "ch75-s-2-kimyoviy-xabarchilar-turlari",
-    "bid": "ch75-u2"
+    "text": "Gormonlarning tuzilişi",
+    "id": "ch75-gormonlarning-tuzilis-i",
+    "bid": "ch75-s4"
    },
    {
     "type": "list",
-    "ordered": true,
+    "ordered": false,
     "items": [
      {
-      "text": "**Neyromediatorlar** — akson uçlaridan sinapsga, mahalliy nerv hujayrasi funksiyasini boşqaradi.",
+      "text": "Uç sinf: oqsil/peptid (köpçiligi; < 100 aminokislota — peptid), steroid (xolesterindan), tirozin hosilalari (T₄, T₃, adrenalin, noradrenalin).",
       "depth": 0
      },
      {
-      "text": "**Endokrin gormonlar** — bez yoki maxsus hujayralardan qonga, uzoqdagi nişon hujayralarga ta’sir qiladi.",
+      "text": "Peptid: preprogormon → progormon → faol gormon; pufakçalarda saqlanadi, ekzotsitoz bilan çiqadi (Ca²⁺ yoki cAMP signali).",
       "depth": 0
      },
      {
-      "text": "**Neyroendokrin gormonlar** — neyronlardan qonga ajraladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Parakrinlar** — hujayradan taşqari suyuqlikka, boşqa turdagi qöşni hujayralarga ta’sir qiladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Autokrinlar** — ularni işlab çiqargan hujayraning öziga ta’sir qiladi.",
-      "depth": 0
-     },
-     {
-      "text": "**Sitokinlar** — peptidlar; autokrin, parakrin yoki endokrin bölişi mumkin (interleykinlar va boşqa limfokinlar, 35-bob). Adipotsitlardan çiqadiganlari (masalan leptin) **adipokinlar** deyiladi.",
-      "depth": 0
-     },
-     {
-      "text": "Tizimlar özaro boğliq: buyrak usti mağiz qavati va gipofiz asosan nerv stimuliga javoban ajratadi. Gipotalamus neyroendokrin hujayralari aksonlari orqa gipofiz va median eminensiyada tugaydi, ADG, oksitotsin va oldingi gipofizni boşqaruvçi gipofizotrop gormonlarni ajratadi.",
-      "depth": 0
-     },
-     {
-      "text": "Ba’zi gormonlar köp hujayralarga ta’sir qiladi (ösiş gormoni, tiroksin); boşqalari faqat retseptori köp nişon töqimalarga (AKTG — buyrak usti pöstloği; tuxumdon gormonlari — ayol jinsiy a’zolari va ikkilamçi belgilari).",
-      "depth": 0
-     },
-     {
-      "text": "Gormonlar metabolizm, ösiş va rivojlaniş, suv-elektrolit muvozanati, köpayiş va xulqni boşqaradi. Ösiş gormonisiz past böy; T4/T3 siz reaksiyalar va odamning özi sust; insulinsiz uglevoddan deyarli foydalanilmaydi; jinsiy gormonlarsiz jinsiy rivojlaniş yöq.",
-      "depth": 0
-     },
-     {
-      "text": "75-1-rasm: gipotalamus, epifiz, gipofiz, qalqonsimon bez, qalqonsimon bez oldi bezlari, timus, oşqozon, buyrak usti bezlari, oşqozon osti bezi, buyrak, yoğ töqimasi, ingiçka içak, tuxumdonlar, moyaklar (qöşimça jinsiy gormon manbai — yöldoş).",
+      "text": "Steroid deyarli saqlanmaydi, diffuziya bilan çiqadi; mağiz adrenalinni noradrenalindan ≈4 barobar köp ajratadi.",
       "depth": 0
      }
     ],
-    "bid": "ch75-u3"
+    "bid": "ch75-s5"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-03",
+    "bid": "ch75-s6"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-04",
+    "bid": "ch75-s7"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Asosiy bezlar va gormonlar (75-1-jadval)",
-    "id": "ch75-s-4-asosiy-bezlar-va-gormonlar-75-1-jadval",
-    "bid": "ch75-u4"
+    "text": "Taşiliş, tozalaniş, teskari aloqa",
+    "id": "ch75-tas-ilis-tozalanis-teskari-aloqa",
+    "bid": "ch75-s8"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Gipotalamus (76-bob):** TRG (TTG va prolaktin sekretsiyasini qözğatadi); KRG (AKTG ajratadi); OGRG (ösiş gormonini ajratadi); somatostatin (ösiş gormonini tormozlaydi); GnRG (LG va FSG ajratadi); dofamin yoki prolaktinni tormozlovçi omil — hammasi peptid (dofamin amin).",
+      "text": "Qonda 1 pg/ml dan bir neça μg/ml gaça.",
       "depth": 0
      },
      {
-      "text": "**Oldingi gipofiz (76-bob):** ösiş gormoni (oqsil sintezi va köp hujayra ösişi); TTG (T4, T3 sintezi va sekretsiyasi); AKTG (kortizol, androgenlar, aldosteron); prolaktin (sut bezlari rivojlanişi va sut sekretsiyasi); FSG (tuxumdon follikulalari ösişi, Sertoli hujayralarida spermatozoid yetilişi); LG (Leydig hujayralarida testosteron; ovulyatsiya, sariq tana, estrogen va progesteron sintezi). Peptidlar.",
+      "text": "Steroid va tireoid gormonlarning < 10 % i erkin (T₄ ning > 99 % i boğlangan); faqat erkin gormon ta’sir qiladi.",
       "depth": 0
      },
      {
-      "text": "**Orqa gipofiz:** ADG (vazopressin — buyrakda suv qayta sörilişi, vazokonstriksiya, bosim oşişi); oksitotsin (sut çiqişi, baçadon qisqarişi). Peptidlar.",
+      "text": "Metabolik klirens = yöqoliş tezligi ÷ plazma konsentratsiyasi; tozalaniş: töqimada parçalaniş, boğlaniş, öt, siydik.",
       "depth": 0
      },
      {
-      "text": "**Qalqonsimon bez (77-bob):** T4 va T3 (köp hujayralarda reaksiya tezligi va metabolizm oşadi) — aminlar; kalsitonin (suyakda kalsiy yotqizilişi, hujayradan taşqari Ca²⁺ kamayişi) — peptid.",
+      "text": "Yarim yaşaş: angiotenzin II < 1 daq, steroidlar 20–100 daq, tireoid gormonlar 1–6 kun.",
       "depth": 0
      },
      {
-      "text": "**Buyrak usti pöstloği (78-bob):** kortizol (oqsil, uglevod, yoğ almaşinuvi; yalliğlanişga qarşi); aldosteron (buyrakda Na⁺ qayta sörilişi, K⁺ va H⁺ sekretsiyasi) — steroidlar.",
-      "depth": 0
-     },
-     {
-      "text": "**Buyrak usti mağiz qavati (61-bob):** noradrenalin, adrenalin — simpatik qözğaliş ta’siri; aminlar.",
-      "depth": 0
-     },
-     {
-      "text": "**Oşqozon osti bezi (79-bob):** insulin (beta hujayralar; glyukozaning köp hujayralarga kirişi); glyukagon (alfa hujayralar; jigarda glyukoza sintezi va çiqarilişi) — peptidlar.",
-      "depth": 0
-     },
-     {
-      "text": "**Qalqonsimon bez oldi bezlari (80-bob):** paratgormon — içak va buyrakda Ca sörilişini oşirib, suyakdan Ca çiqarib, qon Ca²⁺ ni boşqaradi; peptid.",
-      "depth": 0
-     },
-     {
-      "text": "**Moyaklar (81-bob):** testosteron — erkak reproduktiv tizimi va ikkilamçi belgilar; steroid.",
-      "depth": 0
-     },
-     {
-      "text": "**Tuxumdonlar (82-bob):** estrogenlar (ayol reproduktiv tizimi, sut bezlari, ikkilamçi belgilar); progesteron (endometriy bezlaridan “baçadon suti”, sut bezlari sekretor apparati) — steroidlar.",
-      "depth": 0
-     },
-     {
-      "text": "**Yöldoş (83-bob):** xorionik gonadotropin (sariq tana ösişi va uning estrogen/progesteron sekretsiyasi); odam somatomammotropini (ba’zi homila töqimalari va ona sut bezlari rivojlanişiga yordam beradi, ehtimol); estrogen va progesteron.",
-      "depth": 0
-     },
-     {
-      "text": "**Buyrak (26-bob):** renin (ferment: angiotensinogen → angiotensin I); 1,25-digidroksixolekalsiferol (içakda Ca sörilişi, suyak minerallaşuvi); eritropoetin (eritrotsitlar).",
-      "depth": 0
-     },
-     {
-      "text": "**Yurak (22-bob):** bölmaça natriyuretik peptidi (Na çiqarilişi, bosim pasayişi).",
-      "depth": 0
-     },
-     {
-      "text": "**Oşqozon (65-bob):** gastrin (parietal hujayralardan HCl).",
-      "depth": 0
-     },
-     {
-      "text": "**Ingiçka içak (65-bob):** sekretin (oşqozon osti bezi atsinar hujayralaridan bikarbonat va suv); xoletsistokinin (öt pufagi qisqarişi, oşqozon osti bezi fermentlari).",
-      "depth": 0
-     },
-     {
-      "text": "**Adipotsitlar (72-bob):** leptin (iştahani tormozlaydi, termogenezni qözğatadi).",
+      "text": "Asosan manfiy teskari aloqa; musbat — ovulyatsiyadan oldingi LG çöqqisi; ritmlar (uyqu, sutka, 28 kun).",
       "depth": 0
      }
     ],
-    "bid": "ch75-u5"
+    "bid": "ch75-s9"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-05",
+    "bid": "ch75-s10"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-06",
+    "bid": "ch75-s11"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Gormonlarning kimyoviy tuzilişi va sintezi",
-    "id": "ch75-s-6-gormonlarning-kimyoviy-tuzilishi-va-sintezi",
-    "bid": "ch75-u6"
-   },
-   {
-    "type": "paragraph",
-    "text": "Uç sinf: (1) **oqsil va polipeptidlar** (oldingi va orqa gipofiz, insulin, glyukagon, paratgormon va b.); (2) **steroidlar** (kortizol, aldosteron, estrogen, progesteron, testosteron; yöldoş estrogeni va progesteroni); (3) **tirozin hosilalari** (T4, T3; adrenalin, noradrenalin). Polisaxarid yoki nuklein kislota gormonlari ma’lum emas.",
-    "bid": "ch75-u7"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Peptid va oqsil gormonlar — sekretor pufakçalarda saqlanadi**",
-    "bid": "ch75-u8"
+    "text": "Retseptorlar va signal",
+    "id": "ch75-retseptorlar-va-signal",
+    "bid": "ch75-s12"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Köpçilik gormonlar şular. Hajmi 3 aminokislotali TRG dan ~200 aminokislotali ösiş gormoni va prolaktingaça. ≥100 aminokislota — oqsil, <100 — peptid.",
+      "text": "Hujayrada 2000–100 000 retseptor; membranada — peptidlar va katexolaminlar, sitoplazmada — steroidlar, yadroda — tireoid gormonlar.",
       "depth": 0
      },
      {
-      "text": "Donador endoplazmatik törda sintezlanadi (75-2-rasm): avval biologik nofaol katta **preprogormon**, EPR da kiçikroq **progormonga** kesiladi, Golji apparatida sekretor pufakçalarga joylanadi; pufakçalardagi fermentlar uni faol gormon va nofaol bölaklarga ajratadi. Pufakçalar sitoplazmada, köpi membranaga boğlangan holda saqlanadi.",
+      "text": "Down-regulyatsiya sezgirlikni kamaytiradi, up-regulyatsiya oşiradi.",
       "depth": 0
      },
      {
-      "text": "Sekretsiya **ekzotsitoz** orqali (gormon va nofaol bölaklar interstitsial suyuqlik yoki töğridan-töğri qonga). Stimul köpinça membrana depolyarizatsiyasidan sitozolda Ca²⁺ oşişi; boşqa hollarda retseptor qözğalişidan cAMP oşib, protein kinazalar faollaşadi.",
+      "text": "G-oqsil retseptorlari (≈1000, 7 marta ötadi): GDP → GTP; Gs — rağbatlantiradi, Gi — tormozlaydi.",
       "depth": 0
      },
      {
-      "text": "Suvda eriydi, qonga oson kiradi.",
+      "text": "Ferment bilan boğlangan retseptor (bir marta ötadi): leptin → JAK2 → STAT (sekin), MAPK, PI3K (tez).",
       "depth": 0
      }
     ],
-    "bid": "ch75-u9"
+    "bid": "ch75-s13"
    },
    {
-    "type": "paragraph",
-    "text": "**Steroid gormonlar — xolesterindan, saqlanmaydi**",
-    "bid": "ch75-u10"
+    "type": "figure",
+    "imageId": "r-ch75-07",
+    "bid": "ch75-s14"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Xolesteringa öxşaş tuziliş: uçta siklogeksil va bitta siklopentil halqa (75-3-rasm); lipidda eriydi.",
-      "depth": 0
-     },
-     {
-      "text": "Hujayrada gormon deyarli saqlanmaydi, lekin sitoplazma vakuolalarida köp xolesterin efirlari bor va stimuldan keyin tez safarbar qilinadi. Xolesterin asosan plazmadan, qisman hujayraning özida yangidan sintezlanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Sintezlangaç membranadan oddiy diffuziya bilan interstitsial suyuqlik va qonga ötadi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u11"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Amin gormonlar — tirozindan**",
-    "bid": "ch75-u12"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Bez hujayralari sitoplazmasidagi fermentlar hosil qiladi.",
-      "depth": 0
-     },
-     {
-      "text": "Qalqonsimon bez gormonlari **tiroglobulin** oqsili makromolekulalariga kiritilib, follikulalarda saqlanadi; sekretsiyada tiroglobulindan ajratilib, erkin holda qonga çiqadi. Qonda köpi plazma oqsillari, ayniqsa **tiroksin boğlovçi globulin** bilan birikadi va töqimalarga sekin beriladi.",
-      "depth": 0
-     },
-     {
-      "text": "Buyrak usti mağiz qavati odatda noradrenalindan ~4 baravar köp adrenalin ajratadi. Katexolaminlar tayyor pufakçalarga olinib saqlanadi va ekzotsitoz bilan çiqariladi; plazmada erkin yoki boşqa moddalar bilan konyugatsiyalangan.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u13"
+    "type": "figure",
+    "imageId": "r-ch75-08",
+    "bid": "ch75-s15"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Sekretsiya, taşiliş va qondan tozalaniş",
-    "id": "ch75-s-14-sekretsiya-tashilish-va-qondan-tozalanish",
-    "bid": "ch75-u14"
+    "text": "Ikkilamçi vositaçilar",
+    "id": "ch75-ikkilamc-i-vositac-ilar",
+    "bid": "ch75-s16"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Boşlaniş va davomiylik:** noradrenalin, adrenalin stimuldan soniyalarda ajralib, soniya-daqiqalarda töliq ta’sir qiladi; tiroksin yoki ösiş gormoniga töliq ta’sir uçun oylar kerak bölişi mumkin.",
+      "text": "cAMP: Gs → adenilatsiklaza → cAMP → protein kinaza; kaskad — oz gormon, katta javob.",
       "depth": 0
      },
      {
-      "text": "**Konsentratsiyalar juda kiçik:** qonda 1 pg/ml dan bir neça µg/ml gaça; sekretsiya kuniga µg yoki mg larda. Nişon töqimalardagi maxsus mexanizmlar şunça kiçik miqdorga ham kuçli ta’sir beradi.",
+      "text": "Fosfolipaza C: PIP₂ → IP₃ (Ca²⁺ bösatadi) + DAG (protein kinaza C, araxidon kislota).",
+      "depth": 0
+     },
+     {
+      "text": "Ca²⁺–kalmodulin: 4 joy, 3–4 tasi tölganda faol; Ca²⁺ 10⁻⁸–10⁻⁷ dan 10⁻⁶–10⁻⁵ mol/l gaça oşadi.",
       "depth": 0
      }
     ],
-    "bid": "ch75-u15"
+    "bid": "ch75-s17"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-09",
+    "bid": "ch75-s18"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-10",
+    "bid": "ch75-s19"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Teskari aloqa bilan boşqariş",
-    "id": "ch75-s-16-teskari-aloqa-bilan-boshqarish",
-    "bid": "ch75-u16"
+    "text": "Genlarga ta’sir",
+    "id": "ch75-genlarga-ta-sir",
+    "bid": "ch75-s20"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "**Manfiy teskari aloqa** (1-bob) ortiqça faollikning oldini oladi: gormon ta’siri natijasidagi holat yoki mahsulotlar uning keyingi ajralişini bosadi. Boşqaruv barça darajalarda bölişi mumkin (transkripsiya, translyatsiya, qayta işlaş, çiqariş). Ba’zan boşqariladigan kattalik — gormon sekretsiyasi emas, nişon töqima faolligi; u yetarli darajaga çiqqandagina teskari signal sekretsiyani sekinlaştiradi.",
+      "text": "Steroid → sitoplazma retseptori → yadro → gormonga javob elementi → mRNK → yangi oqsillar; aldosteronda ≈45 daqiqa keçikiş.",
       "depth": 0
      },
      {
-      "text": "**Musbat teskari aloqa va keskin kötarilişlar:** masalan ovulyatsiyadan oldin estrogen oldingi gipofizdan **LG tölqinini** qözğatadi, LG tuxumdondan köproq estrogen ajratadi va h.k.; LG kerakli konsentratsiyaga yetgaç manfiy teskari aloqa tiklanadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Siklik özgarişlar:** fasl, rivojlaniş va qariş bosqiçlari, sutkalik ritm va uyquga boğliq. Masalan, ösiş gormoni uyquning boşida keskin oşadi, keyingi bosqiçlarda kamayadi. Köpinça nerv yöllari faolligidagi özgarişlar sabab. Qisman sirkadian soatlar boşqaradi: gipotalamusning **suprakiazmatik yadrosi** “boş soat” (59-bob); buyrak usti bezi va oşqozon osti bezi kabi periferik töqimalarda ham mahalliy soatlar bor. Bu tanaga kun davomidagi özgaruvçan yuklamalarni oldindan sezib moslaşişga yordam beradi. Ayol jinsiy gormonlarining ~28 kunlik ritmi köpayiş uçun zarur (82-bob).",
+      "text": "T₄/T₃ retseptori yadroda; 100 dan ortiq oqsil, ta’sir haftalargaça.",
       "depth": 0
      }
     ],
-    "bid": "ch75-u17"
+    "bid": "ch75-s21"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-11",
+    "bid": "ch75-s22"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "Qonda taşiliş",
-    "id": "ch75-s-18-qonda-tashilish",
-    "bid": "ch75-u18"
+    "text": "Gormonlarni ölçaş",
+    "id": "ch75-gormonlarni-o-lc-as",
+    "bid": "ch75-s23"
    },
    {
     "type": "list",
     "ordered": false,
     "items": [
      {
-      "text": "Suvda eriydiganlar (peptidlar, katexolaminlar) plazmada erigan holda taşiladi, kapillyarlardan interstitsial suyuqlikka diffuziya qiladi.",
+      "text": "RIA: oz antitelo uçun raqobat; radioaktiv gormon kam birikkan bölsa, namunada gormon köp; xato 10–15 %.",
       "depth": 0
      },
      {
-      "text": "Steroid va qalqonsimon bez gormonlari asosan plazma oqsillariga boğlangan; odatda <10% erkin (tiroksinning >99% i boğlangan). Boğlangan gormon kapillyardan oson ötmaydi va ajralmagunça biologik nofaol. Boğlangan zaxira erkin gormonni töldirib turadi va tozalanişni ança sekinlaştiradi.",
+      "text": "ELISA: 96 çuqurça, AB1–gormon–AB2–AB3+ferment; antitelo ortiqça, rang gormon miqdoriga mutanosib; radioaktivsiz.",
       "depth": 0
      }
     ],
-    "bid": "ch75-u19"
+    "bid": "ch75-s24"
    },
    {
-    "type": "heading",
-    "level": 2,
-    "text": "Gormonlarning qondan “tozalanişi”",
-    "id": "ch75-s-20-gormonlarning-qondan-tozalanishi",
-    "bid": "ch75-u20"
+    "type": "figure",
+    "imageId": "r-ch75-12",
+    "bid": "ch75-s25"
    },
    {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Qondagi konsentratsiya (1) sekretsiya tezligi va (2) çiqariliş tezligi — **metabolik klirens tezligi** (ml plazma/min) bilan belgilanadi.",
-      "depth": 0
-     },
-     {
-      "text": "**Metabolik klirens tezligi = gormonning plazmadan yöqoliş tezligi / plazma konsentratsiyasi.** Ölçaş: radioaktiv belgilangan gormon plazma konsentratsiyasi barqarorlaşgunça doimiy tezlikda infuziya qilinadi; şunda yöqoliş tezligi infuziya tezligiga teng, konsentratsiya radioaktiv sanaş bilan ölçanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Tozalaniş yöllari: (1) töqimalarda metabolik parçalaniş; (2) töqimalar bilan boğlaniş; (3) jigar orqali ötga; (4) buyrak orqali siydikka. Klirens kamaysa konsentratsiya haddan oşişi mumkin: masalan, steroidlar asosan jigarda konyugatsiyalanib ötga çiqariladi, şuning uçun jigar kasalligida töplanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Ba’zan gormon nişon hujayrada gormon-retseptor kompleksining endotsitozi bilan parçalanadi, retseptorlar odatda membranaga qaytariladi.",
-      "depth": 0
-     },
-     {
-      "text": "Peptidlar va katexolaminlar qon va töqima fermentlari bilan parçalanib, buyrak va jigar orqali tez çiqariladi: angiotensin II yarim yemiriliş davri <1 daqiqa. Oqsilga boğlanganlar soatlab yoki kunlab qoladi: buyrak usti steroidlari 20–100 daqiqa, qalqonsimon bez gormonlari 1–6 kun.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u21"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Ta’sir mexanizmlari — retseptorlar",
-    "id": "ch75-s-22-tasir-mexanizmlari-retseptorlar",
-    "bid": "ch75-u22"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Birinçi qadam — nişon hujayradagi öziga xos retseptor bilan boğlaniş; retseptorsiz hujayra javob bermaydi. Boğlaniş odatda bosqiçma-bosqiç kuçayuvçi reaksiyalar kaskadini boşlaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Retseptorlar katta oqsillar; har bir hujayrada 2000–100 000 ta; odatda bitta gormonga juda xos.",
-      "depth": 0
-     },
-     {
-      "text": "Joylaşuvi: (1) **membrana içida/ustida** — oqsil, peptid va katexolamin gormonlari; (2) **sitoplazmada** — steroid gormonlarning asosiy retseptorlari; (3) **yadroda** — qalqonsimon bez gormonlari, ehtimol xromosomalar bilan bevosita boğliq.",
-      "depth": 0
-     },
-     {
-      "text": "**Retseptorlar soni va sezgirligi boşqariladi.** Gormon köpayib boğlaniş oşsa faol retseptorlar soni kamayişi mumkin — **down-regulyatsiya**: (1) retseptor molekulalari inaktivatsiyasi; (2) hujayra içi signal oqsillari inaktivatsiyasi; (3) retseptorning vaqtinça hujayra içiga yaşirilişi; (4) internalizatsiyadan keyin lizosomalarda yemirilişi; (5) işlab çiqarilişining kamayişi. Natijada töqima javobi kamayadi. Ba’zi gormonlar **up-regulyatsiya** qiladi (retseptor yoki signal molekulalari köpayadi) — töqima tobora sezgirroq böladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u23"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Hujayra içi signalizatsiya",
-    "id": "ch75-s-24-hujayra-ichi-signalizatsiya",
-    "bid": "ch75-u24"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "**Ion kanali bilan boğliq retseptorlar:** deyarli barça neyromediatorlar (atsetilxolin, noradrenalin) postsinaptik membranada retseptor tuzilişini özgartirib, Na⁺, K⁺, Ca²⁺ va b. kanallarni oçadi/yopadi. Kanallarni özgartiruvçi gormonlarning köpçiligi buni bilvosita, G-oqsil yoki ferment bilan boğliq retseptorlar orqali qiladi.",
-      "depth": 0
-     },
-     {
-      "text": "**G-oqsil bilan boğliq retseptorlar** (75-4-rasm): ma’lum ~1000 tasining hammasida membranani 7 marta kesib ötuvçi segmentlar bor. Sitoplazmatik qismi (ayniqsa dumi) α, β, γ subbirliklardan iborat geterotrimerik **G-oqsillar** bilan boğlanadi. Nofaol holatda α subbirlikda GDP boğlangan. Gormon boğlansa retseptor konformatsiyasi özgaradi, G-oqsil GDP ni GTP ga almaştiradi, GTP boğlangan α subbirlik β va γ dan ajralib, boşqa signal oqsillariga ta’sir qiladi: (1) ion kanallarini oçadi/yopadi, (2) sitoplazma fermenti (adenilatsiklaza, fosfolipaza C) faolligini özgartiradi yoki (3) gen transkripsiyasini faollaştiradi. Gormon ketgaç α subbirlik GTP ni GDP ga aylantirib özini nofaollaştiradi va β, γ bilan qayta birikadi (46-bob). **Gs** (stimullovçi) va **Gi** (tormozlovçi) G-oqsillar orqali gormon fermentlarni oşirişi yoki kamaytirişi mumkin.",
-      "depth": 0
-     },
-     {
-      "text": "**Ferment bilan boğliq retseptorlar:** membranadan bir marta ötadi; taşqarida gormon boğlovçi, içkarida katalitik yoki ferment boğlovçi joy. Köpçiligi özi ferment, boşqalari yaqin fermentlarga tayanadi. Retseptor tirozin kinazalaridan foydalanuvçilar (75-2-jadval): fibroblast ösiş omili, ösiş gormoni, gepatotsit ösiş omili, insulin, IGF-1, leptin, prolaktin, qon tomir endoteliy ösiş omili.",
-      "depth": 0
-     },
-     {
-      "text": "**Leptin retseptori misoli** (75-5-rasm): özi ferment faolligiga ega bölmagan sitokin retseptorlari oilasidan; dimer şaklida. Leptin boğlansa, unga boğlangan **JAK2** (janus kinaza) fosforlanib faollaşadi, retseptor-JAK2 kompleksidagi boşqa tirozinlarni fosforlaydi. **STAT** (signal ötkazuvçi va transkripsiya faollaştiruvçi) oqsillar fosforlanib, nişon genlar transkripsiyasini faollaştiradi. JAK2 şuningdek **MAPK** va **PI3K** yöllarini faollaştiradi. Ba’zi ta’sirlar şu fermentlar orqali tez, boşqalari yangi oqsil sintezi bilan sekin.",
-      "depth": 1
-     },
-     {
-      "text": "**Hujayra içi retseptorlar va genlar faollaşuvi:** buyrak usti va jinsiy steroidlar, qalqonsimon bez gormonlari, retinoidlar va D vitamini lipidda eriydi, membranadan ötib, sitoplazma yoki yadrodagi retseptorga boğlanadi. Kompleks DNK dagi öziga xos regulyator (promotor) ketma-ketlik — **gormonga javob elementi** bilan boğlanib, transkripsiya va mRNK hosil bölişini faollaştiradi yoki bostiradi (75-6-rasm). Daqiqalar, soatlar yoki kunlardan keyin yangi oqsillar paydo böladi. Köp töqimalarda bir xil retseptor bor, lekin boşqariladigan genlar töqimaga xos regulyator oqsillar tufayli turliça.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u25"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Ikkilamçi xabarçilar",
-    "id": "ch75-s-26-ikkilamchi-xabarchilar",
-    "bid": "ch75-u26"
-   },
-   {
-    "type": "paragraph",
-    "text": "Gormon faqat bitta membrana retseptorini faollaştiradi, qolganini ikkilamçi xabarçi bajaradi. Asosiylari: cAMP; Ca²⁺ va kalmodulin; membrana fosfolipidlari parçalaniş mahsulotlari. Bitta gormon bir neçtasini işlatişi mumkin.",
-    "bid": "ch75-u27"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Adenilatsiklaza–cAMP tizimi** (75-7-rasm)",
-    "bid": "ch75-u28"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Gormon retseptorga boğlanib, uni **Gs** oqsil bilan boğlaydi; Gs membranadagi **adenilatsiklazani** qözğatadi, u ozgina sitoplazma ATF ni **cAMP** ga aylantiradi. cAMP **cAMP-boğliq protein kinazani** faollaştiradi, u öziga xos oqsillarni fosforlab, hujayra javobini boşlaydi.",
-      "depth": 0
-     },
-     {
-      "text": "cAMP odatda fermentlar **kaskadini** boşlaydi: har bosqiçda köproq molekula faollaşadi, şuning uçun hujayra yuzasidagi juda oz gormon kuçli ta’sir beradi.",
-      "depth": 0
-     },
-     {
-      "text": "**Gi** oqsil bilan boğlangan bölsa adenilatsiklaza tormozlanib, cAMP kamayadi.",
-      "depth": 0
-     },
-     {
-      "text": "Javob hujayra içidagi mexanizmga boğliq: qalqonsimon bez hujayrasida cAMP T4 va T3 hosil qiladi; buyrak usti pöstloğida steroid sekretsiyasi; buyrakning distal va yiğuvçi kanalçalari ba’zi epiteliysida suvga ötkazuvçanlik oşadi.",
-      "depth": 0
-     },
-     {
-      "text": "75-3-jadval: şu tizimdan foydalanuvçilar — AKTG, angiotensin II (epiteliy hujayralari), kalsitonin, katexolaminlar (β retseptorlar), KRG, FSG, glyukagon, xorionik gonadotropin, LG, paratgormon, sekretin, somatostatin, TTG, vazopressin (V2, epiteliy) va boşqalar.",
-      "depth": 0
-     },
-     {
-      "text": "Bölmaça natriyuretik peptidi kabi ba’zi peptidlarda xuddi şunday **siklik GMF** işlatiladi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u29"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Membrana fosfolipid tizimi** (75-8-rasm)",
-    "bid": "ch75-u30"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Ba’zi gormonlar retseptorga boğlangan **fosfolipaza C** ni faollaştiradi; u membranadagi **fosfatidilinozitol bifosfat (PIP2)** ni ikki xabarçiga ajratadi: **inozitol trifosfat (IP3)** va **diatsilglitserol (DAG)**.",
-      "depth": 0
-     },
-     {
-      "text": "IP3 mitoxondriya va endoplazmatik tördan Ca²⁺ çiqaradi; Ca²⁺ öz ikkilamçi ta’sirlarini beradi (silliq muşak qisqarişi, sekretsiya özgarişi).",
-      "depth": 0
-     },
-     {
-      "text": "DAG **protein kinaza C** ni faollaştiradi, u köp oqsillarni fosforlaydi. DAG ning lipid qismi — **araxidon kislota** — prostaglandinlar va boşqa mahalliy gormonlar prekursori.",
-      "depth": 0
-     },
-     {
-      "text": "75-4-jadval: angiotensin II (tomir silliq muşagi), katexolaminlar (α retseptorlar), GnRG, OGRG, paratgormon, oksitotsin, TRG, vazopressin (V1, tomir silliq muşagi).",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u31"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Kalsiy–kalmodulin tizimi**",
-    "bid": "ch75-u32"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Ca²⁺ hujayraga (1) membrana potensiali özgarib kanallar oçilganda yoki (2) gormon kanal oçuvçi retseptorga ta’sir qilganda kiradi. **Kalmodulinning** 4 ta Ca boğlaş joyi bor; 3–4 tasi tölganda şakli özgarib, protein kinazalarni faollaştiradi yoki tormozlaydi. Masalan, miozin yengil zanjir kinazasini faollaştirib silliq muşakni qisqartiradi (8-bob).",
-      "depth": 0
-     },
-     {
-      "text": "Köp hujayralarda normal Ca²⁺ 10⁻⁸–10⁻⁷ mol/L — kalmodulin uçun yetarli emas; 10⁻⁶–10⁻⁵ mol/L ga kötarilganda barça ta’sirlar yuzaga çiqadi. Bu skelet muşagida troponin C ni faollaştiriş uçun kerak bölgan özgarişga deyarli teng (7-bob); troponin C funksiya va tuzilişda kalmodulinga öxşaydi.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u33"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Asosan genetik mexanizmga ta’sir qiluvçi gormonlar",
-    "id": "ch75-s-34-asosan-genetik-mexanizmga-tasir-qiluvchi-gormonlar",
-    "bid": "ch75-u34"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Steroidlar oqsil sintezini oşiradi** (75-6-rasm):",
-    "bid": "ch75-u35"
-   },
-   {
-    "type": "list",
-    "ordered": true,
-    "items": [
-     {
-      "text": "Membranadan diffuziya qilib, sitoplazmadagi öziga xos retseptor oqsil bilan boğlanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Kompleks yadroga diffuziya qiladi yoki taşiladi.",
-      "depth": 0
-     },
-     {
-      "text": "Xromosomalardagi DNK ning öziga xos nuqtalariga boğlanib, ma’lum genlar transkripsiyasini va mRNK hosil bölişini faollaştiradi.",
-      "depth": 0
-     },
-     {
-      "text": "mRNK sitoplazmada ribosomalarda yangi oqsillar translyatsiyasini boşlaydi.",
-      "depth": 0
-     },
-     {
-      "text": "Misol: **aldosteron** buyrak kanalçasi hujayralaridagi **mineralokortikoid retseptor** bilan boğlanadi; ~45 daqiqadan keyin Na qayta sörilişi va K sekretsiyasini kuçaytiruvçi oqsillar paydo böladi. Steroidlarning töliq ta’siri kamida 45 daqiqa, soatlar yoki kunlar keçikadi — vazopressin va noradrenalinning tez ta’siridan farqli.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u36"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Qalqonsimon bez gormonlari yadroda gen transkripsiyasini oşiradi**",
-    "bid": "ch75-u37"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Yadrodagi retseptorlarga bevosita boğlanadi; bu retseptorlar xromosoma kompleksidagi faollaşgan transkripsiya omillari bölib, gen promotorlarini boşqaradi (3 va 77-boblar).",
-      "depth": 0
-     },
-     {
-      "text": "(1) Ehtimol 100 va undan köp hujayra içi oqsillarini, köpi deyarli barça hujayralarda metabolik faollikni oşiruvçi fermentlarni sintezlaş mexanizmini faollaştiradi; (2) yadro retseptorlariga boğlangaç kunlab, hatto haftalab ta’sir qilişi mumkin.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u38"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Qonda gormon konsentratsiyasini ölçaş",
-    "id": "ch75-s-39-qonda-gormon-konsentratsiyasini-olchash",
-    "bid": "ch75-u39"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Köp gormonlar juda oz (ba’zilari 1 pg/ml); oddiy kimyoviy usullar bilan ölçaş qiyin.",
-      "depth": 0
-     },
-     {
-      "text": "**Radioimmun tahlil** (Rosalyn Yalow va Solomon Berson, 1959):",
-      "depth": 0
-     },
-     {
-      "text": "Gormonga juda xos antitelo olinadi.",
-      "depth": 1
-     },
-     {
-      "text": "Oz antitelo (a) tekşiriladigan suyuqlik va (b) radioaktiv belgilangan standart gormon bilan aralaştiriladi. Şart: antitelo ikkala gormonni töliq boğlaş uçun yetarli bölmasligi kerak — ular raqobatlaşadi va har birining boğlangan miqdori konsentratsiyasiga mutanosib.",
-      "depth": 1
-     },
-     {
-      "text": "Muvozanatdan keyin antitelo-gormon kompleksi ajratiladi va undagi radioaktivlik ölçanadi. Radioaktiv gormon köp boğlansa — tabiiy gormon kam; oz boğlansa — köp.",
-      "depth": 1
-     },
-     {
-      "text": "Belgilanmagan gormonning bir neça standart konsentratsiyasi bilan **standart egri** çiziladi (75-9-rasm, aldosteron); noma’lum namuna 10–15% xato bilan aniqlanadi. Grammning milliarddan, hatto trilliondan bir qismini ölçaş mumkin.",
-      "depth": 1
-     },
-     {
-      "text": "**Fermentga boğlangan immunosorbent tahlil (ELISA)** (75-10-rasm): köpinça 96 çuqurçali plastik plastinkalarda. Har bir çuqurça gormonga xos antitelo (AB1) bilan qoplangan; namuna yoki standart qöşiladi, söng gormonning boşqa joyiga boğlanadigan ikkinçi antitelo (AB2), keyin AB2 ni taniydigan va fermentga boğlangan uçinçi antitelo (AB3). Ferment substratni rangli yoki fluoressent mahsulotga aylantiradi; har bir ferment molekulasi minglab mahsulot molekulasini hosil qilgani uçun oz gormon ham aniqlanadi. Raqobatli radioimmun tahlildan farqli ravişda antitelolar ortiqça, barça gormon molekulalari uşlanadi va mahsulot miqdori gormon miqdoriga mutanosib. Afzalliklari: radioaktiv izotop yöq, 96 çuqurçada avtomatlaştiriş mumkin, arzon va aniq.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u40"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Klinik nuqtalar",
-    "id": "ch75-s-41-klinik-nuqtalar",
-    "bid": "ch75-u41"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "Jigar kasalligida steroid gormonlar klirensi kamayib töplanadi.",
-      "depth": 0
-     },
-     {
-      "text": "Retseptor down-/up-regulyatsiyasi gormonga sezgirlikni özgartiradi.",
-      "depth": 0
-     },
-     {
-      "text": "Steroid gormon ta’sirining keçikişi (aldosteron ~45 daqiqa) va qalqonsimon bez gormonlarining uzoq ta’siri.",
-      "depth": 0
-     },
-     {
-      "text": "Gormonlarni ölçaş: radioimmun tahlil va ELISA.",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u42"
-   },
-   {
-    "type": "heading",
-    "level": 2,
-    "text": "Boğliqlik",
-    "id": "ch75-s-43-bogliqlik",
-    "bid": "ch75-u43"
-   },
-   {
-    "type": "list",
-    "ordered": false,
-    "items": [
-     {
-      "text": "1-bob (teskari aloqa), 3-bob (gen transkripsiyasi), 7–8-boblar (troponin C, kalmodulin), 22, 26, 65, 72-boblar (yurak, buyrak, içak va yoğ gormonlari), 35-bob (sitokinlar), 46-bob (G-oqsillar), 59-bob (suprakiazmatik yadro), 61-bob (buyrak usti mağzi), 76–83-boblar (alohida endokrin bezlar).",
-      "depth": 0
-     }
-    ],
-    "bid": "ch75-u44"
+    "type": "figure",
+    "imageId": "r-ch75-13",
+    "bid": "ch75-s26"
    }
   ],
   "full": [
    {
     "type": "heading",
     "level": 2,
-    "text": "COORDINATION OF BODY FUNCTIONS BY CHEMICAL MESSENGERS",
-    "pdfPage": 866,
-    "id": "ch75-h-coordination-of-body-functions-by-chemical-messengers",
-    "bid": "ch75-f0"
+    "text": "Kiriş",
+    "id": "ch75-kiris",
+    "bid": "ch75-o0"
    },
    {
     "type": "paragraph",
-    "text": "The multiple activities of the cells, tissues, and organs of the body are coordinated by the interplay of several types of chemical messenger systems: 1. \u0007_Neurotransmitters_ are released by axon terminals of neurons into the synaptic junctions and act locally to control nerve cell functions. 2. \u0007_Endocrine hormones_ are released by glands or specialized cells into the circulating blood and influence the function of target cells at another location in the body. 3. \u0007_Neuroendocrine hormones_ are secreted by neurons into the circulating blood and influence the function of target cells at another location in the body. 4. \u0007_Paracrines_ are secreted by cells into the extracellular fluid and affect neighboring target cells of a different type. 5. \u0007_Autocrines_ are secreted by cells into the extracellular fluid and affect the function of the same cells that produced them. 6. \u0007_Cytokines_ are peptides secreted by cells into the extracellular fluid and can function as autocrines, paracrines, or endocrine hormones. Examples of cytokines include the _interleukins_ and other _lymphokines_ that are secreted by helper cells and act on other cells of the immune system (see Chapter 35). Cytokine hormones (e.g., _leptin_) produced by adipocytes are sometimes called _adipokines._ In the next few chapters, we discuss mainly the endocrine and neuroendocrine hormone systems, keeping in mind that many of the body’s chemical messenger systems interact with one another to maintain homeostasis. For example, the adrenal medullae and the pituitary gland secrete their hormones primarily in response to neural stimuli. The neuroendocrine cells, located in the hypothalamus, have axons that terminate in the posterior pituitary gland and median eminence and secrete several neurohormones, including _antidiuretic hormone_, _oxytocin,_ and _hypophysiotropic hormones,_ which control the secretion of anterior pituitary hormones.",
-    "pdfPage": 866,
-    "bid": "ch75-f1"
+    "text": "Tanadagi trillionlab hujayra bir-biri bilan doim \"gaplaşib\" turadi. Buning ikki asosiy usuli bor. Birinçisi — **nerv tizimi**: u telefon simiga öxşaydi, xabar aniq bir manzilga soniyaning uluşida yetadi. Ikkinçisi — **endokrin tizim**: u radioeşittirişga öxşaydi. Bez gormonni qonga çiqaradi, qon uni butun tanaga olib boradi, lekin xabarni faqat \"radiopriyomnigi\" — mos **retseptori** — bor hujayralar \"eşitadi\".",
+    "bid": "ch75-o1"
    },
    {
     "type": "paragraph",
-    "text": "The _endocrine hormones_ are carried by the circulatory system to cells throughout the body, including the nervous system in some cases, where they bind with receptors and initiate many cell reactions. Some endocrine hormones affect many different types of cells of the body; for example, _growth hormone_ from the anterior pituitary gland causes growth in most parts of the body, and _thyroxine_ from the thyroid gland increases the rate of many chemical reactions in almost all the body’s cells.",
-    "pdfPage": 866,
-    "bid": "ch75-f2"
-   },
-   {
-    "type": "paragraph",
-    "text": "Other hormones affect mainly specific _target tissues_ because these tissues have abundant receptors for the hormone. For example, _adrenocorticotropic hormone_ from the anterior pituitary gland specifically stimulates the adrenal cortex, causing it to secrete adrenocortical hormones, and the _ovarian hormones_ have their main effects on the female sex organs and the secondary sexual characteristics of the female body.",
-    "pdfPage": 866,
-    "bid": "ch75-f3"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Figure 75-1** shows the anatomical loci of the major endocrine glands and endocrine tissues of the body, except for the placenta, which is an additional source of the sex hormones. **Table 75-1** provides an overview of the different hormone systems and their major actions.",
-    "pdfPage": 866,
-    "bid": "ch75-f4"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-75-01",
-    "bid": "ch75-f5"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-tab-75-01",
-    "bid": "ch75-f6"
-   },
-   {
-    "type": "paragraph",
-    "text": "The multiple hormone systems play a key role in regulating almost all body functions, including metabolism, growth and development, water and electrolyte balance, reproduction, and behavior. For example, without growth hormone, a person would have very short stature. Without thyroxine and triiodothyronine from the thyroid gland, almost all the chemical reactions of the body would become sluggish and the person would become sluggish as well. Without insulin from the pancreas, the body’s cells could use little of the food carbohydrates for energy. And without the sex hormones, sexual development and sexual functions would be absent.",
-    "pdfPage": 866,
-    "bid": "ch75-f7"
+    "text": "Bu bölim — keyingi barça endokrin bölimlarning poydevori: gormon qayerda va qanday hosil böladi, qonda qanday taşiladi, hujayraga qanday \"buyruq\" beradi va uni qanday ölçaymiz.",
+    "bid": "ch75-o2"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "CHEMICAL STRUCTURE AND SYNTHESIS OF HORMONES",
-    "pdfPage": 866,
-    "id": "ch75-h-chemical-structure-and-synthesis-of-hormones",
-    "bid": "ch75-f8"
+    "text": "Endokrin tizim xaritasi",
+    "id": "ch75-endokrin-tizim-xaritasi",
+    "bid": "ch75-o3"
    },
    {
     "type": "paragraph",
-    "text": "Three general classes of hormones exist: 1. \u0007_Proteins and polypeptides,_ including hormones secreted by the anterior and posterior pituitary gland, the pancreas (insulin and glucagon), the parathyroid gland (parathyroid hormone), and many others (see **Table 75-1**). 2. \u0007_Steroids_ secreted by the adrenal cortex (cortisol and aldosterone), the ovaries (estrogen and progesterone), the testes (testosterone), and the placenta (estrogen and progesterone). 3. \u0007_Derivatives of the amino acid tyrosine,_ secreted by the thyroid (thyroxine and triiodothyronine) and the adrenal medullae (epinephrine and norepinephrine). There are no known polysaccharides or nucleic acid hormones.",
-    "pdfPage": 866,
-    "pdfPageEnd": 867,
-    "bid": "ch75-f9"
+    "text": "\"Endokrin\" — \"içkariga ajratiş\" degani: bezning çiqaruv yöli yöq, mahsuloti bevosita qonga tuşadi. Klassik bezlardan taşqari yurak, oşqozon, içak, jigar, buyrak va hatto yoğ töqimasi ham gormon ajratadi. Homiladorlikda **platsenta** jinsiy gormonlarning qöşimça manbai böladi.",
+    "bid": "ch75-o4"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Bez yoki töqima",
+     "Asosiy gormonlari",
+     "Asosiy ta’siri"
+    ],
+    "rows": [
+     [
+      "Gipotalamus",
+      "Rilizing va ingibitor gormonlar",
+      "Oldingi gipofizni boşqaradi"
+     ],
+     [
+      "Oldingi gipofiz",
+      "ÖG, AKTG, TTG, FSG, LG, prolaktin",
+      "Ösiş, boşqa bezlarni qözğatiş, sut hosil bölişi"
+     ],
+     [
+      "Orqa gipofiz",
+      "ADG (vazopressin), oksitotsin",
+      "Buyrakda suvni tejaş; baçadon va sut bezi qisqarişi"
+     ],
+     [
+      "Epifiz",
+      "Melatonin",
+      "Sutkalik ritm"
+     ],
+     [
+      "Qalqonsimon bez",
+      "T₄, T₃, kalsitonin",
+      "Metabolizm tezligi; kalsiyni kamaytiriş"
+     ],
+     [
+      "Qalqonsimon bez oldi bezlari",
+      "Paratgormon (PTG)",
+      "Qonda kalsiyni oşiriş"
+     ],
+     [
+      "Timus",
+      "Timozin",
+      "T-limfotsitlar yetilişi"
+     ],
+     [
+      "Yurak",
+      "Bölmaça natriuretik peptidi (ANP)",
+      "Natriy va suv çiqarilişini oşiriş"
+     ],
+     [
+      "Oşqozon",
+      "Gastrin",
+      "Xlorid kislota ajralişi"
+     ],
+     [
+      "Içak",
+      "Sekretin, xolesistokinin",
+      "Pankreas va öt sekretsiyasi"
+     ],
+     [
+      "Jigar",
+      "IGF-1 (somatomedin C)",
+      "Ösiş gormoni ta’sirini uzatiş"
+     ],
+     [
+      "Buyrak usti bezi",
+      "Kortizol, aldosteron; adrenalin",
+      "Metabolizm, stress, Na⁺ va K⁺ balansi"
+     ],
+     [
+      "Buyrak",
+      "Renin, eritropoetin, 1,25-digidroksixolekalsiferol",
+      "Qon bosimi, eritrotsitlar, kalsiy sörilişi"
+     ],
+     [
+      "Oşqozon osti bezi",
+      "Insulin, glyukagon",
+      "Qondagi glyukoza"
+     ],
+     [
+      "Yoğ töqimasi",
+      "Leptin",
+      "Iştaha va energiya balansi"
+     ],
+     [
+      "Tuxumdon / moyak",
+      "Estrogen, progesteron / testosteron",
+      "Jinsiy rivojlaniş va köpayiş"
+     ]
+    ],
+    "bid": "ch75-o5"
    },
    {
     "type": "paragraph",
-    "text": "Most of the hormones in the body are polypeptides and proteins. These hormones range in size from small peptides with as few as three amino acids (e.g., thyrotropin-releasing hormone) to proteins with almost 200 amino acids (e.g., growth hormone and prolactin). In general, polypeptides with 100 or more amino acids are called _proteins,_ and those with fewer than 100 amino acids are referred to as _peptides._",
-    "pdfPage": 867,
-    "lead": "Polypeptide and Protein Hormones Are Stored in Secretory Vesicles Until Needed.",
-    "anchor": "ch75-h-polypeptide-and-protein-hormones-are-stored-in-secretory-ves",
-    "bid": "ch75-f10"
-   },
-   {
-    "type": "paragraph",
-    "text": "Protein and peptide hormones are synthesized on the rough end of the endoplasmic reticulum of the different endocrine cells, in the same fashion as most other proteins (**Figure 75-2**). They are usually synthesized first as larger proteins that are not biologically active _(preprohormones)_ and are cleaved to form smaller _prohormones_ in the endoplasmic reticulum. These prohormones are then transferred to the Golgi apparatus for packaging into secretory vesicles. In this process, enzymes in the vesicles cleave the prohormones to produce smaller, biologically active hormones and inactive fragments. The vesicles are stored within the cytoplasm, and many are bound to the cell membrane until their secretion is needed. Secretion of the hormones (as well as the inactive fragments) occurs when the secretory vesicles fuse with the cell membrane and the granular contents are extruded into the interstitial fluid or directly into the blood stream by _exocytosis._",
-    "pdfPage": 867,
-    "bid": "ch75-f11"
+    "text": "Gormonlar tananing deyarli barça vazifalarini boşqaradi: modda almaşinuvi, ösiş va rivojlaniş, suv va tuz balansi, köpayiş va xulq-atvor. Bir gormon yöqolsa nima bölişini tasavvur qilsak, ahamiyati yaqqol körinadi: ösiş gormonisiz odam juda past böyli bölib qoladi; qalqonsimon bez gormonlarisiz hujayradagi deyarli barça kimyoviy reaksiyalar — va odamning özi ham — sust böladi; insulinsiz hujayralar ovqatdagi uglevoddan deyarli foydalana olmaydi; jinsiy gormonlarsiz jinsiy rivojlaniş bölmaydi.",
+    "bid": "ch75-o6"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-75-02",
-    "bid": "ch75-f12"
-   },
-   {
-    "type": "paragraph",
-    "text": "In many cases, the stimulus for exocytosis is increased cytosolic calcium concentration caused by depolarization of the plasma membrane. In other cases, stimulation of an endocrine cell surface receptor causes increased cyclic adenosine monophosphate (cAMP) and subsequently activation of protein kinases that initiate secretion of the hormone. The peptide hormones are water soluble, allowing them to enter the circulatory system easily, where they are carried to their target tissues.",
-    "pdfPage": 867,
-    "bid": "ch75-f13"
-   },
-   {
-    "type": "paragraph",
-    "text": "Steroid hormones have a chemical structure that is similar to cholesterol, and in most cases are synthesized from cholesterol. They are lipid soluble and consist of three cyclohexyl rings and one cyclopentyl ring combined into a single structure (**Figure 75-3**).",
-    "pdfPage": 867,
-    "lead": "Steroid Hormones Are Usually Synthesized From Cholesterol and Are Not Stored.",
-    "anchor": "ch75-h-steroid-hormones-are-usually-synthesized-from-cholesterol-an",
-    "bid": "ch75-f14"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-75-03",
-    "bid": "ch75-f15"
-   },
-   {
-    "type": "paragraph",
-    "text": "Although there is usually very little hormone storage in steroid-producing endocrine cells, large stores of cholesterol esters in cytoplasm vacuoles can be rapidly mobilized for steroid synthesis after a stimulus. Much of the cholesterol in steroid-producing cells comes from the plasma, but there is also de novo synthesis of cholesterol in steroid-producing cells. Because steroids are highly lipid soluble, once they are synthesized, they can simply diffuse across the cell membrane and enter the interstitial fluid and then the blood.",
-    "pdfPage": 867,
-    "bid": "ch75-f16"
-   },
-   {
-    "type": "paragraph",
-    "text": "The two groups of hormones derived from tyrosine, the thyroid and the adrenal medullary hormones, are formed by the actions of enzymes in the cytoplasmic compartments of glandular cells. The thyroid hormones are synthesized and stored in the thyroid gland and incorporated into macromolecules of the protein _thyroglobulin,_ which is stored in large follicles within the thyroid gland. Hormone secretion occurs when the amines are split from thyroglobulin, and the free hormones are then released into the blood stream. After entering the blood, most of the thyroid hormones combine with plasma proteins, especially _thyroxine-binding globulin,_ which slowly releases the hormones to the target tissues.",
-    "pdfPage": 867,
-    "lead": "Amine Hormones Are Derived From Tyrosine.",
-    "pdfPageEnd": 869,
-    "anchor": "ch75-h-amine-hormones-are-derived-from-tyrosine",
-    "bid": "ch75-f17"
-   },
-   {
-    "type": "paragraph",
-    "text": "Epinephrine and norepinephrine are formed in the adrenal medulla, which normally secretes about four times more epinephrine than norepinephrine. Catecholamines are taken up into preformed vesicles and stored until secreted. Similar to the protein hormones stored in secretory granules, catecholamines are also released from adrenal medullary cells by exocytosis. Once the catecholamines enter the circulation, they can exist in the plasma in free form or in conjugation with other substances.",
-    "pdfPage": 869,
-    "bid": "ch75-f18"
+    "imageId": "r-ch75-01",
+    "bid": "ch75-o7"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "HORMONE SECRETION, TRANSPORT, AND CLEARANCE FROM THE BLOOD",
-    "pdfPage": 870,
-    "id": "ch75-h-hormone-secretion-transport-and-clearance-from-the-blood",
-    "bid": "ch75-f19"
+    "text": "Xabar yetkazişning olti yöli",
+    "id": "ch75-xabar-yetkazis-ning-olti-yo-li",
+    "bid": "ch75-o8"
    },
    {
     "type": "paragraph",
-    "text": "Some hormones, such as norepinephrine and epinephrine, are secreted within seconds after the gland is stimulated and may develop full action within another few seconds to minutes; the actions of other hormones, such as thyroxine or growth hormone, may require months for full effect. Thus, each of the different hormones has its own characteristic onset and duration of action—each tailored to perform its specific control function.",
-    "pdfPage": 870,
-    "lead": "Hormone Secretion After a Stimulus and Dura-tion of Action of Different Hormones.",
-    "bid": "ch75-f20"
+    "text": "Kimyoviy xabarçilar xabarni qança uzoqqa va kimga yetkazişiga qarab bölinadi:",
+    "bid": "ch75-o9"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Tur",
+     "Kim çiqaradi",
+     "Qayerga",
+     "Kimga ta’sir qiladi"
+    ],
+    "rows": [
+     [
+      "**Neyromediator**",
+      "Neyron aksoni uçi",
+      "Sinaps yoriğiga",
+      "Qöşni neyron yoki muşak — juda yaqin"
+     ],
+     [
+      "**Endokrin gormon**",
+      "Bez yoki maxsus hujayra",
+      "Qonga",
+      "Uzoqdagi nişon hujayra"
+     ],
+     [
+      "**Neyroendokrin gormon**",
+      "Neyron",
+      "Qonga",
+      "Uzoqdagi nişon hujayra"
+     ],
+     [
+      "**Parakrin modda**",
+      "Hujayra",
+      "Hujayralararo suyuqlikka",
+      "Yonidagi **boşqa turdagi** hujayra"
+     ],
+     [
+      "**Autokrin modda**",
+      "Hujayra",
+      "Hujayralararo suyuqlikka",
+      "**Özini** ajratgan hujayra"
+     ],
+     [
+      "**Sitokin**",
+      "Turli hujayralar",
+      "Hujayralararo suyuqlikka",
+      "Autokrin, parakrin yoki endokrin yöl bilan"
+     ]
+    ],
+    "bid": "ch75-o10"
    },
    {
     "type": "paragraph",
-    "text": "The concentrations of hormones required to control most metabolic and endocrine functions are incredibly small. Their concentrations in the blood range from as little as 1 picogram (which is one millionth of one millionth of a gram) in each milliliter of blood up to at most a few micrograms (a few millionths of a gram) per milliliter of blood. Similarly, the rates of secretion of the various hormones are extremely small, usually measured in micrograms or milligrams per day. We shall see later in this chapter that highly specialized mechanisms are available in the target tissues that allow even these minute quantities of hormones to exert powerful control over the physiological systems.",
-    "pdfPage": 870,
-    "lead": "Concentrations of Hormones in the Circulating Blood and Hormonal Secretion Rates.",
-    "anchor": "ch75-h-concentrations-of-hormones-in-the-circulating-blood-and-horm",
-    "bid": "ch75-f21"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "FEEDBACK CONTROL OF HORMONE SECRETION",
-    "pdfPage": 870,
-    "id": "ch75-h-feedback-control-of-hormone-secretion",
-    "bid": "ch75-f22"
+    "text": "Sitokinlarga immun hujayralarining **interleykinlari** va boşqa limfokinlar kiradi. Yoğ hujayralari ajratadigan sitokin-gormonlar (masalan, **leptin**) **adipokinlar** deb ham ataladi.",
+    "bid": "ch75-o11"
    },
    {
     "type": "paragraph",
-    "text": "Although the plasma concentrations of many hormones fluctuate in response to various stimuli that occur throughout the day, all hormones studied thus far appear to be closely controlled. In most cases, this control is exerted through _negative feedback mechanisms_ (described in Chapter 1) that ensure a proper level of hormone activity at the target tissue. After a stimulus causes release of the hormone, conditions or products resulting from the action of the hormone tend to suppress its further release. In other words, the hormone (or one of its products) has a negative feedback effect to prevent oversecretion of the hormone or overactivity at the target tissue. Feedback regulation of hormones can occur at all levels, including gene transcription and translation steps involved in the synthesis of hormones and steps involved in processing hormones or releasing stored hormones.",
-    "pdfPage": 870,
-    "lead": "Negative Feedback Prevents Overactivity of Hormone Systems.",
-    "anchor": "ch75-h-negative-feedback-prevents-overactivity-of-hormone-systems",
-    "bid": "ch75-f23"
+    "text": "Bu bölinma qat’iy devor emas — tizimlar bir-biri bilan çambarças. Buyrak usti bezining mağzi va gipofiz gormonlarini asosan nerv signaliga javoban çiqaradi. Gipotalamusdagi **neyroendokrin hujayralar** aksonlari orqa gipofizda va gipofiz oyoqçasining asosi — median eminensiyada tugaydi: ular qonga ADG, oksitotsin va oldingi gipofizni boşqaruvçi **gipofizotrop gormonlarni** çiqaradi. Ya’ni neyron xuddi bez kabi işlaydi.",
+    "bid": "ch75-o12"
    },
    {
     "type": "paragraph",
-    "text": "The controlled variable is sometimes the degree of activity of the target tissue rather than the synthesis or secretory rates of the hormone. Therefore, only when the target tissue activity rises to an appropriate level will feedback signals to the endocrine gland become powerful enough to slow further synthesis and secretion of the hormone.",
-    "pdfPage": 870,
-    "bid": "ch75-f24"
+    "text": "**Misol.** Maktabni tasavvur qiling. Ögituvçi yonidagi ökuvçiga şivirlab gapirsa — bu neyromediator (manzil aniq, masofa kiçik). Direktor radiouzel orqali \"hamma sinflarga\" e’lon qilsa — bu endokrin gormon: ovozni hamma eşitadi, lekin buyruq faqat tegişli sinfga taalluqli. Ökuvçi qöşni partadagi döstiga xat uzatsa — parakrin. Ökuvçi öziga-özi \"tinçlan\" deb şivirlasa — autokrin.",
+    "bid": "ch75-o13"
    },
    {
-    "type": "paragraph",
-    "text": "In a few cases, _positive feedback_ occurs when the biological action of the hormone causes additional secretion of the hormone. One example of positive feedback is the surge of _luteinizing hormone_ (LH) that occurs as a result of the stimulatory effect of estrogen on the anterior pituitary before ovulation. The secreted LH then acts on the ovaries to stimulate additional secretion of estrogen, which in turn causes more secretion of LH. Eventually, LH reaches an appropriate concentration and typical negative feedback control of hormone secretion is then exerted.",
-    "pdfPage": 870,
-    "lead": "Surges of Hormones Can Occur With Positive Feedback.",
-    "anchor": "ch75-h-surges-of-hormones-can-occur-with-positive-feedback",
-    "bid": "ch75-f25"
-   },
-   {
-    "type": "paragraph",
-    "text": "Superimposed on the negative and positive feedback control of hormone secretion are periodic variations in hormone release that are influenced by seasonal changes, various stages of development and aging, the diurnal (daily) cycle, and sleep. For example, the secretion of growth hormone is markedly increased during the early period of sleep but is reduced during the later stages of sleep. In many cases, these cyclical variations in hormone secretion are due to changes in activity of neural pathways involved in controlling hormone release.",
-    "pdfPage": 870,
-    "lead": "Cyclical Variations Occur in Hormone Release.",
-    "anchor": "ch75-h-cyclical-variations-occur-in-hormone-release",
-    "bid": "ch75-f26"
-   },
-   {
-    "type": "paragraph",
-    "text": "Oscillations of endocrine signaling are driven, in part by _circadian clocks_. As discussed in Chapter 59 (see **Figure 59-8**), the suprachiasmatic nucleus (SCN) of the hypothalamus serves as a “_master clock_” that controls rhythmic patterns of biological clocks in many parts of the body, including neuroendocrine cells and endocrine glands. There is also evidence for _local clock control_ in peripheral endocrine tissues, such as the adrenal gland and pancreas, which have cyclical changes in their sensitivity to various signals.",
-    "pdfPage": 870,
-    "bid": "ch75-f27"
-   },
-   {
-    "type": "paragraph",
-    "text": "Cyclical changes in tissue responsiveness and fluctuations in hormone concentrations provide important mechanisms for the body to anticipate and adapt to the dramatic changes in stresses and demands that normally occur over the course of a day— ranging from restful sleep to eating meals and high levels of mental and physical activity. Rhythmic changes in female sex hormones that occur with an average 28-day cycle are also essential for reproduction, as discussed in Chapter 82.",
-    "pdfPage": 870,
-    "bid": "ch75-f28"
-   },
-   {
-    "type": "heading",
-    "level": 3,
-    "text": "TRANSPORT OF HORMONES IN THE BLOOD",
-    "pdfPage": 870,
-    "id": "ch75-h-transport-of-hormones-in-the-blood",
-    "bid": "ch75-f29"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Water-soluble hormones_ (peptides and catecholamines) are dissolved in the plasma and transported from their sites of synthesis to target tissues, where they diffuse out of the capillaries, into the interstitial fluid, and ultimately to target cells.",
-    "pdfPage": 870,
-    "pdfPageEnd": 871,
-    "bid": "ch75-f30"
-   },
-   {
-    "type": "paragraph",
-    "text": "_Steroid and thyroid hormones,_ in contrast, circulate in the blood while being mainly bound to plasma proteins. Usually less than 10% of steroid or thyroid hormones in the plasma exist free in solution. For example, more than 99% of the thyroxine in the blood is bound to plasma proteins. However, protein-bound hormones cannot easily diffuse across the capillaries and gain access to their target cells and are therefore biologically inactive until they dissociate from plasma proteins.",
-    "pdfPage": 871,
-    "bid": "ch75-f31"
-   },
-   {
-    "type": "paragraph",
-    "text": "The relatively large amounts of hormones bound to proteins serve as reservoirs, replenishing the concentration of free hormones when they are bound to target receptors or lost from the circulation. Binding of hormones to plasma proteins greatly slows their clearance from the plasma.",
-    "pdfPage": 871,
-    "bid": "ch75-f32"
-   },
-   {
-    "type": "paragraph",
-    "text": "Two factors can increase or decrease the concentration of a hormone in the blood: (1) the rate of hormone secretion into the blood; (2) the rate of removal of the hormone from the blood, which is called the _metabolic clearance rate_ and is usually expressed in terms of the number of milliliters of plasma cleared of the hormone per minute. To calculate this clearance rate, one measures (1) the rate of disappearance of the hormone from the plasma (e.g., nanograms per minute) and (2) the plasma concentration of the hormone (e.g., nanograms per milliliter of plasma). Then, the metabolic clearance rate is calculated with use of the following formula:",
-    "pdfPage": 871,
-    "lead": "“Clearance” of Hormones From the Blood.",
-    "anchor": "ch75-h-clearance-of-hormones-from-the-blood",
-    "bid": "ch75-f33"
-   },
-   {
-    "type": "paragraph",
-    "text": "The usual procedure for making this measurement is as follows. A purified solution of the hormone to be measured is tagged with a radioactive substance. Then the radioactive hormone is infused at a constant rate into the blood stream until the radioactive concentration in the plasma becomes steady. At this time, the disappearance rate of the radioactive hormone from the plasma equals the rate at which it is infused, which gives one the rate of disappearance. At the same time, the plasma concentration of the radioactive hormone is measured using a standard radioactive counting procedure. Then, using the formula just cited, the metabolic clearance rate is calculated.",
-    "pdfPage": 871,
-    "bid": "ch75-f34"
-   },
-   {
-    "type": "paragraph",
-    "text": "Hormones are “cleared” from the plasma in several ways, including (1) metabolic destruction by the tissues, (2) binding with the tissues, (3) excretion by the liver into the bile, and (4) excretion by the kidneys into the urine. For certain hormones, a decreased metabolic clearance rate may cause an excessively high concentration of the hormone in the circulating body fluids. For example, excessive steroid hormones accumulate when the liver is diseased because these hormones are conjugated mainly in the liver and then “cleared” into the bile.",
-    "pdfPage": 871,
-    "bid": "ch75-f35"
-   },
-   {
-    "type": "paragraph",
-    "text": "Hormones are sometimes degraded at their target cells by enzymatic processes that cause endocytosis of the cell membrane hormone-receptor complex; the hormone is then metabolized in the cell, and the receptors are usually recycled back to the cell membrane.",
-    "pdfPage": 871,
-    "bid": "ch75-f36"
-   },
-   {
-    "type": "paragraph",
-    "text": "Most of the peptide hormones and catecholamines are water soluble and circulate freely in the blood. They are usually degraded by enzymes in the blood and tissues and rapidly excreted by the kidneys and liver, thus remaining in the blood for only a short time. For example, the halflife of angiotensin II circulating in the blood is less than a minute.",
-    "pdfPage": 871,
-    "bid": "ch75-f37"
-   },
-   {
-    "type": "paragraph",
-    "text": "Hormones that are bound to plasma proteins are cleared from the blood at much slower rates and may remain in the circulation for several hours or even days. The half-life of adrenal steroids in the circulation, for example, ranges between 20 and 100 minutes, whereas the half-life of the protein-bound thyroid hormones may be as long as 1 to 6 days.",
-    "pdfPage": 871,
-    "bid": "ch75-f38"
+    "type": "figure",
+    "imageId": "r-ch75-02",
+    "bid": "ch75-o14"
    },
    {
     "type": "heading",
     "level": 2,
-    "text": "MECHANISMS OF ACTION OF HORMONES",
-    "pdfPage": 871,
-    "id": "ch75-h-mechanisms-of-action-of-hormones",
-    "bid": "ch75-f39"
+    "text": "Gormonlarning kimyoviy tuzilişi",
+    "id": "ch75-gormonlarning-kimyoviy-tuzilis-i",
+    "bid": "ch75-o15"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "HORMONE RECEPTORS AND THEIR ACTIVATION",
-    "pdfPage": 871,
-    "id": "ch75-h-hormone-receptors-and-their-activation",
-    "bid": "ch75-f40"
+    "text": "Uç sinf",
+    "id": "ch75-uc-sinf",
+    "bid": "ch75-o16"
    },
    {
     "type": "paragraph",
-    "text": "The first step of a hormone’s action is to bind to specific _receptors_ at the target cell. Cells that lack receptors for the hormones do not respond. Receptors for some hormones are located on the target cell membrane, whereas other hormone receptors are located in the cytoplasm or the nucleus. When the hormone combines with its receptor, this action usually initiates a cascade of reactions in the cell, with each stage becoming more powerfully activated so that even small concentrations of the hormone can have a large effect.",
-    "pdfPage": 871,
-    "bid": "ch75-f41"
+    "text": "Barça gormonlar uç kimyoviy sinfga bölinadi. Polisaxarid yoki nuklein kislota tabiatli gormon ma’lum emas.",
+    "bid": "ch75-o17"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Sinf",
+     "Misollar",
+     "Suvda yoki yoğda eriydi",
+     "Saqlaniş"
+    ],
+    "rows": [
+     [
+      "**Oqsil va peptidlar**",
+      "Gipofiz gormonlari, insulin, glyukagon, PTG",
+      "Suvda",
+      "Sekretor pufakçalarda köp"
+     ],
+     [
+      "**Steroidlar**",
+      "Kortizol, aldosteron, estrogen, progesteron, testosteron",
+      "Yoğda",
+      "Deyarli saqlanmaydi"
+     ],
+     [
+      "**Tirozin hosilalari**",
+      "T₄, T₃; adrenalin, noradrenalin",
+      "T₄, T₃ — yoğda; katexolaminlar — suvda",
+      "Tireoglobulinda yoki pufakçalarda"
+     ]
+    ],
+    "bid": "ch75-o18"
    },
    {
     "type": "paragraph",
-    "text": "Hormone receptors are large proteins, and each cell that is to be stimulated usually has some 2000 to 100,000 receptors. Also, each receptor is usually highly specific for a single hormone, which determines the type of hormone that will act on a particular tissue. The target tissues that are affected by a hormone are those that contain its specific receptors.",
-    "pdfPage": 871,
-    "bid": "ch75-f42"
+    "text": "Tanadagi gormonlarning **köpçiligi** — peptid va oqsillar. Ularning kattaligi juda farq qiladi: eng kiçigi — atigi **3 aminokislotadan** iborat tireotropin-rilizing gormon (TRG), eng kattalari — **200 ga yaqin** aminokislotali ösiş gormoni (191) va prolaktin. Qoida: **100 va undan köp** aminokislotadan iborat bölsa — **oqsil**, **100 dan kam** bölsa — **peptid**.",
+    "bid": "ch75-o19"
    },
    {
-    "type": "paragraph",
-    "text": "The locations for the different types of hormone receptors are generally the following: 1. \u0007_In or on the surface of the cell membrane._ The membrane receptors are specific mostly for the protein, peptide, and catecholamine hormones. 2. \u0007_In the cell cytoplasm._ The primary receptors for the different steroid hormones are found mainly in the cytoplasm. 3. \u0007_In the cell nucleus._ The receptors for the thyroid hormones are found in the nucleus and are believed to be located in direct association with one or more of the chromosomes.",
-    "pdfPage": 871,
-    "bid": "ch75-f43"
-   },
-   {
-    "type": "paragraph",
-    "text": "The number of receptors in a target cell usually does not remain constant from day to day or even from minute to minute. Receptor proteins are often inactivated or destroyed during the course of their function, and at other times they are reactivated or new ones are manufactured by the cell. For example, increased hormone concentration and increased binding with its target cell receptors sometimes cause the number of active receptors to decrease. This _down-regulation_ of the receptors can occur as a result of (1) inactivation of some of the receptor molecules; (2) inactivation of some of the intracellular protein signaling molecules; (3) temporary sequestration of the receptor to the inside of the cell, away from the site of action of hormones that interact with cell membrane receptors; (4) destruction of the receptors by lysosomes after they are internalized; or (5) decreased production of the receptors. In each case, receptor downregulation decreases the target tissue’s responsiveness to the hormone.",
-    "pdfPage": 872,
-    "lead": "The Number and Sensitivity of Hormone Receptors Are Regulated.",
-    "anchor": "ch75-h-the-number-and-sensitivity-of-hormone-receptors-are-regulate",
-    "bid": "ch75-f44"
-   },
-   {
-    "type": "paragraph",
-    "text": "Some hormones cause _up-regulation_ of receptors and intracellular signaling proteins; that is, the stimulating hormone induces greater than normal formation of receptor or intracellular signaling molecules by the target cell or greater availability of the receptor for interaction with the hormone. When up-regulation occurs, the target tissue becomes progressively more sensitive to the stimulating effects of the hormone.",
-    "pdfPage": 872,
-    "bid": "ch75-f45"
+    "type": "figure",
+    "imageId": "r-ch75-03",
+    "bid": "ch75-o20"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "INTRACELLULAR SIGNALING AFTER HORMONE RECEPTOR ACTIVATION",
-    "pdfPage": 872,
-    "id": "ch75-h-intracellular-signaling-after-hormone-receptor-activation",
-    "bid": "ch75-f46"
+    "text": "Peptid gormon qanday tuğiladi?",
+    "id": "ch75-peptid-gormon-qanday-tug-iladi",
+    "bid": "ch75-o21"
    },
    {
     "type": "paragraph",
-    "text": "Almost without exception, a hormone affects its target tissues by first forming a hormone-receptor complex. Formation of this complex alters the function of the receptor, and the activated receptor initiates the hormonal effects. To explain this process, let us give a few examples of the different types of interactions.",
-    "pdfPage": 872,
-    "bid": "ch75-f47"
+    "text": "Peptid gormon boşqa oqsillar kabi **donador endoplazmatik törning** ribosomalarida sintezlanadi, lekin birdaniga tayyor holda emas. Jarayon uç bosqiçli:",
+    "bid": "ch75-o22"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Avval katta, faolsiz molekula — **preprogormon** hosil böladi.",
+      "depth": 0
+     },
+     {
+      "text": "Endoplazmatik törda undan bir bölak kesilib, kiçikroq **progormon** qoladi.",
+      "depth": 0
+     },
+     {
+      "text": "Progormon **Golji apparatiga** ötadi va **sekretor pufakçalarga** joylanadi. Pufakça içidagi fermentlar uni yana kesib, **faol gormon** va **nofaol bölaklarga** ajratadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o23"
    },
    {
     "type": "paragraph",
-    "text": "Virtually all the neurotransmitter substances, such as acetylcholine and norepinephrine, combine with receptors in the postsynaptic membrane. This combination almost always causes a change in the structure of the receptor, usually opening or closing a channel for one or more ions. Some of these _ion channel–linked receptors_ open (or close) channels for sodium ions, others for potassium ions, others for calcium ions, and so forth. The altered movement of these ions through the channels causes the subsequent effects on the postsynaptic cells. Although a few hormones may exert some of their actions through activation of ion channel receptors, most hormones that open or close ions channels do this indirectly by coupling with G protein–linked or enzyme-linked receptors, as discussed next.",
-    "pdfPage": 872,
-    "lead": "Ion Channel–Linked Receptors.",
-    "anchor": "ch75-h-ion-channel-linked-receptors",
-    "bid": "ch75-f48"
+    "text": "Tayyor pufakçalar sitoplazmada saqlanadi, köpi hujayra membranasi yonida \"navbatda turadi\". Signal kelganda pufakça membrana bilan qöşiladi va içidagisi (gormon ham, nofaol bölaklar ham) hujayralararo suyuqlikka yoki bevosita qonga tökiladi — bu **ekzotsitoz**.",
+    "bid": "ch75-o24"
    },
    {
     "type": "paragraph",
-    "text": "Many hormones activate receptors that indirectly regulate the activity of target proteins (e.g., enzymes or ion channels) by coupling with groups of cell membrane proteins called _heterotrimeric guanosine triphosphate (GTP)-binding proteins (G proteins)_ (**Figure 75-4**). All of the known G protein–coupled receptors (∼1000) have seven transmembrane segments that loop in and out of the cell membrane. Some parts of the receptor that protrude into the cell cytoplasm (especially the cytoplasmic tail of the receptor) are coupled to G proteins that include three (i.e., trimeric) parts—the α, β, and γ subunits. When the ligand (hormone) binds to the extracellular part of the receptor, a conformational change occurs in the receptor that activates the G proteins and induces intracellular signals that either (1) open or close cell membrane ion channels, (2) change the activity of an enzyme in the cytoplasm of the cell, or (3) activate gene transcription.",
-    "pdfPage": 872,
-    "lead": "G Protein–Linked Hormone Receptors.",
-    "anchor": "ch75-h-g-protein-linked-hormone-receptors",
-    "bid": "ch75-f49"
+    "text": "Ekzotsitozni nima işga tuşiradi? Ikki asosiy yöl bor: (1) membrana **depolyarizatsiyasi** sitoplazmada **Ca²⁺** konsentratsiyasini oşiradi; (2) hujayra yuzasidagi retseptor qözğalib, **cAMP** hosil böladi va protein kinazalarni faollaştiradi. Peptid gormonlar suvda yaxşi eriydi, şuning uçun qonga oson tuşadi va unda erkin taşiladi.",
+    "bid": "ch75-o25"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Peptid gormon hosil bölişi — tikuvçilik sexiga öxşaydi. Uzun mato rulonidan (preprogormon) avval katta bölak qirqiladi (progormon), söng biçiluvçi uni aniq ölçamda kesadi (faol gormon), qiyiqlar (nofaol bölaklar) esa qutiga birga taxlanadi. Tayyor kiyimlar omborda (pufakçalarda) turadi va buyurtma kelgan zahoti (ekzotsitoz) jönatiladi.",
+    "bid": "ch75-o26"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-75-04",
-    "bid": "ch75-f50"
-   },
-   {
-    "type": "paragraph",
-    "text": "The trimeric G proteins are named for their ability to bind _guanosine nucleotides._ In their inactive state, the α, β, and γ subunits of G proteins form a complex that binds _guanosine diphosphate_ (GDP) on the α subunit.",
-    "pdfPage": 872,
-    "bid": "ch75-f51"
-   },
-   {
-    "type": "paragraph",
-    "text": "When the receptor is activated, it undergoes a conformational change that causes the GDP-bound trimeric G protein to associate with the cytoplasmic part of the receptor and to exchange GDP for GTP. Displacement of GDP by GTP causes the α subunit to dissociate from the trimeric complex and to associate with other intracellular signaling proteins; these proteins, in turn, alter the activity of ion channels or intracellular enzymes such as _adenylyl cyclase_ or _phospholipase C,_ which alter cell function.",
-    "pdfPage": 873,
-    "bid": "ch75-f52"
-   },
-   {
-    "type": "paragraph",
-    "text": "The signaling event is terminated when the hormone is removed and the α subunit inactivates itself by converting its bound GTP to GDP; then the α subunit once again combines with the β and γ subunits to form an inactive, membrane-bound trimeric G protein. Additional details of G protein signaling are discussed in Chapter 46 and shown in **Figure 46-7**.",
-    "pdfPage": 873,
-    "bid": "ch75-f53"
-   },
-   {
-    "type": "paragraph",
-    "text": "Some hormones are coupled to _inhibitory G proteins_ (denoted as Gi proteins), whereas others are coupled to _stimulatory G proteins_ (denoted as Gs proteins). Thus, depending on the coupling of a hormone receptor to an inhibitory or stimulatory G protein, a hormone can either increase or decrease the activity of intracellular enzymes. This complex system of cell membrane G proteins provides a vast array of potential cell responses to different hormones in the various target tissues of the body.",
-    "pdfPage": 873,
-    "bid": "ch75-f54"
-   },
-   {
-    "type": "paragraph",
-    "text": "Some receptors, when activated, function directly as enzymes or are closely associated with enzymes that they activate. These _enzymelinked receptors_ are proteins that pass through the membrane only once, in contrast to the seven-transmembrane G protein–coupled receptors. Enzyme-linked receptors have their hormone-binding site on the outside of the cell membrane and their catalytic or enzyme-binding site on the inside. When the hormone binds to the extracellular part of the receptor, an enzyme immediately inside the cell membrane is activated (or occasionally inactivated). Although many enzyme-linked receptors have intrinsic enzyme activity, others rely on enzymes that are closely associated with the receptor to produce changes in cell function.",
-    "pdfPage": 873,
-    "lead": "Enzyme-Linked Hormone Receptors.",
-    "anchor": "ch75-h-enzyme-linked-hormone-receptors",
-    "bid": "ch75-f55"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Table 75-2** lists a few of the many peptide growth factors, cytokines, and hormones that use the enzyme-linked receptor _tyrosine kinases_ for cell signaling. One example of an enzyme-linked receptor is the _leptin receptor_ (**Figure 75-5**). Leptin is a hormone secreted by fat cells and has many physiological effects, but it is especially important in regulating appetite and energy balance, as discussed in Chapter 72. The leptin receptor is a member of a large family of _cytokine receptors_ that do not themselves contain enzymatic activity but signal through associated enzymes. In the case of the leptin receptor, one of the signaling pathways occurs through a tyrosine kinase of the _janus kinase_ (JAK) family, _JAK2._ The leptin receptor exists as a dimer (i.e., in two parts), and binding of leptin to the extracellular part of the receptor alters its conformation, enabling phosphorylation and activation of the intracellular associated JAK2 molecules. The activated JAK2 molecules then phosphorylate other tyrosine residues within the leptin receptor–JAK2 complex to mediate intracellular signaling. The intracellular signals include phosphorylation of _signal transducer and activator of transcription_ (STAT) proteins, which activates transcription by leptin target genes to initiate protein synthesis. Phosphorylation of JAK2 also leads to activation of other intracellular enzyme pathways such as _mitogen-activated protein kinases_ (MAPK) and _phosphatidylinositol 3-kinase_ (PI3K). Some of the effects of leptin occur rapidly as a result of activation of these intracellular enzymes, whereas other actions occur more slowly and require synthesis of new proteins.",
-    "pdfPage": 873,
-    "bid": "ch75-f56"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-tab-75-02",
-    "bid": "ch75-f57"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-75-05",
-    "bid": "ch75-f58"
-   },
-   {
-    "type": "paragraph",
-    "text": "Another example, one widely used in hormonal control of cell function, is for the hormone to bind with a special transmembrane receptor, which then becomes the activated enzyme _adenylyl cyclase_ at the end that protrudes to the interior of the cell. This cyclase catalyzes the formation of cAMP, which has a multitude of effects inside the cell to control cell activity, as discussed later. cAMP is called a _second messenger_ because it is not the hormone itself that directly institutes the intracellular changes; instead, the cAMP serves as a second messenger to cause these effects.",
-    "pdfPage": 873,
-    "pdfPageEnd": 874,
-    "bid": "ch75-f59"
-   },
-   {
-    "type": "paragraph",
-    "text": "For a few peptide hormones, such as atrial natriuretic peptide, _cyclic guanosine monophosphate_, which is only slightly different from cAMP, serves in a similar manner as a second messenger.",
-    "pdfPage": 874,
-    "bid": "ch75-f60"
-   },
-   {
-    "type": "paragraph",
-    "text": "Several hormones, including adrenal and gonadal steroid hormones, thyroid hormones, retinoid hormones, and vitamin D, bind with protein receptors inside the cell rather than in the cell membrane. Because these hormones are lipid soluble, they readily cross the cell membrane and interact with receptors in the cytoplasm or nucleus. The activated hormone-receptor complex then binds with a specific regulatory (promoter) sequence of the DNA called the _hormone response element,_ and in this manner either activates or represses transcription of specific genes and formation of messenger RNA (mRNA; **Figure 75-6**). Therefore, minutes, hours, or even days after the hormone has entered the cell, newly formed proteins appear in the cell and become the controllers of new or altered cellular functions.",
-    "pdfPage": 874,
-    "lead": "Intracellular Hormone Receptors and Activation of Genes.",
-    "anchor": "ch75-h-intracellular-hormone-receptors-and-activation-of-genes",
-    "bid": "ch75-f61"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-75-06",
-    "bid": "ch75-f62"
-   },
-   {
-    "type": "paragraph",
-    "text": "Many different tissues have identical intracellular hormone receptors, but the genes that the receptors regulate are different in the various tissues. An intracellular receptor can activate a gene response only if the appropriate combination of gene regulatory proteins is present, and many of these regulatory proteins are tissue specific. _Thus, the responses of different tissues to a hormone are determined not only by the specificity of the receptors but also by the expression of genes that the receptor regulates_.",
-    "pdfPage": 874,
-    "bid": "ch75-f63"
+    "imageId": "r-ch75-04",
+    "bid": "ch75-o27"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "SECOND MESSENGER MECHANISMS FOR MEDIATING INTRACELLULAR HORMONAL FUNCTIONS",
-    "pdfPage": 874,
-    "id": "ch75-h-second-messenger-mechanisms-for-mediating-intracellular-horm",
-    "bid": "ch75-f64"
+    "text": "Steroidlar — xolesterindan",
+    "id": "ch75-steroidlar-xolesterindan",
+    "bid": "ch75-o28"
    },
    {
     "type": "paragraph",
-    "text": "We noted earlier that one way that hormones exert intracellular actions is to stimulate formation of the second messenger cAMP inside the cell membrane. The cAMP then causes subsequent intracellular effects of the hormone. Thus, the only direct effect that the hormone has on the cell is to activate a single type of membrane receptor. The second messenger does the rest.",
-    "pdfPage": 874,
-    "bid": "ch75-f65"
+    "text": "Steroid gormonlar tuzilişi **xolesteringa** öxşaydi va köpinça undan sintezlanadi. Ularning skeleti — bir-biriga ulangan **uçta olti burçakli** (siklogeksil) va **bitta beş burçakli** (siklopentil) halqa. Steroid ajratuvçi hujayrada tayyor gormon zaxirasi juda kam, lekin sitoplazmadagi vakuolalarda **xolesterin efirlari** köp saqlanadi — signal kelganda ular tez safarbar qilinib, gormon sintezlanadi. Xolesterinning köp qismi plazmadan keladi, bir qismi hujayraning özida yangidan hosil böladi. Steroidlar yoğda yaxşi eriydi, şuning uçun hosil bölgan zahoti membranadan **diffuziya** bilan ötib, qonga tuşadi — ularni \"qamab\" turadigan pufakça yöq.",
+    "bid": "ch75-o29"
    },
    {
     "type": "paragraph",
-    "text": "cAMP is not the only second messenger used by the different hormones. Two other especially important ones are (1) calcium ions and associated _calmodulin_ and (2) products of membrane phospholipid breakdown. In some cases, a hormone may stimulate more than one second messenger system in the same target tissue.",
-    "pdfPage": 874,
-    "bid": "ch75-f66"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Adenylyl Cyclase–cAMP Second Messenger System",
-    "pdfPage": 874,
-    "id": "ch75-h-adenylyl-cyclase-camp-second-messenger-system",
-    "bid": "ch75-f67"
-   },
-   {
-    "type": "paragraph",
-    "text": "**Table 75-3** shows a few of the many hormones that use the adenylyl cyclase–cAMP mechanism to stimulate their target tissues, and **Figure 75-7** shows the adenylyl cyclase–cAMP second messenger system. Binding of the hormones with the receptor allows coupling of the receptor to a _G protein._ If the G protein stimulates the adenylyl cyclase–cAMP system, it is called a _Gs protein,_ denoting a stimulatory G protein. Stimulation of adenylyl cyclase, a membrane-bound enzyme, by the Gs protein then catalyzes the conversion of a small amount of cytoplasmic _adenosine triphosphate_ into cAMP inside the cell. This then activates _cAMP-dependent protein kinase,_ which phosphorylates specific cell proteins, triggering biochemical reactions that ultimately lead to the cell’s response to the hormone.",
-    "pdfPage": 874,
-    "pdfPageEnd": 875,
-    "bid": "ch75-f68"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-tab-75-03",
-    "bid": "ch75-f69"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-75-07",
-    "bid": "ch75-f70"
-   },
-   {
-    "type": "paragraph",
-    "text": "Once cAMP is formed inside the cell, it usually activates a _cascade of enzymes._ That is, first one enzyme is activated, which activates a second enzyme, which activates a third, and so forth. The importance of this mechanism is that only a few molecules of activated adenylyl cyclase immediately inside the cell membrane can cause many more molecules of the next enzyme to be activated, which can cause still more molecules of the third enzyme to be activated, and so forth. In this way, even the slightest amount of hormone acting on the cell surface can initiate a powerful cascading activating force for the entire cell.",
-    "pdfPage": 875,
-    "bid": "ch75-f71"
-   },
-   {
-    "type": "paragraph",
-    "text": "If binding of the hormone to its receptors is coupled to an inhibitory G protein (denoted _Gi_ protein), adenylyl cyclase will be inhibited, reducing formation of cAMP and ultimately leading to an inhibitory action in the cell. Thus, depending on the coupling of the hormone receptor to an inhibitory or a stimulatory G protein, a hormone can either increase or decrease the concentration of cAMP and phosphorylation of key proteins inside the cell.",
-    "pdfPage": 875,
-    "bid": "ch75-f72"
-   },
-   {
-    "type": "paragraph",
-    "text": "The specific action that occurs in response to increases or decreases of cAMP in each type of target cell depends on the nature of the intracellular machinery; some cells have one set of enzymes, and other cells have other enzymes. Therefore, different functions are elicited in different target cells, such as initiating synthesis of specific intracellular chemicals, causing muscle contraction or relaxation, initiating secretion by the cells, and altering cell permeability.",
-    "pdfPage": 875,
-    "bid": "ch75-f73"
-   },
-   {
-    "type": "paragraph",
-    "text": "Thus, a thyroid cell stimulated by cAMP forms the metabolic hormones thyroxine and triiodothyronine, whereas the same cAMP in an adrenocortical cell causes secretion of the adrenocortical steroid hormones. In some epithelial cells of the distal and collecting tubules of the kidney, cAMP increases their permeability to water.",
-    "pdfPage": 875,
-    "bid": "ch75-f74"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Cell Membrane Phospholipid Second Messenger System",
-    "pdfPage": 875,
-    "id": "ch75-h-cell-membrane-phospholipid-second-messenger-system",
-    "bid": "ch75-f75"
-   },
-   {
-    "type": "paragraph",
-    "text": "Some hormones activate transmembrane receptors that activate the enzyme _phospholipase C_ attached to the inside projections of the receptors (**Table 75-4**). This enzyme catalyzes the breakdown of some phospholipids in the cell membrane, especially _phosphatidylinositol biphosphate_ (PIP2), into two different second messenger products: _inositol triphosphate_ (IP3) and _diacylglycerol_ (DAG). The IP3 mobilizes calcium ions from mitochondria and the endoplasmic reticulum, and the calcium ions then have their own second messenger effects, such as smooth muscle contraction and changes in cell secretion.",
-    "pdfPage": 875,
-    "pdfPageEnd": 876,
-    "bid": "ch75-f76"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-tab-75-04",
-    "bid": "ch75-f77"
-   },
-   {
-    "type": "paragraph",
-    "text": "DAG, the other lipid second messenger, activates the enzyme _protein kinase C_, which then phosphorylates a large number of proteins, leading to the cell’s response (**Figure 75-8**). In addition to these effects, the lipid portion of DAG is _arachidonic acid,_ which is the precursor for the _prostaglandins_ and other local hormones that cause multiple effects in tissues throughout the body.",
-    "pdfPage": 876,
-    "bid": "ch75-f78"
-   },
-   {
-    "type": "figure",
-    "imageId": "gh14-fig-75-08",
-    "bid": "ch75-f79"
-   },
-   {
-    "type": "heading",
-    "level": 4,
-    "text": "Calcium-Calmodulin Second Messenger System",
-    "pdfPage": 876,
-    "id": "ch75-h-calcium-calmodulin-second-messenger-system",
-    "bid": "ch75-f80"
-   },
-   {
-    "type": "paragraph",
-    "text": "Another second messenger system operates in response to entry of calcium into the cells. Calcium entry may be initiated by (1) changes in membrane potential that open calcium channels or (2) a hormone interacting with membrane receptors that open calcium channels.",
-    "pdfPage": 876,
-    "bid": "ch75-f81"
-   },
-   {
-    "type": "paragraph",
-    "text": "Upon entering a cell, calcium ions bind with the protein _calmodulin._ This protein has four calcium sites, and when three or four of these sites have become bound with calcium, the calmodulin changes its shape and initiates multiple effects inside the cell, including activation or inhibition of protein kinases. Activation of calmodulindependent protein kinases causes, via phosphorylation, activation or inhibition of proteins involved in the cell’s response to the hormone. For example, one specific function of calmodulin is to activate _myosin light chain kinase,_ which acts directly on the myosin of smooth muscle to cause smooth muscle contraction (see **Figure 8-3**).",
-    "pdfPage": 876,
-    "bid": "ch75-f82"
-   },
-   {
-    "type": "paragraph",
-    "text": "The normal calcium ion concentration in most cells of the body is 10−8 to 10−7 mol/L, which is not enough to activate the calmodulin system. However, when the calcium ion concentration rises to 10−6 to 10−5 mol/L, enough binding occurs to cause all the intracellular actions of calmodulin. This is almost exactly the same amount of calcium ion change in skeletal muscle that is required to activate troponin C, which causes skeletal muscle contraction, as explained in Chapter 7. It is interesting that troponin C is similar to calmodulin in both function and protein structure.",
-    "pdfPage": 876,
-    "bid": "ch75-f83"
+    "text": "Steroidlar faqat ikki joyda — **buyrak usti bezi pöstloği** (kortizol, aldosteron) va **jinsiy bezlarda** (tuxumdonda estrogen va progesteron, moyakda testosteron) hamda homiladorlikda platsentada hosil böladi.",
+    "bid": "ch75-o30"
    },
    {
     "type": "heading",
     "level": 3,
-    "text": "HORMONES THAT ACT MAINLY ON THE GENETIC MACHINERY OF THE CELL",
-    "pdfPage": 876,
-    "id": "ch75-h-hormones-that-act-mainly-on-the-genetic-machinery-of-the-cel",
-    "bid": "ch75-f84"
+    "text": "Tirozin hosilalari",
+    "id": "ch75-tirozin-hosilalari",
+    "bid": "ch75-o31"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu guruhdagi ikki xil gormonni sitoplazmadagi fermentlar **tirozin** aminokislotasidan yasaydi.",
+    "bid": "ch75-o32"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Qalqonsimon bez gormonlari** (tiroksin — T₄ va triyodtironin — T₃) **tireoglobulin** oqsili tarkibida, bezning katta follikulalarida saqlanadi. Sekretsiya paytida gormonlar tireoglobulindan ajratilib, qonga çiqadi. Qonda ularning köpi plazma oqsillariga, ayniqsa **tiroksin boğlovçi globulinga** (TBG) birikadi va töqimalarga sekin-asta beriladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Katexolaminlar** (adrenalin va noradrenalin) buyrak usti bezining **mağzida** hosil böladi; mağiz adrenalinni noradrenalindan taxminan **4 barobar köp** ajratadi. Ular oldindan tayyor pufakçalarda saqlanadi va peptid gormonlar kabi **ekzotsitoz** bilan çiqadi. Qonda erkin yoki boşqa moddalar bilan birikkan holda yuradi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o33"
    },
    {
     "type": "heading",
-    "level": 4,
-    "text": "Steroid Hormones Increase Protein Synthesis",
-    "pdfPage": 876,
-    "id": "ch75-h-steroid-hormones-increase-protein-synthesis",
-    "bid": "ch75-f85"
-   },
-   {
-    "type": "paragraph",
-    "text": "Another means by which hormones act, especially steroid hormones, is to cause protein synthesis in target cells. These proteins then function as enzymes, transport proteins, or structural proteins, which in turn provide other functions of the cells.",
-    "pdfPage": 876,
-    "bid": "ch75-f86"
-   },
-   {
-    "type": "paragraph",
-    "text": "The sequence of events in steroid function is essentially the following (see **Figure 75-6**): 1. \u0007The steroid hormone diffuses across the cell membrane and enters the cytoplasm of the cell, where it binds with a specific _receptor protein._ 2. \u0007The combined receptor protein–hormone then diffuses into or is transported into the nucleus. 3. \u0007The combination binds at specific points on the DNA strands in the chromosomes, which activates the transcription process of specific genes to form mRNA. 4. \u0007The mRNA diffuses into the cytoplasm, where it promotes the translation process at the ribosomes to form new proteins. To give an example, _aldosterone,_ one of the hormones secreted by the adrenal cortex, enters the cytoplasm of renal tubular cells, which contain a specific receptor protein often called the _mineralocorticoid receptor_. Therefore, in these cells, the sequence of events cited earlier ensues. After about 45 minutes, proteins begin to appear in the renal tubular cells and promote sodium reabsorption from the tubules and potassium secretion into the tubules. Thus, the full action of the steroid hormone is characteristically delayed for at least 45 minutes—up to several hours or even days. This action is in marked contrast to the rapid actions of some of the peptide and amino acid–derived hormones, such as vasopressin and norepinephrine.",
-    "pdfPage": 876,
-    "bid": "ch75-f87"
+    "level": 2,
+    "text": "Sekretsiya, taşiliş va tozalaniş",
+    "id": "ch75-sekretsiya-tas-ilis-va-tozalanis",
+    "bid": "ch75-o34"
    },
    {
     "type": "heading",
-    "level": 4,
-    "text": "Thyroid Hormones Increase Gene Transcription in the Cell Nucleus",
-    "pdfPage": 876,
-    "id": "ch75-h-thyroid-hormones-increase-gene-transcription-in-the-cell-nuc",
-    "bid": "ch75-f88"
+    "level": 3,
+    "text": "Har gormonning öz tezligi",
+    "id": "ch75-har-gormonning-o-z-tezligi",
+    "bid": "ch75-o35"
    },
    {
     "type": "paragraph",
-    "text": "The thyroid hormones _thyroxine_ and _triiodothyronine_ cause increased transcription by specific genes in the nucleus. To accomplish this increased transcription, these hormones first bind directly with receptor proteins in the nucleus, as discussed in more detail in Chapter 77 (see **Figure 77-5**); these receptors are _activated transcription factors_ located within the chromosomal complex, and they control the function of the gene promoters, as explained in Chapter 3.",
-    "pdfPage": 876,
-    "pdfPageEnd": 877,
-    "bid": "ch75-f89"
+    "text": "Adrenalin va noradrenalin bez qözğatilgandan bir neça **soniya** keyin ajraladi va yana bir neça soniya–daqiqada töliq ta’sir qiladi. Tiroksin yoki ösiş gormonining töliq ta’siri esa **oylab** rivojlanadi. Qoçiş uçun tezkor signal, ösiş uçun esa sekin, barqaror signal kerak.",
+    "bid": "ch75-o36"
    },
    {
     "type": "paragraph",
-    "text": "The following two features of thyroid hormone function in the nucleus are important: 1. \u0007They activate the genetic mechanisms for synthesizing many types of intracellular proteins—probably 100 or more. Many of these intracellular proteins are enzymes that promote enhanced intracellular metabolic activity in virtually all cells of the body. 2. \u0007Once bound to the intranuclear receptors, the thyroid hormones can continue to express their control functions for days or even weeks.",
-    "pdfPage": 877,
-    "bid": "ch75-f90"
+    "text": "Gormonlar qonda nihoyatda oz: **1 pikogrammdan** (grammning milliondan milliondan biri) millilitrga **bir neça mikrogrammgaça**. Kunlik sekretsiya ham mikrogramm yoki milligramm bilan ölçanadi. Şunça oz miqdor qanday kuçli ta’sir qiladi? Javob nişon hujayradagi kuçaytiruvçi mexanizmlarda — ularni pastda köramiz.",
+    "bid": "ch75-o37"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Qonda taşiliş",
+    "id": "ch75-qonda-tas-ilis",
+    "bid": "ch75-o38"
    },
    {
     "type": "paragraph",
-    "text": "Most hormones are present in the blood in extremely minute quantities; some concentrations are as low as one billionth of a milligram (1 picogram) per milliliter. Therefore, it was difficult to measure these concentrations by the usual chemical means. However, an extremely sensitive method, called _radioimmunoassay,_ was developed by Rosalyn Yalow and Solomon Berson in 1959 and revolutionized the measurement of hormones, their precursors, and their metabolic end products. More recently, additional methods, such as _enzyme-linked immunosorbent assays_, have been developed for accurate, high-throughput measurements of hormones.",
-    "pdfPage": 877,
+    "text": "Qonda taşiliş jihatidan gormonlar ikki guruhga bölinadi:",
+    "bid": "ch75-o39"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Suvda eruvçi gormonlar** (peptidlar va katexolaminlar) plazmada **erkin** eriydi, kapillyardan hujayralararo suyuqlikka diffuziya bilan çiqadi va nişon hujayraga yetadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Steroid va qalqonsimon bez gormonlari** qonda asosan **plazma oqsillariga boğlangan** holda aylanadi. Odatda ularning **10 % dan kami** erkin. Tiroksinning esa **99 % dan köpi** boğlangan.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o40"
+   },
+   {
+    "type": "paragraph",
+    "text": "Muhim qoida: **faqat erkin gormon** kapillyardan çiqib nişon hujayraga yeta oladi. Oqsilga boğlangan gormon biologik jihatdan nofaol — u **zaxira**. Erkin gormon retseptorga birikib yoki qondan yöqolib kamayganda, boğlangan qismdan yangisi ajralib, örnini töldiradi. Bundan taşqari, oqsilga boğlaniş gormonning qondan çiqarilişini keskin sekinlaştiradi.",
+    "bid": "ch75-o41"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Oqsilga boğlangan gormon — bankdagi omonat, erkin gormon — hamyondagi naqd pul. Dökonda faqat naqd pul bilan tölay olasiz (faqat erkin gormon ta’sir qiladi). Hamyon böşasa, bankomatdan yana olasiz (boğlangan qism ajraladi). Omonat katta bölgani uçun pul tez tugab qolmaydi — boğlangan gormonlar qonda uzoq \"yaşaydi\".",
+    "bid": "ch75-o42"
+   },
+   {
+    "type": "paragraph",
     "boxed": true,
-    "bid": "ch75-f91"
+    "text": "🩺 **Homiladorlikda \"umumiy\" va \"erkin\" T₄.** Estrogen jigarda TBG miqdorini oşiradi. Köproq oqsil köproq T₄ ni \"uşlab oladi\", erkin T₄ bir oz tuşadi, gipofiz TTG ni oşiradi va bez yana erkin T₄ ni me’yorga qaytaradi. Natijada tahlilda **umumiy T₄ yuqori**, lekin **erkin T₄ me’yorida** böladi va ayol klinik jihatdan sağlom. Jigar yetişmovçiligida aksinça: TBG kam, umumiy T₄ past, erkini esa deyarli normal. Şuning uçun bezning haqiqiy işini baholaşda asosan **erkin** gormonga qaraladi.",
+    "bid": "ch75-o43"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Metabolik klirens",
+    "id": "ch75-metabolik-klirens",
+    "bid": "ch75-o44"
    },
    {
     "type": "paragraph",
-    "text": "The method of performing radioimmunoassay is as follows. First, an antibody that is highly specific for the hormone to be measured is produced.",
-    "pdfPage": 877,
-    "boxed": true,
-    "bid": "ch75-f92"
+    "text": "Qondagi gormon miqdori ikki narsaga boğliq: (1) uning qonga **ajraliş tezligi** va (2) qondan **çiqarib taşlaniş tezligi**. Ikkinçisi **metabolik klirens tezligi** deyiladi va bir daqiqada gormondan töliq tozalanadigan plazma millilitrlari bilan ifodalanadi:",
+    "bid": "ch75-o45"
    },
    {
     "type": "paragraph",
-    "text": "Second, a small quantity of this antibody is (1) mixed with a quantity of fluid from the animal containing the hormone to be measured and (2) mixed simultaneously with an appropriate amount of purified standard hormone that has been tagged with a radioactive isotope. However, one specific condition must be met. There must be too little antibody to bind completely both the radioactively tagged hormone and the hormone in the fluid to be assayed. Therefore, the natural hormone in the assay fluid and the radioactive standard hormone _compete for binding sites_ of the antibody. In the process of competing, the quantity of each of the two hormones, the natural and the radioactive, that binds is proportional to its concentration in the assay fluid.",
-    "pdfPage": 877,
-    "boxed": true,
-    "bid": "ch75-f93"
+    "text": "**Metabolik klirens (ml/daq) = gormonning plazmadan yöqoliş tezligi (ng/daq) ÷ plazmadagi konsentratsiyasi (ng/ml)**",
+    "bid": "ch75-o46"
    },
    {
     "type": "paragraph",
-    "text": "Third, after binding has reached equilibrium, the antibodyhormone complex is separated from the remainder of the solution, and the quantity of radioactive hormone bound in this complex is measured by radioactive counting techniques. If a large amount of radioactive hormone has bound with the antibody, it is clear that there was only a small amount of natural hormone to compete with the radioactive hormone, and therefore the concentration of the natural hormone in the assayed fluid was small. Conversely, if only a small amount of radioactive hormone has bound, it is clear that there was a large amount of natural hormone to compete for the binding sites.",
-    "pdfPage": 877,
-    "boxed": true,
-    "bid": "ch75-f94"
+    "text": "Uni ölçaş uçun tozalangan gormon radioaktiv modda bilan belgilanadi va qonga **doimiy tezlikda** yuboriladi. Plazmadagi radioaktiv gormon konsentratsiyasi barqarorlaşgaç, uning yöqoliş tezligi yuboriş tezligiga teng böladi. Söng plazma konsentratsiyasi ölçanadi va formula bilan klirens hisoblanadi.",
+    "bid": "ch75-o47"
    },
    {
     "type": "paragraph",
-    "text": "Fourth, to make the assay highly quantitative, the radioimmunoassay procedure is also performed for “standard” solutions of untagged hormone at several concentration levels. Then a “standard curve” is plotted, as shown in **Figure 75-9**. By comparing the radioactive counts recorded from the “unknown” assay procedures with the standard curve, one can determine within an error of 10% to 15%, the concentration of the hormone in the “unknown” assayed fluid. As little as billionths or even trillionths of a gram of hormone can often be assayed in this way.",
-    "pdfPage": 877,
+    "text": "**Misol.** Belgilangan gormon daqiqasiga 60 ng tezlikda yuborildi va plazmadagi miqdori 0,3 ng/ml da barqarorlaşdi. Demak, qondan ham daqiqasiga 60 ng yöqolmoqda. Klirens = 60 ÷ 0,3 = **200 ml/daq**: har daqiqada 200 ml plazma şu gormondan \"töliq tozalangan\"ga teng. Agar jigar kasalligi tufayli klirens 100 ml/daq ga tuşsa, ajraliş özgarmagan holda gormon konsentratsiyasi ikki barobar — 0,6 ng/ml ga çiqadi.",
+    "bid": "ch75-o48"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gormonlar qondan tört yöl bilan tozalanadi:",
+    "bid": "ch75-o49"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "töqimalarda **metabolik parçalaniş**;",
+      "depth": 0
+     },
+     {
+      "text": "töqimalarga **boğlaniş**;",
+      "depth": 0
+     },
+     {
+      "text": "**jigar** orqali **öt** bilan çiqariliş;",
+      "depth": 0
+     },
+     {
+      "text": "**buyrak** orqali **siydik** bilan çiqariliş.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o50"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zi gormonlar nişon hujayraning özida parçalanadi: gormon–retseptor kompleksi endotsitoz bilan hujayra içiga yutiladi, gormon metabolizmga uçraydi, retseptor esa köpinça membranaga qaytariladi.",
+    "bid": "ch75-o51"
+   },
+   {
+    "type": "paragraph",
+    "text": "Peptid gormonlar va katexolaminlar qonda erkin aylanadi, qon va töqima fermentlari ularni tez parçalaydi, buyrak va jigar tez çiqaradi — ular qonda qisqa vaqt yaşaydi. Oqsilga boğlanganlar esa soatlab, hatto kunlab aylanadi:",
+    "bid": "ch75-o52"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Gormon",
+     "Qonda yarim yaşaş davri"
+    ],
+    "rows": [
+     [
+      "Angiotenzin II",
+      "1 daqiqadan kam"
+     ],
+     [
+      "Buyrak usti bezi steroidlari",
+      "20–100 daqiqa"
+     ],
+     [
+      "Qalqonsimon bez gormonlari (oqsilga boğlangan)",
+      "1–6 kun"
+     ]
+    ],
+    "bid": "ch75-o53"
+   },
+   {
+    "type": "paragraph",
     "boxed": true,
-    "bid": "ch75-f95"
+    "text": "🩺 **Jigar kasalligida gormonlar töplanadi.** Steroid gormonlar asosan jigarda konyugatsiyaga uçrab, öt bilan çiqariladi. Jigar sirrozida bu yöl susayadi, klirens kamayadi va steroidlar qonda ortiqça töplanadi — gormonni bez köp ajratmasa ham. Masalan, sirrozli erkaklarda estrogen ta’siri belgilari (kökrak bezi kattalaşişi, teri tomir \"yulduzçalari\") köpinça şu bilan boğliq. Xulosa: gormon darajasi yuqori bölsa, faqat bezni emas, uni tozalovçi a’zolarni ham tekşiriş kerak.",
+    "bid": "ch75-o54"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-75-09",
-    "bid": "ch75-f96"
+    "imageId": "r-ch75-05",
+    "bid": "ch75-o55"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Teskari aloqa",
+    "id": "ch75-teskari-aloqa",
+    "bid": "ch75-o56"
    },
    {
     "type": "paragraph",
-    "text": "Enzyme-linked immunosorbent assays (ELISAs) can be used to measure almost any protein, including hormones. This test combines the specificity of antibodies with the sensitivity of simple enzyme assays. **Figure 75-10** shows the basic elements of this method, which is often performed on plastic plates that each have 96 small wells. Each well is coated with an antibody (AB1) that is specific for the hormone being assayed. Samples or standards are added to each of the wells, followed by a second antibody (AB2) that is also specific for the hormone but binds to a different site of the hormone molecule. A third antibody (AB3) that is added recognizes AB2 and is coupled to an enzyme that converts a suitable substrate to a product that can be easily detected by colorimetric or fluorescent optical methods.",
-    "pdfPage": 877,
-    "boxed": true,
-    "bid": "ch75-f97"
+    "text": "Gormonlar sutka davomida köp özgarsa ham, barçasi qattiq nazorat ostida. Asosiy mexanizm — **manfiy teskari aloqa**: gormon ta’siri natijasida hosil bölgan holat yoki mahsulot şu gormonning keyingi ajralişini susaytiradi. Bu gormonning ortiqça ajralişi yoki nişon töqimaning haddan taşqari faolligining oldini oladi. Teskari aloqa har bosqiçda işlaşi mumkin: gen transkripsiyasi, translyatsiya, gormonni qayta işlaş yoki tayyor gormonni çiqariş.",
+    "bid": "ch75-o57"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zan boşqariladigan kattalik gormonning özi emas, balki **nişon töqimaning faolligi** böladi: faqat töqima faolligi yetarli darajaga çiqqandagina bezga ketadigan tormozlovçi signal yetarlica kuçli böladi.",
+    "bid": "ch75-o58"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Uydagi konditsioner manfiy teskari aloqaning eng oddiy namunasi. Xona 30 °C — konditsioner kuçli işlaydi. Harorat 24 °C ga tuşgaç, termostat uni öçiradi. Konditsioner \"havoni qança sovutganini\" emas, xonadagi haroratni — ya’ni ta’sir natijasini — ölçaydi. Qalqonsimon bez gormoni ham xuddi şunday: T₃ va T₄ qonda yetarli bölsa, ular gipofizda TTG ni va gipotalamusda TRG ni pasaytiradi.",
+    "bid": "ch75-o59"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zi hollarda **musbat teskari aloqa** uçraydi: gormon ta’siri şu gormonning yana köproq ajralişiga olib keladi. Eng yaxşi misol — ovulyatsiyadan oldingi **LG çöqqisi**. Tuxumdon estrogeni oldingi gipofizni qözğatib LG ni oşiradi; LG tuxumdonga ta’sir qilib estrogenni yanada köpaytiradi; bu yana LG ni oşiradi. LG yetarli darajaga yetgaç, odatdagi manfiy teskari aloqa qayta tiklanadi. Musbat aloqa — \"portlovçi\" jarayon, u uzoq davom etmaydi.",
+    "bid": "ch75-o60"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ritmlar",
+    "id": "ch75-ritmlar",
+    "bid": "ch75-o61"
+   },
+   {
+    "type": "paragraph",
+    "text": "Teskari aloqa ustiga **davriy özgarişlar** qöşiladi: fasllar, yoş va rivojlaniş bosqiçlari, **sutkalik ritm** va uyqu. Masalan, ösiş gormoni ajralişi **uyquning dastlabki davrida** keskin oşadi, uyquning keyingi bosqiçlarida esa kamayadi. Bunday tebranişlarning köpi gormon ajralişini boşqaruvçi nerv yöllari faolligining özgarişiga boğliq.",
+    "bid": "ch75-o62"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ritmlarning \"boş soati\" — gipotalamusdagi **suprakiazmatik yadro**. U neyroendokrin hujayralar va bezlar, jumladan, ularning öz \"mahalliy soatlari\"ni moslaştirib turadi: buyrak usti bezi va pankreas kabi periferik töqimalar sutka davomida signallarga sezuvçanligini özgartiradi. Bu tanaga kunning odatiy yuklamalariga — tinç uyqudan tortib ovqatlaniş va jismoniy faollikkaça — **oldindan tayyorlaniş** imkonini beradi. Ayollarda jinsiy gormonlarning örtaça **28 kunlik** ritmi köpayiş uçun zarur.",
+    "bid": "ch75-o63"
    },
    {
     "type": "figure",
-    "imageId": "gh14-fig-75-10",
-    "bid": "ch75-f98"
+    "imageId": "r-ch75-06",
+    "bid": "ch75-o64"
    },
    {
     "type": "paragraph",
-    "text": "Because each molecule of enzyme catalyzes the formation of many thousands of product molecules, even small amounts of hormone molecules can be detected. In contrast to competitive radioimmunoassay methods, ELISA methods use excess antibodies so that all hormone molecules are captured in antibody-hormone complexes. Therefore, the amount of hormone present in the sample or in the standard is proportional to the amount of product formed.",
-    "pdfPage": 877,
     "boxed": true,
-    "bid": "ch75-f99"
+    "text": "🩺 **Steroid dorini birdan töxtatib bölmaydi.** Bemor astma yoki revmatik kasallik uçun bir neça oy davomida katta dozada sintetik glyukokortikoid (masalan, prednizolon) içdi. Qonda gormon köp bölgani uçun manfiy teskari aloqa gipotalamusda KRG ni va gipofizda AKTG ni uzoq vaqt bosib turdi, AKTG ning trofik ta’sirisiz esa buyrak usti bezi pöstloği \"dangasa\" bölib qoldi. Dori birdan töxtatilsa, bez darhol öz kortizolini yetarli ajrata olmaydi — holsizlik, past qon bosimi, gipoglikemiya, oğir holda buyrak usti bezi krizi rivojlanadi. Şuning uçun bunday dorilar dozasi asta-sekin kamaytiriladi: teskari aloqa halqasi \"uyğonişga\" ulguradi.",
+    "bid": "ch75-o65"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Gormon hujayraga qanday ta’sir qiladi",
+    "id": "ch75-gormon-hujayraga-qanday-ta-sir-qiladi",
+    "bid": "ch75-o66"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Retseptorlar",
+    "id": "ch75-retseptorlar",
+    "bid": "ch75-o67"
    },
    {
     "type": "paragraph",
-    "text": "The ELISA method has become widely used in clinical and research laboratories because (1) it does not use radioactive isotopes, (2) much of the assay can be automated using 96-well plates, and (3) it has proved to be a costeffective and accurate method for assessing hormone levels.",
-    "pdfPage": 877,
+    "text": "Gormon ta’sirining birinçi qadami — nişon hujayradagi **maxsus retseptorga birikiş**. Retseptori yöq hujayra gormonni \"körmaydi\" va javob bermaydi. Birikiş köpinça hujayra içida reaksiyalar **kaskadini** boşlaydi va har bosqiçda signal kuçayadi — şuning uçun juda oz gormon ham katta ta’sir körsatadi.",
+    "bid": "ch75-o68"
+   },
+   {
+    "type": "paragraph",
+    "text": "Retseptorlar — yirik oqsillar. Qözğatiladigan har bir hujayrada odatda **2000 dan 100 000 gaça** retseptor bor. Har bir retseptor köpinça faqat bitta gormonga xos — gormon qaysi töqimaga ta’sir qilişini aynan şu belgilaydi.",
+    "bid": "ch75-o69"
+   },
+   {
+    "type": "paragraph",
+    "text": "Retseptorlar uç joyda joylaşadi:",
+    "bid": "ch75-o70"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Joyi",
+     "Qaysi gormonlar uçun"
+    ],
+    "rows": [
+     [
+      "Hujayra membranasida yoki yuzasida",
+      "Oqsil, peptid gormonlar va katexolaminlar"
+     ],
+     [
+      "Sitoplazmada",
+      "Steroid gormonlar (asosan)"
+     ],
+     [
+      "Yadroda (xromosomalar bilan boğlangan)",
+      "Qalqonsimon bez gormonlari"
+     ]
+    ],
+    "bid": "ch75-o71"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mantiq oddiy: suvda eruvçi gormon yoğli membranadan öta olmaydi va \"eşikni taqillatadi\", yoğda eruvçisi esa içkariga kirib boradi.",
+    "bid": "ch75-o72"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Retseptorlar soni özgarib turadi",
+    "id": "ch75-retseptorlar-soni-o-zgarib-turadi",
+    "bid": "ch75-o73"
+   },
+   {
+    "type": "paragraph",
+    "text": "Retseptorlar soni kundan kunga, hatto daqiqadan daqiqaga özgaradi: işlaş jarayonida ularning bir qismi nofaol bölib qoladi yoki parçalanadi, boşqa paytda qayta faollaşadi yoki yangilari yasaladi.",
+    "bid": "ch75-o74"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Down-regulyatsiya** (sonini kamaytiriş). Gormon uzoq vaqt köp bölsa, faol retseptorlar köpinça kamayadi. Bu beş yöl bilan böladi:",
+    "bid": "ch75-o75"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "retseptor molekulalarining bir qismi nofaollaşadi;",
+      "depth": 0
+     },
+     {
+      "text": "hujayra içidagi signal oqsillarining bir qismi nofaollaşadi;",
+      "depth": 0
+     },
+     {
+      "text": "retseptor vaqtincalik hujayra içiga yaşirinadi — membranadagi gormon unga yeta olmaydi;",
+      "depth": 0
+     },
+     {
+      "text": "içkariga olingan retseptorlar lizosomalarda parçalanadi;",
+      "depth": 0
+     },
+     {
+      "text": "yangi retseptorlar kamroq hosil böladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o76"
+   },
+   {
+    "type": "paragraph",
+    "text": "Natija bitta: nişon töqimaning gormonga **sezuvçanligi pasayadi**.",
+    "bid": "ch75-o77"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Up-regulyatsiya** — aksinça: qözğatuvçi gormon retseptorlar yoki signal oqsillarining odatdagidan köproq hosil bölişini, yoki retseptorning gormon uçun köproq \"oçilişini\" ta’minlaydi. Töqima gormonga tobora **sezgirroq** böladi.",
+    "bid": "ch75-o78"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Down-regulyatsiya — doimiy şovqinga örganiş. Katta yöl yonidagi yangi uyga köçgan odam birinçi keçalari mazasi qoçib uxlay olmaydi, bir oydan keyin esa maşinalarni sezmay qoladi: \"signal\" özgarmadi, \"qabul qiluvçi\" sezgirligi pasaydi. Xuddi şunday, qonda insulin doim yuqori bölgan semiz odamda nişon hujayralar insulinga sezgirligini yöqotadi.",
+    "bid": "ch75-o79"
+   },
+   {
+    "type": "paragraph",
     "boxed": true,
-    "bid": "ch75-f100"
+    "text": "🩺 **Down-regulyatsiyadan davo sifatida foydalaniş.** Gipotalamus GnRG ni normada **pulsli** — taxminan har 1–2 soatda bir marta — ajratadi va gipofiz gonadotroflari bunga LG va FSG ajratib javob beradi. Agar uzoq ta’sir qiluvçi GnRG agonisti **uzluksiz** yuborilsa, avval qisqa kuçayiş, söng gonadotroflardagi GnRG retseptorlari keskin kamayadi va LG, FSG, demak jinsiy gormonlar ham pasayadi. Bu usul prostata va kökrak bezining gormonga boğliq ösmalari, endometrioz va erta jinsiy yetiliş davolaşda qöllanadi — göyo \"dori bilan gonadalarni öçiriş\".",
+    "bid": "ch75-o80"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Retseptor faollaşgandan keyin: tört asosiy yöl",
+    "id": "ch75-retseptor-faollas-gandan-keyin-to-rt-asosiy-yo-l",
+    "bid": "ch75-o81"
+   },
+   {
+    "type": "paragraph",
+    "text": "Deyarli har doim gormon avval **gormon–retseptor kompleksini** hosil qiladi, bu retseptorning işini özgartiradi, faollaşgan retseptor esa ta’sirni boşlaydi. Retseptorlarning asosiy turlari:",
+    "bid": "ch75-o82"
+   },
+   {
+    "type": "paragraph",
+    "text": "**1. Ion kanali bilan boğlangan retseptorlar.** Atsetilxolin va noradrenalin kabi deyarli barça neyromediatorlar postsinaptik membranadagi retseptorga birikib, uning şaklini özgartiradi va Na⁺, K⁺ yoki Ca²⁺ kanalini oçadi yoki yopadi. Gormonlar orasida bu yöl kam; ion kanallarini köpçilik gormonlar bilvosita — G-oqsil yoki ferment orqali — boşqaradi.",
+    "bid": "ch75-o83"
+   },
+   {
+    "type": "paragraph",
+    "text": "**2. G-oqsil bilan boğlangan retseptorlar.** Bu eng katta oila — **1000 ga yaqin** retseptor. Ularning hammasi membranadan **7 marta** \"ilon izi\" bölib ötadi. Retseptorning sitoplazmaga çiqqan qismi, ayniqsa dumi, **geterotrimer G-oqsilga** ulanadi. G-oqsil uç bölakdan iborat — **α, β va γ** — va nomini guanozin nukleotidlarini biriktirişidan olgan.",
+    "bid": "ch75-o84"
+   },
+   {
+    "type": "paragraph",
+    "text": "G-oqsil siklini uç bosqiçda tasavvur qilamiz:",
+    "bid": "ch75-o85"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**Tinç holat.** α, β va γ birga, α bölakda **GDP** birikkan.",
+      "depth": 0
+     },
+     {
+      "text": "**Faollaniş.** Gormon retseptorning taşqi qismiga birikadi, retseptor şaklini özgartiradi. G-oqsil retseptorga yopişadi va α dagi GDP ni **GTP** ga almaştiradi.",
+      "depth": 0
+     },
+     {
+      "text": "**Signal.** GTP birikkan α bölak β–γ dan ajraladi va nişon oqsilga — ion kanaliga yoki **adenilatsiklaza**, **fosfolipaza C** kabi fermentga — boradi. Natija: ion kanali oçiladi yoki yopiladi, ferment faolligi özgaradi yoki gen transkripsiyasi boşlanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o86"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gormon ketgaç, α bölak birikkan GTP ni özi **GDP ga parçalaydi** va yana β–γ bilan qöşilib nofaol uçlik hosil qiladi — signal töxtaydi. Ba’zi retseptorlar **rağbatlantiruvçi** G-oqsilga (**Gs**), boşqalari **tormozlovçi** G-oqsilga (**Gi**) ulangan. Şuning uçun gormon qaysi G-oqsilga ulanişiga qarab bir fermentni kuçaytirişi ham, susaytirişi ham mumkin.",
+    "bid": "ch75-o87"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** G-oqsil — öz-özini öçiradigan çiroq kaliti. Gormon kalitni bosadi (GDP → GTP), çiroq yonadi (α nişon fermentni qözğatadi). Lekin kalit ma’lum vaqtdan keyin özi öçadi (α GTP ni GDP ga aylantiradi). Gormon kalitni yana bosmasa, çiroq yonmaydi — signal heç qaçon \"yoqiq qolib ketmaydi\".",
+    "bid": "ch75-o88"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-07",
+    "bid": "ch75-o89"
+   },
+   {
+    "type": "paragraph",
+    "text": "**3. Ferment bilan boğlangan retseptorlar.** Ular membranadan faqat **bir marta** ötadi. Gormon biriktiruvçi joyi taşqarida, katalitik (yoki ferment biriktiruvçi) joyi içkarida. Gormon taşqi qismga birikişi bilan membrana ostidagi ferment faollaşadi (ba’zan nofaollaşadi). Ba’zi bunday retseptorlarning özi ferment, boşqalari esa yonidagi fermentdan foydalanadi. Köp ösiş omillari, sitokinlar va gormonlar — masalan, insulin, IGF-1, ösiş gormoni, prolaktin — şu yöldan foydalanadi; ularning köpi **tirozin kinaza** fermentini işga soladi.",
+    "bid": "ch75-o90"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yaxşi namuna — **leptin retseptori**. U sitokin retseptorlari oilasiga kiradi: özida ferment faolligi yöq, lekin yonidagi **JAK2** (yanus kinazalar oilasidagi tirozin kinaza) bilan işlaydi. Retseptor **dimer** — ikki bölakdan iborat. Leptin birikkanda retseptor şakli özgaradi, unga yopişgan JAK2 molekulalari fosforlanib faollaşadi va kompleksdagi boşqa tirozin qoldiqlarini fosforlaydi. Bundan ikki xil ta’sir kelib çiqadi:",
+    "bid": "ch75-o91"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**sekin ta’sir:** **STAT** oqsillari fosforlanadi, yadroga ötadi va leptin nişon genlarining transkripsiyasini boşlaydi — yangi oqsillar hosil böladi;",
+      "depth": 0
+     },
+     {
+      "text": "**tez ta’sir:** **MAPK** va **PI3K** kabi boşqa ferment yöllari faollaşadi — bu oqsil sintezini kutmaydi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o92"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-08",
+    "bid": "ch75-o93"
+   },
+   {
+    "type": "paragraph",
+    "text": "**4. Hujayra içidagi retseptorlar.** Buyrak usti va jinsiy bezlar steroidlari, qalqonsimon bez gormonlari, retinoidlar va D vitamini membranadan ötib, sitoplazma yoki yadrodagi retseptorga birikadi. Bu yöl genlar orqali işlaydi — uni alohida körib çiqamiz.",
+    "bid": "ch75-o94"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ikkilamçi vositaçilar",
+    "id": "ch75-ikkilamc-i-vositac-ilar",
+    "bid": "ch75-o95"
+   },
+   {
+    "type": "paragraph",
+    "text": "Köp peptid gormonlar hujayra içiga kirmaydi. Ularning yagona bevosita işi — membranadagi bitta turdagi retseptorni faollaştiriş. Qolganini hujayra içida hosil bölgan **ikkilamçi vositaçi** (second messenger) bajaradi: gormon \"birinçi xabarçi\", u esa xabarni hujayra içida tarqatadi. Uç asosiy tizim bor: **cAMP**, **membrana fosfolipidlari parçalaniş mahsulotlari** (IP₃ va DAG) hamda **Ca²⁺–kalmodulin**. Bitta gormon bir töqimada birdaniga bir neça tizimni işga tuşirişi mumkin.",
+    "bid": "ch75-o96"
+   },
+   {
+    "type": "paragraph",
+    "text": "#### Adenilatsiklaza–cAMP tizimi",
+    "bid": "ch75-o97"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gormon retseptorga birikadi → retseptor **Gs** oqsilga ulanadi → Gs membranadagi **adenilatsiklaza** fermentini faollaştiradi → ferment sitoplazmadagi oz miqdor **ATP** ni **cAMP** ga aylantiradi → cAMP **cAMP ga boğliq protein kinazani** faollaştiradi → kinaza maxsus oqsillarni **fosforlaydi** → biokimyoviy reaksiyalar hujayra javobini beradi.",
+    "bid": "ch75-o98"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu yöldan foydalanuvçi gormonlarga AKTG, TTG, LG, FSG, glyukagon, PTG, sekretin, kalsitonin, KRG, somatostatin, xorionik gonadotropin, katexolaminlar (β-retseptorlar orqali), ADG (buyrak epiteliysidagi V₂ retseptorlari orqali) va angiotenzin II (epiteliy hujayralarida) kiradi.",
+    "bid": "ch75-o99"
+   },
+   {
+    "type": "paragraph",
+    "text": "cAMP ning eng muhim xususiyati — **kaskad**. Bir ferment ikkinçisini, ikkinçisi uçinçisini faollaştiradi va har bosqiçda faol molekulalar soni köpayadi.",
+    "bid": "ch75-o100"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Faraz qilaylik, har bir faol molekula keyingi bosqiçda 10 ta molekulani faollaştiradi. Membranada 1 ta adenilatsiklaza → 10 ta cAMP ga boğliq jarayon → 100 ta kinaza nişoni → 1000 ta yakuniy ferment molekulasi. Uç bosqiçda signal 1000 barobar kuçaydi. Haqiqiy hujayrada bosqiçlar va kuçayiş köproq — şuning uçun pikogrammlab gormon butun hujayra işini özgartira oladi. Bu xuddi toğ çöqqisidan dumalagan kiçik qor bölagi pastga yetganda köçkiga aylanişiga öxşaydi.",
+    "bid": "ch75-o101"
+   },
+   {
+    "type": "paragraph",
+    "text": "Agar retseptor **Gi** oqsilga ulangan bölsa, adenilatsiklaza **tormozlanadi**, cAMP kamayadi va hujayrada tormozlovçi ta’sir yuz beradi.",
+    "bid": "ch75-o102"
+   },
+   {
+    "type": "paragraph",
+    "text": "cAMP ning oşişi qaysi javobni berişi hujayradagi \"içki jihozlarga\" — qanday fermentlar borligiga — boğliq. Bitta cAMP turli hujayralarda turliça işlaydi:",
+    "bid": "ch75-o103"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Hujayra",
+     "cAMP oşganda nima böladi"
+    ],
+    "rows": [
+     [
+      "Qalqonsimon bez hujayrasi",
+      "T₄ va T₃ hosil qiladi"
+     ],
+     [
+      "Buyrak usti bezi pöstloği hujayrasi",
+      "Steroid gormonlar ajratadi"
+     ],
+     [
+      "Buyrakning distal kanalçasi va yiğuvçi nayçasi epiteliysi",
+      "Suv ötkazuvçanligi oşadi"
+     ]
+    ],
+    "bid": "ch75-o104"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ya’ni cAMP — \"umumiy til\", lekin har bir hujayra uni öz kasbiga qarab \"tarjima qiladi\".",
+    "bid": "ch75-o105"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bölmaça natriuretik peptidi kabi bir neça peptid gormonlar uçun cAMP ga juda öxşaş **siklik guanozin monofosfat (cGMP)** xuddi şunday ikkilamçi vositaçi bölib xizmat qiladi.",
+    "bid": "ch75-o106"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-09",
+    "bid": "ch75-o107"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Gs oqsili nuqsoni — psevdogipoparatireoz.** Ba’zi bemorlarda Gs ning α bölagini kodlovçi gen nuqsonli. Paratgormon retseptori normal, gormon ham köp ajraladi, lekin signal cAMP gaça yetib bormaydi. Natijada laboratoriyada \"paradoks\" körinadi: qonda kalsiy past, fosfat yuqori — göyo PTG yöq, ammo PTG ning özi **yuqori**. Xuddi şu Gs yölidan foydalanuvçi TTG va gonadotropinlarga javob ham susayişi mumkin — bemorda yengil gipotireoz va jinsiy bezlar faoliyati buzilişi uçraydi.",
+    "bid": "ch75-o108"
+   },
+   {
+    "type": "paragraph",
+    "text": "#### Fosfolipaza C tizimi: IP₃ va DAG",
+    "bid": "ch75-o109"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ba’zi gormonlarning retseptori membrana içki tomonidagi **fosfolipaza C** fermentini faollaştiradi. Bu ferment membrana fosfolipidi — **fosfatidilinozitol bifosfatni (PIP₂)** — ikki ikkilamçi vositaçiga bölib yuboradi:",
+    "bid": "ch75-o110"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**inozitol trifosfat (IP₃)** — sitoplazmaga çiqadi, endoplazmatik tör va mitoxondriyadan **Ca²⁺** ni bösatadi; Ca²⁺ esa öz navbatida silliq muşak qisqarişi, sekretsiyaning özgarişi kabi ta’sirlarni beradi;",
+      "depth": 0
+     },
+     {
+      "text": "**diatsilglitserin (DAG)** — membranada qoladi va **protein kinaza C** ni faollaştiradi; u köplab oqsillarni fosforlaydi. Bundan taşqari, DAG ning lipid qismi — **araxidon kislota**: undan **prostaglandinlar** va boşqa mahalliy gormonlar hosil böladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o111"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu yöldan foydalanuvçi gormonlar: ADG (tomir silliq muşagidagi V₁ retseptorlari orqali), angiotenzin II (tomir silliq muşagida), katexolaminlar (α₁-retseptorlar orqali), TRG, GnRG, ÖGRG va oksitotsin.",
+    "bid": "ch75-o112"
+   },
+   {
+    "type": "paragraph",
+    "text": "E’tibor bering: ADG va angiotenzin II ikki xil hujayrada ikki xil ikkilamçi vositaçidan foydalanadi. Buyrak epiteliysida ADG V₂ retseptori va cAMP orqali suvni tejaydi, tomirlarda esa V₁ retseptori va IP₃/Ca²⁺ orqali tomirni toraytiradi. Gormon bitta, lekin retseptori boşqa — javob ham boşqa.",
+    "bid": "ch75-o113"
+   },
+   {
+    "type": "paragraph",
+    "text": "#### Kalsiy–kalmodulin tizimi",
+    "bid": "ch75-o114"
+   },
+   {
+    "type": "paragraph",
+    "text": "Uçinçi tizim hujayraga Ca²⁺ kirişiga javob beradi. Ca²⁺ kirişining sababi: (1) membrana potensiali özgarib, kalsiy kanallari oçiladi yoki (2) gormon membrana retseptori orqali kalsiy kanallarini oçadi.",
+    "bid": "ch75-o115"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayraga kirgan Ca²⁺ **kalmodulin** oqsiliga birikadi. Kalmodulinda **4 ta** Ca²⁺ biriktiruvçi joy bor; ulardan **uç yoki törttasi** tölganda oqsil şaklini özgartiradi va köp ta’sirlarni boşlaydi — xususan, kalmodulinga boğliq protein kinazalarni faollaştiradi yoki tormozlaydi. Masalan, kalmodulin **miozin yengil zanjiri kinazasini** faollaştiradi, u esa silliq muşak miozinini fosforlab qisqarişga olib keladi.",
+    "bid": "ch75-o116"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Holat",
+     "Hujayra içidagi Ca²⁺, mol/l",
+     "Kalmodulin"
+    ],
+    "rows": [
+     [
+      "Tinç holat",
+      "10⁻⁸ – 10⁻⁷",
+      "Nofaol"
+     ],
+     [
+      "Qözğaliş",
+      "10⁻⁶ – 10⁻⁵",
+      "Töliq faol"
+     ]
+    ],
+    "bid": "ch75-o117"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ya’ni kalmodulinni \"yoqiş\" uçun Ca²⁺ taxminan **100 barobar** oşişi kerak. Qiziği, bu skelet muşagida **troponin C** ni faollaştiruvçi Ca²⁺ özgarişi bilan deyarli bir xil; troponin C va kalmodulin vazifasi va oqsil tuzilişi jihatidan ham öxşaş.",
+    "bid": "ch75-o118"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-10",
+    "bid": "ch75-o119"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Genlarga ta’sir qiluvçi gormonlar",
+    "id": "ch75-genlarga-ta-sir-qiluvc-i-gormonlar",
+    "bid": "ch75-o120"
+   },
+   {
+    "type": "paragraph",
+    "text": "#### Steroidlar oqsil sintezini oşiradi",
+    "bid": "ch75-o121"
+   },
+   {
+    "type": "paragraph",
+    "text": "Steroid gormonlar nişon hujayrada **yangi oqsillar** — fermentlar, taşuvçi va struktura oqsillari — hosil qildiradi. Ketma-ketlik:",
+    "bid": "ch75-o122"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Steroid membranadan diffuziya bilan ötib, sitoplazmadagi **maxsus retseptor oqsilga** birikadi.",
+      "depth": 0
+     },
+     {
+      "text": "Gormon–retseptor kompleksi **yadroga** ötadi.",
+      "depth": 0
+     },
+     {
+      "text": "Kompleks DNK dagi maxsus boşqaruv ketma-ketligi — **gormonga javob elementiga** (promotor sohasida) birikadi va ma’lum genlar transkripsiyasini kuçaytiradi yoki susaytiradi — **mRNK** hosil böladi.",
+      "depth": 0
+     },
+     {
+      "text": "mRNK sitoplazmaga çiqadi va ribosomalarda **yangi oqsillar** sintezlanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o123"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bir xil retseptor köp töqimalarda bor, lekin u boşqaradigan genlar töqimalarda har xil. Retseptor genni faqat kerakli gen boşqaruvçi oqsillar töplami bor bölgandagina işga tuşira oladi, bu oqsillarning köpi esa töqimaga xos. Demak, töqimaning gormonga javobini **retseptorning özi** ham, **u boşqaradigan genlarning ifodasi** ham belgilaydi.",
+    "bid": "ch75-o124"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Aldosteron buyrak kanalçasi hujayrasiga kirib, **mineralokortikoid retseptoriga** birikadi. Taxminan **45 daqiqadan** keyin hujayrada yangi oqsillar paydo böladi va ular kanalçadan **natriyning qayta sörilişini** va **kaliyning sekretsiyasini** oşiradi. Demak, steroid ta’siri kamida 45 daqiqa keçikadi, töliq ta’siri esa bir neça soat va hatto kunlarda rivojlanadi. Vazopressin va noradrenalin kabi peptid va aminokislota hosilasi bölgan gormonlar esa soniya–daqiqalarda ta’sir qiladi. Bu farqni tasavvur qiliş oson: peptid gormon tayyor mexanizmni \"kalit bilan yoqadi\", steroid esa yangi mexanizmni \"zavodda yasatadi\".",
+    "bid": "ch75-o125"
+   },
+   {
+    "type": "paragraph",
+    "text": "#### Qalqonsimon bez gormonlari yadroda işlaydi",
+    "bid": "ch75-o126"
+   },
+   {
+    "type": "paragraph",
+    "text": "T₄ va T₃ ning retseptorlari bevosita **yadroda**, xromosomalar majmuasi içida joylaşgan **faollaşgan transkripsiya omillaridir** va gen promotorlarini boşqaradi. Ikki xususiyati muhim:",
+    "bid": "ch75-o127"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "ular hujayra içidagi köp turdagi oqsillar — ehtimol **100 va undan ortiq** — genlarini faollaştiradi; bularning köpi deyarli barça hujayralarda metabolizmni kuçaytiruvçi fermentlar;",
+      "depth": 0
+     },
+     {
+      "text": "yadro retseptoriga birikkandan keyin ular **kunlar, hatto haftalar** davomida ta’sir qilib turadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o128"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Belgi",
+     "Membrana retseptori orqali",
+     "Hujayra içidagi retseptor orqali"
+    ],
+    "rows": [
+     [
+      "Gormonlar",
+      "Peptidlar, oqsillar, katexolaminlar",
+      "Steroidlar, T₄/T₃, retinoidlar, D vitamini"
+     ],
+     [
+      "Erişi",
+      "Suvda",
+      "Yoğda"
+     ],
+     [
+      "Qonda",
+      "Asosan erkin",
+      "Asosan oqsilga boğlangan"
+     ],
+     [
+      "Vositaçi",
+      "G-oqsil, ferment, ikkilamçi vositaçilar",
+      "Gormon–retseptor kompleksi DNK ga birikadi"
+     ],
+     [
+      "Ta’sir boşlaniş vaqti",
+      "Soniyalar–daqiqalar",
+      "Kamida ≈45 daqiqa, soatlar–kunlar"
+     ],
+     [
+      "Ta’sir davomiyligi",
+      "Qisqa",
+      "Uzoq (T₃/T₄ da haftalargaça)"
+     ]
+    ],
+    "bid": "ch75-o129"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-11",
+    "bid": "ch75-o130"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Gormonlarni ölçaş",
+    "id": "ch75-gormonlarni-o-lc-as",
+    "bid": "ch75-o131"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Radioimmunoanaliz",
+    "id": "ch75-radioimmunoanaliz",
+    "bid": "ch75-o132"
+   },
+   {
+    "type": "paragraph",
+    "text": "Gormonlar qonda juda oz — ba’zilari millilitrda atigi 1 pikogramm. Oddiy kimyoviy usullar bunga yetmaydi. 1959-yilda Rosalyn Yalow va Solomon Berson **radioimmunoanaliz** (RIA) usulini yaratdi va gormonlarni ölçaşda inqilob qildi. Usul **raqobatga** asoslangan:",
+    "bid": "ch75-o133"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Ölçanadigan gormonga juda xos **antitelo** tayyorlanadi.",
+      "depth": 0
+     },
+     {
+      "text": "Antitelodan oz miqdor (a) tekşiriladigan namuna (unda noma’lum miqdorda gormon bor) va (b) **radioaktiv belgilangan** standart gormon bilan bir vaqtda aralaştiriladi. Asosiy şart: antitelo ikkala gormonni töliq biriktiriş uçun **yetmasligi** kerak. Şunda tabiiy va radioaktiv gormon antitelodagi joy uçun **raqobat qiladi**, har birining birikkan ulusi uning konsentratsiyasiga mutanosib böladi.",
+      "depth": 0
+     },
+     {
+      "text": "Muvozanat qaror topgaç, antitelo–gormon kompleksi ajratib olinadi va undagi radioaktivlik ölçanadi. Radioaktiv gormon **köp** birikkan bölsa, namunada tabiiy gormon **kam** bölgan; **kam** birikkan bölsa — namunada gormon **köp**.",
+      "depth": 0
+     },
+     {
+      "text": "Aniq son oliş uçun xuddi şu tajriba ma’lum konsentratsiyali bir neça **standart eritma** bilan ham qilinadi va **standart egri çiziq** çiziladi. Noma’lum namunaning natijasi şu egri bilan soliştirilib, gormon miqdori **10–15 %** xato bilan topiladi. Şu usulda grammning milliarddan, hatto trilliondan bir qismini ölçaş mumkin.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o134"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Aldosteron uçun standart egri tuzildi: 2 ng/dl da antitelo bilan birikkan radioaktiv aldosteron ≈93 %, 4 da ≈85 %, 8 da ≈72 %, 16 da ≈57 %, 32 da ≈41 %, 64 da ≈26 %, 128 ng/dl da ≈15 %. Bemor namunasida birikkan radioaktiv ulus 57 % çiqdi. Egrida 57 % ga **16 ng/dl** töğri keladi — bu bemorning aldosteron konsentratsiyasi. Egri pasayuvçi: namunada gormon qança köp bölsa, radioaktiv \"raqib\" şunça kam joy oladi.",
+    "bid": "ch75-o135"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-12",
+    "bid": "ch75-o136"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "ELISA",
+    "id": "ch75-elisa",
+    "bid": "ch75-o137"
+   },
+   {
+    "type": "paragraph",
+    "text": "Keyinroq köplab namunani tez va aniq ölçaydigan **ferment bilan boğlangan immunosorbent analiz** (ELISA) keng tarqaldi. U antitelolarning aniq tanlovçanligini oddiy ferment reaksiyasining sezgirligi bilan birlaştiradi va deyarli istalgan oqsilni, jumladan gormonlarni ölçay oladi. Odatda har birida **96 ta** kiçik çuqurça bor plastik plastinkada bajariladi:",
+    "bid": "ch75-o138"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Har çuqurçaning tubi gormonga xos birinçi antitelo — **AB1** bilan qoplangan.",
+      "depth": 0
+     },
+     {
+      "text": "Namuna yoki standart qöşiladi — gormon AB1 ga uşlanadi.",
+      "depth": 0
+     },
+     {
+      "text": "Gormonning **boşqa joyini** taniydigan ikkinçi antitelo — **AB2** qöşiladi.",
+      "depth": 0
+     },
+     {
+      "text": "AB2 ni taniydigan va **fermentga ulangan** uçinçi antitelo — **AB3** qöşiladi.",
+      "depth": 0
+     },
+     {
+      "text": "Substrat qöşiladi: ferment uni rang yoki fluoressensiya beradigan mahsulotga aylantiradi, mahsulot optik usulda ölçanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o139"
+   },
+   {
+    "type": "paragraph",
+    "text": "Har bir ferment molekulasi minglab mahsulot molekulasini hosil qiladi — signal kuçayadi, oz gormon ham sezilib qoladi. RIA dan farqli ravişda ELISA da antitelo **ortiqça** olinadi va namunadagi **hamma** gormon molekulalari uşlanadi. Şuning uçun hosil bölgan mahsulot miqdori gormon miqdoriga **töğri mutanosib**: rang qança tiniq bölsa, gormon şunça köp.",
+    "bid": "ch75-o140"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Belgi",
+     "RIA",
+     "ELISA"
+    ],
+    "rows": [
+     [
+      "Antitelo miqdori",
+      "Kam (raqobat bölişi uçun)",
+      "Ortiqça (hamma gormon uşlanadi)"
+     ],
+     [
+      "Signal manbai",
+      "Radioaktiv izotop",
+      "Ferment hosil qilgan rangli mahsulot"
+     ],
+     [
+      "Signal va gormon boğliqligi",
+      "Teskari: gormon köp — signal kam",
+      "Töğri: gormon köp — signal köp"
+     ],
+     [
+      "Avtomatlaştiriş",
+      "Qiyin",
+      "Oson (96 çuqurçali plastinka)"
+     ]
+    ],
+    "bid": "ch75-o141"
+   },
+   {
+    "type": "paragraph",
+    "text": "ELISA laboratoriyalarda keng tarqaldi: **radioaktiv izotop işlatilmaydi**, tahlil 96 çuqurçali plastinkalarda **avtomatlaştiriladi**, usul **arzon va aniq**.",
+    "bid": "ch75-o142"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch75-13",
+    "bid": "ch75-o143"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Bir misolda butun bölim",
+    "id": "ch75-bir-misolda-butun-bo-lim",
+    "bid": "ch75-o144"
+   },
+   {
+    "type": "paragraph",
+    "text": "28 yoşli Nodira — tibbiyot oliygohi ökituvçisi. Uning bir kunini endokrin tizim \"közi\" bilan kuzatamiz.",
+    "bid": "ch75-o145"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Uyqu.** Uyquning dastlabki soatlarida gipofiz ösiş gormonini köp ajratdi — uyquga boğliq ritm.",
+      "depth": 0
+     },
+     {
+      "text": "**Nonuşta.** Non va çoy içdi, qonda glyukoza oşdi. Pankreas β-hujayralarida membrana depolyarizatsiyalandi, Ca²⁺ kirdi va tayyor pufakçalardagi **insulin** ekzotsitoz bilan bir zumda qonga çiqdi — peptid gormon zaxiradan olinadi. Glyukoza tuşgaç, insulin ham kamaydi — **manfiy teskari aloqa**.",
+      "depth": 0
+     },
+     {
+      "text": "**Kutilmagan qörquv.** Yöl kesib ötayotganda maşina yaqindan ötib ketdi. Simpatik nerv buyrak usti bezi mağzini qözğatdi va bir neça soniyada **adrenalin** (noradrenalindan ≈4 marta köp) qonga çiqdi. Yurakdagi β-retseptorlar Gs → adenilatsiklaza → **cAMP** yöli bilan kaskadni işga tuşirdi — oz gormon bir zumda kuçli javob berdi. Bir neça daqiqada katexolaminlar qondan tozalandi va yurak urişi tinçlandi.",
+      "depth": 0
+     },
+     {
+      "text": "**Darsdan keyin çanqoq.** Kun issiq, suv kam içdi. Orqa gipofiz **ADG** ni oşirdi: buyrakda V₂ retseptori va cAMP orqali yiğuvçi nayçalar suvni köproq tejadi.",
+      "depth": 0
+     },
+     {
+      "text": "**Dori.** Nodira astma uçun inhalatsion steroid işlatadi: u sitoplazmadagi retseptor va genlar orqali soatlar içida ta’sir qiladi — xurujni darhol töxtatmaydi, balki oldini oladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Tahlil.** Nodira homilador bölişni rejalaştirgan, şifokor qalqonsimon bezni tekşirtirdi. Laboratoriya TTG va erkin T₄ ni **ELISA** bilan ölçadi: antitelo ortiqça, rang tiniqligi gormon miqdoriga mutanosib. Natija me’yorida. Homiladorlikda umumiy T₄ oşişi kasallik emas — **erkin** T₄ ga qaraladi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch75-o146"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bir kunda bölimning hamma tuşunçalari — gormon turlari, sintez va zaxira, taşiliş, teskari aloqa, ritmlar, retseptorlar, ikkilamçi vositaçilar, genlarga ta’sir va gormon ölçaş — bir-biri bilan boğlanadi.",
+    "bid": "ch75-o147"
    }
   ]
  },
  "glossary": [
   {
-   "id": "ch75-t-neyromediatorlar",
-   "termUz": "Neyromediatorlar",
-   "original": null,
-   "contextUz": "Neyromediatorlar — akson uçlaridan sinapsga, mahalliy nerv hujayrasi funksiyasini boşqaradi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-endokrin-gormon",
+   "termUz": "endokrin gormon",
+   "original": "endocrine hormone",
+   "contextUz": "Bez qonga çiqaradigan va uzoqdagi nişon hujayraga ta’sir qiladigan modda."
   },
   {
-   "id": "ch75-t-endokrin-gormonlar",
-   "termUz": "Endokrin gormonlar",
-   "original": null,
-   "contextUz": "Endokrin gormonlar — bez yoki maxsus hujayralardan qonga, uzoqdagi nişon hujayralarga ta’sir qiladi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-neyroendokrin-gormon",
+   "termUz": "neyroendokrin gormon",
+   "original": "neuroendocrine hormone",
+   "contextUz": "Neyron qonga çiqaradigan gormon (ADG, oksitotsin)."
   },
   {
-   "id": "ch75-t-neyroendokrin-gormonlar",
-   "termUz": "Neyroendokrin gormonlar",
-   "original": null,
-   "contextUz": "Neyroendokrin gormonlar — neyronlardan qonga ajraladi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-parakrin-modda",
+   "termUz": "parakrin modda",
+   "original": "paracrine",
+   "contextUz": "Qöşni, boşqa turdagi hujayraga ta’sir qiluvçi modda."
   },
   {
-   "id": "ch75-t-parakrinlar",
-   "termUz": "Parakrinlar",
-   "original": null,
-   "contextUz": "Parakrinlar — hujayradan taşqari suyuqlikka, boşqa turdagi qöşni hujayralarga ta’sir qiladi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-autokrin-modda",
+   "termUz": "autokrin modda",
+   "original": "autocrine",
+   "contextUz": "Özini ajratgan hujayraga ta’sir qiluvçi modda."
   },
   {
-   "id": "ch75-t-autokrinlar",
-   "termUz": "Autokrinlar",
-   "original": null,
-   "contextUz": "Autokrinlar — ularni işlab çiqargan hujayraning öziga ta’sir qiladi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-sitokin",
+   "termUz": "sitokin",
+   "original": "cytokine",
+   "contextUz": "Autokrin, parakrin yoki endokrin ta’sir qiluvçi peptid."
   },
   {
-   "id": "ch75-t-sitokinlar",
-   "termUz": "Sitokinlar",
-   "original": null,
-   "contextUz": "Sitokinlar — peptidlar; autokrin, parakrin yoki endokrin bölişi mumkin (interleykinlar va boşqa limfokinlar, 35-bob).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-adipokin",
+   "termUz": "adipokin",
+   "original": "adipokine",
+   "contextUz": "Yoğ hujayralari ajratadigan sitokin-gormon (masalan, leptin)."
   },
   {
-   "id": "ch75-t-adipokinlar",
-   "termUz": "adipokinlar",
-   "original": null,
-   "contextUz": "Adipotsitlardan çiqadiganlari (masalan leptin) adipokinlar deyiladi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-orqa-gipofiz",
-   "termUz": "Orqa gipofiz",
-   "original": null,
-   "contextUz": "Orqa gipofiz: ADG (vazopressin — buyrakda suv qayta sörilişi, vazokonstriksiya, bosim oşişi); oksitotsin (sut çiqişi, baçadon qisqarişi).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-oqsil-va-polipeptidlar",
-   "termUz": "oqsil va polipeptidlar",
-   "original": "oldingi va orqa gipofiz, insulin, glyukagon, paratgormon va b.",
-   "contextUz": "Uç sinf: (1) oqsil va polipeptidlar (oldingi va orqa gipofiz, insulin, glyukagon, paratgormon va b.); (2) steroidlar (kortizol, aldosteron, estrogen, progesteron, testosteron; yöldoş estrogeni va progesteroni); (3) tirozin hosilalari (T4, T3; adrenalin, noradrenalin).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-steroidlar",
-   "termUz": "steroidlar",
-   "original": null,
-   "contextUz": "); (2) steroidlar (kortizol, aldosteron, estrogen, progesteron, testosteron; yöldoş estrogeni va progesteroni); (3) tirozin hosilalari (T4, T3; adrenalin, noradrenalin).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-tirozin-hosilalari",
-   "termUz": "tirozin hosilalari",
-   "original": "T4, T3; adrenalin, noradrenalin",
-   "contextUz": "); (2) steroidlar (kortizol, aldosteron, estrogen, progesteron, testosteron; yöldoş estrogeni va progesteroni); (3) tirozin hosilalari (T4, T3; adrenalin, noradrenalin).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-peptid-va-oqsil-gormonlar-sekretor-pufakchalarda-saqlanadi",
-   "termUz": "Peptid va oqsil gormonlar — sekretor pufakçalarda saqlanadi",
-   "original": null,
-   "contextUz": "Peptid va oqsil gormonlar — sekretor pufakçalarda saqlanadi",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-nis-on-to-qima",
+   "termUz": "nişon töqima",
+   "original": "target tissue",
+   "contextUz": "Gormonga xos retseptorlari bor töqima."
   },
   {
    "id": "ch75-t-preprogormon",
    "termUz": "preprogormon",
-   "original": null,
-   "contextUz": "Donador endoplazmatik törda sintezlanadi (75-2-rasm): avval biologik nofaol katta preprogormon, EPR da kiçikroq progormonga kesiladi, Golji apparatida sekretor pufakçalarga joylanadi; pufakçalardagi fermentlar uni faol gormon va nofaol bölaklarga ajratadi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "preprohormone",
+   "contextUz": "Ribosomada hosil bölgan katta, faolsiz dastlabki gormon molekulasi."
   },
   {
-   "id": "ch75-t-progormonga",
-   "termUz": "progormonga",
-   "original": null,
-   "contextUz": "Donador endoplazmatik törda sintezlanadi (75-2-rasm): avval biologik nofaol katta preprogormon, EPR da kiçikroq progormonga kesiladi, Golji apparatida sekretor pufakçalarga joylanadi; pufakçalardagi fermentlar uni faol gormon va nofaol bölaklarga ajratadi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-progormon",
+   "termUz": "progormon",
+   "original": "prohormone",
+   "contextUz": "Preprogormondan kesilgan, hali faolsiz oraliq molekula."
   },
   {
    "id": "ch75-t-ekzotsitoz",
    "termUz": "ekzotsitoz",
-   "original": null,
-   "contextUz": "Sekretsiya ekzotsitoz orqali (gormon va nofaol bölaklar interstitsial suyuqlik yoki töğridan-töğri qonga).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "exocytosis",
+   "contextUz": "Pufakça membrana bilan qöşilib, içidagisini taşqariga çiqarişi."
   },
   {
-   "id": "ch75-t-steroid-gormonlar-xolesterindan-saqlanmaydi",
-   "termUz": "Steroid gormonlar — xolesterindan, saqlanmaydi",
-   "original": null,
-   "contextUz": "Steroid gormonlar — xolesterindan, saqlanmaydi",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-steroid-gormon",
+   "termUz": "steroid gormon",
+   "original": "steroid hormone",
+   "contextUz": "Xolesterindan hosil bölgan, yoğda eruvçi gormon."
   },
   {
-   "id": "ch75-t-amin-gormonlar-tirozindan",
-   "termUz": "Amin gormonlar — tirozindan",
-   "original": null,
-   "contextUz": "Amin gormonlar — tirozindan",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-katexolaminlar",
+   "termUz": "katexolaminlar",
+   "original": "catecholamines",
+   "contextUz": "Tirozindan hosil bölgan adrenalin va noradrenalin."
   },
   {
-   "id": "ch75-t-tiroglobulin",
-   "termUz": "tiroglobulin",
-   "original": null,
-   "contextUz": "Qalqonsimon bez gormonlari tiroglobulin oqsili makromolekulalariga kiritilib, follikulalarda saqlanadi; sekretsiyada tiroglobulindan ajratilib, erkin holda qonga çiqadi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-tireoglobulin",
+   "termUz": "tireoglobulin",
+   "original": "thyroglobulin",
+   "contextUz": "Qalqonsimon bez gormonlari saqlanadigan oqsil."
   },
   {
-   "id": "ch75-t-tiroksin-boglovchi-globulin",
+   "id": "ch75-t-tiroksin-bog-lovc-i-globulin",
    "termUz": "tiroksin boğlovçi globulin",
-   "original": null,
-   "contextUz": "Qonda köpi plazma oqsillari, ayniqsa tiroksin boğlovçi globulin bilan birikadi va töqimalarga sekin beriladi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "thyroxine-binding globulin",
+   "contextUz": "Qonda T₄ va T₃ ni taşuvçi asosiy oqsil."
   },
   {
-   "id": "ch75-t-boshlanish-va-davomiylik",
-   "termUz": "Boşlaniş va davomiylik",
-   "original": null,
-   "contextUz": "Boşlaniş va davomiylik: noradrenalin, adrenalin stimuldan soniyalarda ajralib, soniya-daqiqalarda töliq ta’sir qiladi; tiroksin yoki ösiş gormoniga töliq ta’sir uçun oylar kerak bölişi mumkin.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-konsentratsiyalar-juda-kichik",
-   "termUz": "Konsentratsiyalar juda kiçik",
-   "original": null,
-   "contextUz": "Konsentratsiyalar juda kiçik: qonda 1 pg/ml dan bir neça µg/ml gaça; sekretsiya kuniga µg yoki mg larda.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-manfiy-teskari-aloqa",
-   "termUz": "Manfiy teskari aloqa",
-   "original": "1-bob",
-   "contextUz": "Manfiy teskari aloqa (1-bob) ortiqça faollikning oldini oladi: gormon ta’siri natijasidagi holat yoki mahsulotlar uning keyingi ajralişini bosadi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-musbat-teskari-aloqa-va-keskin-kotarilishlar",
-   "termUz": "Musbat teskari aloqa va keskin kötarilişlar",
-   "original": null,
-   "contextUz": "Musbat teskari aloqa va keskin kötarilişlar: masalan ovulyatsiyadan oldin estrogen oldingi gipofizdan LG tölqinini qözğatadi, LG tuxumdondan köproq estrogen ajratadi va h.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-lg-tolqinini",
-   "termUz": "LG tölqinini",
-   "original": null,
-   "contextUz": "Musbat teskari aloqa va keskin kötarilişlar: masalan ovulyatsiyadan oldin estrogen oldingi gipofizdan LG tölqinini qözğatadi, LG tuxumdondan köproq estrogen ajratadi va h.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-siklik-ozgarishlar",
-   "termUz": "Siklik özgarişlar",
-   "original": null,
-   "contextUz": "Siklik özgarişlar: fasl, rivojlaniş va qariş bosqiçlari, sutkalik ritm va uyquga boğliq.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-suprakiazmatik-yadrosi",
-   "termUz": "suprakiazmatik yadrosi",
-   "original": null,
-   "contextUz": "Qisman sirkadian soatlar boşqaradi: gipotalamusning suprakiazmatik yadrosi “boş soat” (59-bob); buyrak usti bezi va oşqozon osti bezi kabi periferik töqimalarda ham mahalliy soatlar bor.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-erkin-gormon",
+   "termUz": "erkin gormon",
+   "original": "free hormone",
+   "contextUz": "Plazma oqsiliga boğlanmagan, biologik faol gormon."
   },
   {
    "id": "ch75-t-metabolik-klirens-tezligi",
    "termUz": "metabolik klirens tezligi",
-   "original": "ml plazma/min",
-   "contextUz": "Qondagi konsentratsiya (1) sekretsiya tezligi va (2) çiqariliş tezligi — metabolik klirens tezligi (ml plazma/min) bilan belgilanadi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "metabolic clearance rate",
+   "contextUz": "Bir daqiqada gormondan tozalanadigan plazma hajmi."
   },
   {
-   "id": "ch75-t-membrana-ichida-ustida",
-   "termUz": "membrana içida/ustida",
-   "original": null,
-   "contextUz": "Joylaşuvi: (1) membrana içida/ustida — oqsil, peptid va katexolamin gormonlari; (2) sitoplazmada — steroid gormonlarning asosiy retseptorlari; (3) yadroda — qalqonsimon bez gormonlari, ehtimol xromosomalar bilan bevosita boğliq.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-yarim-yas-as-davri",
+   "termUz": "yarim yaşaş davri",
+   "original": "half-life",
+   "contextUz": "Qondagi gormon miqdori ikki barobar kamayadigan vaqt."
   },
   {
-   "id": "ch75-t-sitoplazmada",
-   "termUz": "sitoplazmada",
-   "original": null,
-   "contextUz": "Joylaşuvi: (1) membrana içida/ustida — oqsil, peptid va katexolamin gormonlari; (2) sitoplazmada — steroid gormonlarning asosiy retseptorlari; (3) yadroda — qalqonsimon bez gormonlari, ehtimol xromosomalar bilan bevosita boğliq.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-manfiy-teskari-aloqa",
+   "termUz": "manfiy teskari aloqa",
+   "original": "negative feedback",
+   "contextUz": "Gormon ta’siri natijasi uning ajralişini susaytirişi."
   },
   {
-   "id": "ch75-t-yadroda",
-   "termUz": "yadroda",
-   "original": null,
-   "contextUz": "Joylaşuvi: (1) membrana içida/ustida — oqsil, peptid va katexolamin gormonlari; (2) sitoplazmada — steroid gormonlarning asosiy retseptorlari; (3) yadroda — qalqonsimon bez gormonlari, ehtimol xromosomalar bilan bevosita boğliq.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-musbat-teskari-aloqa",
+   "termUz": "musbat teskari aloqa",
+   "original": "positive feedback",
+   "contextUz": "Gormon ta’siri uning ajralişini yanada oşirişi."
   },
   {
-   "id": "ch75-t-retseptorlar-soni-va-sezgirligi-boshqariladi",
-   "termUz": "Retseptorlar soni va sezgirligi boşqariladi.",
-   "original": null,
-   "contextUz": "Retseptorlar soni va sezgirligi boşqariladi. Gormon köpayib boğlaniş oşsa faol retseptorlar soni kamayişi mumkin — down-regulyatsiya: (1) retseptor molekulalari inaktivatsiyasi; (2) hujayra içi signal oqsillari inaktivatsiyasi; (3) retseptorning vaqtinça hujayra içiga yaşirilişi; (4) internalizatsiyadan keyin lizosomalarda yemirilişi; (5) işlab çiqarilişining kamayişi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-suprakiazmatik-yadro",
+   "termUz": "suprakiazmatik yadro",
+   "original": "suprachiasmatic nucleus",
+   "contextUz": "Gipotalamusdagi tananing \"boş soati\"."
+  },
+  {
+   "id": "ch75-t-retseptor",
+   "termUz": "retseptor",
+   "original": "receptor",
+   "contextUz": "Gormonni taniydigan va unga javobni boşlaydigan oqsil."
   },
   {
    "id": "ch75-t-down-regulyatsiya",
    "termUz": "down-regulyatsiya",
-   "original": null,
-   "contextUz": " Gormon köpayib boğlaniş oşsa faol retseptorlar soni kamayişi mumkin — down-regulyatsiya: (1) retseptor molekulalari inaktivatsiyasi; (2) hujayra içi signal oqsillari inaktivatsiyasi; (3) retseptorning vaqtinça hujayra içiga yaşirilişi; (4) internalizatsiyadan keyin lizosomalarda yemirilişi; (5) işlab çiqarilişining kamayişi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "down-regulation",
+   "contextUz": "Retseptorlar soni yoki faolligining kamayişi, sezgirlik pasayişi."
   },
   {
    "id": "ch75-t-up-regulyatsiya",
    "termUz": "up-regulyatsiya",
-   "original": null,
-   "contextUz": "Ba’zi gormonlar up-regulyatsiya qiladi (retseptor yoki signal molekulalari köpayadi) — töqima tobora sezgirroq böladi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "up-regulation",
+   "contextUz": "Retseptorlar yoki signal oqsillarining köpayişi, sezgirlik oşişi."
   },
   {
-   "id": "ch75-t-ion-kanali-bilan-bogliq-retseptorlar",
-   "termUz": "Ion kanali bilan boğliq retseptorlar",
-   "original": null,
-   "contextUz": "Ion kanali bilan boğliq retseptorlar: deyarli barça neyromediatorlar (atsetilxolin, noradrenalin) postsinaptik membranada retseptor tuzilişini özgartirib, Na⁺, K⁺, Ca²⁺ va b.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-g-oqsil",
+   "termUz": "G-oqsil",
+   "original": "G protein",
+   "contextUz": "GDP/GTP biriktiruvçi, α, β, γ bölakli signal oqsili."
   },
   {
-   "id": "ch75-t-g-oqsil-bilan-bogliq-retseptorlar",
-   "termUz": "G-oqsil bilan boğliq retseptorlar",
-   "original": "75-4-rasm",
-   "contextUz": "G-oqsil bilan boğliq retseptorlar (75-4-rasm): ma’lum ~1000 tasining hammasida membranani 7 marta kesib ötuvçi segmentlar bor.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-g-oqsil-bilan-bog-langan-retseptor",
+   "termUz": "G-oqsil bilan boğlangan retseptor",
+   "original": "G protein–coupled receptor",
+   "contextUz": "Membranadan 7 marta ötuvçi retseptor."
   },
   {
-   "id": "ch75-t-g-oqsillar",
-   "termUz": "G-oqsillar",
-   "original": null,
-   "contextUz": "Sitoplazmatik qismi (ayniqsa dumi) α, β, γ subbirliklardan iborat geterotrimerik G-oqsillar bilan boğlanadi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-ferment-bilan-bog-langan-retseptor",
+   "termUz": "ferment bilan boğlangan retseptor",
+   "original": "enzyme-linked receptor",
+   "contextUz": "Membranadan bir marta ötuvçi, ferment orqali işlovçi retseptor."
   },
   {
-   "id": "ch75-t-gs",
-   "termUz": "Gs",
-   "original": "stimullovchi",
-   "contextUz": "Gs (stimullovçi) va Gi (tormozlovçi) G-oqsillar orqali gormon fermentlarni oşirişi yoki kamaytirişi mumkin.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-gi",
-   "termUz": "Gi",
-   "original": "tormozlovchi",
-   "contextUz": "Gs (stimullovçi) va Gi (tormozlovçi) G-oqsillar orqali gormon fermentlarni oşirişi yoki kamaytirişi mumkin.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-ferment-bilan-bogliq-retseptorlar",
-   "termUz": "Ferment bilan boğliq retseptorlar",
-   "original": null,
-   "contextUz": "Ferment bilan boğliq retseptorlar: membranadan bir marta ötadi; taşqarida gormon boğlovçi, içkarida katalitik yoki ferment boğlovçi joy.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-leptin-retseptori-misoli",
-   "termUz": "Leptin retseptori misoli",
-   "original": "75-5-rasm",
-   "contextUz": "Leptin retseptori misoli (75-5-rasm): özi ferment faolligiga ega bölmagan sitokin retseptorlari oilasidan; dimer şaklida.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-tirozin-kinaza",
+   "termUz": "tirozin kinaza",
+   "original": "tyrosine kinase",
+   "contextUz": "Oqsillardagi tirozin qoldiqlarini fosforlovçi ferment."
   },
   {
    "id": "ch75-t-jak2",
    "termUz": "JAK2",
-   "original": "janus kinaza",
-   "contextUz": "Leptin boğlansa, unga boğlangan JAK2 (janus kinaza) fosforlanib faollaşadi, retseptor-JAK2 kompleksidagi boşqa tirozinlarni fosforlaydi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "Janus kinase 2",
+   "contextUz": "Leptin va sitokin retseptorlari bilan işlovçi tirozin kinaza."
   },
   {
-   "id": "ch75-t-stat",
-   "termUz": "STAT",
-   "original": "signal o‘tkazuvchi va transkripsiya faollashtiruvchi",
-   "contextUz": "STAT (signal ötkazuvçi va transkripsiya faollaştiruvçi) oqsillar fosforlanib, nişon genlar transkripsiyasini faollaştiradi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-stat-oqsillari",
+   "termUz": "STAT oqsillari",
+   "original": "signal transducers and activators of transcription",
+   "contextUz": "Fosforlanib, gen transkripsiyasini boşlovçi oqsillar."
   },
   {
-   "id": "ch75-t-mapk",
-   "termUz": "MAPK",
-   "original": null,
-   "contextUz": "JAK2 şuningdek MAPK va PI3K yöllarini faollaştiradi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-ikkilamc-i-vositac-i",
+   "termUz": "ikkilamçi vositaçi",
+   "original": "second messenger",
+   "contextUz": "Gormon signalini hujayra içida tarqatuvçi modda (cAMP, IP₃, Ca²⁺)."
   },
   {
-   "id": "ch75-t-pi3k",
-   "termUz": "PI3K",
-   "original": null,
-   "contextUz": "JAK2 şuningdek MAPK va PI3K yöllarini faollaştiradi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-adenilatsiklaza",
+   "termUz": "adenilatsiklaza",
+   "original": "adenylyl cyclase",
+   "contextUz": "ATP dan cAMP hosil qiluvçi membrana fermenti."
   },
   {
-   "id": "ch75-t-hujayra-ichi-retseptorlar-va-genlar-faollashuvi",
-   "termUz": "Hujayra içi retseptorlar va genlar faollaşuvi",
-   "original": null,
-   "contextUz": "Hujayra içi retseptorlar va genlar faollaşuvi: buyrak usti va jinsiy steroidlar, qalqonsimon bez gormonlari, retinoidlar va D vitamini lipidda eriydi, membranadan ötib, sitoplazma yoki yadrodagi retseptorga boğlanadi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-siklik-amp",
+   "termUz": "siklik AMP",
+   "original": "cyclic AMP",
+   "contextUz": "Protein kinazani faollaştiruvçi ikkilamçi vositaçi."
   },
   {
-   "id": "ch75-t-gormonga-javob-elementi",
-   "termUz": "gormonga javob elementi",
-   "original": null,
-   "contextUz": "Kompleks DNK dagi öziga xos regulyator (promotor) ketma-ketlik — gormonga javob elementi bilan boğlanib, transkripsiya va mRNK hosil bölişini faollaştiradi yoki bostiradi (75-6-rasm).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-adenilatsiklaza-camp-tizimi",
-   "termUz": "Adenilatsiklaza–cAMP tizimi",
-   "original": "75-7-rasm",
-   "contextUz": "Adenilatsiklaza–cAMP tizimi (75-7-rasm)",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-adenilatsiklazani",
-   "termUz": "adenilatsiklazani",
-   "original": null,
-   "contextUz": "Gormon retseptorga boğlanib, uni Gs oqsil bilan boğlaydi; Gs membranadagi adenilatsiklazani qözğatadi, u ozgina sitoplazma ATF ni cAMP ga aylantiradi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-camp",
-   "termUz": "cAMP",
-   "original": null,
-   "contextUz": "Gormon retseptorga boğlanib, uni Gs oqsil bilan boğlaydi; Gs membranadagi adenilatsiklazani qözğatadi, u ozgina sitoplazma ATF ni cAMP ga aylantiradi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-camp-bogliq-protein-kinazani",
-   "termUz": "cAMP-boğliq protein kinazani",
-   "original": null,
-   "contextUz": "cAMP cAMP-boğliq protein kinazani faollaştiradi, u öziga xos oqsillarni fosforlab, hujayra javobini boşlaydi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-kaskadini",
-   "termUz": "kaskadini",
-   "original": null,
-   "contextUz": "cAMP odatda fermentlar kaskadini boşlaydi: har bosqiçda köproq molekula faollaşadi, şuning uçun hujayra yuzasidagi juda oz gormon kuçli ta’sir beradi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-siklik-gmf",
-   "termUz": "siklik GMF",
-   "original": null,
-   "contextUz": "Bölmaça natriyuretik peptidi kabi ba’zi peptidlarda xuddi şunday siklik GMF işlatiladi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-membrana-fosfolipid-tizimi",
-   "termUz": "Membrana fosfolipid tizimi",
-   "original": "75-8-rasm",
-   "contextUz": "Membrana fosfolipid tizimi (75-8-rasm)",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-siklik-gmp",
+   "termUz": "siklik GMP",
+   "original": "cyclic GMP",
+   "contextUz": "ANP kabi gormonlar uçun ikkilamçi vositaçi."
   },
   {
    "id": "ch75-t-fosfolipaza-c",
    "termUz": "fosfolipaza C",
-   "original": null,
-   "contextUz": "Ba’zi gormonlar retseptorga boğlangan fosfolipaza C ni faollaştiradi; u membranadagi fosfatidilinozitol bifosfat (PIP2) ni ikki xabarçiga ajratadi: inozitol trifosfat (IP3) va diatsilglitserol (DAG).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "phospholipase C",
+   "contextUz": "PIP₂ ni IP₃ va DAG ga parçalovçi ferment."
   },
   {
-   "id": "ch75-t-fosfatidilinozitol-bifosfat-pip2",
-   "termUz": "fosfatidilinozitol bifosfat (PIP2)",
-   "original": null,
-   "contextUz": "Ba’zi gormonlar retseptorga boğlangan fosfolipaza C ni faollaştiradi; u membranadagi fosfatidilinozitol bifosfat (PIP2) ni ikki xabarçiga ajratadi: inozitol trifosfat (IP3) va diatsilglitserol (DAG).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-inozitol-trifosfat",
+   "termUz": "inozitol trifosfat",
+   "original": "inositol trisphosphate",
+   "contextUz": "Hujayra içi zaxiralaridan Ca²⁺ bösatuvçi vositaçi."
   },
   {
-   "id": "ch75-t-inozitol-trifosfat-ip3",
-   "termUz": "inozitol trifosfat (IP3)",
-   "original": null,
-   "contextUz": "Ba’zi gormonlar retseptorga boğlangan fosfolipaza C ni faollaştiradi; u membranadagi fosfatidilinozitol bifosfat (PIP2) ni ikki xabarçiga ajratadi: inozitol trifosfat (IP3) va diatsilglitserol (DAG).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-diatsilglitserin",
+   "termUz": "diatsilglitserin",
+   "original": "diacylglycerol",
+   "contextUz": "Protein kinaza C ni faollaştiruvçi lipid vositaçi."
   },
   {
-   "id": "ch75-t-diatsilglitserol-dag",
-   "termUz": "diatsilglitserol (DAG)",
-   "original": null,
-   "contextUz": "Ba’zi gormonlar retseptorga boğlangan fosfolipaza C ni faollaştiradi; u membranadagi fosfatidilinozitol bifosfat (PIP2) ni ikki xabarçiga ajratadi: inozitol trifosfat (IP3) va diatsilglitserol (DAG).",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-kalmodulin",
+   "termUz": "kalmodulin",
+   "original": "calmodulin",
+   "contextUz": "4 ta Ca²⁺ biriktiruvçi, kinazalarni faollaştiruvçi oqsil."
   },
   {
-   "id": "ch75-t-protein-kinaza-c",
-   "termUz": "protein kinaza C",
-   "original": null,
-   "contextUz": "DAG protein kinaza C ni faollaştiradi, u köp oqsillarni fosforlaydi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-araxidon-kislota",
-   "termUz": "araxidon kislota",
-   "original": null,
-   "contextUz": "DAG ning lipid qismi — araxidon kislota — prostaglandinlar va boşqa mahalliy gormonlar prekursori.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-kalsiy-kalmodulin-tizimi",
-   "termUz": "Kalsiy–kalmodulin tizimi",
-   "original": null,
-   "contextUz": "Kalsiy–kalmodulin tizimi",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-kalmodulinning",
-   "termUz": "Kalmodulinning",
-   "original": null,
-   "contextUz": "Kalmodulinning 4 ta Ca boğlaş joyi bor; 3–4 tasi tölganda şakli özgarib, protein kinazalarni faollaştiradi yoki tormozlaydi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-steroidlar-oqsil-sintezini-oshiradi",
-   "termUz": "Steroidlar oqsil sintezini oşiradi",
-   "original": "75-6-rasm",
-   "contextUz": "Steroidlar oqsil sintezini oşiradi (75-6-rasm):",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-aldosteron",
-   "termUz": "aldosteron",
-   "original": null,
-   "contextUz": "Misol: aldosteron buyrak kanalçasi hujayralaridagi mineralokortikoid retseptor bilan boğlanadi; ~45 daqiqadan keyin Na qayta sörilişi va K sekretsiyasini kuçaytiruvçi oqsillar paydo böladi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-gormonga-javob-elementi",
+   "termUz": "gormonga javob elementi",
+   "original": "hormone response element",
+   "contextUz": "Gormon–retseptor kompleksi birikadigan DNK ketma-ketligi."
   },
   {
    "id": "ch75-t-mineralokortikoid-retseptor",
    "termUz": "mineralokortikoid retseptor",
-   "original": null,
-   "contextUz": "Misol: aldosteron buyrak kanalçasi hujayralaridagi mineralokortikoid retseptor bilan boğlanadi; ~45 daqiqadan keyin Na qayta sörilişi va K sekretsiyasini kuçaytiruvçi oqsillar paydo böladi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "original": "mineralocorticoid receptor",
+   "contextUz": "Aldosteron birikadigan hujayra içi retseptori."
   },
   {
-   "id": "ch75-t-qalqonsimon-bez-gormonlari-yadroda-gen-transkripsiyasini-osh",
-   "termUz": "Qalqonsimon bez gormonlari yadroda gen transkripsiyasini oşiradi",
-   "original": null,
-   "contextUz": "Qalqonsimon bez gormonlari yadroda gen transkripsiyasini oşiradi",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-radioimmunoanaliz",
+   "termUz": "radioimmunoanaliz",
+   "original": "radioimmunoassay",
+   "contextUz": "Radioaktiv gormon bilan raqobatga asoslangan ölçaş usuli."
   },
   {
-   "id": "ch75-t-radioimmun-tahlil",
-   "termUz": "Radioimmun tahlil",
-   "original": "Rosalyn Yalow va Solomon Berson, 1959",
-   "contextUz": "Radioimmun tahlil (Rosalyn Yalow va Solomon Berson, 1959): Gormonga juda xos antitelo olinadi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-standart-egri-c-iziq",
+   "termUz": "standart egri çiziq",
+   "original": "standard curve",
+   "contextUz": "Ma’lum konsentratsiyalar bilan tuzilgan, natijani hisoblaş egrisi."
   },
   {
-   "id": "ch75-t-standart-egri",
-   "termUz": "standart egri",
-   "original": null,
-   "contextUz": "Belgilanmagan gormonning bir neça standart konsentratsiyasi bilan standart egri çiziladi (75-9-rasm, aldosteron); noma’lum namuna 10–15% xato bilan aniqlanadi.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
-  },
-  {
-   "id": "ch75-t-fermentga-boglangan-immunosorbent-tahlil-elisa",
-   "termUz": "Fermentga boğlangan immunosorbent tahlil (ELISA)",
-   "original": "75-10-rasm",
-   "contextUz": "Fermentga boğlangan immunosorbent tahlil (ELISA) (75-10-rasm): köpinça 96 çuqurçali plastik plastinkalarda.",
-   "lessonId": "ch75",
-   "topicId": "14",
-   "source": "summaryUz",
-   "reviewStatus": "needs_review"
+   "id": "ch75-t-elisa",
+   "termUz": "ELISA",
+   "original": "enzyme-linked immunosorbent assay",
+   "contextUz": "Antitelo va ferment reaksiyasi bilan gormonni ölçaş usuli."
   }
  ],
- "bookDefinitions": [
-  {
-   "pdfPage": 867,
-   "printedPage": "862",
-   "text": "In general, polypeptides with 100 or more amino acids are called proteins, and those with fewer than 100 amino acids are referred to as peptides"
-  },
-  {
-   "pdfPage": 871,
-   "printedPage": "866",
-   "text": "Two fac- tors can increase or decrease the concentration of a hormone in the blood: (1) the rate of hormone secretion into the blood; (2) the rate of removal of the hormone from the blood, which is called the metabolic clearance rate and is usually expressed in terms of the number of milliliters of plasma cleared of the hormone per minute"
-  },
-  {
-   "pdfPage": 874,
-   "printedPage": "869",
-   "text": "The activated hormone-receptor complex then binds with a specific regulatory (promoter) sequence of the DNA called the hormone response element, and in this manner either activates or represses transcription of specific genes and formation of messenger RNA (mRNA; Figure 75-6)"
-  },
-  {
-   "pdfPage": 874,
-   "printedPage": "869",
-   "text": "This cyclase catalyzes the formation of cAMP, which has a multitude of effects inside the cell to control cell activity, as discussed later. cAMP is called a second messenger because it is not the hormone itself that directly institutes the intracellular changes; instead, the cAMP serves as a second messenger to cause these effects"
-  },
-  {
-   "pdfPage": 875,
-   "printedPage": "870",
-   "text": "If the G protein stimulates the adenylyl cyclase–cAMP system, it is called a Gs protein, denoting a stimulatory G protein"
-  },
-  {
-   "pdfPage": 876,
-   "printedPage": "871",
-   "text": "To give an example, aldosterone, one of the hormones secreted by the adrenal cortex, enters the cytoplasm of renal tubular cells, which contain a specific receptor protein often called the mineralocorticoid receptor"
-  }
- ],
- "keyNumbers": [
-  {
-   "pdfPage": 871,
-   "printedPage": "866",
-   "text": "Usually less than 10% of steroid or thyroid hormones in the plasma exist free in solution"
-  },
-  {
-   "pdfPage": 871,
-   "printedPage": "866",
-   "text": "For example, more than 99% of the thyroxine in the blood is bound to plasma proteins"
-  },
-  {
-   "pdfPage": 871,
-   "printedPage": "866",
-   "text": "The half-life of adrenal steroids in the circulation, for example, ranges between 20 and 100 minutes, whereas the half-life of the protein-bound thyroid hormones may be as long as 1 to 6 days"
-  },
-  {
-   "pdfPage": 876,
-   "printedPage": "871",
-   "text": "After about 45 minutes, proteins begin to appear in the renal tubular cells and promote sodium reabsorption from the tubules and potassium secretion into the tubules"
-  },
-  {
-   "pdfPage": 876,
-   "printedPage": "871",
-   "text": "Thus, the full action of the steroid hormone is characteristically delayed for at least 45 minutes—up to several hours or even days"
-  },
-  {
-   "pdfPage": 877,
-   "printedPage": "872",
-   "text": "By comparing the radioactive counts recorded from the “unknown” assay procedures with the standard curve, one can determine within an error of 10% to 15%, the concentration of the hormone in the “unknown” assayed fluid"
-  }
- ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
  "figureIds": [
-  "gh14-fig-75-01",
-  "gh14-fig-75-02",
-  "gh14-fig-75-03",
-  "gh14-fig-75-04",
-  "gh14-fig-75-05",
-  "gh14-fig-75-06",
-  "gh14-fig-75-07",
-  "gh14-fig-75-08",
-  "gh14-fig-75-09",
-  "gh14-fig-75-10",
-  "gh14-tab-75-01",
-  "gh14-tab-75-02",
-  "gh14-tab-75-03",
-  "gh14-tab-75-04"
+  "r-ch75-01",
+  "r-ch75-02",
+  "r-ch75-03",
+  "r-ch75-04",
+  "r-ch75-05",
+  "r-ch75-06",
+  "r-ch75-07",
+  "r-ch75-08",
+  "r-ch75-09",
+  "r-ch75-10",
+  "r-ch75-11",
+  "r-ch75-12",
+  "r-ch75-13"
  ],
- "estMinutes": 31,
+ "estMinutes": 25,
  "counts": {
-  "figures": 14,
+  "figures": 13,
   "figuresIncluded": 13,
-  "terms": 68,
-  "words": 6193,
-  "unplacedInSummary": 14
+  "terms": 42,
+  "words": 4473,
+  "unplacedInSummary": 0
  },
  "review": {
   "reviewedBy": null,
   "reviewedAt": null
  },
- "importedAt": "2026-11-14T14:08:26+00:00"
+ "importedAt": "2026-11-14T14:08:26+00:00",
+ "own": true
 }

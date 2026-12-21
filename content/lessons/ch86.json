@@ -1,0 +1,1476 @@
+{
+ "id": "ch86",
+ "topicId": "14",
+ "order": 11,
+ "titleUz": "Qariş fiziologiyasi",
+ "titleOriginal": "Physiology of Aging",
+ "subtitle": "iMedu matni · manbalar: Boron (62, 15, 19, 22, 52, 54, 55, 59), Ganong (15), Netter (1)",
+ "contentVersion": "2026-11-14.1",
+ "status": "in_review",
+ "translationStatus": "own",
+ "source": {
+  "bookId": "imedu",
+  "chapter": 86,
+  "unit": "XIV",
+  "kind": "own",
+  "sources": "Boron (62, 15, 19, 22, 52, 54, 55, 59), Ganong (15), Netter (1)"
+ },
+ "pdfPages": null,
+ "printedPages": null,
+ "outline": [
+  {
+   "level": 2,
+   "title": "Kiriş",
+   "id": "ch86-kiris"
+  },
+  {
+   "level": 2,
+   "title": "Qariş nima?",
+   "id": "ch86-qaris-nima"
+  },
+  {
+   "level": 3,
+   "title": "Ta’rif",
+   "id": "ch86-ta-rif"
+  },
+  {
+   "level": 3,
+   "title": "Birlamçi va ikkilamçi qariş",
+   "id": "ch86-birlamc-i-va-ikkilamc-i-qaris"
+  },
+  {
+   "level": 3,
+   "title": "Keksalar köpaymoqda",
+   "id": "ch86-keksalar-ko-paymoqda"
+  },
+  {
+   "level": 3,
+   "title": "Nega biz qariymiz? Evolyutsion javob",
+   "id": "ch86-nega-biz-qariymiz-evolyutsion-javob"
+  },
+  {
+   "level": 2,
+   "title": "Hujayra va molekulalar darajasida",
+   "id": "ch86-hujayra-va-molekulalar-darajasida"
+  },
+  {
+   "level": 3,
+   "title": "Faol kislorod turlari (ROS)",
+   "id": "ch86-faol-kislorod-turlari-ros"
+  },
+  {
+   "level": 3,
+   "title": "Glikatsiya",
+   "id": "ch86-glikatsiya"
+  },
+  {
+   "level": 3,
+   "title": "Mitoxondriya va DNK",
+   "id": "ch86-mitoxondriya-va-dnk"
+  },
+  {
+   "level": 3,
+   "title": "Ta’mir va \"uy tozalaş\" susayadi",
+   "id": "ch86-ta-mir-va-uy-tozalas-susayadi"
+  },
+  {
+   "level": 3,
+   "title": "Telomeralar va Hayflick çegarasi",
+   "id": "ch86-telomeralar-va-hayflick-c-egarasi"
+  },
+  {
+   "level": 3,
+   "title": "Hujayra ölimi",
+   "id": "ch86-hujayra-o-limi"
+  },
+  {
+   "level": 2,
+   "title": "Tana tarkibi, muşak va suyak",
+   "id": "ch86-tana-tarkibi-mus-ak-va-suyak"
+  },
+  {
+   "level": 3,
+   "title": "Böy va tana tarkibi",
+   "id": "ch86-bo-y-va-tana-tarkibi"
+  },
+  {
+   "level": 3,
+   "title": "Muşak: sarkopeniya",
+   "id": "ch86-mus-ak-sarkopeniya"
+  },
+  {
+   "level": 3,
+   "title": "Suyak va böğimlar",
+   "id": "ch86-suyak-va-bo-g-imlar"
+  },
+  {
+   "level": 3,
+   "title": "Teri",
+   "id": "ch86-teri"
+  },
+  {
+   "level": 2,
+   "title": "Nerv tizimi va sezgilar",
+   "id": "ch86-nerv-tizimi-va-sezgilar"
+  },
+  {
+   "level": 2,
+   "title": "Yurak, öpka, buyrak va hazm tizimi",
+   "id": "ch86-yurak-o-pka-buyrak-va-hazm-tizimi"
+  },
+  {
+   "level": 3,
+   "title": "Yurak-qon tomir tizimi",
+   "id": "ch86-yurak-qon-tomir-tizimi"
+  },
+  {
+   "level": 3,
+   "title": "Öpka",
+   "id": "ch86-o-pka"
+  },
+  {
+   "level": 3,
+   "title": "Buyrak va siydik yöllari",
+   "id": "ch86-buyrak-va-siydik-yo-llari"
+  },
+  {
+   "level": 3,
+   "title": "Oşqozon-içak tizimi",
+   "id": "ch86-os-qozon-ic-ak-tizimi"
+  },
+  {
+   "level": 2,
+   "title": "Gormonlar va qariş",
+   "id": "ch86-gormonlar-va-qaris"
+  },
+  {
+   "level": 3,
+   "title": "Menopauza",
+   "id": "ch86-menopauza"
+  },
+  {
+   "level": 3,
+   "title": "\"Andropauza\"",
+   "id": "ch86-andropauza"
+  },
+  {
+   "level": 3,
+   "title": "Boşqa gormonlar",
+   "id": "ch86-bos-qa-gormonlar"
+  },
+  {
+   "level": 2,
+   "title": "Qariş tezligi, zaiflik va umrni uzaytiriş",
+   "id": "ch86-qaris-tezligi-zaiflik-va-umrni-uzaytiris"
+  },
+  {
+   "level": 3,
+   "title": "Gompertz qonuni",
+   "id": "ch86-gompertz-qonuni"
+  },
+  {
+   "level": 3,
+   "title": "Zaiflik (frailty)",
+   "id": "ch86-zaiflik-frailty"
+  },
+  {
+   "level": 3,
+   "title": "Kaloriyani çeklaş va genetika",
+   "id": "ch86-kaloriyani-c-eklas-va-genetika"
+  },
+  {
+   "level": 2,
+   "title": "Bir misolda butun bölim",
+   "id": "ch86-bir-misolda-butun-bo-lim"
+  }
+ ],
+ "objectives": [
+  "Qariş (senessensiya) ta’rifini berib, birlamçi va ikkilamçi qarişni, biologik va xronologik yoşni farqlaş",
+  "Qarişning evolyutsion nazariyalarini (mutatsiyalar töplaniş, antagonistik pleyotropiya, \"bir martalik soma\") tuşuntiriş",
+  "Hujayra va molekula darajasidagi mexanizmlarni — faol kislorod turlari, glikatsiya, mitoxondrial DNK, ta’mir yetişmovçiligi, autofagiya va telomeralarni izohlaş",
+  "Tana tarkibi, muşak, suyak, böğim va teridagi yoşga boğliq özgarişlarni tavsiflaş",
+  "Nerv tizimi va sezgilar, yurak-qon tomir, öpka, buyrak va oşqozon-içak tizimining qarişini soliştiriş",
+  "Qarişdagi gormonal özgarişlarni — menopauza, \"andropauza\", ÖG/IGF-1, DHEA, insulin va boşqalarni sanab beriş",
+  "Gompertz qonuni, zaiflik mezonlari, kaloriyani çeklaş va umr uzunligining genetik omillarini izohlaş"
+ ],
+ "blocks": {
+  "simple": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Qariş nima?",
+    "id": "ch86-qaris-nima",
+    "bid": "ch86-s0"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Qariş (senessensiya) — kattalikda kuçayib boradigan, omon qoliş ehtimolini kamaytiradigan özgarişlar.",
+      "depth": 0
+     },
+     {
+      "text": "Birlamçi — kasalliksiz içki özgariş; ikkilamçi — kasallik va muhit bilan birga.",
+      "depth": 0
+     },
+     {
+      "text": "Biologik yoş ≠ xronologik yoş; işonçli biomarker yöq.",
+      "depth": 0
+     },
+     {
+      "text": "Umr uzayişi (AQŞ erkaklari: 47,9 → 76,4 yil) asosan erta ölimlar kamaygani hisobiga; maksimal umr özgarmagan.",
+      "depth": 0
+     },
+     {
+      "text": "Evolyutsion nazariyalar: mutatsiyalar töplaniş (Medawar), antagonistik pleyotropiya (Williams), \"bir martalik soma\" (Kirkwood).",
+      "depth": 0
+     }
+    ],
+    "bid": "ch86-s1"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-01",
+    "bid": "ch86-s2"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Hujayrada nima buziladi?",
+    "id": "ch86-hujayrada-nima-buziladi",
+    "bid": "ch86-s3"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Asosiy ğoya: şikastlaniş > ta’mirlaş.",
+      "depth": 0
+     },
+     {
+      "text": "ROS: I va III komplekslar, O₂ ning < 1 % i; himoya — SOD, katalaza, glutation peroksidaza; Fenton → •OH.",
+      "depth": 0
+     },
+     {
+      "text": "Glikatsiya → AGE: gavhar xiralaşadi, kollagen qotadi.",
+      "depth": 0
+     },
+     {
+      "text": "Mitoxondrial DNK gistonsiz → şikast → ATP ↓.",
+      "depth": 0
+     },
+     {
+      "text": "Şaperonlar, proteasoma, autofagiya ↓ → lipofussin.",
+      "depth": 0
+     },
+     {
+      "text": "Telomeralar qisqaradi → Hayflick çegarasi; telomeraza — jinsiy va saraton hujayralarida.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch86-s4"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-02",
+    "bid": "ch86-s5"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-03",
+    "bid": "ch86-s6"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Muşak, suyak, teri",
+    "id": "ch86-mus-ak-suyak-teri",
+    "bid": "ch86-s7"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Böy: ayol ≈20, erkak ≈25 yoşdan qisqaradi; 70 yoşda 2,5–5 % past.",
+      "depth": 0
+     },
+     {
+      "text": "Yoğsiz massa ↓, visseral yoğ ↑, tanadagi suv ↓.",
+      "depth": 0
+     },
+     {
+      "text": "Sarkopeniya > 50 yoşda tezlaşadi; harakat birliklari kattalaşadi; kuç maşqi foydali.",
+      "depth": 0
+     },
+     {
+      "text": "Suyak ≈30 yoşdan yöqotiladi; menopauzadan keyin 5–10 yil tez; osteoporoz ≤ −2,5 SD.",
+      "depth": 0
+     },
+     {
+      "text": "Dermis ≈20 % yupqa; ter bezlari ↓.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch86-s8"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-04",
+    "bid": "ch86-s9"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nerv tizimi va sezgilar",
+    "id": "ch86-nerv-tizimi-va-sezgilar",
+    "bid": "ch86-s10"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Yuqori çastotalar ↓, presbiopiya, hid köp ↓.",
+      "depth": 0
+     },
+     {
+      "text": "Reaksiya vaqti ↑ (markazda işlaş sekin), muvozanat ↓ → yiqilişlar.",
+      "depth": 0
+     },
+     {
+      "text": "Bilim saqlanadi, yangi masala yeçiş ↓; örganiş sekin, lekin mumkin.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch86-s11"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Yurak, öpka, buyrak",
+    "id": "ch86-yurak-o-pka-buyrak",
+    "bid": "ch86-s12"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Arteriyalar qotadi: sistolik ↑, diastolik biroz ↓, puls bosimi keng; çap qorinça gipertrofiyasi.",
+      "depth": 0
+     },
+     {
+      "text": "Baroreflek ↓ → ortostatik gipotenziya; maşqda yurak urişi kamroq, zarb hajmi köproq oşadi.",
+      "depth": 0
+     },
+     {
+      "text": "FEV₁ ↓, PaO₂ biroz ↓, VO₂max ↓; maşq 90 yoşdan keyin ham foydali.",
+      "depth": 0
+     },
+     {
+      "text": "KFT: böylama tadqiqotda ⅓ kutilgançha, ⅓ tezroq, ⅓ tuşmaydi — pasayiş muqarrar emas.",
+      "depth": 0
+     },
+     {
+      "text": "Nokturiya; OIT deyarli normal.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch86-s13"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-05",
+    "bid": "ch86-s14"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Gormonlar",
+    "id": "ch86-gormonlar",
+    "bid": "ch86-s15"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Menopauza ≈50 yoş: estrogen ↓, FSG va LG ↑.",
+      "depth": 0
+     },
+     {
+      "text": "Erkakda testosteron asta ↓, LG köpinça oşmaydi.",
+      "depth": 0
+     },
+     {
+      "text": "ÖG/IGF-1 va DHEA ↓; kortizol, aldosteron saqlanadi; qalqonsimon bez 90 yoşgaça normal; PTG ↑; insulin rezistentligi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch86-s16"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-06",
+    "bid": "ch86-s17"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Qariş tezligi va zaiflik",
+    "id": "ch86-qaris-tezligi-va-zaiflik",
+    "bid": "ch86-s18"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "Gompertz: ölim darajasi eksponensial oşadi; log çiziq qiyaligi — qariş tezligi.",
+      "depth": 0
+     },
+     {
+      "text": "Fried: ≥ 3 / 5 mezon — zaiflik; > 65 yoşda 7 %, > 80 yoşda 20 %.",
+      "depth": 0
+     },
+     {
+      "text": "Kaloriyani çeklaş (McCay, 1935) va insulin/IGF-1 signalining kamayişi hayvonlarda umrni uzaytiradi.",
+      "depth": 0
+     },
+     {
+      "text": "\"Qarişga qarşi\" gormonlar va antioksidantlar samarasi isbotlanmagan.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch86-s19"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-07",
+    "bid": "ch86-s20"
+   }
+  ],
+  "full": [
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Kiriş",
+    "id": "ch86-kiris",
+    "bid": "ch86-o0"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bobongizning yoşlikdagi suratini bugungisi bilan soliştiring: böyi biroz pasaygan, soçi oqargan, yuzida ajin, yuriş sekinroq, gazetani endi qölini uzatib öqiydi. Lekin u hali ham nevaralarini taniydi, bozorga yayov boradi, eski voqealarni aniq gapirib beradi. Qariş — bir kunda böladigan hodisa emas, butun tana böylab sekin, har xil tezlikda ketadigan jarayon.",
+    "bid": "ch86-o1"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bu bölim boşqa bölimlardan farq qiladi: bu yerda bitta a’zo emas, butun organizmning vaqt öçişi bilan qanday özgarişini körib çiqamiz. Uç savolga javob beramiz: (1) qariş nima va u nega umuman mavjud; (2) hujayra içida nima buziladi; (3) har bir tizim yoş bilan qanday özgaradi va bu özgarişlarni sekinlataş mumkinmi.",
+    "bid": "ch86-o2"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Qariş nima?",
+    "id": "ch86-qaris-nima",
+    "bid": "ch86-o3"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ta’rif",
+    "id": "ch86-ta-rif",
+    "bid": "ch86-o4"
+   },
+   {
+    "type": "paragraph",
+    "text": "Fiziologiyada qariş (**senessensiya**) — kattalik davrida asta-sekin kuçayib boradigan özgarişlar yiğindisi; ular organizmni zaiflaştiradi va har yili omon qoliş ehtimolini kamaytiradi. Muhim söz — \"kattalik davrida\": bolaning ösişi ham özgariş, lekin u qariş emas.",
+    "bid": "ch86-o5"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ikki yoşni ajrataylik. **Xronologik yoş** — pasportdagi yil. **Biologik yoş** — tananing haqiqiy holati. Ikki 70 yoşli odamdan biri marafon yugurişi, ikkinçisi zinadan zörğa çiqişi mumkin. Afsuski, bitta odamning biologik yoşini işonçli ölçaydigan \"qariş biomarkeri\" hali topilmagan.",
+    "bid": "ch86-o6"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Birlamçi va ikkilamçi qariş",
+    "id": "ch86-birlamc-i-va-ikkilamc-i-qaris",
+    "bid": "ch86-o7"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Birlamçi qariş** — kasallik bölmaganda ham tananing öz içki özgarişlari. **Ikkilamçi qariş** — bu özgarişlarning muhit va kasalliklar bilan özaro ta’siri. Keksalikda köp uçraydigan kasalliklar: yurak koronar kasalligi, insult, saraton, 2-tip diabet, osteoartrit, osteoporoz, katarakta, Altsgeymer va Parkinson kasalliklari. Ba’zi olimlar \"normal\" va \"patologik\" qariş orasidagi çegara asosiy farq emas, balki şartli deb hisoblaydi: masalan, ateroskleroz deyarli hammada boşlanadi, faqat tezligi turliça.",
+    "bid": "ch86-o8"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kasalliksiz, soğlom keksada köp tizimlar kutilganidan ança yaxşi işlaydi. Şuning uçun şifokor uçun eng muhim qoida: keksa bemordagi belgini \"yoşi-da\" deb tuşuntirişga şoşilmaslik kerak — orqasida davolanadigan kasallik turgan bölişi mumkin.",
+    "bid": "ch86-o9"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Keksalar köpaymoqda",
+    "id": "ch86-keksalar-ko-paymoqda",
+    "bid": "ch86-o10"
+   },
+   {
+    "type": "paragraph",
+    "text": "AQŞ statistikasi yaxşi misol. Erkaklarning örtaça umr körişi 1900-yilda 47,9 yil bölgan, 2012-yilda esa 76,4 yil. 65 yoş va undan kattalar ulusi 1900-yilda 4 %, 2000-yilda 12,4 % ga yetgan. 80 yoşdan oşganlarning 70,5 % i — ayollar.",
+    "bid": "ch86-o11"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** 76,4 − 47,9 = 28,5 yil — bir asrda erkaklar umri deyarli 30 yilga uzaygan. Lekin bu \"odamlar sekinroq qariydigan bölib qoldi\" degani emas. Umr uzayişi asosan erta ölimlar — bolalar infeksiyalari, tuğruq asoratlari, yuqumli kasalliklar — kamaygani hisobiga bölgan; eng uzoq umr (maksimal umr) deyarli özgarmagan. Aholining \"qarişiga\" esa umr uzayişidan ham köproq tuğilişning kamayişi sabab bölgan: yoş avlod kam bölsa, keksalar ulusi oşadi.",
+    "bid": "ch86-o12"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-01",
+    "bid": "ch86-o13"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Nega biz qariymiz? Evolyutsion javob",
+    "id": "ch86-nega-biz-qariymiz-evolyutsion-javob",
+    "bid": "ch86-o14"
+   },
+   {
+    "type": "paragraph",
+    "text": "Qariş tana içiga \"yozib qöyilgan\" dastur emas. U tabiiy tanlov \"körmaydigan\" joyda paydo böladi. Tabiatda hayvonlarning köpçiligi qarişgaça yaşamaydi — yirtqiç, oçlik, sovuq ularni ertaroq öldiradi. Şuning uçun keç yoşda zarar beradigan genlar avlodga bemalol ötib ketaveradi. Bu fikrni uç nazariya rivojlantirgan:",
+    "bid": "ch86-o15"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Nazariya",
+     "Muallif, yil",
+     "Asosiy fikr"
+    ],
+    "rows": [
+     [
+      "Mutatsiyalar töplaniş",
+      "Medawar, 1952",
+      "Faqat keç yoşda ta’sir qiladigan zararli genlar tanlovdan çetda qolib, avloddan avlodga töplanadi"
+     ],
+     [
+      "Antagonistik pleyotropiya",
+      "Williams, 1957",
+      "Bitta gen yoşlikda foyda (masalan, köpayişga) beradi, keksalikda esa zarar keltiradi"
+     ],
+     [
+      "\"Bir martalik soma\"",
+      "Kirkwood, 1977",
+      "Energiya köpayiş va tanani ta’mirlaş orasida taqsimlanadi; tana \"bir martalik\" bölgani uçun uni mukammal ta’mirlaşga energiya sarflanmaydi"
+     ]
+    ],
+    "bid": "ch86-o16"
+   },
+   {
+    "type": "paragraph",
+    "text": "Oddiy öxşatiş: zavod mahsulotni kafolat muddatiga möljallab yasaydi — undan ança uzoq çidaydigan detalga pul sarflaş foydasiz. Tana uçun \"kafolat muddati\" — köpayiş yoşi.",
+    "bid": "ch86-o17"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Hujayra va molekulalar darajasida",
+    "id": "ch86-hujayra-va-molekulalar-darajasida",
+    "bid": "ch86-o18"
+   },
+   {
+    "type": "paragraph",
+    "text": "Barça mexanizmlarning umumiy ğoyasi bitta: **şikastlaniş bilan ta’mirlaş orasidagi uzoq muddatli nomutanosiblik**. Har kuni hujayrada kiçik-kiçik \"buzilişlar\" böladi; yoşlikda ta’mir ularga ulguradi, yillar ötgan sari şikast ta’mirdan ozgina oşib ketadi — va bu ozgina farq önlab yil davomida töplanadi.",
+    "bid": "ch86-o19"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Faol kislorod turlari (ROS)",
+    "id": "ch86-faol-kislorod-turlari-ros",
+    "bid": "ch86-o20"
+   },
+   {
+    "type": "paragraph",
+    "text": "Faol kislorod turlariga **superoksid (O₂•⁻)**, **vodorod peroksid (H₂O₂)** va **gidroksil radikal (•OH)** kiradi; NO ham erkin radikal. Asosiy manba — mitoxondriyaning elektron taşiş zanjiri, ayniqsa **I va III komplekslar**: ular elektronni ba’zan \"tasodifan\" töğridan töğri kislorodga berib yuboradi. Işlatilgan O₂ ning 1 % idan kamroği ROS ga aylanadi, lekin hayot davomida bu ulkan miqdor.",
+    "bid": "ch86-o21"
+   },
+   {
+    "type": "paragraph",
+    "text": "Himoya asosan fermentlar orqali: **superoksiddismutaza (SOD)** O₂•⁻ ni H₂O₂ ga aylantiradi, **katalaza** va **glutation peroksidaza** H₂O₂ ni suvgaça parçalaydi. Agar H₂O₂ temir (Fe²⁺) bilan uçraşsa (**Fenton reaksiyasi**), eng faol va eng xavfli •OH hosil böladi — u lipidlar, oqsillar va DNK ni oksidlaydi. C va E vitaminlari himoyada kiçik rol öynaydi; asosiy \"öt öçiruvçilar\" — fermentlar.",
+    "bid": "ch86-o22"
+   },
+   {
+    "type": "paragraph",
+    "text": "ROS faqat zararli emas. Fagotsitlar NADPH-oksidaza va miyeloperoksidaza yordamida ROS hosil qilib mikroblarni öldiradi; qalqonsimon bezda tireoperoksidaza yodni oksidlaydi. Ya’ni ROS — öt kabi: oçoqda foydali, uyga tarqalsa xavfli.",
+    "bid": "ch86-o23"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nazariyaning zaif tomoni ham bor: antioksidant fermentlari genetik oşirilgan yoki kamaytirilgan siçqonlarda umr uzunligi kutilgançha özgarmagan. Demak, oksidlovçi stress qarişning yagona sababi emas.",
+    "bid": "ch86-o24"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Glikatsiya",
+    "id": "ch86-glikatsiya",
+    "bid": "ch86-o25"
+   },
+   {
+    "type": "paragraph",
+    "text": "Glyukoza fermentsiz, özidan özi oqsildagi lizin aminokislotasiga birikadi. Avval beqaror birikma, keyin Amadori mahsuloti, oxiri **glikatsiyaning oxirgi mahsulotlari (AGE)** hosil böladi; ular oqsil zanjirlarini bir-biriga \"tikib\" qöyadi. Bu ayniqsa uzoq yaşaydigan oqsillar uçun muhim: köz gavhari oqsillari xiralaşadi, kollagen qotadi, tomirlar elastikligini yöqotadi. Diabetda qon glyukozasi yuqori bölgani uçun glikatsiya tezlaşadi — glikirlangan gemoglobin (HbA1c) aynan şu jarayonning körsatkiçi.",
+    "bid": "ch86-o26"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Mitoxondriya va DNK",
+    "id": "ch86-mitoxondriya-va-dnk",
+    "bid": "ch86-o27"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mitoxondrial DNK ni yadro DNK si kabi gistonlar öramaydi va u ROS manbasining yonginasida yotadi. Şuning uçun unda şikast yoş bilan köp töplanadi, mitoxondriya kamroq ATP beradi (**mitoxondrial nazariya**). Yadro DNK sida ham radiatsiya, kimyoviy moddalar va ROS tufayli **somatik mutatsiyalar** töplanadi, lekin ularning özi qarişga yetarli sabab ekanligi isbotlanmagan.",
+    "bid": "ch86-o28"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Ta’mir va \"uy tozalaş\" susayadi",
+    "id": "ch86-ta-mir-va-uy-tozalas-susayadi",
+    "bid": "ch86-o29"
+   },
+   {
+    "type": "list",
+    "ordered": false,
+    "items": [
+     {
+      "text": "**DNK ta’miri** yoş bilan pasayadi, ayniqsa özak hujayralarda.",
+      "depth": 0
+     },
+     {
+      "text": "**Oqsil gomeostazi** buziladi: oqsillar deamidlanadi, ratsemizatsiyaga uçraydi; ularni töğri buklovçi **şaperonlar** kamayadi, eskirgan oqsillarni parçalovçi **proteasoma** sustlaşadi. Natijada notöğri buklangan oqsillar yopişib qoladi; mayda oligomerlar yirik fibrillalardan ham zaharliroq (Altsgeymer kasalligida şunday).",
+      "depth": 0
+     },
+     {
+      "text": "**Autofagiya** — hujayraning öz eskirgan qismlarini lizosomada \"qayta işlaşi\". Uning uç turi bor: makroautofagiya (autofagosoma orqali), mikroautofagiya va şaperon vositasidagi autofagiya. Yoş bilan lizosoma işi susayadi va hujayrada sariq-jigarrang \"çiqindi\" pigment — **lipofussin** töplanadi.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch86-o30"
+   },
+   {
+    "type": "paragraph",
+    "text": "Öxşatiş: yoşlikda uyda har kuni tozalaş böladi; qarilikda tozalovçi kamroq keladi, axlat esa avvalgidek çiqadi — oxiri burçaklarda çang töplanadi.",
+    "bid": "ch86-o31"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Telomeralar va Hayflick çegarasi",
+    "id": "ch86-telomeralar-va-hayflick-c-egarasi",
+    "bid": "ch86-o32"
+   },
+   {
+    "type": "paragraph",
+    "text": "1961-yilda Hayflick odam fibroblastlari laboratoriyada çeksiz emas, faqat ma’lum marta böliniş mumkinligini körsatdi — **Hayflick çegarasi**. Keyinroq sababi topildi: xromosoma uçlaridagi **telomeralar** har bölinişda qisqaradi; ular juda qisqarganda hujayra bölinişdan töxtaydi. Jinsiy hujayralar va saraton hujayralarida telomerlarni uzaytiruvçi **telomeraza** fermenti bor — şuning uçun ular \"çegarani\" bilmaydi. Bu kaşfiyot uçun 2009-yilda Blackburn, Greider va Szostak Nobel mukofotini olgan.",
+    "bid": "ch86-o33"
+   },
+   {
+    "type": "paragraph",
+    "text": "Klinik ahamiyati: yoş bilan T-limfotsitlarning telomeralari qisqaradi, ular kamroq köpaya oladi va **immun javob zaiflaşadi** — keksalar infeksiyalarga oğirroq çalinişining bir sababi şu.",
+    "bid": "ch86-o34"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-02",
+    "bid": "ch86-o35"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-03",
+    "bid": "ch86-o36"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Hujayra ölimi",
+    "id": "ch86-hujayra-o-limi",
+    "bid": "ch86-o37"
+   },
+   {
+    "type": "paragraph",
+    "text": "Hujayra ikki yöl bilan nobud böladi. **Nekroz** — \"baxtsiz hodisa\": hujayra şişib yoriladi va yalliğlaniş çaqiradi. **Apoptoz** — genlar boşqaradigan, ATP talab qiladigan \"rejalaştirilgan ketiş\": hujayra kiçrayib bölaklarga ajraladi va yalliğlanişsiz yutiladi; u taşqi (Fas retseptori), mitoxondrial (sitoxrom c) va DNK şikasti (p53) yöllari bilan işga tuşadi.",
+    "bid": "ch86-o38"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Tana tarkibi, muşak va suyak",
+    "id": "ch86-tana-tarkibi-mus-ak-va-suyak",
+    "bid": "ch86-o39"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Böy va tana tarkibi",
+    "id": "ch86-bo-y-va-tana-tarkibi",
+    "bid": "ch86-o40"
+   },
+   {
+    "type": "paragraph",
+    "text": "Böy ayollarda 16–17, erkaklarda 18–19 yoşda eng yuqori nuqtaga yetadi. Ayollarda ≈20, erkaklarda ≈25 yoşdan böy juda sekin qisqara boşlaydi: umurtqalararo disklar siqiladi, umurtqa suyagi yöqotiladi. 70 yoşga kelib böy 2,5–5 % ga kamaygan böladi.",
+    "bid": "ch86-o41"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** Yoşligida böyi 170 sm bölgan ayol 70 yoşda qança past böladi? 170 × 0,025 ≈ 4 sm, 170 × 0,05 = 8,5 sm. Demak, böyi taxminan 162–166 sm. Agar pasayiş bundan köp va tez bölsa (masalan, bir neça yilda), şifokor umurtqaning kompression sinişlarini — osteoporoz belgisini — qidiradi.",
+    "bid": "ch86-o42"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yoğsiz massa (asosan muşak) kamayadi, yoğ esa köpayadi va qorin içiga — **visseral** sohaga köçadi; yuz va qöl-oyoqlardagi yoğ kamayadi. Visseral yoğ adipokinlar ajratib, tanada surunkali \"sust yalliğlaniş\"ni kuçaytiradi.",
+    "bid": "ch86-o43"
+   },
+   {
+    "type": "paragraph",
+    "text": "Tanadagi suv ulusi ham kamayadi, çunki suv asosan muşakda saqlanadi. Taxminiy umumiy suv / vazn nisbati: yoş erkak 0,6, yoş ayol 0,5, keksa erkak 0,5, keksa ayol 0,45.",
+    "bid": "ch86-o44"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** 70 kg li yoş erkakda umumiy suv ≈0,6 × 70 = 42 l, xuddi şu vazndagi keksa erkakda ≈0,5 × 70 = 35 l. Suvda eriydigan dori bir xil dozada berilsa, keksada u 7 l kamroq suvga tarqaladi — qondagi konsentratsiyasi ≈20 % yuqoriroq böladi. Yoğda eriydigan dori esa köpaygan yoğ töqimasida uzoqroq \"yaşirinib\" turadi.",
+    "bid": "ch86-o45"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Keksalarda dori dozasi.** Keksa organizmda dori boşqaça taqsimlanadi va boşqaça çiqariladi: suv kam, yoğ köp; jigar massasi va qon oqimi, ba’zi dorilarning jigar klirensi kamayadi; buyrak orqali çiqariş ham köpinça susaygan. Natijada \"kattalar dozasi\" keksada ortiqça bölib qolişi mumkin. Şuning uçun qoida: kiçik dozadan boşlaş va sekin oşiriş.",
+    "bid": "ch86-o46"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Muşak: sarkopeniya",
+    "id": "ch86-mus-ak-sarkopeniya",
+    "bid": "ch86-o47"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yoş bilan muşak massasi va kuçining kamayişi — **sarkopeniya**; u 50 yoşdan keyin tezlaşadi. Muşak tolalarining asosan soni, qisman hajmi kamayadi. Sababning bir qismi nervda: II tip (tez) tolalarni boşqaradigan motoneyronlar nobud böladi; \"yetim\" qolgan tolalarni qöşni aksonlar şoxlab qayta innervatsiya qiladi. Natijada har bir harakat birligi kattalaşadi — bitta motoneyron endi köproq tolani boşqaradi. Bu xuddi yozuvçining ingiçka qalami yöğon flomasterga almaştirilganiga öxşaydi: kuç bor, lekin mayda harakatlar (tugma qadaş, igna ötkaziş) nozikligi pasayadi.",
+    "bid": "ch86-o48"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yaxşi xabar: kuç maşqlari keksalikda ham muşak massasi va kuçini oşiradi.",
+    "bid": "ch86-o49"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Suyak va böğimlar",
+    "id": "ch86-suyak-va-bo-g-imlar",
+    "bid": "ch86-o50"
+   },
+   {
+    "type": "paragraph",
+    "text": "Taxminan 30 yoşdan suyak rezorbsiyasi (söriliş) suyak hosil bölişidan biroz oşib ketadi. Sabablari: ROS, IGF-1 ning kamayişi, PTG ning kötarilişi. Ayollarda menopauzadan keyingi 5–10 yil — eng tez yöqotiş davri, çunki estradiol keskin tuşadi. Erkaklarda bu jarayon yumşoqroq: suyak massasi boşidan kattaroq, testosteron esa sekin kamayadi. Jahon soğliqni saqlaş taşkiloti mezoni böyiça **osteoporoz** — suyak ziçligi yoş kattalar örtaçasidan 2,5 standart oğiş (SD) va undan köp past bölgan holat.",
+    "bid": "ch86-o51"
+   },
+   {
+    "type": "paragraph",
+    "text": "Böğim toğayi yupqalaşadi, undagi suv va proteoglikanlar kamayadi, kollagen tolalari orasida köndalang \"köpriklar\" köpayadi — toğay qattiqlaşib, yuklamaga çidamsiz böladi. Bu **osteoartrit**ga zamin yaratadi.",
+    "bid": "ch86-o52"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Osteoporoz va son suyagi siniği.** Osteoporoz asosan menopauzadan keyingi ayollar kasalligi; boşqa xavf omillari — gipertireoz, giperparatireoz, kam kalsiy, alkogol, çekiş, harakatsizlik. Keksalarda sut va quyoş yetişmasa D vitamini kamayadi, ikkilamçi giperparatireoz suyak yöqotişni tezlaştiradi. Eng xavfli asorat — son suyagi siniği: undan keyin bir yil içida ayollarning 20 % gaçasi vafot etadi. Oldini oliş — kalsiy, D vitamini va vazn kötaruvçi maşqlar.",
+    "bid": "ch86-o53"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-04",
+    "bid": "ch86-o54"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Teri",
+    "id": "ch86-teri",
+    "bid": "ch86-o55"
+   },
+   {
+    "type": "paragraph",
+    "text": "Teri içkaridan ham, taşqaridan ham qariydi. Içki qarişda epidermis biroz yupqalaşadi, keratinotsitlar sekinroq yangilanadi, pigment hujayralari (melanotsitlar) va immun Langerhans hujayralari kamayadi. Dermis ≈20 % yupqalaşadi, undagi kollagen va elastin kamayadi — teri böş va oson burmalanadigan böladi. Quyoşning ultrabinafşa nurlari bilan bölgan \"fotoqariş\" esa çuqur ajinlarni beradi — şuning uçun yuz va qöl orqasi kiyim ostidagi teridan ança \"qariroq\" körinadi. Ter va yoğ bezlari kamayadi, soçlar oqaradi, tirnoqlar sekin ösadi.",
+    "bid": "ch86-o56"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ter bezlari kamaygani va issiqlik hosil qiladigan muşak kamaygani uçun keksalar issiqqa ham, sovuqqa ham yomonroq moslaşadi.",
+    "bid": "ch86-o57"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Nerv tizimi va sezgilar",
+    "id": "ch86-nerv-tizimi-va-sezgilar",
+    "bid": "ch86-o58"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kasallik bölmasa, nerv tizimidagi özgarişlar odatda kutilganidan kamroq.",
+    "bid": "ch86-o59"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Sezgilar.** Teginiş, vibratsiya, ikki nuqtani ajrataş, propriosepsiya (böğim holatini seziş) va vestibulyar seziş pasayadi; harorat sezişi ham susayadi. Eşitişda avval **yuqori çastotali tovuşlar** yöqoladi (Korti a’zosining tukli hujayralari nobud böladi): keksa odam tinç xonada yaxşi eşitadi, lekin şovqinli töyda suhbatni ajrata olmaydi. Közda **presbiopiya** rivojlanadi — gavhar qattiqlaşib, yaqindagi narsaga moslaşiş (akkomodatsiya) yöqoladi; kolbaçalar kamayadi, qoraçiq javobi va qoronğiga moslaşiş susayadi. Ta’m biroz, hid esa köp pasayadi — ovqat \"ta’msiz\" tuyuladi, keksalar köproq tuz va şakar qöşa boşlaydi.",
+    "bid": "ch86-o60"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** 30 yoşli odam közining yaqin nuqtasi ≈10 sm: kitobni burni ostida ham öqiy oladi. 40-yillarning örtasiga kelib yaqin nuqta qöl uzunligidan uzoqlaşadi — telefonni qöl çözib uzatsa ham harflar xira. Bu kasallik emas, gavharning qarişi; yaqin uçun közoynak (qavariq linza) muammoni hal qiladi.",
+    "bid": "ch86-o61"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Harakat.** Reaksiya vaqti uzayadi; buning asosiy sababi — nerv böylab ötkaziş emas, markazda axborotni qayta işlaşning sekinlaşişi. Muvozanat buziladi, yuriş sekinlaşadi, qadamlar qisqaradi — **yiqilişlar** köpayadi, osteoporoz bilan birga bu sinişlar xavfini oşiradi.",
+    "bid": "ch86-o62"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Kognitiv funksiyalar.** Töplangan bilimni işlatiş va tuşunçalar xotirasi saqlanadi; yangi, notaniş masalani yeçiş qobiliyati pasayadi. Ba’zi xotira turlari (\"kalitni qayerga qöydim?\") susayadi. Örganiş sekinroq, lekin keksalikda ham mumkin.",
+    "bid": "ch86-o63"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Demensiya — normal qariş emas.** Yoşga boğliq yengil \"unutuvçanlik\" bilan Altsgeymer kasalligini adaştirmaslik kerak. Altsgeymer kasalligida avval yaqinda bölgan voqealar xotirasi yöqoladi, keyin umumiy kognitiv buziliş, keyinroq odam parvarişga muhtoj bölib qoladi. Miyada hujayra içida giperfosforillangan tau oqsili çigallari va hujayradan taşqarida β-amiloid pilakçalari töplanadi, miya atrofiyaga uçraydi. Soğlom keksa esa kalitni qayerga qöyganini unutişi mumkin, lekin kalit nima uçun kerakligini unutmaydi.",
+    "bid": "ch86-o64"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Yurak, öpka, buyrak va hazm tizimi",
+    "id": "ch86-yurak-o-pka-buyrak-va-hazm-tizimi",
+    "bid": "ch86-o65"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Yurak-qon tomir tizimi",
+    "id": "ch86-yurak-qon-tomir-tizimi",
+    "bid": "ch86-o66"
+   },
+   {
+    "type": "paragraph",
+    "text": "Arteriyalar devorida kollagen köpayadi va köndalang tikiladi, elastin buziladi — tomirlar qotadi, diametri esa biroz kattalaşadi. Qattiq \"rezina şlang\" yurak urganda kengayib zarbani yumşata olmaydi. Natijada: **sistolik bosim kötariladi**, **diastolik bosim biroz tuşadi**, **puls bosimi kengayadi**; bir xil zarb hajmi keksada kattaroq puls bosimi beradi. Puls tölqini qattiq devorda tezroq yuradi.",
+    "bid": "ch86-o67"
+   },
+   {
+    "type": "paragraph",
+    "text": "Yurakning keyingi yuklamasi (afterload) oşadi — çap qorinça **gipertrofiyaga** uçraydi: hujayralar soni emas, har bir miotsitning hajmi kattalaşadi. Qalin va qattiq qorinça diastolada sekinroq böşaşadi, şuning uçun **erta diastolik töliş kamayadi**; bu kamçilikni **bölmalar qisqarişi** köproq qon itarib töldiradi. Şuning uçun keksada bölmalar fibrillyatsiyasi (bölma qisqarişi yöqolişi) yurak işini sezilarli yomonlaştiradi.",
+    "bid": "ch86-o68"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Baroretseptor refleksi** susayadi: odam yotgan joyidan tez tursa, qon oyoqlarga tuşadi, lekin refleks yurakni tezlaştirib, tomirlarni toraytirişga keçikadi — boş aylanadi.",
+    "bid": "ch86-o69"
+   },
+   {
+    "type": "paragraph",
+    "text": "Jismoniy maşqda keksa yurak boşqaça moslaşadi: β-adrenergik javob susaygani uçun **yurak urişi kamroq oşadi**, uning örnini Frank–Starling mexanizmi bilan **zarb hajmi köproq oşib** qoplaydi. Maksimal otiş fraksiyasi pasayadi.",
+    "bid": "ch86-o70"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Ortostatik gipotenziya.** Keksa odam keçasi hojatxonaga borişga töşakdan tez turdi va boşi aylanib yiqildi. Sabab — baroreflek sustligi (köpinça dorilar, suvsizlaniş ham qöşiladi). Tavsiya: avval bir daqiqa ötirib turiş, keyin sekin turiş; qon bosimini yotgan va turgan holatda ölçab soliştiriş.",
+    "bid": "ch86-o71"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Öpka",
+    "id": "ch86-o-pka",
+    "bid": "ch86-o72"
+   },
+   {
+    "type": "paragraph",
+    "text": "Nafas muşaklari kuçsizlanadi, öpka hajmlari va FEV₁ kamayadi. Elastin buzilgani uçun kiçik nafas yöllari nafas çiqarişda erta yopiladi — ba’zi alveolalar ventilyatsiyasiz qoladi, ventilyatsiya-perfuziya (V/Q) nomuvofiqligi paydo böladi va tinç holatdagi PaO₂ yoşlarnikidan biroz past böladi. Diffuziya siğimi (DLCO) ham kamayadi. Lekin soğlom keksada nafas yetişmovçiligi bölmaydi.",
+    "bid": "ch86-o73"
+   },
+   {
+    "type": "paragraph",
+    "text": "Maksimal kislorod iste’moli (**VO₂max**) maşq qiladiganlarda ham yoş bilan pasayadi, maşq qilmaydiganlarda esa tezroq. Muhimi: maşqqa javob 90 yoşdan keyin ham saqlanadi — hiç qaçon \"keç\" emas.",
+    "bid": "ch86-o74"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Buyrak va siydik yöllari",
+    "id": "ch86-buyrak-va-siydik-yo-llari",
+    "bid": "ch86-o75"
+   },
+   {
+    "type": "paragraph",
+    "text": "Buyrak qon oqimi, renin va angiotenzin II kamayadi. Koptokçalar filtratsiyasi tezligi (KFT) haqida ikki xil tadqiqot ikki xil javob bergan. **Kesma tadqiqotlarda** (bir vaqtda turli yoşdagi odamlarni soliştiriş) KFT 30 yoşdan çiziqli tuşgan. Bir xil odamlarni yillar davomida kuzatgan **Baltimor böylama tadqiqoti**da esa uçdan bir qismida KFT kutilgançha, uçdan bir qismida tezroq tuşgan, qolgan uçdan bir qismida umuman tuşmagan. Xulosa: KFT pasayişi muqarrar emas.",
+    "bid": "ch86-o76"
+   },
+   {
+    "type": "paragraph",
+    "text": "Kesma tadqiqot nega adaşadi? Unda bugungi 80 yoşlilar bugungi 30 yoşlilar bilan soliştiriladi — ular boşqa davrda ösgan, boşqa ovqat yegan (kogorta ta’siri), kasal tengdoşlari esa allaqaçon vafot etgan (tanlab ölim). Böylama tadqiqot aniqroq, lekin qimmat va uzoq, qatnaşçilar esa yillar davomida çiqib ketadi.",
+    "bid": "ch86-o77"
+   },
+   {
+    "type": "paragraph",
+    "text": "Buyrakning Na⁺ ga moslaşişi, siydikni konsentrlaş va suyultiriş, K⁺, fosfat va kislota çiqariş qobiliyati susayadi — keksa odam suvsizlanişga ham, ortiqça suyuqlikka ham yomonroq çidaydi. Siydik pufagining hajmi va çöziluvçanligi kamayadi, detruzor muşagining ixtiyorsiz qisqarişlari köpayadi: şoşilinç siyiş, tunda siyiş (**nokturiya**) va qoldiq siydik paydo böladi.",
+    "bid": "ch86-o78"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Oşqozon-içak tizimi",
+    "id": "ch86-os-qozon-ic-ak-tizimi",
+    "bid": "ch86-o79"
+   },
+   {
+    "type": "paragraph",
+    "text": "Soğlom keksada hazm tizimi deyarli normal işlaydi. Oşqozon kislotasi kamayişi qarişning özidan emas, *H. pylori* infeksiyasidan keladi. Çaynaş, yutiş va anal sfinkterning uşlab turişi biroz susayadi. Jigar massasi va qon oqimi kamayadi, ayrim dorilar sekinroq parçalanadi, jigarning tiklaniş qobiliyati pasayadi.",
+    "bid": "ch86-o80"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-05",
+    "bid": "ch86-o81"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Gormonlar va qariş",
+    "id": "ch86-gormonlar-va-qaris",
+    "bid": "ch86-o82"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Menopauza",
+    "id": "ch86-menopauza",
+    "bid": "ch86-o83"
+   },
+   {
+    "type": "paragraph",
+    "text": "Ayollarda taxminan 50 yoşda (AQŞda örtaça ≈51,5 yoşda) **menopauza** — hayzning butunlay töxtaşi boşlanadi. Sababi tuxumdonda: baloğatdagi ≈300 000 ootsitning deyarli hammasi atreziya bilan yöqolgan, follikulalar tugagan. Follikulalar kamayişi FSG ning kötarilişi bilan oldinroq — taxminan 35 yoşdan sezila boşlaydi (ingibin kamayadi). Menopauzada estradiol < 30 pg/ml, progesteron < 1 ng/ml gaça tuşadi.",
+    "bid": "ch86-o84"
+   },
+   {
+    "type": "paragraph",
+    "text": "Mantiq oddiy: tuxumdon gormonlari gipofizni manfiy teskari aloqa bilan \"tormozlab\" turardi. Tormoz yöqoldi — **FSG va LG keskin oşadi**, hatto hayz sikli örtasidagi çöqqidan ham yuqori böladi. Gipofiz soğlom, GnRG ga javob beradi; \"jim\" bölgan a’zo — tuxumdonning özi.",
+    "bid": "ch86-o85"
+   },
+   {
+    "type": "paragraph",
+    "text": "Natijalari: \"issiq tölqinlar\" (vazomotor beqarorlik), tungi terlaş, kayfiyat va uyqu buzilişi, qisqa muddatli xotira susayişi, qin epiteliysi atrofiyasi; uzoq muddatda — suyak yöqotiş tezlaşişi (yuqorida aytilgan 5–10 yil) va yurak-qon tomir kasalliklari xavfi oşişi.",
+    "bid": "ch86-o86"
+   },
+   {
+    "type": "paragraph",
+    "boxed": true,
+    "text": "🩺 **Gormon örnini bosuvçi terapiya.** Estrogen (baçadon saqlangan bölsa — endometriyni himoya qiliş uçun progestin bilan birga) menopauza belgilari va osteoporozga samarali. Lekin qon ketiş, endometriy va sut bezi saratoni xavfi tufayli ayollar uni köpinça uzoq qabul qilmaydi; yurak-qon tomirga mumkin bölgan zarari esa keç aniqlangan. Şuning uçun bu davo har bir bemorda foyda va xavfni taroziga qöyib tanlanadi.",
+    "bid": "ch86-o87"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "\"Andropauza\"",
+    "id": "ch86-andropauza",
+    "bid": "ch86-o88"
+   },
+   {
+    "type": "paragraph",
+    "text": "Erkaklarda keskin \"töxtaş\" yöq — testosteron yillar davomida asta-sekin kamayadi. Bunda suyak hosil bölişi, muşak massasi, yuz tuklari, iştaha va libido pasayadi, gematokrit tuşadi. Qiziği, LG köpinça kötarilmaydi — demak, sabab faqat moyakda emas, gipotalamus–gipofiz işida ham. Spermatozoid hosil bölişi ham kamayadi: 20 yoşda ≈6,5 mln/g moyak/kun bölsa, 50–90 yoşda ≈3,8 mln/g/kun; normal şakldagi va harakatçan spermatozoidlar ulusi kamayadi. Lekin köp erkaklar keksalikda ham farzand köra oladi — bu ayol menopauzasidan asosiy farq.",
+    "bid": "ch86-o89"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Boşqa gormonlar",
+    "id": "ch86-bos-qa-gormonlar",
+    "bid": "ch86-o90"
+   },
+   {
+    "type": "table",
+    "header": [
+     "Gormon yoki körsatkiç",
+     "Yoş bilan",
+     "Izoh"
+    ],
+    "rows": [
+     [
+      "ÖG va IGF-1",
+      "köp ↓",
+      "Muşak va suyak yöqotişiga hissa qöşadi"
+     ],
+     [
+      "DHEA",
+      "keskin ↓",
+      "Buyrak usti bezining androgeni"
+     ],
+     [
+      "Kortizol, aldosteron",
+      "saqlanadi",
+      "Ajraliş yoşlardagidek"
+     ],
+     [
+      "Qalqonsimon bez",
+      "90 yoşgaça normal",
+      "100 yoşlilarda TTG va erkin T₃ kamayadi"
+     ],
+     [
+      "PTG",
+      "↑",
+      "Suyak rezorbsiyasini kuçaytiradi"
+     ],
+     [
+      "Insulin",
+      "rezistentlik + sekretsiya biroz ↓",
+      "Glyukoza tolerantligi pasayadi"
+     ],
+     [
+      "Bazal metabolizm",
+      "↓",
+      "Yoğsiz massa kamaygani uçun; 1 kg yoğsiz massaga hisoblansa özgarmaydi"
+     ]
+    ],
+    "bid": "ch86-o91"
+   },
+   {
+    "type": "paragraph",
+    "text": "Insulin rezistentligining asosiy sababi qarişning özi emas, köpaygan yoğ va kam harakat. Şuning uçun faol, ozğin keksada glyukoza tolerantligi ançagina saqlanadi.",
+    "bid": "ch86-o92"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-06",
+    "bid": "ch86-o93"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Qariş tezligi, zaiflik va umrni uzaytiriş",
+    "id": "ch86-qaris-tezligi-zaiflik-va-umrni-uzaytiris",
+    "bid": "ch86-o94"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Gompertz qonuni",
+    "id": "ch86-gompertz-qonuni",
+    "bid": "ch86-o95"
+   },
+   {
+    "type": "paragraph",
+    "text": "1825-yilda Gompertz yetuklikdan keyin yoşga xos ölim darajasi eksponensial ravişda oşişini körsatgan: har bir neça yilda ölim xavfi ma’lum marta köpayadi. Agar ölim darajasini logarifmik şkalada çizsak, egri çiziq töğri çiziqqa aylanadi. Bu çiziqning **qiyaligi** — populyatsiyaning qariş tezligi: qiyalik qança tik bölsa, xavf şunça tez oşadi.",
+    "bid": "ch86-o96"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Zaiflik (frailty)",
+    "id": "ch86-zaiflik-frailty",
+    "bid": "ch86-o97"
+   },
+   {
+    "type": "paragraph",
+    "text": "Keksa bemorning \"qança zaif\"ligini baholaş uçun **Fried mezonlari** işlatiladi:",
+    "bid": "ch86-o98"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "Beixtiyor vazn yöqotiş (yiliga 4 kg).",
+      "depth": 0
+     },
+     {
+      "text": "Holsizlik, tez çarçaş.",
+      "depth": 0
+     },
+     {
+      "text": "Qöl kuçining pasayişi.",
+      "depth": 0
+     },
+     {
+      "text": "Sekin yuriş.",
+      "depth": 0
+     },
+     {
+      "text": "Kam jismoniy faollik.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch86-o99"
+   },
+   {
+    "type": "paragraph",
+    "text": "Beştadan **kamida uçtasi** bölsa — zaiflik. 65 yoşdan oşganlarning ≈7 % i, 80 yoşdan oşganlarning ≈20 % i zaif. Zaiflik nogironlik bilan bir xil emas: nogiron odam (masalan, oyoği yöq) zaif bölmasligi, zaif odam esa nogiron bölmasligi mumkin. Zaif odamning tana \"zaxirasi\" kam — oddiy gripp, yiqiliş yoki operatsiya uni tezda yotib qoldiradi.",
+    "bid": "ch86-o100"
+   },
+   {
+    "type": "paragraph",
+    "text": "**Misol.** 82 yoşli erkak: sönggi yilda beixtiyor 5 kg ozgan, \"tez çarçayman\" deydi, qöl dinamometri kuçi pasaygan, yuriş tezligi me’yorda, har kuni bozorga borib keladi. Mezonlar: vazn (+), holsizlik (+), qöl kuçi (+), yuriş (−), faollik (−) = 3 ta → zaiflik. Şifokor vazn yöqotişning sababini (masalan, ösma, depressiya, tiş muammosi) qidiradi va oqsilga boy ovqat hamda kuç maşqlarini tavsiya qiladi.",
+    "bid": "ch86-o101"
+   },
+   {
+    "type": "heading",
+    "level": 3,
+    "text": "Kaloriyani çeklaş va genetika",
+    "id": "ch86-kaloriyani-c-eklas-va-genetika",
+    "bid": "ch86-o102"
+   },
+   {
+    "type": "paragraph",
+    "text": "1935-yilda McCay kalamuşlarning ratsionini kamaytirganda (lekin vitamin va minerallarni yetarli qoldirganda) ularning örtaça va maksimal umri uzayganini körsatgan. Ta’sir bitta ozuqadan emas, umumiy kaloriyadan. Natija siçqonlar, itlar, baliqlar, umurtqasizlar va açitqida ham takrorlangan; maymunlarda tadqiqotlar davom etmoqda. Mexanizm haqida bir neça gipoteza bor: oksidlovçi stressning kamayişi, glyukoza pastligi tufayli glikatsiyaning kamayişi, insulin/IGF-1 signalining susayişi, mTOR ning tormozlanişi (mTOR ingibitori rapamitsin hatto 600 kunlik siçqonlarda ham umrni uzaytirgan) va \"gormezis\" — kiçik stressga javoban himoya tizimlarining kuçayişi.",
+    "bid": "ch86-o103"
+   },
+   {
+    "type": "paragraph",
+    "text": "Genetika ham muhim: drozofila 100 kundan kam, siçqon 5 yildan kam, odam esa 100 yildan oşiq yaşay oladi. Qurtçada (*C. elegans*) age-1 genining mutatsiyasi umrni uzaytirgan; ÖG, TTG va prolaktini yöq Ames mitti siçqonlari, ÖG retseptori yöq siçqonlar va açitqida Sir2 (sirtuin) fermenti köpaytirilganda ham umr uzaygan. Umumiy xulosa: **insulin/IGF-1 ga öxşaş signalning kamayişi umrni uzaytiradi**.",
+    "bid": "ch86-o104"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bundan amaliy saboq: \"qarişga qarşi\" deb reklama qilinadigan antioksidantlar, melatonin, DHEA, ÖG, estrogen va testosteron qarişni sekinlatişi işonçli isbotlanmagan. ÖG ni \"yoşariş\" uçun işlatiş hatto xavotirli — u aynan umrni qisqartirişi mumkin bölgan IGF-1 signalini kuçaytiradi.",
+    "bid": "ch86-o105"
+   },
+   {
+    "type": "figure",
+    "imageId": "r-ch86-07",
+    "bid": "ch86-o106"
+   },
+   {
+    "type": "heading",
+    "level": 2,
+    "text": "Bir misolda butun bölim",
+    "id": "ch86-bir-misolda-butun-bo-lim",
+    "bid": "ch86-o107"
+   },
+   {
+    "type": "paragraph",
+    "text": "78 yoşli Zuhra opa — nafaqadagi öqituvçi. Qizi uni şifokorga olib keldi: \"Oyim ozib ketdi, keçasi yiqildi\".",
+    "bid": "ch86-o108"
+   },
+   {
+    "type": "list",
+    "ordered": true,
+    "items": [
+     {
+      "text": "**Tana tarkibi.** Yoşligida böyi 165 sm edi, hozir 159 sm — ≈4 % past, 70 yoşdagi kutilgan 2,5–5 % çegarasida. Lekin rentgenda bitta umurtqa kompression siniği topildi. Suyak ziçligi −2,8 SD — **osteoporoz**; menopauzadan (50 yoşda) keyingi tez yöqotiş yillari, kam sut va quyoş buni tezlaştirgan.",
+      "depth": 0
+     },
+     {
+      "text": "**Yiqiliş sababi.** Keçasi bir neça marta hojatxonaga turadi (nokturiya — siydik pufagi hajmi kamaygan, detruzor ixtiyorsiz qisqaradi). Töşakdan tez turganda bosimi tuşadi — baroretseptor refleksi sust, **ortostatik gipotenziya**. Muvozanat va reaksiya vaqti ham yomonlaşgan.",
+      "depth": 0
+     },
+     {
+      "text": "**Zaiflik.** Bir yilda 4,5 kg ozgan, holsiz, qöl kuçi pasaygan, sekin yuradi — Fried mezonlaridan 4 tasi: **zaif**. Sabab sifatida ovqat \"ta’msiz\" tuyulişi (hid sezişi pasaygan) va tişlar muammosi aniqlandi.",
+      "depth": 0
+     },
+     {
+      "text": "**Sezgilar.** Gazetani közoynaksiz öqiy olmaydi (presbiopiya), oilaviy davrada gapni ajratişi qiyin (yuqori çastotalar yöqolgan), şuning uçun suhbatdan çetlaşib qolgan.",
+      "depth": 0
+     },
+     {
+      "text": "**Yurak va buyrak.** Qon bosimi: sistolik yuqori, diastolik past — puls bosimi keng (arteriyalar qotgan). KFT biroz past, şuning uçun şifokor dorilarni kiçik dozadan boşladi — keksada suv kam, dori klirensi sekin.",
+      "depth": 0
+     },
+     {
+      "text": "**Gormonlar.** Glyukoza tolerantligi biroz pasaygan (kam harakat), qalqonsimon bez körsatkiçlari normal — 90 yoşgaça şunday bölişi kutiladi.",
+      "depth": 0
+     },
+     {
+      "text": "**Reja.** Kalsiy va D vitamini, osteoporoz dorisi, oqsilga boy ovqat, haftasiga bir neça marta kuç va muvozanat maşqlari (muşak 78 yoşda ham javob beradi), töşakdan sekin turiş, eşitiş apparati va yangi közoynak. \"Yoşartiruvçi\" gormon dorilari tavsiya qilinmadi — ular qarişni sekinlatişi isbotlanmagan.",
+      "depth": 0
+     }
+    ],
+    "bid": "ch86-o109"
+   },
+   {
+    "type": "paragraph",
+    "text": "Bir odam misolida bölimning hamma qismi — hujayra darajasidagi şikast, tana tarkibi, muşak va suyak, sezgilar, yurak, buyrak, gormonlar va zaiflik — bir-biriga boğlanadi. Ularning köpçiligiga ta’sir qiliş mumkin: qariş muqarrar, lekin uning tezligi va sifati köp jihatdan bizning qölimizda.",
+    "bid": "ch86-o110"
+   }
+  ]
+ },
+ "glossary": [
+  {
+   "id": "ch86-t-qaris-senessensiya",
+   "termUz": "qariş (senessensiya)",
+   "original": "senescence",
+   "contextUz": "Kattalikda kuçayib boradigan, omon qoliş ehtimolini kamaytiradigan özgarişlar."
+  },
+  {
+   "id": "ch86-t-biologik-yos",
+   "termUz": "biologik yoş",
+   "original": "biological age",
+   "contextUz": "Tananing haqiqiy funksional holatiga mos yoş."
+  },
+  {
+   "id": "ch86-t-birlamc-i-qaris",
+   "termUz": "birlamçi qariş",
+   "original": "primary aging",
+   "contextUz": "Kasallik bölmaganda ham yuz beradigan içki özgarişlar."
+  },
+  {
+   "id": "ch86-t-ikkilamc-i-qaris",
+   "termUz": "ikkilamçi qariş",
+   "original": "secondary aging",
+   "contextUz": "Qarişning kasallik va muhit bilan özaro ta’siri."
+  },
+  {
+   "id": "ch86-t-antagonistik-pleyotropiya",
+   "termUz": "antagonistik pleyotropiya",
+   "original": "antagonistic pleiotropy",
+   "contextUz": "Yoşlikda foydali, keksalikda zararli gen ta’siri."
+  },
+  {
+   "id": "ch86-t-bir-martalik-soma-nazariyasi",
+   "termUz": "bir martalik soma nazariyasi",
+   "original": "disposable soma theory",
+   "contextUz": "Energiya köpayiş va tana ta’miri orasida taqsimlanadi degan nazariya."
+  },
+  {
+   "id": "ch86-t-oksidlovc-i-stress",
+   "termUz": "oksidlovçi stress",
+   "original": "oxidative stress",
+   "contextUz": "ROS hosil bölişining himoyadan ustun kelişi."
+  },
+  {
+   "id": "ch86-t-faol-kislorod-turlari",
+   "termUz": "faol kislorod turlari",
+   "original": "reactive oxygen species (ROS)",
+   "contextUz": "Superoksid, H₂O₂, gidroksil radikal kabi kislorodning faol şakllari."
+  },
+  {
+   "id": "ch86-t-superoksiddismutaza",
+   "termUz": "superoksiddismutaza",
+   "original": "superoxide dismutase (SOD)",
+   "contextUz": "Superoksidni H₂O₂ ga aylantiruvçi ferment."
+  },
+  {
+   "id": "ch86-t-katalaza",
+   "termUz": "katalaza",
+   "original": "catalase",
+   "contextUz": "H₂O₂ ni suv va kislorodga parçalovçi ferment."
+  },
+  {
+   "id": "ch86-t-fenton-reaksiyasi",
+   "termUz": "Fenton reaksiyasi",
+   "original": "Fenton reaction",
+   "contextUz": "H₂O₂ va Fe²⁺ dan gidroksil radikal hosil böliş reaksiyasi."
+  },
+  {
+   "id": "ch86-t-glikatsiya",
+   "termUz": "glikatsiya",
+   "original": "glycation",
+   "contextUz": "Glyukozaning oqsilga fermentsiz birikişi."
+  },
+  {
+   "id": "ch86-t-glikatsiya-oxirgi-mahsulotlari",
+   "termUz": "glikatsiya oxirgi mahsulotlari",
+   "original": "advanced glycation end products (AGE)",
+   "contextUz": "Oqsillarni özaro tikib qotiradigan glikatsiya mahsulotlari."
+  },
+  {
+   "id": "ch86-t-mitoxondrial-nazariya",
+   "termUz": "mitoxondrial nazariya",
+   "original": "mitochondrial theory of aging",
+   "contextUz": "mtDNK şikasti töplanib ATP kamayişi qarişga olib keladi degan nazariya."
+  },
+  {
+   "id": "ch86-t-s-aperon",
+   "termUz": "şaperon",
+   "original": "chaperone",
+   "contextUz": "Oqsillarning töğri buklanişiga yordam beruvçi oqsil."
+  },
+  {
+   "id": "ch86-t-proteasoma",
+   "termUz": "proteasoma",
+   "original": "proteasome",
+   "contextUz": "Eskirgan oqsillarni parçalovçi hujayra kompleksi."
+  },
+  {
+   "id": "ch86-t-autofagiya",
+   "termUz": "autofagiya",
+   "original": "autophagy",
+   "contextUz": "Hujayraning öz qismlarini lizosomada parçalab qayta işlaşi."
+  },
+  {
+   "id": "ch86-t-lipofussin",
+   "termUz": "lipofussin",
+   "original": "lipofuscin",
+   "contextUz": "Qarigan hujayrada töplanadigan sariq-jigarrang pigment."
+  },
+  {
+   "id": "ch86-t-telomera",
+   "termUz": "telomera",
+   "original": "telomere",
+   "contextUz": "Xromosoma uçi; har bölinişda qisqaradi."
+  },
+  {
+   "id": "ch86-t-telomeraza",
+   "termUz": "telomeraza",
+   "original": "telomerase",
+   "contextUz": "Telomeralarni uzaytiruvçi ferment."
+  },
+  {
+   "id": "ch86-t-hayflick-c-egarasi",
+   "termUz": "Hayflick çegarasi",
+   "original": "Hayflick limit",
+   "contextUz": "Somatik hujayralar bölinişining çekli soni."
+  },
+  {
+   "id": "ch86-t-apoptoz",
+   "termUz": "apoptoz",
+   "original": "apoptosis",
+   "contextUz": "Genlar boşqaradigan, yalliğlanişsiz hujayra ölimi."
+  },
+  {
+   "id": "ch86-t-nekroz",
+   "termUz": "nekroz",
+   "original": "necrosis",
+   "contextUz": "Hujayra şişib yoriladigan, yalliğlaniş çaqiradigan ölim."
+  },
+  {
+   "id": "ch86-t-sarkopeniya",
+   "termUz": "sarkopeniya",
+   "original": "sarcopenia",
+   "contextUz": "Yoş bilan muşak massasi va kuçining kamayişi."
+  },
+  {
+   "id": "ch86-t-osteoporoz",
+   "termUz": "osteoporoz",
+   "original": "osteoporosis",
+   "contextUz": "Suyak ziçligi yoş kattalar örtaçasidan ≥ 2,5 SD past bölgan holat."
+  },
+  {
+   "id": "ch86-t-osteoartrit",
+   "termUz": "osteoartrit",
+   "original": "osteoarthritis",
+   "contextUz": "Böğim toğayining yemirilişi bilan keçadigan kasallik."
+  },
+  {
+   "id": "ch86-t-visseral-yog",
+   "termUz": "visseral yoğ",
+   "original": "visceral fat",
+   "contextUz": "Qorin içi a’zolari atrofidagi yoğ."
+  },
+  {
+   "id": "ch86-t-presbiopiya",
+   "termUz": "presbiopiya",
+   "original": "presbyopia",
+   "contextUz": "Gavhar qattiqlaşib, yaqinga moslaşişning yöqolişi."
+  },
+  {
+   "id": "ch86-t-fotoqaris",
+   "termUz": "fotoqariş",
+   "original": "photoaging",
+   "contextUz": "Ultrabinafşa nurlar tufayli terining qarişi."
+  },
+  {
+   "id": "ch86-t-ortostatik-gipotenziya",
+   "termUz": "ortostatik gipotenziya",
+   "original": "orthostatic hypotension",
+   "contextUz": "Tik turganda qon bosimining tuşişi."
+  },
+  {
+   "id": "ch86-t-nokturiya",
+   "termUz": "nokturiya",
+   "original": "nocturia",
+   "contextUz": "Tunda tez-tez siyiş."
+  },
+  {
+   "id": "ch86-t-kesma-tadqiqot",
+   "termUz": "kesma tadqiqot",
+   "original": "cross-sectional study",
+   "contextUz": "Bir vaqtda turli yoşdagi odamlarni soliştiruvçi tadqiqot."
+  },
+  {
+   "id": "ch86-t-bo-ylama-tadqiqot",
+   "termUz": "böylama tadqiqot",
+   "original": "longitudinal study",
+   "contextUz": "Bir xil odamlarni yillar davomida kuzatuvçi tadqiqot."
+  },
+  {
+   "id": "ch86-t-menopauza",
+   "termUz": "menopauza",
+   "original": "menopause",
+   "contextUz": "Follikulalar tugab, hayzning butunlay töxtaşi."
+  },
+  {
+   "id": "ch86-t-andropauza",
+   "termUz": "andropauza",
+   "original": "andropause",
+   "contextUz": "Erkakda testosteronning asta-sekin kamayişi."
+  },
+  {
+   "id": "ch86-t-dhea",
+   "termUz": "DHEA",
+   "original": "dehydroepiandrosterone",
+   "contextUz": "Yoş bilan keskin kamayadigan buyrak usti bezi androgeni."
+  },
+  {
+   "id": "ch86-t-gompertz-qonuni",
+   "termUz": "Gompertz qonuni",
+   "original": "Gompertz law",
+   "contextUz": "Yetuklikdan keyin ölim darajasining eksponensial oşişi."
+  },
+  {
+   "id": "ch86-t-zaiflik",
+   "termUz": "zaiflik",
+   "original": "frailty",
+   "contextUz": "Fried mezonlaridan kamida uçtasi bölgan, zaxirasi kam holat."
+  },
+  {
+   "id": "ch86-t-kaloriyani-c-eklas",
+   "termUz": "kaloriyani çeklaş",
+   "original": "caloric restriction",
+   "contextUz": "Ozuqa yetarli bölgan holda energiya kirimini kamaytiriş."
+  },
+  {
+   "id": "ch86-t-sirtuin",
+   "termUz": "sirtuin",
+   "original": "sirtuin",
+   "contextUz": "Açitqida umrni uzaytiruvçi deatsetilaza fermentlar oilasi."
+  }
+ ],
+ "bookDefinitions": [],
+ "keyNumbers": [],
+ "figureIds": [
+  "r-ch86-01",
+  "r-ch86-02",
+  "r-ch86-03",
+  "r-ch86-04",
+  "r-ch86-05",
+  "r-ch86-06",
+  "r-ch86-07"
+ ],
+ "estMinutes": 19,
+ "counts": {
+  "figures": 7,
+  "figuresIncluded": 7,
+  "terms": 40,
+  "words": 3382,
+  "unplacedInSummary": 0
+ },
+ "importedAt": "2026-11-14T13:59:02+00:00",
+ "own": true
+}
