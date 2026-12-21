@@ -149,7 +149,7 @@ export function apiRoutes(router, { db, content, config }) {
       body: {
         lesson: rest, status: got.status, aliasOf: r.aliasOf || null, figures,
         translation: translation ? { ...content.translationInfo(l.id), blocks: translation.blocks, figures: translation.figures } : null,
-        book: { id: book.id, title: book.title, edition: book.edition, authors: book.authors, year: book.year },
+        book: book ? { id: book.id, title: book.title, edition: book.edition, authors: book.authors, year: book.year } : null,
         topic: { id: topic.id, title: topic.title },
         prev: i > 0 ? { id: order[i - 1], title: content.lessonIndex.get(order[i - 1]).titleUz } : null,
         next: i < order.length - 1 ? { id: order[i + 1], title: content.lessonIndex.get(order[i + 1]).titleUz } : null,
