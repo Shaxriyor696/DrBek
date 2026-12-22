@@ -1,6 +1,5 @@
 // Content protection: makes copying text, saving images, printing and screenshots hard.
-// A web page cannot fully stop a phone's screenshot buttons or a second camera, so the
-// last line is a faint watermark with the signed-in user's email: a leaked picture shows who took it.
+// A web page cannot see or stop a phone's own screenshot buttons; that needs a native app.
 // Selecting, copying and pasting work inside iMedu; only the way out (to other apps) is closed.
 
 const editable = (t) => t instanceof Element && !!t.closest('input, textarea, select, [contenteditable="true"]');
@@ -91,21 +90,4 @@ export function initProtection() {
   // printing / "save as PDF" prints an empty page (CSS @media print does the rest)
   window.addEventListener('beforeprint', () => hideContent());
   window.addEventListener('afterprint', () => showContent());
-}
-
-// faint, tiled watermark with the user's identity over every page, figure viewer included
-let mark = null;
-export function setWatermark(text) {
-  if (!text) { mark?.remove(); mark = null; return; }
-  if (!mark) {
-    mark = document.createElement('div');
-    mark.className = 'ds-watermark';
-    mark.setAttribute('aria-hidden', 'true');
-    document.body.appendChild(mark);
-  }
-  const esc = (s) => s.replace(/[&<>"']/g, (c) => `&#${c.charCodeAt(0)};`);
-  const day = new Date().toISOString().slice(0, 10);
-  const line = esc(`${text} · iMedu · ${day}`);
-  const svg = `<svg xmlns="http://www.w3.org/2000/svg" width="420" height="240"><text x="20" y="150" transform="rotate(-24 210 120)" font-family="Manrope, Arial, sans-serif" font-size="15" font-weight="600" fill="rgb(40,40,60)">${line}</text></svg>`;
-  mark.style.backgroundImage = `url("data:image/svg+xml;charset=utf-8,${encodeURIComponent(svg)}")`;
 }

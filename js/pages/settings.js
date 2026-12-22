@@ -1,7 +1,7 @@
-import { h, icon, mount, toast } from '../ui.js?v=mxyo8wwd';
-import { patch, post } from '../api.js?v=mxyo8wwd';
-import { loadMe, logout, navigate } from '../main.js?v=mxyo8wwd';
-import { READER_BGS, getReaderBg, readerBgSwatches } from '../common.js?v=mxyo8wwd';
+import { h, icon, mount, toast } from '../ui.js?v=mxyomenp';
+import { patch, post } from '../api.js?v=mxyomenp';
+import { loadMe, logout, navigate } from '../main.js?v=mxyomenp';
+import { READER_BGS, getReaderBg, readerBgSwatches } from '../common.js?v=mxyomenp';
 
 const DIRS = ['Davolaş işi', 'Pediatriya', 'Stomatologiya', 'Tibbiy profilaktika', 'Farmatsiya', 'Hamşiralik işi', 'Boşqa'];
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
