@@ -1,8 +1,8 @@
-import { h, icon, mount, ring, fmtMin } from '../ui.js?v=mxz1uz4y';
-import { get } from '../api.js?v=mxz1uz4y';
-import { topicCard } from './topics.js?v=mxz1uz4y';
-import { state } from '../main.js?v=mxz1uz4y';
-import { themeVars } from '../topic-theme.js?v=mxz1uz4y';
+import { h, icon, mount, ring, fmtMin } from '../ui.js?v=mxz2h8zp';
+import { get } from '../api.js?v=mxz2h8zp';
+import { topicCard } from './topics.js?v=mxz2h8zp';
+import { state } from '../main.js?v=mxz2h8zp';
+import { themeVars } from '../topic-theme.js?v=mxz2h8zp';
 
 const WD = ['Du', 'Se', 'Ç', 'Pa', 'Ju', 'Şa', 'Ya'];
 const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };

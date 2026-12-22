@@ -1,6 +1,6 @@
-import { h, icon, mount, toast, rid, emptyBox, confirmBox, fmtDate, inline, ring } from '../ui.js?v=mxz1uz4y';
-import { get, post, put } from '../api.js?v=mxz1uz4y';
-import { setDirty } from '../main.js?v=mxz1uz4y';
+import { h, icon, mount, toast, rid, emptyBox, confirmBox, fmtDate, inline, ring } from '../ui.js?v=mxz2h8zp';
+import { get, post, put } from '../api.js?v=mxz2h8zp';
+import { setDirty } from '../main.js?v=mxz2h8zp';
 
 const pct = (a) => (a.percent === null || a.percent === undefined ? '—' : `${a.percent}%`);
 
