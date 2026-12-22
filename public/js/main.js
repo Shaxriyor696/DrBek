@@ -2,6 +2,9 @@
 import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js';
 import { get, post } from './api.js';
 import { mascot } from './mascot.js';
+import { initProtection, setWatermark } from './protect.js';
+
+initProtection();
 
 export const state = { me: null, lastPosition: null, dirty: null, cleanup: null };
 
@@ -81,6 +84,7 @@ export async function loadMe() {
     const r = await get('/api/me');
     state.me = r.user; state.lastPosition = r.lastPosition;
   } catch { state.me = null; }
+  setWatermark(state.me ? (state.me.email || state.me.profile?.name || '') : '');
   return state.me;
 }
 
@@ -93,7 +97,7 @@ export const setDirty = (reason) => { state.dirty = reason || null; };
 
 window.addEventListener('beforeunload', (e) => { if (state.dirty) { e.preventDefault(); e.returnValue = ''; } });
 window.addEventListener(DEMO ? 'hashchange' : 'popstate', () => { if (DEMO) { if (location.hash === pendingHash) pendingHash = null; else { demoSearch = ''; demoAnchor = ''; } } render(); });
-window.addEventListener('ds:unauth', () => { state.me = null; if (!loc.path.match(/^\/(login|register|forgot-password|reset-password|verify-email)/)) navigate(`/login?next=${encodeURIComponent(loc.path + loc.search)}`, { replace: true }); });
+window.addEventListener('ds:unauth', () => { state.me = null; setWatermark(''); if (!loc.path.match(/^\/(login|register|forgot-password|reset-password|verify-email)/)) navigate(`/login?next=${encodeURIComponent(loc.path + loc.search)}`, { replace: true }); });
 document.addEventListener('click', (e) => {
   const a = e.target.closest('a');
   if (!a || a.target || a.hasAttribute('download') || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
@@ -241,7 +245,7 @@ function notFound(msg) {
 export async function logout() {
   if (!(await confirmBox('Hisobdan çiqiş', 'Haqiqatan ham çiqmoqçimisiz?', 'Çiqiş'))) return;
   await post('/api/auth/logout');
-  state.me = null;
+  state.me = null; setWatermark('');
   navigate('/login');
 }
 
