@@ -1490,9 +1490,8 @@ svg.i.nav-ic, .nav a:hover svg.nav-ic, .nav a[aria-current="page"] svg.nav-ic { 
 img, svg, video, canvas { -webkit-user-drag: none; user-drag: none; -webkit-touch-callout: none; }
 img { user-select: none; -webkit-user-select: none; }
 .prose, .reading, .book-fig, .fig-modal, .modal { -webkit-touch-callout: none; }
-.ds-watermark { position: fixed; inset: 0; z-index: 2147483000; pointer-events: none; background-repeat: repeat; opacity: .075; mix-blend-mode: multiply; }
 .ds-shield { display: none; }
-html.ds-hidden body > *:not(.ds-shield):not(.ds-watermark) { visibility: hidden !important; }
+html.ds-hidden body > *:not(.ds-shield) { visibility: hidden !important; }
 html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed; inset: 0; z-index: 2147483001; background: #fff; color: #5b6475; font: 600 18px/1.4 Manrope, system-ui, sans-serif; }
 @media print {
   body > * { display: none !important; }
