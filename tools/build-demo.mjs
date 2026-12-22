@@ -6,7 +6,7 @@
 //   node tools/build-demo.mjs [outDir]      (default: dist/demo)
 //
 // Starts the real server on a temporary database, registers a fresh student,
-// snapshots every read-only endpoint, packs book figures per chapter as data URLs.
+// snapshots every read-only endpoint, writes book figures as separate files.
 import fs from 'node:fs';
 import path from 'node:path';
 import os from 'node:os';
@@ -79,6 +79,8 @@ async function main() {
     const qs = [];
     for (const f of fs.readdirSync(path.join(ROOT, 'content', 'questions')).filter((x) => x.endsWith('.json'))) qs.push(...JSON.parse(fs.readFileSync(path.join(ROOT, 'content', 'questions', f), 'utf8')).questions);
     write('demo/data/questions.json', qs);
+    // first-visit sample activity needs only 5 questions: don't make the first page wait for all
+    write('demo/data/sample-questions.json', qs.filter((q) => q.topicId === '03').slice(0, 5));
     console.log(`snapshots: ${topics.topics.length} topics, ${lessons.length} lessons, ${search.length} search rows, ${qs.length} questions`);
   } finally { srv.kill(); rm(tmpDb); }
 
@@ -99,16 +101,22 @@ for f in os.listdir(src):
     im = im.resize((2200, round(im.height * 2200 / im.width)), Image.LANCZOS)
     im.save(os.path.join(dst, f), 'WEBP', quality=85, method=6)
 `, imgDir, tmpImg]);
-  const packs = {};
-  for (const f of fs.readdirSync(tmpImg)) {
-    const m = /^(?:gh14-(?:fig|tab)-|r-ch)(\d{2})-/.exec(f); if (!m) continue;
-    const ch = `ch${m[1]}`;
-    (packs[ch] ||= {})[f.replace(/\.webp$/, '')] = `data:image/webp;base64,${fs.readFileSync(path.join(tmpImg, f)).toString('base64')}`;
+  // Each figure is its own file (demo/media/img/<id>.webp) so the reader's <img loading="lazy">
+  // fetches only the figures that come into view. (Per-chapter JSON packs of data URLs made
+  // a lesson wait for every figure of the chapter at once: up to 7 MB before the first one.)
+  // demo/media/index.json maps id -> short content hash, used as ?h= to bust stale caches.
+  const crypto = await import('node:crypto');
+  const figIndex = {}; let total = 0;
+  mk(path.join(OUT, 'demo', 'media', 'img'));
+  for (const f of fs.readdirSync(tmpImg).sort()) {
+    if (!/^(?:gh14-(?:fig|tab)-|r-ch)\d{2}-/.test(f)) continue;
+    const buf = fs.readFileSync(path.join(tmpImg, f)); total += buf.length;
+    figIndex[f.replace(/\.webp$/, '')] = crypto.createHash('sha1').update(buf).digest('hex').slice(0, 8);
+    fs.writeFileSync(path.join(OUT, 'demo', 'media', 'img', f), buf);
   }
-  let total = 0;
-  for (const [ch, p] of Object.entries(packs)) { const s = JSON.stringify(p); total += s.length; write(`demo/media/${ch}.json`, s); }
+  write('demo/media/index.json', figIndex);
   rm(tmpImg);
-  console.log(`figure packs: ${Object.keys(packs).length} chapters, ${(total / 1e6).toFixed(1)} MB`);
+  console.log(`figures: ${Object.keys(figIndex).length} files, ${(total / 1e6).toFixed(1)} MB`);
 
   // app shell: public/ with absolute asset paths made relative
   const copy = (from, to) => {
@@ -131,6 +139,17 @@ for f in os.listdir(src):
   mk(path.join(OUT, 'assets')); copy(path.join(ROOT, 'public', 'assets'), path.join(OUT, 'assets'));
   for (const big of ['imedu-mono-512.png', 'imedu-mono-192.png']) rm(path.join(OUT, 'assets', big));
   fs.writeFileSync(path.join(OUT, 'app.css'), fs.readFileSync(path.join(ROOT, 'public', 'styles.css'), 'utf8').replace(/url\(\/assets\//g, 'url(assets/'));
+  // Module preloads: the browser otherwise discovers imports one level at a time (main.js ->
+  // ui.js -> demo-api.js -> ...), a chain of round trips that is slow on phones. Preload
+  // main.js's static import tree plus the first page (home) and its imports, all at once.
+  const staticDeps = (rel, seen = new Set()) => {
+    if (seen.has(rel)) return seen; seen.add(rel);
+    const src = fs.readFileSync(path.join(OUT, 'js', rel), 'utf8');
+    for (const m of src.matchAll(/(?:^|[;\n])\s*import\s[^'"`]*?from\s*(['"`])(\.{1,2}\/[^'"`?]+\.js)/g)) staticDeps(path.posix.normalize(path.posix.join(path.posix.dirname(rel), m[2])), seen);
+    return seen;
+  };
+  const pre = new Set([...staticDeps('main.js'), ...staticDeps('demo-api.js'), ...staticDeps('pages/home.js')]);
+  const preloads = [...pre].map((r) => `<link rel="modulepreload" href="js/${r}?v=${V}">`).join('\n');
   // Artifact-style page fragment (the host adds the document skeleton); also works as a plain file.
   write('index.html', `<!doctype html>
 <html lang="uz">
@@ -140,8 +159,10 @@ for f in os.listdir(src):
 <title>iMedu — fiziologiya</title>
 <link rel="icon" type="image/png" href="assets/imedu-mono-64.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="app.css?v=${V}">
+${preloads}
 <style>:root{color-scheme:light}body{background-color:#F2F8F7}</style>
 <div id="root"><div class="empty" role="status">Yuklanmoqda…</div></div>
 <div class="toast-wrap" id="toasts" aria-live="polite"></div>

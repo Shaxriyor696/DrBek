@@ -47,7 +47,7 @@ async function seed() {
   const t = new Date(now - day).toISOString();
   s.progress.ch09 = { firstOpenedAt: t, updatedAt: t, completedAt: t, lastBlock: null, lastTab: 'simple', reviewFlag: false };
   s.progress.ch10 = { firstOpenedAt: t, updatedAt: new Date(now - 3600e3).toISOString(), completedAt: null, lastBlock: null, lastTab: 'uzfull', reviewFlag: false };
-  const qs = (await load('demo/data/questions.json')).filter((q) => q.topicId === '03').slice(0, 5);
+  const qs = await load('demo/data/sample-questions.json');
   if (qs.length) {
     const a = makeAttempt('topic', '03', 'practice', qs);
     a.startedAt = new Date(now - day - 600e3).toISOString();
@@ -95,14 +95,10 @@ const savedSet = (type) => new Set(st().bookmarks.filter((b) => b.targetType ===
 const pct = (c, t) => (t ? Math.round((c / t) * 1000) / 10 : null);
 const submittedAttempts = () => st().attempts.filter((a) => a.status === 'submitted');
 
-async function figurePack(imageId) {
-  const m = /^(?:gh14-(?:fig|tab)-|r-ch)(\d{2})-/.exec(imageId || '');
-  if (!m) return {};
-  try { return await load(`demo/media/ch${m[1]}.json`); } catch { return {}; }
-}
 async function withUrl(f) {
-  const pack = await figurePack(f.imageId);
-  return { ...f, url: pack[f.imageId] || null };
+  const idx = await load('demo/media/index.json').catch(() => ({}));
+  const h = idx[f.imageId];
+  return { ...f, url: h ? `demo/media/img/${f.imageId}.webp?h=${h}` : null };
 }
 
 // ------------------------------------------------------------------ analytics (port of server/analytics.js)
