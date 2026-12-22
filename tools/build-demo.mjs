@@ -163,7 +163,7 @@ for f in os.listdir(src):
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap">
 <link rel="stylesheet" href="app.css?v=${V}">
 ${preloads}
-<style>:root{color-scheme:light}body{background-color:#F2F8F7}</style>
+<style>:root{color-scheme:light}body{background-color:#FFFFFF}</style>
 <div id="root"><div class="empty" role="status">Yuklanmoqda…</div></div>
 <div class="toast-wrap" id="toasts" aria-live="polite"></div>
 <script>window.DS_DEMO = true;${process.env.DS_AI_URL ? `window.DS_AI_URL = ${JSON.stringify(process.env.DS_AI_URL.replace(/\/$/, ''))};` : ''}</script>

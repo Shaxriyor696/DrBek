@@ -5,7 +5,7 @@ import { loadMe, state } from '../main.js';
 function layout(title, sub, form, which) {
   return h('div', { class: 'auth' },
     h('section', { class: 'auth-art', 'aria-hidden': 'true' },
-      h('div', { class: 'row', style: { gap: '0' } }, h('img', { src: '/assets/imedu-mono-64.png', alt: '', width: 40, height: 40 }), h('img', { src: '/assets/imedu-wordmark.png?v=2', alt: '', style: { height: '26px', width: 'auto', marginLeft: '10px' } })),
+      h('div', { class: 'row', style: { gap: '0' } }, h('img', { src: '/assets/imedu-mono-64.png', alt: '', width: 40, height: 40 }), h('img', { src: '/assets/imedu-wordmark.png?v=3', alt: '', style: { height: '26px', width: 'auto', marginLeft: '10px' } })),
       h('h1', {}, 'Şifokorlik sari', h('br'), 'işonçli qadam.'),
       h('p', { class: 'muted', style: { fontSize: '20px', margin: 0, maxWidth: '460px' } }, 'Tibbiyotni tuşunib örganing, bilimlaringizni mustahkamlang va kelajak kasbingizga tayyorlaning.'),
       h('div', { class: 'feat' },
@@ -15,12 +15,12 @@ function layout(title, sub, form, which) {
       h('img', { class: 'art', src: '/assets/topics/topic_03.webp', alt: '' })),
     h('main', { class: 'auth-form', id: 'main' },
       h('header', { class: 'auth-m-head', 'aria-hidden': 'true' },
-        h('div', { class: 'amh-brand' }, h('img', { src: '/assets/imedu-mono-64.png', alt: '', width: 34, height: 34 }), h('img', { class: 'amh-word', src: '/assets/imedu-wordmark.png?v=2', alt: '' })),
+        h('div', { class: 'amh-brand' }, h('img', { src: '/assets/imedu-mono-64.png', alt: '', width: 34, height: 34 }), h('img', { class: 'amh-word', src: '/assets/imedu-wordmark.png?v=3', alt: '' })),
         h('p', {}, 'Şifokorlik sari', h('br'), 'işonçli qadam'),
         h('img', { class: 'amh-art', src: '/assets/topics/topic_03.webp', alt: '' })),
       h('div', { class: 'box stack' },
         which ? h('nav', { class: 'seg full', 'aria-label': 'Kiriş yoki röyxatdan ötiş' }, h('a', { href: '/login', 'aria-current': which === 'login' ? 'page' : null }, 'Kiriş'), h('a', { href: '/register', 'aria-current': which === 'register' ? 'page' : null }, 'Röyxatdan ötiş'))
-          : h('div', { class: 'row', style: { gap: '0' } }, h('img', { src: '/assets/imedu-mono-64.png', alt: '', width: 40, height: 40 }), h('img', { src: '/assets/imedu-wordmark.png?v=2', alt: 'iMedu', style: { height: '24px', width: 'auto', marginLeft: '10px' } })),
+          : h('div', { class: 'row', style: { gap: '0' } }, h('img', { src: '/assets/imedu-mono-64.png', alt: '', width: 40, height: 40 }), h('img', { src: '/assets/imedu-wordmark.png?v=3', alt: 'iMedu', style: { height: '24px', width: 'auto', marginLeft: '10px' } })),
         h('h1', { style: { margin: '10px 0 0' } }, title), sub ? h('p', { class: 'muted', style: { margin: 0 } }, sub) : null, form)));
 }
 

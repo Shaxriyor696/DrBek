@@ -26,7 +26,7 @@ export async function dashboard({ el }) {
   const s = d.stats;
   const c = d.continue && !d.continue.archived ? d.continue : null;
   const heroTopic = c ? c.topicId : '03';
-  const heroImg = (c?.cardImage || '/assets/topics/topic_03.webp').replace(/\.webp$/, '_banner.webp?v=3');
+  const heroImg = (c?.cardImage || '/assets/topics/topic_03.webp').replace(/\.webp$/, '_banner.webp?v=4');
   const lessonHref = c ? `/topics/${c.topicId}/sections/${c.lessonId}${c.lastBlock ? `#${c.lastBlock}` : ''}` : '/topics';
   const contCard = h('section', { class: 'cont-card hero-dark', style: themeVars(heroTopic) },
     h('img', { src: heroImg, alt: '' }),

@@ -5,7 +5,7 @@ import { loc } from '../main.js';
 import { normalizeSearchText as norm } from '../search-text.js';
 import { themeVars } from '../topic-theme.js';
 
-export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=3');
+export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 
 // Home-page card: wide 3D cover, number | title, bookmark, chevron, small progress.
 export function topicCard(tp) {
@@ -107,7 +107,7 @@ export async function topic({ el, params, setTitle }) {
     h('div', { class: 'topic-layout' },
       h('div', { class: 'stack', style: { gap: '18px' } },
         h('section', { class: 't-hero hero-dark', style: themeVars(t.id) },
-          h('img', { src: t.cardImage.replace(/\.webp$/, '_banner.webp?v=3'), alt: '' }),
+          h('img', { src: t.cardImage.replace(/\.webp$/, '_banner.webp?v=4'), alt: '' }),
           h('div', { class: 'txt' },
             h('span', { class: 'eyebrow' }, `Asosiy mavzu: Fiziologiya · ${t.bookUnit.unit}-qism`),
             h('h1', {}, t.title),

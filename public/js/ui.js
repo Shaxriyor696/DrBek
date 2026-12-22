@@ -187,7 +187,7 @@ export function ring(percent, size = 120, label) {
   const r = 50; const c = 2 * Math.PI * r; const p = Math.max(0, Math.min(100, percent || 0));
   const wrap = document.createElement('div');
   wrap.style.width = size + 'px';
-  wrap.innerHTML = `<svg viewBox="0 0 120 120" width="${size}" height="${size}" role="img" aria-label=""><circle cx="60" cy="60" r="${r}" fill="none" stroke="#E3ECEB" stroke-width="12"/><circle cx="60" cy="60" r="${r}" fill="none" stroke="#008C95" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(c * p) / 100} ${c}" transform="rotate(-90 60 60)"/></svg>`;
+  wrap.innerHTML = `<svg viewBox="0 0 120 120" width="${size}" height="${size}" role="img" aria-label=""><circle cx="60" cy="60" r="${r}" fill="none" stroke="#E2EAF4" stroke-width="12"/><circle cx="60" cy="60" r="${r}" fill="none" stroke="#0B66D0" stroke-width="12" stroke-linecap="round" stroke-dasharray="${(c * p) / 100} ${c}" transform="rotate(-90 60 60)"/></svg>`;
   wrap.firstChild.setAttribute('aria-label', label || `${p}%`);
   return wrap;
 }
