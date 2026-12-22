@@ -1,11 +1,11 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=mxz4bg1p';
-import { get } from '../api.js?v=mxz4bg1p';
-import { bookmarkButton } from '../common.js?v=mxz4bg1p';
-import { loc } from '../main.js?v=mxz4bg1p';
-import { normalizeSearchText as norm } from '../search-text.js?v=mxz4bg1p';
-import { themeVars } from '../topic-theme.js?v=mxz4bg1p';
+import { h, icon, mount, emptyBox } from '../ui.js?v=mxz5m8td';
+import { get } from '../api.js?v=mxz5m8td';
+import { bookmarkButton } from '../common.js?v=mxz5m8td';
+import { loc } from '../main.js?v=mxz5m8td';
+import { normalizeSearchText as norm } from '../search-text.js?v=mxz5m8td';
+import { themeVars } from '../topic-theme.js?v=mxz5m8td';
 
-export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=3');
+export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 
 // Home-page card: wide 3D cover, number | title, bookmark, chevron, small progress.
 export function topicCard(tp) {
@@ -107,7 +107,7 @@ export async function topic({ el, params, setTitle }) {
     h('div', { class: 'topic-layout' },
       h('div', { class: 'stack', style: { gap: '18px' } },
         h('section', { class: 't-hero hero-dark', style: themeVars(t.id) },
-          h('img', { src: t.cardImage.replace(/\.webp$/, '_banner.webp?v=3'), alt: '' }),
+          h('img', { src: t.cardImage.replace(/\.webp$/, '_banner.webp?v=4'), alt: '' }),
           h('div', { class: 'txt' },
             h('span', { class: 'eyebrow' }, `Asosiy mavzu: Fiziologiya · ${t.bookUnit.unit}-qism`),
             h('h1', {}, t.title),

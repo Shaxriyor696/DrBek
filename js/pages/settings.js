@@ -1,7 +1,7 @@
-import { h, icon, mount, toast } from '../ui.js?v=mxz4bg1p';
-import { patch, post } from '../api.js?v=mxz4bg1p';
-import { loadMe, logout, navigate } from '../main.js?v=mxz4bg1p';
-import { READER_BGS, getReaderBg, readerBgSwatches } from '../common.js?v=mxz4bg1p';
+import { h, icon, mount, toast } from '../ui.js?v=mxz5m8td';
+import { patch, post } from '../api.js?v=mxz5m8td';
+import { loadMe, logout, navigate } from '../main.js?v=mxz5m8td';
+import { READER_BGS, getReaderBg, readerBgSwatches } from '../common.js?v=mxz5m8td';
 
 const DIRS = ['Davolaş işi', 'Pediatriya', 'Stomatologiya', 'Tibbiy profilaktika', 'Farmatsiya', 'Hamşiralik işi', 'Boşqa'];
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
@@ -30,7 +30,7 @@ export function settings({ el, state }) {
   } },
     h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Profil ma’lumotlari'), h('p', { class: 'muted', style: { margin: '0 0 10px' } }, 'Hisobingiz haqidagi asosiy ma’lumotlar.'),
     h('div', { class: 'row', style: { justifyContent: 'center', margin: '6px 0 14px', gap: '20px' } },
-      h('span', { class: 'avatar', style: { width: '120px', height: '120px', fontSize: '58px', boxShadow: '0 0 0 8px #E2F4F1' } }, (p.name || state.me.email).trim().slice(0, 1).toUpperCase()),
+      h('span', { class: 'avatar', style: { width: '120px', height: '120px', fontSize: '58px', boxShadow: '0 0 0 8px #E2EAF4' } }, (p.name || state.me.email).trim().slice(0, 1).toUpperCase()),
       h('span', { class: 'xs muted', style: { maxWidth: '200px' } }, 'Profil rasmi ismingizning boş harfidan yasaladi.')),
     row('user', 'Ism', 's-name', name, true),
     row('mail', 'Email', 's-email', email, true),
@@ -47,7 +47,7 @@ export function settings({ el, state }) {
   const bgPrev = h('div', { class: 'card pad prose', style: { margin: 0, maxWidth: 'none', fontSize: '17px', background: READER_BGS.find((b) => b.id === getReaderBg()).color } }, 'Yurak qonni öpkaga va tananing qolgan qismlariga haydaydi.');
   const readingTab = h('div', { class: 'stack' }, h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Öqiş sozlamalari'),
     h('p', { class: 'muted', style: { margin: 0 } }, 'Şrift ölçami barça darslarda qöllanadi; darsdagi A− / A+ tugmalari ham şu sozlamani özgartiradi.'),
-    h('div', { class: 'card pad', style: { background: '#F7FBFA' } }, fontPrev),
+    h('div', { class: 'card pad', style: { background: '#F6F9FC' } }, fontPrev),
     h('h3', { style: { margin: '6px 0 0' } }, 'Öqiş foni'),
     h('p', { class: 'muted', style: { margin: 0 } }, 'Darslardagi matn orqasidagi rangni tanlang. Darsdagi doiraçali tugma ham şu sozlamani özgartiradi.'),
     bgPrev,
@@ -56,7 +56,7 @@ export function settings({ el, state }) {
   const toggle = (key, def, title, text, ic) => {
     let on = lsGet(key, def);
     const sw = h('button', { type: 'button', class: 'switch', role: 'switch', 'aria-checked': String(on), 'aria-label': title, onclick: () => { on = !on; lsSet(key, on); sw.setAttribute('aria-checked', String(on)); } });
-    return h('div', { class: 'row', style: { flexWrap: 'nowrap', padding: '10px 0', borderTop: '1px solid #EDF3F2' } }, h('span', { style: { color: 'var(--primary)' } }, icon(ic)), h('div', { class: 'grow' }, h('b', {}, title), h('div', { class: 'small muted' }, text)), sw);
+    return h('div', { class: 'row', style: { flexWrap: 'nowrap', padding: '10px 0', borderTop: '1px solid #E9EFF7' } }, h('span', { style: { color: 'var(--primary)' } }, icon(ic)), h('div', { class: 'grow' }, h('b', {}, title), h('div', { class: 'small muted' }, text)), sw);
   };
   const notifTab = h('div', { class: 'stack' }, h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Bildirişnomalar'),
     toggle('ds-n-daily', true, 'Kunlik eslatma', 'Tanlagan vaqtda öqiş eslatmasini yuboriş.', 'calendar'),
@@ -74,7 +74,7 @@ export function settings({ el, state }) {
   // ---------- right column
   let goal = p.dailyGoalMin || 30;
   const goalBtns = [15, 30, 45].map((g) => h('button', { type: 'button', 'aria-pressed': String(g === goal), onclick: async () => { if (await save({ dailyGoalMin: g }, `Kunlik maqsad: ${g} daqiqa.`)) { goal = g; goalBtns.forEach((b, i) => b.setAttribute('aria-pressed', String([15, 30, 45][i] === g))); } } }, h('span', { style: { color: 'var(--primary)' } }, icon('clock')), `${g} min`));
-  const tz = h('select', { 'aria-label': 'Vaqt zonasi', style: { width: '100%', minHeight: '48px', padding: '0 12px', border: '1px solid #D5E2E1', borderRadius: '12px', background: '#fff' }, onchange: (e) => save({ timezone: e.target.value }, 'Vaqt zonasi saqlandi.') },
+  const tz = h('select', { 'aria-label': 'Vaqt zonasi', style: { width: '100%', minHeight: '48px', padding: '0 12px', border: '1px solid #CCDAEB', borderRadius: '12px', background: '#fff' }, onchange: (e) => save({ timezone: e.target.value }, 'Vaqt zonasi saqlandi.') },
     [...new Set([p.timezone || 'Asia/Tashkent', ...TZS])].map((z) => h('option', { value: z, selected: (p.timezone || 'Asia/Tashkent') === z }, z)));
   let ft;
   const font = h('input', { type: 'range', min: 15, max: 24, step: 1, value: p.readerFont || 18, 'aria-label': 'Öqiş şrift ölçami', class: 'grow', style: { accentColor: 'var(--primary)' }, oninput: (e) => { fontPrev.style.fontSize = `${e.target.value}px`; clearTimeout(ft); ft = setTimeout(() => save({ readerFont: Number(e.target.value) }, `Şrift: ${e.target.value}px`), 500); } });

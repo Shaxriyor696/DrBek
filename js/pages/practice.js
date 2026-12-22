@@ -1,6 +1,6 @@
-import { h, icon, mount, toast, rid, emptyBox, confirmBox, fmtDate, inline, ring } from '../ui.js?v=mxz4bg1p';
-import { get, post, put } from '../api.js?v=mxz4bg1p';
-import { setDirty } from '../main.js?v=mxz4bg1p';
+import { h, icon, mount, toast, rid, emptyBox, confirmBox, fmtDate, inline, ring } from '../ui.js?v=mxz5m8td';
+import { get, post, put } from '../api.js?v=mxz5m8td';
+import { setDirty } from '../main.js?v=mxz5m8td';
 
 const pct = (a) => (a.percent === null || a.percent === undefined ? '—' : `${a.percent}%`);
 
@@ -150,7 +150,7 @@ function srcLink(s) {
   return s.lessonId && s.topicId ? h('a', { href: `/topics/${s.topicId}/sections/${s.lessonId}?tab=${/-f\d+$/.test(s.blockId || '') ? 'uzfull' : /-o\d+$/.test(s.blockId || '') ? 'full' : 'simple'}${s.blockId ? `#${s.blockId}` : ''}` }, txt) : h('span', {}, txt);
 }
 
-const MEDAL = '<svg viewBox="0 0 120 140" width="140" height="160" aria-hidden="true"><path d="M38 78 22 134l22-10 12 18 14-52Z" fill="#14989B"/><path d="M82 78l16 56-22-10-12 18-14-52Z" fill="#0B6E73"/><circle cx="60" cy="56" r="46" fill="#E9B949"/><circle cx="60" cy="56" r="37" fill="#F5D16E" stroke="#D49B21" stroke-width="3"/><path d="m60 34 7 14 15 2-11 11 3 15-14-7-14 7 3-15-11-11 15-2Z" fill="#D49B21"/></svg>';
+const MEDAL = '<svg viewBox="0 0 120 140" width="140" height="160" aria-hidden="true"><path d="M38 78 22 134l22-10 12 18 14-52Z" fill="#0B66D0"/><path d="M82 78l16 56-22-10-12 18-14-52Z" fill="#0B66D0"/><circle cx="60" cy="56" r="46" fill="#E9B949"/><circle cx="60" cy="56" r="37" fill="#F5D16E" stroke="#D49B21" stroke-width="3"/><path d="m60 34 7 14 15 2-11 11 3 15-14-7-14 7 3-15-11-11 15-2Z" fill="#D49B21"/></svg>';
 
 export async function results({ el, params, navigate }) {
   const d = await get(`/api/quiz-attempts/${params.attemptId}/results`);
@@ -183,7 +183,7 @@ export async function results({ el, params, navigate }) {
   const recs = (recLessons.length ? recLessons : d.items.slice(0, 2)).map((x) => {
     const sec = tp?.sections.find((s) => s.id === x.lessonId);
     return h('a', { class: 'rec', href: `/topics/${x.source?.topicId || topicId}/sections/${x.lessonId}` },
-      h('img', { src: tp ? tp.topic.cardImage.replace(/\.webp$/, '_wide.webp?v=3') : 'assets/topics/topic_03_wide.webp?v=3', alt: '' }),
+      h('img', { src: tp ? tp.topic.cardImage.replace(/\.webp$/, '_wide.webp?v=4') : 'assets/topics/topic_03_wide.webp?v=4', alt: '' }),
       h('div', {}, h('b', { style: { fontSize: '17px', display: 'block' } }, x.lessonTitle), h('span', { class: 'small muted' }, `${tp ? `${tp.topic.id} ${tp.topic.title} · ` : ''}${sec ? `${String(sec.order).padStart(2, '0')}-bölim` : ''}`)), icon('right'));
   });
   mount(el,

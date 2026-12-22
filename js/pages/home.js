@@ -1,8 +1,8 @@
-import { h, icon, mount, ring, fmtMin } from '../ui.js?v=mxz4bg1p';
-import { get } from '../api.js?v=mxz4bg1p';
-import { topicCard } from './topics.js?v=mxz4bg1p';
-import { state } from '../main.js?v=mxz4bg1p';
-import { themeVars } from '../topic-theme.js?v=mxz4bg1p';
+import { h, icon, mount, ring, fmtMin } from '../ui.js?v=mxz5m8td';
+import { get } from '../api.js?v=mxz5m8td';
+import { topicCard } from './topics.js?v=mxz5m8td';
+import { state } from '../main.js?v=mxz5m8td';
+import { themeVars } from '../topic-theme.js?v=mxz5m8td';
 
 const WD = ['Du', 'Se', 'Ç', 'Pa', 'Ju', 'Şa', 'Ya'];
 const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };
@@ -26,7 +26,7 @@ export async function dashboard({ el }) {
   const s = d.stats;
   const c = d.continue && !d.continue.archived ? d.continue : null;
   const heroTopic = c ? c.topicId : '03';
-  const heroImg = (c?.cardImage || 'assets/topics/topic_03.webp').replace(/\.webp$/, '_banner.webp?v=3');
+  const heroImg = (c?.cardImage || 'assets/topics/topic_03.webp').replace(/\.webp$/, '_banner.webp?v=4');
   const lessonHref = c ? `/topics/${c.topicId}/sections/${c.lessonId}${c.lastBlock ? `#${c.lastBlock}` : ''}` : '/topics';
   const contCard = h('section', { class: 'cont-card hero-dark', style: themeVars(heroTopic) },
     h('img', { src: heroImg, alt: '' }),

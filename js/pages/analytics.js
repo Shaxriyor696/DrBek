@@ -1,6 +1,6 @@
-import { h, icon, mount, fmtMin, uiZoom } from '../ui.js?v=mxz4bg1p';
-import { get } from '../api.js?v=mxz4bg1p';
-import { ringBox, kpi, bar } from './home.js?v=mxz4bg1p';
+import { h, icon, mount, fmtMin, uiZoom } from '../ui.js?v=mxz5m8td';
+import { get } from '../api.js?v=mxz5m8td';
+import { ringBox, kpi, bar } from './home.js?v=mxz5m8td';
 
 const RANGES = [['day', 'Kunlik'], ['week', 'Haftalik'], ['month', 'Oylik']];
 const MON = ['yan', 'fev', 'mar', 'apr', 'may', 'iyun', 'iyul', 'avg', 'sen', 'okt', 'noy', 'dek'];
@@ -39,11 +39,11 @@ function rhythmChart(rows, { labels, sub, fullLabels, currentIdx, avg }) {
   svg.setAttribute('aria-label', `Öqiş vaqti: ${rows.map((r, i) => `${fullLabels[i]} ${vals[i]} daqiqa`).join(', ')}`);
   const el = (t, a, txt, parent = svg) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); if (txt !== undefined) e.textContent = txt; parent.appendChild(e); return e; };
   const defs = el('defs', {});
-  defs.innerHTML = '<linearGradient id="rh-soft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FD3C8"/><stop offset="1" stop-color="#CBEDE8"/></linearGradient>'
-    + '<linearGradient id="rh-now" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#159A8F"/><stop offset="1" stop-color="#0E6F69"/></linearGradient>';
+  defs.innerHTML = '<linearGradient id="rh-soft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6DA5E5"/><stop offset="1" stop-color="#CBDAED"/></linearGradient>'
+    + '<linearGradient id="rh-now" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B66D0"/><stop offset="1" stop-color="#0B66D0"/></linearGradient>';
   for (let v = 0; v <= vmax; v += step) {
-    el('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: v === 0 ? '#CFDCDA' : '#EAF1F0', 'stroke-width': 1 });
-    el('text', { x: L - 8, y: y(v) + 4, 'font-size': 11.5, 'text-anchor': 'end', fill: '#7A8B93' }, v);
+    el('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: v === 0 ? '#C3D4E8' : '#E6EDF5', 'stroke-width': 1 });
+    el('text', { x: L - 8, y: y(v) + 4, 'font-size': 11.5, 'text-anchor': 'end', fill: '#788595' }, v);
   }
   const n = rows.length; const bw = (W - L - R) / n; const w = Math.min(44, bw * 0.56);
   const bars = [];
@@ -56,11 +56,11 @@ function rhythmChart(rows, { labels, sub, fullLabels, currentIdx, avg }) {
       const hh = Math.max(3, base - top); const rr = Math.min(6, hh / 2, w / 2); const yt = base - hh;
       el('path', { d: `M${x},${base} V${yt + rr} Q${x},${yt} ${x + rr},${yt} H${x + w - rr} Q${x + w},${yt} ${x + w},${yt + rr} V${base} Z`, fill: now ? 'url(#rh-now)' : 'url(#rh-soft)', class: 'rh-bar' }, undefined, g);
     } else {
-      el('rect', { x, y: base - 3, width: w, height: 3, rx: 1.5, fill: '#DCE7E5' }, undefined, g);
+      el('rect', { x, y: base - 3, width: w, height: 3, rx: 1.5, fill: '#D4E0EF' }, undefined, g);
     }
-    if (v > 0 && (v === max || now)) el('text', { x: cx, y: top - 8, 'font-size': 13, 'font-weight': 800, 'text-anchor': 'middle', fill: '#142D4E' }, v, g);
-    el('text', { x: cx, y: H - B + 20, 'font-size': 12.5, 'font-weight': now ? 800 : 600, 'text-anchor': 'middle', fill: now ? '#0E6F69' : '#536671' }, labels[i], g);
-    if (sub) el('text', { x: cx, y: H - B + 36, 'font-size': 11, 'text-anchor': 'middle', fill: '#98A6AD' }, sub[i], g);
+    if (v > 0 && (v === max || now)) el('text', { x: cx, y: top - 8, 'font-size': 13, 'font-weight': 800, 'text-anchor': 'middle', fill: '#0B1F3F' }, v, g);
+    el('text', { x: cx, y: H - B + 20, 'font-size': 12.5, 'font-weight': now ? 800 : 600, 'text-anchor': 'middle', fill: now ? '#0B66D0' : '#4C5F7A' }, labels[i], g);
+    if (sub) el('text', { x: cx, y: H - B + 36, 'font-size': 11, 'text-anchor': 'middle', fill: '#97A1AE' }, sub[i], g);
     bars.push({ g, cx, top: v > 0 ? top : y(0) - 3, v, i });
   });
   if (avg > 0) {
