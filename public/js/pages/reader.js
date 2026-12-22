@@ -5,9 +5,9 @@ import { createChat } from '../chat.js';
 import { setDirty, loc, replaceUrlQuiet } from '../main.js';
 import { normalizeSearchText as n } from '../search-text.js';
 
-const BOOK_TABS = [['simple', 'Umumiy ma’lumot'], ['uzfull', 'Ma’lumot (UZ)'], ['full', 'Ma’lumot (EN)'], ['terms', 'Atamalar'], ['source', 'Manba']];
+const BOOK_TABS = [['simple', 'Umumiy ma’lumot', 'Umumiy'], ['uzfull', 'Ma’lumot (UZ)', 'UZ'], ['full', 'Ma’lumot (EN)', 'EN'], ['terms', 'Atamalar'], ['source', 'Manba']];
 // iMedu's own rewritten lessons: no book text, the full Uzbek text lives in blocks.full
-const OWN_TABS = [['simple', 'Qisqa xulosa'], ['full', 'Töliq matn'], ['terms', 'Atamalar'], ['source', 'Manba']];
+const OWN_TABS = [['simple', 'Qisqa xulosa', 'Xulosa'], ['full', 'Töliq matn'], ['terms', 'Atamalar'], ['source', 'Manba']];
 
 export async function reader({ el, params, query, state, navigate, setTitle }) {
   let data;
@@ -49,7 +49,8 @@ export async function reader({ el, params, query, state, navigate, setTitle }) {
   const profile = state.me.profile;
   let font = profile.readerFont || 18;
   const prose = h('article', { class: 'prose', id: 'lesson-body', tabindex: '-1' });
-  const applyFont = () => { prose.style.setProperty('--reader-font', `${font}px`); };
+  const fontOut = h('output', { class: 'font-out' });
+  const applyFont = () => { prose.style.setProperty('--reader-font', `${font}px`); fontOut.textContent = `${font}px`; };
   applyFont();
   let fontTimer;
   const setFont = (d) => {
@@ -176,7 +177,7 @@ export async function reader({ el, params, query, state, navigate, setTitle }) {
     const u = new URL(loc.path + loc.search + loc.anchor, 'http://x'); u.searchParams.set('tab', tab); replaceUrlQuiet(u.pathname + u.search + u.hash);
   }
 
-  const tabBtns = TABS.map(([k, l]) => { const b = h('button', { type: 'button', role: 'tab', 'data-tab': k, onclick: () => { tab = k; renderTab(); saveProgress({ lastTab: k }); prose.focus({ preventScroll: true }); window.scrollTo({ top: 0 }); } }, l); return b; });
+  const tabBtns = TABS.map(([k, l, sh]) => { const b = h('button', { type: 'button', role: 'tab', 'data-tab': k, 'aria-label': l, onclick: () => { tab = k; renderTab(); saveProgress({ lastTab: k }); prose.focus({ preventScroll: true }); window.scrollTo({ top: 0 }); } }, h('span', { class: 't-lg' }, l), h('span', { class: 't-sm', 'aria-hidden': 'true' }, sh || l)); return b; });
 
   // ---------------------------------------------------------------- toc
   const outlineBox = h('div', { class: 'outline' });
@@ -370,8 +371,8 @@ export async function reader({ el, params, query, state, navigate, setTitle }) {
   cleanups.push(() => { document.removeEventListener('keydown', onKeySel); document.removeEventListener('mousedown', onDocDown); document.removeEventListener('touchstart', onDocDown); });
 
   // ---------------------------------------------------------------- header & bottom bar
-  const doneBtn = h('button', { type: 'button', class: `btn ${completed ? '' : 'primary'}` });
-  const drawDone = () => { mount(doneBtn, icon('checkCircle'), completed ? 'Öqilgan ✓' : 'Öqib böldim'); doneBtn.className = `btn ${completed ? 'soft' : 'primary'}`; doneBtn.setAttribute('aria-pressed', String(completed)); };
+  const doneBtn = h('button', { type: 'button', class: 'btn ra-done' });
+  const drawDone = () => { mount(doneBtn, icon('checkCircle', 'sm'), completed ? 'Öqilgan' : 'Öqib böldim'); doneBtn.className = `btn ra-done${completed ? ' soft' : ''}`; doneBtn.setAttribute('aria-pressed', String(completed)); doneBtn.title = completed ? 'Belgini olib taşlaş' : 'Bölimni öqilgan deb belgilaş'; };
   drawDone();
   doneBtn.addEventListener('click', async () => {
     doneBtn.disabled = true;
@@ -401,34 +402,37 @@ export async function reader({ el, params, query, state, navigate, setTitle }) {
   const bgDot = h('span', { class: 'bg-dot' });
   const paintDot = () => { bgDot.style.background = READER_BGS.find((b) => b.id === getReaderBg()).color; };
   paintDot();
-  const bgPop = h('div', { class: 'bg-pop hidden' }, h('div', { class: 'xs muted', style: { marginBottom: '6px', fontWeight: 700 } }, 'Öqiş foni'),
-    readerBgSwatches((id) => { applyReaderBg(readingCard, id); paintDot(); bgPop.classList.add('hidden'); }));
+  const bgPop = h('div', { class: 'bg-pop hidden', role: 'dialog', 'aria-label': 'Matn sozlamalari' },
+    h('div', { class: 'pop-label' }, 'Matn öçlami'),
+    h('div', { class: 'font-row' },
+      h('button', { type: 'button', class: 'font-step', 'aria-label': 'Matnni kiçiklaştiriş', onclick: () => setFont(-1) }, 'A−'),
+      fontOut,
+      h('button', { type: 'button', class: 'font-step big', 'aria-label': 'Matnni kattalaştiriş', onclick: () => setFont(1) }, 'A+')),
+    h('div', { class: 'pop-label' }, 'Öqiş foni'),
+    readerBgSwatches((id) => { applyReaderBg(readingCard, id); paintDot(); }));
   const bgWrap = h('div', { class: 'bg-wrap' },
-    h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Fon rangi', title: 'Fon rangi', onclick: (e) => { e.stopPropagation(); bgPop.classList.toggle('hidden'); } }, bgDot),
+    h('button', { type: 'button', class: 'icon-btn aa-btn', 'aria-label': 'Matn öçlami va fon', title: 'Matn öçlami va fon', onclick: (e) => { e.stopPropagation(); bgPop.classList.toggle('hidden'); } }, h('span', { class: 'aa' }, 'Aa'), bgDot),
     bgPop);
   const closeBgPop = (e) => { if (!bgWrap.contains(e.target)) bgPop.classList.add('hidden'); };
   document.addEventListener('click', closeBgPop);
   cleanups.push(() => document.removeEventListener('click', closeBgPop));
-  const header = h('header', { class: 'stack', style: { gap: '10px', marginBottom: '12px' } },
-    h('div', { class: 'row between', style: { flexWrap: 'wrap', gap: '8px' } },
-      OWN ? null : h('span', { class: 'small muted' }, L.titleOriginal),
-      h('div', { class: 'reader-tools' },
-        h('button', { type: 'button', class: 'icon-btn toc-btn', 'aria-label': 'Bölimlar röyxati', onclick: () => { toc.classList.add('open'); back.classList.remove('hidden'); } }, icon('list')),
-        h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Matnni kiçiklaştiriş', onclick: () => setFont(-1) }, h('span', { style: { fontWeight: 800, fontSize: '13px' } }, 'A−')),
-        h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Matnni kattalaştiriş', onclick: () => setFont(1) }, h('span', { style: { fontWeight: 800, fontSize: '17px' } }, 'A+')),
-        bgWrap,
-        bookmarkButton({ targetType: 'lesson', targetId: L.id, title: L.titleUz }, data.saved),
-        flagBtn,
-        h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'AI yordamçi', title: 'AI yordamçi', onclick: () => openPanel('ai') }, icon('sparkles')),
-        h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Qaydlar', title: 'Qaydlar', onclick: () => openPanel('notes') }, icon('note')))),
+  const tools = h('div', { class: 'reader-tools', role: 'toolbar', 'aria-label': 'Dars asboblari' },
+    h('button', { type: 'button', class: 'icon-btn toc-btn', 'aria-label': 'Bölimlar röyxati', title: 'Bölimlar röyxati', onclick: () => { toc.classList.add('open'); back.classList.remove('hidden'); } }, icon('list')),
+    bgWrap,
+    bookmarkButton({ targetType: 'lesson', targetId: L.id, title: L.titleUz }, data.saved),
+    flagBtn,
+    h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'AI yordamçi', title: 'AI yordamçi', onclick: () => openPanel('ai') }, icon('sparkles')),
+    h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Qaydlar', title: 'Qaydlar', onclick: () => openPanel('notes') }, icon('note')));
+  const header = h('header', { class: 'reader-header' },
+    OWN ? null : h('div', { class: 'small muted' }, L.titleOriginal),
+    h('div', { class: 'lesson-bar' }, h('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Dars körinişi' }, tabBtns), tools),
     data.aliasOf ? h('div', { class: 'banner info' }, icon('info', 'sm'), h('span', {}, `Dizayndagi “${params.sectionId}” bölimi kitobning şu bobiga kiradi.`)) : null,
-    data.updatedSinceRead ? h('div', { class: 'banner info' }, icon('refresh', 'sm'), h('span', {}, 'Siz öqiganingizdan keyin bu dars yangilangan. Özgarişlarni körib çiqing.')) : null,
-    h('div', { class: 'tabs', role: 'tablist', 'aria-label': 'Dars körinişi' }, tabBtns));
+    data.updatedSinceRead ? h('div', { class: 'banner info' }, icon('refresh', 'sm'), h('span', {}, 'Siz öqiganingizdan keyin bu dars yangilangan. Özgarişlarni körib çiqing.')) : null);
 
   const bar = h('div', { class: 'card reader-actions' },
     doneBtn,
-    data.questionCount ? h('button', { type: 'button', class: 'btn', onclick: startQuiz }, icon('test'), `Test yeçiş (${data.questionCount})`) : h('a', { class: 'btn', href: `/practice?topic=${L.topicId}` }, icon('test'), 'Testlar'),
-    data.next ? h('a', { class: 'btn', href: `/topics/${L.topicId}/sections/${data.next.id}` }, 'Keyingi bölim', icon('right')) : h('a', { class: 'btn', href: `/topics/${L.topicId}` }, 'Mavzuga qaytiş', icon('right')));
+    data.questionCount ? h('button', { type: 'button', class: 'btn ra-test', onclick: startQuiz }, icon('test', 'sm'), 'Test yeçiş', h('span', { class: 'ra-count' }, String(data.questionCount))) : h('a', { class: 'btn ra-test', href: `/practice?topic=${L.topicId}` }, icon('test', 'sm'), 'Testlar'),
+    data.next ? h('a', { class: 'btn primary ra-next', href: `/topics/${L.topicId}/sections/${data.next.id}` }, 'Keyingi bölim', icon('right', 'sm')) : h('a', { class: 'btn primary ra-next', href: `/topics/${L.topicId}` }, 'Mavzuga qaytiş', icon('right', 'sm')));
 
   applyReaderBg(readingCard);
   readingCard.append(header, prose);

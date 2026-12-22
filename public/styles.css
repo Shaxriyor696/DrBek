@@ -462,9 +462,6 @@ h1 { font-size: clamp(26px, 2.6vw, 38px); letter-spacing: -.02em; }
 .toc > a { border: 1px solid #E3ECEB; margin-bottom: 8px; background: #fff; }
 .toc > a[aria-current="page"] { border-color: var(--primary); }
 .reading { padding: 16px clamp(16px, 2.4vw, 30px) 24px; }
-.reading .tabs { margin-bottom: 14px; }
-.reader-actions { display: grid; grid-template-columns: 1.2fr 1.2fr 1fr; gap: 18px; margin-top: 18px; padding: 16px 20px; }
-.reader-actions .btn { min-height: 58px; font-size: 18px; border-radius: 16px; }
 .side-panel .panel-title { display: flex; gap: 10px; align-items: center; font-size: 21px; font-weight: 800; margin: 4px 0 6px; }
 .side-panel .panel-title svg.i { width: 34px; height: 34px; color: var(--primary); }
 .quick { display: flex; flex-wrap: wrap; gap: 8px; }
@@ -636,7 +633,6 @@ h1 { font-size: clamp(26px, 2.6vw, 38px); letter-spacing: -.02em; }
   .ai-layout { grid-template-columns: 200px minmax(0, 1fr); } .ai-layout > :last-child { display: none; }
   .set-layout { grid-template-columns: minmax(0, 1fr); }
   .res-hero { grid-template-columns: auto 1fr; } .res-hero .art, .res-hero .medal-w { display: none; }
-  .reader-actions { grid-template-columns: 1fr 1fr 1fr; }
 }
 @media (max-width: 1100px) { .g4 { grid-template-columns: repeat(2, minmax(0, 1fr)); } .stat-row.four { grid-template-columns: repeat(2, minmax(0, 1fr)); } .an-grid, .an-grid2 { grid-template-columns: minmax(0, 1fr); } }
 @media (max-width: 900px) { .saved-layout, .ai-layout { grid-template-columns: minmax(0, 1fr); } .folders { display: flex; overflow-x: auto; gap: 6px; } .folders > * { width: auto !important; flex: none; } .threads { position: static; max-height: 340px; min-height: 0; } }
@@ -647,7 +643,6 @@ h1 { font-size: clamp(26px, 2.6vw, 38px); letter-spacing: -.02em; }
   .cont-card h2 { font-size: 30px; }
   .t-hero .lead { font-size: 16px; }
   .sec-row { grid-template-columns: 44px minmax(0, 1fr) 20px; } .sec-row .state { display: none; }
-  .reader-actions { grid-template-columns: 1fr; padding: 12px; } .reader-actions .btn { min-height: 50px; font-size: 16px; }
   .res-hero { grid-template-columns: 1fr; justify-items: center; text-align: left; }
   .form-row { grid-template-columns: 1fr; gap: 6px; }
   .q-card { padding: 18px; } .opt { font-size: 16px; }
@@ -1485,6 +1480,58 @@ svg.i.nav-ic, .nav a:hover svg.nav-ic, .nav a[aria-current="page"] svg.nav-ic { 
 .card.reading[data-bg] .tabs button[aria-selected="true"] { background: #fff; }
 .card.reading[data-bg] .banner.info { background: rgba(255, 255, 255, .5); }
 .card.reading[data-bg] .icon-btn { background: rgba(255, 255, 255, .55); }
+
+/* ---------------------------------------------------------------- reader toolbar + bottom actions
+   One compact bar: view tabs on the left, borderless tool icons on the right. Font size and
+   reading background live in one "Aa" popover. On phones the tools sit in their own row above
+   the tabs, and the tabs use short labels so all four fit on one line. */
+.reader-header { display: flex; flex-direction: column; gap: 10px; margin-bottom: 18px; }
+.lesson-bar { display: flex; align-items: center; gap: 8px 12px; flex-wrap: wrap; }
+.lesson-bar .tabs { flex: 1 1 440px; max-width: 600px; min-width: 0; flex-wrap: nowrap; overflow: visible; padding: 4px; }
+.lesson-bar .tabs button { flex: 1 1 0; min-height: 40px; padding: 0 12px; font-size: 15px; }
+.tabs .t-sm { display: none; }
+.reader-tools { display: flex; align-items: center; gap: 2px; margin-left: auto; flex: none; }
+.reader-tools .icon-btn, .card.reading[data-bg] .reader-tools .icon-btn { width: 40px; height: 40px; border: 0; border-radius: 10px; background: transparent; color: var(--text-2, #45556B); box-shadow: none; }
+.reader-tools .icon-btn:hover { background: rgba(13, 110, 112, .08); color: var(--text); }
+.reader-tools .icon-btn[aria-pressed="true"] { background: rgba(13, 110, 112, .12); color: var(--primary); }
+.reader-tools .icon-btn svg.i { width: 21px; height: 21px; }
+.reader-tools .toc-btn { display: none; }
+.aa-btn { position: relative; }
+.aa-btn .aa { font-weight: 800; font-size: 16px; letter-spacing: -.02em; }
+.aa-btn .bg-dot { position: absolute; right: 5px; bottom: 6px; width: 9px; height: 9px; border-width: 1px; }
+.reader-tools .bg-pop { left: auto; right: -40px; transform: none; padding: 14px; min-width: 228px; }
+.pop-label { font-size: 12px; font-weight: 800; color: var(--muted, #6B7A90); margin: 0 0 8px; }
+.pop-label + .bg-swatches { gap: 8px; }
+.font-row { display: flex; align-items: center; gap: 8px; margin-bottom: 14px; }
+.font-step { width: 44px; height: 38px; border-radius: 10px; border: 1px solid var(--border); background: #fff; font-weight: 800; font-size: 13px; cursor: pointer; color: var(--text); }
+.font-step.big { font-size: 18px; }
+.font-step:hover { background: var(--accent); }
+.font-out { flex: 1; text-align: center; font-weight: 700; font-size: 14px; color: var(--text); }
+.bg-pop .bg-swatch { width: 34px; height: 34px; }
+
+.reader-actions { display: flex; align-items: center; gap: 10px; margin-top: 16px; padding: 12px; }
+.reader-actions .btn { min-height: 46px; font-size: 15px; border-radius: 12px; padding: 0 18px; }
+.reader-actions .ra-done { margin-right: auto; }
+.reader-actions .ra-done:not(.soft) { background: #fff; border: 1.5px solid var(--border); }
+.reader-actions .ra-done:not(.soft):hover { border-color: var(--primary); color: var(--primary); }
+.reader-actions .ra-done.soft { color: var(--primary); }
+.reader-actions .ra-test { background: #fff; border: 1.5px solid var(--border); }
+.reader-actions .ra-test:hover { border-color: var(--primary); }
+.ra-count { display: inline-grid; place-items: center; min-width: 24px; height: 22px; padding: 0 7px; border-radius: 999px; background: rgba(13, 110, 112, .12); color: var(--primary); font-size: 12px; font-weight: 800; }
+
+@media (max-width: 900px) { .reader-tools .toc-btn { display: inline-grid; } }
+@media (max-width: 720px) {
+  .lesson-bar { flex-direction: column; align-items: stretch; gap: 8px; }
+  .reader-tools { order: -1; margin-left: 0; justify-content: space-between; padding: 2px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  .reader-tools .icon-btn, .card.reading[data-bg] .reader-tools .icon-btn { width: 42px; height: 42px; }
+  .reader-tools .bg-pop { right: auto; left: 0; }
+  .lesson-bar .tabs { max-width: none; }
+  .lesson-bar .tabs button { padding: 0 6px; font-size: 14px; min-height: 38px; }
+  .tabs .t-lg { display: none; } .tabs .t-sm { display: inline; }
+  .reader-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px; }
+  .reader-actions .ra-done { grid-column: 1 / -1; margin: 0; }
+  .reader-actions .btn { min-height: 46px; font-size: 15px; padding: 0 10px; }
+}
 
 /* ---------------------------------------------------------------- content protection (js/protect.js) */
 img, svg, video, canvas { -webkit-user-drag: none; user-drag: none; -webkit-touch-callout: none; }
