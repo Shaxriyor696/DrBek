@@ -1498,7 +1498,10 @@ svg.i.nav-ic, .nav a:hover svg.nav-ic, .nav a[aria-current="page"] svg.nav-ic { 
 .reader-tools .toc-btn { display: none; }
 .aa-btn { position: relative; }
 .aa-btn .aa { font-weight: 800; font-size: 16px; letter-spacing: -.02em; }
-.aa-btn .bg-dot { position: absolute; right: 5px; bottom: 6px; width: 9px; height: 9px; border-width: 1px; }
+.pal-btn { position: relative; }
+.pal-btn .bg-dot { position: absolute; right: 4px; bottom: 5px; width: 11px; height: 11px; border: 1.5px solid #fff; box-shadow: 0 0 0 1px #9AA9A7; }
+.bg-list .bg-swatches { display: grid; grid-template-columns: 34px 1fr; gap: 8px 12px; align-items: center; }
+.bg-name { font-size: 14px; font-weight: 600; color: var(--text); cursor: pointer; }
 .reader-tools .bg-pop { left: auto; right: -40px; transform: none; padding: 14px; min-width: 228px; }
 .pop-label { font-size: 12px; font-weight: 800; color: var(--muted, #6B7A90); margin: 0 0 8px; }
 .pop-label + .bg-swatches { gap: 8px; }
@@ -1525,7 +1528,7 @@ svg.i.nav-ic, .nav a:hover svg.nav-ic, .nav a[aria-current="page"] svg.nav-ic { 
   .reader-tools { order: -1; margin-left: 0; justify-content: space-between; padding: 2px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
   .reader-tools .icon-btn, .card.reading[data-bg] .reader-tools .icon-btn { width: 42px; height: 42px; }
   .reader-tools .bg-pop { right: auto; left: 0; }
-  .lesson-bar .tabs { max-width: none; }
+  .lesson-bar .tabs { max-width: none; flex: none; }
   .lesson-bar .tabs button { padding: 0 6px; font-size: 14px; min-height: 38px; }
   .tabs .t-lg { display: none; } .tabs .t-sm { display: inline; }
   .reader-actions { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; padding: 10px; }

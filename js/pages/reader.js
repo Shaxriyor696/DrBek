@@ -1,9 +1,9 @@
-import { h, icon, mount, toast, inline, rid, emptyBox, fmtDate, uiZoom } from '../ui.js?v=mxz3rp9v';
-import { get, post, patch, del } from '../api.js?v=mxz3rp9v';
-import { bookmarkButton, openFigure, figureBlock, statusBadge, figLabel, READER_BGS, getReaderBg, applyReaderBg, readerBgSwatches } from '../common.js?v=mxz3rp9v';
-import { createChat } from '../chat.js?v=mxz3rp9v';
-import { setDirty, loc, replaceUrlQuiet } from '../main.js?v=mxz3rp9v';
-import { normalizeSearchText as n } from '../search-text.js?v=mxz3rp9v';
+import { h, icon, mount, toast, inline, rid, emptyBox, fmtDate, uiZoom } from '../ui.js?v=mxz4bg1p';
+import { get, post, patch, del } from '../api.js?v=mxz4bg1p';
+import { bookmarkButton, openFigure, figureBlock, statusBadge, figLabel, READER_BGS, getReaderBg, applyReaderBg, readerBgSwatches } from '../common.js?v=mxz4bg1p';
+import { createChat } from '../chat.js?v=mxz4bg1p';
+import { setDirty, loc, replaceUrlQuiet } from '../main.js?v=mxz4bg1p';
+import { normalizeSearchText as n } from '../search-text.js?v=mxz4bg1p';
 
 const BOOK_TABS = [['simple', 'Umumiy ma’lumot', 'Umumiy'], ['uzfull', 'Ma’lumot (UZ)', 'UZ'], ['full', 'Ma’lumot (EN)', 'EN'], ['terms', 'Atamalar'], ['source', 'Manba']];
 // iMedu's own rewritten lessons: no book text, the full Uzbek text lives in blocks.full
@@ -402,22 +402,31 @@ export async function reader({ el, params, query, state, navigate, setTitle }) {
   const bgDot = h('span', { class: 'bg-dot' });
   const paintDot = () => { bgDot.style.background = READER_BGS.find((b) => b.id === getReaderBg()).color; };
   paintDot();
-  const bgPop = h('div', { class: 'bg-pop hidden', role: 'dialog', 'aria-label': 'Matn sozlamalari' },
+  // two separate popovers: text size ("Aa") and reading background (palette)
+  const fontPop = h('div', { class: 'bg-pop hidden', role: 'dialog', 'aria-label': 'Matn öçlami' },
     h('div', { class: 'pop-label' }, 'Matn öçlami'),
     h('div', { class: 'font-row' },
       h('button', { type: 'button', class: 'font-step', 'aria-label': 'Matnni kiçiklaştiriş', onclick: () => setFont(-1) }, 'A−'),
       fontOut,
-      h('button', { type: 'button', class: 'font-step big', 'aria-label': 'Matnni kattalaştiriş', onclick: () => setFont(1) }, 'A+')),
-    h('div', { class: 'pop-label' }, 'Öqiş foni'),
-    readerBgSwatches((id) => { applyReaderBg(readingCard, id); paintDot(); }));
+      h('button', { type: 'button', class: 'font-step big', 'aria-label': 'Matnni kattalaştiriş', onclick: () => setFont(1) }, 'A+')));
+  const bgPop = h('div', { class: 'bg-pop hidden', role: 'dialog', 'aria-label': 'Orqa fon rangi' },
+    h('div', { class: 'pop-label' }, 'Orqa fon rangi'),
+    h('div', { class: 'bg-list' }, readerBgSwatches((id) => { applyReaderBg(readingCard, id); paintDot(); bgPop.classList.add('hidden'); })));
+  bgPop.querySelectorAll('.bg-swatch').forEach((b, i) => b.after(h('span', { class: 'bg-name', onclick: () => b.click() }, READER_BGS[i].name)));
+  const pops = [fontPop, bgPop];
+  const toggle = (pop) => (e) => { e.stopPropagation(); const open = pop.classList.contains('hidden'); pops.forEach((p) => p.classList.add('hidden')); if (open) pop.classList.remove('hidden'); };
+  const fontWrap = h('div', { class: 'bg-wrap' },
+    h('button', { type: 'button', class: 'icon-btn aa-btn', 'aria-label': 'Matn öçlami', title: 'Matn öçlami', onclick: toggle(fontPop) }, h('span', { class: 'aa' }, 'Aa')),
+    fontPop);
   const bgWrap = h('div', { class: 'bg-wrap' },
-    h('button', { type: 'button', class: 'icon-btn aa-btn', 'aria-label': 'Matn öçlami va fon', title: 'Matn öçlami va fon', onclick: (e) => { e.stopPropagation(); bgPop.classList.toggle('hidden'); } }, h('span', { class: 'aa' }, 'Aa'), bgDot),
+    h('button', { type: 'button', class: 'icon-btn pal-btn', 'aria-label': 'Orqa fon rangi', title: 'Orqa fon rangi', onclick: toggle(bgPop) }, icon('palette'), bgDot),
     bgPop);
-  const closeBgPop = (e) => { if (!bgWrap.contains(e.target)) bgPop.classList.add('hidden'); };
+  const closeBgPop = (e) => { if (!fontWrap.contains(e.target)) fontPop.classList.add('hidden'); if (!bgWrap.contains(e.target)) bgPop.classList.add('hidden'); };
   document.addEventListener('click', closeBgPop);
   cleanups.push(() => document.removeEventListener('click', closeBgPop));
   const tools = h('div', { class: 'reader-tools', role: 'toolbar', 'aria-label': 'Dars asboblari' },
     h('button', { type: 'button', class: 'icon-btn toc-btn', 'aria-label': 'Bölimlar röyxati', title: 'Bölimlar röyxati', onclick: () => { toc.classList.add('open'); back.classList.remove('hidden'); } }, icon('list')),
+    fontWrap,
     bgWrap,
     bookmarkButton({ targetType: 'lesson', targetId: L.id, title: L.titleUz }, data.saved),
     flagBtn,
