@@ -1525,8 +1525,9 @@ svg.i.nav-ic, .nav a:hover svg.nav-ic, .nav a[aria-current="page"] svg.nav-ic { 
 @media (max-width: 900px) { .reader-tools .toc-btn { display: inline-grid; } }
 @media (max-width: 720px) {
   .lesson-bar { flex-direction: column; align-items: stretch; gap: 8px; }
-  .reader-tools { order: -1; margin-left: 0; justify-content: space-between; padding: 2px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
-  .reader-tools .icon-btn, .card.reading[data-bg] .reader-tools .icon-btn { width: 42px; height: 42px; }
+  .reader-tools { order: -1; margin-left: 0; justify-content: space-between; flex-wrap: nowrap; gap: 0; padding: 2px; border-bottom: 1px solid var(--border); padding-bottom: 8px; }
+  .reader-tools > * { flex: 0 1 42px; min-width: 0; }
+  .reader-tools .icon-btn, .card.reading[data-bg] .reader-tools .icon-btn { width: 100%; max-width: 42px; min-width: 34px; height: 42px; padding: 0; }
   .reader-tools .bg-pop { right: auto; left: 0; }
   .lesson-bar .tabs { max-width: none; flex: none; }
   .lesson-bar .tabs button { padding: 0 6px; font-size: 14px; min-height: 38px; }
