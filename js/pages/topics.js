@@ -1,9 +1,9 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=mxzriwil';
-import { get } from '../api.js?v=mxzriwil';
-import { bookmarkButton } from '../common.js?v=mxzriwil';
-import { loc } from '../main.js?v=mxzriwil';
-import { normalizeSearchText as norm } from '../search-text.js?v=mxzriwil';
-import { themeVars } from '../topic-theme.js?v=mxzriwil';
+import { h, icon, mount, emptyBox } from '../ui.js?v=mxzrweau';
+import { get } from '../api.js?v=mxzrweau';
+import { bookmarkButton } from '../common.js?v=mxzrweau';
+import { loc } from '../main.js?v=mxzrweau';
+import { normalizeSearchText as norm } from '../search-text.js?v=mxzrweau';
+import { themeVars } from '../topic-theme.js?v=mxzrweau';
 
 export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 
@@ -62,7 +62,6 @@ export async function catalog({ el }) {
       h('div', { class: 'grow', style: { position: 'relative' } }, h('span', { style: { position: 'absolute', left: '14px', top: '13px', color: 'var(--text-2)' } }, icon('search')),
         input),
       count),
-    access === 'review_preview' ? h('p', { class: 'preview-chip', style: { marginBottom: '14px' } }, icon('info', 'sm'), 'Oldindan köriş: darslar hali ekspert tekşiruvidan ötmagan') : null,
     grid);
   draw();
   if (loc.anchor) document.getElementById(loc.anchor.slice(1))?.scrollIntoView({ block: 'center' });

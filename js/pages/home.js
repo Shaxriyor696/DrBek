@@ -1,8 +1,8 @@
-import { h, icon, mount, ring, fmtMin } from '../ui.js?v=mxzriwil';
-import { get } from '../api.js?v=mxzriwil';
-import { topicCard } from './topics.js?v=mxzriwil';
-import { state } from '../main.js?v=mxzriwil';
-import { themeVars } from '../topic-theme.js?v=mxzriwil';
+import { h, icon, mount, ring, fmtMin } from '../ui.js?v=mxzrweau';
+import { get } from '../api.js?v=mxzrweau';
+import { topicCard } from './topics.js?v=mxzrweau';
+import { state } from '../main.js?v=mxzrweau';
+import { themeVars } from '../topic-theme.js?v=mxzrweau';
 
 const WD = ['Du', 'Se', 'Ç', 'Pa', 'Ju', 'Şa', 'Ya'];
 const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };
@@ -85,7 +85,6 @@ export async function dashboard({ el }) {
       h('p', { class: 'm-hello m-only' }, `Salom${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}`),
       h('div', { class: 'd-only' }, h('p', { class: 'hello' }, `${greeting()}${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}!`), h('h1', {}, 'Fiziologiyani tizimli örganing'), h('p', { class: 'sub' }, '15 asosiy mavzu · kitob asosida · AI yordamçi bilan.')),
       t.access === 'review_preview' ? h('span', { class: 'preview-chip', title: 'Darslar kitobga asoslangan; özbekça matnlar Claude yordamida tayyorlangan va ekspert tekşiruvini kutmoqda.' }, icon('info', 'sm'), 'Oldindan köriş rejimi') : null),
-    d.sample ? h('div', { class: 'banner info', style: { margin: '0 0 14px' } }, icon('info', 'sm'), h('span', {}, 'Web köriniş: grafiklar uçun 1 haftalik namuna faoliyat qöşilgan. ', h('a', { href: '/settings' }, 'Tozalaş'))) : null,
     h('div', { class: 'dash-hero' }, contCard, mGoal, goal, cov),
     steps,
     h('div', { class: 'kpi-row dash-kpis' },

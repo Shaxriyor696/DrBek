@@ -1,6 +1,6 @@
-import { h, icon, mount, toast, modal } from '../ui.js?v=mxzriwil';
-import { get, post } from '../api.js?v=mxzriwil';
-import { statusBadge, openFigure, figLabel } from '../common.js?v=mxzriwil';
+import { h, icon, mount, toast, modal } from '../ui.js?v=mxzrweau';
+import { get, post } from '../api.js?v=mxzrweau';
+import { statusBadge, openFigure, figLabel } from '../common.js?v=mxzrweau';
 
 export async function admin({ el, state }) {
   const d = await get('/api/admin/overview');
