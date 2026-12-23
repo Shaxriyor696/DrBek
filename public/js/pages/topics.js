@@ -62,7 +62,6 @@ export async function catalog({ el }) {
       h('div', { class: 'grow', style: { position: 'relative' } }, h('span', { style: { position: 'absolute', left: '14px', top: '13px', color: 'var(--text-2)' } }, icon('search')),
         input),
       count),
-    access === 'review_preview' ? h('p', { class: 'preview-chip', style: { marginBottom: '14px' } }, icon('info', 'sm'), 'Oldindan köriş: darslar hali ekspert tekşiruvidan ötmagan') : null,
     grid);
   draw();
   if (loc.anchor) document.getElementById(loc.anchor.slice(1))?.scrollIntoView({ block: 'center' });
