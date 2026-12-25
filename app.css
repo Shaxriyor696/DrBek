@@ -1604,3 +1604,12 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
   .chat-page .chat-log { min-height: 36vh; }
   .chat .chat-input .chat-bar .btn { width: 36px; height: 36px; }
 }
+
+/* Suhbatlar ro'yxati: sarlavha qatori bosiladi, telefonda boshida yig'iq turadi */
+.threads .th-fold { display: flex; align-items: center; gap: 8px; flex: 1; min-width: 0; border: 0; background: transparent; padding: 0; text-align: left; cursor: pointer; color: inherit; font: inherit; }
+.threads .th-fold .th-h2 { margin: 0; }
+.threads .th-chev { margin-left: auto; color: var(--muted, #5B6B82); display: inline-grid; transition: transform .15s; }
+.threads:not(.collapsed) .th-chev { transform: rotate(180deg); }
+.threads.collapsed > :not(.th-head) { display: none; }
+.threads.collapsed { padding-bottom: 14px; }
+@media (min-width: 721px) { .threads .th-chev { display: none; } .threads .th-fold { cursor: default; pointer-events: none; } }
