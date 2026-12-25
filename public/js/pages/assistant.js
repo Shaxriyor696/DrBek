@@ -85,9 +85,7 @@ export async function assistant({ el, query, state }) {
     const tid = th?.topicId || topicId;
     chat = createChat({ threadId: current, topicId: tid, lessonId: th?.lessonId || null, onSources: drawSources, onThread: (t) => { threads.unshift(t); current = t.id; drawList(); } });
     mount(chatBox,
-      h('div', { class: 'row between', style: { alignItems: 'flex-start' } },
-        h('div', {}, h('h1', { class: 'row', style: { margin: 0, fontSize: 'clamp(24px,2.4vw,34px)', flexWrap: 'nowrap' } }, h('img', { class: 'ai-ava ai-ava-lg', src: '/assets/ai-mascot.webp', alt: '', width: 44, height: 44 }), 'Doktor AI'),
-          h('p', { class: 'muted', style: { margin: '4px 0 0' } }, 'iMedu Doktor AI tibbiyot böyiça istalgan savolingizga javob beradi.'))),
+      h('h1', { class: 'sr-only' }, 'Doktor AI'),
       tid ? h('span', { class: 'ctx-pill', style: { alignSelf: 'flex-start' } }, icon('layers', 'sm'), `${tid} ${tTitle(tid) || ''}`, th?.lessonId ? [icon('arrowRight', 'sm'), th.title] : null) : null,
       chat.el);
     drawSources([]);
