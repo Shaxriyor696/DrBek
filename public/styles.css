@@ -1652,3 +1652,7 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 @media (max-width: 720px) {
   .chat-page .chat-form { position: sticky; bottom: calc(66px + env(safe-area-inset-bottom)); z-index: 5; background: var(--bg, #fff); padding-top: 6px; }
 }
+
+/* Doktor AI belgisi: yulduzcha o'rniga maskot rasmi */
+.ai-ava { width: 26px; height: 26px; flex: none; object-fit: contain; filter: drop-shadow(0 2px 3px rgba(11,102,208,.25)); }
+.ai-ava-lg { width: 44px; height: 44px; margin-right: 2px; }

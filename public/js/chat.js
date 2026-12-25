@@ -156,7 +156,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     const sources = m.context?.sources || [];
     const warn = { no_source: 'Manbada topilmadi', unavailable: 'AI ulanmagan', timeout: 'Vaqt tugadi', error: 'Xato', stopped: 'Töxtatildi', refused: 'Javob berilmadi' }[m.status];
     return h('div', { class: 'msg ai' },
-      h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, icon('sparkles', 'sm'), 'Doktor AI', warn ? h('span', { class: 'badge warn' }, warn) : null,
+      h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, h('img', { class: 'ai-ava', src: '/assets/ai-mascot.webp', alt: '', width: 26, height: 26 }), 'Doktor AI', warn ? h('span', { class: 'badge warn' }, warn) : null,
       ),
       answerBody(m.status === 'error' ? netMsg(m.content || '') : m.content || '', m.citations, sources),
       sourceList(sources, m.citations),
@@ -237,7 +237,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     log.appendChild(renderMsg({ role: 'user', content: userText, context: { selection: sel?.text } }));
     const typing = () => h('span', { class: 'typing', role: 'status', 'aria-label': 'Javob tayyorlanmoqda' }, h('i'), h('i'), h('i'));
     const live = h('div', { class: 'bubble' }, typing());
-    const liveWrap = h('div', { class: 'msg ai' }, h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, icon('sparkles', 'sm'), 'Doktor AI'), live);
+    const liveWrap = h('div', { class: 'msg ai' }, h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, h('img', { class: 'ai-ava', src: '/assets/ai-mascot.webp', alt: '', width: 26, height: 26 }), 'Doktor AI'), live);
     log.appendChild(liveWrap); log.scrollTop = log.scrollHeight;
     busy = new AbortController();
     mount(sendBtn, icon('stop')); sendBtn.type = 'button'; sendBtn.setAttribute('aria-label', 'Töxtatiş');
