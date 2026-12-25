@@ -10,7 +10,11 @@ export async function assistant({ el, query, state }) {
   const { topics } = await get('/api/topics');
   let current = query.thread || null;
   const topicId = query.topic || null;
-  const listBox = h('nav', { class: 'card threads', 'aria-label': 'Suhbatlar' });
+  // On phones the conversation list starts folded: only its header row shows, tap it to open.
+  const phone = window.matchMedia('(max-width: 720px)').matches;
+  let listOpen = !phone;
+  const listBox = h('nav', { class: 'card threads' + (listOpen ? '' : ' collapsed'), 'aria-label': 'Suhbatlar' });
+  const setOpen = (v) => { listOpen = v; listBox.classList.toggle('collapsed', !v); drawList(); };
   const chatBox = h('section', { class: 'card pad chat-page', style: { minWidth: 0, display: 'flex', flexDirection: 'column', gap: '10px' } });
   const srcBox = h('aside', { class: 'card pad' });
   let chat = null;
@@ -53,15 +57,18 @@ export async function assistant({ el, query, state }) {
           h('span', { class: 'th-check' }, on ? icon('check', 'sm') : null), meta));
     }
     return h('div', { class: 'th-row' },
-      h('button', { type: 'button', class: 'th', 'aria-current': String(t.id === current), onclick: () => { current = t.id; openChat(); } }, icon(TOPIC_IC[t.topicId] || 'sparkles', 'sm'), meta),
+      h('button', { type: 'button', class: 'th', 'aria-current': String(t.id === current), onclick: () => { current = t.id; if (phone) { listOpen = false; listBox.classList.add('collapsed'); } openChat(); } }, icon(TOPIC_IC[t.topicId] || 'sparkles', 'sm'), meta),
       h('button', { type: 'button', class: 'th-del', 'aria-label': 'Suhbatni öçiriş', title: 'Öçiriş', onclick: () => removeOne(t) }, icon('trash', 'sm')));
   }
   function drawList() {
     const allOn = threads.length > 0 && picked.size === threads.length;
     mount(listBox,
       h('div', { class: 'th-head' },
-        h('h2', { class: 'th-h2' }, icon('message'), h('span', { class: 'th-h2-t' }, 'Suhbatlar'), threads.length ? h('span', { class: 'th-count' }, threads.length) : null),
-        threads.length ? h('button', { type: 'button', class: 'th-tool' + (selecting ? ' on' : ''), title: selecting ? 'Tanlaşni bekor qiliş' : 'Tanlab öçiriş', 'aria-label': selecting ? 'Tanlaşni bekor qiliş' : 'Tanlab öçiriş', 'aria-pressed': String(selecting), onclick: () => { selecting = !selecting; picked.clear(); drawList(); } }, icon(selecting ? 'x' : 'checkCircle', 'sm')) : null),
+        h('button', { type: 'button', class: 'th-fold', 'aria-expanded': String(listOpen), onclick: () => setOpen(!listOpen) },
+          h('h2', { class: 'th-h2' }, icon('message'), h('span', { class: 'th-h2-t' }, 'Suhbatlar'), threads.length ? h('span', { class: 'th-count' }, threads.length) : null),
+          h('span', { class: 'th-chev' }, icon('chevDown', 'sm'))),
+        !listOpen ? h('button', { type: 'button', class: 'th-tool', title: 'Yangi suhbat', 'aria-label': 'Yangi suhbat', onclick: () => { current = null; openChat(); } }, icon('plus', 'sm')) : null,
+        listOpen && threads.length ? h('button', { type: 'button', class: 'th-tool' + (selecting ? ' on' : ''), title: selecting ? 'Tanlaşni bekor qiliş' : 'Tanlab öçiriş', 'aria-label': selecting ? 'Tanlaşni bekor qiliş' : 'Tanlab öçiriş', 'aria-pressed': String(selecting), onclick: () => { selecting = !selecting; picked.clear(); drawList(); } }, icon(selecting ? 'x' : 'checkCircle', 'sm')) : null),
       selecting
         ? h('div', { class: 'th-bulk' },
           h('div', { class: 'th-row' + (allOn ? ' picked' : '') },
