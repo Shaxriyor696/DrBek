@@ -28,9 +28,15 @@ const OVERLAY = `
   <g class="m-cheeks" fill="#FF8E9E"><ellipse cx="392" cy="900" rx="44" ry="22"/><ellipse cx="856" cy="900" rx="44" ry="22"/></g>
 </svg>`;
 
-export function mascot(onOpen) {
+// the mascot artwork with its blink/blush layer (used by the floating button and the chat greeting)
+export function mascotArt() {
   const art = h('span', { class: 'mascot-art' }, h('img', { src: '/assets/ai-mascot.webp', alt: '', width: 400, height: 400, draggable: 'false' }));
   art.insertAdjacentHTML('beforeend', OVERLAY);
+  return art;
+}
+
+export function mascot(onOpen) {
+  const art = mascotArt();
   return h('button', { type: 'button', class: 'mascot', 'aria-label': 'Doktor AI ni oçiş', title: 'Doktor AI', onclick: onOpen },
     h('span', { class: 'mascot-tip' }, 'Savolingiz bormi?'), art);
 }
