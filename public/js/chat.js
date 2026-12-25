@@ -18,10 +18,19 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   let pendingSel = null;
   const notice = h('div', { class: 'banner info hidden', style: { marginBottom: '8px' } });
 
-  const form = h('form', { class: 'stack', style: { gap: '8px' }, onsubmit: (e) => { e.preventDefault(); ask({ text: ta.value.trim() }); } },
+  // Quick actions sit behind a "+" button in the input (like other AI chats), not always on screen.
+  const toolsBtn = h('button', { type: 'button', class: 'btn tools-btn', 'aria-label': 'Tezkor amallar', 'aria-expanded': 'false', title: 'Tezkor amallar' }, icon('plus'));
+  const closeTools = () => { quick.classList.add('hidden'); toolsBtn.classList.remove('open'); toolsBtn.setAttribute('aria-expanded', 'false'); };
+  const quick = h('div', { class: 'quick-menu hidden', role: 'menu' }, QUICK.map(([a, l, ic]) => h('button', { type: 'button', role: 'menuitem', onclick: () => { closeTools(); ask({ action: a, text: ta.value.trim() }); } }, h('span', { style: { color: 'var(--primary)' } }, icon(ic, 'sm')), l)));
+  toolsBtn.addEventListener('click', () => {
+    const open = quick.classList.toggle('hidden') === false;
+    toolsBtn.classList.toggle('open', open); toolsBtn.setAttribute('aria-expanded', String(open));
+  });
+  document.addEventListener('pointerdown', (e) => { if (!quick.classList.contains('hidden') && !quick.contains(e.target) && !toolsBtn.contains(e.target)) closeTools(); });
+  const form = h('form', { class: 'stack chat-form', style: { gap: '8px' }, onsubmit: (e) => { e.preventDefault(); closeTools(); ask({ text: ta.value.trim() }); } },
     ctxChip,
-    h('div', { class: 'quick' }, QUICK.map(([a, l, ic]) => h('button', { type: 'button', onclick: () => ask({ action: a, text: ta.value.trim() }) }, h('span', { style: { color: 'var(--primary)' } }, icon(ic, 'sm')), l))),
-    h('div', { class: 'chat-input' }, ta, micBtn, sendBtn));
+    quick,
+    h('div', { class: 'chat-input' }, toolsBtn, ta, micBtn, sendBtn));
 
   // Voice question: record with MediaRecorder (max 60 s), the server turns it into
   // text, and the text lands in the input box for the student to check and send.
@@ -156,8 +165,8 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
         const lastAi = [...r.messages].reverse().find((m) => m.role !== 'user');
         onSources?.(lastAi?.context?.sources || []);
       } else mount(log, compact
-        ? h('div', { class: 'msg ai chat-hello' }, h('div', { class: 'bubble' }, 'Salom! Savolingizni yozing, mikrofon orqali ayting yoki pastdagi tugmalardan birini tanlang. Javoblar kitobga havola bilan beriladi.'))
-        : h('p', { class: 'small muted' }, 'Savol bering — javob kitobdagi materiallarga havola bilan beriladi.'));
+        ? h('div', { class: 'msg ai chat-hello' }, h('div', { class: 'bubble' }, 'Salom! Men Doktor AI. Savolingizni yozing yoki mikrofon orqali ayting.'))
+        : null);
       log.scrollTop = log.scrollHeight;
     } catch (e) { mount(log, h('p', { class: 'small' }, e.message)); }
   }
