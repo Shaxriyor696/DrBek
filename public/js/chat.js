@@ -98,7 +98,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     rec = r;
     micBtn.classList.add('rec'); mount(micBtn, icon('stop')); micBtn.setAttribute('aria-label', 'Yozişni töxtatiş');
   });
-  const grow = () => { ta.style.height = 'auto'; ta.style.height = `${Math.min(ta.scrollHeight, 280)}px`; };
+  const grow = () => { if (!ta.value) { ta.style.height = ''; return; } ta.style.height = 'auto'; ta.style.height = `${Math.min(ta.scrollHeight, 280)}px`; };
   ta.addEventListener('input', grow);
   ta.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
 
