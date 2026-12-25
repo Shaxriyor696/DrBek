@@ -1,7 +1,7 @@
-import { h, icon, mount, toast, confirmBox, fmtDate } from '../ui.js?v=my2onzcd';
-import { get, post, del } from '../api.js?v=my2onzcd';
-import { createChat } from '../chat.js?v=my2onzcd';
-import { openFigure } from '../common.js?v=my2onzcd';
+import { h, icon, mount, toast, confirmBox, fmtDate } from '../ui.js?v=my2qtvhy';
+import { get, post, del } from '../api.js?v=my2qtvhy';
+import { createChat } from '../chat.js?v=my2qtvhy';
+import { openFigure } from '../common.js?v=my2qtvhy';
 
 const TOPIC_IC = { '03': 'heart', '04': 'heart', '07': 'cloud' };
 
@@ -80,7 +80,7 @@ export async function assistant({ el, query, state }) {
     mount(chatBox,
       h('div', { class: 'row between', style: { alignItems: 'flex-start' } },
         h('div', {}, h('h1', { class: 'row', style: { margin: 0, fontSize: 'clamp(24px,2.4vw,34px)', flexWrap: 'nowrap' } }, h('span', { style: { color: 'var(--primary)' } }, icon('sparkles')), 'Doktor AI'),
-          h('p', { class: 'muted', style: { margin: '4px 0 0' } }, 'Tibbiyot va boşqa istalgan savolingizga javob beradi — iMedu darslariga ham tayanadi.'))),
+          h('p', { class: 'muted', style: { margin: '4px 0 0' } }, 'iMedu Doktor AI tibbiyot böyiça istalgan savolingizga javob beradi.'))),
       tid ? h('span', { class: 'ctx-pill', style: { alignSelf: 'flex-start' } }, icon('layers', 'sm'), `${tid} ${tTitle(tid) || ''}`, th?.lessonId ? [icon('arrowRight', 'sm'), th.title] : null) : null,
       chat.el);
     drawSources([]);

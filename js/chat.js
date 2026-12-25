@@ -1,8 +1,8 @@
 // Source-grounded AI chat widget, shared by the reader side panel and the assistant page.
-import { h, icon, mount, toast } from './ui.js?v=my2onzcd';
-import { get, post, streamPost } from './api.js?v=my2onzcd';
-import { openFigure } from './common.js?v=my2onzcd';
-import { navigate } from './main.js?v=my2onzcd';
+import { h, icon, mount, toast } from './ui.js?v=my2qtvhy';
+import { get, post, streamPost } from './api.js?v=my2qtvhy';
+import { openFigure } from './common.js?v=my2qtvhy';
+import { navigate } from './main.js?v=my2qtvhy';
 
 const QUICK = [['explain', 'Soddalaştir', 'zap'], ['example', 'Misol keltir', 'book'], ['term', 'Atamani izohla', 'file'], ['quiz', 'Savol ber', 'help']];
 
@@ -82,7 +82,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   });
   ta.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
 
-  const el = h('div', { class: 'chat stack', style: { gap: '8px', minHeight: 0 } }, notice, log, h('p', { class: 'xs muted chat-disclaimer', style: { margin: 0 } }, 'Doktor AI xato qilişi mumkin. iMedu darslariga tayangan joylarda manba körsatiladi. Şaxsiy tibbiy maslahat emas.'), form);
+  const el = h('div', { class: 'chat stack', style: { gap: '8px', minHeight: 0 } }, notice, log, form);
 
   function setSelection(sel) {
     pendingSel = sel;
@@ -173,7 +173,8 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     }
     ta.value = ''; setSelection(null);
     log.appendChild(renderMsg({ role: 'user', content: [action ? QUICK.find((q) => q[0] === action)?.[1] || action : '', text].filter(Boolean).join(': '), context: { selection: sel?.text } }));
-    const live = h('div', { class: 'bubble' }, h('span', { class: 'muted' }, 'Manbalar qidirilmoqda…'));
+    const typing = () => h('span', { class: 'typing', role: 'status', 'aria-label': 'Javob tayyorlanmoqda' }, h('i'), h('i'), h('i'));
+    const live = h('div', { class: 'bubble' }, typing());
     const liveWrap = h('div', { class: 'msg ai' }, h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, icon('sparkles', 'sm'), 'Doktor AI'), live);
     log.appendChild(liveWrap); log.scrollTop = log.scrollHeight;
     busy = new AbortController();
@@ -185,7 +186,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
       await streamPost(`/api/chat/threads/${tid}/messages`, { text: text || undefined, action: action || undefined, selection: sel?.text, blockId: sel?.blockId || blockId || undefined, lessonId: lessonId || undefined }, {
         signal: busy.signal,
         onEvent: (ev, d) => {
-          if (ev === 'sources') { sources = d.sources; onSources?.(d.sources); mount(live, h('span', { class: 'muted' }, sources.length ? `${sources.length} ta manba topildi, javob yozilmoqda…` : 'Manba topilmadi.')); }
+          if (ev === 'sources') { sources = d.sources; onSources?.(d.sources); }
           else if (ev === 'delta') { if (!textAcc) mount(live); textAcc += d.text; live.textContent = textAcc; log.scrollTop = log.scrollHeight; }
           else if (ev === 'citation') cits.push(d);
           else if (ev === 'done') liveWrap.replaceWith(renderMsg({ id: d.messageId, role: 'assistant', content: d.content, citations: d.citations, status: d.status === 'complete_uncited' ? 'complete' : d.status, context: { sources } }));
