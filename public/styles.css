@@ -1573,3 +1573,11 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
   --progress: #1A78E0;      /* progress chizig'i */
   --mark: #FFE9BF;          /* matnni belgilash */
 }
+
+/* Doktor AI: "javob tayyorlanmoqda" belgisi (uç nuqta) */
+.typing { display: inline-flex; gap: 5px; align-items: center; height: 1.2em; }
+.typing i { width: 7px; height: 7px; border-radius: 50%; background: var(--primary); opacity: .35; animation: typing-dot 1.2s infinite ease-in-out; }
+.typing i:nth-child(2) { animation-delay: .2s; }
+.typing i:nth-child(3) { animation-delay: .4s; }
+@keyframes typing-dot { 0%, 80%, 100% { opacity: .35; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-4px); } }
+@media (prefers-reduced-motion: reduce) { .typing i { animation: none; opacity: .7; } }
