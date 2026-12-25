@@ -15,7 +15,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   let busy = null; // AbortController while streaming
   let msgs = []; // { role, content } of this conversation, for PDF/Word export
   const log = h('div', { class: 'chat-log', 'aria-live': 'polite' });
-  const ta = h('textarea', { rows: 3, placeholder: 'Savolingizni yozing…', 'aria-label': 'AI ga savol', maxlength: 2000 });
+  const ta = h('textarea', { rows: 1, placeholder: 'Savolingizni yozing…', 'aria-label': 'AI ga savol', maxlength: 2000 });
   const sendBtn = h('button', { type: 'submit', class: 'btn primary', 'aria-label': 'Yuboriş' }, icon('send'));
   const micBtn = h('button', { type: 'button', class: 'btn mic-btn hidden', 'aria-label': 'Ovozli savol', title: 'Ovozli savol: bosing, gapiring, yana bosing' }, icon('mic'));
   const ctxChip = h('div', { class: 'ctx-chip hidden' });
@@ -232,6 +232,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
       mount(log);
     }
     ta.value = ''; grow(); setSelection(null);
+    if (matchMedia('(max-width: 720px)').matches) ta.blur(); // phone: hide the keyboard, shrink the box so the answer has room
     const userText = [action ? QUICK.find((q) => q[0] === action)?.[1] || action : '', text].filter(Boolean).join(': ');
     msgs.push({ role: 'user', content: userText });
     log.appendChild(renderMsg({ role: 'user', content: userText, context: { selection: sel?.text } }));

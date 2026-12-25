@@ -1656,3 +1656,11 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 /* Doktor AI belgisi: yulduzcha o'rniga maskot rasmi */
 .ai-ava { width: 26px; height: 26px; flex: none; object-fit: contain; filter: drop-shadow(0 2px 3px rgba(11,102,208,.25)); }
 .ai-ava-lg { width: 44px; height: 44px; margin-right: 2px; }
+
+/* Doktor AI: yozish maydoni boshida ixcham (1 qator); bosilganda kattalashadi, yuborilgach yana ixchamlashadi */
+.chat .chat-input textarea { min-height: 44px !important; transition: min-height .18s ease; }
+.chat .chat-input:has(textarea:focus) textarea { min-height: 96px !important; }
+@media (max-width: 720px) {
+  .chat .chat-input textarea { min-height: 40px !important; }
+  .chat .chat-input:has(textarea:focus) textarea { min-height: 88px !important; }
+}
