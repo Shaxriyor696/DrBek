@@ -1624,3 +1624,6 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 @media (max-width: 720px) {
   .card.chat-page { background: transparent; border: 0; box-shadow: none; padding: 4px 0 0; }
 }
+/* Doktor AI: yozish maydoni bo'yiga kattaroq */
+.chat .chat-input textarea { min-height: 96px !important; max-height: 280px; }
+.chat .chat-input { padding: 10px 10px 8px; border-radius: 20px; }
