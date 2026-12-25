@@ -1,9 +1,9 @@
-import { h, icon, mount, toast, inline, rid, emptyBox, fmtDate, uiZoom } from '../ui.js?v=my32izs8';
-import { get, post, patch, del } from '../api.js?v=my32izs8';
-import { bookmarkButton, openFigure, figureBlock, statusBadge, figLabel, READER_BGS, getReaderBg, applyReaderBg, readerBgSwatches } from '../common.js?v=my32izs8';
-import { createChat } from '../chat.js?v=my32izs8';
-import { setDirty, loc, replaceUrlQuiet } from '../main.js?v=my32izs8';
-import { normalizeSearchText as n } from '../search-text.js?v=my32izs8';
+import { h, icon, mount, toast, inline, rid, emptyBox, fmtDate, uiZoom } from '../ui.js?v=my3323jn';
+import { get, post, patch, del } from '../api.js?v=my3323jn';
+import { bookmarkButton, openFigure, figureBlock, statusBadge, figLabel, READER_BGS, getReaderBg, applyReaderBg, readerBgSwatches } from '../common.js?v=my3323jn';
+import { createChat } from '../chat.js?v=my3323jn';
+import { setDirty, loc, replaceUrlQuiet } from '../main.js?v=my3323jn';
+import { normalizeSearchText as n } from '../search-text.js?v=my3323jn';
 
 const BOOK_TABS = [['simple', 'Umumiy ma’lumot', 'Umumiy'], ['uzfull', 'Ma’lumot (UZ)', 'UZ'], ['full', 'Ma’lumot (EN)', 'EN'], ['terms', 'Atamalar'], ['source', 'Manba']];
 // iMedu's own rewritten lessons: no book text, the full Uzbek text lives in blocks.full
