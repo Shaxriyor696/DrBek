@@ -1,8 +1,8 @@
 // Source-grounded AI chat widget, shared by the reader side panel and the assistant page.
-import { h, icon, mount, toast } from './ui.js?v=my2r79r6';
-import { get, post, streamPost } from './api.js?v=my2r79r6';
-import { openFigure } from './common.js?v=my2r79r6';
-import { navigate } from './main.js?v=my2r79r6';
+import { h, icon, mount, toast } from './ui.js?v=my2s082y';
+import { get, post, streamPost } from './api.js?v=my2s082y';
+import { openFigure } from './common.js?v=my2s082y';
+import { navigate } from './main.js?v=my2s082y';
 
 const QUICK = [['explain', 'Soddalaştir', 'zap'], ['example', 'Misol keltir', 'book'], ['term', 'Atamani izohla', 'file'], ['quiz', 'Savol ber', 'help']];
 
@@ -10,6 +10,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   let tid = threadId;
   let status = null;
   let busy = null; // AbortController while streaming
+  let msgs = []; // { role, content } of this conversation, for PDF/Word export
   const log = h('div', { class: 'chat-log', 'aria-live': 'polite' });
   const ta = h('textarea', { rows: 2, placeholder: 'Savolingizni yozing…', 'aria-label': 'AI ga savol', maxlength: 2000 });
   const sendBtn = h('button', { type: 'submit', class: 'btn primary', 'aria-label': 'Yuboriş' }, icon('send'));
@@ -21,7 +22,12 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   // Quick actions sit behind a "+" button in the input (like other AI chats), not always on screen.
   const toolsBtn = h('button', { type: 'button', class: 'btn tools-btn', 'aria-label': 'Tezkor amallar', 'aria-expanded': 'false', title: 'Tezkor amallar' }, icon('plus'));
   const closeTools = () => { quick.classList.add('hidden'); toolsBtn.classList.remove('open'); toolsBtn.setAttribute('aria-expanded', 'false'); };
-  const quick = h('div', { class: 'quick-menu hidden', role: 'menu' }, QUICK.map(([a, l, ic]) => h('button', { type: 'button', role: 'menuitem', onclick: () => { closeTools(); ask({ action: a, text: ta.value.trim() }); } }, h('span', { style: { color: 'var(--primary)' } }, icon(ic, 'sm')), l)));
+  const item = (ic, l, fn) => h('button', { type: 'button', role: 'menuitem', onclick: () => { closeTools(); fn(); } }, h('span', { style: { color: 'var(--primary)' } }, icon(ic, 'sm')), l);
+  const quick = h('div', { class: 'quick-menu hidden', role: 'menu' },
+    QUICK.map(([a, l, ic]) => item(ic, l, () => ask({ action: a, text: ta.value.trim() }))),
+    h('div', { class: 'quick-sep', role: 'separator' }),
+    item('download', 'PDF qilib yuklab oliş', () => exportChat('pdf')),
+    item('file', 'Word (.doc) qilib yuklab oliş', () => exportChat('doc')));
   toolsBtn.addEventListener('click', () => {
     const open = quick.classList.toggle('hidden') === false;
     toolsBtn.classList.toggle('open', open); toolsBtn.setAttribute('aria-expanded', String(open));
@@ -30,7 +36,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   const form = h('form', { class: 'stack chat-form', style: { gap: '8px' }, onsubmit: (e) => { e.preventDefault(); closeTools(); ask({ text: ta.value.trim() }); } },
     ctxChip,
     quick,
-    h('div', { class: 'chat-input' }, toolsBtn, ta, micBtn, sendBtn));
+    h('div', { class: 'chat-input' }, ta, h('div', { class: 'chat-bar' }, toolsBtn, h('span', { class: 'grow' }), micBtn, sendBtn)));
 
   // Voice question: record with MediaRecorder (max 60 s), the server turns it into
   // text, and the text lands in the input box for the student to check and send.
@@ -89,6 +95,8 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     rec = r;
     micBtn.classList.add('rec'); mount(micBtn, icon('stop')); micBtn.setAttribute('aria-label', 'Yozişni töxtatiş');
   });
+  const grow = () => { ta.style.height = 'auto'; ta.style.height = `${Math.min(ta.scrollHeight, 200)}px`; };
+  ta.addEventListener('input', grow);
   ta.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
 
   const el = h('div', { class: 'chat stack', style: { gap: '8px', minHeight: 0 } }, notice, log, form);
@@ -154,6 +162,30 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
         onSaveNote ? h('button', { type: 'button', class: 'btn small', onclick: () => onSaveNote(m) }, icon('note', 'sm'), 'Qaydga') : null) : null);
   }
 
+  // Conversation → PDF (the browser's print dialog, "Save as PDF") or Word (.doc = HTML Word opens).
+  function exportChat(kind) {
+    const list = msgs.filter((m) => m.content);
+    if (!list.length) { toast('Hali suhbat yöq: avval savol bering.'); return; }
+    const esc = (t) => String(t).replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
+    const date = new Date().toLocaleString('uz-UZ', { dateStyle: 'medium', timeStyle: 'short' });
+    const body = list.map((m) => `<div class="m ${m.role === 'user' ? 'q' : 'a'}"><div class="who">${m.role === 'user' ? 'Savol' : 'Doktor AI'}</div><div class="t">${esc(m.content).replace(/\n/g, '<br>')}</div></div>`).join('');
+    const css = 'body{font-family:Arial,Helvetica,sans-serif;color:#0B1F3F;line-height:1.55;margin:24px;font-size:12pt}h1{color:#0B66D0;font-size:18pt;margin:0 0 4px}.d{color:#5B6B82;font-size:10pt;margin-bottom:18px}.m{margin:0 0 14px;padding:10px 12px;border-radius:8px}.q{background:#EAF2FB}.a{border:1px solid #DFE8F3}.who{font-weight:bold;font-size:10pt;color:#0B66D0;margin-bottom:4px}';
+    const html = `<!DOCTYPE html><html><head><meta charset="utf-8"><title>Doktor AI — suhbat</title><style>${css}</style></head><body><h1>iMedu · Doktor AI</h1><div class="d">${esc(date)}</div>${body}</body></html>`;
+    const name = `doktor-ai-${new Date().toISOString().slice(0, 10)}`;
+    if (kind === 'doc') {
+      const doc = html.replace('<html>', '<html xmlns:o="urn:schemas-microsoft-com:office:office" xmlns:w="urn:schemas-microsoft-com:office:word">');
+      const url = URL.createObjectURL(new Blob(['\ufeff', doc], { type: 'application/msword' }));
+      const a = h('a', { href: url, download: `${name}.doc` }); document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(url), 10000);
+      return;
+    }
+    const w = window.open('', '_blank');
+    if (!w) { toast('Yangi oyna oçilmadi: brauzerda qalqib çiquvçi oynalarga ruxsat bering.'); return; }
+    w.document.write(html.replace('</body>', '<script>window.onload=()=>setTimeout(()=>window.print(),300)<\/script></body>'));
+    w.document.close();
+    toast('Çop etiş oynasida “PDF sifatida saqlaş” ni tanlang.');
+  }
+
   async function load() {
     try {
       status = await get('/api/chat/status');
@@ -161,6 +193,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
       if (status.voice) micBtn.classList.remove('hidden');
       if (tid) {
         const r = await get(`/api/chat/threads/${tid}`);
+        msgs = r.messages.map((m) => ({ role: m.role, content: m.content }));
         mount(log, r.messages.map(renderMsg));
         const lastAi = [...r.messages].reverse().find((m) => m.role !== 'user');
         onSources?.(lastAi?.context?.sources || []);
@@ -180,8 +213,10 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
       catch (e) { toast(e.message); return; }
       mount(log);
     }
-    ta.value = ''; setSelection(null);
-    log.appendChild(renderMsg({ role: 'user', content: [action ? QUICK.find((q) => q[0] === action)?.[1] || action : '', text].filter(Boolean).join(': '), context: { selection: sel?.text } }));
+    ta.value = ''; grow(); setSelection(null);
+    const userText = [action ? QUICK.find((q) => q[0] === action)?.[1] || action : '', text].filter(Boolean).join(': ');
+    msgs.push({ role: 'user', content: userText });
+    log.appendChild(renderMsg({ role: 'user', content: userText, context: { selection: sel?.text } }));
     const typing = () => h('span', { class: 'typing', role: 'status', 'aria-label': 'Javob tayyorlanmoqda' }, h('i'), h('i'), h('i'));
     const live = h('div', { class: 'bubble' }, typing());
     const liveWrap = h('div', { class: 'msg ai' }, h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, icon('sparkles', 'sm'), 'Doktor AI'), live);
@@ -198,7 +233,10 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
           if (ev === 'sources') { sources = d.sources; onSources?.(d.sources); }
           else if (ev === 'delta') { if (!textAcc) mount(live); textAcc += d.text; live.textContent = textAcc; log.scrollTop = log.scrollHeight; }
           else if (ev === 'citation') cits.push(d);
-          else if (ev === 'done') liveWrap.replaceWith(renderMsg({ id: d.messageId, role: 'assistant', content: d.content, citations: d.citations, status: d.status === 'complete_uncited' ? 'complete' : d.status, context: { sources } }));
+          else if (ev === 'done') {
+            msgs.push({ role: 'assistant', content: d.content });
+            liveWrap.replaceWith(renderMsg({ id: d.messageId, role: 'assistant', content: d.content, citations: d.citations, status: d.status === 'complete_uncited' ? 'complete' : d.status, context: { sources } }));
+          }
           else if (ev === 'error') liveWrap.replaceWith(renderMsg({ role: 'assistant', content: `${d.partial || ''}${d.partial ? '\n\n' : ''}${d.message}`, citations: cits, status: d.status, context: { sources } }));
         },
       });

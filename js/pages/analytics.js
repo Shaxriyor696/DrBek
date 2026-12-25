@@ -1,6 +1,6 @@
-import { h, icon, mount, fmtMin, uiZoom } from '../ui.js?v=my2r79r6';
-import { get } from '../api.js?v=my2r79r6';
-import { ringBox, kpi, bar } from './home.js?v=my2r79r6';
+import { h, icon, mount, fmtMin, uiZoom } from '../ui.js?v=my2s082y';
+import { get } from '../api.js?v=my2s082y';
+import { ringBox, kpi, bar } from './home.js?v=my2s082y';
 
 const RANGES = [['day', 'Kunlik'], ['week', 'Haftalik'], ['month', 'Oylik']];
 const MON = ['yan', 'fev', 'mar', 'apr', 'may', 'iyun', 'iyul', 'avg', 'sen', 'okt', 'noy', 'dek'];
