@@ -1613,3 +1613,9 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 .threads.collapsed > :not(.th-head) { display: none; }
 .threads.collapsed { padding-bottom: 14px; }
 @media (min-width: 721px) { .threads .th-chev { display: none; } .threads .th-fold { cursor: default; pointer-events: none; } }
+
+/* Doktor AI: pastki qator tugmalari aniq yumaloq (telefondagi .btn min-height ularni cho'zmasin) */
+.chat .chat-input .chat-bar { gap: 10px; padding: 2px 0 2px; }
+.chat .chat-input .chat-bar .btn { flex: 0 0 40px; width: 40px; height: 40px; min-width: 40px; min-height: 40px !important; max-height: 40px; aspect-ratio: 1; border-radius: 50%; padding: 0; line-height: 0; }
+.chat .chat-input .chat-bar .btn svg { width: 20px; height: 20px; }
+.chat .chat-input .chat-bar .tools-btn svg { width: 22px; height: 22px; }
