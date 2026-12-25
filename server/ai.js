@@ -7,7 +7,7 @@ import { ftsQuery, ftsQueryAll, plainText } from './content.js';
 import { rateLimit } from './auth.js';
 import { geminiStream, extractCitations, GEMINI_AUDIO_TYPES } from './gemini.js';
 import { grokStream } from './grok.js';
-import { SYSTEM, SYSTEM_GEMINI, TRANSCRIBE_PROMPT, plainAnswer, geminiPrompt, cleanTranscript } from './ai-core.js';
+import { SYSTEM, SYSTEM_GEMINI, TRANSCRIBE_PROMPT, uzAnswer, uzStreamer, geminiPrompt, cleanTranscript } from './ai-core.js';
 
 const ACTIONS = {
   explain: 'Şu joyni sodda tuşuntirib ber.',
@@ -192,14 +192,16 @@ export function aiRoutes(router, { db, content, config }) {
       try {
         const bump = () => { clearTimeout(idle); idle = setTimeout(() => ac.abort(new Error('timeout')), 30000); };
         const stream = client === 'grok' ? grokStream : geminiStream;
+        const live = uzStreamer((t) => send('delta', { text: t }));
         const out = await stream(config, { system: SYSTEM_GEMINI, input: prompt, maxTokens: 4096, thinking: config.geminiThinking, signal: ac.signal, onActivity: bump }, (chunk) => {
           bump();
           raw += chunk;
-          send('delta', { text: chunk });
+          live.push(chunk);
         });
+        live.flush();
         clearTimeout(idle);
         // Word-style apostrophe in Uzbek words, whatever the model typed (o'z → o‘z, ta'sir → ta’sir)
-        const { text: answer, citations } = extractCitations(plainAnswer(out.text), sources);
+        const { text: answer, citations } = extractCitations(uzAnswer(out.text), sources);
         if (!answer.trim()) {
           const msg = 'Bu sörovga javob berib bölmadi. Savolni öquv mazmuniga yönaltirib qayta yozing.';
           save(msg, 'refused', []);
@@ -213,7 +215,7 @@ export function aiRoutes(router, { db, content, config }) {
         const reason = ac.signal.aborted ? String(ac.signal.reason?.message || 'aborted') : 'error';
         const status = reason === 'client_closed' ? 'stopped' : reason === 'timeout' ? 'timeout' : 'error';
         if (status !== 'stopped') console.error(`[ai:${client}]`, e.status || '', e.message);
-        const partial = extractCitations(plainAnswer(raw), sources);
+        const partial = extractCitations(uzAnswer(raw), sources);
         save(partial.text, status, partial.citations);
         if (!res.writableEnded) send('error', { messageId: amid, status, partial: partial.text, message: status === 'timeout' ? 'AI 30 soniya javob bermadi. Qayta urinib köring.' : e.status === 429 ? 'Bepul AI limiti vaqtinça tugadi. Bir daqiqadan söng qayta urinib köring.' : status === 'error' ? 'AI xizmatida xato. Birozdan söng qayta urinib köring.' : 'Töxtatildi.' });
       }

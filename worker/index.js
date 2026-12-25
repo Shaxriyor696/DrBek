@@ -6,7 +6,7 @@
 // passages along; the Worker builds the same prompt as the Node server (server/ai-core.js).
 import { geminiStream, extractCitations, GEMINI_AUDIO_TYPES } from '../server/gemini.js';
 import { grokStream } from '../server/grok.js';
-import { SYSTEM_GEMINI, TRANSCRIBE_PROMPT, plainAnswer, geminiPrompt, cleanTranscript } from '../server/ai-core.js';
+import { SYSTEM_GEMINI, TRANSCRIBE_PROMPT, uzAnswer, uzStreamer, geminiPrompt, cleanTranscript } from '../server/ai-core.js';
 
 const DEFAULT_ORIGINS = 'https://shaxriyor696.github.io,http://localhost:3000';
 const PER_MINUTE = 10;
@@ -61,8 +61,10 @@ async function chat(req, env, origin) {
     let idle = setTimeout(() => ac.abort(new Error('timeout')), 30000);
     const bump = () => { clearTimeout(idle); idle = setTimeout(() => ac.abort(new Error('timeout')), 30000); };
     try {
-      const out = await (useGrok(env) ? grokStream : geminiStream)(cfg(env), { system: SYSTEM_GEMINI, input: prompt, maxTokens: 4096, thinking: env.GEMINI_THINKING || 'low', signal: ac.signal, onActivity: bump }, (t) => { bump(); send('delta', { text: t }); });
-      const { text, citations } = extractCitations(plainAnswer(out.text), sources);
+      const live = uzStreamer((t) => send('delta', { text: t }));
+      const out = await (useGrok(env) ? grokStream : geminiStream)(cfg(env), { system: SYSTEM_GEMINI, input: prompt, maxTokens: 4096, thinking: env.GEMINI_THINKING || 'low', signal: ac.signal, onActivity: bump }, (t) => { bump(); live.push(t); });
+      live.flush();
+      const { text, citations } = extractCitations(uzAnswer(out.text), sources);
       await send('done', { content: text, cites: citations.map((c) => ({ n: c.n, at: c.at })) });
     } catch (e) {
       const timeout = ac.signal.aborted;
