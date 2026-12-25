@@ -169,6 +169,8 @@ ${preloads}
 <script>window.DS_DEMO = true;${process.env.DS_AI_URL ? `window.DS_AI_URL = ${JSON.stringify(process.env.DS_AI_URL.replace(/\/$/, ''))};` : ''}</script>
 <script type="module" src="js/main.js?v=${V}"></script>
 `);
+  // GitHub Pages custom domain (e.g. DS_CNAME=app.imedu.uz): the CNAME file must be in every deploy
+  if (process.env.DS_CNAME) write('CNAME', `${process.env.DS_CNAME.trim()}\n`);
   const count = (d) => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? count(path.join(d, e.name)) : 1), 0);
   console.log(`demo written to ${OUT} (${count(OUT)} files)`);
 }
