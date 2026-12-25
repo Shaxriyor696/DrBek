@@ -39,31 +39,19 @@ const uzWord = (w) => w
   .replace(/SH/g, 'Ş').replace(/Sh/g, 'Ş').replace(/sh/g, 'ş')
   .replace(/CH/g, 'Ç').replace(/Ch/g, 'Ç').replace(/ch/g, 'ç')
   .replace(/ı/g, 'i');
+// Text in (…) is converted only if it is Uzbek itself, so "(Cushing syndrome)" stays as is.
+const uzParts = (s) => s.split(/(\([^()\n]*\))/).map((part, i) => (i % 2 && !looksUz(part) ? part : uzWord(part))).join('');
 export const uzAlphabet = (t) => {
   const s = String(t || '');
-  if (!looksUz(s)) return s;
-  return s.split(/(\([^()\n]*\))/).map((part, i) => (i % 2 ? part : uzWord(part))).join('');
+  return looksUz(s) ? uzParts(s) : s;
 };
 
 // The same conversion while the answer streams. Text is held back until the language is
-// known (about 12 words are enough to tell Uzbek from English or Russian), and the
-// tail that could be half of "sh"/"o‘" is kept until the next chunk.
+// known (about 12 words are enough to tell Uzbek from English or Russian), an unclosed "(…"
+// waits for its ")", and the tail that could be half of "sh"/"o‘" waits for the next chunk.
 export function uzStreamer(emit) {
-  let raw = ''; let pos = 0; let depth = 0; let uz = null;
-  const run = (end) => {
-    let out = ''; let i = pos; let start = pos;
-    for (; i < end; i++) {
-      const c = raw[i];
-      if (c === '(' || c === ')') {
-        out += depth === 0 ? uzWord(raw.slice(start, i)) : raw.slice(start, i);
-        out += c; start = i + 1;
-        depth = Math.max(0, depth + (c === '(' ? 1 : -1));
-      }
-    }
-    out += depth === 0 ? uzWord(raw.slice(start, end)) : raw.slice(start, end);
-    pos = end;
-    if (out) emit(out);
-  };
+  let raw = ''; let pos = 0; let uz = null;
+  const out = (end) => { if (end > pos) { const seg = raw.slice(pos, end); pos = end; emit(uz ? uzParts(seg) : seg); } };
   return {
     push(chunk) {
       raw += chunk;
@@ -73,15 +61,16 @@ export function uzStreamer(emit) {
         else if (hits >= 6) uz = true;
         else return;
       }
-      if (!uz) { if (raw.length > pos) { emit(raw.slice(pos)); pos = raw.length; } return; }
+      if (!uz) return out(raw.length);
       let end = raw.length;
+      const open = raw.lastIndexOf('(');
+      if (open >= pos && raw.indexOf(')', open) < 0 && end - open < 300 && !raw.slice(open).includes('\n')) end = open;
       while (end > pos && /[sScCoOgG'‘’ʻʼ`]/.test(raw[end - 1])) end--;
-      if (end > pos) run(end);
+      out(end);
     },
     flush() {
-      if (raw.length <= pos) return;
       if (uz === null) uz = looksUz(raw);
-      if (uz) run(raw.length); else { emit(raw.slice(pos)); pos = raw.length; }
+      out(raw.length);
     },
   };
 }
