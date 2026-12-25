@@ -1,9 +1,9 @@
 // Source-grounded AI chat widget, shared by the reader side panel and the assistant page.
-import { h, icon, mount, toast } from './ui.js?v=my3323jn';
-import { get, post, streamPost } from './api.js?v=my3323jn';
-import { openFigure } from './common.js?v=my3323jn';
-import { navigate } from './main.js?v=my3323jn';
-import { mascotArt } from './mascot.js?v=my3323jn';
+import { h, icon, mount, toast } from './ui.js?v=my33g7n5';
+import { get, post, streamPost } from './api.js?v=my33g7n5';
+import { openFigure } from './common.js?v=my33g7n5';
+import { navigate } from './main.js?v=my33g7n5';
+import { mascotArt } from './mascot.js?v=my33g7n5';
 // browser network errors ("Failed to fetch", "Load failed") become a plain Uzbek message
 const netMsg = (t) => t.replace(/Failed to fetch|Load failed|NetworkError[^\n]*/g, 'Internetga ulanib bölmadi. Aloqani tekşirib, savolni qayta yuboring.');
 
@@ -98,7 +98,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     rec = r;
     micBtn.classList.add('rec'); mount(micBtn, icon('stop')); micBtn.setAttribute('aria-label', 'Yozişni töxtatiş');
   });
-  const grow = () => { ta.style.height = 'auto'; ta.style.height = `${Math.min(ta.scrollHeight, 280)}px`; };
+  const grow = () => { if (!ta.value) { ta.style.height = ''; return; } ta.style.height = 'auto'; ta.style.height = `${Math.min(ta.scrollHeight, 280)}px`; };
   ta.addEventListener('input', grow);
   ta.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
 
