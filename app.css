@@ -1581,3 +1581,13 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 .typing i:nth-child(3) { animation-delay: .4s; }
 @keyframes typing-dot { 0%, 80%, 100% { opacity: .35; transform: translateY(0); } 40% { opacity: 1; transform: translateY(-4px); } }
 @media (prefers-reduced-motion: reduce) { .typing i { animation: none; opacity: .7; } }
+
+/* Doktor AI: tezkor amallar "+" tugmasi ortida, yuqoriga ochiladigan kichik menyu */
+.chat-form { position: relative; }
+.chat-input .tools-btn { background: transparent; border: 0; color: var(--muted, #5B6B82); transition: transform .15s, color .15s; }
+.chat-input .tools-btn:hover, .chat-input .tools-btn.open { color: var(--primary); background: #EAF2FB; }
+.chat-input .tools-btn.open svg { transform: rotate(45deg); transition: transform .15s; }
+.quick-menu { position: absolute; left: 0; bottom: calc(100% + 6px); z-index: 20; display: flex; flex-direction: column; min-width: 220px; padding: 6px; background: #fff; border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 10px 30px rgba(11, 31, 63, .14); }
+.quick-menu.hidden { display: none; }
+.quick-menu button { display: flex; gap: 10px; align-items: center; width: 100%; text-align: left; border: 0; background: transparent; border-radius: 10px; padding: 11px 12px; font-size: 15px; font-weight: 600; color: inherit; cursor: pointer; }
+.quick-menu button:hover, .quick-menu button:focus-visible { background: var(--accent); }
