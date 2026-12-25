@@ -30,7 +30,9 @@ export const toStd = (t) => String(t || '')
 // as "(Cushing)"), and a non-Uzbek answer (English, Russian) is returned unchanged.
 // Uzbek detection: function words, o‘/g‘ spellings and typical suffixes (-lar, -ning, -dagi …).
 const UZ_HIT = /(?<![\p{L}])(?:va|bilan|uchun|uçun|ham|emas|bu|shu|yoki|esa|kabi|agar|lekin|men|sen|siz|biz|qanday|nima|juda|bor|mumkin|kerak|hamda|\p{L}*[og]['‘’ʻ]\p{L}*|\p{L}{2,}(?:lar|larni|larning|lari|ning|dagi|ladi|adi|ydi|ish|ishi|ishni|lik|ligi|dan|ga|da|ni|gan|moqda|man|miz|ingiz|imiz))(?![\p{L}])/giu;
-const uzScore = (s) => ({ hits: (s.match(UZ_HIT) || []).length, words: (s.match(/\p{L}+/gu) || []).length });
+const uzScore = (s) => ({ hits: (s.match(UZ_HIT) || []).length, words: (s.match(/\p{L}+(?:['‘’ʻʼ`]\p{L}+)*/gu) || []).length });
+// short Uzbek phrase in (…) inside an Uzbek answer: an o‘/g‘ spelling is enough to tell
+const OG = /\p{L}*[oOgG]['‘’ʻʼ`]\p{L}/u;
 const looksUz = (s) => { const { hits, words } = uzScore(s); return hits >= 2 && hits >= words * 0.2; };
 const APOS = "['‘’ʻʼ`]";
 const uzWord = (w) => w
@@ -40,7 +42,7 @@ const uzWord = (w) => w
   .replace(/CH/g, 'Ç').replace(/Ch/g, 'Ç').replace(/ch/g, 'ç')
   .replace(/ı/g, 'i');
 // Text in (…) is converted only if it is Uzbek itself, so "(Cushing syndrome)" stays as is.
-const uzParts = (s) => s.split(/(\([^()\n]*\))/).map((part, i) => (i % 2 && !looksUz(part) ? part : uzWord(part))).join('');
+const uzParts = (s) => s.split(/(\([^()\n]*\))/).map((part, i) => (i % 2 && !looksUz(part) && !OG.test(part) ? part : uzWord(part))).join('');
 export const uzAlphabet = (t) => {
   const s = String(t || '');
   return looksUz(s) ? uzParts(s) : s;
