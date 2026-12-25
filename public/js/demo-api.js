@@ -602,8 +602,17 @@ async function aiAnswer({ t, s, ctx, question, body, sources, full, umid, onEven
   const save = (content, status, citations = []) => { s.messages.push({ id: amid, threadId: t.id, role: 'assistant', content, context: { sources }, citations, status, createdAt: nowIso() }); persist(); };
   let text = '';
   try {
-    const r = await fetch(`${AI_URL}/chat`, { method: 'POST', signal, headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ question, ctxText, history: hist, sources: sources.map((src, i) => ({ title: src.title, text: full[i] || src.snippet, pdfPage: src.pdfPage })) }) });
+    const req = JSON.stringify({ question, ctxText, history: hist, sources: sources.map((src, i) => ({ title: src.title, text: full[i] || src.snippet, pdfPage: src.pdfPage })) });
+    // a dropped mobile connection fails the fetch itself: try again twice before giving up
+    let r;
+    for (let k = 0; ; k++) {
+      try { r = await fetch(`${AI_URL}/chat`, { method: 'POST', signal, headers: { 'content-type': 'application/json' }, body: req }); break; }
+      catch (e) {
+        if (e.name === 'AbortError') throw e;
+        if (k >= 2) throw new Error('Internetga ulanib bölmadi. Aloqani tekşirib, savolni qayta yuboring.');
+        await new Promise((ok) => setTimeout(ok, 1200 * (k + 1)));
+      }
+    }
     if (!r.ok) { const d = await r.json().catch(() => ({})); throw Object.assign(new Error(d.message || 'AI xizmatida xato.'), { status: r.status }); }
     const reader = r.body.getReader(); const dec = new TextDecoder(); let buf = '';
     for (;;) {
