@@ -1627,3 +1627,28 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 /* Doktor AI: yozish maydoni bo'yiga kattaroq */
 .chat .chat-input textarea { min-height: 96px !important; max-height: 280px; }
 .chat .chat-input { padding: 10px 10px 8px; border-radius: 20px; }
+
+/* Doktor AI: bo'sh suhbatda maskot kulib, o'zini tanishtiradi */
+.ai-hello { display: flex; flex-direction: column; align-items: center; gap: 12px; padding: 18px 8px 8px; text-align: center; }
+.ai-hello-bot { width: 120px; height: 120px; animation: hello-pop .6s cubic-bezier(.34,1.56,.64,1) both; }
+.ai-hello-bot .mascot-art { animation: m-float 3.6s ease-in-out 1s infinite, m-glow 3.6s ease-in-out infinite, hello-wave 1s ease-in-out .6s 2; transform-origin: 50% 90%; }
+.ai-hello .m-lids { opacity: 0; animation: m-blink 4.2s 1.2s infinite; }
+.ai-hello .m-cheeks { opacity: 0; animation: hello-blush 1.4s ease-out .7s forwards; }
+.ai-hello-bubble { max-width: 340px; background: #fff; border: 1px solid #E2EAF4; border-radius: 18px; box-shadow: var(--shadow); padding: 12px 16px; animation: hello-in .4s ease-out .45s both; }
+.ai-hello-text { margin: 0; min-height: 3em; font-size: 15.5px; line-height: 1.5; color: var(--text); }
+@keyframes hello-pop { 0% { opacity: 0; transform: scale(.4) translateY(20px); } 100% { opacity: 1; transform: none; } }
+@keyframes hello-wave { 0%, 100% { rotate: 0deg; } 25% { rotate: -8deg; } 75% { rotate: 8deg; } }
+@keyframes hello-blush { to { opacity: .5; } }
+@keyframes hello-in { from { opacity: 0; transform: translateY(8px); } to { opacity: 1; transform: none; } }
+@media (prefers-reduced-motion: reduce) { .ai-hello-bot, .ai-hello-bot .mascot-art, .ai-hello-bubble { animation: none; } .ai-hello .m-cheeks { animation: none; opacity: .5; } }
+
+/* telefonda yozish maydoni pastki menyu ostiga kirib ketmasin */
+@media (max-width: 720px) {
+  .chat .chat-input textarea { min-height: 72px !important; }
+  .chat-page .chat-log { min-height: 0; }
+  .ai-hello { padding-top: 6px; }
+  .ai-hello-bot { width: 96px; height: 96px; }
+}
+@media (max-width: 720px) {
+  .chat-page .chat-form { position: sticky; bottom: calc(66px + env(safe-area-inset-bottom)); z-index: 5; background: var(--bg, #fff); padding-top: 6px; }
+}

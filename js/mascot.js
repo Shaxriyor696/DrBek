@@ -2,7 +2,7 @@
 // (assets/ai-mascot.webp); an SVG layer drawn in the image's own coordinates
 // (1254×1254 original) sits on top and briefly shows closed eyes to make it blink,
 // plus blush on hover. Clicking it opens the AI assistant.
-import { h } from './ui.js?v=my2zlw0h';
+import { h } from './ui.js?v=my31jvnj';
 
 // [x, y, gradient]: eye centres measured on the original artwork; the face is lit
 // from the top-left, so each lid gets the shade found around its own eye
@@ -28,9 +28,15 @@ const OVERLAY = `
   <g class="m-cheeks" fill="#FF8E9E"><ellipse cx="392" cy="900" rx="44" ry="22"/><ellipse cx="856" cy="900" rx="44" ry="22"/></g>
 </svg>`;
 
-export function mascot(onOpen) {
+// the mascot artwork with its blink/blush layer (used by the floating button and the chat greeting)
+export function mascotArt() {
   const art = h('span', { class: 'mascot-art' }, h('img', { src: 'assets/ai-mascot.webp', alt: '', width: 400, height: 400, draggable: 'false' }));
   art.insertAdjacentHTML('beforeend', OVERLAY);
+  return art;
+}
+
+export function mascot(onOpen) {
+  const art = mascotArt();
   return h('button', { type: 'button', class: 'mascot', 'aria-label': 'Doktor AI ni oçiş', title: 'Doktor AI', onclick: onOpen },
     h('span', { class: 'mascot-tip' }, 'Savolingiz bormi?'), art);
 }

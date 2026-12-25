@@ -1,8 +1,9 @@
 // Source-grounded AI chat widget, shared by the reader side panel and the assistant page.
-import { h, icon, mount, toast } from './ui.js?v=my2zlw0h';
-import { get, post, streamPost } from './api.js?v=my2zlw0h';
-import { openFigure } from './common.js?v=my2zlw0h';
-import { navigate } from './main.js?v=my2zlw0h';
+import { h, icon, mount, toast } from './ui.js?v=my31jvnj';
+import { get, post, streamPost } from './api.js?v=my31jvnj';
+import { openFigure } from './common.js?v=my31jvnj';
+import { navigate } from './main.js?v=my31jvnj';
+import { mascotArt } from './mascot.js?v=my31jvnj';
 // browser network errors ("Failed to fetch", "Load failed") become a plain Uzbek message
 const netMsg = (t) => t.replace(/Failed to fetch|Load failed|NetworkError[^\n]*/g, 'Internetga ulanib bölmadi. Aloqani tekşirib, savolni qayta yuboring.');
 
@@ -201,9 +202,24 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
         onSources?.(lastAi?.context?.sources || []);
       } else mount(log, compact
         ? h('div', { class: 'msg ai chat-hello' }, h('div', { class: 'bubble' }, 'Salom! Men Doktor AI. Savolingizni yozing yoki mikrofon orqali ayting.'))
-        : null);
+        : aiHello());
       log.scrollTop = log.scrollHeight;
     } catch (e) { mount(log, h('p', { class: 'small' }, e.message)); }
+  }
+
+  // first visit to an empty chat: the mascot pops in, waves, smiles and introduces itself
+  function aiHello() {
+    const line = h('p', { class: 'ai-hello-text' });
+    const full = 'Salom! Men Doktor AI 👋 Tibbiyot böyiça istalgan savolingizga javob beraman. Savolingizni yozing yoki mikrofon orqali ayting.';
+    const box = h('div', { class: 'ai-hello', 'aria-live': 'polite' }, h('div', { class: 'ai-hello-bot' }, mascotArt()), h('div', { class: 'ai-hello-bubble' }, line));
+    const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+    if (reduce) line.textContent = full;
+    else {
+      let i = 0;
+      const tick = () => { if (!box.isConnected && i > 0) return; line.textContent = full.slice(0, ++i); if (i < full.length) setTimeout(tick, 22); };
+      setTimeout(tick, 650);
+    }
+    return box;
   }
 
   async function ask({ text = '', action = null, selection = null, blockId = null } = {}) {
