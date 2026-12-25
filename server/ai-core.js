@@ -28,7 +28,10 @@ export const toStd = (t) => String(t || '')
   .replace(/Ç(?=\p{Ll})/gu, 'Ch').replace(/Ç/g, 'CH').replace(/ç/g, 'ch');
 // uzAlphabet: an Uzbek answer → app alphabet. Text inside (…) is left alone (English terms such
 // as "(Cushing)"), and a non-Uzbek answer (English, Russian) is returned unchanged.
-const UZ_WORDS = /(?:^|[^\p{L}])(va|bilan|uchun|uçun|ham|emas|bu|yoki|qiladi|bo['‘’ʻ]l|o['‘’ʻ]z|ning|dagi|lar)(?=[^\p{L}]|$)/giu;
+// Uzbek detection: function words, o‘/g‘ spellings and typical suffixes (-lar, -ning, -dagi …).
+const UZ_HIT = /(?<![\p{L}])(?:va|bilan|uchun|uçun|ham|emas|bu|shu|yoki|esa|kabi|agar|lekin|men|sen|siz|biz|qanday|nima|juda|bor|mumkin|kerak|hamda|\p{L}*[og]['‘’ʻ]\p{L}*|\p{L}{2,}(?:lar|larni|larning|lari|ning|dagi|ladi|adi|ydi|ish|ishi|ishni|lik|ligi|dan|ga|da|ni|gan|moqda|man|miz|ingiz|imiz))(?![\p{L}])/giu;
+const uzScore = (s) => ({ hits: (s.match(UZ_HIT) || []).length, words: (s.match(/\p{L}+/gu) || []).length });
+const looksUz = (s) => { const { hits, words } = uzScore(s); return hits >= 2 && hits >= words * 0.2; };
 const APOS = "['‘’ʻʼ`]";
 const uzWord = (w) => w
   .replace(new RegExp(`O${APOS}`, 'g'), 'Ö').replace(new RegExp(`o${APOS}`, 'g'), 'ö')
@@ -38,12 +41,12 @@ const uzWord = (w) => w
   .replace(/ı/g, 'i');
 export const uzAlphabet = (t) => {
   const s = String(t || '');
-  if ((s.match(UZ_WORDS) || []).length < 3) return s;
+  if (!looksUz(s)) return s;
   return s.split(/(\([^()\n]*\))/).map((part, i) => (i % 2 ? part : uzWord(part))).join('');
 };
 
 // The same conversion while the answer streams. Text is held back until the language is
-// known (3 Uzbek words → convert; 300 characters without → pass through as is), and the
+// known (about 12 words are enough to tell Uzbek from English or Russian), and the
 // tail that could be half of "sh"/"o‘" is kept until the next chunk.
 export function uzStreamer(emit) {
   let raw = ''; let pos = 0; let depth = 0; let uz = null;
@@ -65,8 +68,9 @@ export function uzStreamer(emit) {
     push(chunk) {
       raw += chunk;
       if (uz === null) {
-        if ((raw.match(UZ_WORDS) || []).length >= 3) uz = true;
-        else if (raw.length > 300) uz = false;
+        const { hits, words } = uzScore(raw);
+        if (words >= 12 || raw.length > 300) uz = looksUz(raw);
+        else if (hits >= 6) uz = true;
         else return;
       }
       if (!uz) { if (raw.length > pos) { emit(raw.slice(pos)); pos = raw.length; } return; }
@@ -76,7 +80,7 @@ export function uzStreamer(emit) {
     },
     flush() {
       if (raw.length <= pos) return;
-      if (uz === null) uz = (raw.match(UZ_WORDS) || []).length >= 3;
+      if (uz === null) uz = looksUz(raw);
       if (uz) run(raw.length); else { emit(raw.slice(pos)); pos = raw.length; }
     },
   };
