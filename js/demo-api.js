@@ -3,8 +3,8 @@
 // tools/build-demo.mjs); the student's own state (progress, reading time, saved items,
 // notes, tests, chats) lives in localStorage. The AI goes through the AI Worker when
 // window.DS_AI_URL is set (see aiAnswer); otherwise only matching book passages are shown.
-import { ApiErr } from './api.js?v=my1mx8ks';
-import { normalizeSearchText as norm } from './search-text.js?v=my1mx8ks';
+import { ApiErr } from './api.js?v=my2onzcd';
+import { normalizeSearchText as norm } from './search-text.js?v=my2onzcd';
 
 const KEY = 'ds-demo-state-v1';
 const TZ_DEF = 'Asia/Tashkent';
@@ -582,7 +582,7 @@ async function chatStream(tid, body, onEvent, signal) {
   const ranked = [...near.filter((r) => lessonId && r.lessonId === lessonId), ...near.filter((r) => !(lessonId && r.lessonId === lessonId))].slice(0, 6);
   const sources = ranked.map((r, i) => ({ sourceId: r.id, n: i + 1, kind: r.type, lang: r.lang, lessonId: r.lessonId, topicId: r.topicId, blockId: r.blockId, title: `${r.lessonTitle ? `${r.lessonTitle} — ` : ''}${r.title}`, snippet: r.snippet.slice(0, 280), pdfPage: r.locator?.pdfPage || null, printedPage: r.locator?.pdfPage ? r.locator.pdfPage - 5 : null, imageId: r.imageId, lessonStatus: null }));
   onEvent('sources', { sources });
-  if (AI_URL && sources.length) return aiAnswer({ t, s, ctx, question, body, sources, full: ranked.map((r) => r._full), umid, onEvent, signal });
+  if (AI_URL) return aiAnswer({ t, s, ctx, question, body, sources, full: ranked.map((r) => r._full), umid, onEvent, signal });
   const msg = sources.length
     ? 'Web körinişda AI ulanmagan. Quyida savolingizga mos topilgan kitob parçalari körsatildi — ular kitobdan olingan, AI javobi emas. Töliq ilovada AI şu manbalar asosida, havolalar bilan javob yozadi.'
     : 'Ulangan manbalarda bu savolga mos parça topilmadi. Savolni boşqaça söz bilan yozing yoki tegişli darsni oçing.';

@@ -1,8 +1,8 @@
 // App shell + client router.
-import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=my1mx8ks';
-import { get, post } from './api.js?v=my1mx8ks';
-import { mascot } from './mascot.js?v=my1mx8ks';
-import { initProtection } from './protect.js?v=my1mx8ks';
+import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=my2onzcd';
+import { get, post } from './api.js?v=my2onzcd';
+import { mascot } from './mascot.js?v=my2onzcd';
+import { initProtection } from './protect.js?v=my2onzcd';
 
 initProtection();
 
@@ -40,7 +40,7 @@ const NAV = [
   { href: '/topics', label: 'Mavzular', short: 'Mavzular', icon: 'book', match: /^\/topics/ },
   { href: '/practice', label: 'Testlar', short: 'Testlar', icon: 'test', match: /^\/practice/ },
   { href: '/saved', label: 'Saqlanganlar', short: 'Saqlangan', icon: 'bookmark', match: /^\/saved/ },
-  { href: '/assistant', label: 'AI yordamçi', short: 'AI', icon: 'sparkles', match: /^\/assistant/ },
+  { href: '/assistant', label: 'Doktor AI', short: 'AI', icon: 'sparkles', match: /^\/assistant/ },
   { href: '/library', label: 'Kutubxona', icon: 'library', match: /^\/library/, sep: true },
   { href: '/analytics', label: 'Natijalar', icon: 'chart', match: /^\/analytics/ },
 ];
@@ -67,7 +67,7 @@ const ROUTES = [
   { re: /^\/practice\/([\w-]+)\/results$/, page: 'practice', fn: 'results', keys: ['attemptId'], title: 'Test natijasi' },
   { re: /^\/saved$/, page: 'saved', fn: 'saved', title: 'Saqlanganlar' },
   { re: /^\/analytics$/, page: 'analytics', fn: 'analytics', title: 'Natijalar' },
-  { re: /^\/assistant$/, page: 'assistant', fn: 'assistant', title: 'AI yordamçi' },
+  { re: /^\/assistant$/, page: 'assistant', fn: 'assistant', title: 'Doktor AI' },
   { re: /^\/settings$/, page: 'settings', fn: 'settings', title: 'Sozlamalar' },
   { re: /^\/admin$/, page: 'admin', fn: 'admin', title: 'Kontent boşqaruvi' },
   { re: /^\/admin\/lessons\/(ch\d{2})$/, page: 'admin', fn: 'lesson', keys: ['lessonId'], title: 'Dars tekşiruvi' },
@@ -75,7 +75,7 @@ const ROUTES = [
 
 const pageCache = {};
 async function loadPage(name) {
-  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=my1mx8ks`);
+  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=my2onzcd`);
   return pageCache[name];
 }
 

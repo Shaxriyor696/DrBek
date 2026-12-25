@@ -1,9 +1,9 @@
-import { h, icon, mount, toast, inline, rid, emptyBox, fmtDate, uiZoom } from '../ui.js?v=my1mx8ks';
-import { get, post, patch, del } from '../api.js?v=my1mx8ks';
-import { bookmarkButton, openFigure, figureBlock, statusBadge, figLabel, READER_BGS, getReaderBg, applyReaderBg, readerBgSwatches } from '../common.js?v=my1mx8ks';
-import { createChat } from '../chat.js?v=my1mx8ks';
-import { setDirty, loc, replaceUrlQuiet } from '../main.js?v=my1mx8ks';
-import { normalizeSearchText as n } from '../search-text.js?v=my1mx8ks';
+import { h, icon, mount, toast, inline, rid, emptyBox, fmtDate, uiZoom } from '../ui.js?v=my2onzcd';
+import { get, post, patch, del } from '../api.js?v=my2onzcd';
+import { bookmarkButton, openFigure, figureBlock, statusBadge, figLabel, READER_BGS, getReaderBg, applyReaderBg, readerBgSwatches } from '../common.js?v=my2onzcd';
+import { createChat } from '../chat.js?v=my2onzcd';
+import { setDirty, loc, replaceUrlQuiet } from '../main.js?v=my2onzcd';
+import { normalizeSearchText as n } from '../search-text.js?v=my2onzcd';
 
 const BOOK_TABS = [['simple', 'Umumiy ma’lumot', 'Umumiy'], ['uzfull', 'Ma’lumot (UZ)', 'UZ'], ['full', 'Ma’lumot (EN)', 'EN'], ['terms', 'Atamalar'], ['source', 'Manba']];
 // iMedu's own rewritten lessons: no book text, the full Uzbek text lives in blocks.full
@@ -248,13 +248,13 @@ export async function reader({ el, params, query, state, navigate, setTitle }) {
   let panelTab = 'ai';
   const ptBtns = [['ai', 'AI suhbat'], ['notes', 'Qaydlar']].map(([k, l]) => h('button', { type: 'button', role: 'tab', 'aria-selected': String(k === panelTab), onclick: () => openPanel(k) }, l));
   const panelBody = h('div', { class: 'scroll' });
-  const side = h('aside', { class: 'card side-panel', id: 'side-panel', 'aria-label': 'AI yordamçi va qaydlar' },
+  const side = h('aside', { class: 'card side-panel', id: 'side-panel', 'aria-label': 'Doktor AI va qaydlar' },
     h('div', { class: 'head stack', style: { gap: '12px' } },
       h('div', { class: 'panel-hero' },
         h('img', { class: 'panel-mascot', src: 'assets/ai-mascot.webp', alt: '', width: 52, height: 52 }),
         h('div', { class: 'grow', style: { minWidth: 0 } },
           h('div', { class: 'panel-title' }, 'Şu bölimni tuşuntir'),
-          h('div', { class: 'panel-sub' }, 'AI yordamçi · kitob asosida')),
+          h('div', { class: 'panel-sub' }, 'Doktor AI · iMedu asosida')),
         h('button', { type: 'button', class: 'icon-btn panel-close', 'aria-label': 'Panelni yopiş', onclick: () => closePanel() }, icon('x'))),
       h('p', { class: 'panel-lead' }, 'Mavzu: ', h('b', {}, L.titleUz), '. Tuşunmagan joyingizni sörang yoki matndan belgilang.'),
       h('div', { class: 'seg panel-tabs', role: 'tablist' }, ptBtns)),
@@ -430,7 +430,7 @@ export async function reader({ el, params, query, state, navigate, setTitle }) {
     bgWrap,
     bookmarkButton({ targetType: 'lesson', targetId: L.id, title: L.titleUz }, data.saved),
     flagBtn,
-    h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'AI yordamçi', title: 'AI yordamçi', onclick: () => openPanel('ai') }, icon('sparkles')),
+    h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Doktor AI', title: 'Doktor AI', onclick: () => openPanel('ai') }, icon('sparkles')),
     h('button', { type: 'button', class: 'icon-btn', 'aria-label': 'Qaydlar', title: 'Qaydlar', onclick: () => openPanel('notes') }, icon('note')));
   const header = h('header', { class: 'reader-header' },
     OWN ? null : h('div', { class: 'small muted' }, L.titleOriginal),

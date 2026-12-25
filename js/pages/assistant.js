@@ -1,7 +1,7 @@
-import { h, icon, mount, toast, confirmBox, fmtDate } from '../ui.js?v=my1mx8ks';
-import { get, post, del } from '../api.js?v=my1mx8ks';
-import { createChat } from '../chat.js?v=my1mx8ks';
-import { openFigure } from '../common.js?v=my1mx8ks';
+import { h, icon, mount, toast, confirmBox, fmtDate } from '../ui.js?v=my2onzcd';
+import { get, post, del } from '../api.js?v=my2onzcd';
+import { createChat } from '../chat.js?v=my2onzcd';
+import { openFigure } from '../common.js?v=my2onzcd';
 
 const TOPIC_IC = { '03': 'heart', '04': 'heart', '07': 'cloud' };
 
@@ -17,7 +17,7 @@ export async function assistant({ el, query, state }) {
   const tTitle = (id) => topics.find((t) => t.id === id)?.title;
   function drawSources(sources) {
     mount(srcBox,
-      h('div', { class: 'row between', style: { flexWrap: 'nowrap', borderBottom: '1px solid var(--border)', paddingBottom: '12px' } }, h('h2', { class: 'row', style: { margin: 0, fontSize: '22px', flexWrap: 'nowrap' } }, h('span', { style: { color: 'var(--primary)' } }, icon('layers')), 'Manbalar'), h('span', { class: 'muted', title: 'Javoblar faqat ilovadagi kitob materialidan olinadi' }, icon('info'))),
+      h('div', { class: 'row between', style: { flexWrap: 'nowrap', borderBottom: '1px solid var(--border)', paddingBottom: '12px' } }, h('h2', { class: 'row', style: { margin: 0, fontSize: '22px', flexWrap: 'nowrap' } }, h('span', { style: { color: 'var(--primary)' } }, icon('layers')), 'Manbalar'), h('span', { class: 'muted', title: 'iMedu darslaridan topilgan parçalar' }, icon('info'))),
       sources?.length ? h('ul', { class: 'src-list' }, sources.map((s) => h('li', {},
         h('b', {}, `[${s.n}] `), s.imageId ? h('button', { type: 'button', class: 'figref', onclick: () => openFigure(s.imageId) }, s.title) : s.lessonId ? h('a', { href: `/topics/${s.topicId}/sections/${s.lessonId}${s.blockId ? `#${s.blockId}` : ''}` }, s.title) : h('span', {}, s.title),
         h('div', { class: 'xs muted' }, `${s.lang === 'en' ? 'Ma’lumot (EN)' : s.kind === 'figure' ? 'Kitob rasmi' : 'Özbekça matn'}${s.printedPage ? ` · kitob ${s.printedPage}-bet` : ''}`),
@@ -79,8 +79,8 @@ export async function assistant({ el, query, state }) {
     chat = createChat({ threadId: current, topicId: tid, lessonId: th?.lessonId || null, onSources: drawSources, onThread: (t) => { threads.unshift(t); current = t.id; drawList(); } });
     mount(chatBox,
       h('div', { class: 'row between', style: { alignItems: 'flex-start' } },
-        h('div', {}, h('h1', { class: 'row', style: { margin: 0, fontSize: 'clamp(24px,2.4vw,34px)', flexWrap: 'nowrap' } }, h('span', { style: { color: 'var(--primary)' } }, icon('sparkles')), 'Mavzuni birga tuşunamiz'),
-          h('p', { class: 'muted', style: { margin: '4px 0 0' } }, 'Fiziologiya mavzularini AI bilan sodda, tuşunarli va interaktiv örganing.'))),
+        h('div', {}, h('h1', { class: 'row', style: { margin: 0, fontSize: 'clamp(24px,2.4vw,34px)', flexWrap: 'nowrap' } }, h('span', { style: { color: 'var(--primary)' } }, icon('sparkles')), 'Doktor AI'),
+          h('p', { class: 'muted', style: { margin: '4px 0 0' } }, 'Tibbiyot va boşqa istalgan savolingizga javob beradi — iMedu darslariga ham tayanadi.'))),
       tid ? h('span', { class: 'ctx-pill', style: { alignSelf: 'flex-start' } }, icon('layers', 'sm'), `${tid} ${tTitle(tid) || ''}`, th?.lessonId ? [icon('arrowRight', 'sm'), th.title] : null) : null,
       chat.el);
     drawSources([]);

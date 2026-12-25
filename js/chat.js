@@ -1,8 +1,8 @@
 // Source-grounded AI chat widget, shared by the reader side panel and the assistant page.
-import { h, icon, mount, toast } from './ui.js?v=my1mx8ks';
-import { get, post, streamPost } from './api.js?v=my1mx8ks';
-import { openFigure } from './common.js?v=my1mx8ks';
-import { navigate } from './main.js?v=my1mx8ks';
+import { h, icon, mount, toast } from './ui.js?v=my2onzcd';
+import { get, post, streamPost } from './api.js?v=my2onzcd';
+import { openFigure } from './common.js?v=my2onzcd';
+import { navigate } from './main.js?v=my2onzcd';
 
 const QUICK = [['explain', 'Soddalaştir', 'zap'], ['example', 'Misol keltir', 'book'], ['term', 'Atamani izohla', 'file'], ['quiz', 'Savol ber', 'help']];
 
@@ -40,18 +40,38 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     const r = new MediaRecorder(stream, pref ? { mimeType: pref } : undefined);
     const parts = [];
     const timer = setTimeout(() => r.state === 'recording' && r.stop(), MAX_REC_MS);
+    // Loudness meter: count the time the input is clearly above the room noise. A recording
+    // with no speech in it is never sent, so the speech-to-text model cannot invent words.
+    let meter = null;
+    try {
+      const AC = window.AudioContext || window.webkitAudioContext;
+      const ac = new AC(); ac.resume?.();
+      const an = ac.createAnalyser(); an.fftSize = 1024;
+      ac.createMediaStreamSource(stream).connect(an);
+      const buf = new Float32Array(an.fftSize);
+      meter = { ac, voicedMs: 0, floor: null, iv: setInterval(() => {
+        an.getFloatTimeDomainData(buf);
+        let sum = 0; for (const x of buf) sum += x * x;
+        const rms = Math.sqrt(sum / buf.length);
+        meter.floor = meter.floor == null ? rms : Math.min(rms, meter.floor * 1.01 + 0.00005); // room noise: lowest level, slowly rising
+        if (rms > 0.02 && rms > meter.floor * 3) meter.voicedMs += 50;
+      }, 50) };
+    } catch { meter = null; }
     r.ondataavailable = (e) => { if (e.data.size) parts.push(e.data); };
     r.onstop = async () => {
       clearTimeout(timer); rec = null;
       stream.getTracks().forEach((t) => t.stop());
+      const voiced = meter ? meter.voicedMs : null;
+      if (meter) { clearInterval(meter.iv); meter.ac.close?.(); }
       const blob = new Blob(parts, { type: r.mimeType || pref || 'audio/webm' });
       if (blob.size < 1000) { micIdle(); return; }
+      if (voiced !== null && voiced < 300) { micIdle(); toast('Ovoz eşitilmadi. Mikrofonga yaqinroq gapirib, qayta urinib köring.'); return; }
       micBtn.classList.remove('rec'); micBtn.disabled = true; mount(micBtn, h('span', { class: 'xs' }, '…'));
       const ph = ta.placeholder; ta.placeholder = 'Ovoz matnga aylantirilmoqda…';
       try {
         const res = await post('/api/chat/transcribe', { mimeType: audioType(blob.type), audio: await toB64(blob) });
         if (res.text) { ta.value = [ta.value.trim(), res.text].filter(Boolean).join(' '); ta.focus(); }
-        else toast('Ovoz tuşunilmadi. Qayta urinib köring.');
+        else toast('Nutq eşitilmadi yoki tuşunilmadi. Qayta urinib köring.');
       } catch (e) { toast(e.message); }
       ta.placeholder = ph;
       micIdle();
@@ -62,7 +82,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   });
   ta.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); form.requestSubmit(); } });
 
-  const el = h('div', { class: 'chat stack', style: { gap: '8px', minHeight: 0 } }, notice, log, h('p', { class: 'xs muted chat-disclaimer', style: { margin: 0 } }, 'Javoblar faqat ilovadagi kitob materialiga tayanadi. Tibbiy maslahat emas.'), form);
+  const el = h('div', { class: 'chat stack', style: { gap: '8px', minHeight: 0 } }, notice, log, h('p', { class: 'xs muted chat-disclaimer', style: { margin: 0 } }, 'Doktor AI xato qilişi mumkin. iMedu darslariga tayangan joylarda manba körsatiladi. Şaxsiy tibbiy maslahat emas.'), form);
 
   function setSelection(sel) {
     pendingSel = sel;
@@ -116,7 +136,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     const sources = m.context?.sources || [];
     const warn = { no_source: 'Manbada topilmadi', unavailable: 'AI ulanmagan', timeout: 'Vaqt tugadi', error: 'Xato', stopped: 'Töxtatildi', refused: 'Javob berilmadi' }[m.status];
     return h('div', { class: 'msg ai' },
-      h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, icon('sparkles', 'sm'), 'AI yordamçi', warn ? h('span', { class: 'badge warn' }, warn) : null,
+      h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, icon('sparkles', 'sm'), 'Doktor AI', warn ? h('span', { class: 'badge warn' }, warn) : null,
         m.status === 'complete' && !(m.citations || []).length ? h('span', { class: 'badge warn', title: 'Javobda manbaga havola yöq — ehtiyot böling' }, 'Manbasiz') : null),
       answerBody(m.content || '', m.citations, sources),
       sourceList(sources, m.citations),
@@ -154,7 +174,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     ta.value = ''; setSelection(null);
     log.appendChild(renderMsg({ role: 'user', content: [action ? QUICK.find((q) => q[0] === action)?.[1] || action : '', text].filter(Boolean).join(': '), context: { selection: sel?.text } }));
     const live = h('div', { class: 'bubble' }, h('span', { class: 'muted' }, 'Manbalar qidirilmoqda…'));
-    const liveWrap = h('div', { class: 'msg ai' }, h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, icon('sparkles', 'sm'), 'AI yordamçi'), live);
+    const liveWrap = h('div', { class: 'msg ai' }, h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, icon('sparkles', 'sm'), 'Doktor AI'), live);
     log.appendChild(liveWrap); log.scrollTop = log.scrollHeight;
     busy = new AbortController();
     mount(sendBtn, icon('stop')); sendBtn.type = 'button'; sendBtn.setAttribute('aria-label', 'Töxtatiş');

@@ -1,8 +1,8 @@
-import { h, icon, mount, ring, fmtMin } from '../ui.js?v=my1mx8ks';
-import { get } from '../api.js?v=my1mx8ks';
-import { topicCard } from './topics.js?v=my1mx8ks';
-import { state } from '../main.js?v=my1mx8ks';
-import { themeVars } from '../topic-theme.js?v=my1mx8ks';
+import { h, icon, mount, ring, fmtMin } from '../ui.js?v=my2onzcd';
+import { get } from '../api.js?v=my2onzcd';
+import { topicCard } from './topics.js?v=my2onzcd';
+import { state } from '../main.js?v=my2onzcd';
+import { themeVars } from '../topic-theme.js?v=my2onzcd';
 
 const WD = ['Du', 'Se', 'Ç', 'Pa', 'Ju', 'Şa', 'Ya'];
 const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };
@@ -83,7 +83,7 @@ export async function dashboard({ el }) {
   mount(el,
     h('div', { class: 'title-row', style: { marginBottom: '14px' } },
       h('p', { class: 'm-hello m-only' }, `Salom${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}`),
-      h('div', { class: 'd-only' }, h('p', { class: 'hello' }, `${greeting()}${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}!`), h('h1', {}, 'Fiziologiyani tizimli örganing'), h('p', { class: 'sub' }, '15 asosiy mavzu · kitob asosida · AI yordamçi bilan.')),
+      h('div', { class: 'd-only' }, h('p', { class: 'hello' }, `${greeting()}${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}!`), h('h1', {}, 'Fiziologiyani tizimli örganing'), h('p', { class: 'sub' }, '15 asosiy mavzu · kitob asosida · Doktor AI bilan.')),
       t.access === 'review_preview' ? h('span', { class: 'preview-chip', title: 'Darslar kitobga asoslangan; özbekça matnlar Claude yordamida tayyorlangan va ekspert tekşiruvini kutmoqda.' }, icon('info', 'sm'), 'Oldindan köriş rejimi') : null),
     h('div', { class: 'dash-hero' }, contCard, mGoal, goal, cov),
     steps,

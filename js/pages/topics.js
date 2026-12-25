@@ -1,9 +1,9 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=my1mx8ks';
-import { get } from '../api.js?v=my1mx8ks';
-import { bookmarkButton } from '../common.js?v=my1mx8ks';
-import { loc } from '../main.js?v=my1mx8ks';
-import { normalizeSearchText as norm } from '../search-text.js?v=my1mx8ks';
-import { themeVars } from '../topic-theme.js?v=my1mx8ks';
+import { h, icon, mount, emptyBox } from '../ui.js?v=my2onzcd';
+import { get } from '../api.js?v=my2onzcd';
+import { bookmarkButton } from '../common.js?v=my2onzcd';
+import { loc } from '../main.js?v=my2onzcd';
+import { normalizeSearchText as norm } from '../search-text.js?v=my2onzcd';
+import { themeVars } from '../topic-theme.js?v=my2onzcd';
 
 export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 
@@ -123,8 +123,8 @@ export async function topic({ el, params, setTitle }) {
         h('section', { class: 'card pad' }, h('h2', { style: { fontSize: '24px', marginBottom: '6px' } }, 'Uşbu mavzuda'),
           h('ul', { class: 'list in-topic' }, has.map(([ic, l, on]) => h('li', {}, h('span', { class: 'ic' }, icon(ic)), l, ck(on))))),
         h('section', { class: 'card pad ai-card stack' },
-          h('div', { class: 'head' }, h('span', { class: 'bot' }, h('img', { src: 'assets/ai-mascot.webp', alt: '', width: 64, height: 64 })), h('div', {}, h('h3', { style: { margin: 0, fontSize: '22px' } }, 'AI yordamçi'), h('span', { class: 'muted' }, `${t.title} mavzusini sodda tuşuntirib beradi`))),
-          h('a', { class: 'btn primary', href: `/assistant?topic=${t.id}` }, icon('sparkles'), 'AI yordamçidan söraş', icon('right'))),
+          h('div', { class: 'head' }, h('span', { class: 'bot' }, h('img', { src: 'assets/ai-mascot.webp', alt: '', width: 64, height: 64 })), h('div', {}, h('h3', { style: { margin: 0, fontSize: '22px' } }, 'Doktor AI'), h('span', { class: 'muted' }, `${t.title} mavzusini sodda tuşuntirib beradi`))),
+          h('a', { class: 'btn primary', href: `/assistant?topic=${t.id}` }, icon('sparkles'), 'Doktor AI dan söraş', icon('right'))),
         h('section', { class: 'card pad stack' },
           h('div', { class: 'row', style: { flexWrap: 'nowrap', alignItems: 'flex-start' } }, h('span', { class: 'ic', style: { color: 'var(--primary)' } }, icon('test')),
             h('div', {}, h('h3', { style: { margin: 0, fontSize: '22px' } }, 'Mavzu böyiça test'), h('p', { class: 'muted small', style: { margin: '4px 0 0' } }, d.topicQuestionCount ? `${t.title} mavzusi böyiça bilimingizni tekşiring (${d.topicQuestionCount} savollik bank, 10 tadan).` : 'Bu mavzu uçun test savollari hali tayyorlanmagan. Testlar ixtiyoriy.'))),

@@ -1,6 +1,6 @@
-import { h, icon, mount, fmtMin, uiZoom } from '../ui.js?v=my1mx8ks';
-import { get } from '../api.js?v=my1mx8ks';
-import { ringBox, kpi, bar } from './home.js?v=my1mx8ks';
+import { h, icon, mount, fmtMin, uiZoom } from '../ui.js?v=my2onzcd';
+import { get } from '../api.js?v=my2onzcd';
+import { ringBox, kpi, bar } from './home.js?v=my2onzcd';
 
 const RANGES = [['day', 'Kunlik'], ['week', 'Haftalik'], ['month', 'Oylik']];
 const MON = ['yan', 'fev', 'mar', 'apr', 'may', 'iyun', 'iyul', 'avg', 'sen', 'okt', 'noy', 'dek'];
@@ -191,7 +191,7 @@ export async function analytics({ el, query }) {
           h('p', { class: 'xs muted', style: { margin: '10px 0 0' } }, shownTopics.length ? `${shownTopics.length} ta mavzuda faollik bor.` : 'Hali faollik yöq — dars öqing yoki test yeçing.')),
 
         h('section', { class: 'card an2-review' },
-          h('a', { class: 'rv-bot-link', href: '/assistant', title: 'AI yordamçini oçiş', 'aria-label': 'AI yordamçini oçiş' }, h('img', { class: 'rv-bot', src: 'assets/ai-mascot.webp', alt: '', width: 120, height: 120 })),
+          h('a', { class: 'rv-bot-link', href: '/assistant', title: 'Doktor AI ni oçiş', 'aria-label': 'Doktor AI ni oçiş' }, h('img', { class: 'rv-bot', src: 'assets/ai-mascot.webp', alt: '', width: 120, height: 120 })),
           h('div', { class: 'rv-body' },
             rq.items.length
               ? [h('h3', {}, 'Takrorlaş tavsiyasi'),
