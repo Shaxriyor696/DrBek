@@ -1591,3 +1591,16 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 .quick-menu.hidden { display: none; }
 .quick-menu button { display: flex; gap: 10px; align-items: center; width: 100%; text-align: left; border: 0; background: transparent; border-radius: 10px; padding: 11px 12px; font-size: 15px; font-weight: 600; color: inherit; cursor: pointer; }
 .quick-menu button:hover, .quick-menu button:focus-visible { background: var(--accent); }
+
+/* Doktor AI input: matn yuqorida butun kenglikda, pastda kichik tugmalar qatori */
+.chat .chat-input { display: flex; flex-direction: column; align-items: stretch; gap: 0; padding: 6px 8px; }
+.chat .chat-input textarea { width: 100%; min-height: 48px !important; max-height: 200px; padding: 8px 6px !important; font-size: 16px; line-height: 1.45; }
+.chat .chat-bar { display: flex; align-items: center; gap: 6px; }
+.chat .chat-bar .grow { flex: 1; }
+.chat .chat-input .chat-bar .btn { width: 38px; height: 38px; border-radius: 999px; padding: 0; }
+.chat .chat-input .chat-bar .btn svg { width: 19px; height: 19px; }
+.quick-sep { height: 1px; background: var(--border); margin: 4px 6px; }
+@media (max-width: 720px) {
+  .chat-page .chat-log { min-height: 36vh; }
+  .chat .chat-input .chat-bar .btn { width: 36px; height: 36px; }
+}
