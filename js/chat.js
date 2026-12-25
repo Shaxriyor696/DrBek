@@ -1,8 +1,10 @@
 // Source-grounded AI chat widget, shared by the reader side panel and the assistant page.
-import { h, icon, mount, toast } from './ui.js?v=my2sty48';
-import { get, post, streamPost } from './api.js?v=my2sty48';
-import { openFigure } from './common.js?v=my2sty48';
-import { navigate } from './main.js?v=my2sty48';
+import { h, icon, mount, toast } from './ui.js?v=my2xzq7b';
+import { get, post, streamPost } from './api.js?v=my2xzq7b';
+import { openFigure } from './common.js?v=my2xzq7b';
+import { navigate } from './main.js?v=my2xzq7b';
+// browser network errors ("Failed to fetch", "Load failed") become a plain Uzbek message
+const netMsg = (t) => t.replace(/Failed to fetch|Load failed|NetworkError[^\n]*/g, 'Internetga ulanib bölmadi. Aloqani tekşirib, savolni qayta yuboring.');
 
 const QUICK = [['explain', 'Soddalaştir', 'zap'], ['example', 'Misol keltir', 'book'], ['term', 'Atamani izohla', 'file'], ['quiz', 'Savol ber', 'help']];
 
@@ -154,8 +156,8 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     const warn = { no_source: 'Manbada topilmadi', unavailable: 'AI ulanmagan', timeout: 'Vaqt tugadi', error: 'Xato', stopped: 'Töxtatildi', refused: 'Javob berilmadi' }[m.status];
     return h('div', { class: 'msg ai' },
       h('div', { class: 'row xs muted', style: { gap: '6px', marginBottom: '4px' } }, icon('sparkles', 'sm'), 'Doktor AI', warn ? h('span', { class: 'badge warn' }, warn) : null,
-        m.status === 'complete' && !(m.citations || []).length ? h('span', { class: 'badge warn', title: 'Javobda manbaga havola yöq — ehtiyot böling' }, 'Manbasiz') : null),
-      answerBody(m.content || '', m.citations, sources),
+      ),
+      answerBody(m.status === 'error' ? netMsg(m.content || '') : m.content || '', m.citations, sources),
       sourceList(sources, m.citations),
       m.id && ['complete'].includes(m.status) ? h('div', { class: 'row', style: { gap: '6px', marginTop: '6px' } },
         h('button', { type: 'button', class: 'btn small', onclick: async () => { try { await post('/api/bookmarks', { targetType: 'ai_answer', targetId: m.id, title: (m.content || '').slice(0, 80), snippet: (m.content || '').slice(0, 600) }); toast('Javob saqlandi.'); } catch (e) { toast(e.message); } } }, icon('bookmark', 'sm'), 'Saqlaş'),
@@ -237,12 +239,12 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
             msgs.push({ role: 'assistant', content: d.content });
             liveWrap.replaceWith(renderMsg({ id: d.messageId, role: 'assistant', content: d.content, citations: d.citations, status: d.status === 'complete_uncited' ? 'complete' : d.status, context: { sources } }));
           }
-          else if (ev === 'error') liveWrap.replaceWith(renderMsg({ role: 'assistant', content: `${d.partial || ''}${d.partial ? '\n\n' : ''}${d.message}`, citations: cits, status: d.status, context: { sources } }));
+          else if (ev === 'error') liveWrap.replaceWith(renderMsg({ role: 'assistant', content: `${d.partial || ''}${d.partial ? '\n\n' : ''}${netMsg(d.message || '')}`, citations: cits, status: d.status, context: { sources } }));
         },
       });
     } catch (e) {
       if (e.name === 'AbortError') liveWrap.replaceWith(renderMsg({ role: 'assistant', content: `${textAcc}\n\n(Töxtatildi)`, citations: cits, status: 'stopped', context: { sources } }));
-      else liveWrap.replaceWith(h('div', { class: 'banner danger' }, e.message));
+      else liveWrap.replaceWith(h('div', { class: 'banner danger' }, netMsg(e.message || '')));
     } finally {
       sendBtn.removeEventListener('click', stop);
       busy = null; mount(sendBtn, icon('send')); sendBtn.type = 'submit'; sendBtn.setAttribute('aria-label', 'Yuboriş');

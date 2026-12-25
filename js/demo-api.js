@@ -3,8 +3,8 @@
 // tools/build-demo.mjs); the student's own state (progress, reading time, saved items,
 // notes, tests, chats) lives in localStorage. The AI goes through the AI Worker when
 // window.DS_AI_URL is set (see aiAnswer); otherwise only matching book passages are shown.
-import { ApiErr } from './api.js?v=my2sty48';
-import { normalizeSearchText as norm } from './search-text.js?v=my2sty48';
+import { ApiErr } from './api.js?v=my2xzq7b';
+import { normalizeSearchText as norm } from './search-text.js?v=my2xzq7b';
 
 const KEY = 'ds-demo-state-v1';
 const TZ_DEF = 'Asia/Tashkent';
@@ -602,8 +602,17 @@ async function aiAnswer({ t, s, ctx, question, body, sources, full, umid, onEven
   const save = (content, status, citations = []) => { s.messages.push({ id: amid, threadId: t.id, role: 'assistant', content, context: { sources }, citations, status, createdAt: nowIso() }); persist(); };
   let text = '';
   try {
-    const r = await fetch(`${AI_URL}/chat`, { method: 'POST', signal, headers: { 'content-type': 'application/json' },
-      body: JSON.stringify({ question, ctxText, history: hist, sources: sources.map((src, i) => ({ title: src.title, text: full[i] || src.snippet, pdfPage: src.pdfPage })) }) });
+    const req = JSON.stringify({ question, ctxText, history: hist, sources: sources.map((src, i) => ({ title: src.title, text: full[i] || src.snippet, pdfPage: src.pdfPage })) });
+    // a dropped mobile connection fails the fetch itself: try again twice before giving up
+    let r;
+    for (let k = 0; ; k++) {
+      try { r = await fetch(`${AI_URL}/chat`, { method: 'POST', signal, headers: { 'content-type': 'application/json' }, body: req }); break; }
+      catch (e) {
+        if (e.name === 'AbortError') throw e;
+        if (k >= 2) throw new Error('Internetga ulanib bölmadi. Aloqani tekşirib, savolni qayta yuboring.');
+        await new Promise((ok) => setTimeout(ok, 1200 * (k + 1)));
+      }
+    }
     if (!r.ok) { const d = await r.json().catch(() => ({})); throw Object.assign(new Error(d.message || 'AI xizmatida xato.'), { status: r.status }); }
     const reader = r.body.getReader(); const dec = new TextDecoder(); let buf = '';
     for (;;) {
