@@ -582,7 +582,7 @@ async function chatStream(tid, body, onEvent, signal) {
   const ranked = [...near.filter((r) => lessonId && r.lessonId === lessonId), ...near.filter((r) => !(lessonId && r.lessonId === lessonId))].slice(0, 6);
   const sources = ranked.map((r, i) => ({ sourceId: r.id, n: i + 1, kind: r.type, lang: r.lang, lessonId: r.lessonId, topicId: r.topicId, blockId: r.blockId, title: `${r.lessonTitle ? `${r.lessonTitle} — ` : ''}${r.title}`, snippet: r.snippet.slice(0, 280), pdfPage: r.locator?.pdfPage || null, printedPage: r.locator?.pdfPage ? r.locator.pdfPage - 5 : null, imageId: r.imageId, lessonStatus: null }));
   onEvent('sources', { sources });
-  if (AI_URL && sources.length) return aiAnswer({ t, s, ctx, question, body, sources, full: ranked.map((r) => r._full), umid, onEvent, signal });
+  if (AI_URL) return aiAnswer({ t, s, ctx, question, body, sources, full: ranked.map((r) => r._full), umid, onEvent, signal });
   const msg = sources.length
     ? 'Web körinişda AI ulanmagan. Quyida savolingizga mos topilgan kitob parçalari körsatildi — ular kitobdan olingan, AI javobi emas. Töliq ilovada AI şu manbalar asosida, havolalar bilan javob yozadi.'
     : 'Ulangan manbalarda bu savolga mos parça topilmadi. Savolni boşqaça söz bilan yozing yoki tegişli darsni oçing.';

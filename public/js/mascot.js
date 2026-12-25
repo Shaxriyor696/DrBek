@@ -31,6 +31,6 @@ const OVERLAY = `
 export function mascot(onOpen) {
   const art = h('span', { class: 'mascot-art' }, h('img', { src: '/assets/ai-mascot.webp', alt: '', width: 400, height: 400, draggable: 'false' }));
   art.insertAdjacentHTML('beforeend', OVERLAY);
-  return h('button', { type: 'button', class: 'mascot', 'aria-label': 'AI yordamçini oçiş', title: 'AI yordamçi', onclick: onOpen },
+  return h('button', { type: 'button', class: 'mascot', 'aria-label': 'Doktor AI ni oçiş', title: 'Doktor AI', onclick: onOpen },
     h('span', { class: 'mascot-tip' }, 'Savolingiz bormi?'), art);
 }

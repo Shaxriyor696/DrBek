@@ -7,7 +7,7 @@ import { ftsQuery, ftsQueryAll, plainText } from './content.js';
 import { rateLimit } from './auth.js';
 import { geminiStream, extractCitations, GEMINI_AUDIO_TYPES } from './gemini.js';
 import { grokStream } from './grok.js';
-import { SYSTEM, SYSTEM_GEMINI, TRANSCRIBE_PROMPT, plainAnswer, geminiPrompt } from './ai-core.js';
+import { SYSTEM, SYSTEM_GEMINI, TRANSCRIBE_PROMPT, plainAnswer, geminiPrompt, cleanTranscript } from './ai-core.js';
 
 const ACTIONS = {
   explain: 'Şu joyni sodda tuşuntirib ber.',
@@ -53,7 +53,7 @@ export function aiRoutes(router, { db, content, config }) {
     const bump = () => { clearTimeout(timer); timer = setTimeout(() => ac.abort(), 30000); };
     try {
       const r = await geminiStream({ ...config, geminiModel: config.geminiVoiceModel }, { input: [{ type: 'text', text: TRANSCRIBE_PROMPT }, { type: 'audio', data: d.audio, mime_type: d.mimeType }], maxTokens: 1024, thinking: 'low', signal: ac.signal, onActivity: bump }, bump);
-      return { body: { text: r.text.trim().slice(0, 2000) } };
+      return { body: { text: cleanTranscript(r.text) } };
     } catch (e) {
       console.error('[ai:transcribe]', e.status || '', e.message);
       throw new ApiError(502, 'voice_failed', ac.signal.aborted ? 'Ovozni matnga aylantiriş juda uzoq davom etdi. Qayta urinib köring.' : 'Ovozni matnga aylantirib bölmadi. Qayta urinib köring yoki savolni yozing.');
@@ -163,15 +163,11 @@ export function aiRoutes(router, { db, content, config }) {
     };
     db.prepare('INSERT INTO telemetry (id, user_id, type, target, at) VALUES (?,?,?,?,?)').run(id('ev_'), user.id, 'ai_question_sent', t.id, nowIso());
 
-    if (!sources.length) {
-      const msg = 'Ulangan manbalarda bu savolga yetarli ma’lumot topilmadi. Savolni boşqaça söz bilan yozing yoki tegişli darsni oçing.';
-      save(msg, 'no_source', []);
-      send('done', { messageId: amid, status: 'no_source', content: msg, citations: [] });
-      return res.end();
-    }
     const client = provider === 'anthropic' ? await getClient() : (available ? provider : null);
     if (!client) {
-      const msg = `AI xizmati hali ulanmagan (serverda ${KEY[1]} sozlanmagan). Quyida savolingizga mos topilgan manba parçalari körsatildi — ular kitobdan olingan, AI javobi emas.`;
+      const msg = sources.length
+        ? `Doktor AI hali ulanmagan (serverda ${KEY[1]} sozlanmagan). Quyida savolingizga mos topilgan manba parçalari körsatildi — ular kitobdan olingan, AI javobi emas.`
+        : `Doktor AI hali ulanmagan (serverda ${KEY[1]} sozlanmagan).`;
       save(msg, 'unavailable', []);
       send('done', { messageId: amid, status: 'unavailable', content: msg, citations: [] });
       return res.end();
@@ -228,6 +224,7 @@ export function aiRoutes(router, { db, content, config }) {
     messages.push({
       role: 'user',
       content: [
+        ...(sources.length ? [] : [{ type: 'text', text: 'iMedu darslaridan bu savolga mos parça topilmadi: öz bilimingdan javob ber.' }]),
         ...sources.map((s) => ({
           type: 'search_result', source: s.sourceId,
           title: `${s.title}${s.pdfPage ? ` (Guyton & Hall 14-naşr, PDF s.${s.pdfPage})` : ''}`,

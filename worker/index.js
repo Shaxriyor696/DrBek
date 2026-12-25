@@ -6,7 +6,7 @@
 // passages along; the Worker builds the same prompt as the Node server (server/ai-core.js).
 import { geminiStream, extractCitations, GEMINI_AUDIO_TYPES } from '../server/gemini.js';
 import { grokStream } from '../server/grok.js';
-import { SYSTEM_GEMINI, TRANSCRIBE_PROMPT, plainAnswer, geminiPrompt } from '../server/ai-core.js';
+import { SYSTEM_GEMINI, TRANSCRIBE_PROMPT, plainAnswer, geminiPrompt, cleanTranscript } from '../server/ai-core.js';
 
 const DEFAULT_ORIGINS = 'https://shaxriyor696.github.io,http://localhost:3000';
 const PER_MINUTE = 10;
@@ -47,7 +47,7 @@ async function chat(req, env, origin) {
   const sources = (Array.isArray(b.sources) ? b.sources : []).slice(0, 8)
     .map((s, i) => ({ n: i + 1, title: str(s?.title, 300), text: str(s?.text, 2200), pdfPage: Number.isInteger(s?.pdfPage) ? s.pdfPage : null }))
     .filter((s) => s.text || s.title);
-  if (!sources.length) return json(422, { message: 'Manba parçalari kerak.' }, origin);
+  // no matching passage is fine: Doktor AI then answers from general knowledge
   const hist = (Array.isArray(b.history) ? b.history : []).slice(-8)
     .map((m) => ({ role: m?.role === 'user' ? 'user' : 'assistant', content: str(m?.content, 4000) })).filter((m) => m.content);
   const ctxText = [str(b.ctxText, 3500), `Savol: ${question}`].filter(Boolean).join('\n');
@@ -81,7 +81,7 @@ async function transcribe(req, env, origin) {
   if (!audio || !/^[A-Za-z0-9+/=]+$/.test(audio) || !GEMINI_AUDIO_TYPES.includes(b.mimeType)) return json(422, { message: 'Audio notöğri.' }, origin);
   try {
     const r = await geminiStream(cfg(env, true), { input: [{ type: 'text', text: TRANSCRIBE_PROMPT }, { type: 'audio', data: audio, mime_type: b.mimeType }], maxTokens: 1024, thinking: 'low' });
-    return json(200, { text: r.text.trim().slice(0, 2000) }, origin);
+    return json(200, { text: cleanTranscript(r.text) }, origin);
   } catch (e) {
     console.error('[transcribe]', e.status || '', e.message);
     return json(502, { message: 'Ovozni matnga aylantirib bölmadi. Qayta urinib köring yoki savolni yozing.' }, origin);
