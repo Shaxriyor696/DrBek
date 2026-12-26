@@ -180,17 +180,16 @@ export async function results({ el, params, navigate }) {
   };
   const mins = Math.floor(d.durationSec / 60); const secs = d.durationSec % 60;
   const p = Math.round(A.percent || 0);
-  const medal = h('div', { class: 'medal-w' }); medal.innerHTML = p >= 70 ? MEDAL : '';
-  const item = (x, k) => h('details', { class: 'card pad', open: k === 0 },
-    h('summary', { style: { cursor: 'pointer', listStyle: 'none' } }, h('div', { class: 'row between' }, h('span', { class: 'pill' }, `Savol ${k + 1} / ${wrong.length}`), icon('chevDown')),
-      h('div', { style: { fontWeight: 800, fontSize: '20px', marginTop: '8px' } }, inline(x.stem))),
-    x.options.map((o) => {
+  const item = (x, k) => h('details', { class: 'rv', open: k === 0 },
+    h('summary', {}, h('span', { class: 'rv-n' }, `${k + 1} / ${wrong.length}`), h('span', { class: 'rv-stem' }, inline(x.stem)), h('span', { class: 'rv-chev' }, icon('chevDown', 'sm'))),
+    h('div', { class: 'rv-opts' }, x.options.map((o) => {
       const ok = o.id === x.answerOptionId; const bad = o.id === x.selected && !ok;
-      return h('div', { class: `opt-res ${ok ? 'ok' : bad ? 'bad' : ''}` }, h('input', { type: 'radio', disabled: true, checked: o.id === x.selected, 'aria-hidden': 'true' }), h('span', {}, inline(o.text)),
-        ok ? h('span', { class: 'tag' }, '✓ Töğri') : bad ? h('span', { class: 'tag' }, '✗ Notöğri') : null);
-    }),
-    x.result === 'unanswered' ? h('p', { class: 'xs muted', style: { margin: '6px 0 0' } }, 'Bu savolga javob berilmagan.') : null,
-    h('div', { class: 'banner info', style: { marginTop: '10px' } }, icon('info', 'sm'), h('div', {}, h('b', {}, 'Izoh: '), inline(x.explanation || ''), h('div', { class: 'xs', style: { marginTop: '4px' } }, srcLink({ ...x.source, lessonId: x.lessonId, lessonTitle: x.lessonTitle, topicId: x.source?.topicId })))));
+      return h('div', { class: `rv-opt ${ok ? 'ok' : bad ? 'bad' : ''}` },
+        h('span', { class: 'rv-mk', 'aria-hidden': 'true' }, ok ? icon('check', 'sm') : bad ? icon('x', 'sm') : null),
+        h('span', { class: 'rv-tx' }, inline(o.text), ok ? h('small', {}, 'Töğri javob') : bad ? h('small', {}, 'Sizning javobingiz') : null));
+    })),
+    x.result === 'unanswered' ? h('p', { class: 'rv-note' }, 'Bu savolga javob berilmagan.') : null,
+    h('div', { class: 'rv-exp' }, h('b', {}, 'Izoh'), h('div', {}, inline(x.explanation || '')), h('div', { class: 'rv-src' }, srcLink({ ...x.source, lessonId: x.lessonId, lessonTitle: x.lessonTitle, topicId: x.source?.topicId }))));
   const recLessons = [...new Map(wrong.map((x) => [x.lessonId, x])).values()].slice(0, 3);
   const recs = (recLessons.length ? recLessons : d.items.slice(0, 2)).map((x) => {
     const sec = tp?.sections.find((s) => s.id === x.lessonId);
@@ -200,25 +199,27 @@ export async function results({ el, params, navigate }) {
   });
   mount(el,
     h('div', { style: { marginBottom: '16px' } }, h('h1', { style: { margin: 0 } }, 'Natijangiz va keyingi qadam'), h('p', { class: 'sub', style: { margin: '4px 0 0' } }, `${A.scopeTitle} · ${A.mode === 'exam' ? 'Imtihon' : 'Maşq'} natijasi${A.isBest ? ' · eng yaxşi natija' : ''}`)),
-    h('section', { class: 'res-hero' },
-      h('div', { class: 'art' }, h('img', { src: `${tp?.topic.cardImage || '/assets/topics/topic_03.webp'}?v=3`, alt: '' })),
-      h('div', {}, (() => { const r = h('div', { class: 'ring-wrap', style: { width: '190px', height: '190px' } }, ring(p, 190, `${p}% töğri`), h('div', { class: 'ring-label' }, h('span', { style: { fontSize: '44px' } }, `${p}%`, h('small', {}, 'töğri javoblar')))); return r; })()),
-      h('ul', {},
-        h('li', {}, h('span', { class: 'dot-ic ok' }, icon('check')), h('span', {}, h('b', {}, c), ' ta töğri')),
-        h('li', {}, h('span', { class: 'dot-ic bad' }, icon('x')), h('span', {}, h('b', {}, w), ' ta xato')),
-        h('li', {}, h('span', { class: 'dot-ic na' }), h('span', {}, h('b', {}, u), ' ta javobsiz')),
-        h('li', {}, h('span', { style: { color: 'var(--primary)' } }, icon('clock')), h('span', {}, h('b', {}, `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`), h('br'), h('span', { class: 'small muted' }, 'sarflangan vaqt')))),
-      medal),
-    h('section', { class: 'card two-prog' },
-      h('div', {}, icon('book'), h('div', { class: 'grow' }, h('b', {}, 'Öqiş jarayoni'), h('div', { class: 'small muted' }, tp ? `${tp.topic.id} ${tp.topic.title} böyiça ${vis.length} ta bölimdan ${read} tasi öqilgan` : '—'),
-        h('div', { class: 'row', style: { flexWrap: 'nowrap', marginTop: '6px' } }, h('div', { class: 'progress grow' }, h('span', { style: { width: `${vis.length ? (read / vis.length) * 100 : 0}%` } })), h('b', {}, `${read} / ${vis.length}`)))),
-      h('div', {}, icon('target'), h('div', { class: 'grow' }, h('b', {}, 'Test jarayoni'), h('div', { class: 'small muted' }, `${A.total} ta savoldan ${c} tasi töğri`),
-        h('div', { class: 'row', style: { flexWrap: 'nowrap', marginTop: '6px' } }, h('div', { class: 'progress grow' }, h('span', { style: { width: `${p}%` } })), h('b', {}, `${c} / ${A.total}`))))),
+    h('section', { class: 'rs-hero' },
+      (() => { const r = h('div', { class: 'rs-ring' }, ring(p, 112, `${p}% töğri`), h('b', {}, `${p}%`)); return r; })(),
+      h('div', { class: 'rs-main' },
+        h('div', { class: 'rs-title' }, p >= 80 ? 'Ajoyib natija!' : p >= 50 ? 'Yaxşi, yana biroz!' : 'Mavzuni takrorlang'),
+        h('div', { class: 'rs-stats' },
+          h('span', { class: 'ok' }, icon('check', 'sm'), h('b', {}, c), ' töğri'),
+          h('span', { class: 'bad' }, icon('x', 'sm'), h('b', {}, w), ' xato'),
+          u ? h('span', {}, h('b', {}, u), ' javobsiz') : null,
+          h('span', {}, icon('clock', 'sm'), h('b', {}, `${String(mins).padStart(2, '0')}:${String(secs).padStart(2, '0')}`))))),
+    h('section', { class: 'rs-prog' },
+      h('div', { class: 'rs-row' }, h('span', { class: 'rs-ic' }, icon('book', 'sm')),
+        h('div', { class: 'grow' }, h('div', { class: 'rs-line' }, h('b', {}, 'Öqiş'), h('span', {}, `${read} / ${vis.length} bölim`)),
+          h('div', { class: 'rs-bar' }, h('i', { style: { width: `${vis.length ? (read / vis.length) * 100 : 0}%` } })))),
+      h('div', { class: 'rs-row' }, h('span', { class: 'rs-ic' }, icon('target', 'sm')),
+        h('div', { class: 'grow' }, h('div', { class: 'rs-line' }, h('b', {}, 'Test'), h('span', {}, `${c} / ${A.total} töğri`)),
+          h('div', { class: 'rs-bar' }, h('i', { style: { width: `${p}%` } }))))),
     h('div', { class: 'res-grid' },
-      h('section', {}, h('h2', { style: { margin: '18px 0 12px', fontSize: '26px' } }, wrong.length ? 'Xatolarni tuşunib oling' : 'Barça javoblar töğri!'),
+      h('section', {}, h('h2', { class: 'rs-h2' }, wrong.length ? 'Xatolarni tuşunib oling' : 'Barça javoblar töğri!'),
         wrong.length ? h('div', { class: 'stack' }, wrong.map(item)) : h('div', { class: 'card pad' }, h('p', { style: { margin: 0 } }, 'Ajoyib natija. Keyingi bölimga öting yoki boşqa mavzu testini yeçing.')),
-        h('details', { class: 'card pad', style: { marginTop: '14px' } }, h('summary', { style: { cursor: 'pointer', fontWeight: 800 } }, `Barça savollar (${d.items.length})`),
-          h('ol', { class: 'small', style: { paddingLeft: '20px' } }, d.items.map((x) => h('li', { style: { margin: '6px 0' } }, inline(x.stem), ' — ', h('b', { style: { color: x.result === 'correct' ? 'var(--ok)' : 'var(--danger)' } }, x.result === 'correct' ? 'töğri' : x.result === 'wrong' ? 'xato' : 'javobsiz')))))),
+        h('details', { class: 'card src-box', style: { marginTop: '14px' } }, h('summary', {}, h('span', { class: 'src-ic' }, icon('list')), `Barça savollar (${d.items.length})`, h('span', { class: 'src-chev' }, icon('chevDown'))),
+          h('ol', { class: 'small', style: { padding: '0 16px 14px 36px', margin: 0 } }, d.items.map((x) => h('li', { style: { margin: '6px 0' } }, inline(x.stem), ' — ', h('b', { style: { color: x.result === 'correct' ? 'var(--primary)' : 'var(--danger)' } }, x.result === 'correct' ? 'töğri' : x.result === 'wrong' ? 'xato' : 'javobsiz')))))),
       h('section', { class: 'card pad stack', style: { marginTop: '18px' } }, h('h2', { style: { margin: 0, fontSize: '22px' } }, 'Keyingi örganiş uçun tavsiyalar'), recs,
         h('a', { class: 'btn', href: topicId ? `/topics/${topicId}` : '/topics', style: { borderColor: 'var(--primary)', color: 'var(--primary)' } }, icon('book'), 'Bölimga qaytiş'),
         d.history.length > 1 ? h('div', { class: 'small' }, h('b', {}, 'Urinishlar: '), d.history.slice(0, 5).map((x, k) => [k ? ', ' : '', h('a', { href: `/practice/${x.id}/results` }, `${Math.round(x.percent)}%`)])) : null)),

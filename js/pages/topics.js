@@ -123,14 +123,14 @@ export async function topic({ el, params, setTitle }) {
         h('section', { class: 'card pad' }, h('h2', { style: { fontSize: '24px', marginBottom: '6px' } }, 'Uşbu mavzuda'),
           h('ul', { class: 'list in-topic' }, has.map(([ic, l, on]) => h('li', {}, h('span', { class: 'ic' }, icon(ic)), l, ck(on))))),
         h('section', { class: 'card pad ai-card stack' },
-          h('div', { class: 'head' }, h('span', { class: 'bot' }, h('img', { src: 'assets/ai-mascot.webp', alt: '', width: 64, height: 64 })), h('div', {}, h('h3', { style: { margin: 0, fontSize: '22px' } }, 'Doktor AI'), h('span', { class: 'muted' }, `${t.title} mavzusini sodda tuşuntirib beradi`))),
+          h('div', { class: 'head' }, h('span', { class: 'bot' }, h('img', { src: '/assets/ai-mascot.webp', alt: '', width: 64, height: 64 })), h('div', {}, h('h3', { style: { margin: 0, fontSize: '22px' } }, 'Doktor AI'), h('span', { class: 'muted' }, `${t.title} mavzusini sodda tuşuntirib beradi`))),
           h('a', { class: 'btn primary', href: `/assistant?topic=${t.id}` }, icon('sparkles'), 'Doktor AI dan söraş', icon('right'))),
         h('section', { class: 'card pad stack' },
           h('div', { class: 'row', style: { flexWrap: 'nowrap', alignItems: 'flex-start' } }, h('span', { class: 'ic', style: { color: 'var(--primary)' } }, icon('test')),
             h('div', {}, h('h3', { style: { margin: 0, fontSize: '22px' } }, 'Mavzu böyiça test'), h('p', { class: 'muted small', style: { margin: '4px 0 0' } }, d.topicQuestionCount ? `${t.title} mavzusi böyiça bilimingizni tekşiring (${d.topicQuestionCount} savollik bank, 10 tadan).` : 'Bu mavzu uçun test savollari hali tayyorlanmagan. Testlar ixtiyoriy.'))),
           d.topicQuestionCount ? h('a', { class: 'btn primary', href: `/practice?topic=${t.id}` }, icon('test'), 'Testni boşlaş') : h('span', { class: 'btn', 'aria-disabled': 'true' }, icon('test'), 'Test hali yöq')),
-        h('details', { class: 'card pad' },
-          h('summary', { style: { cursor: 'pointer', fontWeight: 800 } }, 'Material qamrovi va manbalar'),
+        h('details', { class: 'card src-box' },
+          h('summary', {}, h('span', { class: 'src-ic' }, icon('info', 'sm')), h('span', { class: 'grow' }, 'Material qamrovi va manbalar'), h('span', { class: 'src-chev' }, icon('chevDown', 'sm'))),
           h('ul', { class: 'list small stack', style: { gap: '6px', marginTop: '10px' } },
             h('li', {}, `Kitob boblari: ${cov.chapters.join(', ')}`),
             h('li', {}, `Sarlavhalar: ${cov.sourceSections.found} (kutilgan ~${cov.sourceSections.expected})`),
@@ -139,6 +139,6 @@ export async function topic({ el, params, setTitle }) {
             h('li', {}, `Ekspert tasdiği: ${cov.sourceSections.published} bölim`),
             d.books.map((b) => h('li', {}, h('a', { href: `/library/${b.id}` }, b.title), ` — ${b.edition}`)))))),
     h('nav', { class: 'nav-cards', 'aria-label': 'Mavzular orasida' },
-      d.prevTopic ? h('a', { class: 'card nav-card', href: `/topics/${d.prevTopic.id}` }, h('span', { class: 'icon-btn' }, icon('left')), h('div', {}, h('b', {}, `${d.prevTopic.id}  Oldingi mavzu`), h('span', { class: 'muted' }, d.prevTopic.title))) : h('span'),
-      d.nextTopic ? h('a', { class: 'card nav-card next', href: `/topics/${d.nextTopic.id}` }, h('div', {}, h('b', {}, `${d.nextTopic.id}  ${d.nextTopic.title}`), h('span', { class: 'muted' }, 'Keyingi mavzu')), h('span', { class: 'icon-btn' }, icon('right'))) : h('span')));
+      d.prevTopic ? h('a', { class: 'tnav', href: `/topics/${d.prevTopic.id}` }, h('span', { class: 'tnav-ar' }, icon('left', 'sm')), h('span', { class: 'tnav-tx' }, h('small', {}, `Oldingi · ${d.prevTopic.id}`), h('b', {}, d.prevTopic.title))) : h('span'),
+      d.nextTopic ? h('a', { class: 'tnav next', href: `/topics/${d.nextTopic.id}` }, h('span', { class: 'tnav-tx' }, h('small', {}, `Keyingi · ${d.nextTopic.id}`), h('b', {}, d.nextTopic.title)), h('span', { class: 'tnav-ar' }, icon('right', 'sm'))) : h('span')));
 }
