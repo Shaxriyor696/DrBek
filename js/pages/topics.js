@@ -82,11 +82,8 @@ export async function topic({ el, params, setTitle }) {
     const state = s.progress.completed ? h('span', { class: 'state done' }, icon('checkCircle', 'sm'), 'Öqilgan')
       : cur || s.progress.opened ? h('span', { class: 'state go' }, icon('book', 'sm'), 'Davom etiş')
         : h('span', { class: 'state todo' }, 'Öqilmagan');
-    const meta = [`${s.id.replace('ch', '')}-bölim`, s.own ? 'yangilangan matn' : `kitob ${s.printedPages[0]}–${s.printedPages[1]}-bet`, `~${s.estMinutes} daq`, `${s.counts.figuresIncluded} rasm`];
-    if (s.translation) meta.push(`ma’lumot (UZ) ${Math.round((s.translation.translated / s.translation.total) * 100)}%`);
-    if (s.lastQuiz) meta.push(`test: ${s.lastQuiz.percent}%`);
     const inner = [h('span', { class: 'n' }, String(i + 1).padStart(2, '0')),
-      h('div', { style: { minWidth: 0 } }, h('div', { class: 't' }, s.titleUz), h('div', { class: 'meta' }, meta.join(' · '))),
+      h('div', { style: { minWidth: 0 } }, h('div', { class: 't' }, s.titleUz)),
       state, icon('right')];
     return s.visible ? h('a', { class: `sec-row ${cur ? 'cur' : ''}`, href: `/topics/${t.id}/sections/${s.id}` }, inner)
       : h('div', { class: 'sec-row', 'aria-disabled': 'true', style: { opacity: 0.6 } }, inner.slice(0, 2), h('span', { class: 'xs muted' }, 'Tayyorlanmoqda'), h('span'));
@@ -117,8 +114,7 @@ export async function topic({ el, params, setTitle }) {
               bookmarkButton({ targetType: 'topic', targetId: t.id, title: `${t.id} ${t.title}` }, t.saved, 'bm')))),
         h('section', { class: 'card pad' },
           h('div', { class: 'row between', style: { marginBottom: '14px' } }, h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Mavzu bölimlari'), h('span', { class: 'pill' }, `Jami: ${d.sections.length} ta bölim`)),
-          h('div', { class: 'sec-rows' }, d.sections.map(row)),
-          h('p', { class: 'xs muted', style: { margin: '12px 0 0' } }, 'Har bir bölim — Guyton & Hall (14-naşr) kitobining bitta bobi: umumiy ma’lumot, ma’lumot (UZ/EN), kitob rasmlari va atamalar.'))),
+          h('div', { class: 'sec-rows' }, d.sections.map(row)))),
       h('aside', { class: 'stack', style: { gap: '18px' } },
         h('section', { class: 'card pad' }, h('h2', { style: { fontSize: '24px', marginBottom: '6px' } }, 'Uşbu mavzuda'),
           h('ul', { class: 'list in-topic' }, has.map(([ic, l, on]) => h('li', {}, h('span', { class: 'ic' }, icon(ic)), l, ck(on))))),

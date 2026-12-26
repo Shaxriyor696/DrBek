@@ -111,17 +111,17 @@ export async function attempt({ el, params, navigate }) {
     const q = Q[i];
     const answered = Q.filter((x) => x.selected).length;
     mount(card,
-      h('div', { class: 'qtop' }, h('b', {}, `Savol ${i + 1} / ${Q.length}`),
-        h('div', { class: 'row', style: { gap: '8px' } }, q.unreviewed ? h('span', { class: 'badge warn' }, 'Savol tekşirilmagan') : null,
+      h('div', { class: 'qtop' }, h('b', {}, `Savol ${i + 1}`, h('small', {}, ` / ${Q.length}`)),
+        h('div', { class: 'qtop-r' }, q.unreviewed ? h('span', { class: 'badge warn' }, 'Tekşirilmagan') : null,
           h('button', { type: 'button', class: 'btn small', 'aria-pressed': String(q.flagged), onclick: () => flag(q) }, icon('flag', 'sm'), q.flagged ? 'Belgilangan' : 'Keyinroq'))),
-      h('div', { class: 'row', style: { flexWrap: 'nowrap', margin: '12px 0 0' } }, h('div', { class: 'progress grow', role: 'progressbar', 'aria-valuenow': answered, 'aria-valuemin': 0, 'aria-valuemax': Q.length, 'aria-label': 'Javob berilgan savollar' }, h('span', { style: { width: `${(answered / Q.length) * 100}%` } })), h('b', { style: { fontSize: '20px' } }, `${Math.round((answered / Q.length) * 100)}%`)),
+      h('div', { class: 'row', style: { flexWrap: 'nowrap', margin: '12px 0 0' } }, h('div', { class: 'progress grow', role: 'progressbar', 'aria-valuenow': answered, 'aria-valuemin': 0, 'aria-valuemax': Q.length, 'aria-label': 'Javob berilgan savollar' }, h('span', { style: { width: `${(answered / Q.length) * 100}%` } })), h('b', { class: 'q-pct' }, `${Math.round((answered / Q.length) * 100)}%`)),
       h('div', { class: 'stem' }, inline(q.stem)),
       h('div', { role: 'radiogroup', 'aria-label': 'Javob variantlari' }, q.options.map((o, k) => {
         const isSel = q.selected === o.id;
         const st = q.checked ? (o.id === q.answerOptionId ? 'right' : isSel ? 'wrong' : '') : '';
         return h('label', { class: `opt ${isSel ? 'sel' : ''} ${st}` },
           h('input', { type: 'radio', name: `q-${q.id}`, value: o.id, checked: isSel, disabled: q.checked, onchange: () => choose(q, o.id) }),
-          h('span', { class: 'L' }, 'ABCDEF'[k]), h('span', {}, inline(o.text)));
+          h('span', { class: 'L' }, 'ABCDEF'[k]), h('span', { class: 'ot' }, inline(o.text)));
       })),
       q.checked ? h('div', { class: `banner ${q.correct ? 'ok' : 'danger'}`, style: { marginTop: '14px' } }, icon(q.correct ? 'checkCircle' : 'x', 'sm'), h('div', {}, h('b', {}, q.correct ? 'Töğri! ' : 'Notöğri. '), inline(q.explanation || ''),
         q.source ? h('div', { class: 'xs', style: { marginTop: '6px' } }, srcLink(q.source)) : null)) : null,
@@ -129,16 +129,16 @@ export async function attempt({ el, params, navigate }) {
         ? h('button', { type: 'button', class: 'btn primary lg block', style: { marginTop: '18px' }, disabled: !q.selected, onclick: () => check(q) }, icon('check'), 'Javobni tekşiriş')
         : i < Q.length - 1 ? h('button', { type: 'button', class: 'btn primary lg block', style: { marginTop: '18px' }, onclick: () => { i++; draw(); } }, 'Keyingi savol', icon('right'))
           : h('button', { type: 'button', class: 'btn primary lg block', style: { marginTop: '18px' }, onclick: submit }, icon('flag'), 'Yakunlaş'),
-      h('div', { class: 'grid g2', style: { marginTop: '12px' } },
+      h('div', { class: 'q-nav2' },
         h('button', { type: 'button', class: 'btn', disabled: i === 0, onclick: () => { i--; draw(); } }, icon('left'), 'Oldingi'),
-        h('button', { type: 'button', class: 'btn', disabled: i === Q.length - 1, onclick: () => { i++; draw(); } }, icon('pause'), 'Ötkazib turiş')));
+        h('button', { type: 'button', class: 'btn', disabled: i === Q.length - 1, onclick: () => { i++; draw(); } }, 'Ötkazib turiş', icon('right'))));
   }
 
   const scopeLabel = A.scopeType === 'lesson' ? 'Bölim' : A.scopeType === 'topic' ? 'Mavzu' : 'Qamrov';
   mount(el,
     h('div', { class: 'quiz-head' },
       h('span', { class: 'qi' }, icon('test')),
-      h('div', { class: 'grow' }, h('h1', { style: { margin: 0 } }, `${A.scopeTitle} böyiça test`), h('p', { class: 'muted', style: { margin: '2px 0 0', fontSize: '17px' } }, `${A.mode === 'exam' ? 'Imtihon rejimi' : 'Maşq rejimi'} · ${Q.length} savol`)),
+      h('div', { class: 'grow qh-tx' }, h('h1', {}, `${A.scopeTitle} böyiça test`), h('p', { class: 'muted' }, `${A.mode === 'exam' ? 'Imtihon rejimi' : 'Maşq rejimi'} · ${Q.length} savol`)),
       h('span', { class: 'pill' }, icon('cap', 'sm'), 'Ixtiyoriy test')),
     h('div', { class: 'quiz-layout' },
       h('div', {}, h('section', { class: 'card q-card', 'aria-live': 'polite' }, card)),
@@ -194,8 +194,8 @@ export async function results({ el, params, navigate }) {
   const recs = (recLessons.length ? recLessons : d.items.slice(0, 2)).map((x) => {
     const sec = tp?.sections.find((s) => s.id === x.lessonId);
     return h('a', { class: 'rec', href: `/topics/${x.source?.topicId || topicId}/sections/${x.lessonId}` },
-      h('img', { src: tp ? tp.topic.cardImage.replace(/\.webp$/, '_wide.webp?v=4') : '/assets/topics/topic_03_wide.webp?v=4', alt: '' }),
-      h('div', {}, h('b', { style: { fontSize: '17px', display: 'block' } }, x.lessonTitle), h('span', { class: 'small muted' }, `${tp ? `${tp.topic.id} ${tp.topic.title} · ` : ''}${sec ? `${String(sec.order).padStart(2, '0')}-bölim` : ''}`)), icon('right'));
+      h('img', { src: tp ? tp.topic.cardImage.replace(/\.webp$/, '_wide.webp?v=4') : '/assets/topics/topic_03_wide.webp?v=4', alt: '', loading: 'lazy', decoding: 'async' }),
+      h('div', { class: 'rec-tx' }, h('b', {}, x.lessonTitle), h('span', {}, `${tp ? `${tp.topic.id} ${tp.topic.title} · ` : ''}${sec ? `${String(sec.order).padStart(2, '0')}-bölim` : ''}`)), icon('right', 'sm'));
   });
   mount(el,
     h('div', { style: { marginBottom: '16px' } }, h('h1', { style: { margin: 0 } }, 'Natijangiz va keyingi qadam'), h('p', { class: 'sub', style: { margin: '4px 0 0' } }, `${A.scopeTitle} · ${A.mode === 'exam' ? 'Imtihon' : 'Maşq'} natijasi${A.isBest ? ' · eng yaxşi natija' : ''}`)),
@@ -220,12 +220,10 @@ export async function results({ el, params, navigate }) {
         wrong.length ? h('div', { class: 'stack' }, wrong.map(item)) : h('div', { class: 'card pad' }, h('p', { style: { margin: 0 } }, 'Ajoyib natija. Keyingi bölimga öting yoki boşqa mavzu testini yeçing.')),
         h('details', { class: 'card src-box', style: { marginTop: '14px' } }, h('summary', {}, h('span', { class: 'src-ic' }, icon('list')), `Barça savollar (${d.items.length})`, h('span', { class: 'src-chev' }, icon('chevDown'))),
           h('ol', { class: 'small', style: { padding: '0 16px 14px 36px', margin: 0 } }, d.items.map((x) => h('li', { style: { margin: '6px 0' } }, inline(x.stem), ' — ', h('b', { style: { color: x.result === 'correct' ? 'var(--primary)' : 'var(--danger)' } }, x.result === 'correct' ? 'töğri' : x.result === 'wrong' ? 'xato' : 'javobsiz')))))),
-      h('section', { class: 'card pad stack', style: { marginTop: '18px' } }, h('h2', { style: { margin: 0, fontSize: '22px' } }, 'Keyingi örganiş uçun tavsiyalar'), recs,
-        h('a', { class: 'btn', href: topicId ? `/topics/${topicId}` : '/topics', style: { borderColor: 'var(--primary)', color: 'var(--primary)' } }, icon('book'), 'Bölimga qaytiş'),
-        d.history.length > 1 ? h('div', { class: 'small' }, h('b', {}, 'Urinishlar: '), d.history.slice(0, 5).map((x, k) => [k ? ', ' : '', h('a', { href: `/practice/${x.id}/results` }, `${Math.round(x.percent)}%`)])) : null)),
-    h('section', { class: 'card res-foot' },
-      h('a', { href: topicId ? `/topics/${topicId}` : '/practice', class: 'row', style: { fontWeight: 800, textDecoration: 'none', gap: '8px' } }, icon('left'), tp ? `${tp.topic.title} mavzusiga qaytiş` : 'Testlarga qaytiş'),
-      h('div', { class: 'row' },
-        wrong.length ? h('button', { type: 'button', class: 'btn', style: { borderColor: 'var(--text)' }, onclick: () => retry('mistakes', A.id) }, icon('refresh'), 'Xatolarni qayta yeçiş') : null,
-        A.scopeType !== 'mistakes' ? h('button', { type: 'button', class: 'btn primary', onclick: () => retry(A.scopeType, A.scopeId) }, icon('refresh'), 'Yangi uriniş') : null)));
+      h('section', { class: 'rs-recs' }, h('h2', { class: 'rs-h2' }, 'Keyingi örganiş uçun tavsiyalar'), h('div', { class: 'rec-list' }, recs),
+        d.history.length > 1 ? h('div', { class: 'rs-hist' }, h('b', {}, 'Urinişlar: '), d.history.slice(0, 5).map((x, k) => [k ? ', ' : '', h('a', { href: `/practice/${x.id}/results` }, `${Math.round(x.percent)}%`)])) : null)),
+    h('section', { class: 'rs-foot' },
+      h('a', { href: topicId ? `/topics/${topicId}` : '/practice', class: 'rs-back', 'aria-label': tp ? `${tp.topic.title} mavzusiga qaytiş` : 'Testlarga qaytiş', title: tp ? `${tp.topic.title} mavzusiga qaytiş` : 'Testlarga qaytiş' }, icon('left')),
+      wrong.length ? h('button', { type: 'button', class: 'btn', onclick: () => retry('mistakes', A.id) }, icon('refresh', 'sm'), 'Xatolarni qayta') : null,
+      A.scopeType !== 'mistakes' ? h('button', { type: 'button', class: 'btn primary', onclick: () => retry(A.scopeType, A.scopeId) }, icon('refresh', 'sm'), 'Yangi uriniş') : null));
 }
