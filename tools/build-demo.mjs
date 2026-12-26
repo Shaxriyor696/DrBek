@@ -170,7 +170,7 @@ ${preloads}
 <style>:root{color-scheme:light}body{background-color:#FFFFFF}</style>
 <div id="root"><div class="empty" role="status">Yuklanmoqda…</div></div>
 <div class="toast-wrap" id="toasts" aria-live="polite"></div>
-<script>window.DS_DEMO = true;${process.env.DS_AI_URL ? `window.DS_AI_URL = ${JSON.stringify(process.env.DS_AI_URL.replace(/\/$/, ''))};` : ''}</script>
+<script>window.DS_DEMO = true;${process.env.DS_AI_URL ? `window.DS_AI_URL = ${JSON.stringify(process.env.DS_AI_URL.replace(/\/$/, ''))};` : ''}${process.env.DS_AI_URL2 ? `window.DS_AI_URL2 = ${JSON.stringify(process.env.DS_AI_URL2.replace(/\/$/, ''))};` : ''}</script>
 <script type="module" src="js/main.js?v=${V}"></script>
 `);
   // GitHub Pages custom domain (e.g. DS_CNAME=app.imedu.uz): the CNAME file must be in every deploy
