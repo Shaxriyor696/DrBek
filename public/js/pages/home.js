@@ -29,7 +29,7 @@ export async function dashboard({ el }) {
   const heroImg = (c?.cardImage || '/assets/topics/topic_03.webp').replace(/\.webp$/, '_banner.webp?v=4');
   const lessonHref = c ? `/topics/${c.topicId}/sections/${c.lessonId}${c.lastBlock ? `#${c.lastBlock}` : ''}` : '/topics';
   const contCard = h('section', { class: 'cont-card hero-dark', style: themeVars(heroTopic) },
-    h('img', { src: heroImg, alt: '' }),
+    h('img', { src: heroImg, alt: '', fetchpriority: 'high' }),
     h('div', { class: 'txt' },
       c ? h('span', { class: 'eyebrow' }, `Öqişni davom ettiring · ${c.topicTitle}`) : null,
       h('h2', {}, c ? c.lessonTitle : 'Birinçi mavzuni tanlang'),

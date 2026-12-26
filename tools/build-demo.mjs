@@ -149,7 +149,11 @@ for f in os.listdir(src):
     return seen;
   };
   const pre = new Set([...staticDeps('main.js'), ...staticDeps('demo-api.js'), ...staticDeps('pages/home.js')]);
-  const preloads = [...pre].map((r) => `<link rel="modulepreload" href="js/${r}?v=${V}">`).join('\n');
+  // Data preloads: every first screen needs topics.json and then all 15 topic files; without this
+  // they wait for the JS to run and then for topics.json (two extra round trips on a phone)
+  const tj = path.join(OUT, 'demo', 'data', 'topics.json');
+  const dataPre = fs.existsSync(tj) ? ['demo/data/topics.json', ...JSON.parse(fs.readFileSync(tj, 'utf8')).topics.map((t) => `demo/data/topic-${t.id}.json`)] : [];
+  const preloads = [...[...pre].map((r) => `<link rel="modulepreload" href="js/${r}?v=${V}">`), ...dataPre.map((u) => `<link rel="preload" as="fetch" crossorigin href="${u}">`)].join('\n');
   // Artifact-style page fragment (the host adds the document skeleton); also works as a plain file.
   write('index.html', `<!doctype html>
 <html lang="uz">
