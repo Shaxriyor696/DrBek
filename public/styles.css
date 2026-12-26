@@ -1759,3 +1759,69 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
   .tnav { padding: 10px 11px; gap: 8px; } .tnav-ar { width: 28px; height: 28px; }
   .tnav-tx b { font-size: 13.5px; }
 }
+
+/* ---- Test sahifasi ixcham (savol, variantlar, tugmalar) ---- */
+.quiz-head { flex-wrap: nowrap; gap: 12px; margin-bottom: 14px; }
+.quiz-head .qi { width: 44px; height: 44px; border-radius: 12px; flex: none; }
+.quiz-head .qi svg.i { width: 24px; height: 24px; }
+.qh-tx { min-width: 0; }
+.qh-tx h1 { margin: 0; font-size: 22px; line-height: 1.25; }
+.qh-tx p { margin: 2px 0 0; font-size: 14px; }
+.quiz-head > .pill { flex: none; font-size: 13px; }
+.q-card .qtop b { font-size: 19px; white-space: nowrap; }
+.q-card .qtop b small { font-size: 15px; color: var(--text-2); font-weight: 700; }
+.qtop-r { display: flex; gap: 6px; align-items: center; flex-wrap: nowrap; }
+.qtop-r .btn.small { min-height: 32px; padding: 0 10px; font-size: 13px; }
+.q-card .progress { height: 8px; }
+.q-pct { font-size: 14px; color: var(--text-2); min-width: 38px; text-align: right; }
+.q-card .stem { font-size: 19px; line-height: 1.4; margin: 16px 0 14px; }
+.opt { gap: 12px; padding: 10px 14px; min-height: 0; font-size: 15.5px; border-radius: 14px; }
+.opt + .opt { margin-top: 8px; }
+.opt input { position: absolute; opacity: 0; width: 1px; height: 1px; pointer-events: none; }
+.opt { position: relative; }
+.opt:has(input:focus-visible) { outline: 2px solid var(--primary); outline-offset: 2px; }
+.opt .L { width: 32px; height: 32px; font-size: 14px; }
+.opt .ot { flex: 1; min-width: 0; line-height: 1.4; }
+.opt.right { background: var(--accent); border-color: var(--primary); }
+.opt.right .L { background: var(--primary); color: #fff; }
+.q-card .btn.lg.block { min-height: 48px; font-size: 16px; border-radius: 14px; margin-top: 16px !important; }
+.q-card .btn.lg.block svg.i { width: 20px; height: 20px; }
+.q-nav2 { display: grid; grid-template-columns: 1fr 1fr; gap: 8px; margin-top: 8px; }
+.q-nav2 .btn { min-height: 42px; font-size: 14px; padding: 0 10px; border-radius: 12px; background: var(--surface, #F2F6FB); border-color: transparent; color: var(--text-2); }
+.q-nav2 .btn svg.i { width: 18px; height: 18px; }
+@media (max-width: 720px) {
+  .quiz-head > .pill { display: none; }
+  .qh-tx h1 { font-size: 18px; }
+  .qh-tx p { font-size: 13px; }
+  .q-card { padding: 16px; }
+  .q-card .stem { font-size: 17px; }
+  .opt { font-size: 15px; padding: 9px 12px; }
+}
+
+/* ---- Natija: tavsiyalar va pastki tugmalar ---- */
+.rs-recs { margin-top: 22px; }
+.rec-list { display: flex; flex-direction: column; gap: 8px; }
+.rec { grid-template-columns: 52px minmax(0, 1fr) 18px; gap: 12px; padding: 8px 12px 8px 8px; border: 0; border-radius: 14px; background: var(--surface, #F2F6FB); }
+.rec:hover { background: var(--accent); }
+.rec img { width: 52px; height: 52px; border-radius: 10px; object-fit: cover; }
+.rec-tx { min-width: 0; }
+.rec-tx b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 14.5px; line-height: 1.3; }
+.rec-tx span { display: block; font-size: 12.5px; color: var(--text-2); margin-top: 2px; }
+.rec > svg.i { color: var(--text-2); }
+.rs-foot { display: flex; gap: 8px; align-items: center; margin-top: 22px; }
+.rs-foot .btn { flex: 1; min-height: 44px; font-size: 14px; padding: 0 10px; border-radius: 12px; white-space: nowrap; }
+.rs-foot .btn:not(.primary) { background: var(--surface, #F2F6FB); border-color: transparent; color: var(--text); }
+.rs-back { flex: none; width: 44px; height: 44px; border-radius: 12px; display: grid; place-items: center; background: var(--surface, #F2F6FB); color: var(--primary); }
+.qnav { gap: 8px; }
+.qnav button { min-height: 44px; font-size: 16px; }
+.qnav button.answered { background: var(--accent); color: var(--primary); }
+.qnav button.answered::after { font-size: 11px; color: var(--primary); }
+.qnav button.right { background: var(--accent); color: var(--primary); }
+.legend { font-size: 14px; }
+.legend .sw.a { background: var(--primary); border-color: var(--primary); }
+.src-box .src-chev { margin-left: auto; }
+.rs-hist { margin-top: 10px; font-size: 13px; color: var(--text-2); }
+@media (max-width: 720px) { .rs-foot { margin-bottom: 76px; } }
+.quiz-layout .info-list li { font-size: 14.5px; gap: 10px; padding: 10px 0; }
+.quiz-layout .info-list li svg.i { width: 20px; height: 20px; flex: none; }
+.quiz-layout aside h2 { font-size: 17px !important; }
