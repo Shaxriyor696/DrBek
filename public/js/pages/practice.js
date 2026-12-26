@@ -113,7 +113,7 @@ export async function attempt({ el, params, navigate }) {
     mount(card,
       h('div', { class: 'qtop' }, h('b', {}, `Savol ${i + 1}`, h('small', {}, ` / ${Q.length}`)),
         h('div', { class: 'qtop-r' }, q.unreviewed ? h('span', { class: 'badge warn' }, 'Tekşirilmagan') : null,
-          h('button', { type: 'button', class: 'btn small', 'aria-pressed': String(q.flagged), onclick: () => flag(q) }, icon('flag', 'sm'), q.flagged ? 'Belgilangan' : 'Keyinroq'))),
+          h('button', { type: 'button', class: 'btn small', 'aria-pressed': String(q.flagged), onclick: () => flag(q) }, icon('flag', 'sm'), h('span', { class: 'fl-tx' }, q.flagged ? 'Belgilangan' : 'Keyinroq')))),
       h('div', { class: 'row', style: { flexWrap: 'nowrap', margin: '12px 0 0' } }, h('div', { class: 'progress grow', role: 'progressbar', 'aria-valuenow': answered, 'aria-valuemin': 0, 'aria-valuemax': Q.length, 'aria-label': 'Javob berilgan savollar' }, h('span', { style: { width: `${(answered / Q.length) * 100}%` } })), h('b', { class: 'q-pct' }, `${Math.round((answered / Q.length) * 100)}%`)),
       h('div', { class: 'stem' }, inline(q.stem)),
       h('div', { role: 'radiogroup', 'aria-label': 'Javob variantlari' }, q.options.map((o, k) => {
