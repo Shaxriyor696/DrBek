@@ -52,6 +52,9 @@ async function chat(req, env, origin) {
     .map((m) => ({ role: m?.role === 'user' ? 'user' : 'assistant', content: str(m?.content, 4000) })).filter((m) => m.content);
   const ctxText = [str(b.ctxText, 3500), `Savol: ${question}`].filter(Boolean).join('\n');
   const prompt = geminiPrompt({ hist, sources, ctxText });
+  // a greeting or a short reply ("Salom", "rahmat") needs no reasoning: answer it at once.
+  // Real questions (longer, or with a selected passage) keep the normal thinking level.
+  const quick = question.length <= 30 && !/\?/.test(question) && !str(b.ctxText, 3500).includes('belgilagan matn');
 
   const { readable, writable } = new TransformStream();
   const w = writable.getWriter(); const enc = new TextEncoder();
@@ -62,7 +65,7 @@ async function chat(req, env, origin) {
     const bump = () => { clearTimeout(idle); idle = setTimeout(() => ac.abort(new Error('timeout')), 30000); };
     try {
       const live = uzStreamer((t) => send('delta', { text: t }));
-      const out = await (useGrok(env) ? grokStream : geminiStream)(cfg(env), { system: SYSTEM_GEMINI, input: prompt, maxTokens: 4096, thinking: env.GEMINI_THINKING || 'low', signal: ac.signal, onActivity: bump }, (t) => { bump(); live.push(t); });
+      const out = await (useGrok(env) ? grokStream : geminiStream)(cfg(env), { system: SYSTEM_GEMINI, input: prompt, maxTokens: 4096, thinking: quick ? 'minimal' : env.GEMINI_THINKING || 'low', signal: ac.signal, onActivity: bump }, (t) => { bump(); live.push(t); });
       live.flush();
       const { text, citations } = extractCitations(uzAnswer(out.text), sources);
       await send('done', { content: text, cites: citations.map((c) => ({ n: c.n, at: c.at })) });
