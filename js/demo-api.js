@@ -532,18 +532,20 @@ const AI_URL = (typeof window !== 'undefined' && window.DS_AI_URL) || '';
 const AI_URLS = [AI_URL, (typeof window !== 'undefined' && window.DS_AI_URL2) || ''].filter(Boolean);
 let aiPick = 0;
 async function aiFetch(pathname, opts, tries = 3) {
+  const why = []; // short trace for the error text, so a screenshot shows which address failed and how
   for (let k = 0; ; k++) {
     const i = (aiPick + k) % AI_URLS.length;
     // a connection that hangs (no answer at all) counts as failed after 15 s; the timer stops once
     // the reply starts, so a long streamed answer is never cut
     const ac = new AbortController(), outer = opts.signal;
     const relay = () => ac.abort(); outer?.addEventListener('abort', relay, { once: true });
-    const timer = setTimeout(() => ac.abort(), 15000);
+    const timer = setTimeout(() => ac.abort(), 15000), t0 = Date.now();
     try { const r = await fetch(`${AI_URLS[i]}${pathname}`, { ...opts, signal: ac.signal }); aiPick = i; return r; }
     catch (e) {
       outer?.removeEventListener('abort', relay);
       if (outer?.aborted) throw e;
-      if (k >= tries - 1) throw new Error('Internetga ulanib bölmadi. Aloqani tekşirib, savolni qayta yuboring.');
+      why.push(`${i ? 'B' : 'A'}${ac.signal.aborted ? 'T' : 'X'}${((Date.now() - t0) / 1000).toFixed(1)}`);
+      if (k >= tries - 1) throw new Error(`Internetga ulanib bölmadi. Aloqani tekşirib, savolni qayta yuboring.\n(${why.join(' ')}${navigator.onLine === false ? ' off' : ''})`);
       await new Promise((ok) => setTimeout(ok, 800 * (k + 1)));
     } finally { clearTimeout(timer); } // on success the relay stays: «Töxtatiş» must still stop the stream
   }
