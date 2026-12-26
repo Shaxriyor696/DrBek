@@ -1,8 +1,8 @@
-import { h, icon, mount, ring, fmtMin } from '../ui.js?v=my3n9375';
-import { get } from '../api.js?v=my3n9375';
-import { topicCard } from './topics.js?v=my3n9375';
-import { state } from '../main.js?v=my3n9375';
-import { themeVars } from '../topic-theme.js?v=my3n9375';
+import { h, icon, mount, ring, fmtMin } from '../ui.js?v=my4pw0x9';
+import { get } from '../api.js?v=my4pw0x9';
+import { topicCard } from './topics.js?v=my4pw0x9';
+import { state } from '../main.js?v=my4pw0x9';
+import { themeVars } from '../topic-theme.js?v=my4pw0x9';
 
 const WD = ['Du', 'Se', 'Ç', 'Pa', 'Ju', 'Şa', 'Ya'];
 const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };
@@ -29,7 +29,7 @@ export async function dashboard({ el }) {
   const heroImg = (c?.cardImage || 'assets/topics/topic_03.webp').replace(/\.webp$/, '_banner.webp?v=4');
   const lessonHref = c ? `/topics/${c.topicId}/sections/${c.lessonId}${c.lastBlock ? `#${c.lastBlock}` : ''}` : '/topics';
   const contCard = h('section', { class: 'cont-card hero-dark', style: themeVars(heroTopic) },
-    h('img', { src: heroImg, alt: '' }),
+    h('img', { src: heroImg, alt: '', fetchpriority: 'high' }),
     h('div', { class: 'txt' },
       c ? h('span', { class: 'eyebrow' }, `Öqişni davom ettiring · ${c.topicTitle}`) : null,
       h('h2', {}, c ? c.lessonTitle : 'Birinçi mavzuni tanlang'),

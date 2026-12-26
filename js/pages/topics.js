@@ -1,9 +1,9 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=my3n9375';
-import { get } from '../api.js?v=my3n9375';
-import { bookmarkButton } from '../common.js?v=my3n9375';
-import { loc } from '../main.js?v=my3n9375';
-import { normalizeSearchText as norm } from '../search-text.js?v=my3n9375';
-import { themeVars } from '../topic-theme.js?v=my3n9375';
+import { h, icon, mount, emptyBox } from '../ui.js?v=my4pw0x9';
+import { get } from '../api.js?v=my4pw0x9';
+import { bookmarkButton } from '../common.js?v=my4pw0x9';
+import { loc } from '../main.js?v=my4pw0x9';
+import { normalizeSearchText as norm } from '../search-text.js?v=my4pw0x9';
+import { themeVars } from '../topic-theme.js?v=my4pw0x9';
 
 export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 
@@ -11,7 +11,7 @@ export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 export function topicCard(tp) {
   const pct = tp.lessonsTotal ? Math.round((tp.lessonsRead / tp.lessonsTotal) * 100) : 0;
   return h('article', { class: 'card tcard', id: `topic-${tp.id}` },
-    h('div', { class: 'img' }, h('img', { src: wide(tp.cardImage), alt: '', loading: 'lazy' })),
+    h('div', { class: 'img' }, h('img', { src: wide(tp.cardImage), alt: '', loading: 'lazy', decoding: 'async', fetchpriority: 'low' })),
     h('div', { class: 'row1' },
       h('span', { class: 'num' }, tp.id),
       h('a', { class: 'ttl', href: `/topics/${tp.id}` }, tp.title),
@@ -106,7 +106,7 @@ export async function topic({ el, params, setTitle }) {
     h('div', { class: 'topic-layout' },
       h('div', { class: 'stack', style: { gap: '18px' } },
         h('section', { class: 't-hero hero-dark', style: themeVars(t.id) },
-          h('img', { src: t.cardImage.replace(/\.webp$/, '_banner.webp?v=4'), alt: '' }),
+          h('img', { src: t.cardImage.replace(/\.webp$/, '_banner.webp?v=4'), alt: '', fetchpriority: 'high' }),
           h('div', { class: 'txt' },
             h('span', { class: 'eyebrow' }, `Asosiy mavzu: Fiziologiya · ${t.bookUnit.unit}-qism`),
             h('h1', {}, t.title),
