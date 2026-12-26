@@ -11,15 +11,22 @@ export async function practice({ el, query, navigate, state }) {
   let scopeId = query.lesson || query.topic || withQ[0]?.id || '';
   let count = 10; let mode = 'practice';
 
-  const scopeSel = h('select', { id: 'q-scope', 'aria-label': 'Qamrov' });
-  const fillScope = () => {
-    mount(scopeSel, withQ.flatMap((t) => [
-      h('option', { value: `topic:${t.id}`, selected: scopeType === 'topic' && scopeId === t.id }, `${t.id} ${t.title} — butun mavzu (${t.available} savol)`),
-      t.lessons.map((l) => h('option', { value: `lesson:${l.id}`, selected: scopeType === 'lesson' && scopeId === l.id }, `   · ${l.title} (${l.available})`)),
-    ]));
+  // Two plain choices instead of one long mixed list: first the topic (01–15), then a section
+  // of it or the whole topic. On a phone the native picker shows each list on its own.
+  withQ.sort((a, b) => String(a.id).localeCompare(String(b.id)));
+  let topic = (scopeType === 'lesson' ? withQ.find((t) => t.lessons.some((l) => l.id === scopeId)) : withQ.find((t) => t.id === scopeId)) || withQ[0];
+  const topicSel = h('select', { id: 'q-topic', 'aria-label': 'Mavzu' },
+    withQ.map((t) => h('option', { value: t.id, selected: t === topic }, `${t.id}. ${t.title}`)));
+  const lessonSel = h('select', { id: 'q-lesson', 'aria-label': 'Bölim' });
+  const fillLessons = () => {
+    const ls = topic.lessons.filter((l) => l.available > 0);
+    mount(lessonSel, h('option', { value: '' }, `Butun mavzu · ${topic.available} savol`),
+      ls.map((l, k) => h('option', { value: l.id, selected: scopeType === 'lesson' && scopeId === l.id }, `${k + 1}. ${l.title} · ${l.available}`)));
+    if (!(scopeType === 'lesson' && ls.some((l) => l.id === scopeId))) { scopeType = 'topic'; scopeId = topic.id; }
   };
-  fillScope();
-  scopeSel.addEventListener('change', () => { [scopeType, scopeId] = scopeSel.value.split(':'); });
+  if (topic) fillLessons();
+  topicSel.addEventListener('change', () => { topic = withQ.find((t) => t.id === topicSel.value); scopeType = 'topic'; scopeId = topic.id; fillLessons(); });
+  lessonSel.addEventListener('change', () => { if (lessonSel.value) { scopeType = 'lesson'; scopeId = lessonSel.value; } else { scopeType = 'topic'; scopeId = topic.id; } });
   const chipGroup = (vals, cur, set, label) => {
     const bs = vals.map(([v, l]) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(v === cur), onclick: () => { set(v); bs.forEach((b, i) => b.setAttribute('aria-pressed', String(vals[i][0] === v))); } }, l));
     return h('div', { class: 'row', role: 'group', 'aria-label': label, style: { flexWrap: 'wrap' } }, bs);
@@ -39,23 +46,28 @@ export async function practice({ el, query, navigate, state }) {
 
   const setup = withQ.length ? h('section', { class: 'card pad stack' },
     h('h2', { style: { margin: 0 } }, 'Yangi test'),
-    h('div', { class: 'field' }, h('label', { for: 'q-scope' }, 'Mavzu yoki bölim'), scopeSel),
+    h('div', { class: 'field' }, h('label', { for: 'q-topic' }, 'Mavzu'), topicSel),
+    h('div', { class: 'field' }, h('label', { for: 'q-lesson' }, 'Bölim'), lessonSel),
     h('div', { class: 'field' }, h('span', { style: { fontWeight: 700, fontSize: '14px' } }, 'Savollar soni'), chipGroup([[5, '5'], [10, '10'], [20, '20']], count, (v) => { count = v; }, 'Savollar soni')),
     h('div', { class: 'field' }, h('span', { style: { fontWeight: 700, fontSize: '14px' } }, 'Rejim'), chipGroup([['practice', 'Maşq (har savoldan keyin tekşiriş)'], ['exam', 'Imtihon (natija oxirida)']], mode, (v) => { mode = v; }, 'Rejim')),
-    h('p', { class: 'xs muted', style: { margin: 0 } }, 'Testlar ixtiyoriy. Savollar kitob materialiga asoslangan va hali ekspert tekşiruvidan ötmagan.'),
     startBtn)
     : emptyBox('test', 'Test savollari hali tayyor emas', 'Savollar banki faqat tekşirilgan manbadan tuziladi. Hozirça savollar yöq.');
 
+  // History as tappable cards (a table was cramped on a phone): score on the left, title and
+  // details in the middle, the whole card opens the result or continues the test.
+  const tone = (p) => (p >= 80 ? 'ok' : p >= 50 ? 'warn' : 'bad');
   const hist = d.attempts.length ? h('section', { class: 'card pad' },
     h('h2', { style: { marginTop: 0 } }, 'Urinişlar tarixi'),
-    h('div', { class: 'table-wrap' }, h('table', { class: 'tbl' },
-      h('thead', {}, h('tr', {}, ['Qamrov', 'Rejim', 'Natija', 'Sana', ''].map((x) => h('th', {}, x)))),
-      h('tbody', {}, d.attempts.map((a) => h('tr', {},
-        h('td', {}, a.scopeTitle, a.isBest ? h('span', { class: 'badge ok', style: { marginLeft: '6px' } }, 'Eng yaxşi') : null, a.isLatest && !a.isBest ? h('span', { class: 'badge', style: { marginLeft: '6px' } }, 'Oxirgi') : null),
-        h('td', {}, a.mode === 'exam' ? 'Imtihon' : 'Maşq'),
-        h('td', {}, a.status === 'submitted' ? `${a.correct}/${a.total} · ${pct(a)}` : h('span', { class: 'badge warn' }, 'Tugallanmagan')),
-        h('td', { class: 'small' }, fmtDate(a.submittedAt || a.startedAt, state.me.profile.timezone)),
-        h('td', {}, h('a', { class: 'btn small', href: a.status === 'submitted' ? `/practice/${a.id}/results` : `/practice/${a.id}` }, a.status === 'submitted' ? 'Natija' : 'Davom etiş')))))))) : null;
+    h('div', { class: 'att-list' }, d.attempts.map((a) => {
+      const done = a.status === 'submitted';
+      return h('a', { class: 'att', href: done ? `/practice/${a.id}/results` : `/practice/${a.id}` },
+        h('div', { class: `att-score ${done ? tone(a.percent ?? 0) : 'wip'}` }, done ? pct(a) : icon('clock', 'sm')),
+        h('div', { class: 'att-body' },
+          h('div', { class: 'att-title' }, a.scopeTitle),
+          h('div', { class: 'att-meta' }, a.mode === 'exam' ? 'Imtihon' : 'Maşq', h('i'), done ? `${a.correct}/${a.total} töğri` : 'Tugallanmagan', h('i'), fmtDate(a.submittedAt || a.startedAt, state.me.profile.timezone)),
+          a.isBest || (a.isLatest && !a.isBest) ? h('div', { class: 'att-tags' }, a.isBest ? h('span', { class: 'badge ok' }, 'Eng yaxşi') : null, a.isLatest && !a.isBest ? h('span', { class: 'badge' }, 'Oxirgi') : null) : null),
+        h('span', { class: 'att-go' }, done ? 'Natija' : 'Davom etiş', icon('arrowRight', 'sm')));
+    }))) : null;
 
   mount(el, h('h1', {}, 'Testlar'), h('p', { class: 'muted' }, 'Özingizni tekşiriş uçun ixtiyoriy testlar. Öqiş progressi testga boğliq emas.'),
     h('div', { class: 'grid', style: { gridTemplateColumns: 'minmax(0,1fr)', gap: '18px' } }, setup, hist));

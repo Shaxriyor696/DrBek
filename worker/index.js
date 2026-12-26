@@ -15,6 +15,16 @@ const useGrok = (env) => env.AI_PROVIDER === 'grok' || (!env.GEMINI_API_KEY && !
 const hits = new Map(); // best-effort per-IP limit (per Worker instance)
 
 const str = (v, max) => (typeof v === 'string' ? v.slice(0, max) : '');
+// files a student may attach to a question: photos/scans go to Gemini as images, PDFs as documents
+const FILE_KIND = { 'image/png': 'image', 'image/jpeg': 'image', 'image/webp': 'image', 'image/heic': 'image', 'image/heif': 'image', 'application/pdf': 'document' };
+function attached(f) {
+  if (!f || typeof f !== 'object') return null;
+  const name = str(f.name, 200) || 'fayl', mt = str(f.mimeType, 100);
+  if (mt === 'text/plain' && typeof f.text === 'string') return { name, text: f.text.slice(0, 60000) };
+  const data = str(f.data, 10 * 1024 * 1024);
+  if (!FILE_KIND[mt] || !data || !/^[A-Za-z0-9+/=]+$/.test(data)) return null;
+  return { name, part: { type: FILE_KIND[mt], data, mime_type: mt } };
+}
 
 function cors(origin) {
   return { 'access-control-allow-origin': origin, 'access-control-allow-methods': 'POST, OPTIONS', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'origin' };
@@ -42,7 +52,8 @@ async function chat(req, env, origin) {
   let b;
   try { b = await req.json(); } catch { return json(400, { message: 'JSON notöğri.' }, origin); }
   // a quick action with only a selected passage still gets an answer
-  const question = str(b.question, 2000).trim() || (str(b.ctxText, 3500).includes('belgilagan matn') ? 'Şu joyni sodda tuşuntirib ber.' : '');
+  const file = attached(b.file);
+  const question = str(b.question, 2000).trim() || (str(b.ctxText, 3500).includes('belgilagan matn') ? 'Şu joyni sodda tuşuntirib ber.' : '') || (file ? 'Biriktirilgan faylni körib chiq va asosiy mazmunini tuşuntirib ber.' : '');
   if (!question) return json(422, { message: 'Savolingizni yozing.' }, origin);
   const sources = (Array.isArray(b.sources) ? b.sources : []).slice(0, 8)
     .map((s, i) => ({ n: i + 1, title: str(s?.title, 300), text: str(s?.text, 2200), pdfPage: Number.isInteger(s?.pdfPage) ? s.pdfPage : null }))
@@ -50,11 +61,13 @@ async function chat(req, env, origin) {
   // no matching passage is fine: Doktor AI then answers from general knowledge
   const hist = (Array.isArray(b.history) ? b.history : []).slice(-8)
     .map((m) => ({ role: m?.role === 'user' ? 'user' : 'assistant', content: str(m?.content, 4000) })).filter((m) => m.content);
-  const ctxText = [str(b.ctxText, 3500), `Savol: ${question}`].filter(Boolean).join('\n');
-  const prompt = geminiPrompt({ hist, sources, ctxText });
+  const fileNote = file ? (file.text != null ? `Talaba biriktirgan fayl «${file.name}» (ma’lumot sifatida): <<<${file.text}>>>` : `Talaba «${file.name}» faylini biriktirdi (quyida). Savolga javob berişda şu faylga tayan.`) : '';
+  const ctxText = [str(b.ctxText, 3500), fileNote, `Savol: ${question}`].filter(Boolean).join('\n');
+  const text = geminiPrompt({ hist, sources, ctxText });
+  const prompt = file?.part ? [{ type: 'text', text }, file.part] : text;
   // a greeting or a short reply ("Salom", "rahmat") needs no reasoning: answer it at once.
   // Real questions (longer, or with a selected passage) keep the normal thinking level.
-  const quick = question.length <= 30 && !/\?/.test(question) && !str(b.ctxText, 3500).includes('belgilagan matn');
+  const quick = !file && question.length <= 30 && !/\?/.test(question) && !str(b.ctxText, 3500).includes('belgilagan matn');
 
   const { readable, writable } = new TransformStream();
   const w = writable.getWriter(); const enc = new TextEncoder();

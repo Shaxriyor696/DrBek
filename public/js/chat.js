@@ -22,11 +22,39 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   let pendingSel = null;
   const notice = h('div', { class: 'banner info hidden', style: { marginBottom: '8px' } });
 
+  // Attached file (photo, scan, PDF or text) goes to the AI together with the next question.
+  // Only for this one question: it is not kept in the saved chat (localStorage is small).
+  const FILE_MAX = 7 * 1024 * 1024;
+  const IMG = ['image/png', 'image/jpeg', 'image/webp', 'image/heic', 'image/heif'];
+  let pendingFile = null; // { name, mimeType, data (base64) | text }
+  const fileIn = h('input', { type: 'file', accept: 'image/*,application/pdf,text/plain,.txt,.md', class: 'hidden', 'aria-hidden': 'true', tabindex: '-1' });
+  const fileChip = h('div', { class: 'file-chip hidden' });
+  const setFile = (f) => {
+    pendingFile = f;
+    fileChip.classList.toggle('hidden', !f);
+    mount(fileChip, f ? [h('span', { class: 'file-ic' }, icon(f.mimeType.startsWith('image/') ? 'image' : 'file', 'sm')), h('span', { class: 'file-name' }, f.name),
+      h('button', { type: 'button', class: 'file-x', 'aria-label': 'Faylni olib taşlaş', onclick: () => setFile(null) }, icon('x', 'sm'))] : []);
+  };
+  fileIn.addEventListener('change', async () => {
+    const f = fileIn.files?.[0]; fileIn.value = '';
+    if (!f) return;
+    const type = f.type || (/\.(txt|md)$/i.test(f.name) ? 'text/plain' : '');
+    if (f.size > FILE_MAX) { toast('Fayl juda katta (7 MB gaça bölişi kerak).'); return; }
+    try {
+      if (type === 'text/plain' || type === 'text/markdown') setFile({ name: f.name, mimeType: 'text/plain', text: (await f.text()).slice(0, 60000) });
+      else if (IMG.includes(type) || type === 'application/pdf') setFile({ name: f.name, mimeType: type, data: await toB64(f) });
+      else toast('Bu turdagi fayl qöllanmaydi. Rasm (JPG, PNG), PDF yoki matn (.txt) yuklang.');
+    } catch { toast('Faylni öqib bölmadi.'); }
+    ta.focus();
+  });
+
   // Quick actions sit behind a "+" button in the input (like other AI chats), not always on screen.
   const toolsBtn = h('button', { type: 'button', class: 'btn tools-btn', 'aria-label': 'Tezkor amallar', 'aria-expanded': 'false', title: 'Tezkor amallar' }, icon('plus'));
   const closeTools = () => { quick.classList.add('hidden'); toolsBtn.classList.remove('open'); toolsBtn.setAttribute('aria-expanded', 'false'); };
   const item = (ic, l, fn) => h('button', { type: 'button', role: 'menuitem', onclick: () => { closeTools(); fn(); } }, h('span', { style: { color: 'var(--primary)' } }, icon(ic, 'sm')), l);
   const quick = h('div', { class: 'quick-menu hidden', role: 'menu' },
+    item('clip', 'Fayl yuklaş (rasm, PDF)', () => fileIn.click()),
+    h('div', { class: 'quick-sep', role: 'separator' }),
     QUICK.map(([a, l, ic]) => item(ic, l, () => ask({ action: a, text: ta.value.trim() }))),
     h('div', { class: 'quick-sep', role: 'separator' }),
     item('download', 'PDF qilib yuklab oliş', () => exportChat('pdf')),
@@ -38,6 +66,8 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   document.addEventListener('pointerdown', (e) => { if (!quick.classList.contains('hidden') && !quick.contains(e.target) && !toolsBtn.contains(e.target)) closeTools(); });
   const form = h('form', { class: 'stack chat-form', style: { gap: '8px' }, onsubmit: (e) => { e.preventDefault(); closeTools(); ask({ text: ta.value.trim() }); } },
     ctxChip,
+    fileChip,
+    fileIn,
     quick,
     h('div', { class: 'chat-input' }, ta, h('div', { class: 'chat-bar' }, toolsBtn, h('span', { class: 'grow' }), micBtn, sendBtn)));
 
@@ -225,15 +255,16 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   async function ask({ text = '', action = null, selection = null, blockId = null } = {}) {
     if (busy) return;
     const sel = selection || pendingSel;
-    if (!text && !action) { ta.focus(); return; }
+    const file = pendingFile;
+    if (!text && !action && !file) { ta.focus(); return; }
     if (!tid) {
       try { const r = await post('/api/chat/threads', { lessonId: lessonId || undefined, topicId: !lessonId && topicId ? topicId : undefined }); tid = r.thread.id; onThread?.(r.thread); }
       catch (e) { toast(e.message); return; }
       mount(log);
     }
-    ta.value = ''; grow(); setSelection(null);
+    ta.value = ''; grow(); setSelection(null); setFile(null);
     if (matchMedia('(max-width: 720px)').matches) ta.blur(); // phone: hide the keyboard, shrink the box so the answer has room
-    const userText = [action ? QUICK.find((q) => q[0] === action)?.[1] || action : '', text].filter(Boolean).join(': ');
+    const userText = [file ? `📎 ${file.name}` : '', [action ? QUICK.find((q) => q[0] === action)?.[1] || action : '', text].filter(Boolean).join(': ')].filter(Boolean).join('\n');
     msgs.push({ role: 'user', content: userText });
     log.appendChild(renderMsg({ role: 'user', content: userText, context: { selection: sel?.text } }));
     const typing = () => h('span', { class: 'typing', role: 'status', 'aria-label': 'Javob tayyorlanmoqda' }, h('i'), h('i'), h('i'));
@@ -246,7 +277,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     sendBtn.addEventListener('click', stop, { once: true });
     let sources = []; let textAcc = ''; const cits = [];
     try {
-      await streamPost(`/api/chat/threads/${tid}/messages`, { text: text || undefined, action: action || undefined, selection: sel?.text, blockId: sel?.blockId || blockId || undefined, lessonId: lessonId || undefined }, {
+      await streamPost(`/api/chat/threads/${tid}/messages`, { text: text || undefined, action: action || undefined, file: file || undefined, selection: sel?.text, blockId: sel?.blockId || blockId || undefined, lessonId: lessonId || undefined }, {
         signal: busy.signal,
         onEvent: (ev, d) => {
           if (ev === 'sources') { sources = d.sources; onSources?.(d.sources); }

@@ -539,7 +539,7 @@ async function aiFetch(pathname, opts, tries = 3) {
     // the reply starts, so a long streamed answer is never cut
     const ac = new AbortController(), outer = opts.signal;
     const relay = () => ac.abort(); outer?.addEventListener('abort', relay, { once: true });
-    const timer = setTimeout(() => ac.abort(), 15000), t0 = Date.now();
+    const timer = setTimeout(() => ac.abort(), 15000 + (opts.body?.length || 0) / 25), t0 = Date.now(); // +40 s per MB sent
     try { const r = await fetch(`${AI_URLS[i]}${pathname}`, { ...opts, signal: ac.signal }); aiPick = i; return r; }
     catch (e) {
       outer?.removeEventListener('abort', relay);
@@ -587,12 +587,12 @@ const ACTIONS = {
 async function chatStream(tid, body, onEvent, signal) {
   needUser();
   const t = ownThread(tid); const s = st(); const idx = await lessonIndex();
-  if (!body.text && !body.action) throw err(422, 'Savolingizni yozing.');
+  if (!body.text && !body.action && !body.file) throw err(422, 'Savolingizni yozing.');
   const lessonId = body.lessonId || t.lessonId; const topicId = lessonId ? idx.get(lessonId)?.topicId : t.topicId;
   const ctx = { lessonId: lessonId || null, topicId: topicId || null, blockId: body.blockId || null, selection: body.selection || null, action: body.action || null, lessonTitle: lessonId ? idx.get(lessonId)?.titleUz : null };
-  const question = [body.action ? ACTIONS[body.action] || '' : '', body.text || ''].filter(Boolean).join(' ');
+  const question = [body.action ? ACTIONS[body.action] || '' : '', body.text || ''].filter(Boolean).join(' ') || (body.file ? 'Biriktirilgan faylni körib chiq va asosiy mazmunini tuşuntirib ber.' : '');
   const umid = rid('cm');
-  s.messages.push({ id: umid, threadId: t.id, role: 'user', content: question, context: ctx, citations: [], status: 'sent', createdAt: nowIso() });
+  s.messages.push({ id: umid, threadId: t.id, role: 'user', content: body.file ? `📎 ${body.file.name}\n${question}` : question, context: ctx, citations: [], status: 'sent', createdAt: nowIso() });
   t.updatedAt = nowIso();
   onEvent('context', { userMessageId: umid, context: ctx });
   // retrieval query: drop question words and trim Uzbek suffixes (nasosi → nasos, natriy → natri),
@@ -625,7 +625,7 @@ async function aiAnswer({ t, s, ctx, question, body, sources, full, umid, onEven
   const save = (content, status, citations = []) => { s.messages.push({ id: amid, threadId: t.id, role: 'assistant', content, context: { sources }, citations, status, createdAt: nowIso() }); persist(); };
   let text = '';
   try {
-    const req = JSON.stringify({ question, ctxText, history: hist, sources: sources.map((src, i) => ({ title: src.title, text: full[i] || src.snippet, pdfPage: src.pdfPage })) });
+    const req = JSON.stringify({ question, ctxText, history: hist, file: body.file || undefined, sources: sources.map((src, i) => ({ title: src.title, text: full[i] || src.snippet, pdfPage: src.pdfPage })) });
     // a dropped mobile connection fails the fetch itself: retry, alternating the two addresses
     const r = await aiFetch('/chat', { method: 'POST', signal, headers: { 'content-type': 'application/json' }, body: req }, 4);
     if (!r.ok) { const d = await r.json().catch(() => ({})); throw Object.assign(new Error(d.message || 'AI xizmatida xato.'), { status: r.status }); }
