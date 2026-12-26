@@ -3,8 +3,8 @@
 // tools/build-demo.mjs); the student's own state (progress, reading time, saved items,
 // notes, tests, chats) lives in localStorage. The AI goes through the AI Worker when
 // window.DS_AI_URL is set (see aiAnswer); otherwise only matching book passages are shown.
-import { ApiErr } from './api.js?v=my4pw0x9';
-import { normalizeSearchText as norm } from './search-text.js?v=my4pw0x9';
+import { ApiErr } from './api.js?v=my4sce74';
+import { normalizeSearchText as norm } from './search-text.js?v=my4sce74';
 
 const KEY = 'ds-demo-state-v1';
 const TZ_DEF = 'Asia/Tashkent';
@@ -527,11 +527,32 @@ on('GET', '/api/dashboard', async () => {
 // AI on the static site goes through the iMedu AI Worker (worker/index.js) when the page
 // sets window.DS_AI_URL; the Gemini key stays in the Worker, never in this page.
 const AI_URL = (typeof window !== 'undefined' && window.DS_AI_URL) || '';
+// Same Worker on a second address (other IPs): some mobile networks drop one of them now and then.
+// Retries alternate between the two, and the one that answered last is tried first next time.
+const AI_URLS = [AI_URL, (typeof window !== 'undefined' && window.DS_AI_URL2) || ''].filter(Boolean);
+let aiPick = 0;
+async function aiFetch(pathname, opts, tries = 3) {
+  for (let k = 0; ; k++) {
+    const i = (aiPick + k) % AI_URLS.length;
+    // a connection that hangs (no answer at all) counts as failed after 15 s; the timer stops once
+    // the reply starts, so a long streamed answer is never cut
+    const ac = new AbortController(), outer = opts.signal;
+    const relay = () => ac.abort(); outer?.addEventListener('abort', relay, { once: true });
+    const timer = setTimeout(() => ac.abort(), 15000);
+    try { const r = await fetch(`${AI_URLS[i]}${pathname}`, { ...opts, signal: ac.signal }); aiPick = i; return r; }
+    catch (e) {
+      outer?.removeEventListener('abort', relay);
+      if (outer?.aborted) throw e;
+      if (k >= tries - 1) throw new Error('Internetga ulanib bölmadi. Aloqani tekşirib, savolni qayta yuboring.');
+      await new Promise((ok) => setTimeout(ok, 800 * (k + 1)));
+    } finally { clearTimeout(timer); } // on success the relay stays: «Töxtatiş» must still stop the stream
+  }
+}
 on('GET', '/api/chat/status', () => ({ available: !!AI_URL, model: AI_URL ? 'Gemini' : null, voice: !!AI_URL, dailyLimit: 0, demo: true, provider: 'gemini' }));
 on('POST', '/api/chat/transcribe', async ({ body }) => {
   needUser();
   if (!AI_URL) throw err(503, 'Web körinişda ovozli savol ulanmagan.');
-  const r = await fetch(`${AI_URL}/transcribe`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ audio: body.audio, mimeType: body.mimeType }) });
+  const r = await aiFetch('/transcribe', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ audio: body.audio, mimeType: body.mimeType }) });
   const d = await r.json().catch(() => ({}));
   if (!r.ok) throw err(r.status, d.message || 'Ovozni matnga aylantirib bölmadi.');
   return { text: d.text || '' };
@@ -603,16 +624,8 @@ async function aiAnswer({ t, s, ctx, question, body, sources, full, umid, onEven
   let text = '';
   try {
     const req = JSON.stringify({ question, ctxText, history: hist, sources: sources.map((src, i) => ({ title: src.title, text: full[i] || src.snippet, pdfPage: src.pdfPage })) });
-    // a dropped mobile connection fails the fetch itself: try again twice before giving up
-    let r;
-    for (let k = 0; ; k++) {
-      try { r = await fetch(`${AI_URL}/chat`, { method: 'POST', signal, headers: { 'content-type': 'application/json' }, body: req }); break; }
-      catch (e) {
-        if (e.name === 'AbortError') throw e;
-        if (k >= 2) throw new Error('Internetga ulanib bölmadi. Aloqani tekşirib, savolni qayta yuboring.');
-        await new Promise((ok) => setTimeout(ok, 1200 * (k + 1)));
-      }
-    }
+    // a dropped mobile connection fails the fetch itself: retry, alternating the two addresses
+    const r = await aiFetch('/chat', { method: 'POST', signal, headers: { 'content-type': 'application/json' }, body: req }, 4);
     if (!r.ok) { const d = await r.json().catch(() => ({})); throw Object.assign(new Error(d.message || 'AI xizmatida xato.'), { status: r.status }); }
     const reader = r.body.getReader(); const dec = new TextDecoder(); let buf = '';
     for (;;) {
