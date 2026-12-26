@@ -1825,3 +1825,12 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 .quiz-layout .info-list li { font-size: 14.5px; gap: 10px; padding: 10px 0; }
 .quiz-layout .info-list li svg.i { width: 20px; height: 20px; flex: none; }
 .quiz-layout aside h2 { font-size: 17px !important; }
+.q-card .qtop { flex-wrap: nowrap; min-width: 0; }
+.qtop-r { min-width: 0; flex-shrink: 1; justify-content: flex-end; }
+.qtop-r .badge { font-size: 11.5px; padding: 3px 8px; }
+@media (max-width: 420px) {
+  .q-card .qtop b { font-size: 17px; }
+  .qtop-r .btn.small { width: 34px; min-height: 34px; padding: 0; justify-content: center; }
+  .qtop-r .fl-tx { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
+  .qtop-r .btn.small[aria-pressed="true"] { background: var(--primary); color: #fff; }
+}
