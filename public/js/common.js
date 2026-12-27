@@ -1,6 +1,7 @@
 // Shared client helpers: bookmark toggling, figure lightbox, status badges.
 import { h, icon, inline, toast } from './ui.js';
 import { get, post, del } from './api.js';
+import { UNIVERSITIES, DIRECTIONS, COURSE_HINTS, suggest, norm, checkUniversity, checkCourse, checkDirection } from './edu-check.js';
 
 // Toggle a bookmark. POST is idempotent (returns the existing one), so removal = POST then DELETE.
 export async function toggleBookmark(btn, { targetType, targetId, title, snippet, meta }, saved) {
@@ -123,8 +124,8 @@ export function readerBgSwatches(onPick) {
   return h('div', { class: 'bg-swatches', role: 'group', 'aria-label': 'Öqiş foni' }, btns);
 }
 
-// Profile "who are you": Talaba / Öqituvçi / Şifokor / Boşqa. Only a student is asked for
-// university, course and direction, all typed freely (no fixed lists).
+// Profile "Yönalişingiz": Talaba / Öqituvçi / Şifokor / Boşqa. Only a student is asked for
+// university, course and direction: typed with suggestions, and checked (edu-check.js).
 export const ROLES = [['student', 'Talaba'], ['teacher', 'Öqituvçi'], ['doctor', 'Şifokor'], ['other', 'Boşqa']];
 export const courseText = (c) => { const t = String(c ?? '').trim(); return !t ? '' : /^\d+$/.test(t) ? `${t}-kurs` : t; };
 export function profileSub(p) {
@@ -133,25 +134,47 @@ export function profileSub(p) {
   if (p.role === 'student') return [courseText(p.course), p.direction].filter(Boolean).join(' · ') || 'Talaba';
   return r ? r[1] : '';
 }
-export function roleFields(p, { fieldRow } = {}) {
+// Text input with a suggestion list under it and its own error line.
+function pickField(id, label, { value = '', placeholder, list, check }) {
+  const input = h('input', { id, value, placeholder, autocomplete: 'off', autocapitalize: 'sentences', spellcheck: 'false', maxlength: 120, 'aria-autocomplete': 'list', 'aria-controls': `${id}-sug` });
+  const sug = h('ul', { class: 'pk-sug', id: `${id}-sug`, role: 'listbox', hidden: true });
+  const err = h('div', { class: 'pk-err', role: 'alert', hidden: true });
+  const show = () => {
+    const items = list(input.value);
+    sug.replaceChildren(...items.map((t) => h('li', { role: 'option', onpointerdown: (e) => { e.preventDefault(); input.value = t; sug.hidden = true; run(); } }, t)));
+    sug.hidden = !items.length || document.activeElement !== input;
+  };
+  const run = () => { const r = check(input.value); err.hidden = r.ok; err.textContent = r.ok ? '' : r.error; input.setAttribute('aria-invalid', String(!r.ok)); if (r.ok) input.value = r.value; return r; };
+  input.addEventListener('focus', show);
+  input.addEventListener('input', () => { err.hidden = true; input.removeAttribute('aria-invalid'); show(); });
+  input.addEventListener('blur', () => { setTimeout(() => { sug.hidden = true; }, 120); if (input.value.trim()) run(); });
+  const el = h('div', { class: 'field pk' }, h('label', { for: id }, label), h('div', { class: 'pk-wrap' }, input, sug), err);
+  return { el, input, run };
+}
+export function roleFields(p) {
   let role = p.role || '';
-  const uni = h('input', { id: 'pf-uni', value: p.university || '', placeholder: 'Masalan: TTA', autocomplete: 'organization', maxlength: 120 });
-  const course = h('input', { id: 'pf-course', value: p.course == null ? '' : String(p.course), placeholder: 'Masalan: 2', maxlength: 30 });
-  const dir = h('input', { id: 'pf-dir', value: p.direction || '', placeholder: 'Masalan: davolaş işi', maxlength: 80 });
-  const row = fieldRow || ((id, label, input) => h('div', { class: 'field' }, h('label', { for: id }, label), input));
-  const student = h('div', { class: 'pf-student', hidden: role !== 'student' }, row('pf-uni', 'Universitet', uni), row('pf-course', 'Kurs', course), row('pf-dir', 'Yönaliş', dir));
+  const uni = pickField('pf-uni', 'Universitet', { value: p.university || '', placeholder: 'Masalan: Toshkent tibbiyot akademiyasi', list: (t) => suggest(UNIVERSITIES, t), check: checkUniversity });
+  const course = pickField('pf-course', 'Kurs', { value: courseText(p.course), placeholder: 'Masalan: 2-kurs', list: (t) => COURSE_HINTS.filter((c) => !t.trim() || norm(c).includes(norm(t))), check: checkCourse });
+  const dir = pickField('pf-dir', 'Ta’lim yönalişi', { value: p.direction || '', placeholder: 'Masalan: Davolaş işi', list: (t) => suggest(DIRECTIONS, t), check: checkDirection });
+  const student = h('div', { class: 'pf-student', hidden: role !== 'student' }, uni.el, course.el, dir.el);
+  const roleErr = h('div', { class: 'pk-err', role: 'alert', hidden: true }, 'Birini tanlang.');
   const btns = ROLES.map(([v, l]) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(v === role), onclick: () => {
-    role = v; btns.forEach((b, i) => b.setAttribute('aria-pressed', String(ROLES[i][0] === v))); student.hidden = v !== 'student';
-    if (v === 'student') uni.focus();
+    role = v; roleErr.hidden = true; btns.forEach((b, i) => b.setAttribute('aria-pressed', String(ROLES[i][0] === v))); student.hidden = v !== 'student';
   } }, l));
   const el = h('div', { class: 'pf-role' },
-    h('div', { class: 'pf-q' }, 'Siz kimsiz?'),
-    h('div', { class: 'pf-chips', role: 'group', 'aria-label': 'Siz kimsiz?' }, btns),
+    h('div', { class: 'pf-q' }, 'Yönalişingiz'),
+    h('div', { class: 'pf-chips', role: 'group', 'aria-label': 'Yönalişingiz' }, btns), roleErr,
     student);
   return {
     el,
-    value: () => role === 'student'
-      ? { role, university: uni.value.trim(), course: course.value.trim(), direction: dir.value.trim() }
-      : { role, university: '', course: '', direction: '' },
+    // checks the fields, shows the errors; returns the profile part or null
+    collect() {
+      if (!role) { roleErr.hidden = false; return null; }
+      if (role !== 'student') return { role, university: '', course: '', direction: '' };
+      const rs = [uni, course, dir].map((f) => f.run());
+      const bad = rs.findIndex((r) => !r.ok);
+      if (bad >= 0) { [uni, course, dir][bad].input.focus(); return null; }
+      return { role, university: rs[0].value, course: rs[1].value, direction: rs[2].value };
+    },
   };
 }

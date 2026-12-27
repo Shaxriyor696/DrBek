@@ -15,14 +15,15 @@ export function settings({ el, state }) {
   // ---------- left: profile form
   const name = h('input', { id: 's-name', value: p.name || '', autocomplete: 'name', required: true });
   const email = h('input', { id: 's-email', value: state.me.email, readonly: true, title: 'Email hozirça özgartirilmaydi' });
-  const who = roleFields(p, { fieldRow: (id, label, input) => h('div', { class: 'form-row' }, h('label', { for: id }, h('span', {}, label)), input) });
+  const who = roleFields(p);
   let lang = p.studyLang || 'uz';
   const langBtns = [['uz', 'Özbekça'], ['ru', 'Русский'], ['en', 'English']].map(([v, l]) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(v === lang), style: { flex: 1, justifyContent: 'center' }, onclick: () => { lang = v; langBtns.forEach((b, i) => b.setAttribute('aria-pressed', String(['uz', 'ru', 'en'][i] === v))); } }, l));
   const row = (ic, label, id, input, req) => h('div', { class: 'form-row' }, h('label', { for: id }, icon(ic), h('span', {}, label, req ? h('span', { style: { color: 'var(--danger)' } }, ' *') : null)), input);
   const profileForm = h('form', { class: 'stack', style: { gap: '4px' }, novalidate: true, onsubmit: async (e) => {
     e.preventDefault();
     if (name.value.trim().length < 2) { toast('Ismingizni kiriting.'); name.focus(); return; }
-    await save({ name: name.value.trim(), ...who.value(), studyLang: lang }, 'Profil saqlandi.');
+    const whoV = who.collect(); if (!whoV) { toast('Maydonlarni tekşiring.'); return; }
+    await save({ name: name.value.trim(), ...whoV, studyLang: lang }, 'Profil saqlandi.');
   } },
     h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Profil ma’lumotlari'), h('p', { class: 'muted', style: { margin: '0 0 10px' } }, 'Hisobingiz haqidagi asosiy ma’lumotlar.'),
     h('div', { class: 'row', style: { justifyContent: 'center', margin: '6px 0 14px', gap: '20px' } },
