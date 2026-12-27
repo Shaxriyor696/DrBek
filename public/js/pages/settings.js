@@ -93,7 +93,7 @@ export function settings({ el, state }) {
   const toggle = (key, def, title, text, ic) => {
     let on = lsGet(key, def);
     const sw = h('button', { type: 'button', class: 'switch', role: 'switch', 'aria-checked': String(on), 'aria-label': title, onclick: () => { on = !on; lsSet(key, on); sw.setAttribute('aria-checked', String(on)); } });
-    return h('div', { class: 'row', style: { flexWrap: 'nowrap', padding: '10px 0', borderTop: '1px solid #E9EFF7' } }, h('span', { style: { color: 'var(--primary)' } }, icon(ic)), h('div', { class: 'grow' }, h('b', {}, title), h('div', { class: 'small muted' }, text)), sw);
+    return h('div', { class: 'sc-tog' }, h('span', { class: 'sc-tog-ic' }, icon(ic)), h('div', { class: 'grow' }, h('b', {}, title), h('span', {}, text)), sw);
   };
   const notifTab = h('div', { class: 'stack' }, h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Bildirişnomalar'),
     toggle('ds-n-daily', true, 'Kunlik eslatma', 'Tanlagan vaqtda öqiş eslatmasini yuboriş.', 'calendar'),
@@ -115,18 +115,19 @@ export function settings({ el, state }) {
     [...new Set([p.timezone || 'Asia/Tashkent', ...TZS])].map((z) => h('option', { value: z, selected: (p.timezone || 'Asia/Tashkent') === z }, z)));
   let ft;
   const font = h('input', { type: 'range', min: 15, max: 24, step: 1, value: p.readerFont || 18, 'aria-label': 'Öqiş şrift ölçami', class: 'grow', style: { accentColor: 'var(--primary)' }, oninput: (e) => { fontPrev.style.fontSize = `${e.target.value}px`; clearTimeout(ft); ft = setTimeout(() => save({ readerFont: Number(e.target.value) }, `Şrift: ${e.target.value}px`), 500); } });
-  const card = (ic, title, sub, ...body) => h('section', { class: 'card pad set-card stack', style: { gap: '12px' } }, h('div', {}, h('h3', {}, icon(ic), title), sub ? h('p', { class: 'small muted', style: { margin: '2px 0 0 40px' } }, sub) : null), ...body);
+  const card = (ic, title, sub, ...body) => h('section', { class: 'card set-card sc' }, h('div', { class: 'sc-head' }, h('span', { class: 'sc-ic' }, icon(ic)), h('div', {}, h('h3', {}, title), sub ? h('p', {}, sub) : null)), ...body);
   const right = h('div', { class: 'stack', style: { gap: '16px' } },
     card('target', 'Kunlik maqsad', 'Har kuni neçça daqiqa öqişni rejalaştiryapsiz?', h('div', { class: 'goal-opts' }, goalBtns)),
     card('globe', 'Vaqt zonasi', 'Eslatma va öqiş statistikasi uçun.', tz),
-    card('type', 'Öqiş şrift ölçami', 'Matnni öqiş uçun qulay hajmni tanlang.', h('div', { class: 'row', style: { flexWrap: 'nowrap' } }, h('b', {}, 'A−'), font, h('b', { style: { fontSize: '20px' } }, 'A+'))),
+    card('type', 'Öqiş şrift ölçami', 'Matnni öqiş uçun qulay hajmni tanlang.', h('div', { class: 'sc-font' }, h('span', {}, 'A'), font, h('span', { class: 'big' }, 'A'))),
     card('bell', 'Bildirişnoma sozlamalari', 'Öqişni muntazam qilişda yordam beradi.',
       toggle('ds-n-daily', true, 'Kunlik eslatma', 'Tanlagan vaqtda öqiş eslatmasi.', 'calendar'),
       toggle('ds-n-review', true, 'Takrorlaş tavsiyasi', 'Takrorlaş haqida eslatiş.', 'refresh')),
     card('shield', 'Xavfsizlik', 'Hisobingiz xavfsizligi va kiriş boşqaruvi.',
-      h('a', { class: 'link-row', href: '/forgot-password' }, icon('lock'), h('span', { class: 'grow' }, 'Parolni özgartiriş'), icon('right')),
-      h('button', { type: 'button', class: 'link-row danger', onclick: () => logout() }, icon('logout'), h('span', { class: 'grow', style: { textAlign: 'left' } }, 'Hisobdan çiqiş'), icon('right')),
-      h('button', { type: 'button', class: 'link-row danger', onclick: () => deleteAccount() }, icon('trash'), h('span', { class: 'grow', style: { textAlign: 'left' } }, 'Hisobni öçiriş'), icon('right'))));
+      h('div', { class: 'sc-list' },
+        h('a', { class: 'sc-item', href: '/forgot-password' }, icon('lock'), h('span', { class: 'grow' }, 'Parolni özgartiriş'), icon('right')),
+        h('button', { type: 'button', class: 'sc-item', onclick: () => logout() }, icon('logout'), h('span', { class: 'grow' }, 'Hisobdan çiqiş'), icon('right')),
+        h('button', { type: 'button', class: 'sc-item danger', onclick: () => deleteAccount() }, icon('trash'), h('span', { class: 'grow' }, 'Hisobni öçiriş'), icon('right')))));
 
   mount(el,
     h('h1', { style: { margin: 0 } }, 'Profil va öqiş sozlamalari'),
