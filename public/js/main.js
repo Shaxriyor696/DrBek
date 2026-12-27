@@ -116,6 +116,8 @@ document.addEventListener('click', (e) => {
 function shell(route) {
   const me = state.me;
   const initials = (me?.profile?.name || me?.email || '?').trim().slice(0, 1).toUpperCase();
+  const pic = me?.profile?.avatar;
+  const face = () => (pic ? h('img', { src: pic, alt: '' }) : initials);
   const path = loc.path;
   const sidebar = h('aside', { class: 'sidebar', id: 'sidebar', 'aria-label': 'Asosiy menyu' },
     h('a', { class: 'brand', href: '/dashboard', 'aria-label': 'iMedu boş sahifa' },
@@ -124,7 +126,7 @@ function shell(route) {
     h('nav', { class: 'nav' }, NAV.map((n) => [n.sep ? h('hr', { class: 'nav-sep' }) : null, h('a', { href: n.href, 'aria-current': n.match.test(path) ? 'page' : null, title: n.label }, navIcon(n), h('span', {}, n.label))])),
     h('div', { class: 'side-foot stack' },
       me?.roles?.some((r) => ['admin', 'editor', 'reviewer'].includes(r)) ? h('nav', { class: 'nav' }, h('a', { href: '/admin', 'aria-current': path.startsWith('/admin') ? 'page' : null, title: 'Kontent boşqaruvi' }, icon('shield'), h('span', {}, 'Kontent boşqaruvi'))) : null,
-      h('a', { class: 'profile-chip', href: '/settings', title: 'Profil va sozlamalar' }, h('span', { class: 'avatar' }, initials),
+      h('a', { class: 'profile-chip', href: '/settings', title: 'Profil va sozlamalar' }, h('span', { class: 'avatar' }, face()),
         h('span', { class: 'pc-text grow' }, h('b', { style: { display: 'block' } }, me?.profile?.name || 'Profil'), h('span', { class: 'xs muted' }, profileSub(me?.profile) || 'Sozlamalar')),
         h('span', { class: 'pc-text' }, icon('right', 'sm')))));
   const searchInput = h('input', { type: 'search', name: 'q', placeholder: 'Mavzu yoki bölim qidiriş', 'aria-label': 'Qidiruv', value: route.fn === 'search' ? new URLSearchParams(loc.search).get('q') || '' : '' });
@@ -139,7 +141,7 @@ function shell(route) {
       h('button', { class: 'icon-btn m-menu', type: 'button', 'aria-label': 'Menyu', 'aria-haspopup': 'dialog', onclick: () => menuSheet(initials) }, icon('menu')),
       h('a', { class: 'icon-btn bell', href: '/analytics', title: 'Eslatmalar va natijalar', 'aria-label': 'Eslatmalar' }, icon('bell')),
       h('span', { class: 'lang-btn', title: 'Interfeys tili: özbekça' }, 'UZ', icon('chevDown', 'sm')),
-      h('a', { class: 'user-btn', href: '/settings', title: 'Profil', 'aria-label': 'Profil va sozlamalar' }, h('span', { class: 'ini' }, initials))));
+      h('a', { class: 'user-btn', href: '/settings', title: 'Profil', 'aria-label': 'Profil va sozlamalar' }, h('span', { class: 'ini' }, face()))));
   const main = h('main', { class: 'content', id: 'main', tabindex: '-1' });
   const verify = me && !me.emailVerified ? h('div', { class: 'banner info', style: { margin: '0 0 14px' } }, icon('info', 'sm'),
     h('span', { class: 'grow' }, 'Email manzilingiz hali tasdiqlanmagan. Poçtangizdagi havolani oçing.'),

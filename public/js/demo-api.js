@@ -306,8 +306,9 @@ on('PATCH', '/api/profile', ({ body }) => {
   needUser();
   const p = st().profile; const fe = {};
   if (body.name !== undefined && String(body.name).trim().length < 2) fe.name = 'Ismingizni kiriting.';
+  if (body.avatar !== undefined && body.avatar !== '' && !(typeof body.avatar === 'string' && body.avatar.startsWith('data:image/') && body.avatar.length < 80000)) fe.avatar = 'Rasm juda katta.';
   if (Object.keys(fe).length) throw err(422, 'Maydonlarni tekşiring.', { fieldErrors: fe });
-  for (const k of ['name', 'role', 'university', 'course', 'direction', 'studyLang', 'dailyGoalMin', 'timezone', 'readerFont', 'readerLine']) if (body[k] !== undefined) p[k] = body[k];
+  for (const k of ['name', 'avatar', 'role', 'university', 'course', 'direction', 'studyLang', 'dailyGoalMin', 'timezone', 'readerFont', 'readerLine']) if (body[k] !== undefined) p[k] = body[k];
   if (body.completeOnboarding) p.onboarded = true;
   p.updatedAt = nowIso();
   return { profile: { ...p } };

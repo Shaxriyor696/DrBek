@@ -1918,3 +1918,52 @@ input.code-in { font-size: 26px; letter-spacing: 10px; text-align: center; font-
 .pv-sec h2 { font-size: 18px; margin: 22px 0 6px; color: var(--primary); }
 .pv-sec p { margin: 0 0 8px; line-height: 1.6; }
 .pv-back { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }
+
+/* v2.3: KPI tiles — small icon beside the number, label under it, bar at the bottom */
+.kpi { flex-direction: column; align-items: stretch; gap: 6px; padding: 14px 16px; }
+.kpi-head { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.kpi .kpi-ic { width: 32px; height: 32px; border-radius: 10px; }
+.kpi .kpi-ic svg.i { width: 17px; height: 17px; stroke-width: 2; }
+.kpi .kpi-val { font-size: 22px; line-height: 1; white-space: nowrap; }
+.kpi .kpi-lbl { font-size: 13px; margin: 0 0 4px; line-height: 1.3; }
+.kpi > .kpi-bar, .kpi > .score, .kpi > .kpi-note, .kpi > .delta { margin-top: auto; }
+@media (max-width: 720px) {
+  .kpi-row { gap: 10px; }
+  .kpi { padding: 12px; gap: 5px; border-radius: 16px; }
+  .kpi-head { gap: 8px; }
+  .kpi .kpi-ic { width: 28px; height: 28px; border-radius: 9px; }
+  .kpi .kpi-ic svg.i { width: 15px; height: 15px; }
+  .kpi .kpi-val { font-size: 18px; }
+  .kpi .kpi-lbl { font-size: 12px; margin-bottom: 3px; }
+  .kpi .delta { font-size: 11.5px; }
+}
+
+/* settings: compact tab switcher, small avatar with own photo, language options */
+.set-tabs { display: flex; gap: 4px; padding: 4px; border-radius: 14px; background: var(--surface); }
+.set-tabs button { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 38px; padding: 0 8px; border: 0; border-radius: 10px; background: transparent; color: var(--text-2); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; white-space: nowrap; flex: 1 1 auto; }
+.set-tabs button svg.i { width: 16px; height: 16px; flex: none; }
+.set-tabs button[aria-selected="true"] { background: var(--primary); color: #fff; }
+.set-tabs button:focus { outline: none; }
+.set-tabs button:focus-visible { outline: 2px solid rgba(11, 102, 208, .4); outline-offset: 1px; }
+.pf-av-row { display: flex; align-items: center; gap: 14px; margin: 4px 0 12px; padding: 12px; border-radius: 16px; background: #fff; }
+.avatar img, .user-btn .ini img { width: 100%; height: 100%; border-radius: 50%; object-fit: cover; display: block; }
+.user-btn .ini:has(img) { width: 100%; height: 100%; display: block; }
+.avatar.pf-av { width: 64px; height: 64px; font-size: 26px; background: var(--primary); color: #fff; box-shadow: 0 0 0 3px #fff; }
+.pf-av-row b { font-size: 14.5px; }
+.pf-av-btns { display: flex; flex-wrap: wrap; gap: 6px; }
+.pf-av-btns .btn { min-height: 34px; padding: 0 12px; font-size: 13.5px; background: #fff; }
+.pf-av-btns .btn.ghost { background: transparent; color: var(--danger); }
+.pf-av-btns .btn svg.i { width: 16px; height: 16px; }
+.lang-opts { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 8px; }
+.lang-opts button { min-height: 40px; padding: 0 6px; border: 1px solid #D5E1EF; border-radius: 12px; background: #fff; color: var(--text); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.lang-opts button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+.lang-opts button:focus { outline: none; }
+.lang-opts button:focus-visible { outline: 2px solid rgba(11, 102, 208, .4); outline-offset: 1px; }
+@media (max-width: 720px) { .set-tabs button { font-size: 13px; min-height: 36px; gap: 5px; } .set-tabs button svg.i { width: 15px; height: 15px; } }
+
+/* picker list can open upwards when the keyboard leaves no room below */
+.pk-sug.up { top: auto; bottom: calc(100% + 4px); }
+.pk-wrap input { scroll-margin-top: 84px; }
+body.pk-open .mascot { display: none; }
+.pf-av-row .pf-av-btns .btn:not(.ghost) { background: var(--accent) !important; color: var(--primary); border-color: transparent; }
+.pf-av-row .pf-av-btns .btn.ghost { padding: 0 6px; }

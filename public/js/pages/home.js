@@ -15,8 +15,8 @@ export function ringBox(percent, size, big, small, label) {
 const KPI_IC = { topics: 'grid', library: 'layers', practice: 'target', analytics: 'clock' };
 export function kpi({ img, value, label, foot, tone = '' }) {
   return h('div', { class: `kpi ${tone}` },
-    h('span', { class: 'kpi-ic', 'aria-hidden': 'true' }, icon(KPI_IC[img] || 'chart')),
-    h('div', { class: 'kpi-body' }, h('div', { class: 'kpi-val' }, value), h('div', { class: 'kpi-lbl' }, label), foot));
+    h('div', { class: 'kpi-head' }, h('span', { class: 'kpi-ic', 'aria-hidden': 'true' }, icon(KPI_IC[img] || 'chart')), h('div', { class: 'kpi-val' }, value)),
+    h('div', { class: 'kpi-lbl' }, label), foot);
 }
 export const bar = (pct, cls = '') => h('div', { class: `kpi-bar ${cls}`, role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('i', { style: { width: `${Math.max(pct, pct > 0 ? 4 : 0)}%` } }));
 export const statTile = (ic, cls, value, label) => h('div', { class: `card stat tint-${cls || 'teal'}` }, h('span', { class: `ic ${cls === 'teal' ? '' : cls}` }, icon(ic)), h('div', {}, h('b', {}, value), h('span', { class: 'muted' }, label)));
