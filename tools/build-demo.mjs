@@ -174,6 +174,8 @@ ${preloads}
 <script type="module" src="js/main.js?v=${V}"></script>
 `);
   // GitHub Pages custom domain (e.g. DS_CNAME=app.imedu.uz): the CNAME file must be in every deploy
+  // static privacy policy (Google sign-in consent screen links to it)
+  fs.copyFileSync(path.join(ROOT, 'public', 'privacy.html'), path.join(OUT, 'privacy.html'));
   if (process.env.DS_CNAME) write('CNAME', `${process.env.DS_CNAME.trim()}\n`);
   const count = (d) => fs.readdirSync(d, { withFileTypes: true }).reduce((n, e) => n + (e.isDirectory() ? count(path.join(d, e.name)) : 1), 0);
   console.log(`demo written to ${OUT} (${count(OUT)} files)`);
