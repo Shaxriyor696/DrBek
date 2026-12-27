@@ -183,6 +183,7 @@ async function analytics(range = 'week') {
     todayMinutes: Math.round(todayMin * 10) / 10, dailyGoal: goal, goalPercent: Math.min(100, Math.round((todayMin / goal) * 100)), streak,
     topicsRead: topics.filter((t) => t.complete).length, topicsTotal: 15, lessonsRead: d.size, lessonsTotal: topics.reduce((x, t) => x + t.lessons, 0),
     topics, allTimeAccuracy: pct(c, q), attemptsCount: attempts.length,
+    totalMinutes: Math.round([...sec.values()].reduce((x, v) => x + v, 0) / 60),
   };
 }
 
@@ -573,7 +574,7 @@ on('GET', '/api/dashboard', async () => {
       cont = { lessonId: last[0], lessonTitle: meta.titleUz, topicId: t.id, topicTitle: t.title, cardImage: t.cardImage, lastBlock: last[1].lastBlock, lastTab: last[1].lastTab, read: vis.filter((x) => d.has(x.id)).length, total: vis.length };
     }
   }
-  return { continue: cont, sample: !!s.sample, stats: { todayMinutes: a.todayMinutes, dailyGoal: a.dailyGoal, goalPercent: a.goalPercent, topicsRead: a.topicsRead, lessonsRead: a.lessonsRead, lessonsTotal: a.lessonsTotal, accuracy: a.allTimeAccuracy, attempts: a.attemptsCount, streak: a.streak, today: a.today } };
+  return { continue: cont, sample: !!s.sample, stats: { todayMinutes: a.todayMinutes, dailyGoal: a.dailyGoal, goalPercent: a.goalPercent, topicsRead: a.topicsRead, lessonsRead: a.lessonsRead, lessonsTotal: a.lessonsTotal, accuracy: a.allTimeAccuracy, attempts: a.attemptsCount, streak: a.streak, today: a.today, totalMinutes: a.totalMinutes } };
 });
 
 // chat: threads are kept; the AI itself is not connected in the web preview

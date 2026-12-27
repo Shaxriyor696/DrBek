@@ -1,7 +1,7 @@
 import { h, icon, mount, toast, confirmBox } from '../ui.js';
-import { patch, post } from '../api.js';
+import { get, patch, post } from '../api.js';
 import { loadMe, logout, navigate, state } from '../main.js';
-import { READER_BGS, getReaderBg, readerBgSwatches, roleFields } from '../common.js';
+import { READER_BGS, ROLES, courseText, getReaderBg, readerBgSwatches, roleFields } from '../common.js';
 
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
 const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : v === '1'; } catch { return d; } };
@@ -36,23 +36,49 @@ export function settings({ el, state }) {
     photo ? h('button', { type: 'button', class: 'btn small ghost', onclick: async () => { if (await save({ avatar: '' }, 'Rasm olib taşlandi.')) { photo = ''; drawFace(); drawAvBtns(); } } }, 'Olib taşlaş') : null);
   drawFace(); drawAvBtns();
   name.addEventListener('input', () => { if (!photo) drawFace(); });
-  const avatarBox = h('div', { class: 'pf-av-row' }, face, h('div', { class: 'stack', style: { gap: '6px' } }, h('b', {}, 'Profil rasmi'), avBtns), file);
+  const cam = h('button', { type: 'button', class: 'pf-cam', 'aria-label': 'Profil rasmini tanlaş', title: 'Rasm tanlaş', onclick: () => file.click() }, icon('camera', 'sm'));
+  const avPhoto = h('div', { class: 'pf-photo' }, h('span', { class: 'muted small grow' }, 'Profil rasmi'), avBtns);
   const row = (ic, label, id, input, req) => h('div', { class: 'form-row' }, h('label', { for: id }, icon(ic), h('span', {}, label, req ? h('span', { style: { color: 'var(--danger)' } }, ' *') : null)), input);
   const profileForm = h('form', { class: 'stack', style: { gap: '4px' }, novalidate: true, onsubmit: async (e) => {
     e.preventDefault();
     if (name.value.trim().length < 2) { toast('Ismingizni kiriting.'); name.focus(); return; }
     const whoV = who.collect(); if (!whoV) { toast('Maydonlarni tekşiring.'); return; }
-    await save({ name: name.value.trim(), ...whoV, studyLang: lang }, 'Profil saqlandi.');
+    if (await save({ name: name.value.trim(), ...whoV, studyLang: lang }, 'Profil saqlandi.')) settings({ el, state });
   } },
-    h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Profil ma’lumotlari'), h('p', { class: 'muted', style: { margin: '0 0 10px' } }, 'Hisobingiz haqidagi asosiy ma’lumotlar.'),
-    avatarBox,
+    h('div', { class: 'pf-form-head' }, h('button', { type: 'button', class: 'icon-btn pf-back', 'aria-label': 'Orqaga', onclick: () => { editing = false; drawTab(); } }, icon('right')), h('h2', {}, 'Profilni tahrirlaş')),
+    avPhoto,
     row('user', 'Ism', 's-name', name, true),
     row('mail', 'Email', 's-email', email, true),
     who.el,
     h('div', { class: 'form-row' }, h('span', { class: 'l' }, icon('globe'), h('span', {}, 'Öqiş tili', h('span', { style: { color: 'var(--danger)' } }, ' *'))), h('div', { class: 'lang-opts', role: 'group', 'aria-label': 'Öqiş tili' }, langBtns)),
     h('div', { class: 'grid g2', style: { marginTop: '14px', paddingTop: '14px', borderTop: '1px solid var(--border)' } },
-      h('button', { type: 'submit', class: 'btn primary lg' }, icon('check'), 'Özgarişlarni saqlaş'),
-      h('button', { type: 'button', class: 'btn lg', onclick: () => { settings({ el, state }); } }, 'Bekor qiliş')));
+      h('button', { type: 'submit', class: 'btn primary' }, icon('check'), 'Özgarişlarni saqlaş'),
+      h('button', { type: 'button', class: 'btn', onclick: () => { settings({ el, state }); } }, 'Bekor qiliş')));
+
+  // ---------- profile card (view mode): who the user is + a few numbers; "Tahrirlaş" opens the form
+  let editing = false;
+  const roleName = ROLES.find(([v]) => v === p.role)?.[1] || '';
+  const meta = (ic, t) => (t ? h('li', {}, icon(ic, 'sm'), h('span', {}, t)) : null);
+  const stat = (ic, label) => { const v = h('b', {}, '…'); return { v, el: h('div', { class: 'pf-stat' }, h('span', { class: 'pf-stat-ic' }, icon(ic, 'sm')), h('div', {}, h('span', {}, label), v)) }; };
+  const sTime = stat('clock', 'Umumiy öqiş'); const sLes = stat('layers', 'Öqilgan bölim'); const sAcc = stat('target', 'Test aniqligi'); const sStreak = stat('flame', 'Ketma-ket');
+  get('/api/dashboard').then(({ stats: st }) => {
+    const m = Math.round(st.totalMinutes || 0);
+    sTime.v.textContent = m >= 60 ? `${Math.floor(m / 60)} soat ${m % 60} daq` : `${m} daq`;
+    sLes.v.textContent = `${st.lessonsRead} / ${st.lessonsTotal}`;
+    sAcc.v.textContent = st.accuracy === null || st.accuracy === undefined ? '—' : `${st.accuracy}%`;
+    sStreak.v.textContent = `${st.streak || 0} kun`;
+  }).catch(() => { [sTime, sLes, sAcc, sStreak].forEach((x) => { x.v.textContent = '—'; }); });
+  const viewCard = h('div', { class: 'pf-view' },
+    h('div', { class: 'pf-top' },
+      h('div', { class: 'pf-av-wrap' }, face, cam),
+      h('div', { class: 'pf-id' }, h('h2', {}, p.name || 'Profil'), h('span', { class: 'muted' }, state.me.email))),
+    h('ul', { class: 'pf-meta' },
+      meta('cap', p.role === 'student' ? [roleName, courseText(p.course)].filter(Boolean).join(' · ') : roleName),
+      meta('steth', p.role === 'student' ? p.direction : ''),
+      meta('home', p.role === 'student' ? p.university : ''),
+      meta('globe', { uz: 'Özbekça', ru: 'Русский', en: 'English' }[p.studyLang || 'uz'])),
+    h('button', { type: 'button', class: 'btn pf-edit', onclick: () => { editing = true; drawTab(); } }, icon('edit', 'sm'), 'Profilni tahrirlaş'),
+    h('div', { class: 'pf-stats' }, sTime.el, sLes.el, sAcc.el, sStreak.el));
 
   const fontPrev = h('p', { class: 'prose', style: { margin: 0, fontSize: `${p.readerFont || 18}px` } }, 'Yurak sikli — yurakning bir urişidan keyingi urişigaça bölgan jarayonlar ketma-ketligi.');
   const bgPrev = h('div', { class: 'card pad prose', style: { margin: 0, maxWidth: 'none', fontSize: '17px', background: READER_BGS.find((b) => b.id === getReaderBg()).color } }, 'Yurak qonni öpkaga va tananing qolgan qismlariga haydaydi.');
@@ -76,10 +102,10 @@ export function settings({ el, state }) {
 
   const left = h('section', { class: 'card pad' });
   const tabsDef = [['profile', 'Profil', 'user'], ['reading', 'Öqiş', 'book'], ['notif', 'Bildirişnomalar', 'bell']];
-  const tabBtns = tabsDef.map(([k, l, ic]) => h('button', { type: 'button', role: 'tab', onclick: () => { tab = k; drawTab(); } }, icon(ic, 'sm'), l));
+  const tabBtns = tabsDef.map(([k, l, ic]) => h('button', { type: 'button', role: 'tab', onclick: () => { tab = k; editing = false; drawTab(); } }, icon(ic, 'sm'), l));
   const drawTab = () => {
     tabBtns.forEach((b, i) => b.setAttribute('aria-selected', String(tabsDef[i][0] === tab)));
-    mount(left, tab === 'profile' ? profileForm : tab === 'reading' ? readingTab : notifTab);
+    mount(left, tab === 'profile' ? (editing ? profileForm : viewCard) : tab === 'reading' ? readingTab : notifTab);
   };
 
   // ---------- right column
@@ -107,7 +133,7 @@ export function settings({ el, state }) {
     h('p', { class: 'sub', style: { marginTop: '4px' } }, 'Şaxsiy ma’lumotlaringiz, öqiş afzalliklari va bildirişnoma sozlamalarini boşqaring.'),
     h('div', { class: 'set-layout' },
       h('div', { class: 'stack', style: { gap: '14px' } }, h('div', { class: 'set-tabs', role: 'tablist' }, tabBtns), left),
-      right));
+      right), file);
   drawTab();
 }
 
