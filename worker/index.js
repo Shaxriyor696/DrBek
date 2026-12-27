@@ -6,6 +6,7 @@
 // passages along; the Worker builds the same prompt as the Node server (server/ai-core.js).
 import { geminiStream, extractCitations, GEMINI_AUDIO_TYPES } from '../server/gemini.js';
 import { grokStream } from '../server/grok.js';
+import { accountRoute } from './auth.js';
 import { SYSTEM_GEMINI, TRANSCRIBE_PROMPT, uzAnswer, uzStreamer, geminiPrompt, cleanTranscript } from '../server/ai-core.js';
 
 const DEFAULT_ORIGINS = 'https://shaxriyor696.github.io,http://localhost:3000';
@@ -27,7 +28,7 @@ function attached(f) {
 }
 
 function cors(origin) {
-  return { 'access-control-allow-origin': origin, 'access-control-allow-methods': 'POST, OPTIONS', 'access-control-allow-headers': 'content-type', 'access-control-max-age': '86400', vary: 'origin' };
+  return { 'access-control-allow-origin': origin, 'access-control-allow-methods': 'POST, OPTIONS', 'access-control-allow-headers': 'content-type, authorization', 'access-control-max-age': '86400', vary: 'origin' };
 }
 const json = (status, body, origin) => new Response(JSON.stringify(body), { status, headers: { 'content-type': 'application/json; charset=utf-8', ...cors(origin) } });
 
@@ -115,6 +116,7 @@ export default {
     if (!allowed.includes(origin)) return new Response('Forbidden', { status: 403 });
     if (req.method === 'OPTIONS') return new Response(null, { status: 204, headers: cors(origin) });
     if (req.method !== 'POST') return json(405, { message: 'POST kerak.' }, origin);
+    if (/^\/(auth|sync)\//.test(url.pathname)) return accountRoute(req, env, url, (status, body) => json(status, body, origin));
     if (!env.GEMINI_API_KEY && !env.XAI_API_KEY) return json(503, { message: 'AI kaliti sozlanmagan.' }, origin);
     if (limited(req.headers.get('cf-connecting-ip') || 'x')) return json(429, { message: 'Juda köp sörov. Bir daqiqadan söng qayta urinib köring.' }, origin);
     if (url.pathname === '/chat') return chat(req, env, origin);

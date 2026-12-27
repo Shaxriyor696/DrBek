@@ -1900,3 +1900,21 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 @media (max-width: 900px) {
   .auth-m-head { border-radius: 0 !important; }
 }
+
+/* ---- accounts: Google button, code step, privacy page */
+.or-line { display: flex; align-items: center; gap: 12px; color: var(--text-2); font-size: 14px; }
+.or-line::before, .or-line::after { content: ''; flex: 1; border-top: 1px solid var(--border, #E2EAF4); }
+.g-btn { min-height: 44px; display: flex; justify-content: center; align-items: center; width: 100%; }
+.g-btn.busy { opacity: .5; pointer-events: none; }
+.g-wait { font-size: 14px; color: var(--text-2); }
+.code-note { margin: 0; color: var(--text-2); font-size: 15px; line-height: 1.5; }
+.code-note b { color: var(--text); word-break: break-all; }
+input.code-in { font-size: 26px; letter-spacing: 10px; text-align: center; font-weight: 800; }
+.code-links { flex-wrap: nowrap; gap: 10px; }
+.linkish { border: 0; background: none; padding: 0; color: var(--primary); font: inherit; font-size: 14px; font-weight: 700; cursor: pointer; }
+.linkish:disabled { color: var(--text-2); cursor: default; font-weight: 600; }
+.privacy { max-width: 720px; margin: 0 auto; padding: 28px 20px 60px; }
+.privacy h1 { margin: 14px 0 8px; font-size: clamp(26px, 4vw, 34px); }
+.pv-sec h2 { font-size: 18px; margin: 22px 0 6px; color: var(--primary); }
+.pv-sec p { margin: 0 0 8px; line-height: 1.6; }
+.pv-back { display: inline-flex; align-items: center; gap: 6px; font-weight: 700; }

@@ -55,6 +55,7 @@ const ROUTES = [
   { re: /^\/forgot-password$/, page: 'auth', fn: 'forgot', public: true, bare: true },
   { re: /^\/reset-password$/, page: 'auth', fn: 'reset', public: true, bare: true },
   { re: /^\/verify-email$/, page: 'auth', fn: 'verify', public: true, bare: true },
+  { re: /^\/privacy$/, page: 'auth', fn: 'privacy', public: true, bare: true },
   { re: /^\/onboarding$/, page: 'auth', fn: 'onboarding', bare: true },
   { re: /^\/dashboard$/, page: 'home', fn: 'dashboard', title: 'Boş sahifa' },
   { re: /^\/topics$/, page: 'topics', fn: 'catalog', title: '15 ta mavzu' },
@@ -97,6 +98,8 @@ export const setDirty = (reason) => { state.dirty = reason || null; };
 
 window.addEventListener('beforeunload', (e) => { if (state.dirty) { e.preventDefault(); e.returnValue = ''; } });
 window.addEventListener(DEMO ? 'hashchange' : 'popstate', () => { if (DEMO) { if (location.hash === pendingHash) pendingHash = null; else { demoSearch = ''; demoAnchor = ''; } } render(); });
+// another device's changes arrived: redraw the open page (not while something is being edited)
+window.addEventListener('ds:synced', async () => { if (!state.dirty && state.me) { await loadMe(); render(); } });
 window.addEventListener('ds:unauth', () => { state.me = null; if (!loc.path.match(/^\/(login|register|forgot-password|reset-password|verify-email)/)) navigate(`/login?next=${encodeURIComponent(loc.path + loc.search)}`, { replace: true }); });
 document.addEventListener('click', (e) => {
   const a = e.target.closest('a');

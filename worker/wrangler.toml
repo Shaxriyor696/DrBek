@@ -8,10 +8,19 @@ workers_dev = true
 routes = [{ pattern = "ai.imedu.uz", custom_domain = true }]
 
 [vars]
-ALLOWED_ORIGINS = "https://shaxriyor696.github.io,https://imedu.uz,https://www.imedu.uz,https://app.imedu.uz,http://localhost:3000"
+ALLOWED_ORIGINS = "https://shaxriyor696.github.io,https://imedu.uz,https://www.imedu.uz,https://app.imedu.uz,http://localhost:3000,http://localhost:8766"
 GEMINI_MODEL = "gemini-3-flash-preview,gemini-3.5-flash-lite,gemini-3.1-flash-lite"
 GEMINI_VOICE_MODEL = "gemini-3-flash-preview,gemini-3.1-flash-lite"
 GEMINI_THINKING = "low"
 # Grok uchun: AI_PROVIDER = "grok" va npx wrangler secret put XAI_API_KEY
 # AI_PROVIDER = "grok"
 GROK_MODEL = "grok-4.7"
+GOOGLE_CLIENT_ID = "998090848771-f8r3msok3dmsc43no3c3dlsbfehr26u6.apps.googleusercontent.com"
+MAIL_FROM = "iMedu <noreply@mail.imedu.uz>"
+
+# accounts + sync (schema: worker/schema.sql; apply: npx wrangler d1 execute imedu --remote --file schema.sql)
+# Resend key is a secret: npx wrangler secret put RESEND_API_KEY
+[[d1_databases]]
+binding = "DB"
+database_name = "imedu"
+database_id = "3079fd46-5c32-4c95-a2bf-258cb1f0ca3e"
