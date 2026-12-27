@@ -1834,3 +1834,30 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
   .qtop-r .fl-tx { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); }
   .qtop-r .btn.small[aria-pressed="true"] { background: var(--primary); color: #fff; }
 }
+
+/* ---- Natijalar: takrorlaş tavsiyasi (ixcham) ---- */
+.rq-card { padding: 16px; background: var(--surface, #F2F6FB); border: 0; }
+.rq-head { display: flex; gap: 12px; align-items: center; margin-bottom: 12px; }
+.rq-bot { flex: none; width: 48px; height: 48px; border-radius: 14px; background: #fff; display: grid; place-items: center; }
+.rq-bot img { width: 40px; height: 40px; object-fit: contain; }
+.rq-head h3 { margin: 0; font-size: 17px; }
+.rq-head p { margin: 2px 0 0; font-size: 13px; color: var(--text-2); }
+.rq-list { display: flex; flex-direction: column; gap: 8px; }
+.rq-item { display: flex; align-items: center; gap: 10px; padding: 10px 10px 10px 14px; border-radius: 14px; background: #fff; text-decoration: none; color: var(--text); }
+.rq-item:hover { background: var(--accent); }
+.rq-tx { flex: 1; min-width: 0; }
+.rq-tx b { display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; font-size: 14.5px; line-height: 1.3; }
+.rq-tx span { display: flex; align-items: center; gap: 6px; margin-top: 4px; font-size: 12.5px; color: var(--text-2); }
+.rq-tx .score { font-style: normal; min-width: 0; padding: 1px 8px; font-size: 12px; }
+.rq-go { flex: none; display: inline-flex; align-items: center; gap: 6px; padding: 7px 12px; border-radius: 10px; background: var(--primary); color: #fff; font-weight: 700; font-size: 13px; }
+.rq-btn { width: 100%; min-height: 44px; font-size: 14px; }
+
+/* ---- Profil: "Siz kimsiz?" ---- */
+.pf-role { padding: 8px 0; }
+.pf-q { font-weight: 800; font-size: 16px; margin-bottom: 10px; }
+.pf-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 8px; }
+.pf-chips .chip { justify-content: center; min-height: 42px; font-size: 14px; padding: 0 8px; }
+.pf-student { margin-top: 10px; padding: 4px 14px 10px; border-radius: 14px; background: var(--accent); }
+.pf-student[hidden] { display: none; }
+.pf-student .form-row input, .pf-student .field input { background: #fff; }
+@media (max-width: 720px) { .pf-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }

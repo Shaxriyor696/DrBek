@@ -122,3 +122,36 @@ export function readerBgSwatches(onPick) {
   }));
   return h('div', { class: 'bg-swatches', role: 'group', 'aria-label': 'Öqiş foni' }, btns);
 }
+
+// Profile "who are you": Talaba / Öqituvçi / Şifokor / Boşqa. Only a student is asked for
+// university, course and direction, all typed freely (no fixed lists).
+export const ROLES = [['student', 'Talaba'], ['teacher', 'Öqituvçi'], ['doctor', 'Şifokor'], ['other', 'Boşqa']];
+export const courseText = (c) => { const t = String(c ?? '').trim(); return !t ? '' : /^\d+$/.test(t) ? `${t}-kurs` : t; };
+export function profileSub(p) {
+  if (!p) return '';
+  const r = ROLES.find(([v]) => v === p.role);
+  if (p.role === 'student') return [courseText(p.course), p.direction].filter(Boolean).join(' · ') || 'Talaba';
+  return r ? r[1] : '';
+}
+export function roleFields(p, { fieldRow } = {}) {
+  let role = p.role || '';
+  const uni = h('input', { id: 'pf-uni', value: p.university || '', placeholder: 'Masalan: TTA', autocomplete: 'organization', maxlength: 120 });
+  const course = h('input', { id: 'pf-course', value: p.course == null ? '' : String(p.course), placeholder: 'Masalan: 2', maxlength: 30 });
+  const dir = h('input', { id: 'pf-dir', value: p.direction || '', placeholder: 'Masalan: davolaş işi', maxlength: 80 });
+  const row = fieldRow || ((id, label, input) => h('div', { class: 'field' }, h('label', { for: id }, label), input));
+  const student = h('div', { class: 'pf-student', hidden: role !== 'student' }, row('pf-uni', 'Universitet', uni), row('pf-course', 'Kurs', course), row('pf-dir', 'Yönaliş', dir));
+  const btns = ROLES.map(([v, l]) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(v === role), onclick: () => {
+    role = v; btns.forEach((b, i) => b.setAttribute('aria-pressed', String(ROLES[i][0] === v))); student.hidden = v !== 'student';
+    if (v === 'student') uni.focus();
+  } }, l));
+  const el = h('div', { class: 'pf-role' },
+    h('div', { class: 'pf-q' }, 'Siz kimsiz?'),
+    h('div', { class: 'pf-chips', role: 'group', 'aria-label': 'Siz kimsiz?' }, btns),
+    student);
+  return {
+    el,
+    value: () => role === 'student'
+      ? { role, university: uni.value.trim(), course: course.value.trim(), direction: dir.value.trim() }
+      : { role, university: '', course: '', direction: '' },
+  };
+}

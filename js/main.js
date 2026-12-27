@@ -2,6 +2,7 @@
 import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=my4sce74';
 import { get, post } from './api.js?v=my4sce74';
 import { mascot } from './mascot.js?v=my4sce74';
+import { profileSub } from './common.js?v=my4sce74';
 import { initProtection } from './protect.js?v=my4sce74';
 
 initProtection();
@@ -115,19 +116,19 @@ function shell(route) {
   const path = loc.path;
   const sidebar = h('aside', { class: 'sidebar', id: 'sidebar', 'aria-label': 'Asosiy menyu' },
     h('a', { class: 'brand', href: '/dashboard', 'aria-label': 'iMedu boş sahifa' },
-      h('img', { class: 'mono', src: 'assets/imedu-mono-64.png', alt: '' }),
-      h('img', { class: 'word', src: 'assets/imedu-wordmark.png?v=3', alt: 'iMedu' })),
+      h('img', { class: 'mono', src: '/assets/imedu-mono-64.png', alt: '' }),
+      h('img', { class: 'word', src: '/assets/imedu-wordmark.png?v=3', alt: 'iMedu' })),
     h('nav', { class: 'nav' }, NAV.map((n) => [n.sep ? h('hr', { class: 'nav-sep' }) : null, h('a', { href: n.href, 'aria-current': n.match.test(path) ? 'page' : null, title: n.label }, navIcon(n), h('span', {}, n.label))])),
     h('div', { class: 'side-foot stack' },
       me?.roles?.some((r) => ['admin', 'editor', 'reviewer'].includes(r)) ? h('nav', { class: 'nav' }, h('a', { href: '/admin', 'aria-current': path.startsWith('/admin') ? 'page' : null, title: 'Kontent boşqaruvi' }, icon('shield'), h('span', {}, 'Kontent boşqaruvi'))) : null,
       h('a', { class: 'profile-chip', href: '/settings', title: 'Profil va sozlamalar' }, h('span', { class: 'avatar' }, initials),
-        h('span', { class: 'pc-text grow' }, h('b', { style: { display: 'block' } }, me?.profile?.name || 'Profil'), h('span', { class: 'xs muted' }, me?.profile?.course ? `${me.profile.course}-kurs` : 'Sozlamalar')),
+        h('span', { class: 'pc-text grow' }, h('b', { style: { display: 'block' } }, me?.profile?.name || 'Profil'), h('span', { class: 'xs muted' }, profileSub(me?.profile) || 'Sozlamalar')),
         h('span', { class: 'pc-text' }, icon('right', 'sm')))));
   const searchInput = h('input', { type: 'search', name: 'q', placeholder: 'Mavzu yoki bölim qidiriş', 'aria-label': 'Qidiruv', value: route.fn === 'search' ? new URLSearchParams(loc.search).get('q') || '' : '' });
   const topbar = h('header', { class: 'topbar' },
     h('a', { class: 'm-brand', href: '/dashboard', 'aria-label': 'iMedu boş sahifa' },
-      h('img', { class: 'mono', src: 'assets/imedu-mono-64.png', alt: '' }),
-      h('img', { class: 'word', src: 'assets/imedu-wordmark.png?v=3', alt: 'iMedu' })),
+      h('img', { class: 'mono', src: '/assets/imedu-mono-64.png', alt: '' }),
+      h('img', { class: 'word', src: '/assets/imedu-wordmark.png?v=3', alt: 'iMedu' })),
     h('button', { class: 'icon-btn menu-btn', type: 'button', 'aria-label': 'Menyuni oçiş yoki yopiş', title: 'Menyuni oçiş / yopiş', 'aria-controls': 'sidebar', onclick: onMenuBtn }, icon('menu')),
     h('form', { class: 'search', role: 'search', onsubmit: (e) => { e.preventDefault(); const q = searchInput.value.trim(); if (q) navigate(`/search?q=${encodeURIComponent(q)}`); } }, icon('search'), searchInput),
     h('div', { class: 'top-actions' },
