@@ -1967,3 +1967,44 @@ input.code-in { font-size: 26px; letter-spacing: 10px; text-align: center; font-
 body.pk-open .mascot { display: none; }
 .pf-av-row .pf-av-btns .btn:not(.ghost) { background: var(--accent) !important; color: var(--primary); border-color: transparent; }
 .pf-av-row .pf-av-btns .btn.ghost { padding: 0 6px; }
+
+/* settings: profile card (view mode) */
+.pf-view { display: flex; flex-direction: column; gap: 16px; }
+.pf-top { display: flex; align-items: center; gap: 16px; min-width: 0; }
+.pf-av-wrap { position: relative; flex: none; }
+.pf-view .avatar.pf-av { width: 80px; height: 80px; font-size: 32px; box-shadow: 0 0 0 4px #fff, 0 6px 16px rgba(11, 102, 208, .18); }
+.pf-cam { position: absolute; right: -2px; bottom: -2px; width: 30px; height: 30px; border-radius: 50%; border: 3px solid #fff; background: var(--primary); color: #fff; display: grid; place-items: center; padding: 0; cursor: pointer; }
+.pf-cam svg.i { width: 14px; height: 14px; }
+.pf-id { min-width: 0; display: flex; flex-direction: column; gap: 3px; }
+.pf-id h2 { margin: 0; font-size: 21px; line-height: 1.2; overflow-wrap: anywhere; }
+.pf-id .muted { font-size: 13.5px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.pf-meta { list-style: none; margin: 0; padding: 0; display: flex; flex-direction: column; gap: 9px; }
+.pf-meta li { display: flex; align-items: center; gap: 10px; font-size: 14.5px; color: var(--text); line-height: 1.3; }
+.pf-meta li svg.i { width: 18px; height: 18px; color: var(--primary); flex: none; }
+.btn.pf-edit { width: 100%; min-height: 42px; border-radius: 12px; background: var(--accent) !important; color: var(--primary); border-color: transparent; font-size: 14.5px; font-weight: 800; }
+.btn.pf-edit svg.i { width: 17px; height: 17px; }
+.pf-stats { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px; }
+.pf-stat { display: flex; align-items: center; gap: 10px; padding: 12px; border-radius: 14px; background: #fff; min-width: 0; }
+.pf-stat-ic { width: 32px; height: 32px; border-radius: 10px; background: var(--accent); color: var(--primary); display: grid; place-items: center; flex: none; }
+.pf-stat-ic svg.i { width: 17px; height: 17px; }
+.pf-stat > div { display: flex; flex-direction: column; gap: 2px; min-width: 0; }
+.pf-stat > div > span { font-size: 12px; color: var(--text-2); }
+.pf-stat b { font-size: 16px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pf-form-head { display: flex; align-items: center; gap: 8px; margin-bottom: 6px; }
+.pf-form-head h2 { margin: 0; font-size: 20px; }
+.pf-back svg.i { transform: rotate(180deg); }
+.pf-photo { display: flex; align-items: center; gap: 10px; padding: 10px 12px; border-radius: 14px; background: #fff; margin-bottom: 6px; }
+.pf-photo .btn:not(.ghost) { background: var(--accent) !important; color: var(--primary); border-color: transparent; }
+.pf-photo .pf-av-btns .btn { min-height: 34px; padding: 0 10px; font-size: 13.5px; }
+.pf-photo .pf-av-btns .btn.ghost { color: var(--danger); }
+/* inputs and choices inside the settings card: visible white fields, brand blue when chosen */
+.set-layout .form-row input, .set-layout .form-row select, .set-layout .pf-student .field input { background: #fff; border: 1px solid #D5E1EF; }
+.set-layout .form-row input[readonly] { background: transparent; border-style: dashed; color: var(--text-2); }
+.pf-chips .chip[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+.pf-chips .chip { min-height: 40px; border-radius: 12px; }
+@media (max-width: 720px) {
+  .pf-view .avatar.pf-av { width: 72px; height: 72px; font-size: 28px; }
+  .pf-id h2 { font-size: 19px; }
+  .btn.pf-edit { min-height: 40px; }
+}
+.pf-photo > .muted { white-space: nowrap; }
