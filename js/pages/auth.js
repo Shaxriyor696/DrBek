@@ -1,7 +1,7 @@
-import { h, icon, mount, toast } from '../ui.js?v=my4sce74';
-import { post, patch } from '../api.js?v=my4sce74';
-import { loadMe, state } from '../main.js?v=my4sce74';
-import { roleFields } from '../common.js?v=my4sce74';
+import { h, icon, mount, toast } from '../ui.js?v=a8402411';
+import { post, patch } from '../api.js?v=a8402411';
+import { loadMe, state } from '../main.js?v=a8402411';
+import { roleFields } from '../common.js?v=a8402411';
 
 function layout(title, sub, form, which) {
   return h('div', { class: 'auth' },
@@ -49,71 +49,111 @@ function bindForm(form, fields, submitBtn, action) {
   });
 }
 
+// ---- Google: the official "Sign in with Google" button (Google Identity Services)
+const GOOGLE_ID = '998090848771-f8r3msok3dmsc43no3c3dlsbfehr26u6.apps.googleusercontent.com';
+let gsi = null;
+const loadGsi = () => (gsi ||= new Promise((ok, no) => {
+  if (window.google?.accounts?.id) return ok();
+  const sc = document.createElement('script');
+  sc.src = 'https://accounts.google.com/gsi/client'; sc.async = true; sc.onload = () => ok(); sc.onerror = () => { gsi = null; no(new Error('gsi')); };
+  document.head.append(sc);
+}));
+function googleButton(done) {
+  const box = h('div', { class: 'g-btn' }, h('div', { class: 'g-wait' }, 'Google yuklanmoqda…'));
+  loadGsi().then(() => {
+    window.google.accounts.id.initialize({ client_id: GOOGLE_ID, ux_mode: 'popup', auto_select: false, itp_support: true, use_fedcm_for_prompt: true,
+      callback: async (r) => {
+        box.classList.add('busy');
+        try { await post('/api/auth/google', { credential: r.credential }); await done(); }
+        catch (e) { toast(e.message || 'Google orqali kiriş bölmadi.'); }
+        finally { box.classList.remove('busy'); }
+      } });
+    requestAnimationFrame(() => {
+      box.replaceChildren();
+      window.google.accounts.id.renderButton(box, { type: 'standard', theme: 'outline', size: 'large', shape: 'rectangular', text: 'continue_with', logo_alignment: 'center', locale: 'uz', width: Math.max(220, Math.min(400, Math.round(box.getBoundingClientRect().width || 320))) });
+    });
+  }).catch(() => box.replaceChildren(h('p', { class: 'small muted', style: { margin: 0, textAlign: 'center' } }, 'Google xizmati yuklanmadi. Email va parol bilan kiring.')));
+  return box;
+}
+const orLine = () => h('div', { class: 'or-line' }, h('span', {}, 'yoki'));
+const goNext = (query, navigate) => navigate(query?.next && query.next.startsWith('/') && !query.next.startsWith('//') ? query.next : '/dashboard', { replace: true });
+
+// ---- the 6-digit code from the email (registration and password reset)
+function codeStep({ el, email, purpose, query, navigate }) {
+  const f = { code: field('code', 'Emailga kelgan 6 xonali kod', { inputmode: 'numeric', autocomplete: 'one-time-code', maxlength: 7, required: true, placeholder: '••••••', class: 'code-in' }) };
+  if (purpose === 'reset') f.password = field('password', 'Yangi parol (kamida 8 belgi)', { type: 'password', autocomplete: 'new-password', required: true, minlength: 8 });
+  const btn = h('button', { class: 'btn primary block lg', type: 'submit' }, purpose === 'reset' ? 'Parolni saqlaş' : 'Tasdiqlaş');
+  const again = h('button', { type: 'button', class: 'linkish' });
+  let left = 60, timer = null;
+  const tick = () => { again.disabled = left > 0; again.textContent = left > 0 ? `Kodni qayta yuboriş (${left})` : 'Kodni qayta yuboriş'; if (left-- <= 0) clearInterval(timer); };
+  const start = (s = 60) => { left = s; clearInterval(timer); timer = setInterval(tick, 1000); tick(); };
+  again.onclick = async () => {
+    again.disabled = true;
+    try { await post('/api/auth/resend', { email, purpose }); toast('Yangi kod yuborildi.'); start(); }
+    catch (e) { toast(e.message); start(e.body?.wait || 0); }
+  };
+  f.code.input.addEventListener('input', () => { f.code.input.value = f.code.input.value.replace(/\D/g, '').slice(0, 6); if (f.code.input.value.length === 6 && purpose !== 'reset') form.requestSubmit(); });
+  const form = h('form', { class: 'stack', novalidate: true },
+    h('p', { class: 'code-note' }, 'Kod ', h('b', {}, email), ' manziliga yuborildi. Xat kelmasa, «Spam» papkasini ham tekşiring.'),
+    ...Object.values(f).map((x) => x.wrap), btn,
+    h('div', { class: 'row between code-links' }, again, h('a', { href: purpose === 'reset' ? '/forgot-password' : '/register', class: 'small' }, 'Boşqa email')));
+  bindForm(form, f, btn, async (d) => {
+    if (purpose === 'reset') await post('/api/auth/reset-password', { email, code: d.code, password: d.password });
+    else await post('/api/auth/verify-code', { email, code: d.code });
+    clearInterval(timer);
+    await loadMe();
+    if (purpose === 'reset') toast('Parol yangilandi.');
+    goNext(query, navigate);
+  });
+  mount(el, layout(purpose === 'reset' ? 'Parolni tiklaş' : 'Emailni tasdiqlang', null, form));
+  start();
+  setTimeout(() => f.code.input.focus(), 50);
+}
+
 export function login({ el, query, navigate }) {
-  const f = { email: field('email', 'Email', { type: 'email', autocomplete: 'email', required: true }), password: field('password', 'Parol', { type: 'password', autocomplete: 'current-password', required: true }) };
+  const f = { email: field('email', 'Email', { type: 'email', autocomplete: 'username email', inputmode: 'email', required: true }), password: field('password', 'Parol', { type: 'password', autocomplete: 'current-password', required: true }) };
   const btn = h('button', { class: 'btn primary block lg', type: 'submit' }, 'Kiriş');
+  const done = async () => { await loadMe(); goNext(query, navigate); };
   const form = h('form', { class: 'stack', novalidate: true }, f.email.wrap, f.password.wrap,
     h('div', { class: 'row between' }, h('a', { href: '/forgot-password', class: 'small' }, 'Parolni unutdingizmi?')), btn,
-    h('div', { class: 'row', style: { flexWrap: 'nowrap', color: 'var(--text-2)' } }, h('hr', { class: 'grow', style: { border: 0, borderTop: '1px solid var(--border)' } }), 'yoki', h('hr', { class: 'grow', style: { border: 0, borderTop: '1px solid var(--border)' } })),
-    h('button', { type: 'button', class: 'btn block lg', 'aria-disabled': 'true', title: 'Google orqali kiriş hali ulanmagan', onclick: () => toast('Google orqali kiriş hali ulanmagan. Email va parol bilan kiring.') }, h('b', { style: { color: '#4285F4', fontSize: '20px' } }, 'G'), 'Google bilan davom etiş'),
-    h('p', { style: { textAlign: 'center', margin: 0 } }, h('a', { href: '/register', style: { fontWeight: 800 } }, 'Yangi hisob oçiş')));
-  bindForm(form, f, btn, async (d) => {
-    await post('/api/auth/login', d);
-    await loadMe();
-    navigate(query.next && query.next.startsWith('/') && !query.next.startsWith('//') ? query.next : '/dashboard', { replace: true });
-  });
+    orLine(), googleButton(done),
+    h('p', { style: { textAlign: 'center', margin: 0 } }, 'Hisobingiz yöqmi? ', h('a', { href: '/register', style: { fontWeight: 800 } }, 'Röyxatdan ötiş')));
+  bindForm(form, f, btn, async (d) => { await post('/api/auth/login', { email: d.email.trim(), password: d.password }); await done(); });
   mount(el, layout('Yana körişganimizdan xursandmiz', null, form, 'login'));
 }
 
-export function register({ el, navigate }) {
+export function register({ el, query, navigate }) {
   const f = {
     name: field('name', 'Ism', { autocomplete: 'name', required: true }),
-    email: field('email', 'Email', { type: 'email', autocomplete: 'email', required: true }),
+    email: field('email', 'Email', { type: 'email', autocomplete: 'username email', inputmode: 'email', required: true }),
     password: field('password', 'Parol (kamida 8 belgi)', { type: 'password', autocomplete: 'new-password', required: true, minlength: 8 }),
   };
-  const btn = h('button', { class: 'btn primary block', type: 'submit' }, 'Hisob yaratiş');
+  const btn = h('button', { class: 'btn primary block lg', type: 'submit' }, 'Davom etiş');
+  const done = async () => { await loadMe(); goNext(query, navigate); };
   const form = h('form', { class: 'stack', novalidate: true }, f.name.wrap, f.email.wrap, f.password.wrap, btn,
-    h('p', { class: 'small muted' }, 'Hisobingiz bormi? ', h('a', { href: '/login' }, 'Kiriş')));
+    orLine(), googleButton(done),
+    h('p', { class: 'small muted', style: { textAlign: 'center', margin: 0 } }, 'Davom etib, ', h('a', { href: '/privacy' }, 'maxfiylik siyosati'), 'ga rozilik bildirasiz.'));
   bindForm(form, f, btn, async (d) => {
-    await post('/api/auth/register', d);
-    const me = await loadMe();
-    if (me) navigate('/onboarding', { replace: true });
-    else mount(el, layout('Emailingizni tekşiring', null, h('div', { class: 'stack' }, h('div', { class: 'banner info' }, 'Agar bu email bilan hisob yaratiş mumkin bölsa, poçtangizga xat yuborildi. Keyin tizimga kiring.'), h('a', { class: 'btn primary', href: '/login' }, 'Kiriş'))));
+    const email = d.email.trim();
+    await post('/api/auth/register', { name: d.name.trim(), email, password: d.password });
+    codeStep({ el, email: email.toLowerCase(), purpose: 'register', query, navigate });
   });
-  mount(el, layout('Yangi hisob', 'iMedu’da öqişni boşlaş uçun hisob yarating.', form, 'register'));
+  mount(el, layout('Yangi hisob', 'Emailingizga 6 xonali kod yuboramiz.', form, 'register'));
 }
 
-export function forgot({ el }) {
-  const f = { email: field('email', 'Email', { type: 'email', autocomplete: 'email', required: true }) };
-  const btn = h('button', { class: 'btn primary block', type: 'submit' }, 'Havola yuboriş');
+export function forgot({ el, query, navigate }) {
+  const f = { email: field('email', 'Email', { type: 'email', autocomplete: 'username email', inputmode: 'email', required: true }) };
+  const btn = h('button', { class: 'btn primary block lg', type: 'submit' }, 'Kod yuboriş');
   const form = h('form', { class: 'stack', novalidate: true }, f.email.wrap, btn, h('a', { href: '/login', class: 'small' }, 'Kiriş sahifasiga qaytiş'));
   bindForm(form, f, btn, async (d) => {
-    await post('/api/auth/forgot-password', d);
-    mount(form, h('div', { class: 'banner ok' }, 'Agar bu email röyxatdan ötgan bölsa, parolni tiklaş havolasi yuborildi. Havola 1 soat amal qiladi.'), h('a', { href: '/login', class: 'btn' }, 'Kiriş'));
+    const email = d.email.trim().toLowerCase();
+    await post('/api/auth/forgot-password', { email });
+    codeStep({ el, email, purpose: 'reset', query, navigate });
   });
-  mount(el, layout('Parolni tiklaş', 'Hisobingiz emailini kiriting.', form));
+  mount(el, layout('Parolni tiklaş', 'Hisobingiz emailini kiriting, unga kod yuboramiz.', form));
 }
 
-export function reset({ el, query, navigate }) {
-  if (!query.token) { mount(el, layout('Havola yaroqsiz', 'Parolni tiklaş havolasi töliq emas.', h('a', { class: 'btn primary', href: '/forgot-password' }, 'Yangi havola söraş'))); return; }
-  const f = { password: field('password', 'Yangi parol (kamida 8 belgi)', { type: 'password', autocomplete: 'new-password', required: true }) };
-  const btn = h('button', { class: 'btn primary block', type: 'submit' }, 'Parolni saqlaş');
-  const form = h('form', { class: 'stack', novalidate: true }, f.password.wrap, btn);
-  bindForm(form, f, btn, async (d) => {
-    try { await post('/api/auth/reset-password', { token: query.token, ...d }); }
-    catch (err) {
-      if (['token_expired', 'validation_error'].includes(err.code) && err.fieldErrors?.token) {
-        mount(form, h('div', { class: 'banner danger' }, err.message), h('a', { class: 'btn primary', href: '/forgot-password' }, 'Yangi havola söraş'));
-        return;
-      }
-      throw err;
-    }
-    await loadMe();
-    toast('Parol yangilandi.');
-    navigate('/dashboard', { replace: true });
-  });
-  mount(el, layout('Yangi parol', null, form));
-}
+export function reset({ el, navigate }) { navigate('/forgot-password', { replace: true }); void el; }
 
 export async function verify({ el, query }) {
   const box = h('div', { class: 'stack' }, h('p', {}, 'Tekshirilmoqda…'));
@@ -150,4 +190,23 @@ export function onboarding({ el, navigate }) {
     btn);
   mount(el, layout('Dastlabki sozlaş', 'Öqiş rejangizni moslaymiz.', form));
   void icon;
+}
+
+export function privacy({ el }) {
+  const sec = (t, ...p) => h('section', { class: 'pv-sec' }, h('h2', {}, t), ...p.map((x) => h('p', {}, x)));
+  mount(el, h('main', { class: 'privacy', id: 'main' },
+    h('a', { class: 'pv-back', href: state.me ? '/settings' : '/register' }, icon('left', 'sm'), 'Orqaga'),
+    h('h1', {}, 'Maxfiylik siyosati'),
+    h('p', { class: 'muted' }, 'iMedu (app.imedu.uz) — tibbiyot talabalari uçun öquv ilovasi. Bu sahifa qaysi ma’lumotlar saqlanişi va ulardan qanday foydalanilişini tuşuntiradi.'),
+    sec('Qaysi ma’lumotlar saqlanadi',
+      'Hisob: ismingiz, email manzilingiz va parolingiz (parol ösha holida emas, qaytarib bölmaydigan şifrlangan körinişda saqlanadi). Google bilan kirsangiz, Google’dan faqat ismingiz va emailingiz olinadi.',
+      'Profil: yönalişingiz, universitet, kurs va ta’lim yönalişi — agar ularni özingiz kiritsangiz.',
+      'Öqiş ma’lumotlari: öqilgan bölimlar, test natijalari, saqlanganlar, eslatmalar, öqiş vaqti va Doktor AI bilan suhbatlar. Ular hisobingizga bog‘lanadi, şunda boşqa qurilmadan kirsangiz ham hammasi joyida turadi.'),
+    sec('Ma’lumotlar nima uçun kerak',
+      'Faqat ilova işlaşi uçun: hisobga kiriş, natijalaringizni körsatiş va qurilmalar orasida sinxronlaş. Ma’lumotlar sotilmaydi, reklama uçun işlatilmaydi va uçinçi tomonga berilmaydi.'),
+    sec('Qayerda saqlanadi',
+      'Ma’lumotlar Cloudflare serverlarida saqlanadi. Tasdiqlaş kodlari Resend xizmati orqali emailga yuboriladi. Doktor AI’ga yozgan savolingiz javob olish uçun Google Gemini’ga yuboriladi.'),
+    sec('Hisobni öçiriş',
+      'Sozlamalar → «Hisobni öçiriş» tugmasi orqali hisobingiz va undagi barça ma’lumotlar istalgan vaqtda butunlay öçiriladi.'),
+    h('p', { class: 'small muted' }, 'Oxirgi yangilaniş: 2026-yil 28-dekabr.')));
 }

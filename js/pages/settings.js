@@ -1,7 +1,7 @@
-import { h, icon, mount, toast } from '../ui.js?v=my4sce74';
-import { patch, post } from '../api.js?v=my4sce74';
-import { loadMe, logout, navigate } from '../main.js?v=my4sce74';
-import { READER_BGS, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=my4sce74';
+import { h, icon, mount, toast, confirmBox } from '../ui.js?v=a8402411';
+import { patch, post } from '../api.js?v=a8402411';
+import { loadMe, logout, navigate, state } from '../main.js?v=a8402411';
+import { READER_BGS, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=a8402411';
 
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
 const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : v === '1'; } catch { return d; } };
@@ -83,7 +83,8 @@ export function settings({ el, state }) {
       toggle('ds-n-review', true, 'Takrorlaş tavsiyasi', 'Takrorlaş haqida eslatiş.', 'refresh')),
     card('shield', 'Xavfsizlik', 'Hisobingiz xavfsizligi va kiriş boşqaruvi.',
       h('a', { class: 'link-row', href: '/forgot-password' }, icon('lock'), h('span', { class: 'grow' }, 'Parolni özgartiriş'), icon('right')),
-      h('button', { type: 'button', class: 'link-row danger', onclick: () => logout() }, icon('logout'), h('span', { class: 'grow', style: { textAlign: 'left' } }, 'Hisobdan çiqiş'), icon('right'))));
+      h('button', { type: 'button', class: 'link-row danger', onclick: () => logout() }, icon('logout'), h('span', { class: 'grow', style: { textAlign: 'left' } }, 'Hisobdan çiqiş'), icon('right')),
+      h('button', { type: 'button', class: 'link-row danger', onclick: () => deleteAccount() }, icon('trash'), h('span', { class: 'grow', style: { textAlign: 'left' } }, 'Hisobni öçiriş'), icon('right'))));
 
   mount(el,
     h('h1', { style: { margin: 0 } }, 'Profil va öqiş sozlamalari'),
@@ -92,4 +93,12 @@ export function settings({ el, state }) {
       h('div', { class: 'stack', style: { gap: '14px' } }, h('div', { class: 'row', role: 'tablist', style: { flexWrap: 'wrap', gap: '10px' } }, tabBtns), left),
       right));
   drawTab();
+}
+
+async function deleteAccount() {
+  if (!(await confirmBox('Hisobni öçiriş', 'Hisobingiz va undagi barça ma’lumotlar (natijalar, eslatmalar, suhbatlar) butunlay öçiriladi. Buni qaytarib bölmaydi.', 'Öçiriş', true))) return;
+  try { await post('/api/auth/delete'); } catch (e) { toast(e.message); return; }
+  state.me = null;
+  toast('Hisob öçirildi.');
+  navigate('/register', { replace: true });
 }

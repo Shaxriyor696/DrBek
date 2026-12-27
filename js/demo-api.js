@@ -3,8 +3,9 @@
 // tools/build-demo.mjs); the student's own state (progress, reading time, saved items,
 // notes, tests, chats) lives in localStorage. The AI goes through the AI Worker when
 // window.DS_AI_URL is set (see aiAnswer); otherwise only matching book passages are shown.
-import { ApiErr } from './api.js?v=my4sce74';
-import { normalizeSearchText as norm } from './search-text.js?v=my4sce74';
+import { ApiErr } from './api.js?v=a8402411';
+import { normalizeSearchText as norm } from './search-text.js?v=a8402411';
+import { mergeState } from './sync-merge.js?v=a8402411';
 
 const KEY = 'ds-demo-state-v1';
 const TZ_DEF = 'Asia/Tashkent';
@@ -22,7 +23,7 @@ const err = (status, message, extra) => new ApiErr(status, { message, ...extra }
 let S = null;
 function blank() {
   return {
-    v: 1, loggedIn: true,
+    v: 1,
     profile: { name: 'Mehmon', university: '', role: '', course: '', direction: '', studyLang: 'uz', dailyGoalMin: 30, timezone: TZ_DEF, readerFont: 18, readerLine: 1.7, onboarded: true },
     progress: {}, intervals: [], bookmarks: [], collections: [], notes: [], attempts: [], answers: {}, threads: [], messages: [],
   };
@@ -30,35 +31,72 @@ function blank() {
 function st() {
   if (S) return S;
   try { S = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { S = null; }
-  if (!S || S.v !== 1) { S = blank(); S.seedPending = true; }
+  if (!S || S.v !== 1) S = blank();
+  delete S.loggedIn;
+  S.gone ||= {};
   // old builds gave everyone course 2 / 'Davolaş işi' by default: clear those until the user picks a role
   const pf = S.profile; if (pf && pf.role === undefined) { pf.role = ''; if (String(pf.course) === '2' && pf.direction === 'Davolaş işi') { pf.course = ''; pf.direction = ''; } }
   return S;
 }
-function persist() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private mode: state lives for this tab only */ } }
+function persist() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private mode: state lives for this tab only */ } schedulePush(); }
+const forget = (...ids) => { const s = st(); const t = nowIso(); for (const id of ids) s.gone[id] = t; };
 
-// A small, clearly labelled sample history so the dashboards are not empty on first visit.
-async function seed() {
-  const s = st();
-  if (!s.seedPending) return;
-  delete s.seedPending;
-  s.sample = true;
-  const day = 864e5; const now = Date.now();
-  const mins = [18, 25, 0, 32, 14, 27, 9];
-  mins.forEach((m, i) => { if (!m) return; const end = now - (6 - i) * day - 3600e3 * 2; s.intervals.push([end - m * 60e3, end]); });
-  const t = new Date(now - day).toISOString();
-  s.progress.ch09 = { firstOpenedAt: t, updatedAt: t, completedAt: t, lastBlock: null, lastTab: 'simple', reviewFlag: false };
-  s.progress.ch10 = { firstOpenedAt: t, updatedAt: new Date(now - 3600e3).toISOString(), completedAt: null, lastBlock: null, lastTab: 'uzfull', reviewFlag: false };
-  const qs = await load('demo/data/sample-questions.json');
-  if (qs.length) {
-    const a = makeAttempt('topic', '03', 'practice', qs);
-    a.startedAt = new Date(now - day - 600e3).toISOString();
-    s.answers[a.id] = {};
-    qs.forEach((q, i) => { s.answers[a.id][q.id] = { optionId: i === 2 ? q.options.find((o) => o.id !== q.answerOptionId).id : q.answerOptionId, flagged: false, checkedAt: null }; });
-    submit(a);
-    a.submittedAt = new Date(now - day).toISOString();
+// ------------------------------------------------------------------ account (Worker /auth, /sync)
+// The session token lives in localStorage; the study state is pushed to the account a few
+// seconds after each change and pulled when the app opens, so every device sees the same data.
+const AUTH_KEY = 'imedu-auth';
+const auth = () => { try { return JSON.parse(localStorage.getItem(AUTH_KEY) || 'null'); } catch { return null; } };
+const authed = () => !!auth()?.token;
+async function remote(pathname, body, { keepalive = false } = {}) {
+  if (!AI_URLS.length) throw err(503, 'Hisoblar serveri ulanmagan.');
+  const a = auth();
+  const r = await aiFetch(pathname, { method: 'POST', keepalive, headers: { 'content-type': 'application/json', ...(a?.token ? { authorization: `Bearer ${a.token}` } : {}) }, body: JSON.stringify(body || {}) }, 3);
+  const d = await r.json().catch(() => ({}));
+  if (!r.ok) {
+    if (r.status === 401 && a?.token && !/^\/auth\/(login|register|verify|google|forgot|reset|resend)$/.test(pathname)) { signOutLocal(); window.dispatchEvent(new CustomEvent('ds:unauth')); }
+    throw err(r.status, d.message || 'Xato yuz berdi.', { code: d.code, fieldErrors: d.fieldErrors, wait: d.wait });
   }
+  return d;
+}
+function signOutLocal() { localStorage.removeItem(AUTH_KEY); S = blank(); try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* */ } }
+let pushTimer = null, pushing = null, lastPull = 0;
+function schedulePush(ms = 3000) { if (!authed()) return; clearTimeout(pushTimer); pushTimer = setTimeout(() => { pushNow().catch(() => {}); }, ms); }
+async function pushNow() {
+  clearTimeout(pushTimer);
+  if (!authed() || !S) return;
+  await pushing;
+  pushing = remote('/sync/push', { data: S }).catch((e) => { if (e.status !== 401) schedulePush(30000); }).finally(() => { pushing = null; });
+  return pushing;
+}
+async function pullNow() {
+  if (!authed()) return false;
+  const d = await remote('/sync/pull');
+  lastPull = Date.now();
+  if (!d.data) return false;
+  const before = JSON.stringify(S);
+  S = mergeState(st(), d.data);
+  if (JSON.stringify(S) === before) return false;
+  try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* */ }
+  return true;
+}
+async function signIn(out) {
+  const s = st();
+  // this phone held someone else's data: start clean before loading this account
+  if (s.owner && s.owner !== out.user.id) S = blank();
+  localStorage.setItem(AUTH_KEY, JSON.stringify({ token: out.token, user: out.user }));
+  let had = false;
+  try { had = await pullNow(); } catch { /* offline: keep local, push later */ }
+  const t = st();
+  t.owner = out.user.id;
+  if (!had && (!t.profile.role || t.profile.name === 'Mehmon')) { t.profile.onboarded = false; t.profile.name = out.user.name || (t.profile.name === 'Mehmon' ? '' : t.profile.name); }
   persist();
+  return { ok: true, user: out.user, isNew: !!out.isNew };
+}
+if (typeof document !== 'undefined') {
+  document.addEventListener('visibilitychange', () => {
+    if (document.visibilityState === 'hidden') { if (pushTimer) pushNow().catch(() => {}); }
+    else if (authed() && Date.now() - lastPull > 60000) pullNow().then((ch) => ch && window.dispatchEvent(new CustomEvent('ds:synced'))).catch(() => {});
+  });
 }
 
 // ------------------------------------------------------------------ helpers
@@ -227,10 +265,11 @@ async function search(q, { type, topic, page = 1, limit = 20 } = {}) {
 // ------------------------------------------------------------------ outputs
 const me = async () => {
   const s = st();
-  if (!s.loggedIn) return { user: null };
+  const a = auth();
+  if (!a?.token) return { user: null };
   const last = Object.entries(s.progress).sort((a, b) => (a[1].updatedAt < b[1].updatedAt ? 1 : -1))[0];
   return {
-    user: { id: 'demo', email: 'mehmon@drstudy.demo', roles: ['student'], emailVerified: true, profile: { ...s.profile } },
+    user: { id: a.user.id, email: a.user.email, roles: ['student'], emailVerified: true, google: !!a.user.google, profile: { ...s.profile } },
     lastPosition: last ? { lesson_id: last[0], last_block: last[1].lastBlock, last_tab: last[1].lastTab, updated_at: last[1].updatedAt } : null,
   };
 };
@@ -244,14 +283,24 @@ const bmOut = (b) => { const { deletedAt: _d, ...rest } = b; return rest; };
 // ------------------------------------------------------------------ router
 const routes = [];
 const on = (method, pattern, fn) => routes.push({ method, re: new RegExp(`^${pattern.replace(/:(\w+)/g, '(?<$1>[^/]+)')}$`), fn });
-const needUser = () => { if (!st().loggedIn) { window.dispatchEvent(new CustomEvent('ds:unauth')); throw err(401, 'Avval tizimga kiring.'); } };
+const needUser = () => { if (!authed()) { window.dispatchEvent(new CustomEvent('ds:unauth')); throw err(401, 'Avval tizimga kiring.'); } };
 
 on('GET', '/api/health', () => ({ ok: true }));
 on('GET', '/api/me', me);
-on('POST', '/api/auth/login', () => { st().loggedIn = true; return { ok: true }; });
-on('POST', '/api/auth/register', ({ body }) => { const s = st(); s.loggedIn = true; if (body?.name) s.profile.name = String(body.name).slice(0, 80); return { ok: true, user: { emailVerified: true } }; });
-on('POST', '/api/auth/logout', () => { st().loggedIn = false; return { ok: true }; });
-for (const p of ['forgot-password', 'reset-password', 'resend-verification', 'verify-email']) on('POST', `/api/auth/${p}`, () => ({ ok: true, message: 'Web körinişda email yuborilmaydi.' }));
+on('POST', '/api/auth/login', async ({ body }) => signIn(await remote('/auth/login', { email: body.email, password: body.password })));
+on('POST', '/api/auth/register', ({ body }) => remote('/auth/register', { name: body.name, email: body.email, password: body.password }));
+on('POST', '/api/auth/verify-code', async ({ body }) => signIn(await remote('/auth/verify', { email: body.email, code: body.code })));
+on('POST', '/api/auth/google', async ({ body }) => signIn(await remote('/auth/google', { credential: body.credential })));
+on('POST', '/api/auth/forgot-password', ({ body }) => remote('/auth/forgot', { email: body.email }));
+on('POST', '/api/auth/reset-password', async ({ body }) => signIn(await remote('/auth/reset', { email: body.email, code: body.code, password: body.password })));
+on('POST', '/api/auth/resend', ({ body }) => remote('/auth/resend', { email: body.email, purpose: body.purpose }));
+on('POST', '/api/auth/delete', async () => { await remote('/auth/delete'); signOutLocal(); return { ok: true }; });
+on('POST', '/api/auth/logout', async () => {
+  await pushNow().catch(() => {});
+  await remote('/auth/logout').catch(() => {});
+  signOutLocal();
+  return { ok: true };
+});
 
 on('PATCH', '/api/profile', ({ body }) => {
   needUser();
@@ -260,6 +309,7 @@ on('PATCH', '/api/profile', ({ body }) => {
   if (Object.keys(fe).length) throw err(422, 'Maydonlarni tekşiring.', { fieldErrors: fe });
   for (const k of ['name', 'role', 'university', 'course', 'direction', 'studyLang', 'dailyGoalMin', 'timezone', 'readerFont', 'readerLine']) if (body[k] !== undefined) p[k] = body[k];
   if (body.completeOnboarding) p.onboarded = true;
+  p.updatedAt = nowIso();
   return { profile: { ...p } };
 });
 on('POST', '/api/demo/reset', () => { S = blank(); persist(); return { ok: true }; });
@@ -366,15 +416,15 @@ on('POST', '/api/bookmarks', ({ body }) => {
   if (!body.targetType || !body.targetId) throw err(422, 'Saqlaş uçun manba kerak.');
   const s = st();
   const ex = s.bookmarks.find((b) => b.targetType === body.targetType && b.targetId === body.targetId);
-  if (ex) { const was = !ex.deletedAt; Object.assign(ex, { deletedAt: null, title: body.title || ex.title, snippet: body.snippet || ex.snippet, meta: body.meta || ex.meta, collectionId: body.collectionId || ex.collectionId }); return { bookmark: bmOut(ex), existed: was }; }
+  if (ex) { const was = !ex.deletedAt; Object.assign(ex, { deletedAt: null, updatedAt: nowIso(), title: body.title || ex.title, snippet: body.snippet || ex.snippet, meta: body.meta || ex.meta, collectionId: body.collectionId || ex.collectionId }); return { bookmark: bmOut(ex), existed: was }; }
   const b = { id: rid('bm'), targetType: body.targetType, targetId: String(body.targetId), title: body.title || null, snippet: body.snippet || null, meta: body.meta || {}, collectionId: body.collectionId || null, createdAt: nowIso(), deletedAt: null };
   s.bookmarks.push(b);
   return { bookmark: bmOut(b) };
 });
 const ownBm = (id) => { const b = st().bookmarks.find((x) => x.id === id); if (!b) throw err(404, 'Saqlangan element topilmadi.'); return b; };
-on('DELETE', '/api/bookmarks/:id', ({ params }) => { needUser(); ownBm(params.id).deletedAt = nowIso(); return { ok: true, undo: `/api/bookmarks/${params.id}/restore` }; });
-on('POST', '/api/bookmarks/:id/restore', ({ params }) => { needUser(); ownBm(params.id).deletedAt = null; return { ok: true }; });
-on('PATCH', '/api/bookmarks/:id', ({ params, body }) => { needUser(); ownBm(params.id).collectionId = body.collectionId || null; return { ok: true }; });
+on('DELETE', '/api/bookmarks/:id', ({ params }) => { needUser(); Object.assign(ownBm(params.id), { deletedAt: nowIso(), updatedAt: nowIso() }); return { ok: true, undo: `/api/bookmarks/${params.id}/restore` }; });
+on('POST', '/api/bookmarks/:id/restore', ({ params }) => { needUser(); Object.assign(ownBm(params.id), { deletedAt: null, updatedAt: nowIso() }); return { ok: true }; });
+on('PATCH', '/api/bookmarks/:id', ({ params, body }) => { needUser(); Object.assign(ownBm(params.id), { collectionId: body.collectionId || null, updatedAt: nowIso() }); return { ok: true }; });
 on('POST', '/api/collections', ({ body }) => {
   needUser();
   const name = String(body.name || '').trim().slice(0, 60);
@@ -384,8 +434,8 @@ on('POST', '/api/collections', ({ body }) => {
 on('PATCH', '/api/collections/:id', ({ params, body }) => { needUser(); const c = st().collections.find((x) => x.id === params.id); if (!c) throw err(404, 'Papka topilmadi.'); c.name = String(body.name || c.name).slice(0, 60); return { ok: true }; });
 on('DELETE', '/api/collections/:id', ({ params }) => {
   needUser(); const s = st();
-  s.collections = s.collections.filter((c) => c.id !== params.id);
-  for (const b of s.bookmarks) if (b.collectionId === params.id) b.collectionId = null;
+  s.collections = s.collections.filter((c) => c.id !== params.id); forget(params.id);
+  for (const b of s.bookmarks) if (b.collectionId === params.id) { b.collectionId = null; b.updatedAt = nowIso(); }
   return { ok: true };
 });
 
@@ -414,7 +464,7 @@ on('PATCH', '/api/notes/:id', async ({ params, body }) => {
   n.updatedAt = nowIso();
   return { note: await noteOut(n) };
 });
-on('DELETE', '/api/notes/:id', ({ params }) => { needUser(); ownNote(params.id); st().notes = st().notes.filter((x) => x.id !== params.id); return { ok: true }; });
+on('DELETE', '/api/notes/:id', ({ params }) => { needUser(); ownNote(params.id); st().notes = st().notes.filter((x) => x.id !== params.id); forget(params.id); return { ok: true }; });
 
 // quizzes
 on('GET', '/api/quiz/bank', async ({ query }) => ({ available: (await pool(query.get('scopeType') === 'lesson' ? { lessonId: query.get('scopeId') } : { topicId: query.get('scopeId') })).length }));
@@ -573,8 +623,8 @@ on('POST', '/api/chat/threads', async ({ body }) => {
 });
 const ownThread = (id) => { const t = st().threads.find((x) => x.id === id); if (!t) throw err(404, 'Suhbat topilmadi.'); return t; };
 on('GET', '/api/chat/threads/:id', async ({ params }) => { needUser(); const t = ownThread(params.id); return { thread: await threadOut(t), messages: st().messages.filter((m) => m.threadId === t.id) }; });
-on('POST', '/api/chat/threads/delete', ({ body }) => { needUser(); const ids = new Set(Array.isArray(body?.ids) ? body.ids : []); if (!ids.size) throw err(422, 'Kamida bitta suhbat tanlang.'); const s = st(); const n = s.threads.length; s.threads = s.threads.filter((t) => !ids.has(t.id)); s.messages = s.messages.filter((m) => !ids.has(m.threadId)); return { ok: true, deleted: n - s.threads.length }; });
-on('DELETE', '/api/chat/threads/:id', ({ params }) => { needUser(); ownThread(params.id); const s = st(); s.threads = s.threads.filter((t) => t.id !== params.id); s.messages = s.messages.filter((m) => m.threadId !== params.id); return { ok: true }; });
+on('POST', '/api/chat/threads/delete', ({ body }) => { needUser(); const ids = new Set(Array.isArray(body?.ids) ? body.ids : []); if (!ids.size) throw err(422, 'Kamida bitta suhbat tanlang.'); const s = st(); const n = s.threads.length; s.threads = s.threads.filter((t) => !ids.has(t.id)); forget(...ids); s.messages = s.messages.filter((m) => !ids.has(m.threadId)); return { ok: true, deleted: n - s.threads.length }; });
+on('DELETE', '/api/chat/threads/:id', ({ params }) => { needUser(); ownThread(params.id); const s = st(); s.threads = s.threads.filter((t) => t.id !== params.id); forget(params.id); s.messages = s.messages.filter((m) => m.threadId !== params.id); return { ok: true }; });
 
 // same quick actions as the server (server/ai.js), incl. "explain" sent by the selection bar
 const ACTIONS = {
@@ -661,7 +711,11 @@ async function aiAnswer({ t, s, ctx, question, body, sources, full, umid, onEven
 
 // ------------------------------------------------------------------ entry points used by api.js
 let ready = null;
-async function boot() { ready ||= seed(); return ready; }
+async function boot() {
+  // first open of the app: pick up what this account saved on other devices (the page re-renders on change)
+  ready ||= Promise.resolve().then(() => { if (authed()) pullNow().then((ch) => ch && window.dispatchEvent(new CustomEvent('ds:synced'))).catch(() => {}); });
+  return ready;
+}
 
 export async function demoApi(path, { method = 'GET', body } = {}) {
   await boot();
