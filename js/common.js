@@ -139,23 +139,31 @@ function pickField(id, label, { value = '', placeholder, list, check }) {
   const input = h('input', { id, value, placeholder, autocomplete: 'off', autocapitalize: 'sentences', spellcheck: 'false', maxlength: 120, 'aria-autocomplete': 'list', 'aria-controls': `${id}-sug` });
   const sug = h('ul', { class: 'pk-sug', id: `${id}-sug`, role: 'listbox', hidden: true });
   const err = h('div', { class: 'pk-err', role: 'alert', hidden: true });
+  let inList = false; // finger/mouse is on the list (scrolling it): don't close or check yet
+  const close = () => { sug.hidden = true; inList = false; document.removeEventListener('pointerdown', outside, true); };
+  const outside = (e) => { if (!wrap.contains(e.target)) { close(); if (input.value.trim()) run(); } };
   const show = () => {
     const items = list(input.value);
-    sug.replaceChildren(...items.map((t) => h('li', { role: 'option', onpointerdown: (e) => { e.preventDefault(); input.value = t; sug.hidden = true; run(); } }, t)));
-    sug.hidden = !items.length || document.activeElement !== input;
+    sug.replaceChildren(...items.map((t) => h('li', { role: 'option', onclick: () => { input.value = t; close(); run(); } }, t)));
+    if (!items.length) { close(); return; }
+    sug.hidden = false; document.addEventListener('pointerdown', outside, true);
   };
   const run = () => { const r = check(input.value); err.hidden = r.ok; err.textContent = r.ok ? '' : r.error; input.setAttribute('aria-invalid', String(!r.ok)); if (r.ok) input.value = r.value; return r; };
+  sug.addEventListener('pointerdown', () => { inList = true; });
   input.addEventListener('focus', show);
   input.addEventListener('input', () => { err.hidden = true; input.removeAttribute('aria-invalid'); show(); });
-  input.addEventListener('blur', () => { setTimeout(() => { sug.hidden = true; }, 120); if (input.value.trim()) run(); });
-  const el = h('div', { class: 'field pk' }, h('label', { for: id }, label), h('div', { class: 'pk-wrap' }, input, sug), err);
+  input.addEventListener('blur', () => { setTimeout(() => { if (inList || !sug.hidden) return; if (input.value.trim()) run(); }, 0); });
+  input.addEventListener('keydown', (e) => { if (e.key === 'Escape' || e.key === 'Enter') { close(); if (e.key === 'Enter' && sug.children.length && !input.value.trim()) e.preventDefault(); } });
+  const wrap = h('div', { class: 'pk-wrap' }, input, sug);
+  const el = h('div', { class: 'field pk' }, h('label', { for: id }, label), wrap, err);
   return { el, input, run };
 }
 export function roleFields(p) {
   let role = p.role || '';
-  const uni = pickField('pf-uni', 'Universitet', { value: p.university || '', placeholder: 'Masalan: Toshkent tibbiyot akademiyasi', list: (t) => suggest(UNIVERSITIES, t), check: checkUniversity });
-  const course = pickField('pf-course', 'Kurs', { value: courseText(p.course), placeholder: 'Masalan: 2-kurs', list: (t) => COURSE_HINTS.filter((c) => !t.trim() || norm(c).includes(norm(t))), check: checkCourse });
-  const dir = pickField('pf-dir', 'Ta’lim yönalişi', { value: p.direction || '', placeholder: 'Masalan: Davolaş işi', list: (t) => suggest(DIRECTIONS, t), check: checkDirection });
+  const ok = (fn, v) => (v && fn(String(v)).ok ? fn(String(v)).value : '');
+  const uni = pickField('pf-uni', 'Universitet', { value: ok(checkUniversity, p.university), placeholder: 'Masalan: Toshkent tibbiyot akademiyasi', list: (t) => suggest(UNIVERSITIES, t), check: checkUniversity });
+  const course = pickField('pf-course', 'Kurs', { value: ok(checkCourse, p.course), placeholder: 'Masalan: 2-kurs', list: (t) => COURSE_HINTS.filter((c) => !t.trim() || norm(c).includes(norm(t))), check: checkCourse });
+  const dir = pickField('pf-dir', 'Ta’lim yönalişi', { value: ok(checkDirection, p.direction), placeholder: 'Masalan: Davolaş işi', list: (t) => suggest(DIRECTIONS, t), check: checkDirection });
   const student = h('div', { class: 'pf-student', hidden: role !== 'student' }, uni.el, course.el, dir.el);
   const roleErr = h('div', { class: 'pk-err', role: 'alert', hidden: true }, 'Birini tanlang.');
   const btns = ROLES.map(([v, l]) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(v === role), onclick: () => {
