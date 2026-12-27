@@ -1,6 +1,7 @@
 import { h, icon, mount, toast } from '../ui.js';
 import { post, patch } from '../api.js';
 import { loadMe, state } from '../main.js';
+import { roleFields } from '../common.js';
 
 function layout(title, sub, form, which) {
   return h('div', { class: 'auth' },
@@ -129,9 +130,7 @@ export async function verify({ el, query }) {
 export function onboarding({ el, navigate }) {
   const p = state.me.profile;
   const name = h('input', { id: 'o-name', value: p.name || '', required: true, autocomplete: 'name' });
-  const uni = h('input', { id: 'o-uni', value: p.university || '', placeholder: 'Ixtiyoriy' });
-  const course = h('select', { id: 'o-course', required: true }, h('option', { value: '' }, 'Tanlang'), [1, 2, 3, 4, 5, 6, 7].map((c) => h('option', { value: c, selected: p.course === c }, `${c}-kurs`)));
-  const dir = h('input', { id: 'o-dir', value: p.direction || '', placeholder: 'Masalan: davolaş işi' });
+  const who = roleFields(p);
   const lang = h('select', { id: 'o-lang' }, [['uz', 'Özbekça'], ['ru', 'Rusça'], ['en', 'Inglizça']].map(([v, l]) => h('option', { value: v, selected: p.studyLang === v }, l)));
   let goal = p.dailyGoalMin || 30;
   const goalBtns = [15, 30, 45].map((g) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(g === goal), onclick: () => { goal = g; goalBtns.forEach((b, i) => b.setAttribute('aria-pressed', String([15, 30, 45][i] === g))); } }, `${g} daqiqa`));
@@ -142,14 +141,13 @@ export function onboarding({ el, navigate }) {
   const form = h('form', { class: 'stack', novalidate: true, onsubmit: async (e) => {
     e.preventDefault(); err.classList.add('hidden'); btn.disabled = true;
     try {
-      await patch('/api/profile', { name: name.value, university: uni.value || undefined, course: course.value ? Number(course.value) : undefined, direction: dir.value || undefined, studyLang: lang.value, dailyGoalMin: goal, timezone: tz.value, completeOnboarding: true });
+      await patch('/api/profile', { name: name.value, ...who.value(), studyLang: lang.value, dailyGoalMin: goal, timezone: tz.value, completeOnboarding: true });
       await loadMe();
       navigate('/dashboard', { replace: true });
     } catch (ex) { err.textContent = ex.fieldErrors ? Object.values(ex.fieldErrors).join(' ') : ex.message; err.classList.remove('hidden'); }
     finally { btn.disabled = false; }
   } }, err,
-    fld('o-name', 'Ism', name), fld('o-uni', 'Universitet', uni),
-    h('div', { class: 'grid g2' }, fld('o-course', 'Kurs', course), fld('o-dir', 'Yönaliş', dir)),
+    fld('o-name', 'Ism', name), who.el,
     fld('o-lang', 'Qöşimça öqiş tili', lang),
     h('div', { class: 'field' }, h('span', { style: { fontWeight: 700, fontSize: '14px' } }, 'Kunlik maqsad'), h('div', { class: 'row', role: 'group', 'aria-label': 'Kunlik maqsad' }, goalBtns)),
     fld('o-tz', 'Vaqt zonasi', tz), btn,

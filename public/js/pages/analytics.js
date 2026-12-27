@@ -190,18 +190,17 @@ export async function analytics({ el, query }) {
           })),
           h('p', { class: 'xs muted', style: { margin: '10px 0 0' } }, shownTopics.length ? `${shownTopics.length} ta mavzuda faollik bor.` : 'Hali faollik yöq — dars öqing yoki test yeçing.')),
 
-        h('section', { class: 'card an2-review' },
-          h('a', { class: 'rv-bot-link', href: '/assistant', title: 'Doktor AI ni oçiş', 'aria-label': 'Doktor AI ni oçiş' }, h('img', { class: 'rv-bot', src: '/assets/ai-mascot.webp', alt: '', width: 120, height: 120 })),
-          h('div', { class: 'rv-body' },
-            rq.items.length
-              ? [h('h3', {}, 'Takrorlaş tavsiyasi'),
-                rq.items.slice(0, 3).map((it) => h('div', { class: 'rv-item' },
-                  h('div', {}, h('b', {}, it.title), h('div', { class: 'small muted' }, it.reason === 'low_score' ? ['Oxirgi test: ', h('span', { class: `score ${scoreCls(it.percent)}` }, `${it.percent}%`)] : 'Siz takrorlaş uçun belgilagansiz')),
-                  h('a', { class: 'btn primary small', href: `/topics/${it.topicId}/sections/${it.lessonId}` }, icon('refresh', 'sm'), 'Takrorlaş')))]
-              : [h('h3', {}, 'Hozirça takrorlaş şart emas'),
-                h('p', { class: 'small muted', style: { margin: '0 0 10px' } }, 'Darsda bayroqça bilan belgilagan yoki testda 70% dan past natija olgan bölimlaringiz şu yerda çiqadi.'),
-                h('a', { class: 'btn primary', href: '/practice' }, icon('test', 'sm'), 'Test yeçib köriş')],
-            h('p', { class: 'xs muted', style: { margin: '10px 0 0' } }, rq.rule)))));
+        h('section', { class: 'card rq-card' },
+          h('div', { class: 'rq-head' },
+            h('a', { class: 'rq-bot', href: '/assistant', title: 'Doktor AI ni oçiş', 'aria-label': 'Doktor AI ni oçiş' }, h('img', { src: '/assets/ai-mascot.webp', alt: '', width: 48, height: 48 })),
+            h('div', {}, h('h3', {}, rq.items.length ? 'Takrorlaş tavsiyasi' : 'Hozirça takrorlaş şart emas'),
+              h('p', {}, rq.items.length ? 'Şu bölimlarni yana bir köring' : 'Past natijali bölimlar şu yerda çiqadi'))),
+          rq.items.length
+            ? h('div', { class: 'rq-list' }, rq.items.slice(0, 3).map((it) => h('a', { class: 'rq-item', href: `/topics/${it.topicId}/sections/${it.lessonId}` },
+                h('div', { class: 'rq-tx' }, h('b', {}, it.title),
+                  h('span', {}, it.reason === 'low_score' ? ['Oxirgi test ', h('i', { class: `score ${scoreCls(it.percent)}` }, `${it.percent}%`)] : 'Siz belgilagansiz')),
+                h('span', { class: 'rq-go' }, icon('refresh', 'sm'), 'Takrorlaş'))))
+            : h('a', { class: 'btn primary rq-btn', href: '/practice' }, icon('test', 'sm'), 'Test yeçib köriş'))));
   }
 
   mount(el,

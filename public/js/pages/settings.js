@@ -1,9 +1,8 @@
 import { h, icon, mount, toast } from '../ui.js';
 import { patch, post } from '../api.js';
 import { loadMe, logout, navigate } from '../main.js';
-import { READER_BGS, getReaderBg, readerBgSwatches } from '../common.js';
+import { READER_BGS, getReaderBg, readerBgSwatches, roleFields } from '../common.js';
 
-const DIRS = ['Davolaş işi', 'Pediatriya', 'Stomatologiya', 'Tibbiy profilaktika', 'Farmatsiya', 'Hamşiralik işi', 'Boşqa'];
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
 const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : v === '1'; } catch { return d; } };
 const lsSet = (k, v) => { try { localStorage.setItem(k, v ? '1' : '0'); } catch { /* */ } };
@@ -16,17 +15,14 @@ export function settings({ el, state }) {
   // ---------- left: profile form
   const name = h('input', { id: 's-name', value: p.name || '', autocomplete: 'name', required: true });
   const email = h('input', { id: 's-email', value: state.me.email, readonly: true, title: 'Email hozirça özgartirilmaydi' });
-  const uni = h('input', { id: 's-uni', value: p.university || '', placeholder: 'Universitetingizni kiriting' });
-  const course = h('select', { id: 's-course' }, [1, 2, 3, 4, 5, 6, 7].map((c) => h('option', { value: c, selected: p.course === c }, `${c}-kurs`)));
-  const dirOpts = [...new Set([...(p.direction ? [p.direction] : []), ...DIRS])];
-  const dir = h('select', { id: 's-dir' }, dirOpts.map((d) => h('option', { value: d, selected: p.direction === d }, d)));
+  const who = roleFields(p, { fieldRow: (id, label, input) => h('div', { class: 'form-row' }, h('label', { for: id }, h('span', {}, label)), input) });
   let lang = p.studyLang || 'uz';
   const langBtns = [['uz', 'Özbekça'], ['ru', 'Русский'], ['en', 'English']].map(([v, l]) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(v === lang), style: { flex: 1, justifyContent: 'center' }, onclick: () => { lang = v; langBtns.forEach((b, i) => b.setAttribute('aria-pressed', String(['uz', 'ru', 'en'][i] === v))); } }, l));
   const row = (ic, label, id, input, req) => h('div', { class: 'form-row' }, h('label', { for: id }, icon(ic), h('span', {}, label, req ? h('span', { style: { color: 'var(--danger)' } }, ' *') : null)), input);
   const profileForm = h('form', { class: 'stack', style: { gap: '4px' }, novalidate: true, onsubmit: async (e) => {
     e.preventDefault();
     if (name.value.trim().length < 2) { toast('Ismingizni kiriting.'); name.focus(); return; }
-    await save({ name: name.value.trim(), university: uni.value.trim() || undefined, course: Number(course.value), direction: dir.value, studyLang: lang }, 'Profil saqlandi.');
+    await save({ name: name.value.trim(), ...who.value(), studyLang: lang }, 'Profil saqlandi.');
   } },
     h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Profil ma’lumotlari'), h('p', { class: 'muted', style: { margin: '0 0 10px' } }, 'Hisobingiz haqidagi asosiy ma’lumotlar.'),
     h('div', { class: 'row', style: { justifyContent: 'center', margin: '6px 0 14px', gap: '20px' } },
@@ -34,9 +30,7 @@ export function settings({ el, state }) {
       h('span', { class: 'xs muted', style: { maxWidth: '200px' } }, 'Profil rasmi ismingizning boş harfidan yasaladi.')),
     row('user', 'Ism', 's-name', name, true),
     row('mail', 'Email', 's-email', email, true),
-    row('cap', 'Universitet', 's-uni', uni),
-    row('layers', 'Kurs', 's-course', course, true),
-    row('steth', 'Yönaliş', 's-dir', dir, true),
+    who.el,
     h('div', { class: 'form-row' }, h('span', { class: 'l' }, icon('globe'), h('span', {}, 'Öqiş tili', h('span', { style: { color: 'var(--danger)' } }, ' *'))), h('div', { class: 'row', role: 'group', 'aria-label': 'Öqiş tili', style: { flexWrap: 'nowrap', gap: '8px' } }, langBtns)),
     h('p', { class: 'xs muted', style: { margin: '4px 0 0' } }, 'Interfeys hozirça özbekça (lotin). Tanlangan til AI javoblari va qöşimça materiallar uçun saqlanadi.'),
     h('div', { class: 'grid g2', style: { marginTop: '14px', paddingTop: '14px', borderTop: '1px solid var(--border)' } },

@@ -2,6 +2,7 @@
 import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js';
 import { get, post } from './api.js';
 import { mascot } from './mascot.js';
+import { profileSub } from './common.js';
 import { initProtection } from './protect.js';
 
 initProtection();
@@ -121,7 +122,7 @@ function shell(route) {
     h('div', { class: 'side-foot stack' },
       me?.roles?.some((r) => ['admin', 'editor', 'reviewer'].includes(r)) ? h('nav', { class: 'nav' }, h('a', { href: '/admin', 'aria-current': path.startsWith('/admin') ? 'page' : null, title: 'Kontent boşqaruvi' }, icon('shield'), h('span', {}, 'Kontent boşqaruvi'))) : null,
       h('a', { class: 'profile-chip', href: '/settings', title: 'Profil va sozlamalar' }, h('span', { class: 'avatar' }, initials),
-        h('span', { class: 'pc-text grow' }, h('b', { style: { display: 'block' } }, me?.profile?.name || 'Profil'), h('span', { class: 'xs muted' }, me?.profile?.course ? `${me.profile.course}-kurs` : 'Sozlamalar')),
+        h('span', { class: 'pc-text grow' }, h('b', { style: { display: 'block' } }, me?.profile?.name || 'Profil'), h('span', { class: 'xs muted' }, profileSub(me?.profile) || 'Sozlamalar')),
         h('span', { class: 'pc-text' }, icon('right', 'sm')))));
   const searchInput = h('input', { type: 'search', name: 'q', placeholder: 'Mavzu yoki bölim qidiriş', 'aria-label': 'Qidiruv', value: route.fn === 'search' ? new URLSearchParams(loc.search).get('q') || '' : '' });
   const topbar = h('header', { class: 'topbar' },

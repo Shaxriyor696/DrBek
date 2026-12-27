@@ -23,7 +23,7 @@ let S = null;
 function blank() {
   return {
     v: 1, loggedIn: true,
-    profile: { name: 'Mehmon', university: '', course: 2, direction: 'Davolaş işi', studyLang: 'uz', dailyGoalMin: 30, timezone: TZ_DEF, readerFont: 18, readerLine: 1.7, onboarded: true },
+    profile: { name: 'Mehmon', university: '', role: '', course: '', direction: '', studyLang: 'uz', dailyGoalMin: 30, timezone: TZ_DEF, readerFont: 18, readerLine: 1.7, onboarded: true },
     progress: {}, intervals: [], bookmarks: [], collections: [], notes: [], attempts: [], answers: {}, threads: [], messages: [],
   };
 }
@@ -31,6 +31,8 @@ function st() {
   if (S) return S;
   try { S = JSON.parse(localStorage.getItem(KEY) || 'null'); } catch { S = null; }
   if (!S || S.v !== 1) { S = blank(); S.seedPending = true; }
+  // old builds gave everyone course 2 / 'Davolaş işi' by default: clear those until the user picks a role
+  const pf = S.profile; if (pf && pf.role === undefined) { pf.role = ''; if (String(pf.course) === '2' && pf.direction === 'Davolaş işi') { pf.course = ''; pf.direction = ''; } }
   return S;
 }
 function persist() { try { localStorage.setItem(KEY, JSON.stringify(S)); } catch { /* private mode: state lives for this tab only */ } }
@@ -256,7 +258,7 @@ on('PATCH', '/api/profile', ({ body }) => {
   const p = st().profile; const fe = {};
   if (body.name !== undefined && String(body.name).trim().length < 2) fe.name = 'Ismingizni kiriting.';
   if (Object.keys(fe).length) throw err(422, 'Maydonlarni tekşiring.', { fieldErrors: fe });
-  for (const k of ['name', 'university', 'course', 'direction', 'studyLang', 'dailyGoalMin', 'timezone', 'readerFont', 'readerLine']) if (body[k] !== undefined) p[k] = body[k];
+  for (const k of ['name', 'role', 'university', 'course', 'direction', 'studyLang', 'dailyGoalMin', 'timezone', 'readerFont', 'readerLine']) if (body[k] !== undefined) p[k] = body[k];
   if (body.completeOnboarding) p.onboarded = true;
   return { profile: { ...p } };
 });
