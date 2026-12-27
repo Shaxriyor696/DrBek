@@ -1882,3 +1882,21 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 .pk-err { color: var(--danger); font-size: 13px; line-height: 1.4; margin-top: 2px; }
 .pk-err[hidden] { display: none; }
 .pf-q { font-size: 15px; }
+/* settings right column: compact cards */
+.set-card { padding: 16px 18px !important; gap: 10px !important; }
+.set-card h3 { font-size: 16.5px; gap: 10px; }
+.set-card h3 svg.i { width: 22px; height: 22px; }
+.set-card h3 + p, .set-card .small.muted { margin-left: 32px !important; font-size: 13px; }
+.goal-opts { display: flex; gap: 8px; }
+.goal-opts button { flex: 1; flex-direction: row; justify-content: center; padding: 0 10px; min-height: 40px; border-radius: 12px; font-size: 14.5px; font-weight: 700; border: 1.5px solid var(--border); background: #fff; }
+.goal-opts button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+.set-card select { min-height: 42px !important; font-size: 14.5px; }
+.set-card .link-row { padding: 10px 14px; font-size: 14.5px; font-weight: 700; border-radius: 12px; }
+.set-card .link-row svg.i { width: 18px; height: 18px; }
+.set-card .switch { transform: scale(.85); transform-origin: right center; }
+.set-card .row b { font-size: 14.5px; }
+.set-card .row .small.muted { margin-left: 0 !important; }
+/* auth phone header: straight bottom edge, text never cut */
+@media (max-width: 900px) {
+  .auth-m-head { border-radius: 0 !important; }
+}

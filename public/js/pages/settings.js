@@ -68,7 +68,7 @@ export function settings({ el, state }) {
 
   // ---------- right column
   let goal = p.dailyGoalMin || 30;
-  const goalBtns = [15, 30, 45].map((g) => h('button', { type: 'button', 'aria-pressed': String(g === goal), onclick: async () => { if (await save({ dailyGoalMin: g }, `Kunlik maqsad: ${g} daqiqa.`)) { goal = g; goalBtns.forEach((b, i) => b.setAttribute('aria-pressed', String([15, 30, 45][i] === g))); } } }, h('span', { style: { color: 'var(--primary)' } }, icon('clock')), `${g} min`));
+  const goalBtns = [15, 30, 45].map((g) => h('button', { type: 'button', 'aria-pressed': String(g === goal), onclick: async () => { if (await save({ dailyGoalMin: g }, `Kunlik maqsad: ${g} daqiqa.`)) { goal = g; goalBtns.forEach((b, i) => b.setAttribute('aria-pressed', String([15, 30, 45][i] === g))); } } }, `${g} daq`));
   const tz = h('select', { 'aria-label': 'Vaqt zonasi', style: { width: '100%', minHeight: '48px', padding: '0 12px', border: '1px solid #CCDAEB', borderRadius: '12px', background: '#fff' }, onchange: (e) => save({ timezone: e.target.value }, 'Vaqt zonasi saqlandi.') },
     [...new Set([p.timezone || 'Asia/Tashkent', ...TZS])].map((z) => h('option', { value: z, selected: (p.timezone || 'Asia/Tashkent') === z }, z)));
   let ft;
@@ -83,7 +83,6 @@ export function settings({ el, state }) {
       toggle('ds-n-review', true, 'Takrorlaş tavsiyasi', 'Takrorlaş haqida eslatiş.', 'refresh')),
     card('shield', 'Xavfsizlik', 'Hisobingiz xavfsizligi va kiriş boşqaruvi.',
       h('a', { class: 'link-row', href: '/forgot-password' }, icon('lock'), h('span', { class: 'grow' }, 'Parolni özgartiriş'), icon('right')),
-      window.DS_DEMO ? h('button', { type: 'button', class: 'link-row', onclick: async () => { await post('/api/demo/reset'); await loadMe(); toast('Namuna ma’lumotlar tozalandi.'); navigate('/'); } }, icon('refresh'), h('span', { class: 'grow', style: { textAlign: 'left' } }, 'Web köriniş ma’lumotlarini tozalaş'), icon('right')) : null,
       h('button', { type: 'button', class: 'link-row danger', onclick: () => logout() }, icon('logout'), h('span', { class: 'grow', style: { textAlign: 'left' } }, 'Hisobdan çiqiş'), icon('right'))));
 
   mount(el,
