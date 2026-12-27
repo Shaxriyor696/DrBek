@@ -3,9 +3,9 @@
 // tools/build-demo.mjs); the student's own state (progress, reading time, saved items,
 // notes, tests, chats) lives in localStorage. The AI goes through the AI Worker when
 // window.DS_AI_URL is set (see aiAnswer); otherwise only matching book passages are shown.
-import { ApiErr } from './api.js?v=a8402411';
-import { normalizeSearchText as norm } from './search-text.js?v=a8402411';
-import { mergeState } from './sync-merge.js?v=a8402411';
+import { ApiErr } from './api.js?v=b7c1e905';
+import { normalizeSearchText as norm } from './search-text.js?v=b7c1e905';
+import { mergeState } from './sync-merge.js?v=b7c1e905';
 
 const KEY = 'ds-demo-state-v1';
 const TZ_DEF = 'Asia/Tashkent';
@@ -306,8 +306,9 @@ on('PATCH', '/api/profile', ({ body }) => {
   needUser();
   const p = st().profile; const fe = {};
   if (body.name !== undefined && String(body.name).trim().length < 2) fe.name = 'Ismingizni kiriting.';
+  if (body.avatar !== undefined && body.avatar !== '' && !(typeof body.avatar === 'string' && body.avatar.startsWith('data:image/') && body.avatar.length < 80000)) fe.avatar = 'Rasm juda katta.';
   if (Object.keys(fe).length) throw err(422, 'Maydonlarni tekşiring.', { fieldErrors: fe });
-  for (const k of ['name', 'role', 'university', 'course', 'direction', 'studyLang', 'dailyGoalMin', 'timezone', 'readerFont', 'readerLine']) if (body[k] !== undefined) p[k] = body[k];
+  for (const k of ['name', 'avatar', 'role', 'university', 'course', 'direction', 'studyLang', 'dailyGoalMin', 'timezone', 'readerFont', 'readerLine']) if (body[k] !== undefined) p[k] = body[k];
   if (body.completeOnboarding) p.onboarded = true;
   p.updatedAt = nowIso();
   return { profile: { ...p } };

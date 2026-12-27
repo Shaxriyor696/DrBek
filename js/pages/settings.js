@@ -1,7 +1,7 @@
-import { h, icon, mount, toast, confirmBox } from '../ui.js?v=a8402411';
-import { patch, post } from '../api.js?v=a8402411';
-import { loadMe, logout, navigate, state } from '../main.js?v=a8402411';
-import { READER_BGS, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=a8402411';
+import { h, icon, mount, toast, confirmBox } from '../ui.js?v=b7c1e905';
+import { patch, post } from '../api.js?v=b7c1e905';
+import { loadMe, logout, navigate, state } from '../main.js?v=b7c1e905';
+import { READER_BGS, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=b7c1e905';
 
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
 const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : v === '1'; } catch { return d; } };
@@ -17,7 +17,26 @@ export function settings({ el, state }) {
   const email = h('input', { id: 's-email', value: state.me.email, readonly: true, title: 'Email hozirça özgartirilmaydi' });
   const who = roleFields(p);
   let lang = p.studyLang || 'uz';
-  const langBtns = [['uz', 'Özbekça'], ['ru', 'Русский'], ['en', 'English']].map(([v, l]) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(v === lang), style: { flex: 1, justifyContent: 'center' }, onclick: () => { lang = v; langBtns.forEach((b, i) => b.setAttribute('aria-pressed', String(['uz', 'ru', 'en'][i] === v))); } }, l));
+  const langBtns = [['uz', 'Özbekça'], ['ru', 'Русский'], ['en', 'English']].map(([v, l]) => h('button', { type: 'button', 'aria-pressed': String(v === lang), onclick: () => { lang = v; langBtns.forEach((b, i) => b.setAttribute('aria-pressed', String(['uz', 'ru', 'en'][i] === v))); } }, l));
+  // avatar: own photo if chosen, else the first letter of the name
+  const letter = () => (name.value.trim() || p.name || state.me.email).slice(0, 1).toUpperCase();
+  let photo = p.avatar || '';
+  const face = h('span', { class: 'avatar pf-av' });
+  const drawFace = () => {
+    face.replaceChildren(photo ? h('img', { src: photo, alt: '' }) : letter());
+    document.querySelectorAll('.profile-chip .avatar, .user-btn .ini').forEach((s) => s.replaceChildren(photo ? h('img', { src: photo, alt: '' }) : letter()));
+  };
+  const file = h('input', { type: 'file', accept: 'image/*', hidden: true, onchange: async () => {
+    const f = file.files[0]; file.value = ''; if (!f) return;
+    try { const url = await squareImage(f, 192); if (await save({ avatar: url }, 'Rasm saqlandi.')) { photo = url; drawFace(); drawAvBtns(); } } catch { toast('Bu rasmni öqib bölmadi. Boşqa rasm tanlang.'); }
+  } });
+  const avBtns = h('div', { class: 'pf-av-btns' });
+  const drawAvBtns = () => mount(avBtns,
+    h('button', { type: 'button', class: 'btn small', onclick: () => file.click() }, icon('camera', 'sm'), photo ? 'Almaştiriş' : 'Rasm qöyiş'),
+    photo ? h('button', { type: 'button', class: 'btn small ghost', onclick: async () => { if (await save({ avatar: '' }, 'Rasm olib taşlandi.')) { photo = ''; drawFace(); drawAvBtns(); } } }, 'Olib taşlaş') : null);
+  drawFace(); drawAvBtns();
+  name.addEventListener('input', () => { if (!photo) drawFace(); });
+  const avatarBox = h('div', { class: 'pf-av-row' }, face, h('div', { class: 'stack', style: { gap: '6px' } }, h('b', {}, 'Profil rasmi'), avBtns), file);
   const row = (ic, label, id, input, req) => h('div', { class: 'form-row' }, h('label', { for: id }, icon(ic), h('span', {}, label, req ? h('span', { style: { color: 'var(--danger)' } }, ' *') : null)), input);
   const profileForm = h('form', { class: 'stack', style: { gap: '4px' }, novalidate: true, onsubmit: async (e) => {
     e.preventDefault();
@@ -26,14 +45,11 @@ export function settings({ el, state }) {
     await save({ name: name.value.trim(), ...whoV, studyLang: lang }, 'Profil saqlandi.');
   } },
     h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Profil ma’lumotlari'), h('p', { class: 'muted', style: { margin: '0 0 10px' } }, 'Hisobingiz haqidagi asosiy ma’lumotlar.'),
-    h('div', { class: 'row', style: { justifyContent: 'center', margin: '6px 0 14px', gap: '20px' } },
-      h('span', { class: 'avatar', style: { width: '120px', height: '120px', fontSize: '58px', boxShadow: '0 0 0 8px #E2EAF4' } }, (p.name || state.me.email).trim().slice(0, 1).toUpperCase()),
-      h('span', { class: 'xs muted', style: { maxWidth: '200px' } }, 'Profil rasmi ismingizning boş harfidan yasaladi.')),
+    avatarBox,
     row('user', 'Ism', 's-name', name, true),
     row('mail', 'Email', 's-email', email, true),
     who.el,
-    h('div', { class: 'form-row' }, h('span', { class: 'l' }, icon('globe'), h('span', {}, 'Öqiş tili', h('span', { style: { color: 'var(--danger)' } }, ' *'))), h('div', { class: 'row', role: 'group', 'aria-label': 'Öqiş tili', style: { flexWrap: 'nowrap', gap: '8px' } }, langBtns)),
-    h('p', { class: 'xs muted', style: { margin: '4px 0 0' } }, 'Interfeys hozirça özbekça (lotin). Tanlangan til AI javoblari va qöşimça materiallar uçun saqlanadi.'),
+    h('div', { class: 'form-row' }, h('span', { class: 'l' }, icon('globe'), h('span', {}, 'Öqiş tili', h('span', { style: { color: 'var(--danger)' } }, ' *'))), h('div', { class: 'lang-opts', role: 'group', 'aria-label': 'Öqiş tili' }, langBtns)),
     h('div', { class: 'grid g2', style: { marginTop: '14px', paddingTop: '14px', borderTop: '1px solid var(--border)' } },
       h('button', { type: 'submit', class: 'btn primary lg' }, icon('check'), 'Özgarişlarni saqlaş'),
       h('button', { type: 'button', class: 'btn lg', onclick: () => { settings({ el, state }); } }, 'Bekor qiliş')));
@@ -60,9 +76,9 @@ export function settings({ el, state }) {
 
   const left = h('section', { class: 'card pad' });
   const tabsDef = [['profile', 'Profil', 'user'], ['reading', 'Öqiş', 'book'], ['notif', 'Bildirişnomalar', 'bell']];
-  const tabBtns = tabsDef.map(([k, l, ic]) => h('button', { type: 'button', role: 'tab', class: 'btn', style: { flex: 1 }, onclick: () => { tab = k; drawTab(); } }, icon(ic), l));
+  const tabBtns = tabsDef.map(([k, l, ic]) => h('button', { type: 'button', role: 'tab', onclick: () => { tab = k; drawTab(); } }, icon(ic, 'sm'), l));
   const drawTab = () => {
-    tabBtns.forEach((b, i) => { const on = tabsDef[i][0] === tab; b.setAttribute('aria-selected', String(on)); b.className = `btn ${on ? 'primary' : ''}`; });
+    tabBtns.forEach((b, i) => b.setAttribute('aria-selected', String(tabsDef[i][0] === tab)));
     mount(left, tab === 'profile' ? profileForm : tab === 'reading' ? readingTab : notifTab);
   };
 
@@ -90,7 +106,7 @@ export function settings({ el, state }) {
     h('h1', { style: { margin: 0 } }, 'Profil va öqiş sozlamalari'),
     h('p', { class: 'sub', style: { marginTop: '4px' } }, 'Şaxsiy ma’lumotlaringiz, öqiş afzalliklari va bildirişnoma sozlamalarini boşqaring.'),
     h('div', { class: 'set-layout' },
-      h('div', { class: 'stack', style: { gap: '14px' } }, h('div', { class: 'row', role: 'tablist', style: { flexWrap: 'wrap', gap: '10px' } }, tabBtns), left),
+      h('div', { class: 'stack', style: { gap: '14px' } }, h('div', { class: 'set-tabs', role: 'tablist' }, tabBtns), left),
       right));
   drawTab();
 }
@@ -101,4 +117,20 @@ async function deleteAccount() {
   state.me = null;
   toast('Hisob öçirildi.');
   navigate('/register', { replace: true });
+}
+
+// crop the picture to a centred square and shrink it to a small JPEG data URL (a few KB)
+function squareImage(file, size) {
+  return new Promise((resolve, reject) => {
+    const img = new Image(); const src = URL.createObjectURL(file);
+    img.onload = () => {
+      const s = Math.min(img.naturalWidth, img.naturalHeight); if (!s) { reject(new Error('empty')); return; }
+      const c = document.createElement('canvas'); c.width = size; c.height = size;
+      const x = c.getContext('2d'); x.imageSmoothingQuality = 'high';
+      x.drawImage(img, (img.naturalWidth - s) / 2, (img.naturalHeight - s) / 2, s, s, 0, 0, size, size);
+      URL.revokeObjectURL(src); resolve(c.toDataURL('image/jpeg', 0.85));
+    };
+    img.onerror = () => { URL.revokeObjectURL(src); reject(new Error('bad image')); };
+    img.src = src;
+  });
 }

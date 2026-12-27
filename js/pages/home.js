@@ -1,8 +1,8 @@
-import { h, icon, mount, ring, fmtMin } from '../ui.js?v=a8402411';
-import { get } from '../api.js?v=a8402411';
-import { topicCard } from './topics.js?v=a8402411';
-import { state } from '../main.js?v=a8402411';
-import { themeVars } from '../topic-theme.js?v=a8402411';
+import { h, icon, mount, ring, fmtMin } from '../ui.js?v=b7c1e905';
+import { get } from '../api.js?v=b7c1e905';
+import { topicCard } from './topics.js?v=b7c1e905';
+import { state } from '../main.js?v=b7c1e905';
+import { themeVars } from '../topic-theme.js?v=b7c1e905';
 
 const WD = ['Du', 'Se', 'Ç', 'Pa', 'Ju', 'Şa', 'Ya'];
 const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };
@@ -15,8 +15,8 @@ export function ringBox(percent, size, big, small, label) {
 const KPI_IC = { topics: 'grid', library: 'layers', practice: 'target', analytics: 'clock' };
 export function kpi({ img, value, label, foot, tone = '' }) {
   return h('div', { class: `kpi ${tone}` },
-    h('span', { class: 'kpi-ic', 'aria-hidden': 'true' }, icon(KPI_IC[img] || 'chart')),
-    h('div', { class: 'kpi-body' }, h('div', { class: 'kpi-val' }, value), h('div', { class: 'kpi-lbl' }, label), foot));
+    h('div', { class: 'kpi-head' }, h('span', { class: 'kpi-ic', 'aria-hidden': 'true' }, icon(KPI_IC[img] || 'chart')), h('div', { class: 'kpi-val' }, value)),
+    h('div', { class: 'kpi-lbl' }, label), foot);
 }
 export const bar = (pct, cls = '') => h('div', { class: `kpi-bar ${cls}`, role: 'progressbar', 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-valuenow': pct }, h('i', { style: { width: `${Math.max(pct, pct > 0 ? 4 : 0)}%` } }));
 export const statTile = (ic, cls, value, label) => h('div', { class: `card stat tint-${cls || 'teal'}` }, h('span', { class: `ic ${cls === 'teal' ? '' : cls}` }, icon(ic)), h('div', {}, h('b', {}, value), h('span', { class: 'muted' }, label)));
