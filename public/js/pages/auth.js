@@ -205,7 +205,7 @@ export function privacy({ el }) {
     sec('Ma’lumotlar nima uçun kerak',
       'Faqat ilova işlaşi uçun: hisobga kiriş, natijalaringizni körsatiş va qurilmalar orasida sinxronlaş. Ma’lumotlar sotilmaydi, reklama uçun işlatilmaydi va uçinçi tomonga berilmaydi.'),
     sec('Qayerda saqlanadi',
-      'Ma’lumotlar Cloudflare serverlarida saqlanadi. Tasdiqlaş kodlari Resend xizmati orqali emailga yuboriladi. Doktor AI’ga yozgan savolingiz javob olish uçun Google Gemini’ga yuboriladi.'),
+      'Ma’lumotlar Cloudflare serverlarida saqlanadi. Tasdiqlaş kodlari Resend xizmati orqali emailga yuboriladi. Doktor AI’ga yozgan savolingiz javob olish uçun Google Gemini’ga yuboriladi. Saytga tashriflar soni Cloudflare Web Analytics orqali umumiy holda (cookie’siz, şaxsingizni aniqlamasdan) hisoblanadi.'),
     sec('Hisobni öçiriş',
       'Sozlamalar → «Hisobni öçiriş» tugmasi orqali hisobingiz va undagi barça ma’lumotlar istalgan vaqtda butunlay öçiriladi.'),
     h('p', { class: 'small muted' }, 'Oxirgi yangilaniş: 2026-yil 28-dekabr.')));

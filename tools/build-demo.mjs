@@ -172,6 +172,7 @@ ${preloads}
 <div class="toast-wrap" id="toasts" aria-live="polite"></div>
 <script>window.DS_DEMO = true;${process.env.DS_AI_URL ? `window.DS_AI_URL = ${JSON.stringify(process.env.DS_AI_URL.replace(/\/$/, ''))};` : ''}${process.env.DS_AI_URL2 ? `window.DS_AI_URL2 = ${JSON.stringify(process.env.DS_AI_URL2.replace(/\/$/, ''))};` : ''}</script>
 <script type="module" src="js/main.js?v=${V}"></script>
+<!-- Cloudflare Web Analytics --><script defer src='https://static.cloudflareinsights.com/beacon.min.js' data-cf-beacon='{"token": "c644f43a6b9943be95956e9e39381403"}'></script>
 `);
   // GitHub Pages custom domain (e.g. DS_CNAME=app.imedu.uz): the CNAME file must be in every deploy
   // static privacy policy (Google sign-in consent screen links to it)
