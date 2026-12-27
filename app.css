@@ -1861,3 +1861,24 @@ html.ds-hidden .ds-shield { display: grid; place-items: center; position: fixed;
 .pf-student[hidden] { display: none; }
 .pf-student .form-row input, .pf-student .field input { background: #fff; }
 @media (max-width: 720px) { .pf-chips { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+.rq-bot > svg.i { color: var(--primary); width: 22px; height: 22px; }
+/* auth: phone header grows with the text, never cuts it */
+@media (max-width: 900px) {
+  .auth-m-head { height: auto; min-height: 210px; display: flex; flex-direction: column; padding: 18px 20px 22px; }
+  .auth-m-head p { margin: auto 0 0; padding-top: 64px; max-width: 58%; font-size: 21px; line-height: 1.25; }
+  .amh-art { top: 0; bottom: 0; height: 100%; }
+}
+/* profile pickers: suggestions + error line */
+.pf-student { padding: 12px 14px 14px; display: flex; flex-direction: column; gap: 12px; }
+.pf-student .field { margin: 0; gap: 6px; }
+.pf-student .field label { font-size: 14px; font-weight: 700; }
+.pk-wrap { position: relative; }
+.pk input { width: 100%; min-height: 46px; padding: 10px 14px; border-radius: 12px; border: 1.5px solid transparent; background: #fff; font-size: 15.5px; }
+.pk input[aria-invalid="true"] { border-color: var(--danger); background: #FFF7F6; }
+.pk-sug { position: absolute; z-index: 30; left: 0; right: 0; top: calc(100% + 4px); margin: 0; padding: 6px; list-style: none; background: #fff; border: 1px solid var(--border); border-radius: 14px; box-shadow: 0 12px 28px rgba(10, 40, 90, .14); max-height: 250px; overflow: auto; }
+.pk-sug[hidden] { display: none; }
+.pk-sug li { padding: 10px 12px; border-radius: 10px; font-size: 14.5px; cursor: pointer; line-height: 1.3; }
+.pk-sug li:hover, .pk-sug li:active { background: var(--accent); color: var(--primary); }
+.pk-err { color: var(--danger); font-size: 13px; line-height: 1.4; margin-top: 2px; }
+.pk-err[hidden] { display: none; }
+.pf-q { font-size: 15px; }

@@ -26,7 +26,7 @@ export async function dashboard({ el }) {
   const s = d.stats;
   const c = d.continue && !d.continue.archived ? d.continue : null;
   const heroTopic = c ? c.topicId : '03';
-  const heroImg = (c?.cardImage || 'assets/topics/topic_03.webp').replace(/\.webp$/, '_banner.webp?v=4');
+  const heroImg = (c?.cardImage || '/assets/topics/topic_03.webp').replace(/\.webp$/, '_banner.webp?v=4');
   const lessonHref = c ? `/topics/${c.topicId}/sections/${c.lessonId}${c.lastBlock ? `#${c.lastBlock}` : ''}` : '/topics';
   const contCard = h('section', { class: 'cont-card hero-dark', style: themeVars(heroTopic) },
     h('img', { src: heroImg, alt: '', fetchpriority: 'high' }),
@@ -75,11 +75,15 @@ export async function dashboard({ el }) {
       h('div', { class: 'dcov-legend', 'aria-hidden': 'true' }, h('i', { class: 'tdot-sw done' }), 'tugagan', h('i', { class: 'tdot-sw part' }), 'boshlangan')),
     bar(lessPct),
     h('a', { class: 'dcov-link', href: '/analytics' }, 'Batafsil natijalar', icon('arrowRight', 'sm')));
-  const review = rq.items.length ? h('section', { class: 'card pad', style: { marginTop: '18px' } },
-    h('div', { class: 'row between' }, h('h3', { style: { margin: 0 } }, 'Takrorlaş navbati'), h('span', { class: 'xs muted', title: rq.rule }, 'Siz belgilagan va past natijali bölimlar')),
-    h('ul', { class: 'list' }, rq.items.slice(0, 4).map((it) => h('li', { class: 'row between', style: { padding: '10px 0', borderBottom: '1px solid var(--border)' } },
-      h('a', { href: `/topics/${it.topicId}/sections/${it.lessonId}`, style: { fontWeight: 700 } }, it.title),
-      h('span', { class: `badge ${it.reason === 'low_score' ? 'warn' : ''}` }, it.reason === 'low_score' ? `Oxirgi test: ${it.percent}%` : 'Siz belgilagansiz'))))) : null;
+  const rqCls = (v) => (v >= 80 ? 'g' : v >= 60 ? 'y' : 'r');
+  const review = rq.items.length ? h('section', { class: 'card rq-card', style: { marginTop: '18px' } },
+    h('div', { class: 'rq-head' },
+      h('span', { class: 'rq-bot' }, icon('refresh')),
+      h('div', {}, h('h3', {}, 'Takrorlaş navbati'), h('p', {}, 'Past natijali va siz belgilagan bölimlar'))),
+    h('div', { class: 'rq-list' }, rq.items.slice(0, 4).map((it) => h('a', { class: 'rq-item', href: `/topics/${it.topicId}/sections/${it.lessonId}` },
+      h('div', { class: 'rq-tx' }, h('b', {}, it.title),
+        h('span', {}, it.reason === 'low_score' ? ['Oxirgi test ', h('i', { class: `score ${rqCls(it.percent)}` }, `${it.percent}%`)] : 'Siz belgilagansiz')),
+      h('span', { class: 'rq-go' }, icon('refresh', 'sm'), 'Takrorlaş'))))) : null;
   mount(el,
     h('div', { class: 'title-row', style: { marginBottom: '14px' } },
       h('p', { class: 'm-hello m-only' }, `Salom${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}`),
