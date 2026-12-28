@@ -126,6 +126,7 @@ export function settings({ el, state }) {
     card('shield', 'Xavfsizlik', 'Hisobingiz xavfsizligi va kiriş boşqaruvi.',
       h('div', { class: 'sc-list' },
         h('a', { class: 'sc-item', href: '/forgot-password' }, icon('lock'), h('span', { class: 'grow' }, 'Parolni özgartiriş'), icon('right')),
+        h('a', { class: 'sc-item', href: '/privacy' }, icon('shield'), h('span', { class: 'grow' }, 'Maxfiylik siyosati'), icon('right')),
         h('button', { type: 'button', class: 'sc-item', onclick: () => logout() }, icon('logout'), h('span', { class: 'grow' }, 'Hisobdan çiqiş'), icon('right')),
         h('button', { type: 'button', class: 'sc-item danger', onclick: () => deleteAccount() }, icon('trash'), h('span', { class: 'grow' }, 'Hisobni öçiriş'), icon('right')))));
 
