@@ -6,7 +6,7 @@ export class ApiErr extends Error {
   }
 }
 
-const demo = () => (typeof window !== 'undefined' && window.DS_DEMO ? import('./demo-api.js?v=e7a1c350') : null);
+const demo = () => (typeof window !== 'undefined' && window.DS_DEMO ? import('./demo-api.js?v=f3b8d421') : null);
 
 export async function api(path, { method = 'GET', body, signal } = {}) {
   const d = demo();

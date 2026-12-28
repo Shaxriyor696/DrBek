@@ -1,7 +1,7 @@
-import { h, icon, mount, toast, emptyBox, promptBox, confirmBox, fmtDate, inline } from '../ui.js?v=e7a1c350';
-import { get, post, patch, del } from '../api.js?v=e7a1c350';
-import { openFigure } from '../common.js?v=e7a1c350';
-import { setDirty } from '../main.js?v=e7a1c350';
+import { h, icon, mount, toast, emptyBox, promptBox, confirmBox, fmtDate, inline } from '../ui.js?v=f3b8d421';
+import { get, post, patch, del } from '../api.js?v=f3b8d421';
+import { openFigure } from '../common.js?v=f3b8d421';
+import { setDirty } from '../main.js?v=f3b8d421';
 
 const TABS = [['topic', 'Mavzular'], ['lesson', 'Bölimlar'], ['notes', 'Qaydlar'], ['ai_answer', 'AI javoblari'], ['figure', 'Rasmlar'], ['selection', 'Parçalar']];
 const KIND = { topic: ['layers', 'Asosiy mavzu', ''], lesson: ['folder', 'Içki bölim', 'violet'], figure: ['image', 'Kitob rasmi', ''], selection: ['file', 'Parça', 'violet'], ai_answer: ['sparkles', 'AI javobi', 'violet'], book: ['book', 'Kitob', ''] };
