@@ -1,7 +1,7 @@
-import { h, icon, mount, toast, confirmBox } from '../ui.js?v=a6c4e912';
-import { get, patch, post } from '../api.js?v=a6c4e912';
-import { loadMe, logout, navigate, state } from '../main.js?v=a6c4e912';
-import { READER_BGS, ROLES, courseText, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=a6c4e912';
+import { h, icon, mount, toast, confirmBox } from '../ui.js?v=b9d2f735';
+import { get, patch, post } from '../api.js?v=b9d2f735';
+import { loadMe, logout, navigate, state } from '../main.js?v=b9d2f735';
+import { READER_BGS, ROLES, courseText, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=b9d2f735';
 
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
 const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : v === '1'; } catch { return d; } };
@@ -126,6 +126,7 @@ export function settings({ el, state }) {
     card('shield', 'Xavfsizlik', 'Hisobingiz xavfsizligi va kiriş boşqaruvi.',
       h('div', { class: 'sc-list' },
         h('a', { class: 'sc-item', href: '/forgot-password' }, icon('lock'), h('span', { class: 'grow' }, 'Parolni özgartiriş'), icon('right')),
+        h('a', { class: 'sc-item', href: '/privacy' }, icon('shield'), h('span', { class: 'grow' }, 'Maxfiylik siyosati'), icon('right')),
         h('button', { type: 'button', class: 'sc-item', onclick: () => logout() }, icon('logout'), h('span', { class: 'grow' }, 'Hisobdan çiqiş'), icon('right')),
         h('button', { type: 'button', class: 'sc-item danger', onclick: () => deleteAccount() }, icon('trash'), h('span', { class: 'grow' }, 'Hisobni öçiriş'), icon('right')))));
 

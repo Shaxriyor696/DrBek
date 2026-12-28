@@ -1,7 +1,7 @@
-import { h, icon, mount, toast } from '../ui.js?v=a6c4e912';
-import { post, patch } from '../api.js?v=a6c4e912';
-import { loadMe, state } from '../main.js?v=a6c4e912';
-import { roleFields } from '../common.js?v=a6c4e912';
+import { h, icon, mount, toast } from '../ui.js?v=b9d2f735';
+import { post, patch } from '../api.js?v=b9d2f735';
+import { loadMe, state } from '../main.js?v=b9d2f735';
+import { roleFields } from '../common.js?v=b9d2f735';
 
 function layout(title, sub, form, which) {
   return h('div', { class: 'auth' },
@@ -117,7 +117,8 @@ export function login({ el, query, navigate }) {
   const form = h('form', { class: 'stack', novalidate: true }, f.email.wrap, f.password.wrap,
     h('div', { class: 'row between' }, h('a', { href: '/forgot-password', class: 'small' }, 'Parolni unutdingizmi?')), btn,
     orLine(), googleButton(done),
-    h('p', { style: { textAlign: 'center', margin: 0 } }, 'Hisobingiz yöqmi? ', h('a', { href: '/register', style: { fontWeight: 800 } }, 'Röyxatdan ötiş')));
+    h('p', { style: { textAlign: 'center', margin: 0 } }, 'Hisobingiz yöqmi? ', h('a', { href: '/register', style: { fontWeight: 800 } }, 'Röyxatdan ötiş')),
+    h('p', { class: 'small muted', style: { textAlign: 'center', margin: 0 } }, h('a', { href: '/privacy' }, 'Maxfiylik siyosati')));
   bindForm(form, f, btn, async (d) => { await post('/api/auth/login', { email: d.email.trim(), password: d.password }); await done(); });
   mount(el, layout('Yana körişganimizdan xursandmiz', null, form, 'login'));
 }
