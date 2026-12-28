@@ -1,7 +1,7 @@
-import { h, icon, mount, toast } from '../ui.js?v=f3b8d421';
-import { post, patch } from '../api.js?v=f3b8d421';
-import { loadMe, state } from '../main.js?v=f3b8d421';
-import { roleFields } from '../common.js?v=f3b8d421';
+import { h, icon, mount, toast } from '../ui.js?v=a6c4e912';
+import { post, patch } from '../api.js?v=a6c4e912';
+import { loadMe, state } from '../main.js?v=a6c4e912';
+import { roleFields } from '../common.js?v=a6c4e912';
 
 function layout(title, sub, form, which) {
   return h('div', { class: 'auth' },
@@ -197,16 +197,40 @@ export function privacy({ el }) {
   mount(el, h('main', { class: 'privacy', id: 'main' },
     h('a', { class: 'pv-back', href: state.me ? '/settings' : '/register' }, icon('left', 'sm'), 'Orqaga'),
     h('h1', {}, 'Maxfiylik siyosati'),
-    h('p', { class: 'muted' }, 'iMedu — tibbiyot talabalari uçun öquv ilovasi. Biz ma’lumotlaringizni ehtiyot qilamiz va faqat ilova siz uçun yaxşi işlaşi uçun kerakli narsalarnigina saqlaymiz. Quyida bu haqda qisqaça.'),
+    h('p', { class: 'muted' }, 'iMedu — tibbiyot talabalari uçun yaratilgan öquv ilovasi. Biz siz bilan birga örganiş yölini qulay va işonçli qilişni istaymiz, şuning uçun ma’lumotlaringizga xuddi özimiznikidek ehtiyotkorlik bilan qaraymiz.'),
+    h('p', { class: 'muted' }, 'Bu sahifada qaysi ma’lumotlar saqlanişi, ular nima uçun kerakligi, qayerda turişi va qanday himoyalanişi oddiy tilda tuşuntirilgan. Biror savol tug‘ilsa, bemalol bizga murojaat qiliş mumkin.'),
+    sec('Bizning asosiy tamoyillarimiz',
+      'Faqat keragini saqlaymiz. Ilova işlaşi uçun zarur bölmagan narsalarni söramaymiz va yig‘maymiz.',
+      'Ma’lumotlaringiz — sizniki. Ularni heç kimga sotmaymiz, reklama uçun işlatmaymiz va ruxsatingizsiz boşqalarga bermaymiz.',
+      'Hammasi ochiq. Nimani, nima uçun va qayerda saqlayotganimizni şu sahifada yaşirmasdan aytamiz.',
+      'Nazorat sizda. Istalgan vaqtda ma’lumotlaringizni özgartirişingiz yoki hisobingizni butunlay öçirişingiz mumkin.'),
     sec('Qaysi ma’lumotlar saqlanadi',
-      'Hisob: ismingiz va email manzilingiz. Parolingiz esa heç kim — hatto biz ham — köra olmaydigan maxsus şifrlangan körinişda saqlanadi. Google orqali kirsangiz, faqat ismingiz va emailingiz olinadi. Profil rasmini qöysangiz, u faqat profilingizda körinadi.',
-      'Profil: yönalişingiz, universitet, kurs va ta’lim yönalişi — özingiz kiritgan bölsangiz.',
-      'Öqiş jarayoni: öqilgan bölimlar, test natijalari, saqlanganlar, eslatmalar, öqiş vaqti va Doktor AI bilan suhbatlar. Ular hisobingizda saqlanadi — şuning uçun telefondan ham, kompyuterdan ham kirsangiz, hammasi joyida turadi.'),
+      'Hisob: ismingiz va email manzilingiz. Parolingiz esa heç kim — hatto biz ham — köra olmaydigan maxsus şifrlangan körinişda saqlanadi. Google orqali kirsangiz, Google’dan faqat ismingiz va emailingiz olinadi; Google hisobingizdagi boşqa narsalarga kirmaymiz.',
+      'Profil: yönalişingiz, universitet, kurs va ta’lim yönalişi — özingiz kiritgan bölsangiz. Profil rasmini qöysangiz, u faqat profilingizda körinadi va boşqa maqsadda işlatilmaydi.',
+      'Öqiş jarayoni: öqilgan bölimlar, test natijalari, saqlanganlar, eslatmalar, öqiş vaqti va Doktor AI bilan suhbatlar. Ular hisobingizda saqlanadi — şuning uçun telefondan ham, kompyuterdan ham kirsangiz, hammasi joyida turadi.',
+      'Qurilmangizda: ilova tez va qulay işlaşi uçun ba’zi ma’lumotlarning nusxasi brauzeringizda ham saqlanadi. Hisobdan çiqsangiz, ular şu qurilmadan tozalanadi.'),
     sec('Ma’lumotlar nima uçun kerak',
-      'Faqat ilova siz uçun qulay işlaşi uçun: hisobingizga kiriş, natijalaringizni körsatiş va qurilmalaringiz orasida sinxronlaş. Ma’lumotlaringiz sotilmaydi, reklama uçun işlatilmaydi va boşqalarga berilmaydi.'),
-    sec('Qayerda saqlanadi',
-      'Ma’lumotlar dunyodagi eng işonçli xizmatlardan biri — Cloudflare’ning Yevropadagi xavfsiz serverlarida saqlanadi va doim şifrlangan holda uzatiladi. Tasdiqlaş kodlarini emailingizga Resend xizmati yetkazadi. Doktor AI sizga javob tayyorlaşi uçun savolingiz Google’ning Gemini xizmatiga yuboriladi. Saytdan foydalaniş statistikasi esa faqat umumiy sonlarda, cookie’siz va heç kimni aniqlamasdan hisoblanadi.'),
+      'Faqat ilova siz uçun qulay işlaşi uçun: hisobingizga xavfsiz kiriş, natijalaringiz va öqiş ritmingizni körsatiş, qaysi mavzularni takrorlaş kerakligini eslatiş hamda qurilmalaringiz orasida sinxronlaş.',
+      'Ilovani yaxşilaş uçun esa faqat umumiy, heç kimni aniqlab bölmaydigan sonlardan foydalanamiz — masalan, bugun neçça kişi kirgani yoki öqiş vaqti qançaligi.'),
+    sec('Qayerda saqlanadi va kimlar yordam beradi',
+      'Ma’lumotlar dunyodagi eng işonçli xizmatlardan biri — Cloudflare’ning Yevropadagi xavfsiz serverlarida saqlanadi. Ilova işlaşi uçun bir neçta taniqli xizmatlar ham yordam beradi:',
+      'Tasdiqlaş kodlari: emailingizga kodni Resend xizmati yetkazadi. Unga faqat email manzilingiz va kodning özi beriladi.',
+      'Doktor AI: sizga javob tayyorlaş uçun savolingiz (va yuklagan faylingiz) Google’ning Gemini xizmatiga yuboriladi. Ismingiz yoki emailingiz unga qöşib yuborilmaydi. Şunday bölsa ham, Doktor AI’ga şaxsiy ma’lumotlaringizni (telefon, manzil, hujjatlar) yozmasligingizni tavsiya qilamiz.',
+      'Google orqali kiriş: bu tugmani tanlasangiz, kiriş jarayonini Google xavfsiz tarzda amalga oşiradi.',
+      'Foydalaniş statistikasi: Cloudflare Web Analytics faqat umumiy sonlarni hisoblaydi — cookie’siz va heç kimni aniqlamasdan.'),
+    sec('Ma’lumotlaringiz qanday himoyalanadi',
+      'Siz va ilova orasidagi barça aloqa HTTPS orqali şifrlanadi — uni yöl-yölakay heç kim öqiy olmaydi.',
+      'Parollar qaytarib bölmaydigan usulda şifrlanadi, kiriş kodlari esa qisqa muddat amal qiladi va bir neçta xato urinişdan söng bekor böladi.',
+      'Parolni taxmin qilib kirişga urinişlar avtomatik töxtatiladi, uzoq vaqt foydalanilmagan kiriş seanslari esa özi tugaydi.',
+      'Ma’lumotlarga faqat ilova işlaşi uçun kerak bölgan holatlardagina murojaat qilinadi.'),
+    sec('Sizning huquqlaringiz',
+      'Istalgan vaqtda profilingizni Sozlamalar bölimida köriş va özgartiriş mumkin.',
+      'Eslatmalar, saqlanganlar va suhbatlarni özingiz xohlagança öçirişingiz mumkin.',
+      'Ma’lumotlaringiz haqida savol yoki istagingiz bölsa, bizga murojaat qilsangiz, imkon qadar tez yordam beramiz.'),
     sec('Hisobni öçiriş',
-      'Hisobingiz doim özingizning nazoratingizda: Sozlamalar → «Hisobni öçiriş» orqali uni va undagi barça ma’lumotlarni istalgan vaqtda butunlay öçirişingiz mumkin.'),
+      'Hisobingiz doim özingizning nazoratingizda: Sozlamalar → «Hisobni öçiriş» orqali uni va undagi barça ma’lumotlarni istalgan vaqtda butunlay öçirişingiz mumkin. Öçirilgan ma’lumotlar xavfsizlik uçun saqlanadigan zaxira nusxalardan ham qisqa vaqt içida özi yöqoladi.'),
+    sec('Siyosatdagi özgarişlar',
+      'Ilova rivojlangani sari bu sahifa ham yangilanib borişi mumkin. Muhim özgarişlar bölsa, bu haqda ilovada oldindan xabar beramiz.',
+      'iMedu’dan foydalanayotganingiz va bizga işonç bildirganingiz uçun rahmat!'),
     h('p', { class: 'small muted' }, 'Oxirgi yangilaniş: 2026-yil 28-dekabr.')));
 }
