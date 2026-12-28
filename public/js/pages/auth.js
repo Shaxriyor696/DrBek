@@ -132,7 +132,7 @@ export function register({ el, query, navigate }) {
   const done = async () => { await loadMe(); goNext(query, navigate); };
   const form = h('form', { class: 'stack', novalidate: true }, f.name.wrap, f.email.wrap, f.password.wrap, btn,
     orLine(), googleButton(done),
-    h('p', { class: 'small muted', style: { textAlign: 'center', margin: 0 } }, 'Davom etib, ', h('a', { href: '/privacy' }, 'maxfiylik siyosati'), 'ga va ma’lumotlaringiz Özbekistondan taşqaridagi serverlarda saqlanişiga rozilik bildirasiz.'));
+    h('p', { class: 'small muted', style: { textAlign: 'center', margin: 0 } }, 'Davom etib, ', h('a', { href: '/privacy' }, 'maxfiylik siyosati'), 'ga rozilik bildirasiz.'));
   bindForm(form, f, btn, async (d) => {
     const email = d.email.trim();
     await post('/api/auth/register', { name: d.name.trim(), email, password: d.password });
@@ -197,16 +197,16 @@ export function privacy({ el }) {
   mount(el, h('main', { class: 'privacy', id: 'main' },
     h('a', { class: 'pv-back', href: state.me ? '/settings' : '/register' }, icon('left', 'sm'), 'Orqaga'),
     h('h1', {}, 'Maxfiylik siyosati'),
-    h('p', { class: 'muted' }, 'iMedu (app.imedu.uz) — tibbiyot talabalari uçun öquv ilovasi. Bu sahifa qaysi ma’lumotlar saqlanişi va ulardan qanday foydalanilişini tuşuntiradi.'),
+    h('p', { class: 'muted' }, 'iMedu — tibbiyot talabalari uçun öquv ilovasi. Biz ma’lumotlaringizni ehtiyot qilamiz va faqat ilova siz uçun yaxşi işlaşi uçun kerakli narsalarnigina saqlaymiz. Quyida bu haqda qisqaça.'),
     sec('Qaysi ma’lumotlar saqlanadi',
-      'Hisob: ismingiz, email manzilingiz va parolingiz (parol ösha holida emas, qaytarib bölmaydigan şifrlangan körinişda saqlanadi). Google bilan kirsangiz, Google’dan faqat ismingiz va emailingiz olinadi. Profil rasmini qöysangiz, u faqat hisobingizda körsatiş uçun saqlanadi.',
-      'Profil: yönalişingiz, universitet, kurs va ta’lim yönalişi — agar ularni özingiz kiritsangiz.',
-      'Öqiş ma’lumotlari: öqilgan bölimlar, test natijalari, saqlanganlar, eslatmalar, öqiş vaqti va Doktor AI bilan suhbatlar. Ular hisobingizga bog‘lanadi, şunda boşqa qurilmadan kirsangiz ham hammasi joyida turadi.'),
+      'Hisob: ismingiz va email manzilingiz. Parolingiz esa heç kim — hatto biz ham — köra olmaydigan maxsus şifrlangan körinişda saqlanadi. Google orqali kirsangiz, faqat ismingiz va emailingiz olinadi. Profil rasmini qöysangiz, u faqat profilingizda körinadi.',
+      'Profil: yönalişingiz, universitet, kurs va ta’lim yönalişi — özingiz kiritgan bölsangiz.',
+      'Öqiş jarayoni: öqilgan bölimlar, test natijalari, saqlanganlar, eslatmalar, öqiş vaqti va Doktor AI bilan suhbatlar. Ular hisobingizda saqlanadi — şuning uçun telefondan ham, kompyuterdan ham kirsangiz, hammasi joyida turadi.'),
     sec('Ma’lumotlar nima uçun kerak',
-      'Faqat ilova işlaşi uçun: hisobga kiriş, natijalaringizni körsatiş va qurilmalar orasida sinxronlaş. Ma’lumotlar sotilmaydi, reklama uçun işlatilmaydi va uçinçi tomonga berilmaydi.'),
+      'Faqat ilova siz uçun qulay işlaşi uçun: hisobingizga kiriş, natijalaringizni körsatiş va qurilmalaringiz orasida sinxronlaş. Ma’lumotlaringiz sotilmaydi, reklama uçun işlatilmaydi va boşqalarga berilmaydi.'),
     sec('Qayerda saqlanadi',
-      'Ma’lumotlar Cloudflare’ning G‘arbiy Yevropadagi serverlarida (Özbekistondan taşqarida) saqlanadi; aloqa HTTPS orqali şifrlanadi. Tasdiqlaş kodlari Resend xizmati orqali emailga yuboriladi. Doktor AI’ga yozgan savolingiz javob olish uçun Google Gemini’ga yuboriladi. Saytga tashriflar soni Cloudflare Web Analytics orqali umumiy holda (cookie’siz, şaxsingizni aniqlamasdan) hisoblanadi.'),
+      'Ma’lumotlar dunyodagi eng işonçli xizmatlardan biri — Cloudflare’ning Yevropadagi xavfsiz serverlarida saqlanadi va doim şifrlangan holda uzatiladi. Tasdiqlaş kodlarini emailingizga Resend xizmati yetkazadi. Doktor AI sizga javob tayyorlaşi uçun savolingiz Google’ning Gemini xizmatiga yuboriladi. Saytdan foydalaniş statistikasi esa faqat umumiy sonlarda, cookie’siz va heç kimni aniqlamasdan hisoblanadi.'),
     sec('Hisobni öçiriş',
-      'Sozlamalar → «Hisobni öçiriş» tugmasi orqali hisobingiz va undagi barça ma’lumotlar istalgan vaqtda butunlay öçiriladi.'),
+      'Hisobingiz doim özingizning nazoratingizda: Sozlamalar → «Hisobni öçiriş» orqali uni va undagi barça ma’lumotlarni istalgan vaqtda butunlay öçirişingiz mumkin.'),
     h('p', { class: 'small muted' }, 'Oxirgi yangilaniş: 2026-yil 28-dekabr.')));
 }
