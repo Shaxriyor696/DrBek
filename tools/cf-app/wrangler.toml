@@ -1,0 +1,8 @@
+# iMedu app (app.imedu.uz) on Cloudflare: static files only, no code.
+# tools/deploy-cf.sh copies the gh-pages build into ./site and runs `wrangler deploy` here.
+name = "imedu-app"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[assets]
+directory = "./site"
