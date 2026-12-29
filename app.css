@@ -2124,3 +2124,15 @@ body.pk-open .mascot { display: none; }
   .m-tlist.card { background: #fff; border: 1px solid #E3ECF6; }
   .m-trow .bm { background: transparent !important; border: 0 !important; box-shadow: none !important; width: 38px; height: 38px; min-height: 0; color: #3D5A80; }
 }
+/* atlas + continue cards: same size and shape, atlas button bottom-right */
+@media (max-width: 720px) {
+  .m-atlas, .m-cont { box-sizing: border-box; width: 100%; min-height: 176px; border-radius: 20px; margin-left: 0; margin-right: 0; }
+  .m-atlas { border: 0; background: linear-gradient(100deg, #0B66D0 0%, #2F7FDB 45%, #8FB8EA 75%, #CFE0F7 100%); box-shadow: 0 6px 16px rgba(11,102,208,.14); }
+  .m-atlas .ma-txt { padding: 14px 0 14px 16px; max-width: 62%; }
+  .m-atlas .ma-btn { position: absolute; right: 14px; bottom: 14px; z-index: 2; margin: 0; box-shadow: 0 4px 12px rgba(4,26,63,.22); }
+  .m-atlas img { max-width: 56%; right: 0; }
+}
+@media (max-width: 720px) {
+  .m-atlas .ma-txt { position: static; max-width: 56%; }
+  .m-atlas .ma-txt > :not(.ma-btn) { position: relative; z-index: 1; }
+}
