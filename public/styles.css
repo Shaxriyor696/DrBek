@@ -225,9 +225,9 @@ figure.fig .fig-missing { padding: 30px; text-align: center; color: var(--text-2
 .chat-input { display: flex; gap: 8px; align-items: flex-end; }
 .chat-input textarea { flex: 1; min-height: 48px; max-height: 160px; resize: vertical; padding: 12px; border: 1px solid var(--border); border-radius: 12px; }
 .chat-input .mic-btn { flex: none; }
-.chat-input .mic-btn.rec { background: #D64545; border-color: #D64545; color: #fff; animation: mic-pulse 1.2s ease-in-out infinite; }
+.chat-input .mic-btn.recording { background: #D64545; border-color: #D64545; color: #fff; animation: mic-pulse 1.2s ease-in-out infinite; }
 @keyframes mic-pulse { 50% { box-shadow: 0 0 0 6px rgba(214,69,69,.18); } }
-@media (prefers-reduced-motion: reduce) { .chat-input .mic-btn.rec { animation: none; } }
+@media (prefers-reduced-motion: reduce) { .chat-input .mic-btn.recording { animation: none; } }
 .lightbox { position: fixed; inset: 0; z-index: 95; background: rgba(10, 20, 30, .92); display: flex; flex-direction: column; }
 .lightbox .lb-top { display: flex; gap: 8px; align-items: center; padding: 10px 14px; color: #fff; flex-wrap: wrap; }
 .lightbox .lb-top .icon-btn { background: rgba(255, 255, 255, .1); color: #fff; border-color: rgba(255, 255, 255, .2); }
@@ -2191,3 +2191,6 @@ body.pk-open .mascot { display: none; }
 }
 .an2-insight { background: linear-gradient(90deg, #F3EEFF, #EAF4FF); }
 .an2-insight svg { color: #7C4DF0; }
+/* mic while recording: red round button, white stop square centred */
+.chat .chat-input .chat-bar .mic-btn.recording, .chat-input .mic-btn.recording { background: #D64545 !important; color: #fff !important; border-color: #D64545; display: inline-grid; place-items: center; grid-template-columns: none; gap: 0; padding: 0; animation: mic-pulse 1.2s ease-in-out infinite; }
+.chat-input .mic-btn.recording svg { width: 16px; height: 16px; fill: currentColor; }

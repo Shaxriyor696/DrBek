@@ -77,7 +77,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
   const MAX_REC_MS = 60000;
   const audioType = (t) => { const base = (t || '').split(';')[0]; return base === 'audio/mp4' || base === 'audio/x-m4a' ? 'audio/m4a' : base; };
   const toB64 = (blob) => new Promise((resolve, reject) => { const r = new FileReader(); r.onload = () => resolve(String(r.result).split(',')[1] || ''); r.onerror = reject; r.readAsDataURL(blob); });
-  const micIdle = () => { micBtn.classList.remove('rec'); micBtn.disabled = false; mount(micBtn, icon('mic')); micBtn.setAttribute('aria-label', 'Ovozli savol'); };
+  const micIdle = () => { micBtn.classList.remove('recording'); micBtn.disabled = false; mount(micBtn, icon('mic')); micBtn.setAttribute('aria-label', 'Ovozli savol'); };
   micBtn.addEventListener('click', async () => {
     if (rec) { rec.stop(); return; }
     if (!navigator.mediaDevices?.getUserMedia || typeof MediaRecorder === 'undefined') { toast('Bu brauzer ovoz yozişni qöllamaydi.'); return; }
@@ -114,7 +114,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
       const blob = new Blob(parts, { type: r.mimeType || pref || 'audio/webm' });
       if (blob.size < 1000) { micIdle(); return; }
       if (voiced !== null && voiced < 300) { micIdle(); toast('Ovoz eşitilmadi. Mikrofonga yaqinroq gapirib, qayta urinib köring.'); return; }
-      micBtn.classList.remove('rec'); micBtn.disabled = true; mount(micBtn, h('span', { class: 'xs' }, '…'));
+      micBtn.classList.remove('recording'); micBtn.disabled = true; mount(micBtn, h('span', { class: 'xs' }, '…'));
       const ph = ta.placeholder; ta.placeholder = 'Ovoz matnga aylantirilmoqda…';
       try {
         const res = await post('/api/chat/transcribe', { mimeType: audioType(blob.type), audio: await toB64(blob) });
@@ -126,7 +126,7 @@ export function createChat({ lessonId = null, topicId = null, threadId = null, o
     };
     r.start();
     rec = r;
-    micBtn.classList.add('rec'); mount(micBtn, icon('stop')); micBtn.setAttribute('aria-label', 'Yozişni töxtatiş');
+    micBtn.classList.add('recording'); mount(micBtn, icon('stop')); micBtn.setAttribute('aria-label', 'Yozişni töxtatiş');
   });
   const grow = () => { if (!ta.value) { ta.style.height = ''; return; } ta.style.height = 'auto'; ta.style.height = `${Math.min(ta.scrollHeight, 280)}px`; };
   ta.addEventListener('input', grow);

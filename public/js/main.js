@@ -45,7 +45,8 @@ const NAV = [
   { href: '/library', label: 'Kutubxona', icon: 'library', match: /^\/library/, sep: true },
   { href: '/analytics', label: 'Natijalar', icon: 'chart', match: /^\/analytics/ },
 ];
-const BOTTOM = NAV.slice(0, 5);
+// phone bottom bar: AI in the middle, Testlar at the end
+const BOTTOM = [0, 1, 4, 3, 2].map((i) => NAV[i]);
 // simple line icons (same set in the sidebar, bottom bar and the mobile menu sheet)
 const navIcon = (n) => icon(n.icon, 'nav-ic');
 
