@@ -1,7 +1,7 @@
-import { h, icon, mount, toast, confirmBox } from '../ui.js?v=c6f9a371';
-import { get, patch, post } from '../api.js?v=c6f9a371';
-import { loadMe, logout, navigate, state } from '../main.js?v=c6f9a371';
-import { READER_BGS, ROLES, courseText, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=c6f9a371';
+import { h, icon, mount, toast, confirmBox } from '../ui.js?v=d8a2b594';
+import { get, patch, post } from '../api.js?v=d8a2b594';
+import { loadMe, logout, navigate, state } from '../main.js?v=d8a2b594';
+import { READER_BGS, ROLES, courseText, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=d8a2b594';
 
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
 const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : v === '1'; } catch { return d; } };
