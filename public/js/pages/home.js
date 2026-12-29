@@ -1,4 +1,4 @@
-import { h, icon, mount, ring, fmtMin } from '../ui.js';
+import { h, icon, mount, ring, fmtMin, toast } from '../ui.js';
 import { get } from '../api.js';
 import { topicCard } from './topics.js';
 import { state } from '../main.js';
@@ -53,13 +53,25 @@ export async function dashboard({ el }) {
         h('span', {}, WD[(new Date(`${x.day}T12:00:00Z`).getUTCDay() + 6) % 7])))) : null);
   // phone layout: atlas banner, compact "continue" card, quick tiles, goal row, topic list
   const gp = Math.min(100, Math.round(s.goalPercent || 0));
-  const mAtlas = h('a', { class: 'm-only m-atlas', href: 'https://imedu.uz/#atlas' },
+  const mAtlas = h('a', { class: 'm-atlas', href: 'https://imedu.uz/#atlas' },
     h('div', { class: 'ma-txt' },
       h('span', { class: 'ma-eyebrow' }, icon('box', 'sm'), '3D ANATOMIYA ATLASI'),
       h('h2', {}, 'Inson tanasi'),
       h('p', {}, 'Skelet, muşaklar va içki a’zolarni 3D köring.'),
       h('span', { class: 'ma-btn' }, 'Atlasni oçiş', icon('right', 'sm'))),
     h('img', { src: '/assets/atlas-head.webp', alt: '', loading: 'lazy' }));
+  const mVideo = h('button', { type: 'button', class: 'm-video', onclick: () => toast('Video darslar tez orada qöşiladi.') },
+    h('img', { src: '/assets/topics/topic_03.webp', alt: '', loading: 'lazy' }),
+    h('div', { class: 'ma-txt' },
+      h('span', { class: 'ma-eyebrow' }, icon('video', 'sm'), 'ANIMATSION DARSLAR'),
+      h('h2', {}, 'Video darslar'),
+      h('p', {}, 'Yurak, hujayra va qon asoslarini qisqa videolarda örganing.'),
+      h('span', { class: 'ma-btn' }, 'Videolarni köriş', icon('play', 'sm'))));
+  const slides = [mAtlas, mVideo];
+  const track = h('div', { class: 'm-promo-track' }, slides);
+  const dots = slides.map((_, i) => h('button', { type: 'button', class: `m-dot${i ? '' : ' on'}`, 'aria-label': `${i + 1}-karta`, onclick: () => track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' }) }));
+  track.addEventListener('scroll', () => { const i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth)); dots.forEach((d, k) => d.classList.toggle('on', k === i)); }, { passive: true });
+  const mPromo = h('section', { class: 'm-only m-promo', 'aria-label': 'Atlas va video darslar' }, track, h('div', { class: 'm-dots' }, dots));
   const [lt, ...ls] = (c ? c.lessonTitle : 'Birinçi mavzuni tanlang').split(': ');
   const lsub = ls.join(': ');
   const cpct = c && c.total ? Math.round((c.read / c.total) * 100) : 0;
@@ -122,7 +134,7 @@ export async function dashboard({ el }) {
       h('p', { class: 'm-hello m-only' }, `Salom${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}`),
       h('div', { class: 'd-only' }, h('p', { class: 'hello' }, `${greeting()}${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}!`), h('h1', {}, 'Fiziologiyani tizimli örganing'), h('p', { class: 'sub' }, '15 asosiy mavzu · kitob asosida · Doktor AI bilan.')),
       t.access === 'review_preview' ? h('span', { class: 'preview-chip', title: 'Darslar kitobga asoslangan; özbekça matnlar Claude yordamida tayyorlangan va ekspert tekşiruvini kutmoqda.' }, icon('info', 'sm'), 'Oldindan köriş rejimi') : null),
-    mAtlas, mCont, mTiles, mGoal, mTest,
+    mPromo, mCont, mTiles, mGoal, mTest,
     h('div', { class: 'dash-hero' }, contCard, goal, cov),
     h('div', { class: 'kpi-row dash-kpis' },
       kpi({ img: 'topics', value: `${s.topicsRead} / 15`, label: 'mavzu öqilgan', foot: bar(covPct) }),
