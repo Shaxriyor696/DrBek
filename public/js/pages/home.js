@@ -64,7 +64,7 @@ export async function dashboard({ el }) {
   const lsub = ls.join(': ');
   const cpct = c && c.total ? Math.round((c.read / c.total) * 100) : 0;
   const mCont = h('a', { class: 'm-only m-cont', href: lessonHref, style: themeVars(heroTopic) },
-    h('img', { src: heroImg, alt: '' }),
+    h('img', { src: c?.cardImage || '/assets/topics/topic_03.webp', alt: '' }),
     h('div', { class: 'mc-txt' },
       h('span', { class: 'mc-chip' }, icon('book', 'sm'), c ? 'Öqişni davom ettiring' : 'Boşlaş'),
       h('h2', {}, lt),
