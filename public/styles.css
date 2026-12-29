@@ -2157,3 +2157,13 @@ body.pk-open .mascot { display: none; }
   .mc-btn { font-size: 12.5px; padding: 7px 11px; border-radius: 10px; gap: 5px; }
   .mc-btn .i { width: 11px; height: 11px; }
 }
+@media (max-width: 720px) {
+  .m-cont { padding: 9px 11px 10px 13px; border-radius: 16px; }
+  .m-cont > img { width: 46%; }
+  .mc-chip { font-size: 10px; padding: 2px 6px; }
+  .m-cont h2 { margin-top: 2px; font-size: 14px; line-height: 1.22; }
+  .m-cont p { font-size: 11px; }
+  .mc-foot { padding-top: 7px; }
+  .mc-prog { font-size: 11px; gap: 3px; }
+  .mc-btn { font-size: 12px; padding: 6px 10px; border-radius: 9px; }
+}
