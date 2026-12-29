@@ -1,9 +1,9 @@
 // App shell + client router.
-import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=e9c4a615';
-import { get, post } from './api.js?v=e9c4a615';
-import { mascot } from './mascot.js?v=e9c4a615';
-import { profileSub } from './common.js?v=e9c4a615';
-import { initProtection } from './protect.js?v=e9c4a615';
+import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=f2d7b836';
+import { get, post } from './api.js?v=f2d7b836';
+import { mascot } from './mascot.js?v=f2d7b836';
+import { profileSub } from './common.js?v=f2d7b836';
+import { initProtection } from './protect.js?v=f2d7b836';
 
 initProtection();
 
@@ -45,7 +45,8 @@ const NAV = [
   { href: '/library', label: 'Kutubxona', icon: 'library', match: /^\/library/, sep: true },
   { href: '/analytics', label: 'Natijalar', icon: 'chart', match: /^\/analytics/ },
 ];
-const BOTTOM = NAV.slice(0, 5);
+// phone bottom bar: AI in the middle, Testlar at the end
+const BOTTOM = [0, 1, 4, 3, 2].map((i) => NAV[i]);
 // simple line icons (same set in the sidebar, bottom bar and the mobile menu sheet)
 const navIcon = (n) => icon(n.icon, 'nav-ic');
 
@@ -77,7 +78,7 @@ const ROUTES = [
 
 const pageCache = {};
 async function loadPage(name) {
-  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=e9c4a615`);
+  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=f2d7b836`);
   return pageCache[name];
 }
 
