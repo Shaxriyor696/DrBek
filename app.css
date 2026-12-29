@@ -2167,3 +2167,19 @@ body.pk-open .mascot { display: none; }
   .mc-prog { font-size: 11px; gap: 3px; }
   .mc-btn { font-size: 12px; padding: 6px 10px; border-radius: 9px; }
 }
+/* continue card: the whole banner art is shown (art sits in the right half of every banner) */
+@media (max-width: 720px) {
+  .m-cont { background: #0E2350; }
+  .m-cont > img { left: 0; right: 0; top: 0; width: 100%; height: 100%; object-fit: cover; object-position: right center; opacity: 1; -webkit-mask-image: none; mask-image: none; }
+  .m-cont::before { content: ''; position: absolute; inset: 0; z-index: 0; background: linear-gradient(90deg, rgba(10,30,70,.92) 0%, rgba(10,30,70,.75) 42%, rgba(10,30,70,0) 62%); }
+  .mc-txt { max-width: 60%; }
+}
+/* continue card v3: the square topic art, whole, on the right; text and button on the left */
+@media (max-width: 720px) {
+  .m-cont { height: 128px; padding: 10px 12px 11px 13px; background: #0E2350; }
+  .m-cont::before { display: none; }
+  .m-cont > img { left: auto; right: 0; top: 0; width: 128px; height: 128px; object-fit: cover; object-position: center;
+    -webkit-mask-image: linear-gradient(90deg, transparent 0, #000 26%); mask-image: linear-gradient(90deg, transparent 0, #000 26%); }
+  .mc-txt, .mc-foot { margin-right: 112px; max-width: none; }
+  .mc-foot { padding-top: 6px; }
+}

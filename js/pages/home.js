@@ -1,9 +1,9 @@
-import { h, icon, mount, ring, fmtMin } from '../ui.js?v=b1e4f257';
-import { get } from '../api.js?v=b1e4f257';
-import { topicCard } from './topics.js?v=b1e4f257';
-import { state } from '../main.js?v=b1e4f257';
-import { themeVars } from '../topic-theme.js?v=b1e4f257';
-import { bookmarkButton } from '../common.js?v=b1e4f257';
+import { h, icon, mount, ring, fmtMin } from '../ui.js?v=c6f9a371';
+import { get } from '../api.js?v=c6f9a371';
+import { topicCard } from './topics.js?v=c6f9a371';
+import { state } from '../main.js?v=c6f9a371';
+import { themeVars } from '../topic-theme.js?v=c6f9a371';
+import { bookmarkButton } from '../common.js?v=c6f9a371';
 
 const WD = ['Du', 'Se', 'Ç', 'Pa', 'Ju', 'Şa', 'Ya'];
 const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };
@@ -64,7 +64,7 @@ export async function dashboard({ el }) {
   const lsub = ls.join(': ');
   const cpct = c && c.total ? Math.round((c.read / c.total) * 100) : 0;
   const mCont = h('a', { class: 'm-only m-cont', href: lessonHref, style: themeVars(heroTopic) },
-    h('img', { src: heroImg, alt: '' }),
+    h('img', { src: c?.cardImage || '/assets/topics/topic_03.webp', alt: '' }),
     h('div', { class: 'mc-txt' },
       h('span', { class: 'mc-chip' }, icon('book', 'sm'), c ? 'Öqişni davom ettiring' : 'Boşlaş'),
       h('h2', {}, lt),
