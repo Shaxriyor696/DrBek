@@ -24,23 +24,25 @@ function spanText(first, last) {
 function rhythmChart(rows, { labels, sub, fullLabels, currentIdx, avg }) {
   // drawn in real pixels at the container's width (redrawn on resize), so the height and the
   // text size stay fixed instead of the whole chart scaling up on wide screens
-  const H = 300; const L = 36; const R = 12; const T = 26; const B = 44;
+  const L = 36; const R = 12; const T = 26; const B = 44;
   const vals = rows.map((r) => Math.round(r.activeMinutes));
   const max = Math.max(...vals, 0);
   const step = max <= 10 ? 2 : max <= 25 ? 5 : max <= 60 ? 10 : 30;
-  const vmax = Math.max(step * 4, Math.ceil((max * 1.15) / step) * step);
+  const vmax = Math.max(step * 3, Math.ceil((max * 1.15) / step) * step);
+  let H = 300;
   const y = (v) => H - B - ((H - B - T) * v) / vmax;
   const wrap = h('div', { class: 'rh-chart' });
   const tip = h('div', { class: 'rh-tip', role: 'status', 'aria-live': 'polite' });
   const render = (W) => {
+  H = W < 560 ? 200 : 300;
   const svg = document.createElementNS(NS, 'svg');
   svg.setAttribute('viewBox', `0 0 ${W} ${H}`); svg.setAttribute('class', 'chart rh-svg');
   svg.setAttribute('role', 'img');
   svg.setAttribute('aria-label', `Öqiş vaqti: ${rows.map((r, i) => `${fullLabels[i]} ${vals[i]} daqiqa`).join(', ')}`);
   const el = (t, a, txt, parent = svg) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); if (txt !== undefined) e.textContent = txt; parent.appendChild(e); return e; };
   const defs = el('defs', {});
-  defs.innerHTML = '<linearGradient id="rh-soft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#6DA5E5"/><stop offset="1" stop-color="#CBDAED"/></linearGradient>'
-    + '<linearGradient id="rh-now" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0B66D0"/><stop offset="1" stop-color="#0B66D0"/></linearGradient>';
+  defs.innerHTML = '<linearGradient id="rh-soft" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7FD3F7"/><stop offset="1" stop-color="#B9C8FF"/></linearGradient>'
+    + '<linearGradient id="rh-now" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset=".55" stop-color="#4F6BEF"/><stop offset="1" stop-color="#0B66D0"/></linearGradient>';
   for (let v = 0; v <= vmax; v += step) {
     el('line', { x1: L, x2: W - R, y1: y(v), y2: y(v), stroke: v === 0 ? '#C3D4E8' : '#E6EDF5', 'stroke-width': 1 });
     el('text', { x: L - 8, y: y(v) + 4, 'font-size': 11.5, 'text-anchor': 'end', fill: '#788595' }, v);
@@ -59,7 +61,7 @@ function rhythmChart(rows, { labels, sub, fullLabels, currentIdx, avg }) {
       el('rect', { x, y: base - 3, width: w, height: 3, rx: 1.5, fill: '#D4E0EF' }, undefined, g);
     }
     if (v > 0 && (v === max || now)) el('text', { x: cx, y: top - 8, 'font-size': 13, 'font-weight': 800, 'text-anchor': 'middle', fill: '#0B1F3F' }, v, g);
-    el('text', { x: cx, y: H - B + 20, 'font-size': 12.5, 'font-weight': now ? 800 : 600, 'text-anchor': 'middle', fill: now ? '#0B66D0' : '#4C5F7A' }, labels[i], g);
+    el('text', { x: cx, y: H - B + 20, 'font-size': 12.5, 'font-weight': now ? 800 : 600, 'text-anchor': 'middle', fill: now ? '#6D4AE0' : '#4C5F7A' }, labels[i], g);
     if (sub) el('text', { x: cx, y: H - B + 36, 'font-size': 11, 'text-anchor': 'middle', fill: '#97A1AE' }, sub[i], g);
     bars.push({ g, cx, top: v > 0 ? top : y(0) - 3, v, i });
   });
@@ -159,8 +161,7 @@ export async function analytics({ el, query }) {
               range === 'month' ? null : h('span', { class: 'pill-stat' }, h('small', {}, 'Faol kunlar'), h('b', {}, `${activeDays} / ${rows.length}`)))),
           rhythmChart(rows, { labels, sub, fullLabels, currentIdx: rows.length - 1, avg }),
           h('p', { class: 'an2-insight' }, icon('sparkles', 'sm'),
-            rows[peak]?.activeMinutes > 0 ? ['Eng faol: ', h('b', {}, fullLabels[peak]), ` — ${Math.round(rows[peak].activeMinutes)} daqiqa. Kunlik maqsadingiz ${a.dailyGoal} daqiqa.`] : 'Hali öqiş vaqti yöq — birinçi darsni oçing, grafik şu yerda paydo böladi.'),
-          h('p', { class: 'xs muted', style: { margin: '4px 0 0' } }, `Faqat faol öqiş vaqti hisoblanadi (2 daqiqa harakatsizlikdan keyin töxtaydi). Vaqt zonasi: ${a.timezone}.`)),
+            h('span', {}, rows[peak]?.activeMinutes > 0 ? ['Eng faol: ', h('b', {}, fullLabels[peak]), ` — ${Math.round(rows[peak].activeMinutes)} daqiqa. Kunlik maqsadingiz ${a.dailyGoal} daqiqa.`] : 'Hali öqiş vaqti yöq — birinçi darsni oçing, grafik şu yerda paydo böladi.'))),
 
         h('div', { class: 'an2-side' },
           h('section', { class: 'card pad an2-goal' },
