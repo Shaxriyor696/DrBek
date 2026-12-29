@@ -1,8 +1,9 @@
-import { h, icon, mount, ring, fmtMin } from '../ui.js?v=c4e7a918';
-import { get } from '../api.js?v=c4e7a918';
-import { topicCard } from './topics.js?v=c4e7a918';
-import { state } from '../main.js?v=c4e7a918';
-import { themeVars } from '../topic-theme.js?v=c4e7a918';
+import { h, icon, mount, ring, fmtMin } from '../ui.js?v=d2a6f813';
+import { get } from '../api.js?v=d2a6f813';
+import { topicCard } from './topics.js?v=d2a6f813';
+import { state } from '../main.js?v=d2a6f813';
+import { themeVars } from '../topic-theme.js?v=d2a6f813';
+import { bookmarkButton } from '../common.js?v=d2a6f813';
 
 const WD = ['Du', 'Se', 'Ç', 'Pa', 'Ju', 'Şa', 'Ya'];
 const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };
@@ -50,18 +51,50 @@ export async function dashboard({ el }) {
       week.map((x, i) => h('div', { class: `mw-col${i === week.length - 1 ? ' now' : ''}`, title: `${x.day}: ${Math.round(x.minutes)} daqiqa` },
         h('div', { class: 'mw-track' }, h('i', { style: { height: `${x.minutes > 0 ? Math.max(8, (x.minutes / wmax) * 100) : 0}%` } })),
         h('span', {}, WD[(new Date(`${x.day}T12:00:00Z`).getUTCDay() + 6) % 7])))) : null);
-  // phone layout: a slim goal card and a "next step" list instead of the ring / coverage / KPI tiles
+  // phone layout: atlas banner, compact "continue" card, quick tiles, goal row, topic list
   const gp = Math.min(100, Math.round(s.goalPercent || 0));
+  const mAtlas = h('a', { class: 'm-only m-atlas', href: 'https://imedu.uz/#atlas' },
+    h('div', { class: 'ma-txt' },
+      h('span', { class: 'ma-eyebrow' }, icon('box', 'sm'), '3D ANATOMIYA ATLASI'),
+      h('h2', {}, 'Inson tanasi'),
+      h('p', {}, 'Skelet, muşaklar va içki a’zolarni 3D köring.'),
+      h('span', { class: 'ma-btn' }, 'Atlasni oçiş', icon('right', 'sm'))),
+    h('img', { src: '/assets/atlas-head.webp', alt: '', loading: 'lazy' }));
+  const [lt, ...ls] = (c ? c.lessonTitle : 'Birinçi mavzuni tanlang').split(': ');
+  const lsub = ls.join(': ');
+  const cpct = c && c.total ? Math.round((c.read / c.total) * 100) : 0;
+  const mCont = h('a', { class: 'm-only m-cont', href: lessonHref, style: themeVars(heroTopic) },
+    h('img', { src: heroImg, alt: '' }),
+    h('div', { class: 'mc-txt' },
+      h('span', { class: 'mc-chip' }, icon('book', 'sm'), c ? 'Öqişni davom ettiring' : 'Boşlaş'),
+      h('h2', {}, lt),
+      lsub ? h('p', {}, lsub.charAt(0).toUpperCase() + lsub.slice(1)) : (c ? null : h('p', {}, `15 ta mavzu · ${s.lessonsTotal} ta bölim`))),
+    h('div', { class: 'mc-foot' },
+      c ? h('div', { class: 'mc-prog' }, h('span', {}, `${c.read} / ${c.total} bölim`),
+        h('div', { class: 'track', role: 'progressbar', 'aria-valuenow': cpct, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-label': 'Mavzu progressi' }, h('i', { style: { width: `${cpct ? Math.max(cpct, 4) : 0}%` } }))) : h('div', { class: 'grow' }),
+      h('span', { class: 'mc-btn' }, icon('play', 'sm'), c ? 'Davom etiş' : 'Mavzular')));
+  const rqHref = rq.items[0] ? `/topics/${rq.items[0].topicId}/sections/${rq.items[0].lessonId}` : '/analytics';
+  const tile = (img, label, href) => h('a', { class: 'm-tile', href }, h('span', { class: 'mt-ic' }, img), h('span', {}, label));
+  const mTiles = h('nav', { class: 'm-only m-tiles', 'aria-label': 'Tezkor bölimlar' },
+    tile(h('img', { src: '/assets/nav/library.webp', alt: '' }), 'Mavzular', '/topics'),
+    tile(h('img', { src: '/assets/nav/practice.webp', alt: '' }), 'Testlar', '/practice'),
+    tile(h('span', { class: 'mt-svg' }, icon('refresh')), 'Takrorlaş', rqHref),
+    tile(h('img', { src: '/assets/nav/analytics.webp', alt: '' }), 'Natijalar', '/analytics'));
   const mGoal = h('section', { class: 'card m-goal m-only' },
-    h('div', { class: 'row between' }, h('b', {}, 'Bugungi maqsad'), h('b', {}, `${Math.round(s.todayMinutes)} / ${s.dailyGoal} daq`)),
-    h('div', { class: 'progress', role: 'progressbar', 'aria-valuenow': gp, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-label': 'Bugungi maqsad' }, h('span', { style: { width: `${gp ? Math.max(gp, 3) : 0}%` } })),
-    h('span', { class: 'small muted' }, left > 0 ? `${left} daqiqa qoldi · ${gp}%` : 'Bugungi maqsad bajarildi'));
-  const step = (ic, title, sub, href) => h('a', { class: 'step-row', href }, h('span', { class: 'step-ic' }, icon(ic)), h('span', { class: 'grow' }, h('b', {}, title), h('span', {}, sub)), icon('right'));
-  const steps = h('section', { class: 'm-only m-steps' },
-    h('h2', {}, 'Keyingi qadam'),
-    step('test', 'Mavzudan test', c ? `${c.topicTitle} · test` : 'Avval mavzu tanlang', c ? `/practice?topic=${c.topicId}` : '/practice'),
-    step('chart', 'Natijalar', 'Öqiş ritmi va faollik', '/analytics'),
-    step('refresh', 'Takrorlaş', `${rq.items.length} ta bölim`, rq.items[0] ? `/topics/${rq.items[0].topicId}/sections/${rq.items[0].lessonId}` : '/analytics'));
+    h('div', { class: 'mg-row' },
+      h('span', { class: 'mg-ic' }, icon('clock')),
+      h('div', { class: 'grow' }, h('b', {}, 'Bugungi maqsad'), h('span', {}, left > 0 ? `${left} daqiqa qoldi` : 'Bajarildi!')),
+      h('b', { class: 'mg-val' }, `${Math.round(s.todayMinutes)} / ${s.dailyGoal} daq`)),
+    h('div', { class: 'progress', role: 'progressbar', 'aria-valuenow': gp, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-label': 'Bugungi maqsad' }, h('span', { style: { width: `${gp ? Math.max(gp, 3) : 0}%` } })));
+  const mTest = h('a', { class: 'm-only m-test', href: c ? `/practice?topic=${c.topicId}` : '/practice' },
+    h('span', { class: 'mt-ic' }, h('img', { src: '/assets/nav/practice.webp', alt: '' })),
+    h('span', { class: 'grow' }, h('b', {}, 'Mavzudan test'), h('span', {}, c ? c.topicTitle : 'Avval mavzu tanlang')),
+    icon('right'));
+  const mTopics = h('div', { class: 'm-only m-tlist card' }, t.topics.slice(0, 3).map((tp) => h('div', { class: 'm-trow' },
+    h('a', { class: 'm-tlink', href: `/topics/${tp.id}` },
+      h('img', { src: tp.cardImage, alt: '', loading: 'lazy' }),
+      h('span', { class: 'grow' }, h('b', {}, tp.title), h('span', {}, tp.description || ''))),
+    bookmarkButton({ targetType: 'topic', targetId: tp.id, title: `${tp.id} ${tp.title}` }, tp.saved, 'bm'))));
   const covPct = Math.round((s.topicsRead / 15) * 100);
   const lessPct = s.lessonsTotal ? Math.round((s.lessonsRead / s.lessonsTotal) * 100) : 0;
   const cov = h('section', { class: 'card pad dcov' },
@@ -89,15 +122,16 @@ export async function dashboard({ el }) {
       h('p', { class: 'm-hello m-only' }, `Salom${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}`),
       h('div', { class: 'd-only' }, h('p', { class: 'hello' }, `${greeting()}${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}!`), h('h1', {}, 'Fiziologiyani tizimli örganing'), h('p', { class: 'sub' }, '15 asosiy mavzu · kitob asosida · Doktor AI bilan.')),
       t.access === 'review_preview' ? h('span', { class: 'preview-chip', title: 'Darslar kitobga asoslangan; özbekça matnlar Claude yordamida tayyorlangan va ekspert tekşiruvini kutmoqda.' }, icon('info', 'sm'), 'Oldindan köriş rejimi') : null),
-    h('div', { class: 'dash-hero' }, contCard, mGoal, goal, cov),
-    steps,
+    mAtlas, mCont, mTiles, mGoal, mTest,
+    h('div', { class: 'dash-hero' }, contCard, goal, cov),
     h('div', { class: 'kpi-row dash-kpis' },
       kpi({ img: 'topics', value: `${s.topicsRead} / 15`, label: 'mavzu öqilgan', foot: bar(covPct) }),
       kpi({ img: 'library', value: `${s.lessonsRead} / ${s.lessonsTotal}`, label: 'bölim öqilgan', foot: bar(lessPct, 'blue') }),
       kpi({ img: 'practice', value: s.accuracy === null ? '—' : `${Math.round(s.accuracy)}%`, label: 'test aniqligi', foot: s.accuracy === null ? h('a', { class: 'kpi-link', href: '/practice' }, 'Birinçi testni yeçing', icon('arrowRight', 'sm')) : h('span', { class: `score ${s.accuracy >= 80 ? 'g' : s.accuracy >= 60 ? 'y' : 'r'}` }, `${s.attempts} ta uriniş`) }),
       kpi({ img: 'analytics', value: fmtMin(s.todayMinutes), label: 'bugun öqilgan vaqt', foot: h('span', { class: 'kpi-note' }, s.streak ? `${s.streak} kunlik seriya` : 'Seriyani bugun boşlang') })),
     review,
-    h('div', { class: 'sec-title' }, h('h2', {}, 'Asosiy mavzular'), h('a', { href: '/topics' }, 'Barça 15 mavzu', icon('arrowRight', 'sm'))),
-    h('div', { class: 'grid g3' }, t.topics.slice(0, 6).map((tp) => topicCard(tp))),
-    h('a', { class: 'more-bar', href: '/topics#topic-07' }, icon('eye'), '07–15 mavzularni köriş', icon('arrowRight', 'sm')));
+    h('div', { class: 'sec-title' }, h('h2', {}, 'Asosiy mavzular'), h('a', { href: '/topics' }, 'Barça 15 mavzu', icon('arrowRight', 'sm d-icon'))),
+    mTopics,
+    h('div', { class: 'grid g3 d-grid' }, t.topics.slice(0, 6).map((tp) => topicCard(tp))),
+    h('a', { class: 'more-bar d-grid', href: '/topics#topic-07' }, icon('eye'), '07–15 mavzularni köriş', icon('arrowRight', 'sm')));
 }

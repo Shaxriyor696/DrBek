@@ -3,9 +3,9 @@
 // tools/build-demo.mjs); the student's own state (progress, reading time, saved items,
 // notes, tests, chats) lives in localStorage. The AI goes through the AI Worker when
 // window.DS_AI_URL is set (see aiAnswer); otherwise only matching book passages are shown.
-import { ApiErr } from './api.js?v=c4e7a918';
-import { normalizeSearchText as norm } from './search-text.js?v=c4e7a918';
-import { mergeState } from './sync-merge.js?v=c4e7a918';
+import { ApiErr } from './api.js?v=d2a6f813';
+import { normalizeSearchText as norm } from './search-text.js?v=d2a6f813';
+import { mergeState } from './sync-merge.js?v=d2a6f813';
 
 const KEY = 'ds-demo-state-v1';
 const TZ_DEF = 'Asia/Tashkent';
