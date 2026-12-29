@@ -2136,3 +2136,9 @@ body.pk-open .mascot { display: none; }
   .m-atlas .ma-txt { position: static; max-width: 56%; }
   .m-atlas .ma-txt > :not(.ma-btn) { position: relative; z-index: 1; }
 }
+/* atlas card mirrored: head on the left, text + button on the right */
+@media (max-width: 720px) {
+  .m-atlas { justify-content: flex-end; background: linear-gradient(100deg, #CFE0F7 0%, #8FB8EA 25%, #2F7FDB 55%, #0B66D0 100%); }
+  .m-atlas img { right: auto; left: -4px; max-width: 50%; -webkit-mask-image: linear-gradient(270deg, transparent 0, #000 22%); mask-image: linear-gradient(270deg, transparent 0, #000 22%); }
+  .m-atlas .ma-txt { max-width: 54%; padding: 14px 14px 14px 0; }
+}
