@@ -2142,3 +2142,18 @@ body.pk-open .mascot { display: none; }
   .m-atlas img { right: auto; left: -4px; max-width: 50%; -webkit-mask-image: linear-gradient(270deg, transparent 0, #000 22%); mask-image: linear-gradient(270deg, transparent 0, #000 22%); }
   .m-atlas .ma-txt { max-width: 54%; padding: 14px 14px 14px 0; }
 }
+/* continue card: clearly smaller than the atlas card */
+@media (max-width: 720px) {
+  .m-cont { min-height: 0; padding: 11px 12px 12px 14px; border-radius: 18px; }
+  .m-cont > img { width: 52%; }
+  .mc-txt { max-width: 70%; gap: 3px; }
+  .mc-chip { font-size: 10.5px; padding: 3px 7px; border-radius: 7px; }
+  .mc-chip .i { width: 12px; height: 12px; }
+  .m-cont h2 { margin-top: 3px; font-size: 15.5px; line-height: 1.25; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
+  .m-cont p { font-size: 11.5px; }
+  .mc-foot { padding-top: 9px; gap: 10px; align-items: center; }
+  .mc-prog { font-size: 11.5px; gap: 4px; }
+  .mc-prog .track { height: 4px; }
+  .mc-btn { font-size: 12.5px; padding: 7px 11px; border-radius: 10px; gap: 5px; }
+  .mc-btn .i { width: 11px; height: 11px; }
+}
