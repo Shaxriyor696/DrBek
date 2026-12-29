@@ -2189,3 +2189,5 @@ body.pk-open .mascot { display: none; }
   .m-cont .mc-prog { position: relative; z-index: 1; }
   .m-cont .mc-btn { position: absolute; right: 12px; bottom: 11px; z-index: 2; box-shadow: 0 4px 12px rgba(4,26,63,.35); }
 }
+.an2-insight { background: linear-gradient(90deg, #F3EEFF, #EAF4FF); }
+.an2-insight svg { color: #7C4DF0; }
