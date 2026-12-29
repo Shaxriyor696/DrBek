@@ -1,9 +1,9 @@
-import { h, icon, mount, ring, fmtMin, toast } from '../ui.js?v=a4c8e217';
-import { get } from '../api.js?v=a4c8e217';
-import { topicCard } from './topics.js?v=a4c8e217';
-import { state } from '../main.js?v=a4c8e217';
-import { themeVars } from '../topic-theme.js?v=a4c8e217';
-import { bookmarkButton } from '../common.js?v=a4c8e217';
+import { h, icon, mount, ring, fmtMin, toast } from '../ui.js?v=c7f2a549';
+import { get } from '../api.js?v=c7f2a549';
+import { topicCard } from './topics.js?v=c7f2a549';
+import { state } from '../main.js?v=c7f2a549';
+import { themeVars } from '../topic-theme.js?v=c7f2a549';
+import { bookmarkButton } from '../common.js?v=c7f2a549';
 
 const WD = ['Du', 'Se', 'Ç', 'Pa', 'Ju', 'Şa', 'Ya'];
 const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };
@@ -67,7 +67,16 @@ export async function dashboard({ el }) {
       h('h2', {}, 'Video darslar'),
       h('p', {}, 'Yurak, hujayra va qon asoslarini qisqa videolarda örganing.'),
       h('span', { class: 'ma-btn' }, 'Videolarni köriş', icon('play', 'sm'))));
-  const slides = [mAtlas, mVideo];
+  const promo = (cls, href, img, ic, eyebrow, title, text, btn) => h('a', { class: `m-video ${cls}`, href },
+    h('img', { src: img, alt: '', loading: 'lazy' }),
+    h('div', { class: 'ma-txt' },
+      h('span', { class: 'ma-eyebrow' }, icon(ic, 'sm'), eyebrow),
+      h('h2', {}, title),
+      h('p', {}, text),
+      h('span', { class: 'ma-btn' }, btn, icon('right', 'sm'))));
+  const mTopicsCard = promo('pv-topics', '/topics', '/assets/topics/topic_01.webp', 'book', 'FIZIOLOGIYA', 'Mavzular', 'Hujayradan qon aylanişigaça mavzularni tartib bilan öqing.', 'Mavzularni oçiş');
+  const mQuiz = promo('pv-quiz', '/practice?topic=04', '/assets/topics/topic_04.webp', 'test', 'BILIMNI MUSTAHKAMLAŞ', 'Qon aylaniş testi', 'Bosim, oqim va qarşilik qanday boğlangan?', 'Testni boşlaş');
+  const slides = [mAtlas, mVideo, mTopicsCard, mQuiz];
   const track = h('div', { class: 'm-promo-track' }, slides);
   const dots = slides.map((_, i) => h('button', { type: 'button', class: `m-dot${i ? '' : ' on'}`, 'aria-label': `${i + 1}-karta`, onclick: () => track.scrollTo({ left: i * track.clientWidth, behavior: 'smooth' }) }));
   track.addEventListener('scroll', () => { const i = Math.round(track.scrollLeft / Math.max(1, track.clientWidth)); dots.forEach((d, k) => d.classList.toggle('on', k === i)); }, { passive: true });

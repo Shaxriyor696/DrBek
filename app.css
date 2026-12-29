@@ -2217,3 +2217,25 @@ body.pk-open .mascot { display: none; }
   .m-video .ma-btn { position: absolute; right: 14px; bottom: 14px; z-index: 2; margin: 0; color: #0E2350; box-shadow: 0 4px 12px rgba(0,0,0,.25); }
   .m-video .ma-btn .i { width: 12px; height: 12px; fill: currentColor; }
 }
+@media (max-width: 720px) {
+  a.m-video { text-decoration: none; }
+  .m-video.pv-topics { background: linear-gradient(100deg, #2A2F63 0%, #2B2A66 45%, #2A2259 100%); }
+  .m-video.pv-topics .ma-eyebrow { color: #CFC6FF; }
+  .m-video.pv-topics .ma-btn { color: #2A2259; }
+  .m-video.pv-quiz { background: linear-gradient(100deg, #3A2140 0%, #4A2140 45%, #521F3C 100%); }
+  .m-video.pv-quiz .ma-eyebrow { color: #F7C9D6; }
+  .m-video.pv-quiz .ma-btn { color: #521F3C; }
+  .m-video.pv-topics .ma-btn .i, .m-video.pv-quiz .ma-btn .i { fill: none; width: 14px; height: 14px; }
+}
+@media (max-width: 720px) {
+  .m-video .ma-txt { padding-bottom: 58px; max-width: 54%; }
+  .m-video.pv-quiz h2 { font-size: 22px; }
+  .m-promo-track { align-items: stretch; }
+}
+@media (max-width: 720px) {
+  .m-video .ma-txt { padding: 14px 12px 54px 0; max-width: 58%; gap: 5px; }
+  .m-video .ma-eyebrow { font-size: 10.5px; letter-spacing: .04em; }
+  .m-video h2, .m-video.pv-quiz h2 { font-size: 23px; }
+  .m-video p { font-size: 12.5px; }
+  .m-video img { left: -10px; }
+}
