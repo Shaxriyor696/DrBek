@@ -2042,3 +2042,12 @@ body.pk-open .mascot { display: none; }
 .sc-item.danger, .sc-item.danger svg.i:first-child { color: var(--danger); }
 .notif-tab .sc-tog:first-of-type { border-top: 0; }
 .set-card.sc .sc-head p { margin: 2px 0 0 !important; font-size: 12.5px; }
+
+/* password show/hide eye */
+.pw-wrap{position:relative}
+.pw-wrap input{width:100%;padding-right:48px}
+.pw-eye{position:absolute;right:4px;top:50%;transform:translateY(-50%);width:40px;height:40px;display:grid;place-items:center;border:0;background:transparent;color:var(--text-2);border-radius:10px;cursor:pointer;padding:0}
+.pw-eye .i{width:21px;height:21px}
+.pw-eye:hover{color:var(--primary);background:var(--accent)}
+.pw-eye[aria-pressed=true]{color:var(--primary)}
+.pw-wrap input::-ms-reveal{display:none}

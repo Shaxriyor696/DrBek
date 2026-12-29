@@ -1,7 +1,7 @@
-import { h, icon, mount, toast } from '../ui.js?v=b9d2f735';
-import { post, patch } from '../api.js?v=b9d2f735';
-import { loadMe, state } from '../main.js?v=b9d2f735';
-import { roleFields } from '../common.js?v=b9d2f735';
+import { h, icon, mount, toast } from '../ui.js?v=c4e7a918';
+import { post, patch } from '../api.js?v=c4e7a918';
+import { loadMe, state } from '../main.js?v=c4e7a918';
+import { roleFields } from '../common.js?v=c4e7a918';
 
 function layout(title, sub, form, which) {
   return h('div', { class: 'auth' },
@@ -29,7 +29,20 @@ function field(name, label, attrs = {}) {
   const input = h('input', { id: `f-${name}`, name, ...attrs });
   const err = h('div', { class: 'err', id: `e-${name}`, role: 'alert' });
   input.setAttribute('aria-describedby', `e-${name}`);
-  return { wrap: h('div', { class: 'field' }, h('label', { for: `f-${name}` }, label), input, err), input, err };
+  let box = input;
+  if (attrs.type === 'password') {
+    const eye = h('button', { type: 'button', class: 'pw-eye', 'aria-label': 'Parolni körsatiş', 'aria-pressed': 'false' }, icon('eyeOff'));
+    eye.addEventListener('click', () => {
+      const show = input.type === 'password';
+      input.type = show ? 'text' : 'password';
+      eye.setAttribute('aria-pressed', String(show));
+      eye.setAttribute('aria-label', show ? 'Parolni yaşiriş' : 'Parolni körsatiş');
+      eye.replaceChildren(icon(show ? 'eye' : 'eyeOff'));
+      const n = input.value.length; input.focus({ preventScroll: true }); try { input.setSelectionRange(n, n); } catch { /* ignore */ }
+    });
+    box = h('div', { class: 'pw-wrap' }, input, eye);
+  }
+  return { wrap: h('div', { class: 'field' }, h('label', { for: `f-${name}` }, label), box, err), input, err };
 }
 
 function bindForm(form, fields, submitBtn, action) {
