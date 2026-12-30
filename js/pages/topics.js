@@ -1,9 +1,9 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=f4a8c923';
-import { get } from '../api.js?v=f4a8c923';
-import { bookmarkButton } from '../common.js?v=f4a8c923';
-import { loc } from '../main.js?v=f4a8c923';
-import { normalizeSearchText as norm } from '../search-text.js?v=f4a8c923';
-import { themeVars } from '../topic-theme.js?v=f4a8c923';
+import { h, icon, mount, emptyBox } from '../ui.js?v=a2d6b184';
+import { get } from '../api.js?v=a2d6b184';
+import { bookmarkButton } from '../common.js?v=a2d6b184';
+import { loc } from '../main.js?v=a2d6b184';
+import { normalizeSearchText as norm } from '../search-text.js?v=a2d6b184';
+import { themeVars } from '../topic-theme.js?v=a2d6b184';
 
 export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 
@@ -90,9 +90,9 @@ export async function topic({ el, params, setTitle }) {
   };
   const has = [
     ['lightbulb', 'Tuşuntirişlar', cov.summaryUz.found > 0],
-    ['file', 'Asosiy atamalar', true],
+    ['file', 'Atamalar', true],
     ['image', 'Rasmlar', cov.figures.included > 0],
-    ['book', 'Ma’lumot (UZ)', d.sections.some((s) => s.translation || s.own)],
+    ['book', 'Ma’lumot', d.sections.some((s) => s.translation || s.own)],
     ['test', 'Test', d.topicQuestionCount > 0],
     ['layers', 'Manbalar', d.books.length > 0],
   ];
