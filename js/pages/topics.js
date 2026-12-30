@@ -1,9 +1,9 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=e6c2f437';
-import { get } from '../api.js?v=e6c2f437';
-import { bookmarkButton } from '../common.js?v=e6c2f437';
-import { loc } from '../main.js?v=e6c2f437';
-import { normalizeSearchText as norm } from '../search-text.js?v=e6c2f437';
-import { themeVars } from '../topic-theme.js?v=e6c2f437';
+import { h, icon, mount, emptyBox } from '../ui.js?v=a7d4e823';
+import { get } from '../api.js?v=a7d4e823';
+import { bookmarkButton } from '../common.js?v=a7d4e823';
+import { loc } from '../main.js?v=a7d4e823';
+import { normalizeSearchText as norm } from '../search-text.js?v=a7d4e823';
+import { themeVars } from '../topic-theme.js?v=a7d4e823';
 
 export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 
@@ -127,7 +127,7 @@ export async function topic({ el, params, setTitle }) {
           d.topicQuestionCount
             ? h('a', { class: 'act-row', href: `/practice?topic=${t.id}` },
               h('span', { class: 'act-ic' }, icon('test')),
-              h('span', { class: 'grow' }, h('b', {}, 'Mavzu böyiça test'), h('span', {}, `10 ta savol · ${d.topicQuestionCount} savollik bank`)),
+              h('span', { class: 'grow' }, h('b', {}, 'Mavzu böyiça test'), h('span', {}, `Jami ${d.topicQuestionCount} ta savol · har safar 10 tasi`)),
               icon('right'))
             : h('div', { class: 'act-row off', 'aria-disabled': 'true' },
               h('span', { class: 'act-ic' }, icon('test')),

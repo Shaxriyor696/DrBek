@@ -1,7 +1,7 @@
-import { h, icon, mount, toast } from '../ui.js?v=e6c2f437';
-import { post, patch } from '../api.js?v=e6c2f437';
-import { loadMe, state } from '../main.js?v=e6c2f437';
-import { roleFields } from '../common.js?v=e6c2f437';
+import { h, icon, mount, toast } from '../ui.js?v=a7d4e823';
+import { post, patch } from '../api.js?v=a7d4e823';
+import { loadMe, state } from '../main.js?v=a7d4e823';
+import { roleFields } from '../common.js?v=a7d4e823';
 
 function layout(title, sub, form, which) {
   return h('div', { class: 'auth' },

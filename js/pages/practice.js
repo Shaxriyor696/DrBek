@@ -1,6 +1,6 @@
-import { h, icon, mount, toast, rid, emptyBox, confirmBox, fmtDate, inline, ring } from '../ui.js?v=e6c2f437';
-import { get, post, put } from '../api.js?v=e6c2f437';
-import { setDirty } from '../main.js?v=e6c2f437';
+import { h, icon, mount, toast, rid, emptyBox, confirmBox, fmtDate, inline, ring } from '../ui.js?v=a7d4e823';
+import { get, post, put } from '../api.js?v=a7d4e823';
+import { setDirty } from '../main.js?v=a7d4e823';
 
 const pct = (a) => (a.percent === null || a.percent === undefined ? '—' : `${a.percent}%`);
 
@@ -20,15 +20,28 @@ export async function practice({ el, query, navigate, state }) {
   const lessonSel = h('select', { id: 'q-lesson', 'aria-label': 'Bölim' });
   const fillLessons = () => {
     const ls = topic.lessons.filter((l) => l.available > 0);
-    mount(lessonSel, h('option', { value: '' }, `Butun mavzu · ${topic.available} savol`),
-      ls.map((l, k) => h('option', { value: l.id, selected: scopeType === 'lesson' && scopeId === l.id }, `${k + 1}. ${l.title} · ${l.available}`)));
+    mount(lessonSel, h('option', { value: '' }, `Butun mavzu (${topic.available} ta savol)`),
+      ls.map((l, k) => h('option', { value: l.id, selected: scopeType === 'lesson' && scopeId === l.id }, `${k + 1}. ${l.title} (${l.available} ta savol)`)));
     if (!(scopeType === 'lesson' && ls.some((l) => l.id === scopeId))) { scopeType = 'topic'; scopeId = topic.id; }
+    hint();
   };
+  // One plain sentence under the count, so "5 / 10 / 20" and "30 ta savol" no longer look like
+  // two different numbers for the same thing.
+  const countHint = h('p', { class: 'q-hint' });
+  const modeHint = h('p', { class: 'q-hint' });
+  const avail = () => (scopeType === 'lesson' ? topic.lessons.find((l) => l.id === scopeId)?.available : topic.available) || 0;
+  function hint() {
+    const n = avail();
+    countHint.textContent = n
+      ? `Bu yerda jami ${n} ta savol bor. Har safar ${Math.min(count, n)} tasi tasodifiy tanlanadi — qayta topşirsangiz, boşqa savollar ham çiqadi.`
+      : '';
+    modeHint.textContent = mode === 'exam' ? 'Javoblar va natija test oxirida körsatiladi.' : 'Har savoldan keyin töğri javob va izoh darhol körsatiladi.';
+  }
   if (topic) fillLessons();
   topicSel.addEventListener('change', () => { topic = withQ.find((t) => t.id === topicSel.value); scopeType = 'topic'; scopeId = topic.id; fillLessons(); });
-  lessonSel.addEventListener('change', () => { if (lessonSel.value) { scopeType = 'lesson'; scopeId = lessonSel.value; } else { scopeType = 'topic'; scopeId = topic.id; } });
+  lessonSel.addEventListener('change', () => { if (lessonSel.value) { scopeType = 'lesson'; scopeId = lessonSel.value; } else { scopeType = 'topic'; scopeId = topic.id; } hint(); });
   const chipGroup = (vals, cur, set, label) => {
-    const bs = vals.map(([v, l]) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(v === cur), onclick: () => { set(v); bs.forEach((b, i) => b.setAttribute('aria-pressed', String(vals[i][0] === v))); } }, l));
+    const bs = vals.map(([v, l]) => h('button', { type: 'button', class: 'chip', 'aria-pressed': String(v === cur), onclick: () => { set(v); hint(); bs.forEach((b, i) => b.setAttribute('aria-pressed', String(vals[i][0] === v))); } }, l));
     return h('div', { class: 'row', role: 'group', 'aria-label': label, style: { flexWrap: 'wrap' } }, bs);
   };
   let key = rid();
@@ -38,20 +51,20 @@ export async function practice({ el, query, navigate, state }) {
     startBtn.disabled = true;
     try {
       const r = await post('/api/quiz-attempts', { scopeType, scopeId, count, mode, clientKey: key });
-      if (r.insufficient) toast(`Bankda faqat ${r.available} ta savol bor — şunça savol berildi.`);
+      if (r.insufficient) toast(`Bu yerda faqat ${r.available} ta savol bor — hammasi berildi.`);
       key = rid();
       navigate(`/practice/${r.attemptId}`);
     } catch (e) { toast(e.message); startBtn.disabled = false; }
   });
 
-  const setup = withQ.length ? h('section', { class: 'card pad stack' },
+  const setup = withQ.length ? h('section', { class: 'card pad stack q-setup' },
     h('h2', { style: { margin: 0 } }, 'Yangi test'),
     h('div', { class: 'field' }, h('label', { for: 'q-topic' }, 'Mavzu'), topicSel),
     h('div', { class: 'field' }, h('label', { for: 'q-lesson' }, 'Bölim'), lessonSel),
-    h('div', { class: 'field' }, h('span', { style: { fontWeight: 700, fontSize: '14px' } }, 'Savollar soni'), chipGroup([[5, '5'], [10, '10'], [20, '20']], count, (v) => { count = v; }, 'Savollar soni')),
-    h('div', { class: 'field' }, h('span', { style: { fontWeight: 700, fontSize: '14px' } }, 'Rejim'), chipGroup([['practice', 'Maşq (har savoldan keyin tekşiriş)'], ['exam', 'Imtihon (natija oxirida)']], mode, (v) => { mode = v; }, 'Rejim')),
+    h('div', { class: 'field' }, h('span', { class: 'q-lbl' }, 'Testda neçta savol bölsin?'), chipGroup([[5, '5 ta'], [10, '10 ta'], [20, '20 ta']], count, (v) => { count = v; }, 'Testda neçta savol bölsin?'), countHint),
+    h('div', { class: 'field' }, h('span', { class: 'q-lbl' }, 'Rejim'), chipGroup([['practice', 'Maşq'], ['exam', 'Imtihon']], mode, (v) => { mode = v; }, 'Rejim'), modeHint),
     startBtn)
-    : emptyBox('test', 'Test savollari hali tayyor emas', 'Savollar banki faqat tekşirilgan manbadan tuziladi. Hozirça savollar yöq.');
+    : emptyBox('test', 'Test savollari hali tayyor emas', 'Savollar faqat tekşirilgan manbadan tuziladi. Hozirça savollar yöq.');
 
   // History as tappable cards (a table was cramped on a phone): score on the left, title and
   // details in the middle, the whole card opens the result or continues the test.
