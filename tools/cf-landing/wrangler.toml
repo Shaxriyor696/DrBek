@@ -1,0 +1,8 @@
+# iMedu landing (imedu.uz, www.imedu.uz) on Cloudflare: static files only, no code.
+# tools/deploy-cf.sh <landing gh-pages checkout> landing  copies the files into ./site and deploys.
+name = "imedu-site"
+compatibility_date = "2026-12-01"
+workers_dev = true
+
+[assets]
+directory = "./site"
