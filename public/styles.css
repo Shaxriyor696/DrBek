@@ -2239,3 +2239,19 @@ body.pk-open .mascot { display: none; }
   .m-video p { font-size: 12.5px; }
   .m-video img { left: -10px; }
 }
+
+/* saved page: icon tabs; on phones a tidy 3x2 grid of chips + compact filter row */
+.sv-tabs button { display: inline-flex; align-items: center; gap: 6px; }
+.sv-tabs button .i { width: 16px; height: 16px; }
+@media (max-width: 720px) {
+  .sv-title { font-size: 22px !important; line-height: 1.2; margin: 6px 0 12px !important; }
+  .seg.sv-tabs { display: grid !important; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 6px; padding: 0; background: transparent; border: 0; box-shadow: none; margin-bottom: 12px !important; }
+  .seg.sv-tabs button { justify-content: center; gap: 5px; min-height: 40px; padding: 0 6px; border-radius: 12px; font-size: 13px; font-weight: 700; white-space: nowrap; background: var(--surface); color: var(--text-2); border: 1px solid #E1EAF4; box-shadow: none; }
+  .seg.sv-tabs button .i { width: 15px; height: 15px; flex: none; }
+  .seg.sv-tabs button[aria-selected="true"] { background: var(--primary); color: #fff; border-color: var(--primary); box-shadow: 0 4px 10px rgba(11,102,208,.22); }
+  .sv-tools { display: grid !important; grid-template-columns: minmax(0, 1fr) auto; gap: 8px !important; }
+  .sv-tools .sv-topic { grid-column: 1 / -1; width: 100%; height: 44px !important; border-radius: 12px; font-size: 14px; padding: 0 12px; background: var(--surface); border: 1px solid #E1EAF4; }
+  .sv-tools .grow { min-width: 0 !important; }
+  .sv-tools .big-search { height: 44px; border-radius: 12px; font-size: 14.5px; }
+  .sv-tools .btn.primary { height: 44px; min-height: 44px; padding: 0 14px; border-radius: 12px; font-size: 14.5px; }
+}
