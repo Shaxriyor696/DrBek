@@ -1190,7 +1190,7 @@ body { background: #fff; }
 /* chips: active = navy */
 .chip { background: var(--surface); border-color: transparent; color: var(--text); font-weight: 700; }
 .chip:hover { background: var(--surface-2); }
-.chip[aria-pressed="true"] { background: var(--text); border-color: var(--text); color: #fff; }
+.chip[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
 .pill { border-color: transparent; }
 
 /* segmented controls & tabs: gray track, raised white thumb */
@@ -2349,3 +2349,7 @@ a.m-goal { text-decoration: none; color: var(--text); }
 .q-setup .field .row { gap: 8px; flex-wrap: nowrap !important; }
 .q-setup .field .row .chip { flex: 1 1 0; justify-content: center; text-align: center; min-height: 38px; padding: 0 10px; font-size: 14px; white-space: nowrap; background: var(--accent); border: 1px solid transparent; color: var(--primary); }
 .q-setup .field .row .chip[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+
+/* Filter chips: inactive ones in soft brand blue so the row matches the other buttons. */
+.chip:not([aria-pressed="true"]) svg.i { color: var(--primary); }
+.chip[aria-pressed="true"] svg.i { color: #fff; }
