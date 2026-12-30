@@ -90,9 +90,9 @@ export async function topic({ el, params, setTitle }) {
   };
   const has = [
     ['lightbulb', 'Tuşuntirişlar', cov.summaryUz.found > 0],
-    ['file', 'Asosiy atamalar', true],
+    ['file', 'Atamalar', true],
     ['image', 'Rasmlar', cov.figures.included > 0],
-    ['book', 'Ma’lumot (UZ)', d.sections.some((s) => s.translation || s.own)],
+    ['book', 'Ma’lumot', d.sections.some((s) => s.translation || s.own)],
     ['test', 'Test', d.topicQuestionCount > 0],
     ['layers', 'Manbalar', d.books.length > 0],
   ];

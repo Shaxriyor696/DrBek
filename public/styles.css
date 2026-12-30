@@ -2280,3 +2280,21 @@ html, body, a, button, [role="button"], [role="tab"], label, summary, input, sel
   .in-topic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
   .in-topic-card h2 { font-size: 18px; }
 }
+/* "Uşbu mavzuda" v2: slim chips (icon + label + tiny check) */
+.in-topic-card h2 { font-size: 17px; margin: 0 0 10px; }
+.in-topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 6px; }
+.in-topic-grid li { flex-direction: row; justify-content: flex-start; gap: 8px; min-height: 0; height: 40px; padding: 0 8px 0 6px; border-radius: 11px; text-align: left; }
+.in-topic-grid .it-ic { width: 28px; height: 28px; border-radius: 8px; flex: none; }
+.in-topic-grid .it-ic .i { width: 15px; height: 15px; }
+.in-topic-grid .it-l { flex: 1; min-width: 0; font-size: 12.5px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.in-topic-grid .ck { position: static; flex: none; width: 15px; height: 15px; }
+.in-topic-grid .ck .i { width: 9px; height: 9px; }
+@media (max-width: 720px) {
+  .in-topic-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .in-topic-card { padding: 14px !important; }
+  .in-topic-card h2 { font-size: 16px; }
+}
+.in-topic-grid li { gap: 6px; padding: 0 7px 0 9px; height: 38px; }
+.in-topic-grid .it-ic { width: auto; height: auto; background: none !important; border-radius: 0; }
+.in-topic-grid .it-ic .i { width: 16px; height: 16px; }
+.in-topic-grid .it-l { font-size: 12.5px; }
