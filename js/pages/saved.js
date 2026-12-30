@@ -1,9 +1,9 @@
-import { h, icon, mount, toast, emptyBox, promptBox, confirmBox, fmtDate, inline } from '../ui.js?v=c7f2a549';
-import { get, post, patch, del } from '../api.js?v=c7f2a549';
-import { openFigure } from '../common.js?v=c7f2a549';
-import { setDirty } from '../main.js?v=c7f2a549';
+import { h, icon, mount, toast, emptyBox, promptBox, confirmBox, fmtDate, inline } from '../ui.js?v=d9b3e651';
+import { get, post, patch, del } from '../api.js?v=d9b3e651';
+import { openFigure } from '../common.js?v=d9b3e651';
+import { setDirty } from '../main.js?v=d9b3e651';
 
-const TABS = [['topic', 'Mavzular'], ['lesson', 'Bölimlar'], ['notes', 'Qaydlar'], ['ai_answer', 'AI javoblari'], ['figure', 'Rasmlar'], ['selection', 'Parçalar']];
+const TABS = [['topic', 'Mavzular', 'grid'], ['lesson', 'Bölimlar', 'layers'], ['notes', 'Qaydlar', 'note'], ['ai_answer', 'AI javoblari', 'sparkles'], ['figure', 'Rasmlar', 'image'], ['selection', 'Parçalar', 'type']];
 const KIND = { topic: ['layers', 'Asosiy mavzu', ''], lesson: ['folder', 'Içki bölim', 'violet'], figure: ['image', 'Kitob rasmi', ''], selection: ['file', 'Parça', 'violet'], ai_answer: ['sparkles', 'AI javobi', 'violet'], book: ['book', 'Kitob', ''] };
 const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 
@@ -36,7 +36,7 @@ export async function saved({ el, state, query }) {
     const [ic, kl, kc] = KIND[b.targetType] || KIND.topic;
     const tp = tpOf(b);
     const link = hrefOf(b);
-    const img = h('img', { src: tp ? wide(tp.cardImage) : 'assets/topics/topic_03_wide.webp?v=4', alt: '', loading: 'lazy' });
+    const img = h('img', { src: tp ? wide(tp.cardImage) : '/assets/topics/topic_03_wide.webp?v=4', alt: '', loading: 'lazy' });
     if (b.targetType === 'figure') get(`/api/figures/${encodeURIComponent(b.targetId)}`).then((r) => { if (r.figure.url) img.src = r.figure.url; }).catch(() => {});
     const open = b.targetType === 'figure' ? h('button', { type: 'button', class: 'btn primary small', onclick: () => openFigure(b.targetId) }, icon('arrowRight', 'sm'), 'Oçiş')
       : link ? h('a', { class: 'btn primary small', href: link }, icon('arrowRight', 'sm'), 'Oçiş') : null;
@@ -59,7 +59,7 @@ export async function saved({ el, state, query }) {
   function noteCard(n) {
     const tp = n.topicId ? topicById.get(n.topicId) : null;
     return h('article', { class: 'card scard' },
-      h('div', { class: 'img' }, h('img', { src: tp ? wide(tp.cardImage) : 'assets/topics/topic_03_wide.webp?v=4', alt: '' }), h('span', { class: 'pill kind violet' }, icon('note', 'sm'), 'Şaxsiy qayd')),
+      h('div', { class: 'img' }, h('img', { src: tp ? wide(tp.cardImage) : '/assets/topics/topic_03_wide.webp?v=4', alt: '' }), h('span', { class: 'pill kind violet' }, icon('note', 'sm'), 'Şaxsiy qayd')),
       h('div', { class: 'body' },
         tp ? h('span', { class: 'small muted' }, `${tp.id} ${tp.title}`) : null,
         h('div', { class: 't' }, n.lessonTitle || 'Qayd'),
@@ -127,15 +127,15 @@ export async function saved({ el, state, query }) {
     if (!activeNote && notes.length) [activeNote] = notes;
     draw();
   }
-  const tabBtns = TABS.map(([k, l]) => h('button', { type: 'button', role: 'tab', onclick: () => { tab = k; draw(); } }, l));
-  const topicSel = h('select', { 'aria-label': 'Mavzu böyiça filtr', class: 'lang-btn', style: { boxShadow: 'none', height: '48px', fontWeight: 700 }, onchange: (e) => { topicFilter = e.target.value; draw(); } },
+  const tabBtns = TABS.map(([k, l, ic]) => h('button', { type: 'button', role: 'tab', onclick: () => { tab = k; draw(); } }, icon(ic, 'sm'), h('span', {}, l)));
+  const topicSel = h('select', { 'aria-label': 'Mavzu böyiça filtr', class: 'lang-btn sv-topic', style: { boxShadow: 'none', height: '48px', fontWeight: 700 }, onchange: (e) => { topicFilter = e.target.value; draw(); } },
     h('option', { value: '' }, 'Barça mavzular'), topics.map((t) => h('option', { value: t.id }, `${t.id} ${t.title}`)));
   let st;
   mount(el,
     h('span', { class: 'pill', style: { marginBottom: '6px' } }, icon('bookmark', 'sm'), 'Saqlanganlar'),
-    h('h1', { style: { margin: '8px 0 14px' } }, 'Özingiz uçun yiğilgan bilimlar'),
-    h('div', { class: 'seg', role: 'tablist', 'aria-label': 'Tur', style: { marginBottom: '14px' } }, tabBtns),
-    h('div', { class: 'row', style: { marginBottom: '14px' } }, topicSel,
+    h('h1', { class: 'sv-title', style: { margin: '8px 0 14px' } }, 'Özingiz uçun yiğilgan bilimlar'),
+    h('div', { class: 'seg sv-tabs', role: 'tablist', 'aria-label': 'Tur', style: { marginBottom: '14px' } }, tabBtns),
+    h('div', { class: 'row sv-tools', style: { marginBottom: '14px' } }, topicSel,
       h('div', { class: 'grow', style: { position: 'relative', minWidth: '200px' } }, h('span', { style: { position: 'absolute', left: '14px', top: '13px', color: 'var(--text-2)' } }, icon('search')),
         h('input', { type: 'search', class: 'big-search', placeholder: 'Saqlanganlarni qidiriş', 'aria-label': 'Saqlanganlarni qidiriş', oninput: (e) => { clearTimeout(st); st = setTimeout(() => { q = e.target.value.trim(); draw(); }, 200); } })),
       h('button', { type: 'button', class: 'btn primary', onclick: async () => { const n = await promptBox('Yangi papka', 'Papka nomi'); if (n) { try { await post('/api/collections', { name: n }); reload(); } catch (e) { toast(e.message); } } } }, icon('plus'), 'Papka')),
