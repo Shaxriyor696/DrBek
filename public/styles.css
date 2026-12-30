@@ -2321,3 +2321,10 @@ html, body, a, button, [role="button"], [role="tab"], label, summary, input, sel
 .pf-id .pf-edit-sm:hover { background: var(--accent); }
 .pf-id { display: flex; flex-direction: column; min-width: 0; }
 .pf-view .pf-meta { margin-bottom: 0 !important; }
+/* analytics: daily-goal picker inside "Bugungi maqsad" */
+.goal-set { display: flex; flex-direction: column; gap: 8px; margin: 4px 0 12px; }
+.goal-set > span { font-size: 13px; font-weight: 700; color: var(--text-2); }
+.goal-chips { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 6px; }
+.goal-chips button { height: 38px; border-radius: 11px; border: 1px solid #D5E2F1; background: #fff; color: var(--text); font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; }
+.goal-chips button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
+a.m-goal { text-decoration: none; color: var(--text); }

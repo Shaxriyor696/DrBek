@@ -101,7 +101,7 @@ export async function dashboard({ el }) {
     tile(h('img', { src: '/assets/nav/practice.webp', alt: '' }), 'Testlar', '/practice'),
     tile(h('span', { class: 'mt-svg' }, icon('refresh')), 'Takrorlaş', rqHref),
     tile(h('img', { src: '/assets/nav/analytics.webp', alt: '' }), 'Natijalar', '/analytics'));
-  const mGoal = h('section', { class: 'card m-goal m-only' },
+  const mGoal = h('a', { class: 'card m-goal m-only', href: '/analytics?focus=goal', 'aria-label': 'Bugungi maqsad: batafsil va özgartiriş' },
     h('div', { class: 'mg-row' },
       h('span', { class: 'mg-ic' }, icon('clock')),
       h('div', { class: 'grow' }, h('b', {}, 'Bugungi maqsad'), h('span', {}, left > 0 ? `${left} daqiqa qoldi` : 'Bajarildi!')),

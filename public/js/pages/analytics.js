@@ -1,5 +1,6 @@
-import { h, icon, mount, fmtMin, uiZoom } from '../ui.js';
-import { get } from '../api.js';
+import { h, icon, mount, fmtMin, uiZoom, toast } from '../ui.js';
+import { get, patch } from '../api.js';
+import { state } from '../main.js';
 import { ringBox, kpi, bar } from './home.js';
 
 const RANGES = [['day', 'Kunlik'], ['week', 'Haftalik'], ['month', 'Oylik']];
@@ -164,13 +165,21 @@ export async function analytics({ el, query }) {
             h('span', {}, rows[peak]?.activeMinutes > 0 ? ['Eng faol: ', h('b', {}, fullLabels[peak]), ` — ${Math.round(rows[peak].activeMinutes)} daqiqa. Kunlik maqsadingiz ${a.dailyGoal} daqiqa.`] : 'Hali öqiş vaqti yöq — birinçi darsni oçing, grafik şu yerda paydo böladi.'))),
 
         h('div', { class: 'an2-side' },
-          h('section', { class: 'card pad an2-goal' },
+          h('section', { class: 'card pad an2-goal', id: 'goal' },
             h('h3', {}, icon('target', 'sm'), 'Bugungi maqsad'),
             h('div', { class: 'goal-row' },
               ringBox(dayA.goalPercent, 132, `${Math.round(dayA.todayMinutes)} / ${a.dailyGoal}`, 'daqiqa', `Bugun ${Math.round(dayA.todayMinutes)} daqiqa, maqsad ${a.dailyGoal}`),
               h('div', { class: 'goal-txt' },
                 left > 0 ? [h('small', {}, 'Yana'), h('b', {}, `${left} daqiqa`), h('span', { class: 'pill' }, `${dayA.goalPercent}% bajarildi`)]
                   : [h('b', {}, 'Bajarildi!'), h('span', { class: 'pill' }, '100%')])),
+            h('div', { class: 'goal-set' },
+              h('span', {}, 'Kunlik maqsad'),
+              h('div', { class: 'goal-chips', role: 'group', 'aria-label': 'Kunlik maqsad' }, [15, 30, 45, 60].map((g) => h('button', { type: 'button', 'aria-pressed': String(g === a.dailyGoal),
+                onclick: async () => {
+                  if (g === a.dailyGoal) return;
+                  try { await patch('/api/profile', { dailyGoalMin: g }); if (state.me?.profile) state.me.profile.dailyGoalMin = g; toast(`Kunlik maqsad: ${g} daqiqa.`); load(); }
+                  catch (e) { toast(e.message || 'Saqlanmadi.'); }
+                } }, `${g} daq`)))),
             h('a', { class: 'btn primary', href: '/dashboard' }, 'Öqişni davom ettiriş', icon('right', 'sm'))),
           h('section', { class: 'card pad an2-heat' },
             h('div', { class: 'row between', style: { flexWrap: 'nowrap' } }, h('h3', {}, icon('calendar', 'sm'), '14 kunlik faollik'),
@@ -210,4 +219,5 @@ export async function analytics({ el, query }) {
       h('div', { class: 'row', style: { gap: '10px' } }, h('div', { class: 'seg', role: 'tablist', 'aria-label': 'Davr' }, btns), spanChip)),
     body);
   await load();
+  if (query.focus === 'goal') document.getElementById('goal')?.scrollIntoView({ block: 'center' });
 }
