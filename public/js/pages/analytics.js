@@ -23,10 +23,10 @@ const PIE_C = {
   amber: { a: '#FBC274', b: '#EE922F', d: '#C26F14', l: '#FCDDB2', m: '#EDBB7C', t: '#6E3906' },
 };
 function pie3d(items) {
-  // A round, front-facing ring split into four quarters with small rounded gaps (no centre
-  // cross): inside each quarter the strong slice is exactly that measure's percent of it.
-  // The middle holds a white disc with the average of the measures that have data.
-  const S = 240, c = S / 2, R = 114, r = 64;
+  // A plain round pie of four equal quarters, one per measure. Each quarter fills from the
+  // centre outwards: the coloured wedge's AREA is exactly that measure's percent of the quarter
+  // (radius = R·√p), so a small value is a small wedge near the middle, never a thin line.
+  const S = 240, c = S / 2, R = 112;
   const svg = document.createElementNS(NS, 'svg');
   svg.setAttribute('viewBox', `0 0 ${S} ${S}`);
   svg.setAttribute('class', 'pie3d');
@@ -35,36 +35,29 @@ function pie3d(items) {
   const el = (t, a, parent = svg) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); parent.appendChild(e); return e; };
   const f = (n) => n.toFixed(2);
   const defs = el('defs', {});
-  defs.innerHTML = Object.entries(PIE_C).map(([k, v]) => `<linearGradient id="pg-${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${v.a}"/><stop offset="1" stop-color="${v.b}"/></linearGradient>`).join('')
+  defs.innerHTML = Object.entries(PIE_C).map(([k, v]) => `<radialGradient id="pg-${k}" cx="${c}" cy="${c}" r="${R}" gradientUnits="userSpaceOnUse"><stop offset="0" stop-color="${v.b}"/><stop offset="1" stop-color="${v.a}"/></radialGradient>`).join('')
     + '<radialGradient id="pie-gloss" cx=".35" cy=".25" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>'
-    + '<filter id="pie-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#1F3B66" flood-opacity=".16"/></filter>'
-    + '<filter id="pie-hole" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F3B66" flood-opacity=".14"/></filter>';
-  const ring = (a0, a1) => {
-    const p = (rad, t) => `${f(c + rad * Math.cos(t))},${f(c + rad * Math.sin(t))}`;
-    const big = a1 - a0 > Math.PI ? 1 : 0;
-    return `M${p(R, a0)}A${R},${R} 0 ${big} 1 ${p(R, a1)}L${p(r, a1)}A${r},${r} 0 ${big} 0 ${p(r, a0)}Z`;
-  };
+    + '<filter id="pie-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#1F3B66" flood-opacity=".15"/></filter>';
+  const wedge = (a0, a1, rad) => `M${c},${c}L${f(c + rad * Math.cos(a0))},${f(c + rad * Math.sin(a0))}A${f(rad)},${f(rad)} 0 0 1 ${f(c + rad * Math.cos(a1))},${f(c + rad * Math.sin(a1))}Z`;
   const g = el('g', { filter: 'url(#pie-sh)' });
   const top = el('g', {});
   const Q = Math.PI / 2;
-  const known = items.filter((it) => !it.none);
-  const avg = known.length ? Math.round(known.reduce((t, it) => t + it.pct, 0) / known.length) : 0;
   const draw = (k) => {
     g.replaceChildren(); top.replaceChildren();
     items.forEach((it, i) => {
       const C = PIE_C[it.color];
-      const a0 = -Q + i * Q, a1 = -Q + (i + 1) * Q;
-      const cut = a0 + (a1 - a0) * (it.pct / 100) * k;
-      el('path', { d: ring(a0, a1), fill: C.l }, g);
-      if (cut - a0 > 0.002) el('path', { d: ring(a0, cut), fill: `url(#pg-${it.color})` }, g);
-      const m = (a0 + a1) / 2, lr = (R + r) / 2;
-      const t = el('text', { x: f(c + lr * Math.cos(m)), y: f(c + lr * Math.sin(m) + 7), 'text-anchor': 'middle', class: 'pie-pct', fill: C.t }, top);
+      const a0 = -Q + i * Q, a1 = a0 + Q;
+      el('path', { d: wedge(a0, a1, R), fill: C.l }, g);
+      const rad = R * Math.sqrt(Math.max(0, Math.min(1, (it.pct / 100) * k)));
+      if (rad > 0.5) el('path', { d: wedge(a0, a1, rad), fill: `url(#pg-${it.color})` }, g);
+      const m = a0 + Q / 2;
+      const t = el('text', { x: f(c + R * 0.6 * Math.cos(m)), y: f(c + R * 0.6 * Math.sin(m) + 8), 'text-anchor': 'middle', class: 'pie-pct', fill: C.t }, top);
       t.textContent = it.none ? '—' : `${Math.round(it.pct * k)}%`;
     });
-    el('path', { d: `${ring(-Q, Q)}${ring(Q, 3 * Q)}`, fill: 'url(#pie-gloss)', 'pointer-events': 'none' }, top);
-    for (let i = 0; i < 4; i++) { const t = -Q + i * Q; el('line', { x1: f(c + (r - 1) * Math.cos(t)), y1: f(c + (r - 1) * Math.sin(t)), x2: f(c + (R + 1) * Math.cos(t)), y2: f(c + (R + 1) * Math.sin(t)), stroke: '#F2F6FB', 'stroke-width': '5', 'stroke-linecap': 'butt' }, top); }
-    const big = el('text', { x: c, y: c + 6, 'text-anchor': 'middle', class: 'pie-avg' }, top); big.textContent = `${Math.round(avg * k)}%`;
-    const sm = el('text', { x: c, y: c + 26, 'text-anchor': 'middle', class: 'pie-avg-l' }, top); sm.textContent = 'umumiy';
+    el('circle', { cx: c, cy: c, r: R, fill: 'url(#pie-gloss)', 'pointer-events': 'none' }, top);
+    el('line', { x1: c - R, y1: c, x2: c + R, y2: c, stroke: '#fff', 'stroke-width': '2.5' }, top);
+    el('line', { x1: c, y1: c - R, x2: c, y2: c + R, stroke: '#fff', 'stroke-width': '2.5' }, top);
+    el('circle', { cx: c, cy: c, r: R - 0.75, fill: 'none', stroke: '#fff', 'stroke-opacity': '.8', 'stroke-width': '1.5' }, top);
   };
   const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   if (still) draw(1);
@@ -111,7 +104,7 @@ function stopwatch(pct, big, label) {
 }
 function pieCard(items) {
   return h('section', { class: 'card pad pie-card' },
-    h('div', { class: 'pie-head' }, h('h3', {}, 'Umumiy natija'), h('p', { class: 'small muted' }, 'Har çorak — bitta körsatkiç, rangli qismi — aniq foiz')),
+    h('div', { class: 'pie-head' }, h('h3', {}, 'Umumiy natija'), h('p', { class: 'small muted' }, 'Rangli qism qança katta — natija şunça yuqori')),
     h('div', { class: 'pie-body' },
       h('div', { class: 'pie-fig' }, pie3d(items.map((it) => ({ ...it, none: it.pct == null, pct: it.pct == null ? 0 : Math.max(0, Math.min(100, it.pct)) })))),
       h('ul', { class: 'pie-legend' }, items.map((it) => h('li', { class: `pl-${it.color}` },
