@@ -1,7 +1,7 @@
-import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=a7d4e823';
-import { get, patch } from '../api.js?v=a7d4e823';
-import { state } from '../main.js?v=a7d4e823';
-import { ringBox, kpi, bar } from './home.js?v=a7d4e823';
+import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=b3e8f146';
+import { get, patch } from '../api.js?v=b3e8f146';
+import { state } from '../main.js?v=b3e8f146';
+import { ringBox, kpi, bar } from './home.js?v=b3e8f146';
 
 const RANGES = [['day', 'Kunlik'], ['week', 'Haftalik'], ['month', 'Oylik']];
 const MON = ['yan', 'fev', 'mar', 'apr', 'may', 'iyun', 'iyul', 'avg', 'sen', 'okt', 'noy', 'dek'];
@@ -11,6 +11,80 @@ const WD_FULL = ['Duşanba', 'Seşanba', 'Çorşanba', 'Payşanba', 'Juma', 'Şa
 const wdIdx = (key) => (new Date(`${key}T12:00:00Z`).getUTCDay() + 6) % 7;
 const dayNum = (key) => +key.slice(8, 10);
 const NS = 'http://www.w3.org/2000/svg';
+
+// Four results as one tilted, glassy "3D" pie: each quarter is one measure, its strong part
+// shows that measure's percent and the pale rest shows what is left. Quarters go clockwise from
+// the top: topics, sections, test accuracy, study time.
+const PIE_C = {
+  blue: { m: '#B3CEF6', s: '#5B9DF5', l: '#CFE2FD', d: '#3F7FD6', t: '#174A97' },
+  violet: { m: '#CDBFF8', s: '#A58BFA', l: '#E3DAFD', d: '#8466E6', t: '#4C2FA8' },
+  green: { m: '#AEDFC7', s: '#4CC793', l: '#CDEEDF', d: '#2FA874', t: '#17704A' },
+  amber: { m: '#F3CB98', s: '#F6B25E', l: '#FCE1C0', d: '#DB9440', t: '#94500F' },
+};
+function pie3d(items) {
+  const W = 240, cx = 120, cy = 92, rx = 108, ry = 78, D = 20;
+  const P = (a, k = 1) => [cx + rx * k * Math.cos(a), cy + ry * k * Math.sin(a)];
+  const rad = (deg) => (deg * Math.PI) / 180;
+  const sector = (a0, a1) => {
+    if (a1 - a0 < 0.0005) return '';
+    const [x0, y0] = P(a0), [x1, y1] = P(a1);
+    return `M${cx},${cy}L${x0.toFixed(2)},${y0.toFixed(2)}A${rx},${ry} 0 ${a1 - a0 > Math.PI ? 1 : 0} 1 ${x1.toFixed(2)},${y1.toFixed(2)}Z`;
+  };
+  // The visible side of the disc: the rim between a0 and a1, kept to the front half (0..π).
+  const side = (a0, a1) => {
+    const b0 = Math.max(a0, 0), b1 = Math.min(a1, Math.PI);
+    if (b1 - b0 < 0.0005) return '';
+    const [x0, y0] = P(b0), [x1, y1] = P(b1);
+    return `M${x0.toFixed(2)},${y0.toFixed(2)}A${rx},${ry} 0 0 1 ${x1.toFixed(2)},${y1.toFixed(2)}L${x1.toFixed(2)},${(y1 + D).toFixed(2)}A${rx},${ry} 0 0 0 ${x0.toFixed(2)},${(y0 + D).toFixed(2)}Z`;
+  };
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${W} ${cy + ry + D + 8}`);
+  svg.setAttribute('class', 'pie3d');
+  svg.setAttribute('role', 'img');
+  svg.setAttribute('aria-label', items.map((it) => `${it.label}: ${it.pct}%`).join(', '));
+  const el = (t, a, parent = svg) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); parent.appendChild(e); return e; };
+  const defs = el('defs', {});
+  defs.innerHTML = '<radialGradient id="pie-gloss" cx="0.38" cy="0.22" r="0.85"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+    + '<filter id="pie-sh" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>';
+  el('ellipse', { cx, cy: cy + D + 6, rx: rx * 0.92, ry: ry * 0.55, fill: '#2B4A7A', opacity: '.16', filter: 'url(#pie-sh)' });
+  const gSide = el('g', {}), gTop = el('g', {}), gLbl = el('g', {});
+  const draw = (k) => {
+    gSide.replaceChildren(); gTop.replaceChildren(); gLbl.replaceChildren();
+    items.forEach((it, i) => {
+      const c = PIE_C[it.color];
+      const a0 = rad(-90 + i * 90), a1 = rad(i * 90), am = a0 + (a1 - a0) * (it.pct / 100) * k;
+      el('path', { d: side(a0, am), fill: c.d, 'fill-opacity': '.9' }, gSide);
+      el('path', { d: side(am, a1), fill: c.m }, gSide);
+      el('path', { d: sector(am, a1), fill: c.l, 'fill-opacity': '.92' }, gTop);
+      el('path', { d: sector(a0, am), fill: c.s, 'fill-opacity': '.82' }, gTop);
+      const mid = (a0 + a1) / 2, [lx, ly] = P(mid, 0.56);
+      const t = el('text', { x: lx.toFixed(1), y: (ly + 6).toFixed(1), 'text-anchor': 'middle', class: 'pie-pct', fill: c.t }, gLbl);
+      t.textContent = it.none ? '—' : `${Math.round(it.pct * k)}%`;
+    });
+    [0, 1, 2, 3].forEach((i) => { const [x, y] = P(rad(-90 + i * 90)); el('line', { x1: cx, y1: cy, x2: x.toFixed(2), y2: y.toFixed(2), stroke: '#fff', 'stroke-width': '2', 'stroke-opacity': '.9' }, gTop); });
+    el('ellipse', { cx, cy, rx, ry, fill: 'url(#pie-gloss)' }, gTop);
+    el('ellipse', { cx, cy, rx: rx - 0.75, ry: ry - 0.75, fill: 'none', stroke: '#fff', 'stroke-opacity': '.85', 'stroke-width': '1.5' }, gTop);
+  };
+  svg.appendChild(gLbl);
+  const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
+  if (still) draw(1);
+  else {
+    draw(0);
+    const t0 = performance.now();
+    const step = (now) => { const p = Math.min(1, (now - t0) / 900); draw(1 - (1 - p) ** 3); if (p < 1) requestAnimationFrame(step); };
+    requestAnimationFrame(step);
+  }
+  return svg;
+}
+function pieCard(items) {
+  return h('section', { class: 'card pad pie-card' },
+    h('div', { class: 'pie-head' }, h('h3', {}, 'Umumiy natija'), h('p', { class: 'small muted' }, 'Har bir bölak — bitta körsatkiç, foizda')),
+    h('div', { class: 'pie-body' },
+      h('div', { class: 'pie-fig' }, pie3d(items.map((it) => ({ ...it, none: it.pct == null, pct: it.pct == null ? 0 : Math.max(0, Math.min(100, it.pct)) })))),
+      h('ul', { class: 'pie-legend' }, items.map((it) => h('li', { class: `pl-${it.color}` },
+        h('span', { class: 'pl-ic' }, icon(it.icon)),
+        h('span', { class: 'pl-tx' }, h('span', { class: 'pl-l' }, it.label), h('span', { class: 'pl-v' }, h('b', {}, it.value), it.of ? h('small', {}, ` / ${it.of}`) : null)))))));
+}
 
 // "11–17 noyabr" / "28 oktabr – 3 noyabr" for a run of day keys
 function spanText(first, last) {
@@ -159,19 +233,20 @@ export async function analytics({ el, query }) {
     spanChip.append(icon('calendar', 'sm'), range === 'month' ? `${MON[+all[0].bucket.slice(5, 7) - 1]} ${all[0].bucket.slice(0, 4)} – ${MON[+all.at(-1).bucket.slice(5, 7) - 1]} ${all.at(-1).bucket.slice(0, 4)}` : spanText(rows[0].bucket, rows.at(-1).bucket));
 
     const left = Math.max(0, Math.ceil(a.dailyGoal - dayA.todayMinutes));
+    // Time quarter: minutes studied in the chosen period against the daily goal for that many days.
+    const goalMin = a.dailyGoal * (range === 'month' ? new Date().getDate() : rows.length);
     const topicPct = Math.round((a.topicsRead / 15) * 100);
     const lessonPct = a.lessonsTotal ? Math.round((a.lessonsRead / a.lessonsTotal) * 100) : 0;
     const shownTopics = a.topics.filter((t) => t.read > 0 || t.quizzes > 0);
     const tRows = (shownTopics.length ? shownTopics : a.topics.slice(0, 3)).slice(0, 6);
 
     mount(body,
-      h('div', { class: 'kpi-row' },
-        kpi({ img: 'topics', value: `${a.topicsRead} / 15`, label: 'asosiy mavzu öqilgan', foot: bar(topicPct) }),
-        kpi({ img: 'library', value: `${a.lessonsRead} / ${a.lessonsTotal}`, label: 'içki bölim öqilgan', foot: bar(lessonPct, 'blue') }),
-        kpi({ img: 'practice', value: acc === null ? '—' : `${acc}%`, label: 'test aniqligi', foot: h('span', { class: `score ${scoreCls(acc)}` }, scoreWord(acc)) }),
-        kpi({ img: 'analytics', value: fmtMin(sum.min), label: `öqiş vaqti · ${per}`,
-          foot: delta === null ? h('span', { class: 'kpi-note' }, `${activeDays} ta faol kun`)
-            : h('span', { class: `delta ${delta > 0 ? 'up' : delta < 0 ? 'down' : ''}` }, delta ? icon(delta > 0 ? 'up' : 'down', 'sm') : null, delta ? `${delta > 0 ? '+' : ''}${delta} daq` : 'özgarişsiz', h('small', {}, range === 'week' ? 'ötgan haftaga nisbatan' : 'ötgan oyga nisbatan')) })),
+      pieCard([
+        { color: 'blue', icon: 'grid', label: 'Öqilgan mavzular', value: a.topicsRead, of: 15, pct: topicPct },
+        { color: 'violet', icon: 'layers', label: 'Öqilgan bölimlar', value: a.lessonsRead, of: a.lessonsTotal, pct: lessonPct },
+        { color: 'green', icon: 'target', label: 'Test aniqligi', value: acc === null ? 'test yöq' : `${acc}%`, pct: acc },
+        { color: 'amber', icon: 'clock', label: 'Öqiş vaqti', value: Math.round(sum.min), of: `${goalMin} daq`, pct: goalMin ? Math.round((sum.min / goalMin) * 100) : 0 },
+      ]),
 
       h('div', { class: 'an2-main' },
         h('section', { class: 'card pad an2-rhythm' },

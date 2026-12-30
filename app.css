@@ -2353,3 +2353,34 @@ a.m-goal { text-decoration: none; color: var(--text); }
 /* Filter chips: inactive ones in soft brand blue so the row matches the other buttons. */
 .chip:not([aria-pressed="true"]) svg.i { color: var(--primary); }
 .chip[aria-pressed="true"] svg.i { color: #fff; }
+
+/* Analytics: "Umumiy natija" glassy 3D pie with a legend beside it. */
+.pie-card { display: grid; gap: 10px; }
+.pie-head h3 { margin: 0; }
+.pie-head p { margin: 2px 0 0; }
+.pie-body { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: 14px; }
+.pie-fig svg { display: block; width: 100%; height: auto; overflow: visible; }
+.pie-pct { font-size: 17px; font-weight: 800; letter-spacing: -.2px; }
+.pie-legend { list-style: none; margin: 0; padding: 0; display: grid; }
+.pie-legend li { display: grid; grid-template-columns: 34px minmax(0, 1fr); align-items: center; gap: 10px; padding: 9px 0; }
+.pie-legend li + li { border-top: 1px solid #E6EDF7; }
+.pl-ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; }
+.pl-ic svg.i { width: 18px; height: 18px; }
+.pl-blue .pl-ic { background: #DCEAFE; color: #2F74D8; }
+.pl-violet .pl-ic { background: #ECE6FE; color: #7457E0; }
+.pl-green .pl-ic { background: #DCF4E9; color: #22A06B; }
+.pl-amber .pl-ic { background: #FDEBD3; color: #D9862B; }
+.pl-tx { display: grid; gap: 1px; min-width: 0; }
+.pl-l { font-size: 13px; font-weight: 600; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.pl-v b { font-size: 18px; font-weight: 800; color: var(--text); }
+.pl-v small { font-size: 12.5px; font-weight: 700; color: var(--text-2); }
+@media (max-width: 720px) {
+  .pie-body { grid-template-columns: minmax(0, 1fr); gap: 4px; }
+  .pie-fig { width: min(86%, 270px); margin: 4px auto 0; }
+  .pie-legend { grid-template-columns: 1fr 1fr; column-gap: 10px; }
+  .pie-legend li { padding: 10px 0; }
+  .pie-legend li + li { border-top: 0; }
+  .pie-legend li:nth-child(n+3) { border-top: 1px solid #E6EDF7; }
+  .pl-l { font-size: 12px; white-space: normal; line-height: 1.25; }
+  .pl-v b { font-size: 17px; }
+}
