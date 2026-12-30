@@ -1,7 +1,7 @@
-import { h, icon, mount, toast, confirmBox, fmtDate } from '../ui.js?v=f1d4a652';
-import { get, post, del } from '../api.js?v=f1d4a652';
-import { createChat } from '../chat.js?v=f1d4a652';
-import { openFigure } from '../common.js?v=f1d4a652';
+import { h, icon, mount, toast, confirmBox, fmtDate } from '../ui.js?v=a3e6b874';
+import { get, post, del } from '../api.js?v=a3e6b874';
+import { createChat } from '../chat.js?v=a3e6b874';
+import { openFigure } from '../common.js?v=a3e6b874';
 
 const TOPIC_IC = { '03': 'heart', '04': 'heart', '07': 'cloud' };
 
