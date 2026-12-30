@@ -76,6 +76,41 @@ function pie3d(items) {
   }
   return svg;
 }
+// Today's goal as a stopwatch: a lavender case with a crown and a side button, a white dial with
+// minute ticks, and the progress drawn round the dial in a violet→blue arc. Text sits in the middle.
+function stopwatch(pct, big, label) {
+  const S = 150, cx = 75, cy = 84, R = 56, r = 46;
+  const svg = document.createElementNS(NS, 'svg');
+  svg.setAttribute('viewBox', `0 0 ${S} ${S + 6}`);
+  svg.setAttribute('class', 'sw-svg');
+  svg.setAttribute('aria-hidden', 'true');
+  const C = 2 * Math.PI * (R - 5);
+  const p = Math.max(0, Math.min(100, pct));
+  const ticks = Array.from({ length: 12 }, (_, i) => {
+    const a = (i / 12) * Math.PI * 2, l = i % 3 === 0 ? 6 : 3.5;
+    const x0 = cx + Math.sin(a) * (r - 3), y0 = cy - Math.cos(a) * (r - 3), x1 = cx + Math.sin(a) * (r - 3 - l), y1 = cy - Math.cos(a) * (r - 3 - l);
+    return `<line x1="${x0.toFixed(1)}" y1="${y0.toFixed(1)}" x2="${x1.toFixed(1)}" y2="${y1.toFixed(1)}" stroke="#2A3A66" stroke-opacity="${i % 3 === 0 ? '.75' : '.4'}" stroke-width="${i % 3 === 0 ? 2.2 : 1.6}" stroke-linecap="round"/>`;
+  }).join('');
+  svg.innerHTML = '<defs>'
+    + '<linearGradient id="sw-case" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#E4DCFF"/><stop offset="1" stop-color="#B9A8F5"/></linearGradient>'
+    + '<linearGradient id="sw-arc" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#8B5CF6"/><stop offset="1" stop-color="#3D7BEA"/></linearGradient>'
+    + '<radialGradient id="sw-face" cx=".4" cy=".35" r=".75"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#F1EEFD"/></radialGradient>'
+    + '<filter id="sw-sh" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="6" stdDeviation="6" flood-color="#5B47C9" flood-opacity=".22"/></filter>'
+    + '</defs>'
+    + `<rect x="${cx - 7}" y="${cy - R - 16}" width="14" height="12" rx="3" fill="#A996F2"/>`
+    + `<rect x="${cx - 15}" y="${cy - R - 24}" width="30" height="11" rx="5" fill="url(#sw-case)" stroke="#9C88EE" stroke-width="1"/>`
+    + `<g transform="rotate(42 ${cx} ${cy})"><rect x="${cx - 6}" y="${cy - R - 12}" width="12" height="10" rx="3" fill="#B3A2F4"/></g>`
+    + `<circle cx="${cx}" cy="${cy}" r="${R}" fill="url(#sw-case)" filter="url(#sw-sh)"/>`
+    + `<circle cx="${cx}" cy="${cy}" r="${R - 5}" fill="none" stroke="#fff" stroke-opacity=".55" stroke-width="7"/>`
+    + `<circle class="sw-arc" cx="${cx}" cy="${cy}" r="${R - 5}" fill="none" stroke="url(#sw-arc)" stroke-width="7" stroke-linecap="round" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${C.toFixed(1)}" transform="rotate(-90 ${cx} ${cy})" data-to="${(C * (1 - p / 100)).toFixed(1)}"/>`
+    + `<circle cx="${cx}" cy="${cy}" r="${r}" fill="url(#sw-face)"/>`
+    + ticks
+    + `<circle cx="${cx}" cy="${cy - r + 4}" r="3.2" fill="#3D7BEA"/>`;
+  const arc = svg.querySelector('.sw-arc');
+  if (p > 0) requestAnimationFrame(() => requestAnimationFrame(() => { arc.style.strokeDashoffset = arc.dataset.to; }));
+  return h('div', { class: 'sw', role: 'img', 'aria-label': label }, svg,
+    h('div', { class: 'sw-label' }, h('b', {}, big), h('small', {}, 'daqiqa')));
+}
 function pieCard(items) {
   return h('section', { class: 'card pad pie-card' },
     h('div', { class: 'pie-head' }, h('h3', {}, 'Umumiy natija'), h('p', { class: 'small muted' }, 'Har çorak — bitta körsatkiç, töq qismi — aniq foiz')),
@@ -232,7 +267,7 @@ export async function analytics({ el, query }) {
     spanChip.textContent = '';
     spanChip.append(icon('calendar', 'sm'), range === 'month' ? `${MON[+all[0].bucket.slice(5, 7) - 1]} ${all[0].bucket.slice(0, 4)} – ${MON[+all.at(-1).bucket.slice(5, 7) - 1]} ${all.at(-1).bucket.slice(0, 4)}` : spanText(rows[0].bucket, rows.at(-1).bucket));
 
-    const left = Math.max(0, Math.ceil(a.dailyGoal - dayA.todayMinutes));
+    const left = Math.max(0, a.dailyGoal - Math.round(dayA.todayMinutes));
     // Time quarter: minutes studied in the chosen period against the daily goal for that many days.
     const goalMin = a.dailyGoal * (range === 'month' ? new Date().getDate() : rows.length);
     const topicPct = Math.round((a.topicsRead / 15) * 100);
@@ -262,12 +297,13 @@ export async function analytics({ el, query }) {
 
         h('div', { class: 'an2-side' },
           h('section', { class: 'card pad an2-goal', id: 'goal' },
-            h('h3', {}, icon('target', 'sm'), 'Bugungi maqsad'),
+            h('h3', { class: 'gl-title' }, h('span', { class: 'gl-ic' }, icon('target', 'sm')), 'Bugungi maqsad'),
+            h('span', { class: 'gl-deco', 'aria-hidden': 'true' }, icon('steth')),
             h('div', { class: 'goal-row' },
-              ringBox(dayA.goalPercent, 132, `${Math.round(dayA.todayMinutes)} / ${a.dailyGoal}`, 'daqiqa', `Bugun ${Math.round(dayA.todayMinutes)} daqiqa, maqsad ${a.dailyGoal}`),
+              stopwatch(dayA.goalPercent, `${Math.round(dayA.todayMinutes)} / ${a.dailyGoal}`, `Bugun ${Math.round(dayA.todayMinutes)} daqiqa, maqsad ${a.dailyGoal}`),
               h('div', { class: 'goal-txt' },
-                left > 0 ? [h('small', {}, 'Yana'), h('b', {}, `${left} daqiqa`), h('span', { class: 'pill' }, `${dayA.goalPercent}% bajarildi`)]
-                  : [h('b', {}, 'Bajarildi!'), h('span', { class: 'pill' }, '100%')])),
+                left > 0 ? [h('small', {}, 'Qolgan vaqt'), h('b', {}, `${left}`, h('i', {}, ' daqiqa')), h('span', { class: 'pill' }, `${dayA.goalPercent}% bajarildi`)]
+                  : [h('small', {}, 'Bugungi maqsad'), h('b', {}, 'Bajarildi!'), h('span', { class: 'pill done' }, '100% ✓')])),
             h('div', { class: 'goal-foot' },
               h('button', { type: 'button', class: 'goal-pick', onclick: () => pickGoal(a.dailyGoal) }, icon('clock', 'sm'), h('span', {}, 'Maqsad: ', h('b', {}, `${a.dailyGoal} daqiqa`)), icon('edit', 'sm')),
               h('a', { class: 'goal-go', href: '/dashboard' }, 'Öqiş', icon('right', 'sm')))),
