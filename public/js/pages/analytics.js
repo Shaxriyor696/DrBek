@@ -276,12 +276,24 @@ export async function analytics({ el, query }) {
     const tRows = (shownTopics.length ? shownTopics : a.topics.slice(0, 3)).slice(0, 6);
 
     mount(body,
+      h('div', { class: 'an2-top' },
+          h('section', { class: 'card pad an2-goal', id: 'goal' },
+            h('h3', { class: 'gl-title' }, h('span', { class: 'gl-ic' }, icon('target', 'sm')), 'Bugungi maqsad'),
+            h('span', { class: 'gl-deco', 'aria-hidden': 'true' }, icon('steth')),
+            h('div', { class: 'goal-row' },
+              stopwatch(dayA.goalPercent, `${Math.round(dayA.todayMinutes)} / ${a.dailyGoal}`, `Bugun ${Math.round(dayA.todayMinutes)} daqiqa, maqsad ${a.dailyGoal}`),
+              h('div', { class: 'goal-txt' },
+                left > 0 ? [h('small', {}, 'Qolgan vaqt'), h('b', {}, `${left}`, h('i', {}, ' daqiqa')), h('span', { class: 'pill' }, `${dayA.goalPercent}% bajarildi`)]
+                  : [h('small', {}, 'Bugungi maqsad'), h('b', {}, 'Bajarildi!'), h('span', { class: 'pill done' }, '100% ✓')])),
+            h('div', { class: 'goal-foot' },
+              h('button', { type: 'button', class: 'goal-pick', onclick: () => pickGoal(a.dailyGoal) }, icon('clock', 'sm'), h('span', {}, 'Maqsad: ', h('b', {}, `${a.dailyGoal} daqiqa`)), icon('edit', 'sm')),
+              h('a', { class: 'goal-go', href: '/dashboard' }, 'Öqiş', icon('right', 'sm')))),
       pieCard([
         { color: 'blue', icon: 'grid', label: 'Öqilgan mavzular', value: a.topicsRead, of: 15, pct: topicPct },
         { color: 'violet', icon: 'layers', label: 'Öqilgan bölimlar', value: a.lessonsRead, of: a.lessonsTotal, pct: lessonPct },
         { color: 'green', icon: 'target', label: 'Test aniqligi', value: acc === null ? 'test yöq' : `${acc}%`, pct: acc },
         { color: 'amber', icon: 'clock', label: 'Öqiş vaqti', value: Math.round(sum.min), of: `${goalMin} daq`, pct: goalMin ? Math.round((sum.min / goalMin) * 100) : 0 },
-      ]),
+      ])),
 
       h('div', { class: 'an2-main' },
         h('section', { class: 'card pad an2-rhythm' },
@@ -296,17 +308,6 @@ export async function analytics({ el, query }) {
             h('span', {}, rows[peak]?.activeMinutes > 0 ? ['Eng faol: ', h('b', {}, fullLabels[peak]), ` — ${Math.round(rows[peak].activeMinutes)} daqiqa. Kunlik maqsadingiz ${a.dailyGoal} daqiqa.`] : 'Hali öqiş vaqti yöq — birinçi darsni oçing, grafik şu yerda paydo böladi.'))),
 
         h('div', { class: 'an2-side' },
-          h('section', { class: 'card pad an2-goal', id: 'goal' },
-            h('h3', { class: 'gl-title' }, h('span', { class: 'gl-ic' }, icon('target', 'sm')), 'Bugungi maqsad'),
-            h('span', { class: 'gl-deco', 'aria-hidden': 'true' }, icon('steth')),
-            h('div', { class: 'goal-row' },
-              stopwatch(dayA.goalPercent, `${Math.round(dayA.todayMinutes)} / ${a.dailyGoal}`, `Bugun ${Math.round(dayA.todayMinutes)} daqiqa, maqsad ${a.dailyGoal}`),
-              h('div', { class: 'goal-txt' },
-                left > 0 ? [h('small', {}, 'Qolgan vaqt'), h('b', {}, `${left}`, h('i', {}, ' daqiqa')), h('span', { class: 'pill' }, `${dayA.goalPercent}% bajarildi`)]
-                  : [h('small', {}, 'Bugungi maqsad'), h('b', {}, 'Bajarildi!'), h('span', { class: 'pill done' }, '100% ✓')])),
-            h('div', { class: 'goal-foot' },
-              h('button', { type: 'button', class: 'goal-pick', onclick: () => pickGoal(a.dailyGoal) }, icon('clock', 'sm'), h('span', {}, 'Maqsad: ', h('b', {}, `${a.dailyGoal} daqiqa`)), icon('edit', 'sm')),
-              h('a', { class: 'goal-go', href: '/dashboard' }, 'Öqiş', icon('right', 'sm')))),
           h('section', { class: 'card pad an2-heat' },
             h('div', { class: 'row between', style: { flexWrap: 'nowrap' } }, h('h3', {}, icon('calendar', 'sm'), '14 kunlik faollik'),
               h('span', { class: 'streak', title: 'Ketma-ket dars yoki test bilan ötgan kunlar' }, h('b', {}, a.streak ?? dayA.streak), ' kun seriya')),

@@ -2434,3 +2434,8 @@ a.m-goal { text-decoration: none; color: var(--text); }
   .an2-goal .goal-foot { margin-top: 2px; }
   .an2-goal .goal-pick, .an2-goal .goal-go { height: 36px; font-size: 13px; border-radius: 11px; }
 }
+
+/* Results page: today's goal first, then the pie; side by side on a wide screen. */
+.an2-top { display: grid; gap: 18px; grid-template-columns: minmax(0, 1fr); }
+@media (min-width: 1100px) { .an2-top { grid-template-columns: minmax(0, 1fr) minmax(0, 1.25fr); align-items: stretch; } }
+.an2-side { grid-template-columns: minmax(0, 1fr) !important; grid-template-rows: auto !important; }
