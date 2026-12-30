@@ -1,7 +1,7 @@
-import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=c9a3d196';
-import { get, patch } from '../api.js?v=c9a3d196';
-import { state } from '../main.js?v=c9a3d196';
-import { ringBox, kpi, bar } from './home.js?v=c9a3d196';
+import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=d2b5e317';
+import { get, patch } from '../api.js?v=d2b5e317';
+import { state } from '../main.js?v=d2b5e317';
+import { ringBox, kpi, bar } from './home.js?v=d2b5e317';
 
 const RANGES = [['day', 'Kunlik'], ['week', 'Haftalik'], ['month', 'Oylik']];
 const MON = ['yan', 'fev', 'mar', 'apr', 'may', 'iyun', 'iyul', 'avg', 'sen', 'okt', 'noy', 'dek'];
@@ -23,7 +23,7 @@ const PIE_C = {
   amber: { a: '#FBC274', b: '#EE922F', d: '#C26F14', l: '#FCDDB2', m: '#EDBB7C', t: '#6E3906' },
 };
 function pie3d(items) {
-  const W = 240, cx = 120, cy = 96, rx = 104, ry = 74, D = 18, X = 4;
+  const W = 240, cx = 120, cy = 92, rx = 106, ry = 76, D = 16, X = 0;
   const svg = document.createElementNS(NS, 'svg');
   svg.setAttribute('viewBox', `0 0 ${W} ${cy + ry + D + 14}`);
   svg.setAttribute('class', 'pie3d');
@@ -33,6 +33,7 @@ function pie3d(items) {
   const defs = el('defs', {});
   defs.innerHTML = Object.entries(PIE_C).map(([k, c]) => `<linearGradient id="pg-${k}" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="${c.a}"/><stop offset="1" stop-color="${c.b}"/></linearGradient>`).join('')
     + '<radialGradient id="pie-gloss" cx="0.35" cy="0.2" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+    + '<linearGradient id="pie-wall" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0B1F3F" stop-opacity="0"/><stop offset="1" stop-color="#0B1F3F" stop-opacity=".16"/></linearGradient>'
     + '<filter id="pie-sh" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>';
   el('ellipse', { cx, cy: cy + D + 8, rx: rx * 0.9, ry: ry * 0.5, fill: '#1F3B66', opacity: '.18', filter: 'url(#pie-sh)' });
   const g = el('g', {});
@@ -58,9 +59,13 @@ function pie3d(items) {
         const [u0, v0] = P(b0), [u1, v1] = P(b1);
         el('path', { d: `M${f(u0)},${f(v0)}A${rx},${ry} 0 0 1 ${f(u1)},${f(v1)}L${f(u1)},${f(v1 + D)}A${rx},${ry} 0 0 0 ${f(u0)},${f(v0 + D)}Z`, fill: wall }, g);
       }
-      el('path', { d: `M${f(ox)},${f(oy)}L${f(x0)},${f(y0)}A${rx},${ry} 0 0 1 ${f(x1)},${f(y1)}Z`, fill: top, stroke: '#fff', 'stroke-width': '1.2', 'stroke-opacity': '.75', 'stroke-linejoin': 'round' }, g);
+      el('path', { d: `M${f(ox)},${f(oy)}L${f(x0)},${f(y0)}A${rx},${ry} 0 0 1 ${f(x1)},${f(y1)}Z`, fill: top, stroke: top, 'stroke-width': '.6' }, g);
     });
-    el('ellipse', { cx, cy, rx: rx + X, ry: ry + X, fill: 'url(#pie-gloss)', 'pointer-events': 'none' }, g);
+    // one smooth disc: soft shade down the side wall, thin white quarter lines, a light rim and gloss
+    el('path', { d: `M${cx - rx},${cy}A${rx},${ry} 0 0 0 ${cx + rx},${cy}L${cx + rx},${cy + D}A${rx},${ry} 0 0 1 ${cx - rx},${cy + D}Z`, fill: 'url(#pie-wall)', 'pointer-events': 'none' }, g);
+    for (let i = 0; i < 4; i++) { const t = -Q + i * Q; el('line', { x1: cx, y1: cy, x2: f(cx + rx * Math.cos(t)), y2: f(cy + ry * Math.sin(t)), stroke: '#fff', 'stroke-width': '1.6', 'stroke-opacity': '.95', 'stroke-linecap': 'round' }, g); }
+    el('line', { x1: cx, y1: cy + ry, x2: cx, y2: cy + ry + D, stroke: '#fff', 'stroke-width': '1.4', 'stroke-opacity': '.8' }, g);
+    el('ellipse', { cx, cy, rx, ry, fill: 'url(#pie-gloss)', stroke: '#fff', 'stroke-width': '1.4', 'stroke-opacity': '.7', 'pointer-events': 'none' }, g);
     labels.forEach(({ it, m, ox, oy }) => {
       const t = el('text', { x: f(ox + rx * 0.55 * Math.cos(m)), y: f(oy + ry * 0.55 * Math.sin(m) + 6), 'text-anchor': 'middle', class: 'pie-pct', fill: PIE_C[it.color].t }, g);
       t.textContent = it.none ? '—' : `${Math.round(it.pct * k)}%`;
