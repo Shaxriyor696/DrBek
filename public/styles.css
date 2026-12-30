@@ -2263,3 +2263,20 @@ html, body, a, button, [role="button"], [role="tab"], label, summary, input, sel
   a.btn:active, button.btn:active, .m-tile:active, .m-test:active, .step-row:active, .seg button:active, .chip:active, .sc-item:active { transform: scale(.97); transition: transform .08s; }
   button.btn:active, a.btn:active { filter: brightness(.95); }
 }
+
+/* topic page: "Uşbu mavzuda" as a compact tile grid with a small status badge */
+.in-topic-card h2 { font-size: 20px; margin: 0 0 12px; }
+.in-topic-grid { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(96px, 1fr)); gap: 8px; }
+.in-topic-grid li { position: relative; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 6px; min-height: 78px; padding: 10px 6px 9px; border-radius: 14px; background: #fff; border: 1px solid #E1EAF4; text-align: center; }
+.in-topic-grid .it-ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; background: var(--accent); color: var(--primary); }
+.in-topic-grid .it-ic .i { width: 18px; height: 18px; }
+.in-topic-grid .it-l { font-size: 12.5px; font-weight: 700; line-height: 1.2; color: var(--text); }
+.in-topic-grid .ck { position: absolute; top: 6px; right: 6px; width: 16px; height: 16px; border-radius: 50%; display: grid; place-items: center; background: #E3EAF3; border: 0; }
+.in-topic-grid .ck.on { background: var(--primary); color: #fff; }
+.in-topic-grid .ck .i { width: 10px; height: 10px; stroke-width: 3.2; }
+.in-topic-grid li.off { opacity: .55; }
+.in-topic-grid li.off .it-ic { background: #EEF2F7; color: #8A97A8; }
+@media (max-width: 720px) {
+  .in-topic-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .in-topic-card h2 { font-size: 18px; }
+}
