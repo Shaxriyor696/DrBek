@@ -1,4 +1,4 @@
-import { h, icon, mount, fmtMin, uiZoom, toast } from '../ui.js';
+import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js';
 import { get, patch } from '../api.js';
 import { state } from '../main.js';
 import { ringBox, kpi, bar } from './home.js';
@@ -115,6 +115,27 @@ export async function analytics({ el, query }) {
   const btns = RANGES.map(([k, l]) => h('button', { type: 'button', role: 'tab', 'aria-selected': String(k === range), onclick: () => { range = k; btns.forEach((b, i) => b.setAttribute('aria-selected', String(RANGES[i][0] === k))); load(); } }, l));
   const rq = await get('/api/review-queue');
 
+  // daily goal: the user sets any value (5–240 min) with − / + and a slider
+  async function pickGoal(cur) {
+    let v = cur || 30;
+    const out = h('b', { class: 'gp-val' });
+    const range = h('input', { type: 'range', min: 5, max: 240, step: 5, 'aria-label': 'Kunlik maqsad, daqiqa', class: 'gp-range' });
+    const show = () => { out.textContent = v >= 60 ? `${Math.floor(v / 60)} soat${v % 60 ? ` ${v % 60} daq` : ''}` : `${v} daqiqa`; range.value = v; };
+    const step = (d) => { v = Math.min(240, Math.max(5, v + d)); show(); };
+    range.addEventListener('input', () => { v = +range.value; show(); });
+    show();
+    const body = h('div', { class: 'gp' },
+      h('p', { class: 'muted small', style: { margin: '0 0 14px' } }, 'Har kuni neçça daqiqa öqimoqçisiz?'),
+      h('div', { class: 'gp-row' },
+        h('button', { type: 'button', class: 'gp-btn', 'aria-label': '5 daqiqa kam', onclick: () => step(-5) }, '−'), out,
+        h('button', { type: 'button', class: 'gp-btn', 'aria-label': '5 daqiqa köp', onclick: () => step(5) }, '+')),
+      range);
+    const ok = await modal({ title: 'Kunlik maqsad', body, actions: [{ label: 'Bekor qiliş', value: false }, { label: 'Saqlaş', value: true, primary: true }] });
+    if (!ok || v === cur) return;
+    try { await patch('/api/profile', { dailyGoalMin: v }); if (state.me?.profile) state.me.profile.dailyGoalMin = v; toast(`Kunlik maqsad: ${v} daqiqa.`); load(); }
+    catch (e) { toast(e.message || 'Saqlanmadi.'); }
+  }
+
   async function load() {
     // Kunlik = last 14 days; Haftalik = this week's 7 days (vs the 7 before); Oylik = last 12 months
     const dayA = await get('/api/analytics?range=day');
@@ -172,15 +193,9 @@ export async function analytics({ el, query }) {
               h('div', { class: 'goal-txt' },
                 left > 0 ? [h('small', {}, 'Yana'), h('b', {}, `${left} daqiqa`), h('span', { class: 'pill' }, `${dayA.goalPercent}% bajarildi`)]
                   : [h('b', {}, 'Bajarildi!'), h('span', { class: 'pill' }, '100%')])),
-            h('div', { class: 'goal-set' },
-              h('span', {}, 'Kunlik maqsad'),
-              h('div', { class: 'goal-chips', role: 'group', 'aria-label': 'Kunlik maqsad' }, [15, 30, 45, 60].map((g) => h('button', { type: 'button', 'aria-pressed': String(g === a.dailyGoal),
-                onclick: async () => {
-                  if (g === a.dailyGoal) return;
-                  try { await patch('/api/profile', { dailyGoalMin: g }); if (state.me?.profile) state.me.profile.dailyGoalMin = g; toast(`Kunlik maqsad: ${g} daqiqa.`); load(); }
-                  catch (e) { toast(e.message || 'Saqlanmadi.'); }
-                } }, `${g} daq`)))),
-            h('a', { class: 'btn primary', href: '/dashboard' }, 'Öqişni davom ettiriş', icon('right', 'sm'))),
+            h('div', { class: 'goal-foot' },
+              h('button', { type: 'button', class: 'goal-pick', onclick: () => pickGoal(a.dailyGoal) }, icon('clock', 'sm'), h('span', {}, 'Maqsad: ', h('b', {}, `${a.dailyGoal} daqiqa`)), icon('edit', 'sm')),
+              h('a', { class: 'goal-go', href: '/dashboard' }, 'Öqiş', icon('right', 'sm')))),
           h('section', { class: 'card pad an2-heat' },
             h('div', { class: 'row between', style: { flexWrap: 'nowrap' } }, h('h3', {}, icon('calendar', 'sm'), '14 kunlik faollik'),
               h('span', { class: 'streak', title: 'Ketma-ket dars yoki test bilan ötgan kunlar' }, h('b', {}, a.streak ?? dayA.streak), ' kun seriya')),

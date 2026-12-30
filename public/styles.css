@@ -2328,3 +2328,17 @@ html, body, a, button, [role="button"], [role="tab"], label, summary, input, sel
 .goal-chips button { height: 38px; border-radius: 11px; border: 1px solid #D5E2F1; background: #fff; color: var(--text); font: inherit; font-size: 13.5px; font-weight: 700; cursor: pointer; }
 .goal-chips button[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }
 a.m-goal { text-decoration: none; color: var(--text); }
+/* analytics goal card footer: goal pill (opens picker) + small "Öqiş" link */
+.goal-foot { display: flex; align-items: center; gap: 8px; margin-top: 6px; }
+.goal-pick { flex: 1; min-width: 0; display: inline-flex; align-items: center; gap: 8px; height: 40px; padding: 0 12px; border-radius: 12px; border: 1px solid #D5E2F1; background: #fff; color: var(--text); font: inherit; font-size: 13.5px; cursor: pointer; text-align: left; }
+.goal-pick > span { flex: 1; min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; color: var(--text-2); }
+.goal-pick b { color: var(--text); }
+.goal-pick .i { color: var(--primary); width: 16px; height: 16px; flex: none; }
+.goal-pick:hover { background: var(--accent); }
+.goal-go { flex: none; display: inline-flex; align-items: center; gap: 4px; height: 40px; padding: 0 14px; border-radius: 12px; background: var(--primary); color: #fff; font-weight: 700; font-size: 13.5px; text-decoration: none; }
+.goal-go .i { width: 14px; height: 14px; }
+.gp-row { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.gp-btn { width: 48px; height: 48px; border-radius: 14px; border: 1px solid #D5E2F1; background: var(--surface); color: var(--primary); font-size: 26px; font-weight: 700; line-height: 1; cursor: pointer; }
+.gp-val { flex: 1; text-align: center; font-size: 28px; font-weight: 800; color: var(--text); }
+.gp-range { width: 100%; accent-color: var(--primary); }
+.gp-range:focus, .gp-range:focus-visible { outline: none; box-shadow: none; }
