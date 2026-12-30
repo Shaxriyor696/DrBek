@@ -1,7 +1,7 @@
-import { h, icon, mount, toast, confirmBox } from '../ui.js?v=c8f1d326';
-import { patch, post } from '../api.js?v=c8f1d326';
-import { loadMe, logout, navigate, state } from '../main.js?v=c8f1d326';
-import { READER_BGS, ROLES, courseText, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=c8f1d326';
+import { h, icon, mount, toast, confirmBox } from '../ui.js?v=d3a7e518';
+import { patch, post } from '../api.js?v=d3a7e518';
+import { loadMe, logout, navigate, state } from '../main.js?v=d3a7e518';
+import { READER_BGS, ROLES, courseText, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=d3a7e518';
 
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
 const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : v === '1'; } catch { return d; } };
@@ -99,15 +99,12 @@ export function settings({ el, state }) {
   };
 
   // ---------- right column
-  let goal = p.dailyGoalMin || 30;
-  const goalBtns = [15, 30, 45].map((g) => h('button', { type: 'button', 'aria-pressed': String(g === goal), onclick: async () => { if (await save({ dailyGoalMin: g }, `Kunlik maqsad: ${g} daqiqa.`)) { goal = g; goalBtns.forEach((b, i) => b.setAttribute('aria-pressed', String([15, 30, 45][i] === g))); } } }, `${g} daq`));
   const tz = h('select', { 'aria-label': 'Vaqt zonasi', style: { width: '100%', minHeight: '48px', padding: '0 12px', border: '1px solid #CCDAEB', borderRadius: '12px', background: '#fff' }, onchange: (e) => save({ timezone: e.target.value }, 'Vaqt zonasi saqlandi.') },
     [...new Set([p.timezone || 'Asia/Tashkent', ...TZS])].map((z) => h('option', { value: z, selected: (p.timezone || 'Asia/Tashkent') === z }, z)));
   let ft;
   const font = h('input', { type: 'range', min: 15, max: 24, step: 1, value: p.readerFont || 18, 'aria-label': 'Öqiş şrift ölçami', class: 'grow', style: { accentColor: 'var(--primary)' }, oninput: (e) => { fontPrev.style.fontSize = `${e.target.value}px`; clearTimeout(ft); ft = setTimeout(() => save({ readerFont: Number(e.target.value) }, `Şrift: ${e.target.value}px`), 500); } });
   const card = (ic, title, sub, ...body) => h('section', { class: 'card set-card sc' }, h('div', { class: 'sc-head' }, h('span', { class: 'sc-ic' }, icon(ic)), h('div', {}, h('h3', {}, title), sub ? h('p', {}, sub) : null)), ...body);
   const right = h('div', { class: 'stack', style: { gap: '16px' } },
-    card('target', 'Kunlik maqsad', 'Har kuni neçça daqiqa öqişni rejalaştiryapsiz?', h('div', { class: 'goal-opts' }, goalBtns)),
     card('globe', 'Vaqt zonasi', 'Eslatma va öqiş statistikasi uçun.', tz),
     card('type', 'Öqiş şrift ölçami', 'Matnni öqiş uçun qulay hajmni tanlang.', h('div', { class: 'sc-font' }, h('span', {}, 'A'), font, h('span', { class: 'big' }, 'A'))),
     card('bell', 'Bildirişnoma sozlamalari', 'Öqişni muntazam qilişda yordam beradi.',

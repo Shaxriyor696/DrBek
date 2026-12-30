@@ -1,9 +1,9 @@
-import { h, icon, mount, ring, fmtMin, toast } from '../ui.js?v=c8f1d326';
-import { get } from '../api.js?v=c8f1d326';
-import { topicCard } from './topics.js?v=c8f1d326';
-import { state } from '../main.js?v=c8f1d326';
-import { themeVars } from '../topic-theme.js?v=c8f1d326';
-import { bookmarkButton } from '../common.js?v=c8f1d326';
+import { h, icon, mount, ring, fmtMin, toast } from '../ui.js?v=d3a7e518';
+import { get } from '../api.js?v=d3a7e518';
+import { topicCard } from './topics.js?v=d3a7e518';
+import { state } from '../main.js?v=d3a7e518';
+import { themeVars } from '../topic-theme.js?v=d3a7e518';
+import { bookmarkButton } from '../common.js?v=d3a7e518';
 
 const WD = ['Du', 'Se', 'Ç', 'Pa', 'Ju', 'Şa', 'Ya'];
 const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };
@@ -101,7 +101,7 @@ export async function dashboard({ el }) {
     tile(h('img', { src: '/assets/nav/practice.webp', alt: '' }), 'Testlar', '/practice'),
     tile(h('span', { class: 'mt-svg' }, icon('refresh')), 'Takrorlaş', rqHref),
     tile(h('img', { src: '/assets/nav/analytics.webp', alt: '' }), 'Natijalar', '/analytics'));
-  const mGoal = h('section', { class: 'card m-goal m-only' },
+  const mGoal = h('a', { class: 'card m-goal m-only', href: '/analytics?focus=goal', 'aria-label': 'Bugungi maqsad: batafsil va özgartiriş' },
     h('div', { class: 'mg-row' },
       h('span', { class: 'mg-ic' }, icon('clock')),
       h('div', { class: 'grow' }, h('b', {}, 'Bugungi maqsad'), h('span', {}, left > 0 ? `${left} daqiqa qoldi` : 'Bajarildi!')),
