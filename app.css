@@ -2354,33 +2354,33 @@ a.m-goal { text-decoration: none; color: var(--text); }
 .chip:not([aria-pressed="true"]) svg.i { color: var(--primary); }
 .chip[aria-pressed="true"] svg.i { color: #fff; }
 
-/* Analytics: "Umumiy natija" glassy 3D pie with a legend beside it. */
-.pie-card { display: grid; gap: 10px; }
+/* Analytics: "Umumiy natija" glassy 3D pie with the legend to its right (phone too). */
+.pie-card { display: grid; gap: 8px; }
 .pie-head h3 { margin: 0; }
 .pie-head p { margin: 2px 0 0; }
-.pie-body { display: grid; grid-template-columns: minmax(0, 1.05fr) minmax(0, 1fr); align-items: center; gap: 14px; }
+.pie-body { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); align-items: center; gap: 16px; }
 .pie-fig svg { display: block; width: 100%; height: auto; overflow: visible; }
-.pie-pct { font-size: 17px; font-weight: 800; letter-spacing: -.2px; }
+.pie-pct { font-size: 19px; font-weight: 800; letter-spacing: -.2px; }
 .pie-legend { list-style: none; margin: 0; padding: 0; display: grid; }
-.pie-legend li { display: grid; grid-template-columns: 34px minmax(0, 1fr); align-items: center; gap: 10px; padding: 9px 0; }
-.pie-legend li + li { border-top: 1px solid #E6EDF7; }
-.pl-ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; }
+.pie-legend li { display: grid; grid-template-columns: 34px minmax(0, 1fr); align-items: center; gap: 10px; padding: 8px 0; }
+.pie-legend li + li { border-top: 1px solid #E3EAF5; }
+.pl-ic { width: 34px; height: 34px; border-radius: 10px; display: grid; place-items: center; box-shadow: inset 0 0 0 1px rgba(255,255,255,.6); }
 .pl-ic svg.i { width: 18px; height: 18px; }
-.pl-blue .pl-ic { background: #DCEAFE; color: #2F74D8; }
-.pl-violet .pl-ic { background: #ECE6FE; color: #7457E0; }
-.pl-green .pl-ic { background: #DCF4E9; color: #22A06B; }
-.pl-amber .pl-ic { background: #FDEBD3; color: #D9862B; }
+.pl-blue .pl-ic { background: #D6E6FD; color: #2F74D8; }
+.pl-violet .pl-ic { background: #E6DEFD; color: #7457E0; }
+.pl-green .pl-ic { background: #D2F1E3; color: #22A06B; }
+.pl-amber .pl-ic { background: #FDE6C8; color: #D9862B; }
 .pl-tx { display: grid; gap: 1px; min-width: 0; }
 .pl-l { font-size: 13px; font-weight: 600; color: var(--text-2); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
 .pl-v b { font-size: 18px; font-weight: 800; color: var(--text); }
 .pl-v small { font-size: 12.5px; font-weight: 700; color: var(--text-2); }
 @media (max-width: 720px) {
-  .pie-body { grid-template-columns: minmax(0, 1fr); gap: 4px; }
-  .pie-fig { width: min(86%, 270px); margin: 4px auto 0; }
-  .pie-legend { grid-template-columns: 1fr 1fr; column-gap: 10px; }
-  .pie-legend li { padding: 10px 0; }
-  .pie-legend li + li { border-top: 0; }
-  .pie-legend li:nth-child(n+3) { border-top: 1px solid #E6EDF7; }
-  .pl-l { font-size: 12px; white-space: normal; line-height: 1.25; }
-  .pl-v b { font-size: 17px; }
+  .pie-body { grid-template-columns: minmax(0, 1.12fr) minmax(0, 1fr); gap: 6px; margin: 0 -6px 0 -8px; }
+  .pie-pct { font-size: 25px; }
+  .pie-legend li { grid-template-columns: 28px minmax(0, 1fr); gap: 7px; padding: 6px 0; }
+  .pl-ic { width: 28px; height: 28px; border-radius: 8px; }
+  .pl-ic svg.i { width: 15px; height: 15px; }
+  .pl-l { font-size: 11.5px; }
+  .pl-v b { font-size: 15px; }
+  .pl-v small { font-size: 11px; }
 }
