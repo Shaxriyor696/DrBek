@@ -2315,3 +2315,9 @@ html, body, a, button, [role="button"], [role="tab"], label, summary, input, sel
 @media (max-width: 720px) {
   .src-box summary { font-size: 14.5px; }
 }
+/* profile: small "Tahrirlaş" pill under the email instead of a full-width bar */
+.pf-id .pf-edit-sm { align-self: flex-start; display: inline-flex; align-items: center; gap: 6px; margin-top: 8px; height: 32px; padding: 0 12px; border-radius: 999px; border: 1px solid #CFE0F5; background: #fff; color: var(--primary); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.pf-id .pf-edit-sm .i { width: 14px; height: 14px; }
+.pf-id .pf-edit-sm:hover { background: var(--accent); }
+.pf-id { display: flex; flex-direction: column; min-width: 0; }
+.pf-view .pf-meta { margin-bottom: 0 !important; }

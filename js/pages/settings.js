@@ -1,7 +1,7 @@
-import { h, icon, mount, toast, confirmBox } from '../ui.js?v=b5e9c217';
-import { get, patch, post } from '../api.js?v=b5e9c217';
-import { loadMe, logout, navigate, state } from '../main.js?v=b5e9c217';
-import { READER_BGS, ROLES, courseText, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=b5e9c217';
+import { h, icon, mount, toast, confirmBox } from '../ui.js?v=c8f1d326';
+import { patch, post } from '../api.js?v=c8f1d326';
+import { loadMe, logout, navigate, state } from '../main.js?v=c8f1d326';
+import { READER_BGS, ROLES, courseText, getReaderBg, readerBgSwatches, roleFields } from '../common.js?v=c8f1d326';
 
 const TZS = ['Asia/Tashkent', 'Asia/Samarkand', 'Asia/Almaty', 'Asia/Bishkek', 'Asia/Dushanbe', 'Europe/Moscow', 'Europe/Istanbul', 'UTC'];
 const lsGet = (k, d) => { try { const v = localStorage.getItem(k); return v === null ? d : v === '1'; } catch { return d; } };
@@ -55,30 +55,20 @@ export function settings({ el, state }) {
       h('button', { type: 'submit', class: 'btn primary' }, icon('check'), 'Özgarişlarni saqlaş'),
       h('button', { type: 'button', class: 'btn', onclick: () => { settings({ el, state }); } }, 'Bekor qiliş')));
 
-  // ---------- profile card (view mode): who the user is + a few numbers; "Tahrirlaş" opens the form
+  // ---------- profile card (view mode): who the user is; "Tahrirlaş" opens the form
   let editing = false;
   const roleName = ROLES.find(([v]) => v === p.role)?.[1] || '';
   const meta = (ic, t) => (t ? h('li', {}, icon(ic, 'sm'), h('span', {}, t)) : null);
-  const stat = (ic, label) => { const v = h('b', {}, '…'); return { v, el: h('div', { class: 'pf-stat' }, h('span', { class: 'pf-stat-ic' }, icon(ic, 'sm')), h('div', {}, h('span', {}, label), v)) }; };
-  const sTime = stat('clock', 'Umumiy öqiş'); const sLes = stat('layers', 'Öqilgan bölim'); const sAcc = stat('target', 'Test aniqligi'); const sStreak = stat('flame', 'Ketma-ket');
-  get('/api/dashboard').then(({ stats: st }) => {
-    const m = Math.round(st.totalMinutes || 0);
-    sTime.v.textContent = m >= 60 ? `${Math.floor(m / 60)} soat ${m % 60} daq` : `${m} daq`;
-    sLes.v.textContent = `${st.lessonsRead} / ${st.lessonsTotal}`;
-    sAcc.v.textContent = st.accuracy === null || st.accuracy === undefined ? '—' : `${st.accuracy}%`;
-    sStreak.v.textContent = `${st.streak || 0} kun`;
-  }).catch(() => { [sTime, sLes, sAcc, sStreak].forEach((x) => { x.v.textContent = '—'; }); });
   const viewCard = h('div', { class: 'pf-view' },
     h('div', { class: 'pf-top' },
       h('div', { class: 'pf-av-wrap' }, face, cam),
-      h('div', { class: 'pf-id' }, h('h2', {}, p.name || 'Profil'), h('span', { class: 'muted' }, state.me.email))),
+      h('div', { class: 'pf-id' }, h('h2', {}, p.name || 'Profil'), h('span', { class: 'muted' }, state.me.email),
+        h('button', { type: 'button', class: 'pf-edit-sm', onclick: () => { editing = true; drawTab(); } }, icon('edit', 'sm'), 'Tahrirlaş'))),
     h('ul', { class: 'pf-meta' },
       meta('cap', p.role === 'student' ? [roleName, courseText(p.course)].filter(Boolean).join(' · ') : roleName),
       meta('steth', p.role === 'student' ? p.direction : ''),
       meta('home', p.role === 'student' ? p.university : ''),
-      meta('globe', { uz: 'Özbekça', ru: 'Русский', en: 'English' }[p.studyLang || 'uz'])),
-    h('button', { type: 'button', class: 'btn pf-edit', onclick: () => { editing = true; drawTab(); } }, icon('edit', 'sm'), 'Profilni tahrirlaş'),
-    h('div', { class: 'pf-stats' }, sTime.el, sLes.el, sAcc.el, sStreak.el));
+      meta('globe', { uz: 'Özbekça', ru: 'Русский', en: 'English' }[p.studyLang || 'uz'])));
 
   const fontPrev = h('p', { class: 'prose', style: { margin: 0, fontSize: `${p.readerFont || 18}px` } }, 'Yurak sikli — yurakning bir urişidan keyingi urişigaça bölgan jarayonlar ketma-ketligi.');
   const bgPrev = h('div', { class: 'card pad prose', style: { margin: 0, maxWidth: 'none', fontSize: '17px', background: READER_BGS.find((b) => b.id === getReaderBg()).color } }, 'Yurak qonni öpkaga va tananing qolgan qismlariga haydaydi.');
