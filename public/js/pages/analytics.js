@@ -26,7 +26,7 @@ function pie3d(items) {
   // A round, front-facing ring split into four quarters with small rounded gaps (no centre
   // cross): inside each quarter the strong slice is exactly that measure's percent of it.
   // The middle holds a white disc with the average of the measures that have data.
-  const S = 240, c = S / 2, R = 112, r = 50;
+  const S = 240, c = S / 2, R = 114, r = 64;
   const svg = document.createElementNS(NS, 'svg');
   svg.setAttribute('viewBox', `0 0 ${S} ${S}`);
   svg.setAttribute('class', 'pie3d');
@@ -61,11 +61,10 @@ function pie3d(items) {
       const t = el('text', { x: f(c + lr * Math.cos(m)), y: f(c + lr * Math.sin(m) + 7), 'text-anchor': 'middle', class: 'pie-pct', fill: C.t }, top);
       t.textContent = it.none ? '—' : `${Math.round(it.pct * k)}%`;
     });
-    el('circle', { cx: c, cy: c, r: R + 2, fill: 'url(#pie-gloss)', 'pointer-events': 'none' }, top);
-    for (let i = 0; i < 4; i++) { const t = -Q + i * Q; el('line', { x1: f(c + (r - 8) * Math.cos(t)), y1: f(c + (r - 8) * Math.sin(t)), x2: f(c + (R + 1) * Math.cos(t)), y2: f(c + (R + 1) * Math.sin(t)), stroke: '#F2F6FB', 'stroke-width': '5', 'stroke-linecap': 'butt' }, top); }
-    el('circle', { cx: c, cy: c, r: r - 6, fill: '#fff', filter: 'url(#pie-hole)' }, top);
-    const big = el('text', { x: c, y: c + 4, 'text-anchor': 'middle', class: 'pie-avg' }, top); big.textContent = `${Math.round(avg * k)}%`;
-    const sm = el('text', { x: c, y: c + 20, 'text-anchor': 'middle', class: 'pie-avg-l' }, top); sm.textContent = 'umumiy';
+    el('path', { d: `${ring(-Q, Q)}${ring(Q, 3 * Q)}`, fill: 'url(#pie-gloss)', 'pointer-events': 'none' }, top);
+    for (let i = 0; i < 4; i++) { const t = -Q + i * Q; el('line', { x1: f(c + (r - 1) * Math.cos(t)), y1: f(c + (r - 1) * Math.sin(t)), x2: f(c + (R + 1) * Math.cos(t)), y2: f(c + (R + 1) * Math.sin(t)), stroke: '#F2F6FB', 'stroke-width': '5', 'stroke-linecap': 'butt' }, top); }
+    const big = el('text', { x: c, y: c + 6, 'text-anchor': 'middle', class: 'pie-avg' }, top); big.textContent = `${Math.round(avg * k)}%`;
+    const sm = el('text', { x: c, y: c + 26, 'text-anchor': 'middle', class: 'pie-avg-l' }, top); sm.textContent = 'umumiy';
   };
   const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   if (still) draw(1);
