@@ -2298,3 +2298,20 @@ html, body, a, button, [role="button"], [role="tab"], label, summary, input, sel
 .in-topic-grid .it-ic { width: auto; height: auto; background: none !important; border-radius: 0; }
 .in-topic-grid .it-ic .i { width: 16px; height: 16px; }
 .in-topic-grid .it-l { font-size: 12.5px; }
+
+/* topic page side: compact action rows (Doktor AI, test) */
+.act-card { padding: 6px !important; display: flex; flex-direction: column; gap: 4px; }
+.act-row { display: flex; align-items: center; gap: 12px; padding: 9px 10px; border-radius: 14px; text-decoration: none; color: var(--text); background: #fff; border: 1px solid #E1EAF4; }
+.act-row:hover { border-color: #C9DCF3; background: #FAFCFF; }
+.act-row .act-ic { width: 40px; height: 40px; flex: none; border-radius: 12px; display: grid; place-items: center; background: var(--accent); color: var(--primary); overflow: hidden; }
+.act-row .act-ic.bot { background: linear-gradient(160deg, #EAF2FB, #DCEAFB); }
+.act-row .act-ic img { width: 36px; height: 36px; object-fit: contain; }
+.act-row .act-ic .i { width: 20px; height: 20px; }
+.act-row .grow { min-width: 0; }
+.act-row .grow b { display: block; font-size: 14.5px; line-height: 1.25; }
+.act-row .grow span { display: block; font-size: 12.5px; color: var(--text-2); margin-top: 1px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.act-row > svg.i { color: #8AA0BC; flex: none; }
+.act-row.off { opacity: .6; }
+@media (max-width: 720px) {
+  .src-box summary { font-size: 14.5px; }
+}
