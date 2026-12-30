@@ -2255,3 +2255,11 @@ body.pk-open .mascot { display: none; }
   .sv-tools .big-search { height: 44px; border-radius: 12px; font-size: 14.5px; }
   .sv-tools .btn.primary { height: 44px; min-height: 44px; padding: 0 14px; border-radius: 12px; font-size: 14.5px; }
 }
+
+/* no rectangular tap flash on phones (Android Chrome draws it behind rounded buttons);
+   a soft press effect on the element itself instead */
+html, body, a, button, [role="button"], [role="tab"], label, summary, input, select, textarea { -webkit-tap-highlight-color: transparent; }
+@media (hover: none) {
+  a.btn:active, button.btn:active, .m-tile:active, .m-test:active, .step-row:active, .seg button:active, .chip:active, .sc-item:active { transform: scale(.97); transition: transform .08s; }
+  button.btn:active, a.btn:active { filter: brightness(.95); }
+}
