@@ -1,7 +1,7 @@
-import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=d7b2e438';
-import { get, patch } from '../api.js?v=d7b2e438';
-import { state } from '../main.js?v=d7b2e438';
-import { ringBox, kpi, bar } from './home.js?v=d7b2e438';
+import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=e8c3f549';
+import { get, patch } from '../api.js?v=e8c3f549';
+import { state } from '../main.js?v=e8c3f549';
+import { ringBox, kpi, bar } from './home.js?v=e8c3f549';
 
 const RANGES = [['day', 'Kunlik'], ['week', 'Haftalik'], ['month', 'Oylik']];
 const MON = ['yan', 'fev', 'mar', 'apr', 'may', 'iyun', 'iyul', 'avg', 'sen', 'okt', 'noy', 'dek'];
@@ -17,10 +17,10 @@ const NS = 'http://www.w3.org/2000/svg';
 // measure's percent of the quarter (40% → 40% of it); the pale slice is what is left. Quarters
 // are pulled slightly apart and every slice is drawn back-to-front with its own side walls.
 const PIE_C = {
-  blue: { a: '#8DBBF8', b: '#5C9CF2', d: '#3C79CF', l: '#E3EEFE', m: '#BCD3F5', t: '#123F82' },
-  violet: { a: '#C5B3FB', b: '#9B7FF3', d: '#7656D6', l: '#EEE8FE', m: '#CFC3F5', t: '#3F2596' },
-  green: { a: '#93E0BC', b: '#4CC08B', d: '#2E9B69', l: '#E0F6EC', m: '#B4E0CB', t: '#0F5E3B' },
-  amber: { a: '#FAD29C', b: '#F3A953', d: '#D0832C', l: '#FEF0DD', m: '#F2D2AA', t: '#7E420A' },
+  blue: { a: '#6FA8F7', b: '#2F7FEA', d: '#1F5FBF', l: '#BCD7FB', m: '#8EB5EC', t: '#0E3A7A' },
+  violet: { a: '#B39BFA', b: '#7C5CEB', d: '#5B3DC4', l: '#D8CCFC', m: '#B19EEE', t: '#371D8C' },
+  green: { a: '#6FD8A6', b: '#25AE6E', d: '#178553', l: '#B7EBD3', m: '#84D0AC', t: '#0B5233' },
+  amber: { a: '#FBC274', b: '#EE922F', d: '#C26F14', l: '#FCDDB2', m: '#EDBB7C', t: '#6E3906' },
 };
 function pie3d(items) {
   const W = 240, cx = 120, cy = 96, rx = 104, ry = 74, D = 18, X = 4;
@@ -32,7 +32,7 @@ function pie3d(items) {
   const el = (t, a, parent = svg) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); parent.appendChild(e); return e; };
   const defs = el('defs', {});
   defs.innerHTML = Object.entries(PIE_C).map(([k, c]) => `<linearGradient id="pg-${k}" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="${c.a}"/><stop offset="1" stop-color="${c.b}"/></linearGradient>`).join('')
-    + '<radialGradient id="pie-gloss" cx="0.35" cy="0.2" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+    + '<radialGradient id="pie-gloss" cx="0.35" cy="0.2" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>'
     + '<filter id="pie-sh" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>';
   el('ellipse', { cx, cy: cy + D + 8, rx: rx * 0.9, ry: ry * 0.5, fill: '#1F3B66', opacity: '.18', filter: 'url(#pie-sh)' });
   const g = el('g', {});
