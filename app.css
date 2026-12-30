@@ -2466,3 +2466,4 @@ a.m-goal { text-decoration: none; color: var(--text); }
 .pie-avg { font-size: 30px; font-weight: 800; fill: #1B2550; letter-spacing: -.5px; }
 .pie-avg-l { font-size: 12px; font-weight: 600; fill: #5E6A8A; }
 @media (max-width: 720px) { .pie-pct { font-size: 23px !important; } .pie-avg { font-size: 36px; } .pie-avg-l { font-size: 16px; } }
+@media (max-width: 720px) { .pie-pct { font-size: 24px !important; } }
