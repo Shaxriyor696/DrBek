@@ -267,7 +267,10 @@ export async function analytics({ el, query }) {
     spanChip.textContent = '';
     spanChip.append(icon('calendar', 'sm'), range === 'month' ? `${MON[+all[0].bucket.slice(5, 7) - 1]} ${all[0].bucket.slice(0, 4)} – ${MON[+all.at(-1).bucket.slice(5, 7) - 1]} ${all.at(-1).bucket.slice(0, 4)}` : spanText(rows[0].bucket, rows.at(-1).bucket));
 
-    const left = Math.max(0, a.dailyGoal - Math.round(dayA.todayMinutes));
+    // one rounding for every number on the goal card: whole minutes done (rounded down), so
+    // done + left = goal and the percent matches the "done / goal" shown on the dial
+    const gDone = Math.floor(dayA.todayMinutes); const left = Math.max(0, a.dailyGoal - gDone);
+    const gPct = Math.min(100, Math.floor((gDone * 100) / a.dailyGoal));
     // Time quarter: minutes studied in the chosen period against the daily goal for that many days.
     const goalMin = a.dailyGoal * (range === 'month' ? new Date().getDate() : rows.length);
     const topicPct = Math.round((a.topicsRead / 15) * 100);
@@ -281,9 +284,9 @@ export async function analytics({ el, query }) {
             h('h3', { class: 'gl-title' }, h('span', { class: 'gl-ic' }, icon('target', 'sm')), 'Bugungi maqsad'),
             h('span', { class: 'gl-deco', 'aria-hidden': 'true' }, icon('steth')),
             h('div', { class: 'goal-row' },
-              stopwatch(dayA.goalPercent, `${Math.round(dayA.todayMinutes)} / ${a.dailyGoal}`, `Bugun ${Math.round(dayA.todayMinutes)} daqiqa, maqsad ${a.dailyGoal}`),
+              stopwatch(gPct, `${gDone} / ${a.dailyGoal}`, `Bugun ${gDone} daqiqa, maqsad ${a.dailyGoal}`),
               h('div', { class: 'goal-txt' },
-                left > 0 ? [h('small', {}, 'Qolgan vaqt'), h('b', {}, `${left}`, h('i', {}, ' daqiqa')), h('span', { class: 'pill' }, `${dayA.goalPercent}% bajarildi`)]
+                left > 0 ? [h('small', {}, 'Qolgan vaqt'), h('b', {}, `${left}`, h('i', {}, ' daqiqa')), h('span', { class: 'pill' }, `${gPct}% bajarildi`)]
                   : [h('small', {}, 'Bugungi maqsad'), h('b', {}, 'Bajarildi!'), h('span', { class: 'pill done' }, '100% ✓')])),
             h('div', { class: 'goal-foot' },
               h('button', { type: 'button', class: 'goal-pick', onclick: () => pickGoal(a.dailyGoal) }, icon('clock', 'sm'), h('span', {}, 'Maqsad: ', h('b', {}, `${a.dailyGoal} daqiqa`)), icon('edit', 'sm')),

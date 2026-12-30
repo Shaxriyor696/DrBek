@@ -37,7 +37,9 @@ export async function dashboard({ el }) {
       c ? null : h('span', { class: 'sub' }, `15 ta mavzu · ${s.lessonsTotal} ta bölim`),
       c ? h('div', { class: 'hero-prog' }, h('b', {}, `${c.read}/${c.total} bölim`), h('div', { class: 'track', role: 'progressbar', 'aria-valuenow': c.read, 'aria-valuemin': 0, 'aria-valuemax': c.total, 'aria-label': 'Mavzu progressi' }, h('span', { style: { width: `${c.total ? Math.max(4, (c.read / c.total) * 100) : 0}%` } }))) : null,
       h('a', { class: 'btn hero-btn', href: lessonHref }, c ? 'Davom etiş' : 'Mavzularni köriş', icon('arrowRight'))));
-  const left = Math.max(0, Math.ceil(s.dailyGoal - s.todayMinutes));
+  // whole minutes done (rounded down) everywhere, so done + left = goal and the percent matches
+  const gDone = Math.floor(s.todayMinutes || 0); const left = Math.max(0, s.dailyGoal - gDone);
+  const gPct = Math.min(100, Math.floor((gDone * 100) / s.dailyGoal));
   // last 7 days as mini bars (today solid); older API responses without `week` just skip it
   const week = s.week || [];
   const wmax = Math.max(s.dailyGoal, ...week.map((x) => x.minutes), 1);
@@ -45,14 +47,14 @@ export async function dashboard({ el }) {
     h('div', { class: 'row between', style: { flexWrap: 'nowrap' } }, h('h3', {}, icon('target', 'sm'), 'Bugungi maqsad'),
       s.streak ? h('span', { class: 'streak-chip', title: 'Ketma-ket dars yoki test bilan ötgan kunlar' }, h('b', {}, s.streak), ' kun seriya') : null),
     h('div', { class: 'dgoal-body' },
-      ringBox(s.goalPercent, 116, `${Math.round(s.todayMinutes)} / ${s.dailyGoal}`, 'daqiqa', `Bugun ${Math.round(s.todayMinutes)} daqiqa, maqsad ${s.dailyGoal}`),
+      ringBox(gPct, 116, `${gDone} / ${s.dailyGoal}`, 'daqiqa', `Bugun ${gDone} daqiqa, maqsad ${s.dailyGoal}`),
       h('div', { class: 'dgoal-txt' }, left > 0 ? [h('small', {}, 'Yana'), h('b', {}, `${left} daqiqa`), h('span', { class: 'xs muted' }, 'kunlik maqsadgaça')] : [h('b', {}, 'Bajarildi!'), h('span', { class: 'xs muted' }, 'Bugungi maqsad yopildi')])),
     week.length ? h('div', { class: 'mini-week', role: 'img', 'aria-label': `Oxirgi 7 kun: ${week.map((x) => `${WD[(new Date(`${x.day}T12:00:00Z`).getUTCDay() + 6) % 7]} ${Math.round(x.minutes)} daqiqa`).join(', ')}` },
       week.map((x, i) => h('div', { class: `mw-col${i === week.length - 1 ? ' now' : ''}`, title: `${x.day}: ${Math.round(x.minutes)} daqiqa` },
         h('div', { class: 'mw-track' }, h('i', { style: { height: `${x.minutes > 0 ? Math.max(8, (x.minutes / wmax) * 100) : 0}%` } })),
         h('span', {}, WD[(new Date(`${x.day}T12:00:00Z`).getUTCDay() + 6) % 7])))) : null);
   // phone layout: atlas banner, compact "continue" card, quick tiles, goal row, topic list
-  const gp = Math.min(100, Math.round(s.goalPercent || 0));
+  const gp = gPct;
   const mAtlas = h('a', { class: 'm-atlas', href: 'https://imedu.uz/#atlas' },
     h('div', { class: 'ma-txt' },
       h('span', { class: 'ma-eyebrow' }, icon('box', 'sm'), '3D ANATOMIYA ATLASI'),
@@ -105,7 +107,7 @@ export async function dashboard({ el }) {
     h('div', { class: 'mg-row' },
       h('span', { class: 'mg-ic' }, icon('clock')),
       h('div', { class: 'grow' }, h('b', {}, 'Bugungi maqsad'), h('span', {}, left > 0 ? `${left} daqiqa qoldi` : 'Bajarildi!')),
-      h('b', { class: 'mg-val' }, `${Math.round(s.todayMinutes)} / ${s.dailyGoal} daq`)),
+      h('b', { class: 'mg-val' }, `${gDone} / ${s.dailyGoal} daq`)),
     h('div', { class: 'progress', role: 'progressbar', 'aria-valuenow': gp, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-label': 'Bugungi maqsad' }, h('span', { style: { width: `${gp ? Math.max(gp, 3) : 0}%` } })));
   const mTest = h('a', { class: 'm-only m-test', href: c ? `/practice?topic=${c.topicId}` : '/practice' },
     h('span', { class: 'mt-ic' }, h('img', { src: '/assets/nav/practice.webp', alt: '' })),
