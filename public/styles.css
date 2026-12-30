@@ -2342,3 +2342,10 @@ a.m-goal { text-decoration: none; color: var(--text); }
 .gp-val { flex: 1; text-align: center; font-size: 28px; font-weight: 800; color: var(--text); }
 .gp-range { width: 100%; accent-color: var(--primary); }
 .gp-range:focus, .gp-range:focus-visible { outline: none; box-shadow: none; }
+
+/* Practice setup: plain labels, a one-line hint under each choice, brand-blue compact chips. */
+.q-setup .q-lbl { font-weight: 700; font-size: 14px; }
+.q-setup .q-hint { margin: 2px 0 0; font-size: 12.5px; line-height: 1.45; color: var(--text-2); }
+.q-setup .field .row { gap: 8px; flex-wrap: nowrap !important; }
+.q-setup .field .row .chip { flex: 1 1 0; justify-content: center; text-align: center; min-height: 38px; padding: 0 10px; font-size: 14px; white-space: nowrap; background: var(--accent); border: 1px solid transparent; color: var(--primary); }
+.q-setup .field .row .chip[aria-pressed="true"] { background: var(--primary); border-color: var(--primary); color: #fff; }

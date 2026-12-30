@@ -127,7 +127,7 @@ export async function topic({ el, params, setTitle }) {
           d.topicQuestionCount
             ? h('a', { class: 'act-row', href: `/practice?topic=${t.id}` },
               h('span', { class: 'act-ic' }, icon('test')),
-              h('span', { class: 'grow' }, h('b', {}, 'Mavzu böyiça test'), h('span', {}, `10 ta savol · ${d.topicQuestionCount} savollik bank`)),
+              h('span', { class: 'grow' }, h('b', {}, 'Mavzu böyiça test'), h('span', {}, `Jami ${d.topicQuestionCount} ta savol · har safar 10 tasi`)),
               icon('right'))
             : h('div', { class: 'act-row off', 'aria-disabled': 'true' },
               h('span', { class: 'act-ic' }, icon('test')),
