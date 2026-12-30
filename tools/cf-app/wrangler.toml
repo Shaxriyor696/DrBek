@@ -4,5 +4,7 @@ name = "imedu-app"
 compatibility_date = "2026-12-01"
 workers_dev = true
 
+routes = [{ pattern = "app.imedu.uz", custom_domain = true }]
+
 [assets]
 directory = "./site"

@@ -2,7 +2,12 @@
 # tools/deploy-cf.sh <landing gh-pages checkout> landing  copies the files into ./site and deploys.
 name = "imedu-site"
 compatibility_date = "2026-12-01"
+main = "worker.js"
 workers_dev = true
+
+routes = [{ pattern = "imedu.uz", custom_domain = true }, { pattern = "www.imedu.uz", custom_domain = true }]
 
 [assets]
 directory = "./site"
+binding = "ASSETS"
+run_worker_first = true
