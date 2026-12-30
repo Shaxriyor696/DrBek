@@ -1,9 +1,9 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=e1c5f762';
-import { get } from '../api.js?v=e1c5f762';
-import { bookmarkButton } from '../common.js?v=e1c5f762';
-import { loc } from '../main.js?v=e1c5f762';
-import { normalizeSearchText as norm } from '../search-text.js?v=e1c5f762';
-import { themeVars } from '../topic-theme.js?v=e1c5f762';
+import { h, icon, mount, emptyBox } from '../ui.js?v=f4a8c923';
+import { get } from '../api.js?v=f4a8c923';
+import { bookmarkButton } from '../common.js?v=f4a8c923';
+import { loc } from '../main.js?v=f4a8c923';
+import { normalizeSearchText as norm } from '../search-text.js?v=f4a8c923';
+import { themeVars } from '../topic-theme.js?v=f4a8c923';
 
 export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 
@@ -116,8 +116,9 @@ export async function topic({ el, params, setTitle }) {
           h('div', { class: 'row between', style: { marginBottom: '14px' } }, h('h2', { style: { margin: 0, fontSize: '26px' } }, 'Mavzu bölimlari'), h('span', { class: 'pill' }, `Jami: ${d.sections.length} ta bölim`)),
           h('div', { class: 'sec-rows' }, d.sections.map(row)))),
       h('aside', { class: 'stack', style: { gap: '18px' } },
-        h('section', { class: 'card pad' }, h('h2', { style: { fontSize: '24px', marginBottom: '6px' } }, 'Uşbu mavzuda'),
-          h('ul', { class: 'list in-topic' }, has.map(([ic, l, on]) => h('li', {}, h('span', { class: 'ic' }, icon(ic)), l, ck(on))))),
+        h('section', { class: 'card pad in-topic-card' }, h('h2', {}, 'Uşbu mavzuda'),
+          h('ul', { class: 'in-topic-grid' }, has.map(([ic, l, on]) => h('li', { class: on ? 'on' : 'off', title: on ? `${l}: bor` : `${l}: hali yöq` },
+            h('span', { class: 'it-ic' }, icon(ic)), h('span', { class: 'it-l' }, l), ck(on))))),
         h('section', { class: 'card pad ai-card stack' },
           h('div', { class: 'head' }, h('span', { class: 'bot' }, h('img', { src: '/assets/ai-mascot.webp', alt: '', width: 64, height: 64 })), h('div', {}, h('h3', { style: { margin: 0, fontSize: '22px' } }, 'Doktor AI'), h('span', { class: 'muted' }, `${t.title} mavzusini sodda tuşuntirib beradi`))),
           h('a', { class: 'btn primary', href: `/assistant?topic=${t.id}` }, icon('sparkles'), 'Doktor AI dan söraş', icon('right'))),
