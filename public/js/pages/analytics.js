@@ -12,60 +12,59 @@ const wdIdx = (key) => (new Date(`${key}T12:00:00Z`).getUTCDay() + 6) % 7;
 const dayNum = (key) => +key.slice(8, 10);
 const NS = 'http://www.w3.org/2000/svg';
 
-// Four results as one tilted, glassy "3D" pie: each quarter is one measure, its strong part
-// shows that measure's percent and the pale rest shows what is left. Quarters go clockwise from
-// the top: topics, sections, test accuracy, study time.
+// Four results as one tilted, glassy 3D pie. Each slice is one measure and its size follows
+// that measure's percent (plus a base share, so a 0% slice still shows its label); slices are
+// pulled slightly apart and drawn back-to-front, so the side walls read as a solid disc.
 const PIE_C = {
-  blue: { m: '#B3CEF6', s: '#5B9DF5', l: '#CFE2FD', d: '#3F7FD6', t: '#174A97' },
-  violet: { m: '#CDBFF8', s: '#A58BFA', l: '#E3DAFD', d: '#8466E6', t: '#4C2FA8' },
-  green: { m: '#AEDFC7', s: '#4CC793', l: '#CDEEDF', d: '#2FA874', t: '#17704A' },
-  amber: { m: '#F3CB98', s: '#F6B25E', l: '#FCE1C0', d: '#DB9440', t: '#94500F' },
+  blue: { a: '#8DBBF8', b: '#5C9CF2', d: '#3C79CF', t: '#123F82' },
+  violet: { a: '#C5B3FB', b: '#9B7FF3', d: '#7656D6', t: '#3F2596' },
+  green: { a: '#93E0BC', b: '#4CC08B', d: '#2E9B69', t: '#0F5E3B' },
+  amber: { a: '#FAD29C', b: '#F3A953', d: '#D0832C', t: '#7E420A' },
 };
 function pie3d(items) {
-  const W = 240, cx = 120, cy = 92, rx = 108, ry = 78, D = 20;
-  const P = (a, k = 1) => [cx + rx * k * Math.cos(a), cy + ry * k * Math.sin(a)];
-  const rad = (deg) => (deg * Math.PI) / 180;
-  const sector = (a0, a1) => {
-    if (a1 - a0 < 0.0005) return '';
-    const [x0, y0] = P(a0), [x1, y1] = P(a1);
-    return `M${cx},${cy}L${x0.toFixed(2)},${y0.toFixed(2)}A${rx},${ry} 0 ${a1 - a0 > Math.PI ? 1 : 0} 1 ${x1.toFixed(2)},${y1.toFixed(2)}Z`;
-  };
-  // The visible side of the disc: the rim between a0 and a1, kept to the front half (0..π).
-  const side = (a0, a1) => {
-    const b0 = Math.max(a0, 0), b1 = Math.min(a1, Math.PI);
-    if (b1 - b0 < 0.0005) return '';
-    const [x0, y0] = P(b0), [x1, y1] = P(b1);
-    return `M${x0.toFixed(2)},${y0.toFixed(2)}A${rx},${ry} 0 0 1 ${x1.toFixed(2)},${y1.toFixed(2)}L${x1.toFixed(2)},${(y1 + D).toFixed(2)}A${rx},${ry} 0 0 0 ${x0.toFixed(2)},${(y0 + D).toFixed(2)}Z`;
-  };
+  const W = 240, cx = 120, cy = 96, rx = 104, ry = 74, D = 18, X = 4;
   const svg = document.createElementNS(NS, 'svg');
-  svg.setAttribute('viewBox', `0 0 ${W} ${cy + ry + D + 8}`);
+  svg.setAttribute('viewBox', `0 0 ${W} ${cy + ry + D + 14}`);
   svg.setAttribute('class', 'pie3d');
   svg.setAttribute('role', 'img');
-  svg.setAttribute('aria-label', items.map((it) => `${it.label}: ${it.pct}%`).join(', '));
+  svg.setAttribute('aria-label', items.map((it) => `${it.label}: ${it.none ? 'yöq' : `${it.pct}%`}`).join(', '));
   const el = (t, a, parent = svg) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); parent.appendChild(e); return e; };
   const defs = el('defs', {});
-  defs.innerHTML = '<radialGradient id="pie-gloss" cx="0.38" cy="0.22" r="0.85"><stop offset="0" stop-color="#fff" stop-opacity=".38"/><stop offset=".5" stop-color="#fff" stop-opacity=".05"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></radialGradient>'
-    + '<filter id="pie-sh" x="-20%" y="-20%" width="140%" height="160%"><feGaussianBlur stdDeviation="6"/></filter>';
-  el('ellipse', { cx, cy: cy + D + 6, rx: rx * 0.92, ry: ry * 0.55, fill: '#2B4A7A', opacity: '.16', filter: 'url(#pie-sh)' });
-  const gSide = el('g', {}), gTop = el('g', {}), gLbl = el('g', {});
+  defs.innerHTML = Object.entries(PIE_C).map(([k, c]) => `<linearGradient id="pg-${k}" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="${c.a}"/><stop offset="1" stop-color="${c.b}"/></linearGradient>`).join('')
+    + '<radialGradient id="pie-gloss" cx="0.35" cy="0.2" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+    + '<filter id="pie-sh" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>';
+  el('ellipse', { cx, cy: cy + D + 8, rx: rx * 0.9, ry: ry * 0.5, fill: '#1F3B66', opacity: '.18', filter: 'url(#pie-sh)' });
+  const g = el('g', {});
+  const f = (n) => n.toFixed(2);
   const draw = (k) => {
-    gSide.replaceChildren(); gTop.replaceChildren(); gLbl.replaceChildren();
-    items.forEach((it, i) => {
+    g.replaceChildren();
+    const w = items.map((it) => 14 + it.pct * k);
+    const tot = w.reduce((a, b) => a + b, 0);
+    let a = -Math.PI / 2;
+    const sl = items.map((it, i) => { const a0 = a; a += (w[i] / tot) * Math.PI * 2; return { it, a0, a1: a, m: (a0 + a) / 2 }; });
+    // back slices first (smaller sin of the middle angle = further away)
+    [...sl].sort((p, q) => Math.sin(p.m) - Math.sin(q.m)).forEach(({ it, a0, a1, m }) => {
       const c = PIE_C[it.color];
-      const a0 = rad(-90 + i * 90), a1 = rad(i * 90), am = a0 + (a1 - a0) * (it.pct / 100) * k;
-      el('path', { d: side(a0, am), fill: c.d, 'fill-opacity': '.9' }, gSide);
-      el('path', { d: side(am, a1), fill: c.m }, gSide);
-      el('path', { d: sector(am, a1), fill: c.l, 'fill-opacity': '.92' }, gTop);
-      el('path', { d: sector(a0, am), fill: c.s, 'fill-opacity': '.82' }, gTop);
-      const mid = (a0 + a1) / 2, [lx, ly] = P(mid, 0.56);
-      const t = el('text', { x: lx.toFixed(1), y: (ly + 6).toFixed(1), 'text-anchor': 'middle', class: 'pie-pct', fill: c.t }, gLbl);
+      const ox = cx + X * Math.cos(m), oy = cy + X * Math.sin(m);
+      const P = (t, dy = 0) => [ox + rx * Math.cos(t), oy + ry * Math.sin(t) + dy];
+      const big = a1 - a0 > Math.PI ? 1 : 0;
+      const [x0, y0] = P(a0), [x1, y1] = P(a1);
+      // walls: bottom, the two cut faces, then the front rim
+      el('path', { d: `M${f(ox)},${f(oy + D)}L${f(x0)},${f(y0 + D)}A${rx},${ry} 0 ${big} 1 ${f(x1)},${f(y1 + D)}Z`, fill: c.d }, g);
+      for (const [x, y] of [[x0, y0], [x1, y1]]) el('path', { d: `M${f(ox)},${f(oy)}L${f(x)},${f(y)}L${f(x)},${f(y + D)}L${f(ox)},${f(oy + D)}Z`, fill: c.d, 'fill-opacity': '.92' }, g);
+      const b0 = Math.max(a0, 0), b1 = Math.min(a1, Math.PI);
+      for (const [s0, s1] of [[b0, b1], [Math.max(a0, 2 * Math.PI), Math.min(a1, 3 * Math.PI)]]) {
+        if (s1 - s0 < 0.001) continue;
+        const [u0, v0] = P(s0), [u1, v1] = P(s1);
+        el('path', { d: `M${f(u0)},${f(v0)}A${rx},${ry} 0 0 1 ${f(u1)},${f(v1)}L${f(u1)},${f(v1 + D)}A${rx},${ry} 0 0 0 ${f(u0)},${f(v0 + D)}Z`, fill: c.d }, g);
+      }
+      el('path', { d: `M${f(ox)},${f(oy)}L${f(x0)},${f(y0)}A${rx},${ry} 0 ${big} 1 ${f(x1)},${f(y1)}Z`, fill: `url(#pg-${it.color})`, stroke: '#fff', 'stroke-width': '1.2', 'stroke-opacity': '.7' }, g);
+      const [lx, ly] = [ox + rx * 0.58 * Math.cos(m), oy + ry * 0.58 * Math.sin(m)];
+      const t = el('text', { x: f(lx), y: f(ly + 6), 'text-anchor': 'middle', class: 'pie-pct', fill: c.t }, g);
       t.textContent = it.none ? '—' : `${Math.round(it.pct * k)}%`;
     });
-    [0, 1, 2, 3].forEach((i) => { const [x, y] = P(rad(-90 + i * 90)); el('line', { x1: cx, y1: cy, x2: x.toFixed(2), y2: y.toFixed(2), stroke: '#fff', 'stroke-width': '2', 'stroke-opacity': '.9' }, gTop); });
-    el('ellipse', { cx, cy, rx, ry, fill: 'url(#pie-gloss)' }, gTop);
-    el('ellipse', { cx, cy, rx: rx - 0.75, ry: ry - 0.75, fill: 'none', stroke: '#fff', 'stroke-opacity': '.85', 'stroke-width': '1.5' }, gTop);
+    el('ellipse', { cx, cy, rx: rx + X, ry: ry + X, fill: 'url(#pie-gloss)', 'pointer-events': 'none' }, g);
   };
-  svg.appendChild(gLbl);
   const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   if (still) draw(1);
   else {
