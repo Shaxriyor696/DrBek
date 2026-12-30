@@ -247,7 +247,10 @@ export async function analytics({ el, query }) {
 
   async function load() {
     // Kunlik = last 14 days; Haftalik = this week's 7 days (vs the 7 before); Oylik = last 12 months
-    const dayA = await get('/api/analytics?range=day');
+    const [dayA, dash] = await Promise.all([get('/api/analytics?range=day'), get('/api/dashboard').catch(() => null)]);
+    // "Öqiş" opens the section read last, at the place it was left; with none yet, the topic list
+    const c = dash?.continue && !dash.continue.archived ? dash.continue : null;
+    const readHref = c ? `/topics/${c.topicId}/sections/${c.lessonId}${c.lastBlock ? `#${c.lastBlock}` : ''}` : '/topics';
     const a = range === 'month' ? await get('/api/analytics?range=month') : dayA;
     const all = a.series;
     const rows = range === 'week' ? all.slice(-7) : all;
@@ -290,7 +293,7 @@ export async function analytics({ el, query }) {
                   : [h('small', {}, 'Bugungi maqsad'), h('b', {}, 'Bajarildi!'), h('span', { class: 'pill done' }, '100% ✓')])),
             h('div', { class: 'goal-foot' },
               h('button', { type: 'button', class: 'goal-pick', onclick: () => pickGoal(a.dailyGoal) }, icon('clock', 'sm'), h('span', {}, 'Maqsad: ', h('b', {}, `${a.dailyGoal} daqiqa`)), icon('edit', 'sm')),
-              h('a', { class: 'goal-go', href: '/dashboard' }, 'Öqiş', icon('right', 'sm')))),
+              h('a', { class: 'goal-go', href: readHref, title: c ? `Davom etiş: ${c.lessonTitle}` : 'Mavzu tanlaş' }, c ? 'Öqiş' : 'Boşlaş', icon('right', 'sm')))),
       pieCard([
         { color: 'blue', icon: 'grid', label: 'Öqilgan mavzular', value: a.topicsRead, of: 15, pct: topicPct },
         { color: 'violet', icon: 'layers', label: 'Öqilgan bölimlar', value: a.lessonsRead, of: a.lessonsTotal, pct: lessonPct },
