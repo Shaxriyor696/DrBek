@@ -1,7 +1,7 @@
-import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=d2b5e317';
-import { get, patch } from '../api.js?v=d2b5e317';
-import { state } from '../main.js?v=d2b5e317';
-import { ringBox, kpi, bar } from './home.js?v=d2b5e317';
+import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=e4c7f428';
+import { get, patch } from '../api.js?v=e4c7f428';
+import { state } from '../main.js?v=e4c7f428';
+import { ringBox, kpi, bar } from './home.js?v=e4c7f428';
 
 const RANGES = [['day', 'Kunlik'], ['week', 'Haftalik'], ['month', 'Oylik']];
 const MON = ['yan', 'fev', 'mar', 'apr', 'may', 'iyun', 'iyul', 'avg', 'sen', 'okt', 'noy', 'dek'];
@@ -23,53 +23,49 @@ const PIE_C = {
   amber: { a: '#FBC274', b: '#EE922F', d: '#C26F14', l: '#FCDDB2', m: '#EDBB7C', t: '#6E3906' },
 };
 function pie3d(items) {
-  const W = 240, cx = 120, cy = 92, rx = 106, ry = 76, D = 16, X = 0;
+  // A round, front-facing ring split into four quarters with small rounded gaps (no centre
+  // cross): inside each quarter the strong slice is exactly that measure's percent of it.
+  // The middle holds a white disc with the average of the measures that have data.
+  const S = 240, c = S / 2, R = 112, r = 50;
   const svg = document.createElementNS(NS, 'svg');
-  svg.setAttribute('viewBox', `0 0 ${W} ${cy + ry + D + 14}`);
+  svg.setAttribute('viewBox', `0 0 ${S} ${S}`);
   svg.setAttribute('class', 'pie3d');
   svg.setAttribute('role', 'img');
   svg.setAttribute('aria-label', items.map((it) => `${it.label}: ${it.none ? 'yöq' : `${it.pct}%`}`).join(', '));
   const el = (t, a, parent = svg) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); parent.appendChild(e); return e; };
-  const defs = el('defs', {});
-  defs.innerHTML = Object.entries(PIE_C).map(([k, c]) => `<linearGradient id="pg-${k}" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="${c.a}"/><stop offset="1" stop-color="${c.b}"/></linearGradient>`).join('')
-    + '<radialGradient id="pie-gloss" cx="0.35" cy="0.2" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity=".3"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>'
-    + '<linearGradient id="pie-wall" x1="0" y1="0" x2="0" y2="1"><stop offset=".55" stop-color="#0B1F3F" stop-opacity="0"/><stop offset="1" stop-color="#0B1F3F" stop-opacity=".16"/></linearGradient>'
-    + '<filter id="pie-sh" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>';
-  el('ellipse', { cx, cy: cy + D + 8, rx: rx * 0.9, ry: ry * 0.5, fill: '#1F3B66', opacity: '.18', filter: 'url(#pie-sh)' });
-  const g = el('g', {});
   const f = (n) => n.toFixed(2);
+  const defs = el('defs', {});
+  defs.innerHTML = Object.entries(PIE_C).map(([k, v]) => `<linearGradient id="pg-${k}" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="${v.a}"/><stop offset="1" stop-color="${v.b}"/></linearGradient>`).join('')
+    + '<radialGradient id="pie-gloss" cx=".35" cy=".25" r=".8"><stop offset="0" stop-color="#fff" stop-opacity=".35"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+    + '<filter id="pie-sh" x="-20%" y="-20%" width="140%" height="140%"><feDropShadow dx="0" dy="6" stdDeviation="7" flood-color="#1F3B66" flood-opacity=".16"/></filter>'
+    + '<filter id="pie-hole" x="-30%" y="-30%" width="160%" height="160%"><feDropShadow dx="0" dy="3" stdDeviation="4" flood-color="#1F3B66" flood-opacity=".14"/></filter>';
+  const ring = (a0, a1) => {
+    const p = (rad, t) => `${f(c + rad * Math.cos(t))},${f(c + rad * Math.sin(t))}`;
+    const big = a1 - a0 > Math.PI ? 1 : 0;
+    return `M${p(R, a0)}A${R},${R} 0 ${big} 1 ${p(R, a1)}L${p(r, a1)}A${r},${r} 0 ${big} 0 ${p(r, a0)}Z`;
+  };
+  const g = el('g', { filter: 'url(#pie-sh)' });
+  const top = el('g', {});
   const Q = Math.PI / 2;
+  const known = items.filter((it) => !it.none);
+  const avg = known.length ? Math.round(known.reduce((t, it) => t + it.pct, 0) / known.length) : 0;
   const draw = (k) => {
-    g.replaceChildren();
-    const slices = [], labels = [];
+    g.replaceChildren(); top.replaceChildren();
     items.forEach((it, i) => {
-      const a0 = -Q + i * Q, a1 = a0 + Q, m = a0 + Q / 2, cut = a0 + Q * (it.pct / 100) * k;
-      const ox = cx + X * Math.cos(m), oy = cy + X * Math.sin(m);
-      if (cut - a0 > 0.001) slices.push({ a0, a1: cut, ox, oy, top: `url(#pg-${it.color})`, wall: PIE_C[it.color].d });
-      if (a1 - cut > 0.001) slices.push({ a0: cut, a1, ox, oy, top: PIE_C[it.color].l, wall: PIE_C[it.color].m });
-      labels.push({ it, m, ox, oy });
-    });
-    slices.sort((p, q) => Math.sin((p.a0 + p.a1) / 2) - Math.sin((q.a0 + q.a1) / 2)).forEach(({ a0, a1, ox, oy, top, wall }) => {
-      const P = (t) => [ox + rx * Math.cos(t), oy + ry * Math.sin(t)];
-      const [x0, y0] = P(a0), [x1, y1] = P(a1);
-      el('path', { d: `M${f(ox)},${f(oy + D)}L${f(x0)},${f(y0 + D)}A${rx},${ry} 0 0 1 ${f(x1)},${f(y1 + D)}Z`, fill: wall }, g);
-      for (const [x, y] of [[x0, y0], [x1, y1]]) el('path', { d: `M${f(ox)},${f(oy)}L${f(x)},${f(y)}L${f(x)},${f(y + D)}L${f(ox)},${f(oy + D)}Z`, fill: wall }, g);
-      const b0 = Math.max(a0, 0), b1 = Math.min(a1, Math.PI);
-      if (b1 - b0 > 0.001) {
-        const [u0, v0] = P(b0), [u1, v1] = P(b1);
-        el('path', { d: `M${f(u0)},${f(v0)}A${rx},${ry} 0 0 1 ${f(u1)},${f(v1)}L${f(u1)},${f(v1 + D)}A${rx},${ry} 0 0 0 ${f(u0)},${f(v0 + D)}Z`, fill: wall }, g);
-      }
-      el('path', { d: `M${f(ox)},${f(oy)}L${f(x0)},${f(y0)}A${rx},${ry} 0 0 1 ${f(x1)},${f(y1)}Z`, fill: top, stroke: top, 'stroke-width': '.6' }, g);
-    });
-    // one smooth disc: soft shade down the side wall, thin white quarter lines, a light rim and gloss
-    el('path', { d: `M${cx - rx},${cy}A${rx},${ry} 0 0 0 ${cx + rx},${cy}L${cx + rx},${cy + D}A${rx},${ry} 0 0 1 ${cx - rx},${cy + D}Z`, fill: 'url(#pie-wall)', 'pointer-events': 'none' }, g);
-    for (let i = 0; i < 4; i++) { const t = -Q + i * Q; el('line', { x1: cx, y1: cy, x2: f(cx + rx * Math.cos(t)), y2: f(cy + ry * Math.sin(t)), stroke: '#fff', 'stroke-width': '1.6', 'stroke-opacity': '.95', 'stroke-linecap': 'round' }, g); }
-    el('line', { x1: cx, y1: cy + ry, x2: cx, y2: cy + ry + D, stroke: '#fff', 'stroke-width': '1.4', 'stroke-opacity': '.8' }, g);
-    el('ellipse', { cx, cy, rx, ry, fill: 'url(#pie-gloss)', stroke: '#fff', 'stroke-width': '1.4', 'stroke-opacity': '.7', 'pointer-events': 'none' }, g);
-    labels.forEach(({ it, m, ox, oy }) => {
-      const t = el('text', { x: f(ox + rx * 0.55 * Math.cos(m)), y: f(oy + ry * 0.55 * Math.sin(m) + 6), 'text-anchor': 'middle', class: 'pie-pct', fill: PIE_C[it.color].t }, g);
+      const C = PIE_C[it.color];
+      const a0 = -Q + i * Q, a1 = -Q + (i + 1) * Q;
+      const cut = a0 + (a1 - a0) * (it.pct / 100) * k;
+      el('path', { d: ring(a0, a1), fill: C.l }, g);
+      if (cut - a0 > 0.002) el('path', { d: ring(a0, cut), fill: `url(#pg-${it.color})` }, g);
+      const m = (a0 + a1) / 2, lr = (R + r) / 2;
+      const t = el('text', { x: f(c + lr * Math.cos(m)), y: f(c + lr * Math.sin(m) + 7), 'text-anchor': 'middle', class: 'pie-pct', fill: C.t }, top);
       t.textContent = it.none ? '—' : `${Math.round(it.pct * k)}%`;
     });
+    el('circle', { cx: c, cy: c, r: R + 2, fill: 'url(#pie-gloss)', 'pointer-events': 'none' }, top);
+    for (let i = 0; i < 4; i++) { const t = -Q + i * Q; el('line', { x1: f(c + (r - 8) * Math.cos(t)), y1: f(c + (r - 8) * Math.sin(t)), x2: f(c + (R + 1) * Math.cos(t)), y2: f(c + (R + 1) * Math.sin(t)), stroke: '#F2F6FB', 'stroke-width': '5', 'stroke-linecap': 'butt' }, top); }
+    el('circle', { cx: c, cy: c, r: r - 6, fill: '#fff', filter: 'url(#pie-hole)' }, top);
+    const big = el('text', { x: c, y: c + 4, 'text-anchor': 'middle', class: 'pie-avg' }, top); big.textContent = `${Math.round(avg * k)}%`;
+    const sm = el('text', { x: c, y: c + 20, 'text-anchor': 'middle', class: 'pie-avg-l' }, top); sm.textContent = 'umumiy';
   };
   const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   if (still) draw(1);
@@ -81,8 +77,6 @@ function pie3d(items) {
   }
   return svg;
 }
-// Today's goal as a stopwatch: a lavender case with a crown and a side button, a white dial with
-// minute ticks, and the progress drawn round the dial in a violet→blue arc. Text sits in the middle.
 function stopwatch(pct, big, label) {
   const S = 150, cx = 75, cy = 84, R = 56, r = 46;
   const svg = document.createElementNS(NS, 'svg');
@@ -118,7 +112,7 @@ function stopwatch(pct, big, label) {
 }
 function pieCard(items) {
   return h('section', { class: 'card pad pie-card' },
-    h('div', { class: 'pie-head' }, h('h3', {}, 'Umumiy natija'), h('p', { class: 'small muted' }, 'Har çorak — bitta körsatkiç, töq qismi — aniq foiz')),
+    h('div', { class: 'pie-head' }, h('h3', {}, 'Umumiy natija'), h('p', { class: 'small muted' }, 'Har çorak — bitta körsatkiç, rangli qismi — aniq foiz')),
     h('div', { class: 'pie-body' },
       h('div', { class: 'pie-fig' }, pie3d(items.map((it) => ({ ...it, none: it.pct == null, pct: it.pct == null ? 0 : Math.max(0, Math.min(100, it.pct)) })))),
       h('ul', { class: 'pie-legend' }, items.map((it) => h('li', { class: `pl-${it.color}` },
