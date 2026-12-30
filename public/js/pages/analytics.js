@@ -12,14 +12,15 @@ const wdIdx = (key) => (new Date(`${key}T12:00:00Z`).getUTCDay() + 6) % 7;
 const dayNum = (key) => +key.slice(8, 10);
 const NS = 'http://www.w3.org/2000/svg';
 
-// Four results as one tilted, glassy 3D pie. Each slice is one measure and its size follows
-// that measure's percent (plus a base share, so a 0% slice still shows its label); slices are
-// pulled slightly apart and drawn back-to-front, so the side walls read as a solid disc.
+// Four results as one tilted, glassy 3D pie that is exact: the disc is cut into four equal
+// quarters, one per measure, and inside each quarter the strong slice covers exactly that
+// measure's percent of the quarter (40% → 40% of it); the pale slice is what is left. Quarters
+// are pulled slightly apart and every slice is drawn back-to-front with its own side walls.
 const PIE_C = {
-  blue: { a: '#8DBBF8', b: '#5C9CF2', d: '#3C79CF', t: '#123F82' },
-  violet: { a: '#C5B3FB', b: '#9B7FF3', d: '#7656D6', t: '#3F2596' },
-  green: { a: '#93E0BC', b: '#4CC08B', d: '#2E9B69', t: '#0F5E3B' },
-  amber: { a: '#FAD29C', b: '#F3A953', d: '#D0832C', t: '#7E420A' },
+  blue: { a: '#8DBBF8', b: '#5C9CF2', d: '#3C79CF', l: '#E3EEFE', m: '#BCD3F5', t: '#123F82' },
+  violet: { a: '#C5B3FB', b: '#9B7FF3', d: '#7656D6', l: '#EEE8FE', m: '#CFC3F5', t: '#3F2596' },
+  green: { a: '#93E0BC', b: '#4CC08B', d: '#2E9B69', l: '#E0F6EC', m: '#B4E0CB', t: '#0F5E3B' },
+  amber: { a: '#FAD29C', b: '#F3A953', d: '#D0832C', l: '#FEF0DD', m: '#F2D2AA', t: '#7E420A' },
 };
 function pie3d(items) {
   const W = 240, cx = 120, cy = 96, rx = 104, ry = 74, D = 18, X = 4;
@@ -31,39 +32,39 @@ function pie3d(items) {
   const el = (t, a, parent = svg) => { const e = document.createElementNS(NS, t); for (const [k, v] of Object.entries(a)) e.setAttribute(k, v); parent.appendChild(e); return e; };
   const defs = el('defs', {});
   defs.innerHTML = Object.entries(PIE_C).map(([k, c]) => `<linearGradient id="pg-${k}" x1="0" y1="0" x2="0.35" y2="1"><stop offset="0" stop-color="${c.a}"/><stop offset="1" stop-color="${c.b}"/></linearGradient>`).join('')
-    + '<radialGradient id="pie-gloss" cx="0.35" cy="0.2" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity=".5"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>'
+    + '<radialGradient id="pie-gloss" cx="0.35" cy="0.2" r="0.8"><stop offset="0" stop-color="#fff" stop-opacity=".45"/><stop offset=".6" stop-color="#fff" stop-opacity="0"/></radialGradient>'
     + '<filter id="pie-sh" x="-20%" y="-40%" width="140%" height="180%"><feGaussianBlur stdDeviation="7"/></filter>';
   el('ellipse', { cx, cy: cy + D + 8, rx: rx * 0.9, ry: ry * 0.5, fill: '#1F3B66', opacity: '.18', filter: 'url(#pie-sh)' });
   const g = el('g', {});
   const f = (n) => n.toFixed(2);
+  const Q = Math.PI / 2;
   const draw = (k) => {
     g.replaceChildren();
-    const w = items.map((it) => 14 + it.pct * k);
-    const tot = w.reduce((a, b) => a + b, 0);
-    let a = -Math.PI / 2;
-    const sl = items.map((it, i) => { const a0 = a; a += (w[i] / tot) * Math.PI * 2; return { it, a0, a1: a, m: (a0 + a) / 2 }; });
-    // back slices first (smaller sin of the middle angle = further away)
-    [...sl].sort((p, q) => Math.sin(p.m) - Math.sin(q.m)).forEach(({ it, a0, a1, m }) => {
-      const c = PIE_C[it.color];
+    const slices = [], labels = [];
+    items.forEach((it, i) => {
+      const a0 = -Q + i * Q, a1 = a0 + Q, m = a0 + Q / 2, cut = a0 + Q * (it.pct / 100) * k;
       const ox = cx + X * Math.cos(m), oy = cy + X * Math.sin(m);
-      const P = (t, dy = 0) => [ox + rx * Math.cos(t), oy + ry * Math.sin(t) + dy];
-      const big = a1 - a0 > Math.PI ? 1 : 0;
+      if (cut - a0 > 0.001) slices.push({ a0, a1: cut, ox, oy, top: `url(#pg-${it.color})`, wall: PIE_C[it.color].d });
+      if (a1 - cut > 0.001) slices.push({ a0: cut, a1, ox, oy, top: PIE_C[it.color].l, wall: PIE_C[it.color].m });
+      labels.push({ it, m, ox, oy });
+    });
+    slices.sort((p, q) => Math.sin((p.a0 + p.a1) / 2) - Math.sin((q.a0 + q.a1) / 2)).forEach(({ a0, a1, ox, oy, top, wall }) => {
+      const P = (t) => [ox + rx * Math.cos(t), oy + ry * Math.sin(t)];
       const [x0, y0] = P(a0), [x1, y1] = P(a1);
-      // walls: bottom, the two cut faces, then the front rim
-      el('path', { d: `M${f(ox)},${f(oy + D)}L${f(x0)},${f(y0 + D)}A${rx},${ry} 0 ${big} 1 ${f(x1)},${f(y1 + D)}Z`, fill: c.d }, g);
-      for (const [x, y] of [[x0, y0], [x1, y1]]) el('path', { d: `M${f(ox)},${f(oy)}L${f(x)},${f(y)}L${f(x)},${f(y + D)}L${f(ox)},${f(oy + D)}Z`, fill: c.d, 'fill-opacity': '.92' }, g);
+      el('path', { d: `M${f(ox)},${f(oy + D)}L${f(x0)},${f(y0 + D)}A${rx},${ry} 0 0 1 ${f(x1)},${f(y1 + D)}Z`, fill: wall }, g);
+      for (const [x, y] of [[x0, y0], [x1, y1]]) el('path', { d: `M${f(ox)},${f(oy)}L${f(x)},${f(y)}L${f(x)},${f(y + D)}L${f(ox)},${f(oy + D)}Z`, fill: wall }, g);
       const b0 = Math.max(a0, 0), b1 = Math.min(a1, Math.PI);
-      for (const [s0, s1] of [[b0, b1], [Math.max(a0, 2 * Math.PI), Math.min(a1, 3 * Math.PI)]]) {
-        if (s1 - s0 < 0.001) continue;
-        const [u0, v0] = P(s0), [u1, v1] = P(s1);
-        el('path', { d: `M${f(u0)},${f(v0)}A${rx},${ry} 0 0 1 ${f(u1)},${f(v1)}L${f(u1)},${f(v1 + D)}A${rx},${ry} 0 0 0 ${f(u0)},${f(v0 + D)}Z`, fill: c.d }, g);
+      if (b1 - b0 > 0.001) {
+        const [u0, v0] = P(b0), [u1, v1] = P(b1);
+        el('path', { d: `M${f(u0)},${f(v0)}A${rx},${ry} 0 0 1 ${f(u1)},${f(v1)}L${f(u1)},${f(v1 + D)}A${rx},${ry} 0 0 0 ${f(u0)},${f(v0 + D)}Z`, fill: wall }, g);
       }
-      el('path', { d: `M${f(ox)},${f(oy)}L${f(x0)},${f(y0)}A${rx},${ry} 0 ${big} 1 ${f(x1)},${f(y1)}Z`, fill: `url(#pg-${it.color})`, stroke: '#fff', 'stroke-width': '1.2', 'stroke-opacity': '.7' }, g);
-      const [lx, ly] = [ox + rx * 0.58 * Math.cos(m), oy + ry * 0.58 * Math.sin(m)];
-      const t = el('text', { x: f(lx), y: f(ly + 6), 'text-anchor': 'middle', class: 'pie-pct', fill: c.t }, g);
-      t.textContent = it.none ? '—' : `${Math.round(it.pct * k)}%`;
+      el('path', { d: `M${f(ox)},${f(oy)}L${f(x0)},${f(y0)}A${rx},${ry} 0 0 1 ${f(x1)},${f(y1)}Z`, fill: top, stroke: '#fff', 'stroke-width': '1.2', 'stroke-opacity': '.75', 'stroke-linejoin': 'round' }, g);
     });
     el('ellipse', { cx, cy, rx: rx + X, ry: ry + X, fill: 'url(#pie-gloss)', 'pointer-events': 'none' }, g);
+    labels.forEach(({ it, m, ox, oy }) => {
+      const t = el('text', { x: f(ox + rx * 0.55 * Math.cos(m)), y: f(oy + ry * 0.55 * Math.sin(m) + 6), 'text-anchor': 'middle', class: 'pie-pct', fill: PIE_C[it.color].t }, g);
+      t.textContent = it.none ? '—' : `${Math.round(it.pct * k)}%`;
+    });
   };
   const still = window.matchMedia?.('(prefers-reduced-motion: reduce)').matches;
   if (still) draw(1);
@@ -77,7 +78,7 @@ function pie3d(items) {
 }
 function pieCard(items) {
   return h('section', { class: 'card pad pie-card' },
-    h('div', { class: 'pie-head' }, h('h3', {}, 'Umumiy natija'), h('p', { class: 'small muted' }, 'Har bir bölak — bitta körsatkiç, foizda')),
+    h('div', { class: 'pie-head' }, h('h3', {}, 'Umumiy natija'), h('p', { class: 'small muted' }, 'Har çorak — bitta körsatkiç, töq qismi — aniq foiz')),
     h('div', { class: 'pie-body' },
       h('div', { class: 'pie-fig' }, pie3d(items.map((it) => ({ ...it, none: it.pct == null, pct: it.pct == null ? 0 : Math.max(0, Math.min(100, it.pct)) })))),
       h('ul', { class: 'pie-legend' }, items.map((it) => h('li', { class: `pl-${it.color}` },
