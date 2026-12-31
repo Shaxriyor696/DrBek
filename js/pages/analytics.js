@@ -1,7 +1,7 @@
-import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=a5e9b641';
-import { get, patch } from '../api.js?v=a5e9b641';
-import { state } from '../main.js?v=a5e9b641';
-import { ringBox, kpi, bar } from './home.js?v=a5e9b641';
+import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=b8f3c752';
+import { get, patch } from '../api.js?v=b8f3c752';
+import { state } from '../main.js?v=b8f3c752';
+import { ringBox, kpi, bar } from './home.js?v=b8f3c752';
 
 const RANGES = [['day', 'Kunlik'], ['week', 'Haftalik'], ['month', 'Oylik']];
 const MON = ['yan', 'fev', 'mar', 'apr', 'may', 'iyun', 'iyul', 'avg', 'sen', 'okt', 'noy', 'dek'];
@@ -328,7 +328,8 @@ export async function analytics({ el, query }) {
           h('div', { class: 'rq-head' },
             h('a', { class: 'rq-bot', href: '/assistant', title: 'Doktor AI ni oçiş', 'aria-label': 'Doktor AI ni oçiş' }, h('img', { src: '/assets/ai-mascot.webp', alt: '', width: 48, height: 48 })),
             h('div', {}, h('h3', {}, rq.items.length ? 'Takrorlaş tavsiyasi' : 'Hozirça takrorlaş şart emas'),
-              h('p', {}, rq.items.length ? 'Şu bölimlarni yana bir köring' : 'Past natijali bölimlar şu yerda çiqadi'))),
+              h('p', {}, rq.items.length ? 'Har bir bölim 2 kun turadi' : 'Past natijali bölimlar şu yerda 2 kun turadi')),
+            rq.items.length ? h('a', { class: 'rq-all', href: '/review' }, 'Barçasi', icon('right', 'sm')) : null),
           rq.items.length
             ? h('div', { class: 'rq-list' }, rq.items.slice(0, 3).map((it) => h('a', { class: 'rq-item', href: `/topics/${it.topicId}/sections/${it.lessonId}` },
                 h('div', { class: 'rq-tx' }, h('b', {}, it.title),

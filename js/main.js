@@ -1,9 +1,9 @@
 // App shell + client router.
-import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=a5e9b641';
-import { get, post } from './api.js?v=a5e9b641';
-import { mascot } from './mascot.js?v=a5e9b641';
-import { profileSub } from './common.js?v=a5e9b641';
-import { initProtection } from './protect.js?v=a5e9b641';
+import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=b8f3c752';
+import { get, post } from './api.js?v=b8f3c752';
+import { mascot } from './mascot.js?v=b8f3c752';
+import { profileSub } from './common.js?v=b8f3c752';
+import { initProtection } from './protect.js?v=b8f3c752';
 
 initProtection();
 
@@ -69,6 +69,7 @@ const ROUTES = [
   { re: /^\/practice\/([\w-]+)$/, page: 'practice', fn: 'attempt', keys: ['attemptId'], title: 'Test' },
   { re: /^\/practice\/([\w-]+)\/results$/, page: 'practice', fn: 'results', keys: ['attemptId'], title: 'Test natijasi' },
   { re: /^\/saved$/, page: 'saved', fn: 'saved', title: 'Saqlanganlar' },
+  { re: /^\/review$/, page: 'review', fn: 'review', title: 'Takrorlaş' },
   { re: /^\/analytics$/, page: 'analytics', fn: 'analytics', title: 'Natijalar' },
   { re: /^\/assistant$/, page: 'assistant', fn: 'assistant', title: 'Doktor AI' },
   { re: /^\/settings$/, page: 'settings', fn: 'settings', title: 'Sozlamalar' },
@@ -78,7 +79,7 @@ const ROUTES = [
 
 const pageCache = {};
 async function loadPage(name) {
-  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=a5e9b641`);
+  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=b8f3c752`);
   return pageCache[name];
 }
 
