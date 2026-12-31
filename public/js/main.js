@@ -60,7 +60,7 @@ const ROUTES = [
   { re: /^\/onboarding$/, page: 'auth', fn: 'onboarding', bare: true },
   { re: /^\/dashboard$/, page: 'home', fn: 'dashboard', title: 'Boş sahifa' },
   { re: /^\/topics$/, page: 'topics', fn: 'catalog', title: 'Mavzular' },
-  { re: /^\/fanlar\/([a-z]+)$/, page: 'topics', fn: 'fan', keys: ['fanId'], title: 'Fan' },
+  { re: /^\/fanlar\/([a-z0-9-]+)$/, page: 'topics', fn: 'fan', keys: ['fanId'], title: 'Fan' },
   { re: /^\/topics\/(\d{2})$/, page: 'topics', fn: 'topic', keys: ['topicId'], title: 'Mavzu' },
   { re: /^\/topics\/(\d{2})\/sections\/([\w-]+)$/, page: 'reader', fn: 'reader', keys: ['topicId', 'sectionId'], title: 'Dars' },
   { re: /^\/library$/, page: 'library', fn: 'library', title: 'Kutubxona' },

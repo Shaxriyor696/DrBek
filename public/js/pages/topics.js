@@ -38,29 +38,83 @@ function catalogCard(tp) {
     bookmarkButton({ targetType: 'topic', targetId: tp.id, title: `${tp.id} ${tp.title}` }, tp.saved, 'bm'));
 }
 
-// Fundamental subjects, physiology first (its lessons are ready). Physiology holds the 15 topics below; the other five are placeholders
-// until their lessons are uploaded (each opens a short "coming soon" page).
+// Subjects in three groups (fundamental / preclinical / clinical), each in the order of the user's catalogue. Physiology holds the
+// 15 topics below; every other subject is a placeholder until its lessons are uploaded (it opens a short "coming soon" page).
+const F = (id, n, name, sub, extra) => ({ id, n, name, sub, group: 'fundamental', img: id, ...extra });
+const P = (id, n, name, sub) => ({ id, n, name, sub, group: 'preklinik', img: id });
+const K = (id, n, name, sub) => ({ id, n, name, sub, group: 'klinik', img: `klinik-${n}` });
 export const FANLAR = [
-  { id: 'fiziologiya', n: '01', name: 'Fiziologiya', sub: 'A’zolar va tana tizimlarining işlaşi', live: true },
-  { id: 'embriologiya', n: '02', name: 'Embriologiya', sub: 'Embrionning şakllanişi va rivojlanişi' },
-  { id: 'anatomiya', n: '03', name: 'Anatomiya', sub: 'Inson tanasining tuzilişi' },
-  { id: 'biokimyo', n: '04', name: 'Biokimyo', sub: 'Biomolekulalar, fermentlar va metabolizm' },
-  { id: 'mikrobiologiya', n: '05', name: 'Mikrobiologiya', sub: 'Mikroorganizmlar va ularni örganiş' },
-  { id: 'gistologiya', n: '06', name: 'Gistologiya', sub: 'Töqimalarning mikroskopik tuzilişi' },
+  F('fiziologiya', '01', 'Fiziologiya', 'A’zolar va tana tizimlarining işlaşi', { live: true }),
+  F('embriologiya', '02', 'Embriologiya', 'Embrionning şakllanişi va rivojlanişi'),
+  F('anatomiya', '03', 'Anatomiya', 'Inson tanasining tuzilişi'),
+  F('biokimyo', '04', 'Biokimyo', 'Biomolekulalar, fermentlar va metabolizm'),
+  F('mikrobiologiya', '05', 'Mikrobiologiya', 'Mikroorganizmlar va ularni örganiş'),
+  F('gistologiya', '06', 'Gistologiya', 'Töqimalarning mikroskopik tuzilişi'),
+  P('umumiy-patologiya', '01', 'Umumiy patologiya', 'Töqimalardagi kasallik özgarişlarini örganiş'),
+  P('farmakologiya', '02', 'Farmakologiya 2.0', 'Dori vositalari va ularning organizmga ta’siri'),
+  P('gematologiya', '03', 'Gematologiya', 'Qon hujayralari va qon kasalliklari'),
+  P('kardiologiya', '04', 'Kardiologiya', 'Yurak tuzilişi, faoliyati va EKG asoslari'),
+  K('dalillarga-asoslangan-tibbiyot', '01', 'Dalillarga asoslangan tibbiyot', 'Klinik tadqiqot dalillarini baholaş'),
+  K('shoshilinch-tibbiy-yordam', '02', 'Şoşilinç tibbiy yordam', 'Keçiktirib bölmaydigan klinik holatlar'),
+  K('pulmonologiya', '03', 'Pulmonologiya', 'Nafas tizimi kasalliklari'),
+  K('gastroenterologiya', '04', 'Gastroenterologiya', 'Hazm tizimi kasalliklari'),
+  K('revmatologiya', '05', 'Revmatologiya', 'Böğim va biriktiruvçi töqima kasalliklari'),
+  K('ekg', '06', 'EKG', 'Elektrokardiogramma va yurak kasalliklari'),
+  K('ekg-rus', '07', 'ЭКГ (русский)', 'ЭКГ и кардиология'),
+  K('nevrologiya', '08', 'Nevrologiya', 'Asab tizimi kasalliklari'),
+  K('akusherlik', '09', 'Akuşerlik', 'Homiladorlik va tuğruq'),
+  K('ginekologiya', '10', 'Ginekologiya', 'Ayollar reproduktiv tizimi kasalliklari'),
+  K('endokrinologiya', '11', 'Endokrinologiya', 'Gormonlar va içki sekretsiya bezlari'),
+  K('diabet-1-tur', '12', 'Diabet maktabi — 1-tur', '1-tur diabet böyiça ta’lim'),
+  K('diabet-2-tur', '13', 'Diabet maktabi — 2-tur', '2-tur diabet böyiça ta’lim'),
+  K('reproduktiv-salomatlik', '14', 'Ayollar reproduktiv salomatligi', 'Reproduktiv salomatlik va profilaktika'),
+  K('pediatriya', '15', 'Pediatriya', 'Bolalar salomatligi va kasalliklari'),
+  K('klinik-laboratoriya', '16', 'Klinik laboratoriya diagnostikasi', 'Laboratoriya tahlillari va natijalar talqini'),
+  K('otolaringologiya', '17', 'Otolaringologiya (LOR)', 'Quloq, burun va tomoq kasalliklari'),
+  K('urologiya', '18', 'Urologiya', 'Siydik yöllari va erkaklar urogenital tizimi'),
+  K('mammologiya', '19', 'Mammologiya', 'Kökrak bezi kasalliklari'),
+  K('radiologiya-asoslari', '20', 'Radiologiya asoslari', 'Tibbiy tasvirlaş usullariga kiriş'),
+  K('ultrasonografiya', '21', 'Ultrasonografiya (UTT)', 'Ultratovuş tekşiruvi asoslari'),
+  K('kokrak-radiologiyasi', '22', 'Kökrak qafasi radiologiyasi', 'Kökrak qafasining tibbiy tasvirlari'),
+  K('neyrosonografiya', '23', 'Neyrosonografiya', 'Bosh miyaning ultratovuş tekşiruvi'),
+  K('nefrologiya', '24', 'Nefrologiya', 'Buyrak faoliyati va kasalliklari'),
+  K('neonatologiya', '25', 'Neonatologiya', 'Yangi tuğilgan çaqaloqlar parvarişi'),
+  K('yuqumli-kasalliklar', '26', 'Yuqumli kasalliklar', 'Infeksiyalar va ularning profilaktikasi'),
 ];
-const fanImg = (f) => `/assets/fanlar/${f.id}.webp`;
+export const FAN_GROUPS = [
+  { id: 'fundamental', label: 'Fundamental', one: 'Fundamental fan' },
+  { id: 'preklinik', label: 'Preklinik', one: 'Preklinik fan' },
+  { id: 'klinik', label: 'Klinik', one: 'Klinik fan' },
+];
+const fanImg = (f) => `/assets/fanlar/${f.img}.webp`;
+const GROUP_KEY = 'imedu.fanGroup';
 function fanStrip(count) {
+  let cur = sessionStorage.getItem(GROUP_KEY);
+  if (!FAN_GROUPS.some((g) => g.id === cur)) cur = 'fundamental';
+  const row = h('div', { class: 'fan-row' });
+  const tabs = FAN_GROUPS.map((g) => h('button', {
+    type: 'button', class: 'fan-tab', 'aria-pressed': String(g.id === cur),
+    onclick: () => { cur = g.id; sessionStorage.setItem(GROUP_KEY, cur); draw(); },
+  }, g.label, h('i', {}, String(FANLAR.filter((f) => f.group === g.id).length))));
+  const card = (f) => h('a', {
+    class: `fan-card${f.live ? ' on' : ''}`,
+    href: f.live ? '#fan-list' : `/fanlar/${f.id}`,
+    onclick: f.live ? (e) => { e.preventDefault(); document.getElementById('fan-list')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); } : null,
+  },
+    h('span', { class: 'fan-img' }, h('img', { src: fanImg(f), alt: '', loading: 'lazy', width: 320, height: 180 })),
+    h('span', { class: 'fan-tx' },
+      h('span', { class: 'fan-n' }, f.n), h('b', {}, f.name),
+      f.live ? h('span', { class: 'fan-tag live' }, `${count} ta mavzu`) : null));
+  function draw() {
+    tabs.forEach((t, i) => t.setAttribute('aria-pressed', String(FAN_GROUPS[i].id === cur)));
+    row.className = `fan-row g-${cur}`;
+    row.replaceChildren(...FANLAR.filter((f) => f.group === cur).map(card));
+    row.scrollLeft = 0;
+  }
+  draw();
   return h('section', { class: 'fan-strip', 'aria-label': 'Fanlar' },
-    h('div', { class: 'fan-head' }, h('h2', {}, 'Fanlar'), h('span', {}, '6 ta fundamental fan')),
-    h('div', { class: 'fan-row' }, FANLAR.map((f) => h('a', {
-      class: `fan-card${f.live ? ' on' : ''}`,
-      href: f.live ? '#fan-list' : `/fanlar/${f.id}`,
-      onclick: f.live ? (e) => { e.preventDefault(); document.getElementById('fan-list')?.scrollIntoView({ behavior: 'smooth', block: 'start' }); } : null,
-    },
-      h('span', { class: 'fan-img' }, h('img', { src: fanImg(f), alt: '', loading: 'lazy', width: 320, height: 180 })),
-      h('span', { class: 'fan-tx' },
-        h('span', { class: 'fan-n' }, f.n), h('b', {}, f.name),
-        f.live ? h('span', { class: 'fan-tag live' }, `${count} ta mavzu`) : null)))));
+    h('div', { class: 'fan-head' }, h('h2', {}, 'Fanlar'), h('div', { class: 'fan-tabs', role: 'group', 'aria-label': 'Fanlar bölimi' }, tabs)),
+    row);
 }
 
 export async function fan({ el, params, setTitle, navigate }) {
@@ -72,7 +126,7 @@ export async function fan({ el, params, setTitle, navigate }) {
     h('nav', { class: 'crumbs fan-crumbs' }, h('a', { href: '/topics' }, 'Mavzular'), ' / ', h('span', {}, f.name)),
     h('section', { class: 'fan-hero' },
       h('img', { src: fanImg(f), alt: f.name }),
-      h('div', { class: 'fan-hero-tx' }, h('span', { class: 'fan-n' }, `${f.n} · Fundamental fan`), h('h1', {}, f.name), h('p', {}, f.sub))),
+      h('div', { class: 'fan-hero-tx' }, h('span', { class: 'fan-n' }, `${f.n} · ${FAN_GROUPS.find((g) => g.id === f.group).one}`), h('h1', {}, f.name), h('p', {}, f.sub))),
     h('section', { class: 'fan-soon' },
       h('span', { class: 'fan-soon-ic' }, icon('clock')),
       h('div', {}, h('b', {}, 'Darslar tez orada yuklanadi'), h('p', {}, `${f.name} böyiça mavzular va darslar tayyorlanmoqda. Yuklangaç, ular şu yerda paydo böladi.`))),
