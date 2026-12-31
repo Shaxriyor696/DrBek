@@ -1,9 +1,9 @@
 // App shell + client router.
-import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=a6e3b418';
-import { get, post } from './api.js?v=a6e3b418';
-import { mascot } from './mascot.js?v=a6e3b418';
-import { profileSub } from './common.js?v=a6e3b418';
-import { initProtection } from './protect.js?v=a6e3b418';
+import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=b2f7c529';
+import { get, post } from './api.js?v=b2f7c529';
+import { mascot } from './mascot.js?v=b2f7c529';
+import { profileSub } from './common.js?v=b2f7c529';
+import { initProtection } from './protect.js?v=b2f7c529';
 
 initProtection();
 
@@ -60,7 +60,7 @@ const ROUTES = [
   { re: /^\/onboarding$/, page: 'auth', fn: 'onboarding', bare: true },
   { re: /^\/dashboard$/, page: 'home', fn: 'dashboard', title: 'Boş sahifa' },
   { re: /^\/topics$/, page: 'topics', fn: 'catalog', title: 'Mavzular' },
-  { re: /^\/fanlar\/([a-z]+)$/, page: 'topics', fn: 'fan', keys: ['fanId'], title: 'Fan' },
+  { re: /^\/fanlar\/([a-z0-9-]+)$/, page: 'topics', fn: 'fan', keys: ['fanId'], title: 'Fan' },
   { re: /^\/topics\/(\d{2})$/, page: 'topics', fn: 'topic', keys: ['topicId'], title: 'Mavzu' },
   { re: /^\/topics\/(\d{2})\/sections\/([\w-]+)$/, page: 'reader', fn: 'reader', keys: ['topicId', 'sectionId'], title: 'Dars' },
   { re: /^\/library$/, page: 'library', fn: 'library', title: 'Kutubxona' },
@@ -80,7 +80,7 @@ const ROUTES = [
 
 const pageCache = {};
 async function loadPage(name) {
-  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=a6e3b418`);
+  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=b2f7c529`);
   return pageCache[name];
 }
 

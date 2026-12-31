@@ -2582,3 +2582,22 @@ a.m-goal { text-decoration: none; color: var(--text); }
 @media (min-width: 721px) { .fan-back { width: auto; } }
 @media (max-width: 1100px) { .fan-row { margin: 0 -28px; padding: 2px 28px 6px; scroll-padding-left: 28px; } }
 @media (max-width: 720px) { .fan-row { margin: 0 -14px; padding: 2px 14px 6px; scroll-padding-left: 14px; gap: 10px; } }
+
+/* Fanlar: group tabs (Fundamental / Preklinik / Klinik) */
+.fan-head { align-items: center; flex-wrap: wrap; }
+.fan-tabs { display: inline-flex; gap: 2px; padding: 3px; border-radius: 12px; background: var(--surface, #F2F6FB); border: 1px solid var(--border, #E2EAF4); }
+.fan-tab { display: inline-flex; align-items: center; gap: 6px; height: 30px; padding: 0 11px; border: 0; border-radius: 9px; background: transparent; color: var(--text-2); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; transition: background .15s, color .15s; }
+.fan-tab i { font-style: normal; font-size: 11px; font-weight: 800; min-width: 18px; height: 18px; padding: 0 5px; border-radius: 9px; display: inline-flex; align-items: center; justify-content: center; background: var(--accent, #EAF2FB); color: var(--primary); }
+.fan-tab[aria-pressed="true"] { background: var(--primary); color: #fff; box-shadow: 0 2px 8px rgba(11, 102, 208, .25); }
+.fan-tab[aria-pressed="true"] i { background: rgba(255, 255, 255, .22); color: #fff; }
+.fan-row.g-klinik { display: flex; overflow-x: auto; scroll-snap-type: x mandatory; scrollbar-width: thin; padding-bottom: 8px; }
+.fan-row.g-klinik .fan-card { flex: 0 0 calc((100% - 60px) / 6); scroll-snap-align: start; }
+@media (max-width: 1100px) { .fan-row.g-klinik .fan-card { flex: 0 0 150px; } }
+@media (max-width: 720px) {
+  .fan-row.g-klinik { scrollbar-width: none; }
+  .fan-row.g-klinik .fan-card { flex-basis: 140px; }
+  .fan-head { gap: 8px; }
+  .fan-tab { height: 28px; padding: 0 9px; font-size: 12.5px; }
+}
+.fan-tx b { white-space: normal; display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; min-height: 2.4em; }
+.fan-img img[src$="klinik-21.webp"], .fan-img img[src$="klinik-23.webp"], .fan-hero img[src$="klinik-21.webp"], .fan-hero img[src$="klinik-23.webp"] { object-position: 50% 28%; }
