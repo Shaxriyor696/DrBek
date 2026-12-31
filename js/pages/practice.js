@@ -1,6 +1,6 @@
-import { h, icon, mount, toast, rid, emptyBox, confirmBox, fmtDate, inline, ring } from '../ui.js?v=c1a4d863';
-import { get, post, put } from '../api.js?v=c1a4d863';
-import { setDirty } from '../main.js?v=c1a4d863';
+import { h, icon, mount, toast, rid, emptyBox, confirmBox, fmtDate, inline, ring } from '../ui.js?v=d4b7e975';
+import { get, post, put } from '../api.js?v=d4b7e975';
+import { setDirty } from '../main.js?v=d4b7e975';
 
 const pct = (a) => (a.percent === null || a.percent === undefined ? '—' : `${a.percent}%`);
 
@@ -69,18 +69,23 @@ export async function practice({ el, query, navigate, state }) {
   // History as tappable cards (a table was cramped on a phone): score on the left, title and
   // details in the middle, the whole card opens the result or continues the test.
   const tone = (p) => (p >= 80 ? 'ok' : p >= 50 ? 'warn' : 'bad');
-  const hist = d.attempts.length ? h('section', { class: 'card pad' },
-    h('h2', { style: { marginTop: 0 } }, 'Urinişlar tarixi'),
-    h('div', { class: 'att-list' }, d.attempts.map((a) => {
+  // Only the last 2 days are listed, so the history stays short; older attempts still count in
+  // the results page (accuracy, topics), they are just not shown here.
+  const SHOW_MS = 48 * 3600e3;
+  const recent = d.attempts.filter((a) => Date.now() - Date.parse(a.submittedAt || a.startedAt) < SHOW_MS);
+  const hist = d.attempts.length ? h('section', { class: 'card pad att-card' },
+    h('div', { class: 'att-head' }, h('h2', {}, 'Urinişlar tarixi'), h('span', { class: 'att-span' }, icon('clock', 'sm'), 'sönggi 2 kun')),
+    recent.length ? h('div', { class: 'att-list' }, recent.map((a) => {
       const done = a.status === 'submitted';
       return h('a', { class: 'att', href: done ? `/practice/${a.id}/results` : `/practice/${a.id}` },
         h('div', { class: `att-score ${done ? tone(a.percent ?? 0) : 'wip'}` }, done ? pct(a) : icon('clock', 'sm')),
         h('div', { class: 'att-body' },
-          h('div', { class: 'att-title' }, a.scopeTitle),
-          h('div', { class: 'att-meta' }, a.mode === 'exam' ? 'Imtihon' : 'Maşq', h('i'), done ? `${a.correct}/${a.total} töğri` : 'Tugallanmagan', h('i'), fmtDate(a.submittedAt || a.startedAt, state.me.profile.timezone)),
-          a.isBest || (a.isLatest && !a.isBest) ? h('div', { class: 'att-tags' }, a.isBest ? h('span', { class: 'badge ok' }, 'Eng yaxşi') : null, a.isLatest && !a.isBest ? h('span', { class: 'badge' }, 'Oxirgi') : null) : null),
+          h('div', { class: 'att-trow' }, h('span', { class: 'att-title' }, a.scopeTitle),
+            a.isBest ? h('span', { class: 'att-tag best' }, 'Eng yaxşi') : a.isLatest ? h('span', { class: 'att-tag' }, 'Oxirgi') : null),
+          h('div', { class: 'att-meta' },
+            a.mode === 'exam' ? 'Imtihon' : 'Maşq', h('i'), done ? `${a.correct}/${a.total}` : 'Tugallanmagan', h('i'), fmtDate(a.submittedAt || a.startedAt, state.me.profile.timezone))),
         h('span', { class: 'att-go' }, done ? 'Natija' : 'Davom etiş', icon('arrowRight', 'sm')));
-    }))) : null;
+    })) : h('p', { class: 'att-none' }, 'Sönggi 2 kunda urinişlar yöq. Yangi test boşlang.')) : null;
 
   mount(el, h('h1', {}, 'Testlar'), h('p', { class: 'muted' }, 'Özingizni tekşiriş uçun ixtiyoriy testlar. Öqiş progressi testga boğliq emas.'),
     h('div', { class: 'grid', style: { gridTemplateColumns: 'minmax(0,1fr)', gap: '18px' } }, setup, hist));
