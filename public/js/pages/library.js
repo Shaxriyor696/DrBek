@@ -12,7 +12,19 @@ const openBtn = (b, big = false) => (b.pdfUrl
   : b.linked ? h('a', { class: `btn primary${big ? ' lg' : ''}`, href: `/library/${b.id}` }, icon('list', big ? undefined : 'sm'), 'Mundarija')
     : h('span', { class: 'btn', 'aria-disabled': 'true' }, 'PDF yöq'));
 
+// The shelf is closed for now: new books will be uploaded later, so the page only says so.
+// (The old shelf code below stays for when books return.)
+const SHELF_OPEN = false;
+function comingSoon(el) {
+  mount(el, h('div', { class: 'lib-soon' },
+    h('div', { class: 'lib-soon-ic' }, icon('book')),
+    h('h1', {}, 'Kutubxona'),
+    h('p', { class: 'lib-soon-lead' }, 'Kitoblar tez orada joylanadi'),
+    h('p', { class: 'lib-soon-sub' }, 'Tibbiyot kitoblari hozir tayyorlanmoqda. Yuklangaç, ular şu yerda paydo böladi.'),
+    h('a', { class: 'btn primary', href: '/topics' }, icon('layers', 'sm'), 'Mavzularga ötiş')));
+}
 export async function library({ el }) {
+  if (!SHELF_OPEN) { comingSoon(el); return; }
   const { books, fields } = await get('/api/shelf');
   let sel = books.find((b) => b.field !== 'Fiziologiya')?.id || books[0]?.id; let q = ''; let ff = '';
   const grid = h('div', { class: 'grid g3 book-grid' });
@@ -58,6 +70,7 @@ export async function library({ el }) {
 }
 
 export async function book({ el, params, setTitle }) {
+  if (!SHELF_OPEN) { comingSoon(el); return; }
   const [{ books }, shelf] = await Promise.all([get('/api/library'), get('/api/shelf')]);
   const b = books.find((x) => x.id === params.bookId);
   if (!b) {
