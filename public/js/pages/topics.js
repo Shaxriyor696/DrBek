@@ -38,12 +38,12 @@ function catalogCard(tp) {
     bookmarkButton({ targetType: 'topic', targetId: tp.id, title: `${tp.id} ${tp.title}` }, tp.saved, 'bm'));
 }
 
-// Fundamental subjects. Physiology holds the 15 topics below; the other five are placeholders
+// Fundamental subjects, physiology first (its lessons are ready). Physiology holds the 15 topics below; the other five are placeholders
 // until their lessons are uploaded (each opens a short "coming soon" page).
 export const FANLAR = [
-  { id: 'embriologiya', n: '01', name: 'Embriologiya', sub: 'Embrionning şakllanişi va rivojlanişi' },
-  { id: 'anatomiya', n: '02', name: 'Anatomiya', sub: 'Inson tanasining tuzilişi' },
-  { id: 'fiziologiya', n: '03', name: 'Fiziologiya', sub: 'A’zolar va tana tizimlarining işlaşi', live: true },
+  { id: 'fiziologiya', n: '01', name: 'Fiziologiya', sub: 'A’zolar va tana tizimlarining işlaşi', live: true },
+  { id: 'embriologiya', n: '02', name: 'Embriologiya', sub: 'Embrionning şakllanişi va rivojlanişi' },
+  { id: 'anatomiya', n: '03', name: 'Anatomiya', sub: 'Inson tanasining tuzilişi' },
   { id: 'biokimyo', n: '04', name: 'Biokimyo', sub: 'Biomolekulalar, fermentlar va metabolizm' },
   { id: 'mikrobiologiya', n: '05', name: 'Mikrobiologiya', sub: 'Mikroorganizmlar va ularni örganiş' },
   { id: 'gistologiya', n: '06', name: 'Gistologiya', sub: 'Töqimalarning mikroskopik tuzilişi' },
@@ -60,7 +60,7 @@ function fanStrip(count) {
       h('span', { class: 'fan-img' }, h('img', { src: fanImg(f), alt: '', loading: 'lazy', width: 320, height: 180 })),
       h('span', { class: 'fan-tx' },
         h('span', { class: 'fan-n' }, f.n), h('b', {}, f.name),
-        h('span', { class: `fan-tag${f.live ? ' live' : ''}` }, f.live ? `${count} ta mavzu` : 'Tez orada'))))));
+        f.live ? h('span', { class: 'fan-tag live' }, `${count} ta mavzu`) : null)))));
 }
 
 export async function fan({ el, params, setTitle, navigate }) {
