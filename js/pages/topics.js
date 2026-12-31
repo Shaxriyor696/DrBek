@@ -1,9 +1,9 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=b2f7c529';
-import { get } from '../api.js?v=b2f7c529';
-import { bookmarkButton } from '../common.js?v=b2f7c529';
-import { loc } from '../main.js?v=b2f7c529';
-import { normalizeSearchText as norm } from '../search-text.js?v=b2f7c529';
-import { themeVars } from '../topic-theme.js?v=b2f7c529';
+import { h, icon, mount, emptyBox } from '../ui.js?v=c3a8d61f';
+import { get } from '../api.js?v=c3a8d61f';
+import { bookmarkButton } from '../common.js?v=c3a8d61f';
+import { loc } from '../main.js?v=c3a8d61f';
+import { normalizeSearchText as norm } from '../search-text.js?v=c3a8d61f';
+import { themeVars } from '../topic-theme.js?v=c3a8d61f';
 
 export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 
@@ -42,7 +42,7 @@ function catalogCard(tp) {
 // 15 topics below; every other subject is a placeholder until its lessons are uploaded (it opens a short "coming soon" page).
 const F = (id, n, name, sub, extra) => ({ id, n, name, sub, group: 'fundamental', img: id, ...extra });
 const P = (id, n, name, sub) => ({ id, n, name, sub, group: 'preklinik', img: id });
-const K = (id, n, name, sub) => ({ id, n, name, sub, group: 'klinik', img: `klinik-${n}` });
+const K = (id, imgNo, name, sub) => ({ id, name, sub, group: 'klinik', img: `klinik-${imgNo}` });
 export const FANLAR = [
   F('fiziologiya', '01', 'Fiziologiya', 'A’zolar va tana tizimlarining işlaşi', { live: true }),
   F('embriologiya', '02', 'Embriologiya', 'Embrionning şakllanişi va rivojlanişi'),
@@ -51,7 +51,7 @@ export const FANLAR = [
   F('mikrobiologiya', '05', 'Mikrobiologiya', 'Mikroorganizmlar va ularni örganiş'),
   F('gistologiya', '06', 'Gistologiya', 'Töqimalarning mikroskopik tuzilişi'),
   P('umumiy-patologiya', '01', 'Umumiy patologiya', 'Töqimalardagi kasallik özgarişlarini örganiş'),
-  P('farmakologiya', '02', 'Farmakologiya 2.0', 'Dori vositalari va ularning organizmga ta’siri'),
+  P('farmakologiya', '02', 'Farmakologiya', 'Dori vositalari va ularning organizmga ta’siri'),
   P('gematologiya', '03', 'Gematologiya', 'Qon hujayralari va qon kasalliklari'),
   P('kardiologiya', '04', 'Kardiologiya', 'Yurak tuzilişi, faoliyati va EKG asoslari'),
   K('dalillarga-asoslangan-tibbiyot', '01', 'Dalillarga asoslangan tibbiyot', 'Klinik tadqiqot dalillarini baholaş'),
@@ -60,13 +60,11 @@ export const FANLAR = [
   K('gastroenterologiya', '04', 'Gastroenterologiya', 'Hazm tizimi kasalliklari'),
   K('revmatologiya', '05', 'Revmatologiya', 'Böğim va biriktiruvçi töqima kasalliklari'),
   K('ekg', '06', 'EKG', 'Elektrokardiogramma va yurak kasalliklari'),
-  K('ekg-rus', '07', 'ЭКГ (русский)', 'ЭКГ и кардиология'),
   K('nevrologiya', '08', 'Nevrologiya', 'Asab tizimi kasalliklari'),
   K('akusherlik', '09', 'Akuşerlik', 'Homiladorlik va tuğruq'),
   K('ginekologiya', '10', 'Ginekologiya', 'Ayollar reproduktiv tizimi kasalliklari'),
   K('endokrinologiya', '11', 'Endokrinologiya', 'Gormonlar va içki sekretsiya bezlari'),
   K('diabet-1-tur', '12', 'Diabet maktabi — 1-tur', '1-tur diabet böyiça ta’lim'),
-  K('diabet-2-tur', '13', 'Diabet maktabi — 2-tur', '2-tur diabet böyiça ta’lim'),
   K('reproduktiv-salomatlik', '14', 'Ayollar reproduktiv salomatligi', 'Reproduktiv salomatlik va profilaktika'),
   K('pediatriya', '15', 'Pediatriya', 'Bolalar salomatligi va kasalliklari'),
   K('klinik-laboratoriya', '16', 'Klinik laboratoriya diagnostikasi', 'Laboratoriya tahlillari va natijalar talqini'),
@@ -81,6 +79,8 @@ export const FANLAR = [
   K('neonatologiya', '25', 'Neonatologiya', 'Yangi tuğilgan çaqaloqlar parvarişi'),
   K('yuqumli-kasalliklar', '26', 'Yuqumli kasalliklar', 'Infeksiyalar va ularning profilaktikasi'),
 ];
+// Clinical cards are numbered in display order (their image files keep the catalogue number).
+FANLAR.filter((f) => f.group === 'klinik').forEach((f, i) => { f.n = String(i + 1).padStart(2, '0'); });
 export const FAN_GROUPS = [
   { id: 'fundamental', label: 'Fundamental', one: 'Fundamental fan' },
   { id: 'preklinik', label: 'Preklinik', one: 'Preklinik fan' },
