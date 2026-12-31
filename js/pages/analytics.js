@@ -1,7 +1,7 @@
-import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=e7c1f286';
-import { get, patch } from '../api.js?v=e7c1f286';
-import { state } from '../main.js?v=e7c1f286';
-import { ringBox, kpi, bar } from './home.js?v=e7c1f286';
+import { h, icon, mount, fmtMin, uiZoom, toast, modal } from '../ui.js?v=f9d2a397';
+import { get, patch } from '../api.js?v=f9d2a397';
+import { state } from '../main.js?v=f9d2a397';
+import { ringBox, kpi, bar } from './home.js?v=f9d2a397';
 
 const RANGES = [['day', 'Kunlik'], ['week', 'Haftalik'], ['month', 'Oylik']];
 const MON = ['yan', 'fev', 'mar', 'apr', 'may', 'iyun', 'iyul', 'avg', 'sen', 'okt', 'noy', 'dek'];

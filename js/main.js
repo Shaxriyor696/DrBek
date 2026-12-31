@@ -1,9 +1,9 @@
 // App shell + client router.
-import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=e7c1f286';
-import { get, post } from './api.js?v=e7c1f286';
-import { mascot } from './mascot.js?v=e7c1f286';
-import { profileSub } from './common.js?v=e7c1f286';
-import { initProtection } from './protect.js?v=e7c1f286';
+import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=f9d2a397';
+import { get, post } from './api.js?v=f9d2a397';
+import { mascot } from './mascot.js?v=f9d2a397';
+import { profileSub } from './common.js?v=f9d2a397';
+import { initProtection } from './protect.js?v=f9d2a397';
 
 initProtection();
 
@@ -38,7 +38,7 @@ function setUrl(to, replace) {
 
 const NAV = [
   { href: '/dashboard', label: 'Boş sahifa', short: 'Asosiy', icon: 'home', match: /^\/dashboard/ },
-  { href: '/topics', label: 'Mavzular', short: 'Mavzular', icon: 'book', match: /^\/topics/ },
+  { href: '/topics', label: 'Mavzular', short: 'Mavzular', icon: 'book', match: /^\/(topics|fanlar)/ },
   { href: '/practice', label: 'Testlar', short: 'Testlar', icon: 'test', match: /^\/practice/ },
   { href: '/saved', label: 'Saqlanganlar', short: 'Saqlangan', icon: 'bookmark', match: /^\/saved/ },
   { href: '/assistant', label: 'Doktor AI', short: 'AI', icon: 'sparkles', match: /^\/assistant/ },
@@ -59,7 +59,8 @@ const ROUTES = [
   { re: /^\/privacy$/, page: 'auth', fn: 'privacy', public: true, bare: true },
   { re: /^\/onboarding$/, page: 'auth', fn: 'onboarding', bare: true },
   { re: /^\/dashboard$/, page: 'home', fn: 'dashboard', title: 'Boş sahifa' },
-  { re: /^\/topics$/, page: 'topics', fn: 'catalog', title: '15 ta mavzu' },
+  { re: /^\/topics$/, page: 'topics', fn: 'catalog', title: 'Mavzular' },
+  { re: /^\/fanlar\/([a-z]+)$/, page: 'topics', fn: 'fan', keys: ['fanId'], title: 'Fan' },
   { re: /^\/topics\/(\d{2})$/, page: 'topics', fn: 'topic', keys: ['topicId'], title: 'Mavzu' },
   { re: /^\/topics\/(\d{2})\/sections\/([\w-]+)$/, page: 'reader', fn: 'reader', keys: ['topicId', 'sectionId'], title: 'Dars' },
   { re: /^\/library$/, page: 'library', fn: 'library', title: 'Kutubxona' },
@@ -79,7 +80,7 @@ const ROUTES = [
 
 const pageCache = {};
 async function loadPage(name) {
-  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=e7c1f286`);
+  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=f9d2a397`);
   return pageCache[name];
 }
 
