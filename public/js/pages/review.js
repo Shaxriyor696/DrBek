@@ -1,4 +1,4 @@
-import { h, icon, mount } from '../ui.js';
+import { h, icon, mount, modal } from '../ui.js';
 import { get } from '../api.js';
 
 // "Takrorlaş": sections to look at again — a latest test below 70% or a flag set by the
@@ -31,22 +31,25 @@ export async function review({ el }) {
       h('a', { class: 'rv-btn', href: `/topics/${it.topicId}/sections/${it.lessonId}` }, icon('book', 'sm'), 'Öqiş'),
       h('a', { class: 'rv-btn primary', href: `/practice?lesson=${it.lessonId}` }, icon('test', 'sm'), 'Test')));
 
+  const rules = () => modal({
+    title: 'Qanday hisoblanadi?',
+    body: h('ul', { class: 'rv-rules' },
+      h('li', {}, 'Bölim böyiça testda 70% dan past natija olsangiz — bölim şu yerga tuşadi.'),
+      h('li', {}, 'Bölimni öqiyotganda belgilasangiz ham şu yerga tuşadi.'),
+      h('li', {}, 'Har bir bölim 2 kun (48 soat) turadi. Takrorlanmasa, öçib ketadi — yiğilib qolmaydi.'),
+      h('li', {}, 'Qayta test topşirib 70% va undan yuqori olsangiz, darhol öçadi. Yana past olsangiz, yana 2 kunga qöşiladi.')),
+    actions: [{ label: 'Tuşunarli', value: true, primary: true }],
+  });
+
   mount(el,
-    h('div', { class: 'page-head rv-head' },
-      h('div', {}, h('h1', {}, 'Takrorlaş'),
-        h('p', { class: 'sub' }, 'Past natija olgan va siz belgilagan bölimlar. Har biri 2 kun turadi — takrorlanmasa, öziça öçadi.'))),
+    h('div', { class: 'rv-head' },
+      h('h1', {}, 'Takrorlaş'),
+      h('button', { type: 'button', class: 'rv-info', onclick: rules, 'aria-label': 'Qanday hisoblanadi?', title: 'Qanday hisoblanadi?' }, icon('info', 'sm'), 'Qanday hisoblanadi?')),
     items.length
-      ? h('div', { class: 'rv-list' }, h('div', { class: 'rv-count' }, h('b', {}, items.length), ' ta bölim takrorlaşni kutyapti'), items.map(card))
+      ? h('div', { class: 'rv-list' }, items.map(card))
       : h('section', { class: 'card pad rv-empty' },
         h('span', { class: 'rv-empty-ic' }, icon('checkCircle')),
         h('h3', {}, 'Hozirça takrorlaş kerak emas'),
         h('p', {}, 'Testda 70% dan past natija olsangiz yoki bölimni belgilasangiz, u şu yerda 2 kun turadi.'),
-        h('a', { class: 'btn primary', href: '/practice' }, icon('test', 'sm'), 'Test yeçiş')),
-    h('details', { class: 'rv-rule' },
-      h('summary', {}, icon('info', 'sm'), 'Qanday hisoblanadi?'),
-      h('ul', {},
-        h('li', {}, 'Bölim böyiça testda 70% dan past natija olsangiz — bölim navbatga tuşadi.'),
-        h('li', {}, 'Bölimni öqiyotganda belgilasangiz ham navbatga tuşadi.'),
-        h('li', {}, 'Har bir bölim navbatda 2 kun (48 soat) turadi, keyin öziça öçadi — yiğilib qolmaydi.'),
-        h('li', {}, 'Şu bölimdan qayta test topşirib 70% va undan yuqori olsangiz, darhol öçadi. Yana past olsangiz, yana 2 kunga qöşiladi.'))));
+        h('a', { class: 'btn primary', href: '/practice' }, icon('test', 'sm'), 'Test yeçiş')));
 }

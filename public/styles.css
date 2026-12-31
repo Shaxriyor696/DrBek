@@ -2504,3 +2504,7 @@ a.m-goal { text-decoration: none; color: var(--text); }
   .rv-item { padding: 12px; gap: 10px; }
   .rv-title { font-size: 14px; }
 }
+.rv-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; margin-bottom: 14px; }
+.rv-info { flex: none; display: inline-flex; align-items: center; gap: 5px; height: 32px; padding: 0 11px; border-radius: 999px; border: 0; background: var(--accent); color: var(--primary); font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; }
+.rv-info svg.i { width: 15px; height: 15px; }
+.rv-rules { margin: 0; padding-left: 18px; display: grid; gap: 8px; font-size: 14px; line-height: 1.5; color: var(--text-2); }
