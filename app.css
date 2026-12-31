@@ -2534,3 +2534,11 @@ a.m-goal { text-decoration: none; color: var(--text); }
 .att-trow { display: flex; align-items: center; gap: 6px; min-width: 0; }
 .att-trow .att-title { flex: 0 1 auto; min-width: 0; display: block !important; white-space: nowrap; text-overflow: ellipsis; overflow: hidden; }
 .att-trow .att-tag { flex: none; }
+
+/* Kutubxona: "coming soon" while the shelf is closed. */
+.lib-soon { max-width: 460px; margin: 6vh auto 0; text-align: center; display: grid; justify-items: center; gap: 10px; padding: 28px 22px; border-radius: 22px; background: linear-gradient(160deg, #EAF2FB, #F7FAFE 70%); border: 1px solid #DCE8F6; }
+.lib-soon-ic { width: 68px; height: 68px; border-radius: 20px; display: grid; place-items: center; background: #fff; color: var(--primary); box-shadow: 0 8px 20px rgba(11, 102, 208, .14); }
+.lib-soon-ic svg.i { width: 34px; height: 34px; }
+.lib-soon h1 { margin: 6px 0 0; font-size: 24px; }
+.lib-soon-lead { margin: 0; font-size: 17px; font-weight: 800; color: var(--primary); }
+.lib-soon-sub { margin: 0 0 6px; font-size: 14px; line-height: 1.5; color: var(--text-2); }
