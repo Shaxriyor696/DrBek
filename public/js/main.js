@@ -38,7 +38,7 @@ function setUrl(to, replace) {
 
 const NAV = [
   { href: '/dashboard', label: 'Boş sahifa', short: 'Asosiy', icon: 'home', match: /^\/dashboard/ },
-  { href: '/topics', label: 'Mavzular', short: 'Mavzular', icon: 'book', match: /^\/topics/ },
+  { href: '/topics', label: 'Mavzular', short: 'Mavzular', icon: 'book', match: /^\/(topics|fanlar)/ },
   { href: '/practice', label: 'Testlar', short: 'Testlar', icon: 'test', match: /^\/practice/ },
   { href: '/saved', label: 'Saqlanganlar', short: 'Saqlangan', icon: 'bookmark', match: /^\/saved/ },
   { href: '/assistant', label: 'Doktor AI', short: 'AI', icon: 'sparkles', match: /^\/assistant/ },
@@ -59,7 +59,8 @@ const ROUTES = [
   { re: /^\/privacy$/, page: 'auth', fn: 'privacy', public: true, bare: true },
   { re: /^\/onboarding$/, page: 'auth', fn: 'onboarding', bare: true },
   { re: /^\/dashboard$/, page: 'home', fn: 'dashboard', title: 'Boş sahifa' },
-  { re: /^\/topics$/, page: 'topics', fn: 'catalog', title: '15 ta mavzu' },
+  { re: /^\/topics$/, page: 'topics', fn: 'catalog', title: 'Mavzular' },
+  { re: /^\/fanlar\/([a-z]+)$/, page: 'topics', fn: 'fan', keys: ['fanId'], title: 'Fan' },
   { re: /^\/topics\/(\d{2})$/, page: 'topics', fn: 'topic', keys: ['topicId'], title: 'Mavzu' },
   { re: /^\/topics\/(\d{2})\/sections\/([\w-]+)$/, page: 'reader', fn: 'reader', keys: ['topicId', 'sectionId'], title: 'Dars' },
   { re: /^\/library$/, page: 'library', fn: 'library', title: 'Kutubxona' },
