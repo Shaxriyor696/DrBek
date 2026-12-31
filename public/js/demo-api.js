@@ -388,7 +388,7 @@ on('PATCH', '/api/progress/:lessonId', ({ params, body }) => {
   if (body.completed !== undefined) p.completedAt = body.completed ? p.completedAt || now : null;
   if (body.lastBlock !== undefined) p.lastBlock = body.lastBlock;
   if (body.lastTab !== undefined) p.lastTab = body.lastTab;
-  if (body.reviewFlag !== undefined) p.reviewFlag = !!body.reviewFlag;
+  if (body.reviewFlag !== undefined) { p.reviewFlag = !!body.reviewFlag; p.reviewFlagAt = p.reviewFlag ? now : null; }
   p.updatedAt = now;
   return { progress: { completed: !!p.completedAt, completedAt: p.completedAt, lastBlock: p.lastBlock, lastTab: p.lastTab, reviewFlag: !!p.reviewFlag } };
 });
@@ -549,16 +549,41 @@ on('GET', '/api/quiz-attempts/:id/results', async ({ params }) => {
 
 // analytics / dashboard
 on('GET', '/api/analytics', async ({ query }) => { needUser(); const r = query.get('range'); return analytics(['day', 'week', 'month'].includes(r) ? r : 'week'); });
+// Review queue: a section lands here when its latest test was below 70% or when the student
+// flags it. Each entry lives for 2 days (48 h) from the moment it was added — the test's
+// submit time or the flag time — and then drops out on its own, so the list never piles up.
+// A newer test on the section at 70%+ removes it at once; a new low test adds it again with a
+// fresh 2 days. An expired flag is cleared so the reader's flag button agrees.
+const REVIEW_TTL = 48 * 3600e3;
 on('GET', '/api/review-queue', async () => {
   needUser();
-  const s = st(); const idx = await lessonIndex();
-  const flagged = Object.entries(s.progress).filter(([, p]) => p.reviewFlag).map(([lid]) => ({ lessonId: lid, reason: 'flagged' }));
+  const s = st(); const idx = await lessonIndex(); const now = Date.now();
+  const out = new Map();
+  const add = (x) => { const prev = out.get(x.lessonId); if (!prev || x.addedAt > prev.addedAt) out.set(x.lessonId, { ...prev, ...x, reasons: [...new Set([...(prev?.reasons || []), x.reason])] }); };
+  for (const [lid, p] of Object.entries(s.progress)) {
+    if (!p.reviewFlag) continue;
+    const at = Date.parse(p.reviewFlagAt || p.updatedAt || '') || now;
+    if (now - at >= REVIEW_TTL) { p.reviewFlag = false; p.reviewFlagAt = null; p.updatedAt = new Date(now).toISOString(); continue; }
+    add({ lessonId: lid, reason: 'flagged', addedAt: at });
+  }
   const last = new Map();
   for (const a of submittedAttempts().filter((x) => x.scopeType === 'lesson').sort((a, b) => (a.submittedAt < b.submittedAt ? 1 : -1))) if (!last.has(a.scopeId)) last.set(a.scopeId, a);
-  const low = [...last.entries()].filter(([, a]) => a.correct / a.total < 0.7).map(([lid, a]) => ({ lessonId: lid, reason: 'low_score', percent: Math.round((a.correct / a.total) * 100) }));
-  const seen = new Set();
-  const items = [...flagged, ...low].filter((x) => (seen.has(x.lessonId) ? false : seen.add(x.lessonId))).map((x) => ({ ...x, title: idx.get(x.lessonId)?.titleUz, topicId: idx.get(x.lessonId)?.topicId }));
-  return { items, rule: 'Siz belgilagan bölimlar va oxirgi testida 70% dan past natija olingan bölimlar (oddiy qoida, adaptiv model emas).' };
+  for (const [lid, a] of last) {
+    if (!(a.total > 0) || a.correct / a.total >= 0.7) continue;
+    const at = Date.parse(a.submittedAt);
+    if (!(now - at < REVIEW_TTL)) continue;
+    add({ lessonId: lid, reason: 'low_score', percent: Math.round((a.correct / a.total) * 100), addedAt: at });
+  }
+  const items = [...out.values()].filter((x) => idx.get(x.lessonId)).map((x) => {
+    const lowAt = x.reasons.includes('low_score') ? x.addedAt : null;
+    const meta = idx.get(x.lessonId);
+    return {
+      lessonId: x.lessonId, title: meta.titleUz, topicId: meta.topicId,
+      reason: x.reasons.includes('low_score') ? 'low_score' : 'flagged', flagged: x.reasons.includes('flagged'), percent: x.percent ?? null,
+      addedAt: new Date(x.addedAt).toISOString(), expiresAt: new Date(x.addedAt + REVIEW_TTL).toISOString(), msLeft: Math.max(0, x.addedAt + REVIEW_TTL - now), lowAt,
+    };
+  }).sort((a, b) => a.msLeft - b.msLeft);
+  return { items, ttlHours: 48, rule: 'Oxirgi testida 70% dan past natija olingan va siz belgilagan bölimlar. Har biri 2 kun turadi, takrorlanmasa öziça öçadi.' };
 });
 on('GET', '/api/dashboard', async () => {
   needUser();

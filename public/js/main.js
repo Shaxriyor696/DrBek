@@ -69,6 +69,7 @@ const ROUTES = [
   { re: /^\/practice\/([\w-]+)$/, page: 'practice', fn: 'attempt', keys: ['attemptId'], title: 'Test' },
   { re: /^\/practice\/([\w-]+)\/results$/, page: 'practice', fn: 'results', keys: ['attemptId'], title: 'Test natijasi' },
   { re: /^\/saved$/, page: 'saved', fn: 'saved', title: 'Saqlanganlar' },
+  { re: /^\/review$/, page: 'review', fn: 'review', title: 'Takrorlaş' },
   { re: /^\/analytics$/, page: 'analytics', fn: 'analytics', title: 'Natijalar' },
   { re: /^\/assistant$/, page: 'assistant', fn: 'assistant', title: 'Doktor AI' },
   { re: /^\/settings$/, page: 'settings', fn: 'settings', title: 'Sozlamalar' },

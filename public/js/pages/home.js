@@ -96,12 +96,12 @@ export async function dashboard({ el }) {
       c ? h('div', { class: 'mc-prog' }, h('span', {}, `${c.read} / ${c.total} bölim`),
         h('div', { class: 'track', role: 'progressbar', 'aria-valuenow': cpct, 'aria-valuemin': 0, 'aria-valuemax': 100, 'aria-label': 'Mavzu progressi' }, h('i', { style: { width: `${cpct ? Math.max(cpct, 4) : 0}%` } }))) : h('div', { class: 'grow' }),
       h('span', { class: 'mc-btn' }, icon('play', 'sm'), c ? 'Davom etiş' : 'Mavzular')));
-  const rqHref = rq.items[0] ? `/topics/${rq.items[0].topicId}/sections/${rq.items[0].lessonId}` : '/analytics';
-  const tile = (img, label, href) => h('a', { class: 'm-tile', href }, h('span', { class: 'mt-ic' }, img), h('span', {}, label));
+  const rqHref = '/review';
+  const tile = (img, label, href, badge) => h('a', { class: 'm-tile', href }, h('span', { class: 'mt-ic' }, img, badge ? h('i', { class: 'mt-badge', 'aria-label': `${badge} ta bölim` }, badge) : null), h('span', {}, label));
   const mTiles = h('nav', { class: 'm-only m-tiles', 'aria-label': 'Tezkor bölimlar' },
     tile(h('img', { src: '/assets/nav/library.webp', alt: '' }), 'Mavzular', '/topics'),
     tile(h('img', { src: '/assets/nav/practice.webp', alt: '' }), 'Testlar', '/practice'),
-    tile(h('span', { class: 'mt-svg' }, icon('refresh')), 'Takrorlaş', rqHref),
+    tile(h('span', { class: 'mt-svg' }, icon('refresh')), 'Takrorlaş', rqHref, rq.items.length),
     tile(h('img', { src: '/assets/nav/analytics.webp', alt: '' }), 'Natijalar', '/analytics'));
   const mGoal = h('a', { class: 'card m-goal m-only', href: '/analytics?focus=goal', 'aria-label': 'Bugungi maqsad: batafsil va özgartiriş' },
     h('div', { class: 'mg-row' },
@@ -132,10 +132,12 @@ export async function dashboard({ el }) {
     bar(lessPct),
     h('a', { class: 'dcov-link', href: '/analytics' }, 'Batafsil natijalar', icon('arrowRight', 'sm')));
   const rqCls = (v) => (v >= 80 ? 'g' : v >= 60 ? 'y' : 'r');
-  const review = rq.items.length ? h('section', { class: 'card rq-card', style: { marginTop: '18px' } },
+  // desktop only: on a phone the "Takrorlaş" tile opens the full list at /review
+  const review = rq.items.length ? h('section', { class: 'card rq-card d-only', style: { marginTop: '18px' } },
     h('div', { class: 'rq-head' },
       h('span', { class: 'rq-bot' }, icon('refresh')),
-      h('div', {}, h('h3', {}, 'Takrorlaş navbati'), h('p', {}, 'Past natijali va siz belgilagan bölimlar'))),
+      h('div', { class: 'grow' }, h('h3', {}, 'Takrorlaş navbati'), h('p', {}, 'Har bir bölim 2 kun turadi')),
+      h('a', { class: 'rq-all', href: '/review' }, 'Barçasi', icon('right', 'sm'))),
     h('div', { class: 'rq-list' }, rq.items.slice(0, 4).map((it) => h('a', { class: 'rq-item', href: `/topics/${it.topicId}/sections/${it.lessonId}` },
       h('div', { class: 'rq-tx' }, h('b', {}, it.title),
         h('span', {}, it.reason === 'low_score' ? ['Oxirgi test ', h('i', { class: `score ${rqCls(it.percent)}` }, `${it.percent}%`)] : 'Siz belgilagansiz')),
