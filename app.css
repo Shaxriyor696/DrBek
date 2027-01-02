@@ -2888,3 +2888,20 @@ a.m-goal { text-decoration: none; color: var(--text); }
   .atl-side.open .atl-xray { padding: 8px 10px; }
   .atl-side.open .atl-credit { margin-top: 2px; }
 }
+/* 3D Anatomiya: specimen switcher (whole body / brain / skull / head & neck / temporal bone / spinal cord) */
+.atl-specs { position: absolute; left: 12px; top: 56px; z-index: 2; display: flex; gap: 4px; max-width: calc(100% - 24px); overflow-x: auto; padding: 4px; border-radius: 12px; background: rgba(255,255,255,.88); border: 1px solid #E1EAF4; backdrop-filter: blur(8px); scrollbar-width: none; }
+.atl-specs::-webkit-scrollbar { display: none; }
+.atl-specs button { flex: none; height: 30px; padding: 0 12px; border: 0; border-radius: 9px; background: transparent; color: var(--text-2); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.atl-specs button:hover { color: var(--primary); }
+.atl-specs button[aria-selected="true"] { background: var(--primary); color: #fff; }
+.atl-all { top: 100px; }
+.atl-chip[hidden] { display: none; }
+@media (max-width: 720px) {
+  .atl-specs { left: 8px; top: 48px; max-width: calc(100% - 16px); }
+  .atl-specs button { height: 28px; padding: 0 10px; font-size: 12px; }
+  .atl-all { top: 88px; }
+}
+.c-b-cortex { --dot: #D7A99B; } .c-b-white { --dot: #EFE3D3; } .c-b-deep { --dot: #B98A7E; } .c-b-vent { --dot: #62A9E6; } .c-b-cereb { --dot: #C9928A; }
+.c-b-stem { --dot: #E3C8B6; } .c-b-nerve, .c-e-nerve { --dot: #E9CF7A; } .c-b-tracts, .c-c-tract { --dot: #7FB36A; } .c-b-veins { --dot: #2F57B8; }
+.c-b-head, .c-n-muscle { --dot: #C4574C; } .c-s-bone, .c-n-bone, .c-e-bone { --dot: #E6DAC0; } .c-s-suture { --dot: #9C7A55; }
+.c-n-vessel, .c-e-vessel { --dot: #C0302B; } .c-n-gland { --dot: #D9A24A; } .c-e-inner { --dot: #E8C39A; } .c-c-other { --dot: #9FD0F0; } .c-c-grey { --dot: #C99F95; }
