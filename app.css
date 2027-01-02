@@ -2934,3 +2934,8 @@ a.m-goal { text-decoration: none; color: var(--text); }
   .atl-lbl { white-space: normal; max-width: 78px; line-height: 1.15; font-size: 11px; }
   .atl-lbl.l { text-align: left; } .atl-lbl.r { text-align: right; }
 }
+.c-o-lung { --dot: #D8A29E; } .c-o-bronch { --dot: #EBD3C3; } .c-o-lart { --dot: #4A6CC4; } .c-o-lvein { --dot: #C23A33; } .c-o-liver { --dot: #7C2A1F; } .c-o-gall { --dot: #5F7F46; }
+.c-o-portal { --dot: #5B4390; } .c-o-hvein, .c-o-kvein { --dot: #33509F; } .c-o-hart, .c-o-sart, .c-o-gart, .c-o-part, .c-o-kart { --dot: #C8402E; } .c-o-svein, .c-o-gvein, .c-o-pvein { --dot: #4A4AA0; }
+.c-o-stom { --dot: #DF9F92; } .c-o-small { --dot: #E4A99C; } .c-o-colon { --dot: #DAA48C; } .c-o-panc { --dot: #E4BD86; } .c-o-spleen { --dot: #6F1F32; } .c-o-duod { --dot: #E2AD8F; }
+.c-o-kid { --dot: #7A2420; } .c-o-uret, .c-o-mur { --dot: #E9D6B6; } .c-o-globe { --dot: #F3EEE6; } .c-o-cornea { --dot: #CFE6F5; } .c-o-inner { --dot: #6A4A2A; } .c-o-enerve { --dot: #F1DFAA; }
+.c-o-male { --dot: #EED7C6; } .c-o-mves { --dot: #C8402E; }
