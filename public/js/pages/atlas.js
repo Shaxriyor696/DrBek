@@ -33,7 +33,24 @@ const HEIGHT = {
   muscle: 'float tK=1.-vTis; float tH=(tOct(vTP*vec3(170.,170.,11.),.30)+tOct(vTP*vec3(620.,620.,38.),.12))*tK+tOct(vTP*vec3(380.),.03)*vTis; float tC=1.3*tK+.5;',
   bone: 'float tH=tOct(vTP*380.,.05)+tOct(vTP*1400.,.03); float tC=1.6;',
   organ: 'float tH=tOct(vTP*140.,.07)+tOct(vTP*560.,.025); float tC=.9;',
+  heart: '',
 };
+// Heart wall: mottled red-brown myocardium and epicardial fat drawn per pixel. The build bakes a smooth fat field (_FAT:
+// near the coronary vessels, in the grooves between the chambers and round the great vessels); noise breaks its edge into
+// lobules, cells of yellow fat with darker seams, and an orange veil where the fat thins out over the muscle.
+const gl3 = (hex) => { const c = [(hex >> 16) & 255, (hex >> 8) & 255, hex & 255].map((v) => { v /= 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return `vec3(${c.map((v) => v.toFixed(4)).join(',')})`; };
+HEIGHT.heart = `vec3 q=vTP*1000.;
+float m1=tNoise(q/6.)*.6+tNoise(q/2.7)*.4, m2=tNoise(q/1.4+9.);
+vec3 myo=mix(${gl3(0x7a1f18)},${gl3(0xa83c30)},smoothstep(.25,.75,m1));
+myo=mix(myo,${gl3(0x571510)},.38*smoothstep(.55,.85,m2));
+float lob=tNoise(q/4.6+40.)*.7+tNoise(q/2.+3.)*.3;
+float fat=smoothstep(.46,.6,vFat+.42*(lob-.5));
+float l1=tNoise(q/2.4+70.)*.7+tNoise(q/1.1+5.)*.3, l2=tNoise(q/3.6+20.);
+vec3 fc=mix(${gl3(0xd9a546)},${gl3(0xf0cd7e)},smoothstep(.25,.8,l1));
+fc=mix(fc,${gl3(0xbf7f32)},.28*(1.-smoothstep(0.,.1,abs(l2-.5))));
+vec3 hc=mix(myo,fc,fat); hc=mix(hc,mix(myo,${gl3(0xc7742f)},.6),1.4*fat*(1.-fat));
+diffuseColor.rgb=hc;
+float tH=fat*(tOct(q/2.2,.16)+tOct(q/.9,.04))+(1.-fat)*(tOct(vTP*260.,.05)+tOct(vTP*900.,.02)); float tC=.8;`;
 // Eyes: the Écorché cornea carries a flat disc coordinate (eyeuv.xy, 0 at its centre, 1 at its rim; eyeuv.z = 1 cornea,
 // 2 sclera); the iris (brown, with radial fibres), the pupil and the dark limbal ring are drawn per pixel, so they stay sharp.
 const EYE = `
@@ -46,24 +63,24 @@ if(vEye.z>.5){ tH=0.;
   c=mix(c,vec3(.025,.014,.008),smoothstep(.8,.9,r));
   diffuseColor.rgb=mix(c,diffuseColor.rgb,smoothstep(.93,1.,r)); } }`;
 function tissue(mat, kind) {
-  const m = kind === 'muscle', b = kind === 'bone';
+  const m = kind === 'muscle', b = kind === 'bone', ht = kind === 'heart';
   mat.onBeforeCompile = (sh) => {
     sh.vertexShader = sh.vertexShader
-      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nattribute vec3 fib; attribute float tis; varying float vTis;' : ''}${b ? '\nattribute vec3 eyeuv; varying vec3 vEye;' : ''}`)
+      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nattribute vec3 fib; attribute float tis; varying float vTis;' : ''}${b ? '\nattribute vec3 eyeuv; varying vec3 vEye;' : ''}${ht ? '\nattribute float _fat; varying float vFat;' : ''}`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>\n${m
         ? 'vec3 fa=normalize(fib+vec3(1e-6));vec3 fu=normalize(cross(fa,abs(fa.y)<.95?vec3(0.,1.,0.):vec3(1.,0.,0.)));vec3 fv=cross(fa,fu);vTP=vec3(dot(position,fu),dot(position,fv),dot(position,fa));vTis=tis;'
-        : `vTP=position;${b ? 'vEye=eyeuv;' : ''}`}`);
+        : `vTP=position;${b ? 'vEye=eyeuv;' : ''}${ht ? 'vFat=_fat;' : ''}`}`);
     sh.fragmentShader = sh.fragmentShader
-      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nvarying float vTis;' : ''}${b ? '\nvarying vec3 vEye;' : ''}\n${NOISE}`)
+      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nvarying float vTis;' : ''}${b ? '\nvarying vec3 vEye;' : ''}${ht ? '\nvarying float vFat;' : ''}\n${NOISE}`)
       .replace('#include <color_fragment>', `#include <color_fragment>\n${HEIGHT[kind]}\ndiffuseColor.rgb*=clamp(1.+tH*tC,.6,1.4);${b ? EYE : ''}`)
-      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>${m ? '\nroughnessFactor=mix(roughnessFactor,.3,vTis);' : ''}${b ? '\nif(vEye.z>.5) roughnessFactor=vEye.z<1.5?.06:.2;' : ''}`)
+      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>${m ? '\nroughnessFactor=mix(roughnessFactor,.3,vTis);' : ''}${b ? '\nif(vEye.z>.5) roughnessFactor=vEye.z<1.5?.06:.2;' : ''}${ht ? '\nroughnessFactor=mix(roughnessFactor,.3,fat);' : ''}`)
       .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
 {vec3 dpx=dFdx(-vViewPosition)*1000.,dpy=dFdy(-vViewPosition)*1000.;vec2 dH=vec2(dFdx(tH),dFdy(tH));
  vec3 R1=cross(dpy,normal),R2=cross(normal,dpx);float det=dot(dpx,R1)*faceDirection;
  if(abs(det)>1e-9) normal=normalize(abs(det)*normal-sign(det)*(dH.x*R1+dH.y*R2));}`);
     if (b) sh.fragmentShader = sh.fragmentShader.replace('#include <lights_physical_fragment>', '#include <lights_physical_fragment>\n#ifdef USE_CLEARCOAT\nif(vEye.z>.5){material.clearcoat=1.;material.clearcoatRoughness=.04;}\n#endif');
   };
-  mat.customProgramCacheKey = () => `tissue-${kind}-2`;
+  mat.customProgramCacheKey = () => `tissue-${kind}-3`;
   return mat;
 }
 const hash1 = (s) => { let x = 2166136261; for (let i = 0; i < s.length; i++) x = Math.imul(x ^ s.charCodeAt(i), 16777619); return ((x >>> 0) / 4294967295) * 2 - 1; };
@@ -232,6 +249,7 @@ export async function atlas({ el, setTitle }) {
     const P = new Float32Array(nv * 3), N = new Float32Array(nv * 3), K = new Float32Array(nv * 3), I = new Uint32Array(ni);
     const musc = kind === 'muscle' || kind === 'deep';
     const T = musc ? new Float32Array(nv) : null, F = musc ? new Float32Array(nv * 3) : null, E = kind === 'bone' ? new Float32Array(nv * 3) : null;
+    const FT = list.some(({ mesh }) => mesh.geometry.attributes._fat) ? new Float32Array(nv) : null;
     const parts = []; let vo = 0, io = 0;
     for (const { mesh, name } of list) {
       mesh.updateWorldMatrix(true, false); nm3.getNormalMatrix(mesh.matrixWorld);
@@ -281,6 +299,7 @@ export async function atlas({ el, setTitle }) {
         for (let it = 0; it < 24; it++) { const nx = xx * ax + xy * ay + xz * az, ny = xy * ax + yy * ay + yz * az, nz = xz * ax + yz * ay + zz * az; const l = Math.hypot(nx, ny, nz) || 1; ax = nx / l; ay = ny / l; az = nz / l; }
         for (let i = 0; i < cnt; i++) { const o = (vo + i) * 3; F[o] = ax; F[o + 1] = ay; F[o + 2] = az; }
       }
+      if (FT && g.attributes._fat) { const fa = g.attributes._fat; for (let i = 0; i < p.count; i++) FT[vo + i] = fa.getX(i); }
       const start = io;
       if (g.index) { const ix = g.index; for (let k = 0; k < ix.count; k++) I[io++] = ix.getX(k) + vo; } else for (let k = 0; k < p.count; k++) I[io++] = k + vo;
       parts.push({ name, uz: uzName(name), start, count: io - start });
@@ -289,6 +308,7 @@ export async function atlas({ el, setTitle }) {
     const geo = new THREE.BufferGeometry();
     geo.setAttribute('position', new THREE.BufferAttribute(P, 3)); geo.setAttribute('normal', new THREE.BufferAttribute(N, 3)); geo.setAttribute('color', new THREE.BufferAttribute(K, 3));
     if (E) geo.setAttribute('eyeuv', new THREE.BufferAttribute(E, 3));
+    if (FT) geo.setAttribute('_fat', new THREE.BufferAttribute(FT, 1));
     if (T) { geo.setAttribute('tis', new THREE.BufferAttribute(T, 1)); geo.setAttribute('fib', new THREE.BufferAttribute(F, 3)); }
     geo.setIndex(new THREE.BufferAttribute(I, 1)); geo.userData.full = I; geo.computeBoundingSphere(); geo.computeBoundingBox();
     return { geo, parts };
@@ -329,8 +349,8 @@ export async function atlas({ el, setTitle }) {
         list = []; g.scene.traverse((o) => { if (o.isMesh) { const u = o.userData.name ? o.userData : o.parent?.userData || {}; list.push({ mesh: o, name: u.name || o.name }); } });
         colorOf = (n) => colorFor(S.id, n);
         kind = S.mat === 'bone' ? 'bone' : S.mat === 'muscle' ? 'muscle' : null;
-        const base = S.id === 'integumentary' ? mats.skin : S.mat === 'bone' ? mats.bone : S.mat === 'muscle' ? mats.muscle : mats.organ;
-        mat = S.outer && S.id !== 'integumentary' ? tissue(base.clone(), kind || 'organ') : base;
+        const base = S.id === 'integumentary' ? mats.skin : S.mat === 'bone' ? mats.bone : S.mat === 'muscle' ? mats.muscle : S.mat === 'heart' ? (mats.heart ||= tissue(mats.organ.clone(), 'heart')) : mats.organ;
+        mat = S.outer && S.id !== 'integumentary' ? tissue(base.clone(), kind || (S.mat === 'heart' ? 'heart' : 'organ')) : base;
         if (mat !== base) outerMats.push(mat);
       }
       const { geo, parts } = merge(list, colorOf, kind);
@@ -379,7 +399,7 @@ export async function atlas({ el, setTitle }) {
     loading.classList.add('done');
     xray.value = id === 'cord' ? 30 : 100; xray.dispatchEvent(new Event('input')); // the CSF sleeve hides the cord itself
     for (const S of sys.values()) if (S.mesh) S.mesh.visible = vis(S);
-    fitHome(); setView(HOME.dir, HOME.t, HOME.d, false); need();
+    fitHome(); setView(HOME.dir, HOME.t, HOME.d, false); buildTools(); need();
   }
   function fitHome() {
     if (cur === 'body') { HOME.t.copy(BODY_HOME.t); HOME.d = BODY_HOME.d; }
@@ -388,12 +408,141 @@ export async function atlas({ el, setTitle }) {
       if (b.isEmpty()) return;
       const sz = b.getSize(new THREE.Vector3()); b.getCenter(HOME.t);
       const tan = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-      HOME.d = (Math.max(sz.y, sz.x / camera.aspect) / (2 * tan) + sz.z / 2) * (phoneQ.matches ? 1.3 : 1.38);
+      HOME.d = (Math.max(sz.y, sz.x / camera.aspect) / (2 * tan) + sz.z / 2) * (phoneQ.matches ? 1.3 : 1.38) * (SPEC_UI[cur]?.labels ? (phoneQ.matches ? 1.6 : 1.0) : 1);
       HOME.t.y += sz.y * (phoneQ.matches ? 0.02 : 0.07); // keep it clear of the view and specimen bars on top
     }
     controls.minDistance = HOME.d * 0.04; controls.maxDistance = HOME.d * 2.4;
     ao.updateGtaoMaterial({ radius: 0.045 * (HOME.d / BODY_HOME.d) });
   }
+
+  // ---------- organ tools: preset views, labels with leader lines, the beating heart ----------
+  // Each organ specimen may give views (which of its layers show, and how see-through the outer one is), main labels
+  // (part name -> short Uzbek label; only the ones facing the camera and not hidden behind something are drawn) and a beat.
+  const SPEC_UI = {
+    heart: {
+      views: [
+        ['Taşqi', { on: ['h-wall', 'h-cora', 'h-corv', 'h-great'], off: ['h-valve'], xray: 100, dir: [0, 0.08, 1] }],
+        ['Qon bilan ta’minlaş', { on: ['h-wall', 'h-cora', 'h-corv'], off: ['h-valve', 'h-great'], xray: 30 }],
+        ['Qopqoqlar', { on: ['h-valve', 'h-cora'], off: ['h-wall', 'h-corv', 'h-great'], xray: 100, dir: [-0.25, 1, 0.55], zoom: 0.72 }],
+      ],
+      labels: [
+        ['Arch of aorta', 'Aorta yoyi'], ['Ascending aorta', 'Kötariluvçi aorta'], ['Superior vena cava', 'Yuqori kovak vena'], ['Inferior vena cava', 'Pastki kovak vena'],
+        ['Pulmonary trunk', 'Öpka poyasi'], ['Trunk of left pulmonary artery', 'Çap öpka arteriyasi'], ['Trunk of right pulmonary artery', 'Öng öpka arteriyasi'],
+        ['Trunk of left superior pulmonary vein', 'Öpka venalari'], ['Wall of right atrium', 'Öng bölmaça'], ['Wall of left atrium', 'Çap bölmaça'], ['Wall of ventricle', 'Qorinçalar'],
+        ['Trunk of right coronary artery', 'Öng toj arteriya'], ['Trunk of anterior interventricular branch of left coronary artery', 'Oldingi qorinçalararo arteriya'],
+        ['Trunk of circumflex branch of left coronary artery', 'Aylanma arteriya'], ['Great cardiac vein', 'Katta yurak venasi'], ['Coronary sinus', 'Toj sinus'],
+        ['Middle cardiac vein', 'Örta yurak venasi'], ['Posterior interventricular branch of right coronary artery', 'Orqa qorinçalararo arteriya'],
+        ['Anterior leaflet of mitral valve', 'Mitral qopqoq'], ['Anterior leaflet of tricuspid valve', 'Uç tavaqali qopqoq'], ['Anterior cusp of aortic valve', 'Aortal qopqoq'],
+        ['Posterior cusp of pulmonary valve', 'Öpka poyasi qopqoği'],
+      ],
+      beat: true,
+    },
+  };
+  const tools = h('div', { class: 'atl-tools', hidden: true });
+  specBar.after(tools);
+  const SVGNS = 'http://www.w3.org/2000/svg';
+  const lblSvg = document.createElementNS(SVGNS, 'svg'); lblSvg.setAttribute('class', 'atl-lsvg');
+  const lblLayer = h('div', { class: 'atl-labels', hidden: true }); lblLayer.append(lblSvg);
+  stage.after(lblLayer);
+  let labelsOn = true, beating = false, anchors = [], pickT = 0;
+  function buildTools() {
+    const U = SPEC_UI[cur]; beat(false);
+    if (!U) { tools.hidden = true; lblLayer.hidden = true; anchors = []; return; }
+    const vbs = (U.views || []).map(([t, v], i) => h('button', { type: 'button', 'aria-pressed': String(i === 0), onclick: (e) => { vbs.forEach((b) => b.setAttribute('aria-pressed', String(b === e.currentTarget))); applyPreset(v); } }, t));
+    const lb = h('button', { type: 'button', class: 'tg', 'aria-pressed': String(labelsOn), onclick: () => { labelsOn = !labelsOn; lb.setAttribute('aria-pressed', String(labelsOn)); schedulePick(0); } }, icon('type', 'sm'), 'Yozuvlar');
+    const bb = U.beat ? h('button', { type: 'button', class: 'tg', 'aria-pressed': 'false', onclick: () => { beat(!beating); bb.setAttribute('aria-pressed', String(beating)); } }, icon('heart', 'sm'), 'Uriş') : null;
+    mount(tools, vbs.length ? h('div', { class: 'atl-tseg' }, ...vbs) : null, lb, bb);
+    tools.hidden = false; schedulePick(0);
+  }
+  async function applyPreset(v) {
+    select(null);
+    await Promise.all([...(v.on || []).map((id) => sys.get(id) && setOn(sys.get(id), true)), ...(v.off || []).map((id) => sys.get(id) && setOn(sys.get(id), false))]);
+    xray.value = v.xray ?? 100; xray.dispatchEvent(new Event('input'));
+    if (v.zoom) { const b = new THREE.Box3(); for (const x of sys.values()) if (x.mesh && x.mesh.visible) b.union(x.mesh.geometry.boundingBox); setView(new THREE.Vector3(...v.dir), b.getCenter(new THREE.Vector3()), HOME.d * v.zoom); }
+    else if (v.dir) setView(new THREE.Vector3(...v.dir)); else schedulePick(0);
+  }
+  // heartbeat: "lub" (ventricles) then a smaller "dub", about 70 beats a minute; the heart shrinks a little about its centre
+  const beatC = new THREE.Vector3();
+  function beat(on) {
+    beating = on && cur === 'heart';
+    if (beating) { const b = new THREE.Box3(); for (const S of sys.values()) if (S.mesh && S.spec === cur) b.union(S.mesh.geometry.boundingBox); b.getCenter(beatC); }
+    else for (const S of sys.values()) if (S.mesh && S.mesh.scale.x !== 1) { S.mesh.scale.setScalar(1); S.mesh.position.set(0, 0, 0); }
+    if (!beating && hiMesh) { hiMesh.scale.setScalar(1); hiMesh.position.set(0, 0, 0); }
+    need();
+  }
+  function beatStep(now) {
+    const ph = (now / 860) % 1;
+    const p = Math.exp(-(((ph - 0.08) / 0.055) ** 2)) + 0.45 * Math.exp(-(((ph - 0.31) / 0.05) ** 2));
+    const k = 1 - 0.032 * p;
+    for (const S of sys.values()) if (S.mesh && S.spec === cur) { S.mesh.scale.setScalar(k); S.mesh.position.copy(beatC).multiplyScalar(1 - k); }
+    if (hiMesh) { hiMesh.scale.setScalar(k); hiMesh.position.copy(beatC).multiplyScalar(1 - k); }
+  }
+  function schedulePick(ms = 160) { clearTimeout(pickT); pickT = setTimeout(pickAnchors, ms); }
+  // choose, for each label, a point of its part that faces the camera and that a ray from the camera reaches first
+  const lray = new THREE.Raycaster(); const lv = new THREE.Vector3(); const ln = new THREE.Vector3(); const lc = new THREE.Vector3();
+  function pickAnchors() {
+    const U = SPEC_UI[cur];
+    if (!U || !U.labels || !labelsOn) { lblLayer.hidden = true; anchors = []; return; }
+    const meshes = [...sys.values()].filter((x) => x.mesh && x.mesh.visible && !(x.outer && xray.value < 35)).map((x) => x.mesh);
+    const cam = camera.position; const out = [];
+    for (const [name, text] of U.labels) {
+      let S = null, part = null;
+      for (const x of sys.values()) if (x.spec === cur && x.mesh && x.mesh.visible) { const p = x.parts.find((q) => q.name === name); if (p && !x.hidden.has(p)) { S = x; part = p; break; } }
+      if (!part) continue;
+      const g = S.mesh.geometry, P = g.attributes.position, N = g.attributes.normal, I = g.userData.full;
+      const b = partBox(S, part); const ctr = b.getCenter(lc); const rad = Math.max(1e-3, b.getSize(lv).length() / 2);
+      const step = Math.max(3, Math.floor(part.count / 160 / 3) * 3); const cand = [];
+      for (let k = part.start; k < part.start + part.count; k += step) {
+        const vi = I[k]; lv.fromBufferAttribute(P, vi); ln.fromBufferAttribute(N, vi);
+        const to = cam.clone().sub(lv).normalize(); const f = ln.dot(to); if (f < 0.35) continue;
+        cand.push([f - 0.6 * lv.distanceTo(ctr) / rad, vi]);
+      }
+      cand.sort((a, c) => c[0] - a[0]);
+      for (const [, vi] of cand.slice(0, 3)) {
+        const pw = new THREE.Vector3().fromBufferAttribute(P, vi); const d = pw.distanceTo(cam);
+        lray.set(cam, pw.clone().sub(cam).normalize()); lray.far = d + 0.01;
+        const hit = lray.intersectObjects(meshes, false)[0];
+        if (hit && (hit.distance > d - 0.0025 || (hit.object === S.mesh && findPart(S, hit.faceIndex) === part))) { out.push({ S, part, vi, text }); break; }
+      }
+    }
+    anchors = out; lblLayer.hidden = !out.length; need();
+  }
+  const sp = new THREE.Vector3();
+  function placeLabels() {
+    if (lblLayer.hidden || !anchors.length) return;
+    const w = stage.clientWidth, hh = stage.clientHeight; const phone = phoneQ.matches;
+    const pts = anchors.map((a) => { sp.fromBufferAttribute(a.S.mesh.geometry.attributes.position, a.vi); a.S.mesh.localToWorld(sp).project(camera); return { a, x: (sp.x + 1) / 2 * w, y: (1 - sp.y) / 2 * hh }; });
+    // the columns stand just outside the model's on-screen outline (its box corners, projected)
+    let minX = Infinity, maxX = -Infinity;
+    for (const S of sys.values()) if (S.mesh && S.mesh.visible) { const bb = S.mesh.geometry.boundingBox;
+      for (let c = 0; c < 8; c++) { sp.set(c & 1 ? bb.max.x : bb.min.x, c & 2 ? bb.max.y : bb.min.y, c & 4 ? bb.max.z : bb.min.z); S.mesh.localToWorld(sp).project(camera); const x = (sp.x + 1) / 2 * w; minX = Math.min(minX, x); maxX = Math.max(maxX, x); } }
+    const mid = (minX + maxX) / 2; const gap = 28, lh = phone ? 30 : 26;
+    const cols = { l: pts.filter((p) => p.x < mid).sort((a, b) => a.y - b.y), r: pts.filter((p) => p.x >= mid).sort((a, b) => a.y - b.y) };
+    const max = phone ? 4 : 9; let html = ''; const nodes = [];
+    for (const side of ['l', 'r']) {
+      let list = cols[side]; if (list.length > max) list = list.filter((_, i) => i % Math.ceil(list.length / max) === 0);
+      let y = phone ? 132 : 64;
+      // desktop: the column hugs the model; phone: it hugs the screen edge and the text wraps onto two lines
+      const X = phone ? (side === 'l' ? 6 : w - 6) : side === 'l' ? Math.max(16, minX - gap) : Math.min(w - 16, maxX + gap);
+      for (const p of list) {
+        y = Math.max(y, p.y); const ly = Math.min(y, hh - (phone ? 80 : 24)); y = ly + lh;
+        nodes.push({ p, side, X, ly });
+      }
+    }
+    for (const el of [...lblLayer.querySelectorAll('.atl-lbl')]) el.remove();
+    for (const n of nodes) {
+      const { p, side, X, ly } = n;
+      n.b = h('button', { type: 'button', class: `atl-lbl ${side}`, style: `top:${ly}px;${side === 'l' ? `right:${w - X}px` : `left:${X}px`}`, onclick: () => select({ S: p.a.S, part: p.a.part }) }, p.a.text);
+      if (phone) n.b.style.cssText = `top:${ly}px;${side === 'l' ? `left:${X}px` : `right:${w - X}px`}`;
+      lblLayer.append(n.b);
+    }
+    for (const { p, side, X, ly, b } of nodes) {
+      const x1 = phone ? (side === 'l' ? X + b.offsetWidth + 3 : X - b.offsetWidth - 3) : X + (side === 'l' ? 6 : -6);
+      html += `<line x1="${x1}" y1="${ly}" x2="${p.x}" y2="${p.y}"/><circle cx="${p.x}" cy="${p.y}" r="3.2"/>`;
+    }
+    lblSvg.setAttribute('viewBox', `0 0 ${w} ${hh}`); lblSvg.innerHTML = html;
+  }
+  controls.addEventListener('end', () => schedulePick());
 
   // ---------- views ----------
   const VIEWS = [['Old', [0, 0.08, 1]], ['Orqa', [0, 0.08, -1]], ['Çap', [1, 0.05, 0]], ['Öng', [-1, 0.05, 0]]];
@@ -470,7 +619,7 @@ export async function atlas({ el, setTitle }) {
 
   // ---------- search ----------
   let index = null;
-  async function loadIndex() { if (!index) index = Promise.all([`${A}index.json`, `${A}nsa/index.json`].map((u) => fetch(u).then((r) => (r.ok ? r.json() : [])).catch(() => []))).then((ls) => ls.flat().map(([n, s]) => ({ n, s, uz: uzName(n) }))); return index; }
+  async function loadIndex() { if (!index) index = Promise.all([`${A}index.json`, `${A}nsa/index.json`, `${A}organs/index.json`].map((u) => fetch(u).then((r) => (r.ok ? r.json() : [])).catch(() => []))).then((ls) => ls.flat().map(([n, s]) => ({ n, s, uz: uzName(n) }))); return index; }
   const norm = (s) => s.toLowerCase().replace(/[’'`ʻ]/g, '').replace(/ş/g, 'sh').replace(/ç/g, 'ch').replace(/ö/g, 'o').replace(/ğ/g, 'g');
   let st = 0;
   searchIn.addEventListener('input', () => { clearTimeout(st); st = setTimeout(runSearch, 120); });
@@ -508,14 +657,15 @@ export async function atlas({ el, setTitle }) {
     if (fly) {
       const t = Math.min(1, (now - fly.t0) / 650); const e = 1 - (1 - t) ** 3;
       controls.target.lerpVectors(fly.a.t, fly.b.t, e); camera.position.lerpVectors(fly.a.p, fly.b.p, e);
-      if (t >= 1) fly = null;
+      if (t >= 1) { fly = null; schedulePick(60); }
       need();
     }
     if (controls.update()) need();
+    if (beating) { beatStep(now); need(); }
     if (dirty > 0) {
       // weak GPUs: if frames keep coming slower than ~22 fps while moving, drop AO, then the supersampling
       if (last && now - last < 250) { slow = slow * 0.9 + (now - last > 45 ? 0.1 : 0); if (slow > 0.88 && quality > 0) degrade(); }
-      last = now; dirty--; composer.render();
+      last = now; dirty--; composer.render(); placeLabels();
     } else last = 0;
     if (alive) requestAnimationFrame(frame);
   }
