@@ -2,7 +2,7 @@
 // Every system is merged into one mesh (a few draw calls even on phones); parts are index ranges inside it, so a part can be
 // picked, highlighted, hidden or isolated without thousands of objects.
 import { h, icon, mount, toast } from '../ui.js';
-import { uzName, SYSTEMS } from '../atlas-names.js';
+import { uzName, SYSTEMS, SPECS } from '../atlas-names.js';
 import { partInfo } from '../atlas-info.js';
 import { navigate } from '../main.js';
 
@@ -87,6 +87,22 @@ const C = {
   sensory: [[/sclera/i, 0xf7f4ee], [/cornea|lens|chamber|vitreous/i, 0xd6ecfa], [/iris/i, 0x4f82c0], [/choroid|retina/i, 0xa63a2c], [/ear|cochlea|ossicle|malleus|incus|stapes/i, 0xeed7b8], [/./, 0xe9bca4]],
   connective: [[/./, 0xeee7da]],
   integumentary: [[/hair|eyebrow/i, 0x33241c], [/lip/i, 0xc9736a], [/./, 0xe8b496]],
+  // fresh brain: pink-tan grey matter, cream white matter, darker deep grey nuclei, CSF blue
+  'b-cortex': [[/./, 0xd8c0b6]], 'b-white': [[/./, 0xf3e9dd]], 'b-vent': [[/./, 0x62a9e6]], 'b-stem': [[/./, 0xe8d2c3]], 'b-nerve': [[/./, 0xf3e6bf]],
+  'b-deep': [[/substantia nigra/i, 0x4a3430], [/red nucleus/i, 0xb0564b], [/pineal/i, 0xcfa58c], [/hypophysis|infundibulum/i, 0xdb8f80], [/hippocamp|amygdala/i, 0xdcb2a5],
+    [/thalam|pulvinar|geniculate/i, 0xd5aa9c], [/mammillary/i, 0xe0b9aa], [/./, 0xc7978b]],
+  'b-cereb': [[/white matter/i, 0xf1e5d8], [/dentate|fage/i, 0xbf8c80], [/./, 0xd3a495]],
+  'b-veins': [[/./, 0x2f57b8]],
+  'b-tracts': [[/callosum|commissure/i, 0xd9534f], [/fornix/i, 0xe3a23c], [/cerebellar|peduncle/i, 0x9b6bd3], [/nerve/i, 0xf5cf4f],
+    [/fasciculus|cingulum|aslant|capsule/i, 0x4caf6a], [/./, 0x4d7fd6]],
+  'b-head': [[/eyeball/i, 0xf4f0ea], [/tongue|uvula/i, 0xcc5a55], [/./, 0xb8392f]],
+  's-bone': [[/./, 0xe9e1d0]], 's-suture': [[/./, 0x9c7a55]],
+  'n-bone': [[/cartilage/i, 0xe9ecea], [/./, 0xe9e1d0]], 'n-vessel': [[/vein|vena cava/i, 0x2452b8], [/./, 0xcf231d]], 'n-muscle': [[/./, 0xb8392f]],
+  'n-gland': [[/thyroid/i, 0xb2352f], [/./, 0xe9b07c]],
+  'e-bone': [[/canal wall/i, 0xe6c9b4], [/./, 0xe9e1d0]], 'e-inner': [[/stapes|incus|malleus/i, 0xeadcc2], [/membrane/i, 0xe9b8a6], [/./, 0x7cc4ec]],
+  'e-nerve': [[/./, 0xf5cf4f]], 'e-vessel': [[/sinus/i, 0x2f57b8], [/./, 0xcf231d]],
+  'c-other': [[/rootlet/i, 0xf5d36a], [/./, 0x9fd0f0]], 'c-grey': [[/./, 0xc99f95]],
+  'c-tract': [[/corticospinal/i, 0x4d7fd6], [/gracilis|cuneatus/i, 0x4caf6a], [/lemniscus|spinothalamic/i, 0xe3a23c], [/spinocerebellar|olivary/i, 0x9b6bd3], [/./, 0x56b6c2]],
 };
 const colorFor = (sys, name) => (C[sys] || [[/./, 0xcccccc]]).find(([re]) => re.test(name))[1];
 
@@ -108,7 +124,7 @@ export async function atlas({ el, setTitle }) {
     h('div', { class: 'atl-more' },
       h('div', { class: 'atl-h' }, h('span', {}, 'Tizimlar'), h('button', { type: 'button', class: 'atl-shut', 'aria-label': 'Yopiş', onclick: () => sheet(false) }, icon('x', 'sm'))), sysList,
       h('label', { class: 'atl-xray' }, h('span', {}, icon('eye', 'sm'), 'Taşqi qatlam'), xray),
-      h('p', { class: 'atl-credit' }, 'Modellar: BodyParts3D © DBCLS (CC BY 4.0), Écorché va Z-Anatomy (CC BY-SA 4.0). Faqat ta’lim uçun.')));
+      h('p', { class: 'atl-credit' }, 'Modellar: BodyParts3D © DBCLS (CC BY 4.0), Écorché va Z-Anatomy (CC BY-SA 4.0); miya va bosh: SPL/PNL atlaslari (3D Slicer litsenziyasi), HCP-1065 traktlar (CC BY-SA 4.0), VENAT venalar (CC BY 4.0), OpenEar (CC BY 4.0), PAM50 orqa miya (MIT). Faqat ta’lim uçun.')));
   const wrap = h('div', { class: 'atl-wrap' }, h('div', { class: 'atl-view' }, stage, loading, viewBar, info), side);
   mount(el, h('div', { class: 'atl' },
     h('div', { class: 'atl-head' }, h('h1', {}, '3D Anatomiya'), h('span', {}, 'Butun inson tanasi: suyaklar, muşaklar, a’zolar, qon tomirlar va nervlar')), wrap));
@@ -193,11 +209,13 @@ export async function atlas({ el, setTitle }) {
     skin: new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.5, sheen: 0.4, sheenColor: new THREE.Color(0xffc4b0), transparent: true, opacity: 0.35, depthWrite: false }),
   };
   mats.muscleSup = tissue(mats.muscle.clone(), 'muscle');
+  const outerMats = [mats.muscleSup];
   // the selected part glows through whatever covers it (depth test off), drawn last
   const hiMat = new THREE.MeshStandardMaterial({ color: 0x5aa9ff, emissive: 0x0b66d0, emissiveIntensity: 0.6, roughness: 0.4, transparent: true, opacity: 0.78, depthTest: false, depthWrite: false });
 
   // ---------- systems ----------
   const sys = new Map(SYSTEMS.map((s) => [s.id, { ...s, mesh: null, parts: [], hidden: new Set(), loading: null }]));
+  let cur = 'body'; const vis = (x) => !!x.on && x.spec === cur;
   const gltf = new GLTFLoader().setMeshoptDecoder(MeshoptDecoder);
   const loadGlb = (url, onProgress) => new Promise((res, rej) => gltf.load(url, res, onProgress, rej));
   const tmp = new THREE.Vector3(); const nm3 = new THREE.Matrix3(); const col = new THREE.Color();
@@ -309,7 +327,11 @@ export async function atlas({ el, setTitle }) {
       } else {
         const g = await loadGlb(`${A}${S.file}.glb`, onp);
         list = []; g.scene.traverse((o) => { if (o.isMesh) { const u = o.userData.name ? o.userData : o.parent?.userData || {}; list.push({ mesh: o, name: u.name || o.name }); } });
-        colorOf = (n) => colorFor(S.id, n); mat = S.id === 'integumentary' ? mats.skin : mats.organ;
+        colorOf = (n) => colorFor(S.id, n);
+        kind = S.mat === 'bone' ? 'bone' : S.mat === 'muscle' ? 'muscle' : null;
+        const base = S.id === 'integumentary' ? mats.skin : S.mat === 'bone' ? mats.bone : S.mat === 'muscle' ? mats.muscle : mats.organ;
+        mat = S.outer && S.id !== 'integumentary' ? tissue(base.clone(), kind || 'organ') : base;
+        if (mat !== base) outerMats.push(mat);
       }
       const { geo, parts } = merge(list, colorOf, kind);
       S.mesh = new THREE.Mesh(geo, mat); S.mesh.userData.sys = S; S.parts = parts; S.mesh.visible = false; scene.add(S.mesh); need();
@@ -324,19 +346,54 @@ export async function atlas({ el, setTitle }) {
   async function setOn(S, on) {
     S.on = on; paintChip(S);
     if (on && !S.mesh) { S.busy = true; paintChip(S); try { await ensure(S); } catch (e) { S.on = false; toast('Model yuklanmadi. Internetni tekşiring.'); } S.busy = false; paintChip(S); }
-    if (S.mesh) S.mesh.visible = S.on;
+    if (S.mesh) S.mesh.visible = vis(S);
     need();
     if (sel && sel.S === S && !on) select(null);
   }
   for (const S of sys.values()) {
     const b = h('button', { type: 'button', class: `atl-chip c-${S.id}`, 'aria-pressed': String(!!S.on), onclick: () => setOn(S, !S.on) }, h('i', {}), h('span', {}, S.label));
-    chips.set(S.id, b); sysList.append(b);
+    chips.set(S.id, b); sysList.append(b); b.hidden = S.spec !== cur;
   }
   xray.addEventListener('input', () => {
     const v = xray.value / 100;
-    for (const m of [mats.muscleSup]) { m.transparent = v < 1; m.opacity = Math.max(0.06, v); m.depthWrite = v >= 1; m.needsUpdate = true; }
+    for (const m of outerMats) { m.transparent = v < 1; m.opacity = Math.max(0.06, v); m.depthWrite = v >= 1; m.needsUpdate = true; }
     mats.skin.opacity = 0.35 * Math.max(0.15, v); mats.skin.needsUpdate = true; need();
   });
+
+  // ---------- specimens (whole body, brain, skull, head & neck, temporal bone, spinal cord) ----------
+  const BODY_HOME = { t: HOME.t.clone(), d: HOME.d };
+  const specBar = h('div', { class: 'atl-specs', role: 'tablist', 'aria-label': 'Körinişlar' });
+  const specBtns = SPECS.map((sp) => h('button', { type: 'button', role: 'tab', 'aria-selected': String(sp.id === cur), onclick: () => switchSpec(sp.id) }, sp.label));
+  specBar.append(...specBtns); viewBar.after(specBar);
+  let switching = null;
+  async function switchSpec(id) {
+    if (id === cur) return;
+    cur = id; select(null); isolated = null;
+    specBtns.forEach((b, i) => b.setAttribute('aria-selected', String(SPECS[i].id === id)));
+    for (const S of sys.values()) { chips.get(S.id).hidden = S.spec !== id; if (S.hidden.size) { S.hidden.clear(); if (S.mesh) rebuildIndex(S); } if (S.mesh) S.mesh.visible = false; }
+    showAllBtn();
+    const todo = [...sys.values()].filter((S) => vis(S) && !S.mesh);
+    if (todo.length) { loading.classList.remove('done'); loading.querySelector('b').textContent = `${SPECS.find((x) => x.id === id).label} yuklanmoqda…`; small.textContent = ''; }
+    const job = switching = Promise.all(todo.map((S) => ensure(S).catch(() => { S.on = false; paintChip(S); })));
+    await job; if (switching !== job || cur !== id) return;
+    loading.classList.add('done');
+    xray.value = id === 'cord' ? 30 : 100; xray.dispatchEvent(new Event('input')); // the CSF sleeve hides the cord itself
+    for (const S of sys.values()) if (S.mesh) S.mesh.visible = vis(S);
+    fitHome(); setView(HOME.dir, HOME.t, HOME.d, false); need();
+  }
+  function fitHome() {
+    if (cur === 'body') { HOME.t.copy(BODY_HOME.t); HOME.d = BODY_HOME.d; }
+    else {
+      const b = new THREE.Box3(); for (const S of sys.values()) if (S.mesh && S.spec === cur) { S.mesh.geometry.computeBoundingBox(); b.union(S.mesh.geometry.boundingBox); }
+      if (b.isEmpty()) return;
+      const sz = b.getSize(new THREE.Vector3()); b.getCenter(HOME.t);
+      const tan = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+      HOME.d = (Math.max(sz.y, sz.x / camera.aspect) / (2 * tan) + sz.z / 2) * (phoneQ.matches ? 1.3 : 1.38);
+      HOME.t.y += sz.y * (phoneQ.matches ? 0.02 : 0.07); // keep it clear of the view and specimen bars on top
+    }
+    controls.minDistance = HOME.d * 0.04; controls.maxDistance = HOME.d * 2.4;
+    ao.updateGtaoMaterial({ radius: 0.045 * (HOME.d / BODY_HOME.d) });
+  }
 
   // ---------- views ----------
   const VIEWS = [['Old', [0, 0.08, 1]], ['Orqa', [0, 0.08, -1]], ['Çap', [1, 0.05, 0]], ['Öng', [-1, 0.05, 0]]];
@@ -392,10 +449,10 @@ export async function atlas({ el, setTitle }) {
   viewBar.after(allBtn);
   function showAllBtn() { allBtn.hidden = ![...sys.values()].some((x) => x.hidden.size) && !isolated; }
   function showAll() {
-    for (const x of sys.values()) { if (x.hidden.size) { x.hidden.clear(); rebuildIndex(x); } if (x.mesh) x.mesh.visible = x.on; }
+    for (const x of sys.values()) { if (x.hidden.size) { x.hidden.clear(); rebuildIndex(x); } if (x.mesh) x.mesh.visible = vis(x); }
     isolated = null; showAllBtn(); need();
   }
-  function resetAll() { showAll(); select(null); setView(HOME.dir); }
+  function resetAll() { showAll(); select(null); fitHome(); setView(HOME.dir); }
 
   let down = null;
   renderer.domElement.addEventListener('pointerdown', (e) => { down = [e.clientX, e.clientY]; if (side.classList.contains('open')) sheet(false); results.hidden = true; });
@@ -413,7 +470,7 @@ export async function atlas({ el, setTitle }) {
 
   // ---------- search ----------
   let index = null;
-  async function loadIndex() { if (!index) index = fetch(`${A}index.json`).then((r) => r.json()).then((rows) => rows.map(([n, s]) => ({ n, s, uz: uzName(n) }))); return index; }
+  async function loadIndex() { if (!index) index = Promise.all([`${A}index.json`, `${A}nsa/index.json`].map((u) => fetch(u).then((r) => (r.ok ? r.json() : [])).catch(() => []))).then((ls) => ls.flat().map(([n, s]) => ({ n, s, uz: uzName(n) }))); return index; }
   const norm = (s) => s.toLowerCase().replace(/[’'`ʻ]/g, '').replace(/ş/g, 'sh').replace(/ç/g, 'ch').replace(/ö/g, 'o').replace(/ğ/g, 'g');
   let st = 0;
   searchIn.addEventListener('input', () => { clearTimeout(st); st = setTimeout(runSearch, 120); });
@@ -424,11 +481,12 @@ export async function atlas({ el, setTitle }) {
     const hits = rows.filter((r) => norm(r.n).includes(q) || (r.uz && norm(r.uz).includes(q))).slice(0, 30);
     results.hidden = false;
     mount(results, hits.length ? hits.map((r) => h('button', { type: 'button', onclick: () => pick(r) },
-      h('b', {}, r.uz || r.n), h('span', {}, `${r.uz ? `${r.n} · ` : ''}${sys.get(r.s)?.label || ''}`))) : h('p', {}, 'Hech narsa topilmadi'));
+      h('b', {}, r.uz || r.n), h('span', {}, `${r.uz ? `${r.n} · ` : ''}${sys.get(r.s)?.label || ''}${sys.get(r.s) && sys.get(r.s).spec !== 'body' ? ` · ${SPECS.find((x) => x.id === sys.get(r.s).spec).label}` : ''}`))) : h('p', {}, 'Hech narsa topilmadi'));
   }
   async function pick(r) {
     results.hidden = true; searchIn.value = r.uz || r.n;
     const S = sys.get(r.s); if (!S) return;
+    if (S.spec !== cur) await switchSpec(S.spec);
     if (!S.on) await setOn(S, true); else await ensure(S);
     const part = S.parts.find((p) => p.name === r.n); if (!part) return;
     if (S.hidden.has(part)) { S.hidden.delete(part); rebuildIndex(S); }
@@ -438,8 +496,8 @@ export async function atlas({ el, setTitle }) {
   // ---------- first load ----------
   const small = loading.querySelector('small');
   try {
-    for (const S of sys.values()) if (S.on) await ensure(S, (e) => { if (e.total) small.textContent = `${Math.round((e.loaded / e.total) * 100)}%`; });
-    for (const S of sys.values()) if (S.mesh) S.mesh.visible = !!S.on;
+    for (const S of sys.values()) if (vis(S)) await ensure(S, (e) => { if (e.total) small.textContent = `${Math.round((e.loaded / e.total) * 100)}%`; });
+    for (const S of sys.values()) if (S.mesh) S.mesh.visible = vis(S);
     need(); loading.classList.add('done');
   } catch (e) { loading.querySelector('b').textContent = 'Model yuklanmadi. Internetni tekşirib, sahifani yangilang.'; return; }
 

@@ -157,6 +157,7 @@ const W = { anterior: 'old', posterior: 'orqa', superior: 'yuqori', inferior: 'p
   first: 'I', second: 'II', third: 'III', fourth: 'IV', fifth: 'V', sixth: 'VI', seventh: 'VII', eighth: 'VIII', ninth: 'IX', tenth: 'X', eleventh: 'XI', twelfth: 'XII' };
 const NOUN = { artery: 'arteriyasi', arteries: 'arteriyalari', vein: 'venasi', veins: 'venalari', nerve: 'nervi', nerves: 'nervlari', trunk: 'stvoli', arch: 'ravoği', plexus: 'çigali', ganglion: 'tuguni',
   sinus: 'sinusi', gyrus: 'puştasi', sulcus: 'egati', nucleus: 'yadrosi', lobe: 'böligi', lobule: 'bölakçasi', network: 'töri', tributary: 'irmoği', branch: 'tarmoği', branches: 'tarmoqlari' };
+const BARE = { body: 'tana', fasciculus: 'tutam', colliculus: 'tepaça', suture: 'çok', tract: 'yöl', nucleus: 'yadro', radiation: 'nurlaniş', fibres: 'tolalar', peduncle: 'oyoqça', gyrus: 'puşta', sulcus: 'egat', lobule: 'bölakça', lobe: 'bölak', vein: 'vena', artery: 'arteriya', nerve: 'nerv', sinus: 'sinus', pole: 'qutb' };
 const words = (txt) => { const out = []; for (const w of txt.toLowerCase().split(/\s+/)) { if (!w) continue; const u = W[w]; if (u === undefined || u === '') return ''; out.push(u); } return out.join(' '); };
 function compose(low) {
   let m;
@@ -170,14 +171,23 @@ function compose(low) {
     const a = words(m[1]); const inner = D[m[3]] || compose(m[3]);
     if (a && inner) return `${inner}ning ${a} ${NOUN[m[2]]}`;
   }
+  // "isthmus|brachia|horn of <x>", "<x> hypothalamus", cerebellar lobules "I II-v" / "VIIA crusI-l1", vertebrae and ribs by number
+  if ((m = low.match(/^(isthmus|brachia|temporal horn|frontal horn|occipital horn) of (.+)$/))) { const inner = D[m[2]] || compose(m[2]); if (inner) return `${inner}ning ${{ isthmus: 'böğozi', brachia: 'dastasi', 'temporal horn': 'çakka şoxi', 'frontal horn': 'peşona şoxi', 'occipital horn': 'ensa şoxi' }[m[1]]}`; }
+  if ((m = low.match(/^(.+) hypothalamus$/)) && words(m[1])) return `gipotalamusning ${words(m[1])} qismi`;
+  if ((m = low.match(/^([ivx]+(?: [ivx]+)?[ab]?)(?: crus(i{1,2}))?-(v|m|l\d?)$/))) return `miyaça ${m[1].toUpperCase()}${m[2] ? ` crus ${m[2].toUpperCase()}` : ''} bölakçasi (${m[3] === 'v' ? 'qurtça' : m[3] === 'm' ? 'medial' : 'lateral'} qismi)`;
+  if ((m = low.match(/^(cervical|thoracic|lumbar)(\d+)$/))) return `${ROM[+m[2] - 1]} ${{ cervical: 'böyin', thoracic: 'kökrak', lumbar: 'bel' }[m[1]]} umurtqasi`;
+  if ((m = low.match(/^rib(\d+)$/))) return `${ROM[+m[1] - 1]} qovurğa`;
+  if ((m = low.match(/^(.+) muscle$/)) && (D[m[1]] || compose(m[1]))) return D[m[1]] || compose(m[1]);
   // "trunk|tributary|branch of <vessel>" and "artery|vein|nerve of <place>"
   if ((m = low.match(/^(trunk|tributary|branch|branches) of (.+)$/))) { const inner = D[m[2]] || compose(m[2]); if (inner) return `${inner}ning ${NOUN[m[1]]}`; }
   if ((m = low.match(/^(artery|vein|nerve) of (.+)$/))) { const inner = D[m[2]] || compose(m[2]) || words(m[2]); if (inner) return `${inner} ${NOUN[m[1]]}`; }
   // "<muscle> of hand|foot|wrist"
   if ((m = low.match(/^(.+) of (hand|foot|wrist|forearm|leg)$/)) && (D[m[1]] || compose(m[1]))) return `${D[m[1]] || compose(m[1])} (${{ hand: 'qöl', foot: 'oyoq', wrist: 'bilak', forearm: 'bilak', leg: 'boldir' }[m[2]]})`;
   // "<adjectives> artery|vein|nerve|…"
-  if ((m = low.match(/^(.+) (artery|arteries|vein|veins|nerve|nerves|trunk|arch|plexus|ganglion|sinus|gyrus|sulcus|nucleus|lobe|lobule|network|tributary)$/))) {
-    const a = words(m[1]); if (a) return `${a} ${NOUN[m[2]]}`;
+  if ((m = low.match(/^(.+) (artery|arteries|vein|veins|nerve|nerves|trunk|arch|plexus|ganglion|sinus|gyrus|sulcus|nucleus|lobe|lobule|network|tributary|suture|pole|body|tract|fasciculus|radiation|fibres|peduncle|chiasm|bone|colliculus)$/))) {
+    const a = words(m[1]);
+    // after an adjective (…simon, …li, sagittal, medial…) Uzbek takes the bare noun: "yoysimon tutam", not "yoysimon tutami"
+    if (a) return /(simon|li|sagittal|medial|lateral|ventral|dorsal|qizil|diagonal|segmentar|bazal|kollateral|umumiy|xususiy|markaziy|köndalang|uzun|kalta|katta|kiçik|qöşimça)$/.test(a) && BARE[m[2]] ? `${a} ${BARE[m[2]]}` : `${a} ${NOUN[m[2]]}`;
   }
   return '';
 }
@@ -186,9 +196,52 @@ const HP = { long: 'uzun', short: 'kalta', lateral: 'lateral', medial: 'medial',
   'humeroulnar': 'yelka-tirsak', 'inferior head of lateral': '', sternal: 'töş', 'superior head of lateral': '' };
 
 
+
+// head & brain specimens (SPL brain, skull, head & neck, temporal bone, spinal cord)
+Object.assign(D, Object.fromEntries(Object.entries({
+  'insula': 'orol', 'cuneus': 'pona', 'precuneus': 'pona oldi', 'visual cortex': 'körish pöstloği', 'limen insulae': 'orol bösağasi', 'ambiens gyrus': 'ambiens puştasi',
+  'caudate nucleus': 'dumli yadro', 'putamen': 'qobiq (putamen)', 'globus pallidus pars externa': 'oqiş şarning taşqi qismi', 'globus pallidus pars interna': 'oqiş şarning içki qismi',
+  'nucleus accumbens': 'accumbens yadrosi', 'claustrum': 'tösiq (klaustrum)', 'pulvinar': 'yostiqça (pulvinar)', 'amygdala': 'bodomsimon tana', 'hippocampus': 'gippokamp',
+  'substantia nigra': 'qora modda', 'pineal body': 'epifiz', 'adenohypophysis': 'adenogipofiz', 'neurohypophysis': 'neyrogipofiz', 'infundibulum of neurohypophysis': 'gipofiz voronkasi',
+  'white matter of cerebral hemisphere': 'katta miya yarim şarining oq moddasi', 'white matter of hemisphere of cerebellum': 'miyaça yarim şarining oq moddasi', 'corpus callosum': 'qadoqsimon tana',
+  'fornix of forebrain': 'gumbaz (forniks)', 'anterior commissure': 'old bitişma', 'mammillothalamic tract': 'sörğiç-talamus yöli', 'pellucid septum': 'tiniq tösiq',
+  'pons': 'köprik', 'medulla oblongata': 'uzunçoq miya', 'part of midbrain': 'örta miya', 'optic chiasm': 'körish nervlari kesişmasi', 'aqueduct': 'miya suv yöli (Silviy)',
+  'third ventricle': 'III qorinça', 'fourth ventricle': 'IV qorinça', 'lateral ventricle': 'lateral qorinça', 'dentate-nucleus': 'tişli yadro', 'fage nuclei': 'fastigial, globoz va emboliform yadrolar',
+  'eyeball': 'köz olmasi', 'uvula': 'tilça', 'medial rectus': 'köz olmasining medial töğri muşagi', 'lateral rectus': 'köz olmasining lateral töğri muşagi', 'superior rectus': 'köz olmasining yuqori töğri muşagi',
+  'inferior rectus': 'köz olmasining pastki töğri muşagi', 'superior oblique': 'köz olmasining yuqori qiya muşagi', 'inferior oblique': 'köz olmasining pastki qiya muşagi',
+  'tensor veli palatini': 'yumşoq tanglayni taranglovçi muşak', 'levator veli palatini': 'yumşoq tanglayni kötaruvçi muşak', 'palatoglossus': 'tanglay-til muşagi', 'palatopharyngeus': 'tanglay-halqum muşagi',
+  'middle constrictor': 'halqumning örta siquvçi muşagi', 'stylopharyngeus': 'bigizsimon-halqum muşagi', 'hyoglossus': 'til osti-til muşagi', 'longus colli': 'böyinning uzun muşagi', 'longus capitis': 'boşning uzun muşagi',
+  'anterior rectus capitis': 'boşning old töğri muşagi', 'superior oblique capitis': 'boşning yuqori qiya muşagi', 'inferior oblique capitis': 'boşning pastki qiya muşagi', 'lateral rectus capitis': 'boşning lateral töğri muşagi',
+  'skull': 'bosh suyagi', 'hyoid': 'til osti suyagi', 'atlas': 'I böyin umurtqasi (atlant)', 'axis': 'II böyin umurtqasi (öq umurtqa)', 'thyroid cartilage': 'qalqonsimon toğay', 'cricoid cartilage': 'üzuksimon toğay',
+  'common carotid': 'umumiy uyqu arteriyasi', 'internal carotid': 'içki uyqu arteriyasi', 'external carotid': 'taşqi uyqu arteriyasi', 'arch of aorta': 'aorta ravoği', 'superior vena cava': 'yuqori kovak vena',
+  'scalenius muscle': 'narvonsimon muşaklar', 'sternocleidomastoideus muscle': 'töş-ömrov-sörğiçsimon muşak', 'zygomatic muscle': 'yonoq muşagi', 'parotid gland': 'quloq oldi sölak bezi', 'thyroid gland': 'qalqonsimon bez',
+  'temporal bone and mastoid': 'çakka suyagi va sörğiçsimon ösimta', 'external auditory canal wall': 'taşqi eşitiş yöli devori', 'tympanic membrane': 'noğora parda', 'stapes': 'üzangi', 'incus': 'sandon', 'malleus': 'bolğaça',
+  'round window membrane': 'yumaloq darça pardasi', 'scala tympani': 'noğora narvoni', 'scala vestibuli, vestibule and semicircular canals': 'dahliz narvoni, dahliz va yarim aylana kanallar',
+  'cochleovestibular nerve': 'dahliz-çiğanoq nervi (VIII juft)', 'chorda tympani nerve': 'noğora torı', 'intratemporal facial nerve': 'yuz nervining çakka suyagi içidagi qismi (VII juft)',
+  'petrous internal carotid artery': 'içki uyqu arteriyasining toşsimon qismi', 'sigmoid sinus and posterior/middle fossa dura': 'sigmasimon sinus va qattiq miya pardasi',
+  'superior sagittal sinus and parasagittal bridging veins': 'yuqori sagittal sinus va köprik venalar', 'deep cerebral venous system — internal cerebral, rosenthal & galen': 'miyaning çuqur venalari (içki miya venalari, Rozental va Galen venalari)',
+  'straight sinus and torcular herophili': 'töğri sinus va sinuslar quyilişi', 'transverse and sigmoid sinus': 'köndalang va sigmasimon sinus', 'superficial cortical and sylvian veins': 'yuzaki pöstloq va Silviy venalari',
+  'spinal csf contour (thecal subarachnoid space)': 'orqa miya suyuqligi (subaraxnoidal böşliq)', 'cervical dorsal nerve rootlets (c3–c7)': 'böyin orqa nerv ildizçalari (C3–C7)',
+  'fasciculus gracilis': 'nozik tutam (Goll)', 'fasciculus cuneatus': 'ponasimon tutam (Burdax)', 'lateral corticospinal tract': 'lateral pöstloq-orqa miya yöli', 'ventral corticospinal tract': 'old pöstloq-orqa miya yöli',
+  'ventral spinocerebellar tract': 'old orqa miya-miyaça yöli', 'dorsal spinocerebellar tract': 'orqa orqa miya-miyaça yöli', 'rubrospinal tract': 'qizil yadro-orqa miya yöli', 'tectospinal tract': 'tom-orqa miya yöli',
+  'spinal lemniscus — spinothalamic & spinoreticular tracts': 'orqa miya-talamus yöllari (spinotalamik)', 'lateral vestibulospinal tract': 'lateral dahliz-orqa miya yöli', 'spino-olivary tract': 'orqa miya-zaytun yöli',
+  'medial longitudinal fasciculus — spinal mlf': 'medial böylama tutam', 'lateral reticulospinal tract': 'lateral töрsimon-orqa miya yöli', 'ventral reticulospinal tract': 'old törsimon-orqa miya yöli',
+  'medial reticulospinal tract': 'medial törsimon-orqa miya yöli', 'ventrolateral reticulospinal tract': 'old-lateral törsimon-orqa miya yöli',
+}).filter(([k]) => !D[k])));
+D['lateral reticulospinal tract'] = 'lateral törsimon-orqa miya yöli';
+Object.assign(W, { opercular: 'qopqoq', triangular: 'uçburçak', caudal: 'dum tomondagi', rostral: 'tumşuq tomondagi', thalamic: 'talamus', ventral: 'ventral', dorsomedial: 'dorsomedial', centromedian: 'markaziy-medial',
+  geniculate: 'tizzasimon', mammillary: 'sörğiçsimon', subthalamic: 'talamus osti', red: 'qizil', coronal: 'toj', lambdoid: 'lambdasimon', squamous: 'tangaçasimon', sphenoparietal: 'pona-tepa', sphenofrontal: 'pona-peşona',
+  sphenosquamosal: 'pona-tangaçasimon', occipitomastoid: 'ensa-sörğiçsimon', frontozygomatic: 'peşona-yonoq', frontonasal: 'peşona-burun', zygomatic: 'yonoq', lacrimal: 'köz yoşi', palatine: 'tanglay', ethmoid: 'ğalvirsimon', sphenoid: 'ponasimon',
+  corticospinal: 'pöstloq-orqa miya', corticobulbar: 'pöstloq-yadro', corticopontine: 'pöstloq-köprik', corticostriatal: 'pöstloq-targ‘il tana', acoustic: 'eşitiş', arcuate: 'yoysimon', uncinate: 'ilmoqsimon', longitudinal: 'böylama',
+  cerebellar: 'miyaça', lateral_: '', straight: 'töğri', orbital: 'köz kosasi' });
+W.corticostriatal = 'pöstloq-targ‘il tana'.replace('‘', 'ğ').replace('targğil', 'tarğil');
+Object.assign(NOUN, { suture: 'çoki', pole: 'qutbi', body: 'tanasi', tract: 'yöli', fasciculus: 'tutami', radiation: 'nurlanişi', fibres: 'tolalari', peduncle: 'oyoqçasi', chiasm: 'kesişmasi', bone: 'suyagi', colliculus: 'tepaçasi', thalamic: '' });
+
 export function uzName(en) {
   if (!en) return '';
   let n = en.trim().replace(/\s*\(2\)$/, '');
+  n = n.replace(/\s*\((\d+)\)$/, '').replace(/^(.*) (L|R)$/, (_, x, lr) => `${lr === 'L' ? 'Left' : 'Right'} ${x}`).replace(/^(.*) \((left|right)\)$/i, (_, x, lr) => `${lr} ${x}`)
+    .replace(/^(left|right)-/i, '$1 ').replace(/^(left|right) (transverse and sigmoid sinus|superficial cortical and sylvian veins)/i, '$1 $2');
   if (D[n.toLowerCase()]) return cap(D[n.toLowerCase()]);
   let side = '';
   const m = n.match(/^(left|right)\s+(.*)$/i) || n.match(/^(.*)\s+of\s+(left|right)\s+(.*)$/i);
@@ -236,4 +289,32 @@ export const SYSTEMS = [
   { id: 'sensory', label: 'Sezgi a’zolari', file: 'sensory' },
   { id: 'connective', label: 'Boğlamlar', file: 'connective' },
   { id: 'integumentary', label: 'Teri', file: 'integumentary', outer: true },
+  // head & brain specimens (each shown on its own; their files sit in assets/atlas/nsa/)
+  { id: 'b-cortex', spec: 'brain', label: 'Pöstloq', on: true, outer: true },
+  { id: 'b-white', spec: 'brain', label: 'Oq modda' },
+  { id: 'b-deep', spec: 'brain', label: 'Pöstloq osti yadrolari', on: true },
+  { id: 'b-vent', spec: 'brain', label: 'Qorinçalar', on: true },
+  { id: 'b-cereb', spec: 'brain', label: 'Miyaça', on: true },
+  { id: 'b-stem', spec: 'brain', label: 'Miya stvoli', on: true },
+  { id: 'b-nerve', spec: 'brain', label: 'Körish nervlari', on: true },
+  { id: 'b-tracts', spec: 'brain', label: 'Ötkazuvçi yöllar' },
+  { id: 'b-veins', spec: 'brain', label: 'Venoz sinuslar' },
+  { id: 'b-head', spec: 'brain', label: 'Bosh muşaklari va köz', mat: 'muscle' },
+  { id: 's-bone', spec: 'skull', label: 'Suyaklar', mat: 'bone', on: true },
+  { id: 's-suture', spec: 'skull', label: 'Çoklar', on: true },
+  { id: 'n-bone', spec: 'neck', label: 'Suyaklar', mat: 'bone', on: true },
+  { id: 'n-vessel', spec: 'neck', label: 'Qon tomirlar', on: true },
+  { id: 'n-muscle', spec: 'neck', label: 'Muşaklar', mat: 'muscle', on: true, outer: true },
+  { id: 'n-gland', spec: 'neck', label: 'Bezlar', on: true },
+  { id: 'e-bone', spec: 'ear', label: 'Çakka suyagi', mat: 'bone', on: true, outer: true },
+  { id: 'e-inner', spec: 'ear', label: 'Örta va içki quloq', on: true },
+  { id: 'e-nerve', spec: 'ear', label: 'Nervlar', on: true },
+  { id: 'e-vessel', spec: 'ear', label: 'Qon tomirlar', on: true },
+  { id: 'c-other', spec: 'cord', label: 'Likvor va ildizçalar', on: true, outer: true },
+  { id: 'c-grey', spec: 'cord', label: 'Kulrang modda', on: true },
+  { id: 'c-tract', spec: 'cord', label: 'Ötkazuvçi yöllar', on: true },
+].map((s) => ({ spec: 'body', ...s, file: s.file || (s.spec ? `nsa/${s.id}` : undefined) }));
+export const SPECS = [
+  { id: 'body', label: 'Butun tana' }, { id: 'brain', label: 'Miya' }, { id: 'skull', label: 'Bosh suyagi' },
+  { id: 'neck', label: 'Bosh va böyin' }, { id: 'ear', label: 'Çakka suyagi' }, { id: 'cord', label: 'Orqa miya' },
 ];
