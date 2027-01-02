@@ -2744,3 +2744,5 @@ a.m-goal { text-decoration: none; color: var(--text); }
   .home-top .ma-btn { position: absolute; right: 28px; bottom: 28px; margin: 0; font-size: clamp(15px, 1.9cqw, 18px); padding: .8em 1.3em; border-radius: 14px; gap: 10px; box-shadow: 0 6px 18px rgba(4,26,63,.25); }
   .home-top .ma-btn .i { width: 1.05em; height: 1.05em; }
 }
+/* laptop dashboard: just "Salom, Name" on top, like the phone */
+@media (min-width: 721px) { .m-hello { margin: 0 0 14px; font-size: 22px; font-weight: 600; color: var(--text); } }
