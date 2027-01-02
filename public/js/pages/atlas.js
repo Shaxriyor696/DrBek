@@ -35,6 +35,17 @@ const HEIGHT = {
   organ: 'float tH=tOct(vTP*140.,.07)+tOct(vTP*560.,.025); float tC=.9;',
   heart: '',
 };
+// Lungs: pink parenchyma with the polygonal outlines of the secondary lobules (greyish septa) and scattered dark
+// anthracotic specks, drawn per pixel from cellular noise.
+const CELL = `vec2 tCell(vec3 p){vec3 i=floor(p),f=fract(p);float d1=9.,d2=9.;
+for(int x=-1;x<=1;x++)for(int y=-1;y<=1;y++)for(int z=-1;z<=1;z++){vec3 g=vec3(float(x),float(y),float(z));
+vec3 o=vec3(tHash(i+g),tHash(i+g+19.1),tHash(i+g+47.3));float d=length(g+o-f);if(d<d1){d2=d1;d1=d;}else if(d<d2)d2=d;}return vec2(d1,d2);}`;
+HEIGHT.lung = `vec3 q=vTP*1000.; vec2 cc=tCell(q/8.); float sep=1.-smoothstep(.02,.1,cc.y-cc.x);
+float mot=tNoise(q/5.)*.6+tNoise(q/1.6)*.4; vec3 col=diffuseColor.rgb*(.86+.28*mot);
+col=mix(col,col*vec3(.62,.56,.62),.55*sep);
+float sp=smoothstep(.8,.95,tNoise(q/.8+7.))*smoothstep(.35,.85,tNoise(q/14.+3.));
+col=mix(col,vec3(.045,.04,.045),.6*sp+.25*sep*smoothstep(.5,.9,tNoise(q/6.+1.)));
+diffuseColor.rgb=col; float tH=tOct(q/1.1,.05)+tOct(q/.45,.02)-sep*.1; float tC=.9;`;
 // Heart wall: mottled red-brown myocardium and epicardial fat drawn per pixel. The build bakes a smooth fat field (_FAT:
 // near the coronary vessels, in the grooves between the chambers and round the great vessels); noise breaks its edge into
 // lobules, cells of yellow fat with darker seams, and an orange veil where the fat thins out over the muscle.
@@ -67,7 +78,7 @@ if(vEye.z>.5){ tH=0.;
   c=mix(c,vec3(.025,.014,.008),smoothstep(.8,.9,r));
   diffuseColor.rgb=mix(c,diffuseColor.rgb,smoothstep(.93,1.,r)); } }`;
 function tissue(mat, kind) {
-  const m = kind === 'muscle', b = kind === 'bone', ht = kind === 'heart';
+  const m = kind === 'muscle', b = kind === 'bone', ht = kind === 'heart', lu = kind === 'lung';
   mat.onBeforeCompile = (sh) => {
     sh.vertexShader = sh.vertexShader
       .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nattribute vec3 fib; attribute float tis; varying float vTis;' : ''}${b ? '\nattribute vec3 eyeuv; varying vec3 vEye;' : ''}${ht ? '\nattribute float _fat; varying float vFat;' : ''}`)
@@ -75,7 +86,7 @@ function tissue(mat, kind) {
         ? 'vec3 fa=normalize(fib+vec3(1e-6));vec3 fu=normalize(cross(fa,abs(fa.y)<.95?vec3(0.,1.,0.):vec3(1.,0.,0.)));vec3 fv=cross(fa,fu);vTP=vec3(dot(position,fu),dot(position,fv),dot(position,fa));vTis=tis;'
         : `vTP=position;${b ? 'vEye=eyeuv;' : ''}${ht ? 'vFat=_fat;' : ''}`}`);
     sh.fragmentShader = sh.fragmentShader
-      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nvarying float vTis;' : ''}${b ? '\nvarying vec3 vEye;' : ''}${ht ? '\nvarying float vFat;' : ''}\n${NOISE}`)
+      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nvarying float vTis;' : ''}${b ? '\nvarying vec3 vEye;' : ''}${ht ? '\nvarying float vFat;' : ''}\n${NOISE}${lu ? CELL : ''}`)
       .replace('#include <color_fragment>', `#include <color_fragment>\n${HEIGHT[kind]}\ndiffuseColor.rgb*=clamp(1.+tH*tC,.6,1.4);${b ? EYE : ''}`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>${m ? '\nroughnessFactor=mix(roughnessFactor,.3,vTis);' : ''}${b ? '\nif(vEye.z>.5) roughnessFactor=vEye.z<1.5?.06:.2;' : ''}${ht ? '\nroughnessFactor=mix(.34,.42,fat)-.08*rid*fat;' : ''}`)
       .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
@@ -145,7 +156,7 @@ export async function atlas({ el, setTitle }) {
     h('div', { class: 'atl-more' },
       h('div', { class: 'atl-h' }, h('span', {}, 'Tizimlar'), h('button', { type: 'button', class: 'atl-shut', 'aria-label': 'Yopiş', onclick: () => sheet(false) }, icon('x', 'sm'))), sysList,
       h('label', { class: 'atl-xray' }, h('span', {}, icon('eye', 'sm'), 'Taşqi qatlam'), xray),
-      h('p', { class: 'atl-credit' }, 'Modellar: BodyParts3D © DBCLS (CC BY 4.0), Écorché va Z-Anatomy (CC BY-SA 4.0); miya va bosh: SPL/PNL atlaslari (3D Slicer litsenziyasi), HCP-1065 traktlar (CC BY-SA 4.0), VENAT venalar (CC BY 4.0), OpenEar (CC BY 4.0), PAM50 orqa miya (MIT). Faqat ta’lim uçun.')));
+      h('p', { class: 'atl-credit' }, 'Modellar: BodyParts3D © DBCLS (CC BY 4.0; a’zolar va yurak iMedu tomonidan qayta işlangan), Écorché va Z-Anatomy (CC BY-SA 4.0); miya va bosh: SPL/PNL atlaslari (3D Slicer litsenziyasi), HCP-1065 traktlar (CC BY-SA 4.0), VENAT venalar (CC BY 4.0), OpenEar (CC BY 4.0), PAM50 orqa miya (MIT). Faqat ta’lim uçun.')));
   const wrap = h('div', { class: 'atl-wrap' }, h('div', { class: 'atl-view' }, stage, loading, viewBar, info), side);
   mount(el, h('div', { class: 'atl' },
     h('div', { class: 'atl-head' }, h('h1', {}, '3D Anatomiya'), h('span', {}, 'Butun inson tanasi: suyaklar, muşaklar, a’zolar, qon tomirlar va nervlar')), wrap));
@@ -353,8 +364,9 @@ export async function atlas({ el, setTitle }) {
         list = []; g.scene.traverse((o) => { if (o.isMesh) { const u = o.userData.name ? o.userData : o.parent?.userData || {}; list.push({ mesh: o, name: u.name || o.name }); } });
         colorOf = (n) => colorFor(S.id, n);
         kind = S.mat === 'bone' ? 'bone' : S.mat === 'muscle' ? 'muscle' : null;
-        const base = S.id === 'integumentary' ? mats.skin : S.mat === 'bone' ? mats.bone : S.mat === 'muscle' ? mats.muscle : S.mat === 'heart' ? (mats.heart ||= tissue(mats.organ.clone(), 'heart')) : mats.organ;
-        mat = S.outer && S.id !== 'integumentary' ? tissue(base.clone(), kind || (S.mat === 'heart' ? 'heart' : 'organ')) : base;
+        const base = S.id === 'integumentary' ? mats.skin : S.mat === 'bone' ? mats.bone : S.mat === 'muscle' ? mats.muscle : S.mat === 'heart' ? (mats.heart ||= tissue(mats.organ.clone(), 'heart')) : S.mat === 'lung' ? (mats.lung ||= tissue(mats.organ.clone(), 'lung'))
+          : S.mat === 'glass' ? (mats.glass ||= new THREE.MeshPhysicalMaterial({ vertexColors: true, transparent: true, opacity: 0.07, roughness: 0.03, clearcoat: 1, clearcoatRoughness: 0.02, depthWrite: false })) : mats.organ;
+        mat = S.outer && S.id !== 'integumentary' ? tissue(base.clone(), kind || (S.mat === 'heart' ? 'heart' : S.mat === 'lung' ? 'lung' : 'organ')) : base;
         if (mat !== base) outerMats.push(mat);
       }
       const { geo, parts } = merge(list, colorOf, kind);
@@ -408,7 +420,7 @@ export async function atlas({ el, setTitle }) {
   function fitHome() {
     if (cur === 'body') { HOME.t.copy(BODY_HOME.t); HOME.d = BODY_HOME.d; }
     else {
-      const b = new THREE.Box3(); for (const S of sys.values()) if (S.mesh && S.spec === cur) { S.mesh.geometry.computeBoundingBox(); b.union(S.mesh.geometry.boundingBox); }
+      const fitIds = SPEC_UI[cur]?.fit; const b = new THREE.Box3(); for (const S of sys.values()) if (S.mesh && S.spec === cur && (!fitIds || fitIds.includes(S.id))) { S.mesh.geometry.computeBoundingBox(); b.union(S.mesh.geometry.boundingBox); }
       if (b.isEmpty()) return;
       const sz = b.getSize(new THREE.Vector3()); b.getCenter(HOME.t);
       const tan = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
@@ -443,6 +455,45 @@ export async function atlas({ el, setTitle }) {
       ],
       beat: true, dir: [0.32, 0.06, 1],
     },
+    lung: {
+      views: [['Taşqi', { on: ['o-lung', 'o-bronch', 'o-lart', 'o-lvein'], xray: 100 }], ['Bronxlar va tomirlar', { on: ['o-lung', 'o-bronch', 'o-lart', 'o-lvein'], xray: 20 }], ['Faqat bronxlar', { on: ['o-bronch'], off: ['o-lung', 'o-lart', 'o-lvein'], xray: 100 }]],
+      labels: [['Trachea', 'Traxeya'], ['Right main bronchus', 'Öng bosh bronx'], ['Left main bronchus', 'Çap bosh bronx'], ['Parenchyma of right apical bronchopulmonary segment', 'Öng öpka: yuqori bölak'],
+        ['Parenchyma of medial bronchopulmonary segment', 'Öng öpka: örta bölak'], ['Parenchyma of right anterior basal bronchopulmonary segment', 'Öng öpka: pastki bölak'], ['Parenchyma of apicoposterior bronchopulmonary segment', 'Çap öpka: yuqori bölak'],
+        ['Parenchyma of superior lingular bronchopulmonary segment', 'Tilçasimon qism'], ['Parenchyma of left anterior basal bronchopulmonary segment', 'Çap öpka: pastki bölak'], ['Right anterior segmental artery', 'Öpka arteriyasi'], ['Right superior segmental vein', 'Öpka venasi']],
+      anim: 'breath',
+    },
+    liver: {
+      views: [['Taşqi', { on: ['o-liver', 'o-gall', 'o-portal', 'o-hvein', 'o-hart'], xray: 100 }], ['Içki tomirlar', { on: ['o-liver', 'o-gall', 'o-portal', 'o-hvein', 'o-hart'], xray: 22 }]],
+      labels: [['Hepatovenous segment IV', 'IV segment'], ['Hepatovenous segment II', 'II segment'], ['Hepatovenous segment III', 'III segment'], ['Hepatovenous segment V', 'V segment'], ['Hepatovenous segment VI', 'VI segment'],
+        ['Hepatovenous segment VIII', 'VIII segment'], ['Caudate lobe of liver', 'Dumli bölak'], ['Gallbladder', 'Öt pufagi'], ['Pre-hepatic portal vein', 'Darvoza venasi'], ['Inferior vena cava', 'Pastki kovak vena'],
+        ['Common hepatic duct', 'Umumiy jigar yöli'], ['Trunk of hepatic artery proper', 'Xususiy jigar arteriyasi'], ['Cystic duct', 'Öt pufagi yöli']],
+    },
+    stomach: {
+      labels: [['Esophagus', 'Qizilöngaç'], ['Stomach', 'Oşqozon'], ['Duodenum', 'Ün ikki barmoqli içak'], ['Left gastric artery', 'Çap oşqozon arteriyasi'], ['Right gastric artery', 'Öng oşqozon arteriyasi'],
+        ['Splenic artery', 'Taloq arteriyasi'], ['Celiac trunk', 'Qorin poyasi'], ['Trunk of gastroduodenal artery', 'Oşqozon-ün ikki barmoq arteriyasi'], ['Right gastroepiploic vein', 'Öng oşqozon-çarvi venasi'], ['Left gastroepiploic vein', 'Çap oşqozon-çarvi venasi']],
+    },
+    gut: {
+      labels: [['Transverse colon', 'Köndalang çambar içak'], ['Ascending colon', 'Kötariluvçi çambar içak'], ['Descending colon', 'Tuşuvçi çambar içak'], ['Rectum', 'Töğri içak'], ['Appendix', 'Çuvalçangsimon ösimta'],
+        ['Proximal part of jejunum', 'Och içak'], ['Middle part of ileum', 'Yonbos içak'], ['Taenia libera', 'Çambar içak tasmasi'], ['Trunk of superior mesenteric artery', 'Yuqori tutqiç arteriyasi'], ['Superior mesenteric vein', 'Yuqori tutqiç venasi']],
+    },
+    panc: {
+      labels: [['Parenchyma of pancreas', 'Me’da osti bezi'], ['Spleen', 'Taloq'], ['Duodenum', 'Ün ikki barmoqli içak'], ['Gallbladder', 'Öt pufagi'], ['Splenic artery', 'Taloq arteriyasi'], ['Splenic vein', 'Taloq venasi'],
+        ['Superior mesenteric vein', 'Yuqori tutqiç venasi'], ['Celiac trunk', 'Qorin poyasi'], ['Trunk of superior mesenteric artery', 'Yuqori tutqiç arteriyasi'], ['Cystic duct', 'Öt pufagi yöli']],
+    },
+    kidney: {
+      labels: [['Right kidney', 'Öng buyrak'], ['Left kidney', 'Çap buyrak'], ['Right adrenal gland', 'Öng buyrak usti bezi'], ['Left adrenal gland', 'Çap buyrak usti bezi'], ['Right ureter', 'Öng siydik yöli'], ['Left ureter', 'Çap siydik yöli'],
+        ['Urinary bladder', 'Siydik pufagi'], ['Descending aorta', 'Aorta'], ['Inferior vena cava', 'Pastki kovak vena'], ['Left renal vein', 'Çap buyrak venasi'], ['Trunk of right renal artery', 'Öng buyrak arteriyasi'], ['Trunk of left renal artery', 'Çap buyrak arteriyasi']],
+    },
+    eye: {
+      views: [['Taşqi', { on: ['o-globe', 'o-cornea', 'o-inner', 'o-enerve'], xray: 100, dir: [0.12, 0.08, 1] }], ['Içki tuzilişi', { on: ['o-globe', 'o-cornea', 'o-inner', 'o-enerve'], xray: 18, dir: [1, 0.15, 0.35] }]],
+      labels: [['Right cornea', 'Şox parda'], ['Right sclera', 'Sklera (köz oqi)'], ['Right iris', 'Kamalak parda'], ['Right lens', 'Köz gavhari'], ['Right vitreous body', 'Şişasimon tana'],
+        ['Optic part of right retina', 'Tör parda'], ['Right choroid', 'Tomirli parda'], ['Right optic nerve', 'Körish nervi'], ['Anterior chamber of right eyeball', 'Oldingi kamera']],
+      dir: [0.12, 0.08, 1], fit: ['o-globe'],
+    },
+    male: {
+      labels: [['Right testis', 'Moyak'], ['Left epididymis', 'Moyak ortiği'], ['Prostate', 'Prostata bezi'], ['Left seminal vesicle', 'Urug‘ pufakçasi'], ['Corpus cavernosum of penis', 'Ğovak tana'],
+        ['Corpus spongiosum of penis', 'Bulutsimon tana'], ['Glans penis', 'Olat boşi'], ['Urinary bladder', 'Siydik pufagi'], ['Right testicular artery', 'Moyak arteriyasi'], ['Deep dorsal vein of penis', 'Çuqur dorsal vena']],
+    },
   };
   const tools = h('div', { class: 'atl-tools', hidden: true });
   specBar.after(tools);
@@ -456,7 +507,7 @@ export async function atlas({ el, setTitle }) {
     if (!U) { tools.hidden = true; lblLayer.hidden = true; anchors = []; return; }
     const vbs = (U.views || []).map(([t, v], i) => h('button', { type: 'button', 'aria-pressed': String(i === 0), onclick: (e) => { vbs.forEach((b) => b.setAttribute('aria-pressed', String(b === e.currentTarget))); applyPreset(v); } }, t));
     const lb = h('button', { type: 'button', class: 'tg', 'aria-pressed': String(labelsOn), onclick: () => { labelsOn = !labelsOn; lb.setAttribute('aria-pressed', String(labelsOn)); schedulePick(0); } }, icon('type', 'sm'), 'Yozuvlar');
-    const bb = U.beat ? h('button', { type: 'button', class: 'tg', 'aria-pressed': 'false', onclick: () => { beat(!beating); bb.setAttribute('aria-pressed', String(beating)); } }, icon('heart', 'sm'), 'Uriş') : null;
+    const bb = U.beat || U.anim ? h('button', { type: 'button', class: 'tg', 'aria-pressed': 'false', onclick: () => { beat(!beating); bb.setAttribute('aria-pressed', String(beating)); } }, icon(U.anim === 'breath' ? 'cloud' : 'heart', 'sm'), U.anim === 'breath' ? 'Nafas' : 'Uriş') : null;
     mount(tools, vbs.length ? h('div', { class: 'atl-tseg' }, ...vbs) : null, lb, bb);
     tools.hidden = false; schedulePick(0);
   }
@@ -470,18 +521,23 @@ export async function atlas({ el, setTitle }) {
   // heartbeat: "lub" (ventricles) then a smaller "dub", about 70 beats a minute; the heart shrinks a little about its centre
   const beatC = new THREE.Vector3();
   function beat(on) {
-    beating = on && cur === 'heart';
+    beating = on && !!(SPEC_UI[cur]?.beat || SPEC_UI[cur]?.anim);
     if (beating) { const b = new THREE.Box3(); for (const S of sys.values()) if (S.mesh && S.spec === cur) b.union(S.mesh.geometry.boundingBox); b.getCenter(beatC); }
-    else for (const S of sys.values()) if (S.mesh && S.mesh.scale.x !== 1) { S.mesh.scale.setScalar(1); S.mesh.position.set(0, 0, 0); }
+    else for (const S of sys.values()) if (S.mesh && (S.mesh.scale.x !== 1 || S.mesh.scale.y !== 1)) { S.mesh.scale.setScalar(1); S.mesh.position.set(0, 0, 0); }
     if (!beating && hiMesh) { hiMesh.scale.setScalar(1); hiMesh.position.set(0, 0, 0); }
     need();
   }
   function beatStep(now) {
-    const ph = (now / 860) % 1;
-    const p = Math.exp(-(((ph - 0.08) / 0.055) ** 2)) + 0.45 * Math.exp(-(((ph - 0.31) / 0.05) ** 2));
-    const k = 1 - 0.032 * p;
-    for (const S of sys.values()) if (S.mesh && S.spec === cur) { S.mesh.scale.setScalar(k); S.mesh.position.copy(beatC).multiplyScalar(1 - k); }
-    if (hiMesh) { hiMesh.scale.setScalar(k); hiMesh.position.copy(beatC).multiplyScalar(1 - k); }
+    const sc = new THREE.Vector3();
+    if (SPEC_UI[cur]?.anim === 'breath') { // about 14 breaths a minute: the chest fills more downwards and sideways than front to back
+      const b = 0.5 - 0.5 * Math.cos((now / 4300) * Math.PI * 2); sc.set(1 + 0.03 * b, 1 + 0.045 * b, 1 + 0.02 * b);
+    } else {
+      const ph = (now / 860) % 1;
+      const p = Math.exp(-(((ph - 0.08) / 0.055) ** 2)) + 0.45 * Math.exp(-(((ph - 0.31) / 0.05) ** 2)); sc.setScalar(1 - 0.032 * p);
+    }
+    const set = (m) => { m.scale.copy(sc); m.position.set(beatC.x * (1 - sc.x), beatC.y * (1 - sc.y), beatC.z * (1 - sc.z)); };
+    for (const S of sys.values()) if (S.mesh && S.spec === cur) set(S.mesh);
+    if (hiMesh) set(hiMesh);
   }
   function schedulePick(ms = 160) { clearTimeout(pickT); pickT = setTimeout(pickAnchors, ms); }
   // choose, for each label, a point of its part that faces the camera and that a ray from the camera reaches first
@@ -625,7 +681,7 @@ export async function atlas({ el, setTitle }) {
 
   // ---------- search ----------
   let index = null;
-  async function loadIndex() { if (!index) index = Promise.all([`${A}index.json`, `${A}nsa/index.json`, `${A}organs/index.json`].map((u) => fetch(u).then((r) => (r.ok ? r.json() : [])).catch(() => []))).then((ls) => ls.flat().map(([n, s]) => ({ n, s, uz: uzName(n) }))); return index; }
+  async function loadIndex() { if (!index) index = Promise.all([`${A}index.json`, `${A}nsa/index.json`, `${A}organs/index.json`, `${A}organs/index2.json`].map((u) => fetch(u).then((r) => (r.ok ? r.json() : [])).catch(() => []))).then((ls) => ls.flat().map(([n, s]) => ({ n, s, uz: uzName(n) }))); return index; }
   const norm = (s) => s.toLowerCase().replace(/[’'`ʻ]/g, '').replace(/ş/g, 'sh').replace(/ç/g, 'ch').replace(/ö/g, 'o').replace(/ğ/g, 'g');
   let st = 0;
   searchIn.addEventListener('input', () => { clearTimeout(st); st = setTimeout(runSearch, 120); });
