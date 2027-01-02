@@ -42,6 +42,7 @@ const NAV = [
   { href: '/practice', label: 'Testlar', short: 'Testlar', icon: 'test', match: /^\/practice/ },
   { href: '/saved', label: 'Saqlanganlar', short: 'Saqlangan', icon: 'bookmark', match: /^\/saved/ },
   { href: '/assistant', label: 'Doktor AI', short: 'AI', icon: 'sparkles', match: /^\/assistant/ },
+  { href: '/anatomiya', label: '3D Anatomiya', icon: 'box', match: /^\/anatomiya/ },
   { href: '/library', label: 'Kutubxona', icon: 'library', match: /^\/library/, sep: true },
   { href: '/analytics', label: 'Natijalar', icon: 'chart', match: /^\/analytics/ },
 ];
@@ -73,6 +74,7 @@ const ROUTES = [
   { re: /^\/review$/, page: 'review', fn: 'review', title: 'Takrorlaş' },
   { re: /^\/analytics$/, page: 'analytics', fn: 'analytics', title: 'Natijalar' },
   { re: /^\/assistant$/, page: 'assistant', fn: 'assistant', title: 'Doktor AI' },
+  { re: /^\/anatomiya$/, page: 'atlas', fn: 'atlas', title: '3D Anatomiya' },
   { re: /^\/settings$/, page: 'settings', fn: 'settings', title: 'Sozlamalar' },
   { re: /^\/admin$/, page: 'admin', fn: 'admin', title: 'Kontent boşqaruvi' },
   { re: /^\/admin\/lessons\/(ch\d{2})$/, page: 'admin', fn: 'lesson', keys: ['lessonId'], title: 'Dars tekşiruvi' },

@@ -31,7 +31,7 @@ export async function dashboard({ el }) {
   const gPct = Math.min(100, Math.floor((gDone * 100) / s.dailyGoal));
   // phone layout: atlas banner, compact "continue" card, quick tiles, goal row, topic list
   const gp = gPct;
-  const mAtlas = h('a', { class: 'm-atlas', href: 'https://imedu.uz/#atlas' },
+  const mAtlas = h('a', { class: 'm-atlas', href: '/anatomiya' },
     h('div', { class: 'ma-txt' },
       h('span', { class: 'ma-eyebrow' }, icon('box', 'sm'), '3D ANATOMIYA ATLASI'),
       h('h2', {}, 'Inson tanasi'),
