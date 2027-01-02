@@ -2680,3 +2680,55 @@ a.m-goal { text-decoration: none; color: var(--text); }
   .home-top { grid-template-columns: 1fr; grid-template-rows: none; grid-template-areas: 'promo' 'cont' 'tiles' 'goal' 'test'; }
   .home-top .m-cont { min-height: 140px; }
 }
+/* laptop dashboard v2: bigger text, icons and cards; promo text centred with its button under it */
+@media (min-width: 721px) {
+  .home-top { gap: 14px 18px; }
+  .m-promo-track > * { min-height: 318px; }
+  .home-top .ma-txt { justify-content: center; gap: 12px; max-width: 50%; padding: 32px 40px 32px 0; }
+  .home-top .ma-eyebrow { font-size: 13.5px; gap: 8px; }
+  .home-top .ma-eyebrow .i { width: 18px; height: 18px; }
+  .home-top .m-atlas h2, .home-top .m-video h2 { font-size: 44px; line-height: 1.05; }
+  .home-top .m-atlas p, .home-top .m-video p { font-size: 17px; line-height: 1.45; max-width: 420px; }
+  .home-top .ma-btn { position: static; margin-top: 10px; font-size: 16px; padding: 13px 20px; border-radius: 14px; gap: 8px; }
+  .home-top .ma-btn .i { width: 16px; height: 16px; }
+  .home-top .m-atlas img { max-width: 52%; }
+  .m-dots { margin-top: 12px; }
+  .m-dot { width: 9px; height: 9px; }
+  .m-dot.on { width: 28px; }
+
+  .home-top .m-cont { min-height: 176px; padding: 20px 22px; border-radius: 22px; }
+  .home-top .mc-txt { max-width: 62%; gap: 6px; }
+  .home-top .mc-chip { font-size: 13px; padding: 4px 10px; border-radius: 9px; }
+  .home-top .mc-chip .i { width: 15px; height: 15px; }
+  .home-top .m-cont h2 { font-size: 21px; line-height: 1.25; }
+  .home-top .m-cont p { font-size: 14px; }
+  .home-top .mc-prog { font-size: 14px; gap: 7px; }
+  .home-top .mc-prog .track { height: 6px; }
+  .home-top .mc-btn { right: 18px; bottom: 18px; font-size: 15px; padding: 11px 16px; border-radius: 12px; }
+  .home-top .mc-btn .i { width: 13px; height: 13px; }
+
+  .home-top .m-goal.card, .home-top .m-test { padding: 16px 20px; border-radius: 20px; }
+  .home-top .mg-ic, .home-top .m-test .mt-ic { width: 50px; height: 50px; border-radius: 14px; }
+  .home-top .mg-ic .i { width: 26px; height: 26px; }
+  .home-top .m-test .mt-ic img { width: 34px; height: 34px; }
+  .home-top .mg-row { gap: 14px; }
+  .home-top .mg-row .grow b, .home-top .m-test .grow b { font-size: 18px; }
+  .home-top .mg-row .grow span, .home-top .m-test .grow span { font-size: 14.5px; margin-top: 2px; }
+  .home-top .m-goal .mg-val { font-size: 18px; }
+  .home-top .m-goal .progress { height: 8px; }
+  .home-top .m-test > svg.i { width: 22px; height: 22px; }
+
+  .content .m-tiles.m-only { gap: 16px; margin-top: 8px; }
+  .m-tiles .m-tile { gap: 16px; padding: 16px 20px; border-radius: 20px; font-size: 18px; font-weight: 800; }
+  .m-tiles .mt-ic { width: 64px; height: 64px; border-radius: 18px; }
+  .m-tiles .mt-ic img { width: 44px; height: 44px; }
+  .m-tiles .mt-svg { width: 42px; height: 42px; }
+  .m-tiles .mt-svg .i { width: 22px; height: 22px; }
+  .m-tiles .mt-badge { top: -6px; right: -6px; }
+}
+@media (min-width: 721px) and (max-width: 1060px) {
+  .home-top .m-atlas h2, .home-top .m-video h2 { font-size: 36px; }
+  .m-tiles .m-tile { font-size: 16px; padding: 14px; gap: 12px; }
+  .m-tiles .mt-ic { width: 54px; height: 54px; }
+  .m-tiles .mt-ic img { width: 36px; height: 36px; }
+}
