@@ -1,9 +1,9 @@
 // App shell + client router.
-import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=e9c7f2a4';
-import { get, post } from './api.js?v=e9c7f2a4';
-import { mascot } from './mascot.js?v=e9c7f2a4';
-import { profileSub } from './common.js?v=e9c7f2a4';
-import { initProtection } from './protect.js?v=e9c7f2a4';
+import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=f1a8c3d5';
+import { get, post } from './api.js?v=f1a8c3d5';
+import { mascot } from './mascot.js?v=f1a8c3d5';
+import { profileSub } from './common.js?v=f1a8c3d5';
+import { initProtection } from './protect.js?v=f1a8c3d5';
 
 initProtection();
 
@@ -82,7 +82,7 @@ const ROUTES = [
 
 const pageCache = {};
 async function loadPage(name) {
-  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=e9c7f2a4`);
+  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=f1a8c3d5`);
   return pageCache[name];
 }
 
@@ -154,7 +154,7 @@ function shell(route) {
   const bottom = h('nav', { class: 'bottom-nav', 'aria-label': 'Pastki menyu' }, BOTTOM.map((n) => h('a', { href: n.href, 'aria-current': n.match.test(path) ? 'page' : null }, navIcon(n), h('span', {}, n.short))));
   const back = h('div', { class: 'drawer-back hidden', id: 'sb-back', onclick: () => toggleSidebar(false) });
   // floating AI mascot; hidden where the AI is already open (assistant, lesson side panel), where the page has its own (analytics) or would distract (tests, admin)
-  const fab = ['assistant', 'reader', 'admin', 'analytics'].includes(route.page) || route.fn === 'attempt' ? null : mascot(() => navigate('/assistant'));
+  const fab = ['assistant', 'reader', 'admin', 'analytics', 'atlas'].includes(route.page) || route.fn === 'attempt' ? null : mascot(() => navigate('/assistant'));
   const app = h('div', { class: `app${sbPref() ? ` sb-${sbPref()}` : ''}` }, sidebar, back, h('div', { class: 'main' }, topbar, h('div', { style: { padding: '0 28px' }, class: 'verify-wrap' }, verify), main), bottom, fab);
   return { app, main };
 }

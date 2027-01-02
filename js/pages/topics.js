@@ -1,9 +1,9 @@
-import { h, icon, mount, emptyBox } from '../ui.js?v=e9c7f2a4';
-import { get } from '../api.js?v=e9c7f2a4';
-import { bookmarkButton } from '../common.js?v=e9c7f2a4';
-import { loc } from '../main.js?v=e9c7f2a4';
-import { normalizeSearchText as norm } from '../search-text.js?v=e9c7f2a4';
-import { themeVars } from '../topic-theme.js?v=e9c7f2a4';
+import { h, icon, mount, emptyBox } from '../ui.js?v=f1a8c3d5';
+import { get } from '../api.js?v=f1a8c3d5';
+import { bookmarkButton } from '../common.js?v=f1a8c3d5';
+import { loc } from '../main.js?v=f1a8c3d5';
+import { normalizeSearchText as norm } from '../search-text.js?v=f1a8c3d5';
+import { themeVars } from '../topic-theme.js?v=f1a8c3d5';
 
 export const wide = (u) => String(u || '').replace(/\.webp$/, '_wide.webp?v=4');
 

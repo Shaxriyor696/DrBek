@@ -1,8 +1,10 @@
 // 3D Anatomiya: the whole body (Écorché skeleton + muscles, BodyParts3D organs, vessels and nerves) in one three.js scene.
 // Every system is merged into one mesh (a few draw calls even on phones); parts are index ranges inside it, so a part can be
 // picked, highlighted, hidden or isolated without thousands of objects.
-import { h, icon, mount, toast } from '../ui.js?v=e9c7f2a4';
-import { uzName, SYSTEMS } from '../atlas-names.js?v=e9c7f2a4';
+import { h, icon, mount, toast } from '../ui.js?v=f1a8c3d5';
+import { uzName, SYSTEMS } from '../atlas-names.js?v=f1a8c3d5';
+import { partInfo } from '../atlas-info.js?v=f1a8c3d5';
+import { navigate } from '../main.js?v=f1a8c3d5';
 
 const V = '/vendor/three/';
 const A = '/assets/atlas/';
@@ -83,17 +85,31 @@ export async function atlas({ el, setTitle }) {
   const info = h('div', { class: 'atl-info', hidden: true });
   const viewBar = h('div', { class: 'atl-views' });
   const sysList = h('div', { class: 'atl-sys' });
-  const searchIn = h('input', { class: 'atl-search', type: 'search', placeholder: 'Qism nomini qidiriş (masalan: yurak, femur)', 'aria-label': 'Qism qidiriş' });
+  const searchIn = h('input', { class: 'atl-search', type: 'search', placeholder: 'Qidiriş: yurak, femur…', 'aria-label': 'Qism qidiriş' });
   const results = h('div', { class: 'atl-results', hidden: true });
   const xray = h('input', { type: 'range', min: 0, max: 100, value: 100, 'aria-label': 'Taşqi qatlam şaffofligi' });
+  // On phones the side panel becomes a bar over the bottom of the model (search + "Tizimlar"); the systems open as a sheet.
+  const sheet = (open) => { side.classList.toggle('open', open); sysBtn.setAttribute('aria-expanded', String(open)); };
+  const sysBtn = h('button', { type: 'button', class: 'atl-sysbtn', 'aria-expanded': 'false', onclick: () => sheet(!side.classList.contains('open')) }, icon('layers', 'sm'), h('span', {}, 'Tizimlar'));
   const side = h('aside', { class: 'atl-side' },
-    h('div', { class: 'atl-sbox' }, icon('search', 'sm'), searchIn, results),
-    h('div', { class: 'atl-h' }, 'Tizimlar'), sysList,
-    h('label', { class: 'atl-xray' }, h('span', {}, icon('eye', 'sm'), 'Taşqi qatlam'), xray),
-    h('p', { class: 'atl-credit' }, 'Modellar: BodyParts3D © DBCLS (CC BY 4.0), Écorché va Z-Anatomy (CC BY-SA 4.0). Faqat ta’lim uçun.'));
+    h('div', { class: 'atl-bar' }, h('div', { class: 'atl-sbox' }, icon('search', 'sm'), searchIn, results), sysBtn),
+    h('div', { class: 'atl-more' },
+      h('div', { class: 'atl-h' }, h('span', {}, 'Tizimlar'), h('button', { type: 'button', class: 'atl-shut', 'aria-label': 'Yopiş', onclick: () => sheet(false) }, icon('x', 'sm'))), sysList,
+      h('label', { class: 'atl-xray' }, h('span', {}, icon('eye', 'sm'), 'Taşqi qatlam'), xray),
+      h('p', { class: 'atl-credit' }, 'Modellar: BodyParts3D © DBCLS (CC BY 4.0), Écorché va Z-Anatomy (CC BY-SA 4.0). Faqat ta’lim uçun.')));
+  const wrap = h('div', { class: 'atl-wrap' }, h('div', { class: 'atl-view' }, stage, loading, viewBar, info), side);
   mount(el, h('div', { class: 'atl' },
-    h('div', { class: 'atl-head' }, h('h1', {}, '3D Anatomiya'), h('span', {}, 'Butun inson tanasi: suyaklar, muşaklar, a’zolar, qon tomirlar va nervlar')),
-    h('div', { class: 'atl-wrap' }, h('div', { class: 'atl-view' }, stage, loading, viewBar, info), side)));
+    h('div', { class: 'atl-head' }, h('h1', {}, '3D Anatomiya'), h('span', {}, 'Butun inson tanasi: suyaklar, muşaklar, a’zolar, qon tomirlar va nervlar')), wrap));
+  // phones: the viewer fills exactly the screen between the top bar and the bottom menu, so nothing scrolls away
+  const phoneQ = window.matchMedia('(max-width: 720px)');
+  function fit() {
+    if (!wrap.isConnected) { window.removeEventListener('resize', fit); return; }
+    if (!phoneQ.matches) { wrap.style.height = ''; return; }
+    const top = wrap.getBoundingClientRect().top + window.scrollY;
+    const nav = document.querySelector('.bottom-nav'); const nb = nav && getComputedStyle(nav).display !== 'none' ? nav.getBoundingClientRect().height : 0;
+    wrap.style.height = `${Math.max(360, window.innerHeight - top - nb - 8)}px`;
+  }
+  window.scrollTo(0, 0); fit(); window.addEventListener('resize', fit);
 
   let L;
   try { L = await libs(); } catch (e) { loading.querySelector('b').textContent = '3D kutubxona yuklanmadi. Sahifani yangilang.'; return; }
@@ -118,7 +134,8 @@ export async function atlas({ el, setTitle }) {
   const camera = new THREE.PerspectiveCamera(28, 1, 0.01, 50);
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true; controls.dampingFactor = 0.08; controls.minDistance = 0.15; controls.maxDistance = 7; controls.screenSpacePanning = true;
-  const HOME = { t: new THREE.Vector3(0, 0.9, 0), d: 4.0, dir: new THREE.Vector3(0, 0.08, 1).normalize() };
+  // phones: a tall narrow view with the search bar over its bottom, so the body sits a little higher and further away
+  const HOME = phoneQ.matches ? { t: new THREE.Vector3(0, 0.76, 0), d: 4.5, dir: new THREE.Vector3(0, 0.08, 1).normalize() } : { t: new THREE.Vector3(0, 0.9, 0), d: 4.0, dir: new THREE.Vector3(0, 0.08, 1).normalize() };
   function setView(dir, t = HOME.t, d = HOME.d, instant = false) {
     flyTo(t.clone(), t.clone().add(dir.clone().normalize().multiplyScalar(d)), instant);
   }
@@ -140,6 +157,7 @@ export async function atlas({ el, setTitle }) {
   ao.overrideVisibility = () => { ov(); scene.traverse((o) => { if (o.isMesh && o.material?.transparent) o.visible = false; }); };
   composer.addPass(ao); composer.addPass(new OutputPass());
   let dirty = 2; const need = () => { dirty = Math.max(dirty, 2); };
+  let sel = null; let hiMesh = null;
   let quality = 2, slow = 0, last = 0;
   function degrade() {
     quality--; slow = 0;
@@ -151,7 +169,7 @@ export async function atlas({ el, setTitle }) {
   function resize() {
     const w = stage.clientWidth, hh = stage.clientHeight; if (!w || !hh) return;
     renderer.setSize(w, hh, false); composer.setPixelRatio(renderer.getPixelRatio()); composer.setSize(w, hh);
-    camera.aspect = w / hh; camera.updateProjectionMatrix(); need();
+    camera.aspect = w / hh; camera.updateProjectionMatrix(); if (sel) shiftView(); need();
   }
   const ro = new ResizeObserver(resize); ro.observe(stage); resize();
 
@@ -307,7 +325,6 @@ export async function atlas({ el, setTitle }) {
 
   // ---------- picking, selection ----------
   const ray = new THREE.Raycaster(); const ndc = new THREE.Vector2();
-  let sel = null; let hiMesh = null;
   function findPart(S, tri) { const k = tri * 3; const P = S.parts; let lo = 0, hi = P.length - 1;
     // the live index skips hidden parts, so map by walking visible ranges
     if (S.hidden.size) { let acc = 0; for (const p of P) { if (S.hidden.has(p)) continue; if (k < acc + p.count) return p; acc += p.count; } return null; }
@@ -315,24 +332,35 @@ export async function atlas({ el, setTitle }) {
   function select(hit) {
     if (hiMesh) { scene.remove(hiMesh); hiMesh.geometry.dispose(); hiMesh = null; }
     sel = hit; info.hidden = !hit; need();
-    if (!hit) return;
-    const { S, part } = hit; const g = S.mesh.geometry;
+    if (!hit) { shiftView(); return; }
+    const { S, part } = hit; const g = S.mesh.geometry; const pi = partInfo(part.name, S.id);
     const hg = new THREE.BufferGeometry(); hg.setAttribute('position', g.attributes.position); hg.setAttribute('normal', g.attributes.normal);
     hg.setIndex(new THREE.BufferAttribute(g.userData.full.slice(part.start, part.start + part.count), 1));
     hiMesh = new THREE.Mesh(hg, hiMat); hiMesh.renderOrder = 10; scene.add(hiMesh);
     mount(info,
       h('button', { type: 'button', class: 'atl-x', 'aria-label': 'Yopiş', onclick: () => select(null) }, icon('x', 'sm')),
-      h('span', { class: 'atl-tag' }, S.label),
+      h('div', { class: 'atl-tags' }, h('span', { class: `atl-tag c-${S.id}` }, h('i', {}), S.label), h('span', { class: 'atl-tag soft' }, pi.kind), pi.side ? h('span', { class: 'atl-tag soft' }, pi.side) : null),
       h('b', {}, part.uz || part.name), part.uz ? h('span', { class: 'atl-en' }, part.name) : null,
+      pi.note ? h('p', { class: 'atl-note' }, pi.note) : null,
       h('div', { class: 'atl-acts' },
         h('button', { type: 'button', onclick: () => focusPart(S, part) }, icon('zoomIn', 'sm'), 'Yaqinlaştiriş'),
         h('button', { type: 'button', onclick: () => { S.hidden.add(part); rebuildIndex(S); select(null); showAllBtn(); } }, icon('eyeOff', 'sm'), 'Yaşiriş'),
-        h('button', { type: 'button', onclick: () => isolate(S, part) }, icon('target', 'sm'), 'Faqat şuni')));
+        h('button', { type: 'button', onclick: () => isolate(S, part) }, icon('target', 'sm'), 'Faqat şuni')),
+      h('button', { type: 'button', class: 'atl-ask', onclick: () => navigate(`/assistant?ask=${encodeURIComponent(`${part.uz || part.name} (${part.name}) haqida tuşuntirib ber: joylaşuvi, tuzilişi, vazifasi, qon bilan ta’minlanişi va innervatsiyasi, klinik ahamiyati.`)}`) },
+        icon('sparkles', 'sm'), 'Doktor AI’dan batafsil söraş'));
+    sheet(false); shiftView();
+  }
+  // phones: the info card covers the lower part of the view, so the picture's centre moves up above it
+  function shiftView() {
+    const w = stage.clientWidth, hh = stage.clientHeight;
+    if (sel && phoneQ.matches && w && hh) camera.setViewOffset(w, hh, 0, Math.round(Math.min(info.offsetHeight, hh * 0.6) * 0.55), w, hh);
+    else camera.clearViewOffset();
+    need();
   }
   function focusPart(S, part) {
     const b = partBox(S, part); const c = b.getCenter(new THREE.Vector3()); const r = Math.max(0.05, b.getSize(new THREE.Vector3()).length());
     const dir = camera.position.clone().sub(controls.target).normalize();
-    flyTo(c, c.clone().add(dir.multiplyScalar(r * 2.2 + 0.12)));
+    flyTo(c, c.clone().add(dir.multiplyScalar(phoneQ.matches ? r * 2.8 + 0.16 : r * 2.2 + 0.12)));
   }
   let isolated = null;
   function isolate(S, part) {
@@ -350,7 +378,7 @@ export async function atlas({ el, setTitle }) {
   function resetAll() { showAll(); select(null); setView(HOME.dir); }
 
   let down = null;
-  renderer.domElement.addEventListener('pointerdown', (e) => { down = [e.clientX, e.clientY]; });
+  renderer.domElement.addEventListener('pointerdown', (e) => { down = [e.clientX, e.clientY]; if (side.classList.contains('open')) sheet(false); results.hidden = true; });
   renderer.domElement.addEventListener('pointerup', (e) => {
     if (!down || Math.hypot(e.clientX - down[0], e.clientY - down[1]) > 6) return;
     const r = renderer.domElement.getBoundingClientRect();

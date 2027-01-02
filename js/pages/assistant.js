@@ -1,7 +1,7 @@
-import { h, icon, mount, toast, confirmBox, fmtDate } from '../ui.js?v=e9c7f2a4';
-import { get, post, del } from '../api.js?v=e9c7f2a4';
-import { createChat } from '../chat.js?v=e9c7f2a4';
-import { openFigure } from '../common.js?v=e9c7f2a4';
+import { h, icon, mount, toast, confirmBox, fmtDate } from '../ui.js?v=f1a8c3d5';
+import { get, post, del } from '../api.js?v=f1a8c3d5';
+import { createChat } from '../chat.js?v=f1a8c3d5';
+import { openFigure } from '../common.js?v=f1a8c3d5';
 
 const TOPIC_IC = { '03': 'heart', '04': 'heart', '07': 'cloud' };
 
@@ -93,5 +93,7 @@ export async function assistant({ el, query, state }) {
   }
   mount(el, h('div', { class: 'ai-layout' }, listBox, chatBox, srcBox));
   openChat();
+  // a question handed over by another page (e.g. the 3D atlas: "tell me about this part") starts a new chat
+  if (query.ask && !current) chat.ask({ text: String(query.ask).slice(0, 1500) });
   return () => chat?.stop();
 }
