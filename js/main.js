@@ -1,9 +1,9 @@
 // App shell + client router.
-import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=c2a5d379';
-import { get, post } from './api.js?v=c2a5d379';
-import { mascot } from './mascot.js?v=c2a5d379';
-import { profileSub } from './common.js?v=c2a5d379';
-import { initProtection } from './protect.js?v=c2a5d379';
+import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=d8b6e481';
+import { get, post } from './api.js?v=d8b6e481';
+import { mascot } from './mascot.js?v=d8b6e481';
+import { profileSub } from './common.js?v=d8b6e481';
+import { initProtection } from './protect.js?v=d8b6e481';
 
 initProtection();
 
@@ -42,6 +42,7 @@ const NAV = [
   { href: '/practice', label: 'Testlar', short: 'Testlar', icon: 'test', match: /^\/practice/ },
   { href: '/saved', label: 'Saqlanganlar', short: 'Saqlangan', icon: 'bookmark', match: /^\/saved/ },
   { href: '/assistant', label: 'Doktor AI', short: 'AI', icon: 'sparkles', match: /^\/assistant/ },
+  { href: '/anatomiya', label: '3D Anatomiya', icon: 'box', match: /^\/anatomiya/ },
   { href: '/library', label: 'Kutubxona', icon: 'library', match: /^\/library/, sep: true },
   { href: '/analytics', label: 'Natijalar', icon: 'chart', match: /^\/analytics/ },
 ];
@@ -73,6 +74,7 @@ const ROUTES = [
   { re: /^\/review$/, page: 'review', fn: 'review', title: 'Takrorlaş' },
   { re: /^\/analytics$/, page: 'analytics', fn: 'analytics', title: 'Natijalar' },
   { re: /^\/assistant$/, page: 'assistant', fn: 'assistant', title: 'Doktor AI' },
+  { re: /^\/anatomiya$/, page: 'atlas', fn: 'atlas', title: '3D Anatomiya' },
   { re: /^\/settings$/, page: 'settings', fn: 'settings', title: 'Sozlamalar' },
   { re: /^\/admin$/, page: 'admin', fn: 'admin', title: 'Kontent boşqaruvi' },
   { re: /^\/admin\/lessons\/(ch\d{2})$/, page: 'admin', fn: 'lesson', keys: ['lessonId'], title: 'Dars tekşiruvi' },
@@ -80,7 +82,7 @@ const ROUTES = [
 
 const pageCache = {};
 async function loadPage(name) {
-  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=c2a5d379`);
+  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=d8b6e481`);
   return pageCache[name];
 }
 

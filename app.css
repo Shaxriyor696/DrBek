@@ -2780,3 +2780,72 @@ a.m-goal { text-decoration: none; color: var(--text); }
   .an2-goal .sw-label small { font-size: 15px; }
   .an2-goal .goal-txt b { font-size: 72px; }
 }
+
+/* ===== 3D Anatomiya ===== */
+.atl-head { display: flex; align-items: baseline; gap: 12px; flex-wrap: wrap; margin: 0 0 12px; }
+.atl-head h1 { margin: 0; font-size: 26px; }
+.atl-head span { color: var(--text-2); font-size: 14px; }
+.atl-wrap { display: grid; grid-template-columns: minmax(0, 1fr) 300px; gap: 16px; height: calc(100vh - 170px); min-height: 520px; }
+.atl-view { position: relative; border-radius: 22px; overflow: hidden; background: radial-gradient(120% 90% at 50% 20%, #FFFFFF 0%, #EEF3FA 55%, #DDE7F3 100%); border: 1px solid #E1EAF4; }
+.atl-stage { position: absolute; inset: 0; }
+.atl-stage canvas { display: block; width: 100%; height: 100%; touch-action: none; cursor: grab; }
+.atl-stage canvas:active { cursor: grabbing; }
+.atl-loading { position: absolute; inset: 0; display: grid; place-content: center; justify-items: center; gap: 10px; color: var(--text-2); background: rgba(242, 246, 251, .7); transition: opacity .5s; z-index: 3; }
+.atl-loading.done { opacity: 0; pointer-events: none; }
+.atl-loading b { font-size: 15px; color: var(--text); }
+.atl-spin { width: 34px; height: 34px; border-radius: 50%; border: 3px solid #CFE0F5; border-top-color: var(--primary); animation: atl-rot 0.9s linear infinite; }
+@keyframes atl-rot { to { transform: rotate(360deg); } }
+.atl-views { position: absolute; left: 12px; top: 12px; z-index: 2; display: flex; gap: 4px; padding: 4px; border-radius: 12px; background: rgba(255,255,255,.88); border: 1px solid #E1EAF4; backdrop-filter: blur(8px); }
+.atl-views button { height: 30px; padding: 0 11px; border: 0; border-radius: 9px; background: transparent; color: var(--text-2); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; }
+.atl-views button:hover { background: var(--accent); color: var(--primary); }
+.atl-views button.ic { width: 30px; padding: 0; display: grid; place-items: center; }
+.atl-all { position: absolute; left: 12px; top: 56px; z-index: 2; display: inline-flex; align-items: center; gap: 6px; height: 32px; padding: 0 12px; border: 0; border-radius: 10px; background: var(--primary); color: #fff; font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; box-shadow: 0 4px 12px rgba(11,102,208,.25); }
+.atl-info { position: absolute; right: 12px; bottom: 12px; left: auto; z-index: 2; width: min(340px, calc(100% - 24px)); padding: 14px 16px; border-radius: 16px; background: rgba(255,255,255,.95); border: 1px solid #E1EAF4; box-shadow: 0 10px 28px rgba(14,42,85,.14); backdrop-filter: blur(8px); }
+.atl-info[hidden] { display: none; }
+.atl-info b { display: block; font-size: 17px; line-height: 1.25; margin: 6px 28px 2px 0; }
+.atl-en { display: block; font-size: 13px; color: var(--text-2); font-style: italic; }
+.atl-tag { display: inline-block; font-size: 11.5px; font-weight: 800; letter-spacing: .02em; color: var(--primary); background: var(--accent); padding: 3px 8px; border-radius: 7px; }
+.atl-x { position: absolute; right: 10px; top: 10px; width: 28px; height: 28px; border: 0; border-radius: 8px; background: var(--surface); color: var(--text-2); display: grid; place-items: center; cursor: pointer; }
+.atl-acts { display: flex; gap: 6px; margin-top: 12px; flex-wrap: wrap; }
+.atl-acts button { flex: 1; min-width: 0; display: inline-flex; align-items: center; justify-content: center; gap: 5px; height: 34px; padding: 0 8px; border: 1px solid #D5E2F1; border-radius: 10px; background: #fff; color: var(--text); font: inherit; font-size: 12.5px; font-weight: 700; cursor: pointer; white-space: nowrap; }
+.atl-acts button:hover { border-color: var(--primary); color: var(--primary); }
+.atl-side { display: flex; flex-direction: column; gap: 10px; min-height: 0; overflow: auto; padding: 14px; border-radius: 22px; background: #fff; border: 1px solid #E1EAF4; }
+.atl-sbox { position: relative; display: flex; align-items: center; gap: 8px; height: 42px; padding: 0 12px; border-radius: 12px; background: var(--surface); border: 1px solid #E1EAF4; color: var(--text-2); }
+.atl-search { flex: 1; min-width: 0; border: 0; background: transparent; font: inherit; font-size: 14px; color: var(--text); outline: 0; }
+.atl-results { position: absolute; left: 0; right: 0; top: 46px; z-index: 5; max-height: 320px; overflow: auto; padding: 4px; border-radius: 12px; background: #fff; border: 1px solid #E1EAF4; box-shadow: 0 12px 28px rgba(14,42,85,.14); }
+.atl-results[hidden] { display: none; }
+.atl-results button { display: block; width: 100%; text-align: left; padding: 8px 10px; border: 0; border-radius: 9px; background: transparent; font: inherit; cursor: pointer; }
+.atl-results button:hover { background: var(--accent); }
+.atl-results b { display: block; font-size: 13.5px; color: var(--text); }
+.atl-results span { display: block; font-size: 11.5px; color: var(--text-2); }
+.atl-results p { margin: 8px 10px; font-size: 13px; color: var(--text-2); }
+.atl-h { font-size: 12px; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: var(--text-2); margin-top: 4px; }
+.atl-sys { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.atl-chip { display: flex; align-items: center; gap: 8px; min-height: 38px; padding: 6px 10px; border-radius: 11px; border: 1px solid #E1EAF4; background: #fff; color: var(--text-2); font: inherit; font-size: 13px; font-weight: 700; text-align: left; cursor: pointer; transition: background .15s, border-color .15s; }
+.atl-chip i { width: 12px; height: 12px; flex: none; border-radius: 50%; background: var(--dot, #bbb); box-shadow: 0 0 0 2px #fff, 0 0 0 3px #DCE5F0; opacity: .45; }
+.atl-chip span { min-width: 0; line-height: 1.2; }
+.atl-chip[aria-pressed="true"] { background: var(--accent); border-color: #B9D3F1; color: var(--text); }
+.atl-chip[aria-pressed="true"] i { opacity: 1; }
+.atl-chip.busy i { background: transparent; border: 2px solid #CFE0F5; border-top-color: var(--primary); box-shadow: none; animation: atl-rot .8s linear infinite; opacity: 1; }
+.c-skeleton { --dot: #E6DAC0; } .c-muscle-deep { --dot: #9E3A33; } .c-muscle-sup { --dot: #C4574C; } .c-cardiac { --dot: #A5322C; } .c-arterial { --dot: #C0302B; } .c-venous { --dot: #2F5AA6; }
+.c-nervous { --dot: #F0D27A; } .c-respiratory { --dot: #E3A3A6; } .c-digestive { --dot: #C98770; } .c-urinary { --dot: #8C3A30; } .c-reproductive { --dot: #CF8F98; } .c-endocrine { --dot: #D9A146; }
+.c-lymphatic { --dot: #7A2B40; } .c-sensory { --dot: #5B7FA6; } .c-connective { --dot: #D8CFB9; } .c-integumentary { --dot: #E2B59B; }
+.atl-xray { display: flex; flex-direction: column; gap: 6px; padding: 10px 12px; border-radius: 12px; background: var(--surface); font-size: 13px; font-weight: 700; color: var(--text); }
+.atl-xray span { display: inline-flex; align-items: center; gap: 6px; }
+.atl-xray input { width: 100%; accent-color: var(--primary); }
+.atl-credit { margin: auto 0 0; font-size: 11px; line-height: 1.4; color: #7A8BA3; }
+@media (max-width: 1000px) { .atl-wrap { grid-template-columns: 1fr; height: auto; } .atl-view { height: 64vh; min-height: 420px; } .atl-side { overflow: visible; } }
+@media (max-width: 720px) {
+  .atl-head h1 { font-size: 21px; } .atl-head span { font-size: 12.5px; }
+  .atl-head { margin-bottom: 10px; }
+  .atl-view { height: calc(100dvh - 250px); min-height: 380px; border-radius: 18px; margin: 0 -4px; }
+  .atl-views { left: 8px; top: 8px; } .atl-views button { height: 28px; padding: 0 8px; font-size: 12px; }
+  .atl-all { left: 8px; top: 48px; height: 30px; font-size: 12px; }
+  .atl-info { right: 8px; bottom: 8px; width: calc(100% - 16px); padding: 12px 14px; }
+  .atl-info b { font-size: 16px; }
+  .atl-side { padding: 12px; border-radius: 18px; }
+  .atl-sys { grid-template-columns: 1fr 1fr; }
+  .atl-chip { font-size: 12.5px; min-height: 36px; }
+}
+.atl-all[hidden] { display: none; }
+@media (min-width: 1001px) { .atl-wrap { grid-template-columns: minmax(0, 1fr) 320px; } }

@@ -1,9 +1,9 @@
-import { h, icon, mount, ring, toast } from '../ui.js?v=c2a5d379';
-import { get } from '../api.js?v=c2a5d379';
-import { topicCard } from './topics.js?v=c2a5d379';
-import { state } from '../main.js?v=c2a5d379';
-import { themeVars } from '../topic-theme.js?v=c2a5d379';
-import { bookmarkButton } from '../common.js?v=c2a5d379';
+import { h, icon, mount, ring, toast } from '../ui.js?v=d8b6e481';
+import { get } from '../api.js?v=d8b6e481';
+import { topicCard } from './topics.js?v=d8b6e481';
+import { state } from '../main.js?v=d8b6e481';
+import { themeVars } from '../topic-theme.js?v=d8b6e481';
+import { bookmarkButton } from '../common.js?v=d8b6e481';
 
 
 export function ringBox(percent, size, big, small, label) {
@@ -31,7 +31,7 @@ export async function dashboard({ el }) {
   const gPct = Math.min(100, Math.floor((gDone * 100) / s.dailyGoal));
   // phone layout: atlas banner, compact "continue" card, quick tiles, goal row, topic list
   const gp = gPct;
-  const mAtlas = h('a', { class: 'm-atlas', href: 'https://imedu.uz/#atlas' },
+  const mAtlas = h('a', { class: 'm-atlas', href: '/anatomiya' },
     h('div', { class: 'ma-txt' },
       h('span', { class: 'ma-eyebrow' }, icon('box', 'sm'), '3D ANATOMIYA ATLASI'),
       h('h2', {}, 'Inson tanasi'),
