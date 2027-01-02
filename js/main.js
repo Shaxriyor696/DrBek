@@ -1,9 +1,9 @@
 // App shell + client router.
-import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=b3c0e5f7';
-import { get, post } from './api.js?v=b3c0e5f7';
-import { mascot } from './mascot.js?v=b3c0e5f7';
-import { profileSub } from './common.js?v=b3c0e5f7';
-import { initProtection } from './protect.js?v=b3c0e5f7';
+import { h, icon, mount, toast, confirmBox, skeleton, errorBox } from './ui.js?v=c4d1e6f8';
+import { get, post } from './api.js?v=c4d1e6f8';
+import { mascot } from './mascot.js?v=c4d1e6f8';
+import { profileSub } from './common.js?v=c4d1e6f8';
+import { initProtection } from './protect.js?v=c4d1e6f8';
 
 initProtection();
 
@@ -82,7 +82,7 @@ const ROUTES = [
 
 const pageCache = {};
 async function loadPage(name) {
-  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=b3c0e5f7`);
+  if (!pageCache[name]) pageCache[name] = await import(`./pages/${name}.js?v=c4d1e6f8`);
   return pageCache[name];
 }
 

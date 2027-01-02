@@ -57,7 +57,7 @@ const D = {
   'renal artery': 'buyrak arteriyasi', 'renal vein': 'buyrak venasi', 'celiac trunk': 'qorin poyasi', 'portal vein': 'darvoza venasi', 'hepatic portal vein': 'darvoza venasi',
   'superior mesenteric artery': 'yuqori tutqiç arteriyasi', 'inferior mesenteric artery': 'pastki tutqiç arteriyasi', 'superior mesenteric vein': 'yuqori tutqiç venasi',
   'splenic artery': 'taloq arteriyasi', 'splenic vein': 'taloq venasi', 'vertebral artery': 'umurtqa arteriyasi', 'basilar artery': 'asosiy arteriya',
-  'anterior tibial artery': 'oldingi katta boldir arteriyasi', 'posterior tibial artery': 'orqa katta boldir arteriyasi', 'coronary sinus': 'toj sinus',
+  'anterior tibial artery': 'oldingi katta boldir arteriyasi', 'posterior tibial artery': 'orqa katta boldir arteriyasi', 'coronary sinus': 'toj sinus', 'great cardiac vein': 'yurakning katta venasi', 'middle cardiac vein': 'yurakning örta venasi', 'small cardiac vein': 'yurakning kiçik venasi', 'anterior cardiac vein': 'yurakning oldingi venasi', 'posterior vein of left ventricle': 'çap qorinça orqa venasi', 'conus branch of right coronary artery': 'öng toj arteriyaning konus tarmoği', 'conus branch of anterior interventricular branch of left coronary artery': 'oldingi qorinçalararo tarmoqning konus tarmoği', 'first right anterior branch of anterior interventricular branch of left coronary artery': 'oldingi qorinçalararo tarmoqning 1-öng oldingi tarmoği', 'second right anterior branch of anterior interventricular branch of left coronary artery': 'oldingi qorinçalararo tarmoqning 2-öng oldingi tarmoği', 'third right anterior branch of anterior interventricular branch of left coronary artery': 'oldingi qorinçalararo tarmoqning 3-öng oldingi tarmoği',
   'left coronary artery': 'çap toj arteriya', 'right coronary artery': 'öng toj arteriya', 'pulmonary vein': 'öpka venasi', 'azygos vein': 'toq vena',
   // nervous system
   'cerebellum': 'miyaça', 'corpus callosum': 'qadoqsimon tana', 'thalamus': 'talamus', 'hypothalamus': 'gipotalamus', 'pons': 'Varoliy köprigi',
@@ -313,8 +313,14 @@ export const SYSTEMS = [
   { id: 'c-other', spec: 'cord', label: 'Likvor va ildizçalar', on: true, outer: true },
   { id: 'c-grey', spec: 'cord', label: 'Kulrang modda', on: true },
   { id: 'c-tract', spec: 'cord', label: 'Ötkazuvçi yöllar', on: true },
+  // heart specimen (assets/atlas/organs/): full-resolution BodyParts3D heart with baked natural colours
+  { id: 'h-wall', spec: 'heart', label: 'Yurak devori', mat: 'heart', on: true, outer: true, file: 'organs/h-wall' },
+  { id: 'h-cora', spec: 'heart', label: 'Toj arteriyalar', on: true, file: 'organs/h-cora' },
+  { id: 'h-corv', spec: 'heart', label: 'Yurak venalari', on: true, file: 'organs/h-corv' },
+  { id: 'h-great', spec: 'heart', label: 'Yirik tomirlar', on: true, file: 'organs/h-great' },
+  { id: 'h-valve', spec: 'heart', label: 'Qopqoqlar', file: 'organs/h-valve' },
 ].map((s) => ({ spec: 'body', ...s, file: s.file || (s.spec ? `nsa/${s.id}` : undefined) }));
 export const SPECS = [
-  { id: 'body', label: 'Butun tana' }, { id: 'brain', label: 'Miya' }, { id: 'skull', label: 'Bosh suyagi' },
+  { id: 'body', label: 'Butun tana' }, { id: 'heart', label: 'Yurak' }, { id: 'brain', label: 'Miya' }, { id: 'skull', label: 'Bosh suyagi' },
   { id: 'neck', label: 'Bosh va böyin' }, { id: 'ear', label: 'Çakka suyagi' }, { id: 'cord', label: 'Orqa miya' },
 ];

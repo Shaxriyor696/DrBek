@@ -2905,3 +2905,32 @@ a.m-goal { text-decoration: none; color: var(--text); }
 .c-b-stem { --dot: #E3C8B6; } .c-b-nerve, .c-e-nerve { --dot: #E9CF7A; } .c-b-tracts, .c-c-tract { --dot: #7FB36A; } .c-b-veins { --dot: #2F57B8; }
 .c-b-head, .c-n-muscle { --dot: #C4574C; } .c-s-bone, .c-n-bone, .c-e-bone { --dot: #E6DAC0; } .c-s-suture { --dot: #9C7A55; }
 .c-n-vessel, .c-e-vessel { --dot: #C0302B; } .c-n-gland { --dot: #D9A24A; } .c-e-inner { --dot: #E8C39A; } .c-c-other { --dot: #9FD0F0; } .c-c-grey { --dot: #C99F95; }
+.c-h-wall { --dot: #A83C30; } .c-h-cora { --dot: #C2412F; } .c-h-corv { --dot: #5B3A8C; } .c-h-great { --dot: #E3B9A2; } .c-h-valve { --dot: #EDDCC0; }
+/* 3D Anatomiya: organ tools (views, labels, beat) and leader-line labels */
+.atl-tools { position: absolute; right: 12px; top: 12px; z-index: 3; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; max-width: calc(100% - 420px); }
+.atl-tools[hidden] { display: none; }
+.atl-tseg { display: flex; gap: 2px; padding: 4px; border-radius: 12px; background: rgba(255,255,255,.88); border: 1px solid #E1EAF4; backdrop-filter: blur(8px); }
+.atl-tools button { height: 30px; padding: 0 12px; border: 0; border-radius: 9px; background: transparent; color: var(--text-2); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
+.atl-tseg button[aria-pressed="true"] { background: var(--primary); color: #fff; }
+.atl-tools .tg { height: 38px; background: rgba(255,255,255,.88); border: 1px solid #E1EAF4; border-radius: 12px; backdrop-filter: blur(8px); }
+.atl-tools .tg[aria-pressed="true"] { background: var(--accent); color: var(--primary); border-color: #C9DDF5; }
+.atl-labels { position: absolute; inset: 0; z-index: 1; pointer-events: none; }
+.atl-labels[hidden] { display: none; }
+.atl-lsvg { position: absolute; inset: 0; width: 100%; height: 100%; }
+.atl-lsvg line { stroke: #4C5F7A; stroke-width: 1; opacity: .55; }
+.atl-lsvg circle { fill: #fff; stroke: #0B66D0; stroke-width: 1.6; }
+.atl-lbl { position: absolute; transform: translateY(-50%); pointer-events: auto; padding: 2px 4px; border: 0; background: none; color: #1B2B44; font: inherit; font-size: 13px; font-weight: 600; cursor: pointer; white-space: nowrap; text-shadow: 0 0 6px #fff, 0 0 3px #fff; }
+.atl-lbl:hover { color: var(--primary); }
+@media (max-width: 1000px) { .atl-tools { max-width: calc(100% - 24px); top: 96px; right: auto; left: 12px; justify-content: flex-start; } }
+@media (max-width: 720px) {
+  .atl-tools { top: 86px; left: 8px; gap: 4px; }
+  .atl-tools button { height: 28px; padding: 0 9px; font-size: 12px; }
+  .atl-tools .tg { height: 36px; }
+  .atl-lbl { font-size: 11px; padding: 1px 2px; }
+  .atl-view:has(.atl-tools:not([hidden])) .atl-all { top: 128px; }
+}
+.atl-view:has(.atl-tools:not([hidden])) .atl-all { top: 100px; }
+@media (max-width: 720px) {
+  .atl-lbl { white-space: normal; max-width: 78px; line-height: 1.15; font-size: 11px; }
+  .atl-lbl.l { text-align: left; } .atl-lbl.r { text-align: right; }
+}

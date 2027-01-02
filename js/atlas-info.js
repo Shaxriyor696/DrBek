@@ -177,6 +177,11 @@ const SYS = {
   'c-other': ['Orqa miya', 'Orqa miya suyuqligi (likvor) orqa miyani örab turadi va uni himoya qiladi.'],
   'c-grey': ['Kulrang modda', 'Orqa miyaning kulrang moddasi kapalak şaklida. Old şoxlarida harakat, orqa şoxlarida sezgi neyronlari joylaşgan.'],
   'c-tract': ['Ötkazuvçi yöl', 'Orqa miya oq moddasidagi yöllar sezgi signallarini miyaga, harakat buyruqlarini esa miyadan pastga ötkazadi.'],
+  'h-wall': ['Yurak devori', 'Yurak devori asosan yurak muşagidan (miokard) iborat. Sirtidagi sariq yog‘ toj tomirlar va egatlar böylab joylaşadi va ularni himoya qiladi.'],
+  'h-cora': ['Arteriya', 'Toj arteriyalar aortaning boşlanğiç qismidan çiqadi va yurak muşagini kislorodga boy qon bilan ta’minlaydi. Ular torayib yoki berkilib qolsa, yurak infarkti rivojlanadi.'],
+  'h-corv': ['Vena', 'Yurak venalari yurak devoridan qonni yiğadi va toj sinus orqali öng bölmaçaga quyadi.'],
+  'h-great': ['Tomir', 'Yirik tomirlar: aorta va öpka poyasi qonni yurakdan olib ketadi, kovak venalar va öpka venalari esa qonni yurakka olib keladi.'],
+  'h-valve': ['Qopqoq', 'Yurak qopqoqlari qonni faqat bir yönalişda ötkazadi va uning orqaga qaytişiga yöl qöymaydi.'],
   integumentary: ['Teri', 'Teri tanani taşqi ta’sirlardan himoya qiladi, haroratni boşqaradi va sezgi retseptorlarini saqlaydi.'],
 };
 
@@ -188,6 +193,7 @@ const ALLOW = {
   arterial: /Arteriya|Vena|Tomir/, venous: /Arteriya|Vena|Tomir/, cardiac: /Yurak|klapan|Toj|Arteriya|Vena/,
   nervous: /Nerv|miya|Miya|Köprik|Talamus|Gipotalamus|Gippokamp|Qadoqsimon|böligi/, skeleton: /Suyak|Toğay/,
   'muscle-sup': /Muşak|Pay/, 'muscle-deep': /Muşak|Pay/,
+  'h-wall': /Qorinça|Bölmaça|Yurak/, 'h-cora': /Arteriya/, 'h-corv': /Vena|Sinus/, 'h-great': /Arteriya|Vena|Tomir|Aorta/, 'h-valve': /Qopqoq|Tavaqa/,
   's-bone': /Suyak|Toğay/, 'n-bone': /Suyak|Toğay/, 'e-bone': /Suyak/, 'n-vessel': /Arteriya|Vena|Tomir/, 'e-vessel': /Arteriya|Vena|Tomir/, 'b-veins': /Vena/,
   'b-cortex': /miya|Miya|böligi/, 'b-white': /Qadoqsimon|Nerv/, 'b-deep': /Talamus|Gipotalamus|Gippokamp|Gipofiz/, 'b-vent': /qorinçasi/, 'b-cereb': /Miyaça/,
   'b-stem': /Köprik|Uzunçoq|Örta miya/, 'b-nerve': /Nerv/, 'e-nerve': /Nerv/, 'b-tracts': /^$/, 'c-tract': /^$/, 'c-grey': /^$/, 'c-other': /^$/,
