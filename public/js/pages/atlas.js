@@ -77,25 +77,30 @@ if(vEye.z>.5){ tH=0.;
   vec3 c=mix(vec3(.003),iris,smoothstep(.26,.3,r));
   c=mix(c,vec3(.025,.014,.008),smoothstep(.8,.9,r));
   diffuseColor.rgb=mix(c,diffuseColor.rgb,smoothstep(.93,1.,r)); } }`;
+// Section ("Kesma"): one clipping plane for the whole scene. The back faces seen through the cut are drawn as the cut
+// surface: flat, facing the viewer, in the tissue's own colour a little darker, so a closed part reads as solid inside.
+export const CUT = { on: { value: 0 }, n: { value: null } };
 function tissue(mat, kind) {
   const m = kind === 'muscle', b = kind === 'bone', ht = kind === 'heart', lu = kind === 'lung';
   mat.onBeforeCompile = (sh) => {
+    sh.uniforms.uCutOn = CUT.on; sh.uniforms.uCapN = CUT.n;
     sh.vertexShader = sh.vertexShader
       .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nattribute vec3 fib; attribute float tis; varying float vTis;' : ''}${b ? '\nattribute vec3 eyeuv; varying vec3 vEye;' : ''}${ht ? '\nattribute float _fat; varying float vFat;' : ''}`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>\n${m
         ? 'vec3 fa=normalize(fib+vec3(1e-6));vec3 fu=normalize(cross(fa,abs(fa.y)<.95?vec3(0.,1.,0.):vec3(1.,0.,0.)));vec3 fv=cross(fa,fu);vTP=vec3(dot(position,fu),dot(position,fv),dot(position,fa));vTis=tis;'
         : `vTP=position;${b ? 'vEye=eyeuv;' : ''}${ht ? 'vFat=_fat;' : ''}`}`);
     sh.fragmentShader = sh.fragmentShader
-      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nvarying float vTis;' : ''}${b ? '\nvarying vec3 vEye;' : ''}${ht ? '\nvarying float vFat;' : ''}\n${NOISE}${lu ? CELL : ''}`)
+      .replace('#include <common>', `#include <common>\nuniform float uCutOn; uniform vec3 uCapN;\nvarying vec3 vTP;${m ? '\nvarying float vTis;' : ''}${b ? '\nvarying vec3 vEye;' : ''}${ht ? '\nvarying float vFat;' : ''}\n${NOISE}${lu ? CELL : ''}`)
       .replace('#include <color_fragment>', `#include <color_fragment>\n${HEIGHT[kind]}\ndiffuseColor.rgb*=clamp(1.+tH*tC,.6,1.4);${b ? EYE : ''}`)
       .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>${m ? '\nroughnessFactor=mix(roughnessFactor,.3,vTis);' : ''}${b ? '\nif(vEye.z>.5) roughnessFactor=vEye.z<1.5?.06:.2;' : ''}${ht ? '\nroughnessFactor=mix(.34,.42,fat)-.08*rid*fat;' : ''}`)
       .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
 {vec3 dpx=dFdx(-vViewPosition)*1000.,dpy=dFdy(-vViewPosition)*1000.;vec2 dH=vec2(dFdx(tH),dFdy(tH));
  vec3 R1=cross(dpy,normal),R2=cross(normal,dpx);float det=dot(dpx,R1)*faceDirection;
- if(abs(det)>1e-9) normal=normalize(abs(det)*normal-sign(det)*(dH.x*R1+dH.y*R2));}`);
+ if(abs(det)>1e-9) normal=normalize(abs(det)*normal-sign(det)*(dH.x*R1+dH.y*R2));}
+if(uCutOn>.5&&!gl_FrontFacing){normal=normalize(uCapN+.18*normal*vec3(1.,1.,0.));diffuseColor.rgb*=.78;}`);
     if (b) sh.fragmentShader = sh.fragmentShader.replace('#include <lights_physical_fragment>', '#include <lights_physical_fragment>\n#ifdef USE_CLEARCOAT\nif(vEye.z>.5){material.clearcoat=1.;material.clearcoatRoughness=.04;}\n#endif');
   };
-  mat.customProgramCacheKey = () => `tissue-${kind}-3`;
+  mat.customProgramCacheKey = () => `tissue-${kind}-4`;
   return mat;
 }
 const hash1 = (s) => { let x = 2166136261; for (let i = 0; i < s.length; i++) x = Math.imul(x ^ s.charCodeAt(i), 16777619); return ((x >>> 0) / 4294967295) * 2 - 1; };
@@ -156,7 +161,7 @@ export async function atlas({ el, setTitle }) {
     h('div', { class: 'atl-more' },
       h('div', { class: 'atl-h' }, h('span', {}, 'Tizimlar'), h('button', { type: 'button', class: 'atl-shut', 'aria-label': 'Yopiş', onclick: () => sheet(false) }, icon('x', 'sm'))), sysList,
       h('label', { class: 'atl-xray' }, h('span', {}, icon('eye', 'sm'), 'Taşqi qatlam'), xray),
-      h('p', { class: 'atl-credit' }, 'Modellar: BodyParts3D © DBCLS (CC BY 4.0; a’zolar va yurak iMedu tomonidan qayta işlangan), Écorché va Z-Anatomy (CC BY-SA 4.0); miya va bosh: SPL/PNL atlaslari (3D Slicer litsenziyasi), HCP-1065 traktlar (CC BY-SA 4.0), VENAT venalar (CC BY 4.0), OpenEar (CC BY 4.0), PAM50 orqa miya (MIT). Faqat ta’lim uçun.')));
+      h('p', { class: 'atl-credit' }, 'Modellar: BodyParts3D © DBCLS (CC BY 4.0; a’zolar va yurak iMedu tomonidan qayta işlangan), Écorché va Z-Anatomy (CC BY-SA 4.0); miya va bosh: SPL/PNL atlaslari (3D Slicer litsenziyasi), HCP-1065 traktlar (CC BY-SA 4.0), VENAT venalar (CC BY 4.0), OpenEar (CC BY 4.0), PAM50 orqa miya (MIT); buyrak va yurak içi, ayol jinsiy a’zolari: HuBMAP Human Reference Atlas (CC BY 4.0). Faqat ta’lim uçun.')));
   const wrap = h('div', { class: 'atl-wrap' }, h('div', { class: 'atl-view' }, stage, loading, viewBar, info), side);
   mount(el, h('div', { class: 'atl' },
     h('div', { class: 'atl-head' }, h('h1', {}, '3D Anatomiya'), h('span', {}, 'Butun inson tanasi: suyaklar, muşaklar, a’zolar, qon tomirlar va nervlar')), wrap));
@@ -184,6 +189,8 @@ export async function atlas({ el, setTitle }) {
   renderer.outputColorSpace = THREE.SRGBColorSpace;
   renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.0;
   stage.append(renderer.domElement);
+  const cutPlane = new THREE.Plane(new THREE.Vector3(0, 0, -1), 1e3); CUT.n.value = new THREE.Vector3(0, 0, 1); CUT.on.value = 0;
+  const kept = (p) => !CUT.on.value || cutPlane.distanceToPoint(p) >= -1e-4; // a point the section has not cut away
   const scene = new THREE.Scene();
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.75;
@@ -199,7 +206,7 @@ export async function atlas({ el, setTitle }) {
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true; controls.dampingFactor = 0.08; controls.minDistance = 0.15; controls.maxDistance = 7; controls.screenSpacePanning = true;
   // phones: a tall narrow view with the search bar over its bottom, so the body sits a little higher and further away
-  const HOME = phoneQ.matches ? { t: new THREE.Vector3(0, 0.76, 0), d: 4.5, dir: new THREE.Vector3(0, 0.08, 1).normalize() } : { t: new THREE.Vector3(0, 0.87, 0), d: 4.4, dir: new THREE.Vector3(0, 0.08, 1).normalize() };
+  const HOME = phoneQ.matches ? { t: new THREE.Vector3(0, 0.9, 0), d: 5.1, dir: new THREE.Vector3(0, 0.08, 1).normalize() } : { t: new THREE.Vector3(0, 0.98, 0), d: 4.75, dir: new THREE.Vector3(0, 0.08, 1).normalize() };
   function setView(dir, t = HOME.t, d = HOME.d, instant = false) {
     flyTo(t.clone(), t.clone().add(dir.clone().normalize().multiplyScalar(d)), instant);
   }
@@ -239,12 +246,15 @@ export async function atlas({ el, setTitle }) {
 
   // ---------- materials ----------
   const mats = {
-    bone: tissue(new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.55, metalness: 0, clearcoat: 0.15, clearcoatRoughness: 0.5 }), 'bone'),
+    bone: tissue(new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.42, metalness: 0, clearcoat: 0.35, clearcoatRoughness: 0.35 }), 'bone'),
     muscle: tissue(new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.5, sheen: 0.45, sheenRoughness: 0.55, sheenColor: new THREE.Color(0xff8a78), clearcoat: 0.32, clearcoatRoughness: 0.3 }), 'muscle'),
     organ: tissue(new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.48, clearcoat: 0.45, clearcoatRoughness: 0.24, sheen: 0.25, sheenColor: new THREE.Color(0xffd0c4) }), 'organ'),
     skin: new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.5, sheen: 0.4, sheenColor: new THREE.Color(0xffc4b0), transparent: true, opacity: 0.35, depthWrite: false }),
   };
   mats.muscleSup = tissue(mats.muscle.clone(), 'muscle');
+  // vessels and nerves: wet, glossy tubes
+  mats.vessel = tissue(new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.3, clearcoat: 0.85, clearcoatRoughness: 0.14, sheen: 0.2, sheenColor: new THREE.Color(0xffd6cc) }), 'organ');
+  const VESSEL_RE = /^(arterial|venous|nervous)$|art$|vein$|veins$|^h-cor[av]$|^h-great$|vessel$|nerve$|^o-mves$|^o-portal$/;
   const outerMats = [mats.muscleSup];
   // the selected part glows through whatever covers it (depth test off), drawn last
   const hiMat = new THREE.MeshStandardMaterial({ color: 0x5aa9ff, emissive: 0x0b66d0, emissiveIntensity: 0.6, roughness: 0.4, transparent: true, opacity: 0.78, depthTest: false, depthWrite: false });
@@ -260,7 +270,7 @@ export async function atlas({ el, setTitle }) {
   // Écorché vertex colours carry baked occlusion (value) and a muscle-belly / tendon mask (saturation) but muddy hues;
   // keep the shading and the mask, repaint with fresh tissue colours, and give every part a slight tone of its own.
   const lin = (hex) => new THREE.Color().setHex(hex).convertSRGBToLinear();
-  const TONE = { belly: lin(0xbd3b33), deep: lin(0xad3631), tendon: lin(0xf3f1ee), bone: lin(0xe7e2d8), cart: lin(0xe9ecea), sclera: lin(0xf4efe9) };
+  const TONE = { belly: lin(0xbd3b33), deep: lin(0xad3631), tendon: lin(0xf3f1ee), bone: lin(0xeadcc0), cart: lin(0xe9ecea), sclera: lin(0xf4efe9) };
   const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
   function merge(list, colorOf, kind) {
     let nv = 0, ni = 0;
@@ -369,7 +379,7 @@ export async function atlas({ el, setTitle }) {
         colorOf = (n) => colorFor(S.id, n);
         kind = S.mat === 'bone' ? 'bone' : S.mat === 'muscle' ? 'muscle' : null;
         const base = S.id === 'integumentary' ? mats.skin : S.mat === 'bone' ? mats.bone : S.mat === 'muscle' ? mats.muscle : S.mat === 'heart' ? (mats.heart ||= tissue(mats.organ.clone(), 'heart')) : S.mat === 'lung' ? (mats.lung ||= tissue(mats.organ.clone(), 'lung'))
-          : S.mat === 'glass' ? (mats.glass ||= new THREE.MeshPhysicalMaterial({ vertexColors: true, transparent: true, opacity: 0.07, roughness: 0.03, clearcoat: 1, clearcoatRoughness: 0.02, depthWrite: false })) : mats.organ;
+          : VESSEL_RE.test(S.id) && !S.mat ? mats.vessel : S.mat === 'glass' ? (mats.glass ||= new THREE.MeshPhysicalMaterial({ vertexColors: true, transparent: true, opacity: 0.07, roughness: 0.03, clearcoat: 1, clearcoatRoughness: 0.02, depthWrite: false })) : mats.organ;
         mat = S.outer && S.id !== 'integumentary' ? tissue(base.clone(), kind || (S.mat === 'heart' ? 'heart' : S.mat === 'lung' ? 'lung' : 'organ')) : base;
         if (mat !== base) outerMats.push(mat);
       }
@@ -439,7 +449,32 @@ export async function atlas({ el, setTitle }) {
   // ---------- organ tools: preset views, labels with leader lines, the beating heart ----------
   // Each organ specimen may give views (which of its layers show, and how see-through the outer one is), main labels
   // (part name -> short Uzbek label; only the ones facing the camera and not hidden behind something are drawn) and a beat.
+  const BODY_IDS = ['skeleton','muscle-deep','muscle-sup','cardiac','arterial','venous','nervous','respiratory','digestive','urinary','reproductive','endocrine','lymphatic','sensory','connective','integumentary'];
+  const only = (on, extra = {}) => ({ on, off: BODY_IDS.filter((x) => !on.includes(x)), xray: 100, ...extra });
   const SPEC_UI = {
+    body: {
+      views: [['Muşaklar', only(['skeleton', 'muscle-sup'])],
+        ['Barça tizimlar', only(['skeleton', 'cardiac', 'arterial', 'venous', 'nervous', 'respiratory', 'digestive', 'urinary', 'reproductive', 'endocrine', 'lymphatic', 'sensory'])],
+        ['Skelet', only(['skeleton', 'connective'])], ['Qon aylaniş', only(['skeleton', 'cardiac', 'arterial', 'venous'])], ['Nerv tizimi', only(['skeleton', 'nervous', 'sensory'])],
+        ['A’zolar', only(['skeleton', 'cardiac', 'respiratory', 'digestive', 'urinary', 'reproductive', 'endocrine', 'lymphatic'], { xray: 100 })]],
+    },
+    kidin: {
+      views: [['Kesma', { on: ['k-cortex', 'k-col', 'k-pyr', 'k-sinus'], off: ['k-caps'], xray: 100, cut: 50 }], ['Taşqi', { on: ['k-cortex', 'k-caps'], xray: 100, cut: 0 }], ['Piramidalar', { on: ['k-pyr', 'k-sinus'], off: ['k-cortex', 'k-col', 'k-caps'], xray: 100, cut: 0 }]],
+      labels: [['Renal cortex', 'Pöstloq qavat'], ['Renal columns', 'Buyrak ustuni'], ['Renal pyramid 1', 'Piramida'], ['Renal pyramid 7', 'Piramida'], ['Renal pyramid 11', 'Piramida'], ['Renal sinus', 'Buyrak sinusi'], ['Fibrous capsule of kidney', 'Fibroz kapsula']],
+      cut: 50,
+    },
+    heartin: {
+      views: [['Kesma', { on: ['hi-wall', 'hi-pap', 'hi-valve'], xray: 100, cut: 50 }], ['Taşqi', { on: ['hi-wall', 'hi-pap', 'hi-valve'], xray: 100, cut: 0 }], ['Qopqoqlar', { on: ['hi-valve', 'hi-pap'], off: ['hi-wall'], xray: 100, cut: 0 }]],
+      labels: [['Left ventricle', 'Çap qorinça'], ['Right ventricle', 'Öng qorinça'], ['Left atrium', 'Çap bölmaça'], ['Right atrium', 'Öng bölmaça'], ['Interventricular septum', 'Qorinçalararo tösiq'],
+        ['Mitral valve', 'Mitral qopqoq'], ['Tricuspid valve', 'Uç tavaqali qopqoq'], ['Aortic valve', 'Aorta qopqoği'], ['Pulmonary valve', 'Öpka poyasi qopqoği'], ['Anterolateral papillary muscle', 'Sörğiçsimon muşak'], ['Posteromedial papillary muscle', 'Sörğiçsimon muşak']],
+      cut: 50, beat: true,
+    },
+    fem: {
+      views: [['Taşqi', { on: ['f-uterus', 'f-tube', 'f-ovary'], xray: 100, cut: 0 }], ['Kesma', { on: ['f-uterus', 'f-tube', 'f-ovary'], xray: 100, cut: 50 }]],
+      labels: [['Fundus of uterus', 'Baçadon tubi'], ['Body of uterus', 'Baçadon tanasi'], ['Cervix', 'Baçadon böyni'], ['Left ovary', 'Tuxumdon'], ['Right ovary', 'Tuxumdon'],
+        ['Left ampulla of uterine tube', 'Nay ampulasi'], ['Right fimbriae of uterine tube', 'Popukçalar'], ['Left isthmus of uterine tube', 'Nay böyinçasi'], ['Right infundibulum of uterine tube', 'Nay voronkasi']],
+      dir: [0, 0.75, 1],
+    },
     heart: {
       views: [
         ['Taşqi', { on: ['h-wall', 'h-cora', 'h-corv', 'h-great'], off: ['h-valve'], xray: 100, dir: [0.32, 0.06, 1] }],
@@ -506,19 +541,49 @@ export async function atlas({ el, setTitle }) {
   const lblLayer = h('div', { class: 'atl-labels', hidden: true }); lblLayer.append(lblSvg);
   stage.after(lblLayer);
   let labelsOn = true, beating = false, anchors = [], pickT = 0;
+  // Kesma: a slider moves a cutting plane through the specimen from the side the viewer looks at (snapped to the nearest
+  // anatomical plane: frontal, sagittal or horizontal), so the inside (chambers, pyramids, cavities) shows.
+  let cutV = 0, cutAx = null;
+  function cutAxis(dir) {
+    const d = dir ? new THREE.Vector3(...dir) : camera.position.clone().sub(controls.target); const a = [Math.abs(d.x), Math.abs(d.y), Math.abs(d.z)];
+    const i = a.indexOf(Math.max(...a)); const v = new THREE.Vector3(); v.setComponent(i, Math.sign(d.getComponent(i)) || 1); return v;
+  }
+  function applyCut() {
+    const on = cutV > 0; const was = !!CUT.on.value; CUT.on.value = on ? 1 : 0;
+    renderer.clippingPlanes = on ? [cutPlane] : [];
+    if (on !== was) scene.traverse((o) => { if (o.isMesh && o.material?.onBeforeCompile && o.material !== hiMat) { o.material.side = on ? THREE.DoubleSide : THREE.FrontSide; o.material.needsUpdate = true; } });
+    if (on) {
+      if (!cutAx) cutAx = cutAxis();
+      let lo = Infinity, hi = -Infinity; const c = new THREE.Vector3();
+      for (const S of sys.values()) if (S.mesh && S.mesh.visible) { const b = S.mesh.geometry.boundingBox; for (let k = 0; k < 8; k++) { c.set(k & 1 ? b.max.x : b.min.x, k & 2 ? b.max.y : b.min.y, k & 4 ? b.max.z : b.min.z); const t = c.dot(cutAx); lo = Math.min(lo, t); hi = Math.max(hi, t); } }
+      if (lo < hi) cutPlane.set(cutAx.clone().negate(), hi - (cutV / 100) * (hi - lo) * 0.98);
+    }
+    need(); schedulePick(120);
+  }
+  function resetCut() { cutV = 0; cutAx = null; applyCut(); }
+  let cutUI = null; // set the slider, the button and the plane together (dir: the view the cut is made from)
+  function setCut(v, dir) { cutV = v; cutAx = v ? cutAxis(dir) : null; if (cutUI) { cutUI.cb.setAttribute('aria-pressed', String(v > 0)); cutUI.cw.hidden = !v; cutUI.cr.value = v; } applyCut(); }
   function buildTools() {
-    const U = SPEC_UI[cur]; beat(false);
-    if (!U) { tools.hidden = true; lblLayer.hidden = true; anchors = []; return; }
+    const U = SPEC_UI[cur] || {}; beat(false); resetCut();
     const vbs = (U.views || []).map(([t, v], i) => h('button', { type: 'button', 'aria-pressed': String(i === 0), onclick: (e) => { vbs.forEach((b) => b.setAttribute('aria-pressed', String(b === e.currentTarget))); applyPreset(v); } }, t));
-    const lb = h('button', { type: 'button', class: 'tg', 'aria-pressed': String(labelsOn), onclick: () => { labelsOn = !labelsOn; lb.setAttribute('aria-pressed', String(labelsOn)); schedulePick(0); } }, icon('type', 'sm'), 'Yozuvlar');
+    const lb = U.labels ? h('button', { type: 'button', class: 'tg', 'aria-pressed': String(labelsOn), onclick: () => { labelsOn = !labelsOn; lb.setAttribute('aria-pressed', String(labelsOn)); schedulePick(0); } }, icon('type', 'sm'), 'Yozuvlar') : null;
     const bb = U.beat || U.anim ? h('button', { type: 'button', class: 'tg', 'aria-pressed': 'false', onclick: () => { beat(!beating); bb.setAttribute('aria-pressed', String(beating)); } }, icon(U.anim === 'breath' ? 'cloud' : 'heart', 'sm'), U.anim === 'breath' ? 'Nafas' : 'Uriş') : null;
-    mount(tools, vbs.length ? h('div', { class: 'atl-tseg' }, ...vbs) : null, lb, bb);
-    tools.hidden = false; schedulePick(0);
+    const cr = h('input', { type: 'range', min: 0, max: 100, value: 0, 'aria-label': 'Kesma çuqurligi' });
+    cr.addEventListener('pointerdown', () => { if (!cutV) cutAx = null; });
+    cr.addEventListener('input', () => { cutV = +cr.value; if (!cutV) cutAx = null; applyCut(); });
+    const cw = h('label', { class: 'atl-cutr', hidden: true }, cr);
+    const cb = h('button', { type: 'button', class: 'tg', 'aria-pressed': 'false', title: 'A’zoni kesib, içini körsatiş', onclick: () => {
+      const on = cb.getAttribute('aria-pressed') !== 'true'; cb.setAttribute('aria-pressed', String(on)); cw.hidden = !on;
+      setCut(on ? 50 : 0); } }, icon('scissors', 'sm'), 'Kesma');
+    cutUI = { cb, cw, cr };
+    mount(tools, vbs.length ? h('div', { class: 'atl-tseg' }, ...vbs) : null, lb, bb, cb, cw);
+    tools.hidden = false; if (U.cut) setCut(U.cut, U.dir || [0, 0.08, 1]); schedulePick(0);
   }
   async function applyPreset(v) {
     select(null);
     await Promise.all([...(v.on || []).map((id) => sys.get(id) && setOn(sys.get(id), true)), ...(v.off || []).map((id) => sys.get(id) && setOn(sys.get(id), false))]);
     xray.value = v.xray ?? 100; xray.dispatchEvent(new Event('input'));
+    if (v.cut !== undefined) setCut(v.cut, v.dir || SPEC_UI[cur]?.dir || [0, 0.08, 1]);
     if (v.zoom) { const b = new THREE.Box3(); for (const x of sys.values()) if (x.mesh && x.mesh.visible) b.union(x.mesh.geometry.boundingBox); setView(new THREE.Vector3(...v.dir), b.getCenter(new THREE.Vector3()), HOME.d * v.zoom); }
     else if (v.dir) setView(new THREE.Vector3(...v.dir)); else schedulePick(0);
   }
@@ -560,14 +625,14 @@ export async function atlas({ el, setTitle }) {
       const step = Math.max(3, Math.floor(part.count / 160 / 3) * 3); const cand = [];
       for (let k = part.start; k < part.start + part.count; k += step) {
         const vi = I[k]; lv.fromBufferAttribute(P, vi); ln.fromBufferAttribute(N, vi);
-        const to = cam.clone().sub(lv).normalize(); const f = ln.dot(to); if (f < 0.35) continue;
+        if (!kept(lv)) continue; const to = cam.clone().sub(lv).normalize(); const f = ln.dot(to); if (f < 0.35) continue;
         cand.push([f - 0.6 * lv.distanceTo(ctr) / rad, vi]);
       }
       cand.sort((a, c) => c[0] - a[0]);
       for (const [, vi] of cand.slice(0, 3)) {
         const pw = new THREE.Vector3().fromBufferAttribute(P, vi); const d = pw.distanceTo(cam);
         lray.set(cam, pw.clone().sub(cam).normalize()); lray.far = d + 0.01;
-        const hit = lray.intersectObjects(meshes, false)[0];
+        const hit = lray.intersectObjects(meshes, false).find((x) => kept(x.point));
         if (hit && (hit.distance > d - 0.0025 || (hit.object === S.mesh && findPart(S, hit.faceIndex) === part))) { out.push({ S, part, vi, text }); break; }
       }
     }
@@ -677,7 +742,7 @@ export async function atlas({ el, setTitle }) {
     ndc.set(((e.clientX - r.left) / r.width) * 2 - 1, -((e.clientY - r.top) / r.height) * 2 + 1);
     ray.setFromCamera(ndc, camera);
     const vis = [...sys.values()].filter((x) => x.mesh && x.mesh.visible && !(x.outer && xray.value < 35)).map((x) => x.mesh);
-    const hit = ray.intersectObjects(vis, false)[0];
+    const hit = ray.intersectObjects(vis, false).find((x) => kept(x.point));
     if (!hit) { select(null); return; }
     const S = hit.object.userData.sys; const part = findPart(S, hit.faceIndex);
     select(part ? { S, part } : null);
@@ -685,7 +750,7 @@ export async function atlas({ el, setTitle }) {
 
   // ---------- search ----------
   let index = null;
-  async function loadIndex() { if (!index) index = Promise.all([`${A}index.json`, `${A}nsa/index.json`, `${A}organs/index.json`, `${A}organs/index2.json`].map((u) => fetch(u).then((r) => (r.ok ? r.json() : [])).catch(() => []))).then((ls) => ls.flat().map(([n, s]) => ({ n, s, uz: uzName(n) }))); return index; }
+  async function loadIndex() { if (!index) index = Promise.all([`${A}index.json`, `${A}nsa/index.json`, `${A}organs/index.json`, `${A}organs/index2.json`, `${A}organs/index3.json`].map((u) => fetch(u).then((r) => (r.ok ? r.json() : [])).catch(() => []))).then((ls) => ls.flat().map(([n, s]) => ({ n, s, uz: uzName(n) }))); return index; }
   const norm = (s) => s.toLowerCase().replace(/[’'`ʻ]/g, '').replace(/ş/g, 'sh').replace(/ç/g, 'ch').replace(/ö/g, 'o').replace(/ğ/g, 'g');
   let st = 0;
   searchIn.addEventListener('input', () => { clearTimeout(st); st = setTimeout(runSearch, 120); });
@@ -713,7 +778,7 @@ export async function atlas({ el, setTitle }) {
   try {
     for (const S of sys.values()) if (vis(S)) await ensure(S, (e) => { if (e.total) small.textContent = `${Math.round((e.loaded / e.total) * 100)}%`; });
     for (const S of sys.values()) if (S.mesh) S.mesh.visible = vis(S);
-    need(); loading.classList.add('done');
+    need(); loading.classList.add('done'); buildTools();
   } catch (e) { loading.querySelector('b').textContent = 'Model yuklanmadi. Internetni tekşirib, sahifani yangilang.'; return; }
 
   // ---------- loop ----------
@@ -731,7 +796,8 @@ export async function atlas({ el, setTitle }) {
     if (dirty > 0) {
       // weak GPUs: if frames keep coming slower than ~22 fps while moving, drop AO, then the supersampling
       if (last && now - last < 250) { slow = slow * 0.9 + (now - last > 45 ? 0.1 : 0); if (slow > 0.88 && quality > 0) degrade(); }
-      last = now; dirty--; composer.render(); placeLabels();
+      last = now; dirty--; if (CUT.on.value) { camera.updateMatrixWorld(); CUT.n.value.copy(cutPlane.normal).negate().transformDirection(camera.matrixWorldInverse); }
+      composer.render(); placeLabels();
     } else last = 0;
     if (alive) requestAnimationFrame(frame);
   }

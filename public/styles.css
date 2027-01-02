@@ -2907,7 +2907,7 @@ a.m-goal { text-decoration: none; color: var(--text); }
 .c-n-vessel, .c-e-vessel { --dot: #C0302B; } .c-n-gland { --dot: #D9A24A; } .c-e-inner { --dot: #E8C39A; } .c-c-other { --dot: #9FD0F0; } .c-c-grey { --dot: #C99F95; }
 .c-h-wall { --dot: #A83C30; } .c-h-cora { --dot: #C2412F; } .c-h-corv { --dot: #5B3A8C; } .c-h-great { --dot: #E3B9A2; } .c-h-valve { --dot: #EDDCC0; }
 /* 3D Anatomiya: organ tools (views, labels, beat) and leader-line labels */
-.atl-tools { position: absolute; right: 12px; top: 12px; z-index: 3; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; max-width: calc(100% - 420px); }
+.atl-tools { position: absolute; right: 12px; top: 12px; z-index: 3; display: flex; gap: 6px; align-items: center; flex-wrap: wrap; justify-content: flex-end; max-width: calc(100% - 240px); }
 .atl-tools[hidden] { display: none; }
 .atl-tseg { display: flex; gap: 2px; padding: 4px; border-radius: 12px; background: rgba(255,255,255,.88); border: 1px solid #E1EAF4; backdrop-filter: blur(8px); }
 .atl-tools button { height: 30px; padding: 0 12px; border: 0; border-radius: 9px; background: transparent; color: var(--text-2); font: inherit; font-size: 13px; font-weight: 700; cursor: pointer; white-space: nowrap; display: inline-flex; align-items: center; gap: 6px; }
@@ -2948,3 +2948,8 @@ a.m-goal { text-decoration: none; color: var(--text); }
 .atl-lsvg circle { fill: #0B1A31; stroke: #fff; stroke-width: 1.6; }
 .atl-lbl { color: #F2F7FD; text-shadow: 0 0 6px rgba(7,18,36,.9), 0 0 2px rgba(7,18,36,.9); }
 .atl-lbl:hover { color: #8CC4FF; }
+/* Kesma (section) slider */
+.atl-cutr { display: flex; align-items: center; height: 38px; padding: 0 12px; border-radius: 12px; background: rgba(255,255,255,.88); border: 1px solid #E1EAF4; backdrop-filter: blur(8px); }
+.atl-cutr[hidden] { display: none; }
+.atl-cutr input { width: 96px; accent-color: var(--primary); }
+@media (max-width: 720px) { .atl-cutr { height: 36px; padding: 0 10px; } .atl-cutr input { width: 110px; } }
