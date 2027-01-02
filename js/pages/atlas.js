@@ -1,10 +1,10 @@
 // 3D Anatomiya: the whole body (Écorché skeleton + muscles, BodyParts3D organs, vessels and nerves) in one three.js scene.
 // Every system is merged into one mesh (a few draw calls even on phones); parts are index ranges inside it, so a part can be
 // picked, highlighted, hidden or isolated without thousands of objects.
-import { h, icon, mount, toast } from '../ui.js?v=f1a8c3d5';
-import { uzName, SYSTEMS } from '../atlas-names.js?v=f1a8c3d5';
-import { partInfo } from '../atlas-info.js?v=f1a8c3d5';
-import { navigate } from '../main.js?v=f1a8c3d5';
+import { h, icon, mount, toast } from '../ui.js?v=a2b9d4e6';
+import { uzName, SYSTEMS } from '../atlas-names.js?v=a2b9d4e6';
+import { partInfo } from '../atlas-info.js?v=a2b9d4e6';
+import { navigate } from '../main.js?v=a2b9d4e6';
 
 const V = '/vendor/three/';
 const A = '/assets/atlas/';
@@ -34,24 +34,36 @@ const HEIGHT = {
   bone: 'float tH=tOct(vTP*380.,.05)+tOct(vTP*1400.,.03); float tC=1.6;',
   organ: 'float tH=tOct(vTP*140.,.07)+tOct(vTP*560.,.025); float tC=.9;',
 };
+// Eyes: the Écorché cornea carries a flat disc coordinate (eyeuv.xy, 0 at its centre, 1 at its rim; eyeuv.z = 1 cornea,
+// 2 sclera); the iris (brown, with radial fibres), the pupil and the dark limbal ring are drawn per pixel, so they stay sharp.
+const EYE = `
+if(vEye.z>.5){ tH=0.;
+ if(vEye.z<1.5){ float r=length(vEye.xy); float an=atan(vEye.y,vEye.x);
+  float st=tNoise(vec3(an*11.,r*5.,1.))*.55+tNoise(vec3(an*29.,r*12.,7.))*.45;
+  vec3 iris=mix(vec3(.055,.024,.010),vec3(.24,.12,.045),smoothstep(.32,.8,r))*(.65+.7*st);
+  iris=mix(iris,vec3(.33,.2,.07),smoothstep(.34,.42,r)*(1.-smoothstep(.42,.5,r))*.55);
+  vec3 c=mix(vec3(.003),iris,smoothstep(.26,.3,r));
+  c=mix(c,vec3(.025,.014,.008),smoothstep(.8,.9,r));
+  diffuseColor.rgb=mix(c,diffuseColor.rgb,smoothstep(.93,1.,r)); } }`;
 function tissue(mat, kind) {
-  const m = kind === 'muscle';
+  const m = kind === 'muscle', b = kind === 'bone';
   mat.onBeforeCompile = (sh) => {
     sh.vertexShader = sh.vertexShader
-      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nattribute vec3 fib; attribute float tis; varying float vTis;' : ''}`)
+      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nattribute vec3 fib; attribute float tis; varying float vTis;' : ''}${b ? '\nattribute vec3 eyeuv; varying vec3 vEye;' : ''}`)
       .replace('#include <begin_vertex>', `#include <begin_vertex>\n${m
         ? 'vec3 fa=normalize(fib+vec3(1e-6));vec3 fu=normalize(cross(fa,abs(fa.y)<.95?vec3(0.,1.,0.):vec3(1.,0.,0.)));vec3 fv=cross(fa,fu);vTP=vec3(dot(position,fu),dot(position,fv),dot(position,fa));vTis=tis;'
-        : 'vTP=position;'}`);
+        : `vTP=position;${b ? 'vEye=eyeuv;' : ''}`}`);
     sh.fragmentShader = sh.fragmentShader
-      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nvarying float vTis;' : ''}\n${NOISE}`)
-      .replace('#include <color_fragment>', `#include <color_fragment>\n${HEIGHT[kind]}\ndiffuseColor.rgb*=clamp(1.+tH*tC,.6,1.4);`)
-      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>${m ? '\nroughnessFactor=mix(roughnessFactor,.3,vTis);' : ''}`)
+      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nvarying float vTis;' : ''}${b ? '\nvarying vec3 vEye;' : ''}\n${NOISE}`)
+      .replace('#include <color_fragment>', `#include <color_fragment>\n${HEIGHT[kind]}\ndiffuseColor.rgb*=clamp(1.+tH*tC,.6,1.4);${b ? EYE : ''}`)
+      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>${m ? '\nroughnessFactor=mix(roughnessFactor,.3,vTis);' : ''}${b ? '\nif(vEye.z>.5) roughnessFactor=vEye.z<1.5?.06:.2;' : ''}`)
       .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
 {vec3 dpx=dFdx(-vViewPosition)*1000.,dpy=dFdy(-vViewPosition)*1000.;vec2 dH=vec2(dFdx(tH),dFdy(tH));
  vec3 R1=cross(dpy,normal),R2=cross(normal,dpx);float det=dot(dpx,R1)*faceDirection;
  if(abs(det)>1e-9) normal=normalize(abs(det)*normal-sign(det)*(dH.x*R1+dH.y*R2));}`);
+    if (b) sh.fragmentShader = sh.fragmentShader.replace('#include <lights_physical_fragment>', '#include <lights_physical_fragment>\n#ifdef USE_CLEARCOAT\nif(vEye.z>.5){material.clearcoat=1.;material.clearcoatRoughness=.04;}\n#endif');
   };
-  mat.customProgramCacheKey = () => `tissue-${kind}`;
+  mat.customProgramCacheKey = () => `tissue-${kind}-2`;
   return mat;
 }
 const hash1 = (s) => { let x = 2166136261; for (let i = 0; i < s.length; i++) x = Math.imul(x ^ s.charCodeAt(i), 16777619); return ((x >>> 0) / 4294967295) * 2 - 1; };
@@ -194,14 +206,14 @@ export async function atlas({ el, setTitle }) {
   // Écorché vertex colours carry baked occlusion (value) and a muscle-belly / tendon mask (saturation) but muddy hues;
   // keep the shading and the mask, repaint with fresh tissue colours, and give every part a slight tone of its own.
   const lin = (hex) => new THREE.Color().setHex(hex).convertSRGBToLinear();
-  const TONE = { belly: lin(0xbd3b33), deep: lin(0xad3631), tendon: lin(0xf3f1ee), bone: lin(0xe7e2d8), cart: lin(0xe9ecea) };
+  const TONE = { belly: lin(0xbd3b33), deep: lin(0xad3631), tendon: lin(0xf3f1ee), bone: lin(0xe7e2d8), cart: lin(0xe9ecea), sclera: lin(0xf4efe9) };
   const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
   function merge(list, colorOf, kind) {
     let nv = 0, ni = 0;
     for (const { mesh } of list) { nv += mesh.geometry.attributes.position.count; ni += mesh.geometry.index ? mesh.geometry.index.count : mesh.geometry.attributes.position.count; }
     const P = new Float32Array(nv * 3), N = new Float32Array(nv * 3), K = new Float32Array(nv * 3), I = new Uint32Array(ni);
     const musc = kind === 'muscle' || kind === 'deep';
-    const T = musc ? new Float32Array(nv) : null, F = musc ? new Float32Array(nv * 3) : null;
+    const T = musc ? new Float32Array(nv) : null, F = musc ? new Float32Array(nv * 3) : null, E = kind === 'bone' ? new Float32Array(nv * 3) : null;
     const parts = []; let vo = 0, io = 0;
     for (const { mesh, name } of list) {
       mesh.updateWorldMatrix(true, false); nm3.getNormalMatrix(mesh.matrixWorld);
@@ -213,6 +225,7 @@ export async function atlas({ el, setTitle }) {
       if (c && kind) for (let i = 0; i < c.count; i++) maxV = Math.max(maxV, c.getX(i), c.getY(i), c.getZ(i));
       const forcedTendon = musc && TENDON_RE.test(name) && !/tensor fasciae/i.test(name);
       const cartil = kind === 'bone' && /cartilage|disc|menisc|symphysis/i.test(name);
+      const eye = kind === 'bone' ? (/cornea/i.test(name) ? 1 : /sclera/i.test(name) ? 2 : 0) : 0;
       const belly = kind === 'deep' ? TONE.deep : TONE.belly;
       const bj = 1 + 0.08 * j, bg = 1 + 0.12 * hash1(name + '#');
       for (let i = 0; i < p.count; i++) {
@@ -223,7 +236,7 @@ export async function atlas({ el, setTitle }) {
           const r = c.getX(i), gg = c.getY(i), b = c.getZ(i), v = Math.max(r, gg, b), s = (v - Math.min(r, gg, b)) / (v + 1e-4);
           const aoV = Math.min(1, v / maxV);
           if (kind === 'bone') {
-            const sh = 0.5 + 0.5 * aoV * (1 + 0.04 * j), bt = cartil ? TONE.cart : TONE.bone;
+            const sh = eye ? 0.8 + 0.2 * aoV : 0.5 + 0.5 * aoV * (1 + 0.04 * j), bt = eye ? TONE.sclera : cartil ? TONE.cart : TONE.bone;
             K[o] = bt.r * sh; K[o + 1] = bt.g * sh; K[o + 2] = bt.b * sh;
           } else {
             const t = forcedTendon ? 1 : smooth(0.84, 0.46, s); const sh = 0.5 + 0.5 * aoV;
@@ -233,6 +246,12 @@ export async function atlas({ el, setTitle }) {
             T[vo + i] = t;
           }
         } else if (c) { K[o] = c.getX(i); K[o + 1] = c.getY(i); K[o + 2] = c.getZ(i); } else if (base) { K[o] = base.r; K[o + 1] = base.g; K[o + 2] = base.b; } else { K[o] = K[o + 1] = K[o + 2] = 1; }
+      }
+      if (eye) { // eye disc coordinates: the cornea faces +z, so its x/y extent is the iris disc
+        let x0 = Infinity, x1 = -Infinity, y0 = Infinity, y1 = -Infinity;
+        for (let i = 0; i < p.count; i++) { const o = (vo + i) * 3; x0 = Math.min(x0, P[o]); x1 = Math.max(x1, P[o]); y0 = Math.min(y0, P[o + 1]); y1 = Math.max(y1, P[o + 1]); }
+        const cx = (x0 + x1) / 2, cy = (y0 + y1) / 2, R = Math.max(x1 - x0, y1 - y0) / 2 || 1;
+        for (let i = 0; i < p.count; i++) { const o = (vo + i) * 3; E[o] = eye === 1 ? (P[o] - cx) / R : 2; E[o + 1] = eye === 1 ? (P[o + 1] - cy) / R : 2; E[o + 2] = eye; }
       }
       if (F) { // fibre direction = the part's longest principal axis (power iteration on the covariance)
         let mx = 0, my = 0, mz = 0; const cnt = p.count;
@@ -251,6 +270,7 @@ export async function atlas({ el, setTitle }) {
     }
     const geo = new THREE.BufferGeometry();
     geo.setAttribute('position', new THREE.BufferAttribute(P, 3)); geo.setAttribute('normal', new THREE.BufferAttribute(N, 3)); geo.setAttribute('color', new THREE.BufferAttribute(K, 3));
+    if (E) geo.setAttribute('eyeuv', new THREE.BufferAttribute(E, 3));
     if (T) { geo.setAttribute('tis', new THREE.BufferAttribute(T, 1)); geo.setAttribute('fib', new THREE.BufferAttribute(F, 3)); }
     geo.setIndex(new THREE.BufferAttribute(I, 1)); geo.userData.full = I; geo.computeBoundingSphere(); geo.computeBoundingBox();
     return { geo, parts };
