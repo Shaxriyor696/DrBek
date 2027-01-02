@@ -209,6 +209,17 @@ const SYS = {
   'o-enerve': ['Nerv', 'Körish nervi tör pardadan körish signallarini miyaga olib boradi.'],
   'o-male': ['Jinsiy a’zo', 'Erkak jinsiy a’zolari: moyaklar urug‘ hujayralari va testosteron işlab çiqaradi; prostata va urug‘ pufakçalari urug‘ suyuqligini hosil qiladi.'],
   'o-mur': ['Siydik yöli', 'Siydik pufagi siydikni yiğadi, siydik çiqariş kanali uni taşqariga çiqaradi.'], 'o-mves': ['Tomir', 'Jinsiy a’zolarning tomirlari.'],
+  'k-cortex': ['Buyrak qismi', 'Pöstloq qavat buyrakning taşqi qatlami: unda nefronlarning koptokçalari (filtrlaş joyi) va egri-bugri kanalçalari joylaşgan. Kesmada donador, qizğiş-jigarrang körinadi.'],
+  'k-caps': ['Buyrak qismi', 'Fibroz kapsula buyrakni qoplab turuvçi yupqa, pişiq biriktiruvçi töqima pardasi.'],
+  'k-col': ['Buyrak qismi', 'Buyrak (Bertin) ustunlari pöstloq moddaning piramidalar orasiga kirib boruvçi qismlari; ular orqali bölaklararo arteriya va venalar ötadi.'],
+  'k-pyr': ['Buyrak qismi', 'Buyrak piramidalari mağiz moddani hosil qiladi: ularda Genle qovuzloqlari va yiğuvçi naycalar bor. Piramida uçi (sörğiçça) siydikni kiçik kosaçaga quyadi.'],
+  'k-sinus': ['Buyrak qismi', 'Buyrak sinusi buyrak darvozasidan içkariga kirgan bo‘şliq: unda kosaçalar, jom, tomirlar, nervlar va yog‘ töqimasi joylaşgan.'],
+  'hi-wall': ['Yurak qismi', 'Yurak tört kameradan iborat: ikki bölmaça qonni qabul qiladi, ikki qorinça uni haydaydi. Çap qorinça devori eng qalin, çunki qonni butun tanaga haydaydi.'],
+  'hi-pap': ['Yurak qismi', 'Sörğiçsimon muşaklar qorinçalar devoridan çiqib, payçalar orqali qopqoq tavaqalarini uşlab turadi va qorinça qisqarganda ularning bölmaçaga ağdarilişiga yöl qöymaydi.'],
+  'hi-valve': ['Yurak qismi', 'Yurak qopqoqlari qonni faqat bir tomonga ötkazadi: uç tavaqali va mitral qopqoqlar bölmaça bilan qorinça orasida, aorta va öpka poyasi qopqoqlari qorinçalar çiqişida.'],
+  'f-uterus': ['Jinsiy a’zo', 'Baçadon qalin silliq muşakli (miometriy) a’zo: tubi, tanasi va böyni bor. Homila şu yerda rivojlanadi; içki qavati (endometriy) har oy yangilanadi.'],
+  'f-tube': ['Jinsiy a’zo', 'Baçadon naylari tuxumdondan çiqqan tuxum hujayrani popukçalari bilan uşlab, baçadonga olib boradi; urug‘lanish odatda ampula qismida böladi.'],
+  'f-ovary': ['Jinsiy a’zo', 'Tuxumdonlar tuxum hujayralarni yetiltiradi hamda estrogen va progesteron gormonlarini işlab çiqaradi.'],
   integumentary: ['Teri', 'Teri tanani taşqi ta’sirlardan himoya qiladi, haroratni boşqaradi va sezgi retseptorlarini saqlaydi.'],
 };
 
