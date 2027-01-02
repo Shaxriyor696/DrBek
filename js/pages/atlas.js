@@ -1,10 +1,10 @@
 // 3D Anatomiya: the whole body (Écorché skeleton + muscles, BodyParts3D organs, vessels and nerves) in one three.js scene.
 // Every system is merged into one mesh (a few draw calls even on phones); parts are index ranges inside it, so a part can be
 // picked, highlighted, hidden or isolated without thousands of objects.
-import { h, icon, mount, toast } from '../ui.js?v=c4d1e6f8';
-import { uzName, SYSTEMS, SPECS } from '../atlas-names.js?v=c4d1e6f8';
-import { partInfo } from '../atlas-info.js?v=c4d1e6f8';
-import { navigate } from '../main.js?v=c4d1e6f8';
+import { h, icon, mount, toast } from '../ui.js?v=d5e2f7a9';
+import { uzName, SYSTEMS, SPECS } from '../atlas-names.js?v=d5e2f7a9';
+import { partInfo } from '../atlas-info.js?v=d5e2f7a9';
+import { navigate } from '../main.js?v=d5e2f7a9';
 
 const V = '/vendor/three/';
 const A = '/assets/atlas/';
@@ -40,17 +40,21 @@ const HEIGHT = {
 // lobules, cells of yellow fat with darker seams, and an orange veil where the fat thins out over the muscle.
 const gl3 = (hex) => { const c = [(hex >> 16) & 255, (hex >> 8) & 255, hex & 255].map((v) => { v /= 255; return v <= 0.04045 ? v / 12.92 : Math.pow((v + 0.055) / 1.055, 2.4); }); return `vec3(${c.map((v) => v.toFixed(4)).join(',')})`; };
 HEIGHT.heart = `vec3 q=vTP*1000.;
-float m1=tNoise(q/6.)*.6+tNoise(q/2.7)*.4, m2=tNoise(q/1.4+9.);
-vec3 myo=mix(${gl3(0x7a1f18)},${gl3(0xa83c30)},smoothstep(.25,.75,m1));
-myo=mix(myo,${gl3(0x571510)},.38*smoothstep(.55,.85,m2));
-float lob=tNoise(q/4.6+40.)*.7+tNoise(q/2.+3.)*.3;
-float fat=smoothstep(.46,.6,vFat+.42*(lob-.5));
-float l1=tNoise(q/2.4+70.)*.7+tNoise(q/1.1+5.)*.3, l2=tNoise(q/3.6+20.);
-vec3 fc=mix(${gl3(0xd9a546)},${gl3(0xf0cd7e)},smoothstep(.25,.8,l1));
-fc=mix(fc,${gl3(0xbf7f32)},.28*(1.-smoothstep(0.,.1,abs(l2-.5))));
-vec3 hc=mix(myo,fc,fat); hc=mix(hc,mix(myo,${gl3(0xc7742f)},.6),1.4*fat*(1.-fat));
+float m1=tNoise(q/7.)*.55+tNoise(q/3.)*.45, m2=tNoise(q/1.3+9.), m3=tNoise(q/.45+2.);
+vec3 myo=mix(${gl3(0x7c1d16)},${gl3(0xb2412f)},smoothstep(.2,.8,m1));
+myo=mix(myo,${gl3(0x5a140f)},.35*smoothstep(.55,.85,m2));
+myo=mix(myo,${gl3(0xc8763a)},.32*smoothstep(.62,.92,m3)*smoothstep(.3,.7,m1)); // fine yellow-orange speckle of fat in the muscle
+float lob=tNoise(q/5.+40.)*.65+tNoise(q/2.2+3.)*.35;
+float fat=smoothstep(.44,.62,vFat+.46*(lob-.5));
+// fat relief: ridged noise gives rounded lobules with creases between them
+float r1=1.-abs(2.*tNoise(q/2.6+11.)-1.), r2=1.-abs(2.*tNoise(q/1.25+31.)-1.);
+float rid=r1*.65+r2*.35;
+vec3 fc=mix(${gl3(0xb57a2e)},${gl3(0xdcae55)},smoothstep(.2,.85,rid));
+fc=mix(fc,${gl3(0xe9c774)},.35*smoothstep(.8,1.,r1));
+float veil=smoothstep(.15,.5,vFat+.46*(lob-.5))*(1.-fat);
+vec3 hc=mix(myo,mix(myo,${gl3(0xd08a3c)},.55),veil); hc=mix(hc,fc,fat);
 diffuseColor.rgb=hc;
-float tH=fat*(tOct(q/2.2,.16)+tOct(q/.9,.04))+(1.-fat)*(tOct(vTP*260.,.05)+tOct(vTP*900.,.02)); float tC=.8;`;
+float tH=fat*(rid*.55+tOct(q/.6,.04))+veil*tOct(q/1.2,.08)+(1.-fat)*(tOct(vTP*300.,.05)+tOct(vTP*1000.,.02)); float tC=.9;`;
 // Eyes: the Écorché cornea carries a flat disc coordinate (eyeuv.xy, 0 at its centre, 1 at its rim; eyeuv.z = 1 cornea,
 // 2 sclera); the iris (brown, with radial fibres), the pupil and the dark limbal ring are drawn per pixel, so they stay sharp.
 const EYE = `
@@ -73,7 +77,7 @@ function tissue(mat, kind) {
     sh.fragmentShader = sh.fragmentShader
       .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nvarying float vTis;' : ''}${b ? '\nvarying vec3 vEye;' : ''}${ht ? '\nvarying float vFat;' : ''}\n${NOISE}`)
       .replace('#include <color_fragment>', `#include <color_fragment>\n${HEIGHT[kind]}\ndiffuseColor.rgb*=clamp(1.+tH*tC,.6,1.4);${b ? EYE : ''}`)
-      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>${m ? '\nroughnessFactor=mix(roughnessFactor,.3,vTis);' : ''}${b ? '\nif(vEye.z>.5) roughnessFactor=vEye.z<1.5?.06:.2;' : ''}${ht ? '\nroughnessFactor=mix(roughnessFactor,.3,fat);' : ''}`)
+      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>${m ? '\nroughnessFactor=mix(roughnessFactor,.3,vTis);' : ''}${b ? '\nif(vEye.z>.5) roughnessFactor=vEye.z<1.5?.06:.2;' : ''}${ht ? '\nroughnessFactor=mix(.34,.42,fat)-.08*rid*fat;' : ''}`)
       .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
 {vec3 dpx=dFdx(-vViewPosition)*1000.,dpy=dFdy(-vViewPosition)*1000.;vec2 dH=vec2(dFdx(tH),dFdy(tH));
  vec3 R1=cross(dpy,normal),R2=cross(normal,dpx);float det=dot(dpx,R1)*faceDirection;
@@ -408,9 +412,10 @@ export async function atlas({ el, setTitle }) {
       if (b.isEmpty()) return;
       const sz = b.getSize(new THREE.Vector3()); b.getCenter(HOME.t);
       const tan = Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
-      HOME.d = (Math.max(sz.y, sz.x / camera.aspect) / (2 * tan) + sz.z / 2) * (phoneQ.matches ? 1.3 : 1.38) * (SPEC_UI[cur]?.labels ? (phoneQ.matches ? 1.6 : 1.0) : 1);
-      HOME.t.y += sz.y * (phoneQ.matches ? 0.02 : 0.07); // keep it clear of the view and specimen bars on top
+      HOME.d = (Math.max(sz.y, sz.x / camera.aspect) / (2 * tan) + sz.z / 2) * (phoneQ.matches ? 1.3 : 1.38) * (SPEC_UI[cur]?.labels ? (phoneQ.matches ? 1.25 : 1.0) : 1);
+      HOME.t.y += sz.y * (phoneQ.matches ? (SPEC_UI[cur]?.labels ? 0.14 : 0.02) : 0.07); // keep it clear of the view and specimen bars on top
     }
+    HOME.dir.set(...(SPEC_UI[cur]?.dir || [0, 0.08, 1])).normalize();
     controls.minDistance = HOME.d * 0.04; controls.maxDistance = HOME.d * 2.4;
     ao.updateGtaoMaterial({ radius: 0.045 * (HOME.d / BODY_HOME.d) });
   }
@@ -421,11 +426,12 @@ export async function atlas({ el, setTitle }) {
   const SPEC_UI = {
     heart: {
       views: [
-        ['Taşqi', { on: ['h-wall', 'h-cora', 'h-corv', 'h-great'], off: ['h-valve'], xray: 100, dir: [0, 0.08, 1] }],
+        ['Taşqi', { on: ['h-wall', 'h-cora', 'h-corv', 'h-great'], off: ['h-valve'], xray: 100, dir: [0.32, 0.06, 1] }],
         ['Qon bilan ta’minlaş', { on: ['h-wall', 'h-cora', 'h-corv'], off: ['h-valve', 'h-great'], xray: 30 }],
         ['Qopqoqlar', { on: ['h-valve', 'h-cora'], off: ['h-wall', 'h-corv', 'h-great'], xray: 100, dir: [-0.25, 1, 0.55], zoom: 0.72 }],
       ],
       labels: [
+        ['Trunk of brachiocephalic artery', 'Yelka-bosh poyasi'], ['Trunk of left subclavian artery', 'Çap ömrov osti arteriyasi'],
         ['Arch of aorta', 'Aorta yoyi'], ['Ascending aorta', 'Kötariluvçi aorta'], ['Superior vena cava', 'Yuqori kovak vena'], ['Inferior vena cava', 'Pastki kovak vena'],
         ['Pulmonary trunk', 'Öpka poyasi'], ['Trunk of left pulmonary artery', 'Çap öpka arteriyasi'], ['Trunk of right pulmonary artery', 'Öng öpka arteriyasi'],
         ['Trunk of left superior pulmonary vein', 'Öpka venalari'], ['Wall of right atrium', 'Öng bölmaça'], ['Wall of left atrium', 'Çap bölmaça'], ['Wall of ventricle', 'Qorinçalar'],
@@ -435,7 +441,7 @@ export async function atlas({ el, setTitle }) {
         ['Anterior leaflet of mitral valve', 'Mitral qopqoq'], ['Anterior leaflet of tricuspid valve', 'Uç tavaqali qopqoq'], ['Anterior cusp of aortic valve', 'Aortal qopqoq'],
         ['Posterior cusp of pulmonary valve', 'Öpka poyasi qopqoği'],
       ],
-      beat: true,
+      beat: true, dir: [0.32, 0.06, 1],
     },
   };
   const tools = h('div', { class: 'atl-tools', hidden: true });
