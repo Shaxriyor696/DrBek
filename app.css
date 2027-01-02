@@ -2746,3 +2746,37 @@ a.m-goal { text-decoration: none; color: var(--text); }
 }
 /* laptop dashboard: just "Salom, Name" on top, like the phone */
 @media (min-width: 721px) { .m-hello { margin: 0 0 14px; font-size: 22px; font-weight: 600; color: var(--text); } }
+/* Natijalar › Bugungi maqsad on laptops: fill the tall card — big stopwatch and numbers in the middle, steth badge in the corner */
+@media (min-width: 721px) {
+  .an2-goal { gap: 18px; padding: 24px 26px !important; }
+  .an2-goal .gl-title { font-size: 20px; gap: 12px; }
+  .an2-goal .gl-ic { width: 38px; height: 38px; border-radius: 11px; }
+  .an2-goal .gl-ic svg.i { width: 20px; height: 20px; }
+  .an2-goal .gl-deco { top: 20px; right: 22px; transform: rotate(-8deg); width: 60px; height: 60px; border-radius: 18px; }
+  .an2-goal .gl-deco svg.i { width: 34px; height: 34px; }
+  .an2-goal .goal-row { flex: 1; display: flex; align-items: center; justify-content: center; gap: 32px; }
+  .an2-goal .sw { width: 190px; }
+  .an2-goal .sw-label b { font-size: 28px; }
+  .an2-goal .sw-label small { font-size: 14px; }
+  .an2-goal .goal-txt { padding-left: 28px; gap: 8px; }
+  .an2-goal .goal-txt small { font-size: 16px; }
+  .an2-goal .goal-txt b { font-size: 64px; letter-spacing: -1.5px; }
+  .an2-goal .goal-txt b i { font-size: 21px; }
+  .an2-goal .goal-txt .pill { margin-top: 6px; font-size: 14.5px; padding: 6px 14px; }
+  .an2-goal .goal-foot { gap: 12px; margin-top: 0; }
+  .an2-goal .goal-pick, .an2-goal .goal-go { height: 50px; font-size: 15.5px; border-radius: 14px; }
+  .an2-goal .goal-pick { padding: 0 16px; gap: 10px; }
+  .an2-goal .goal-go { padding: 0 22px; gap: 6px; }
+  .an2-goal .goal-pick .i { width: 18px; height: 18px; }
+}
+@media (min-width: 721px) and (max-width: 1099px) {
+  .an2-goal .goal-row { justify-content: flex-start; }
+  .an2-goal .sw { width: 150px; }
+  .an2-goal .goal-txt b { font-size: 52px; }
+}
+@media (min-width: 1100px) {
+  .an2-goal .sw { width: 230px; }
+  .an2-goal .sw-label b { font-size: 32px; }
+  .an2-goal .sw-label small { font-size: 15px; }
+  .an2-goal .goal-txt b { font-size: 72px; }
+}

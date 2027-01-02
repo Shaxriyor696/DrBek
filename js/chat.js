@@ -1,9 +1,9 @@
 // Source-grounded AI chat widget, shared by the reader side panel and the assistant page.
-import { h, icon, mount, toast } from './ui.js?v=b9f4c268';
-import { get, post, streamPost } from './api.js?v=b9f4c268';
-import { openFigure } from './common.js?v=b9f4c268';
-import { navigate } from './main.js?v=b9f4c268';
-import { mascotArt } from './mascot.js?v=b9f4c268';
+import { h, icon, mount, toast } from './ui.js?v=c2a5d379';
+import { get, post, streamPost } from './api.js?v=c2a5d379';
+import { openFigure } from './common.js?v=c2a5d379';
+import { navigate } from './main.js?v=c2a5d379';
+import { mascotArt } from './mascot.js?v=c2a5d379';
 // browser network errors ("Failed to fetch", "Load failed") become a plain Uzbek message
 const netMsg = (t) => t.replace(/Failed to fetch|Load failed|NetworkError[^\n]*/g, 'Internetga ulanib bölmadi. Aloqani tekşirib, savolni qayta yuboring.');
 
