@@ -187,15 +187,19 @@ export async function atlas({ el, setTitle }) {
   const scene = new THREE.Scene();
   const pmrem = new THREE.PMREMGenerator(renderer);
   scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.75;
-  const key = new THREE.DirectionalLight(0xfff6ee, 2.2); key.position.set(1.4, 3, 2.6); scene.add(key);
-  const fill = new THREE.DirectionalLight(0xe8f0ff, 0.55); fill.position.set(-2.2, 1.2, 1.6); scene.add(fill);
-  const rim = new THREE.DirectionalLight(0xffffff, 1.1); rim.position.set(-1.6, 2.4, -2.6); scene.add(rim);
-  scene.add(new THREE.HemisphereLight(0xffffff, 0xcfd9e6, 0.25));
+  // studio lighting that turns with the camera (the model is always lit from the viewer's upper right): a warm key,
+  // a soft fill, and two cool rim lights from behind that outline the model against the dark background
+  const camLight = (color, i, x, y, z) => { const l = new THREE.DirectionalLight(color, i); l.position.set(x, y, z); const t = new THREE.Object3D(); t.position.set(0, 0, -1); l.target = t; camera.add(l, t); return l; };
+  scene.environmentIntensity = 0.55;
+  scene.add(new THREE.HemisphereLight(0xdfe8f5, 0x1a2436, 0.35));
   const camera = new THREE.PerspectiveCamera(28, 1, 0.01, 50);
+  scene.add(camera);
+  camLight(0xfff1e4, 2.6, 0.9, 1.1, 0.9); camLight(0xdfe9ff, 0.5, -1.2, 0.2, 0.6);
+  camLight(0xc9dcff, 1.9, -1.0, 0.55, -1.0); camLight(0xffe2cf, 1.0, 1.1, 0.2, -1.0);
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true; controls.dampingFactor = 0.08; controls.minDistance = 0.15; controls.maxDistance = 7; controls.screenSpacePanning = true;
   // phones: a tall narrow view with the search bar over its bottom, so the body sits a little higher and further away
-  const HOME = phoneQ.matches ? { t: new THREE.Vector3(0, 0.76, 0), d: 4.5, dir: new THREE.Vector3(0, 0.08, 1).normalize() } : { t: new THREE.Vector3(0, 0.9, 0), d: 4.0, dir: new THREE.Vector3(0, 0.08, 1).normalize() };
+  const HOME = phoneQ.matches ? { t: new THREE.Vector3(0, 0.76, 0), d: 4.5, dir: new THREE.Vector3(0, 0.08, 1).normalize() } : { t: new THREE.Vector3(0, 0.87, 0), d: 4.4, dir: new THREE.Vector3(0, 0.08, 1).normalize() };
   function setView(dir, t = HOME.t, d = HOME.d, instant = false) {
     flyTo(t.clone(), t.clone().add(dir.clone().normalize().multiplyScalar(d)), instant);
   }

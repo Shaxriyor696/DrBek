@@ -2939,3 +2939,12 @@ a.m-goal { text-decoration: none; color: var(--text); }
 .c-o-stom { --dot: #DF9F92; } .c-o-small { --dot: #E4A99C; } .c-o-colon { --dot: #DAA48C; } .c-o-panc { --dot: #E4BD86; } .c-o-spleen { --dot: #6F1F32; } .c-o-duod { --dot: #E2AD8F; }
 .c-o-kid { --dot: #7A2420; } .c-o-uret, .c-o-mur { --dot: #E9D6B6; } .c-o-globe { --dot: #F3EEE6; } .c-o-cornea { --dot: #CFE6F5; } .c-o-inner { --dot: #6A4A2A; } .c-o-enerve { --dot: #F1DFAA; }
 .c-o-male { --dot: #EED7C6; } .c-o-mves { --dot: #C8402E; }
+/* 3D Anatomiya: dark studio background (navy, soft spotlight behind the model) so tissues, bones, vessels and nerves stand out */
+.atl-view { background: radial-gradient(70% 60% at 50% 42%, #22406A 0%, #13284A 38%, #0B1A31 72%, #071224 100%); border-color: #142A4A; }
+.atl-loading { background: rgba(8, 19, 36, .72); color: #B9C9E0; }
+.atl-loading b { color: #fff; }
+.atl-spin { border-color: rgba(255,255,255,.18); border-top-color: #5AA9FF; }
+.atl-lsvg line { stroke: #DCE8F7; opacity: .5; }
+.atl-lsvg circle { fill: #0B1A31; stroke: #fff; stroke-width: 1.6; }
+.atl-lbl { color: #F2F7FD; text-shadow: 0 0 6px rgba(7,18,36,.9), 0 0 2px rgba(7,18,36,.9); }
+.atl-lbl:hover { color: #8CC4FF; }
