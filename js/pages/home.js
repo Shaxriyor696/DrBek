@@ -1,11 +1,10 @@
-import { h, icon, mount, ring, toast } from '../ui.js?v=a8e3b157';
-import { get } from '../api.js?v=a8e3b157';
-import { topicCard } from './topics.js?v=a8e3b157';
-import { state } from '../main.js?v=a8e3b157';
-import { themeVars } from '../topic-theme.js?v=a8e3b157';
-import { bookmarkButton } from '../common.js?v=a8e3b157';
+import { h, icon, mount, ring, toast } from '../ui.js?v=b9f4c268';
+import { get } from '../api.js?v=b9f4c268';
+import { topicCard } from './topics.js?v=b9f4c268';
+import { state } from '../main.js?v=b9f4c268';
+import { themeVars } from '../topic-theme.js?v=b9f4c268';
+import { bookmarkButton } from '../common.js?v=b9f4c268';
 
-const greeting = () => { const hr = new Date().getHours(); return hr < 5 ? 'Xayrli tun' : hr < 11 ? 'Xayrli tong' : hr < 18 ? 'Xayrli kun' : 'Xayrli keç'; };
 
 export function ringBox(percent, size, big, small, label) {
   return h('div', { class: 'ring-wrap', style: { width: `${size}px`, height: `${size}px` } }, ring(percent, size, label),
@@ -96,10 +95,7 @@ export async function dashboard({ el }) {
       h('span', { class: 'grow' }, h('b', {}, tp.title), h('span', {}, tp.description || ''))),
     bookmarkButton({ targetType: 'topic', targetId: tp.id, title: `${tp.id} ${tp.title}` }, tp.saved, 'bm'))));
   mount(el,
-    h('div', { class: 'title-row', style: { marginBottom: '14px' } },
-      h('p', { class: 'm-hello m-only' }, `Salom${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}`),
-      h('div', { class: 'd-only' }, h('p', { class: 'hello' }, `${greeting()}${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}!`), h('h1', {}, 'Fiziologiyani tizimli örganing'), h('p', { class: 'sub' }, '15 asosiy mavzu · kitob asosida · Doktor AI bilan.')),
-      t.access === 'review_preview' ? h('span', { class: 'preview-chip', title: 'Darslar kitobga asoslangan; özbekça matnlar Claude yordamida tayyorlangan va ekspert tekşiruvini kutmoqda.' }, icon('info', 'sm'), 'Oldindan köriş rejimi') : null),
+    h('p', { class: 'm-hello' }, `Salom${state.me?.profile?.name ? `, ${state.me.profile.name.split(' ')[0]}` : ''}`),
     // phone: plain stacked order; laptop: a grid (promo left, continue/goal/test right, tiles below)
     h('div', { class: 'home-top' }, mPromo, mCont, mTiles, mGoal, mTest),
     h('div', { class: 'sec-title' }, h('h2', {}, 'Asosiy mavzular'), h('a', { href: '/topics' }, 'Barça 15 mavzu', icon('arrowRight', 'sm d-icon'))),

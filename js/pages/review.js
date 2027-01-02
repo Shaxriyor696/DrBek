@@ -1,5 +1,5 @@
-import { h, icon, mount, modal } from '../ui.js?v=a8e3b157';
-import { get } from '../api.js?v=a8e3b157';
+import { h, icon, mount, modal } from '../ui.js?v=b9f4c268';
+import { get } from '../api.js?v=b9f4c268';
 
 // "Takrorlaş": sections to look at again — a latest test below 70% or a flag set by the
 // student. Every entry stays 2 days from when it was added and then leaves on its own
