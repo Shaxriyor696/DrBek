@@ -9,29 +9,70 @@ const A = '/assets/atlas/';
 let LIB = null;
 async function libs() {
   if (LIB) return LIB;
-  const [THREE, { GLTFLoader }, { OrbitControls }, { RoomEnvironment }, { MeshoptDecoder }] = await Promise.all([
+  const [THREE, { GLTFLoader }, { OrbitControls }, { RoomEnvironment }, { MeshoptDecoder }, { EffectComposer }, { RenderPass }, { GTAOPass }, { OutputPass }] = await Promise.all([
     import(`${V}three.module.min.js`), import(`${V}addons/loaders/GLTFLoader.js`), import(`${V}addons/controls/OrbitControls.js`),
-    import(`${V}addons/environments/RoomEnvironment.js`), import(`${V}addons/libs/meshopt_decoder.module.js`)]);
-  LIB = { THREE, GLTFLoader, OrbitControls, RoomEnvironment, MeshoptDecoder };
+    import(`${V}addons/environments/RoomEnvironment.js`), import(`${V}addons/libs/meshopt_decoder.module.js`),
+    import(`${V}addons/postprocessing/EffectComposer.js`), import(`${V}addons/postprocessing/RenderPass.js`),
+    import(`${V}addons/postprocessing/GTAOPass.js`), import(`${V}addons/postprocessing/OutputPass.js`)]);
+  LIB = { THREE, GLTFLoader, OrbitControls, RoomEnvironment, MeshoptDecoder, EffectComposer, RenderPass, GTAOPass, OutputPass };
   return LIB;
 }
 
+// ---------- tissue micro-surface (procedural, no textures) ----------
+// Height in mm from band-limited value noise; each octave fades out before it would alias. Muscles get fibres running along
+// the muscle's main axis (vTP = position in a fibre-aligned frame), bones fine pores, organs a soft lobular wet surface.
+const NOISE = `
+float tHash(vec3 p){p=fract(p*.3183099+.1);p*=17.;return fract(p.x*p.y*p.z*(p.x+p.y+p.z));}
+float tNoise(vec3 x){vec3 i=floor(x),f=fract(x);f=f*f*(3.-2.*f);
+ return mix(mix(mix(tHash(i),tHash(i+vec3(1,0,0)),f.x),mix(tHash(i+vec3(0,1,0)),tHash(i+vec3(1,1,0)),f.x),f.y),
+            mix(mix(tHash(i+vec3(0,0,1)),tHash(i+vec3(1,0,1)),f.x),mix(tHash(i+vec3(0,1,1)),tHash(i+vec3(1,1,1)),f.x),f.y),f.z);}
+float tOct(vec3 q,float a){float w=length(fwidth(q));return a*(tNoise(q)-.5)*clamp((.6-w)/.35,0.,1.);}`;
+const HEIGHT = {
+  muscle: 'float tK=1.-vTis; float tH=(tOct(vTP*vec3(170.,170.,11.),.30)+tOct(vTP*vec3(620.,620.,38.),.12))*tK+tOct(vTP*vec3(380.),.03)*vTis; float tC=1.3*tK+.5;',
+  bone: 'float tH=tOct(vTP*380.,.05)+tOct(vTP*1400.,.03); float tC=1.6;',
+  organ: 'float tH=tOct(vTP*140.,.07)+tOct(vTP*560.,.025); float tC=.9;',
+};
+function tissue(mat, kind) {
+  const m = kind === 'muscle';
+  mat.onBeforeCompile = (sh) => {
+    sh.vertexShader = sh.vertexShader
+      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nattribute vec3 fib; attribute float tis; varying float vTis;' : ''}`)
+      .replace('#include <begin_vertex>', `#include <begin_vertex>\n${m
+        ? 'vec3 fa=normalize(fib+vec3(1e-6));vec3 fu=normalize(cross(fa,abs(fa.y)<.95?vec3(0.,1.,0.):vec3(1.,0.,0.)));vec3 fv=cross(fa,fu);vTP=vec3(dot(position,fu),dot(position,fv),dot(position,fa));vTis=tis;'
+        : 'vTP=position;'}`);
+    sh.fragmentShader = sh.fragmentShader
+      .replace('#include <common>', `#include <common>\nvarying vec3 vTP;${m ? '\nvarying float vTis;' : ''}\n${NOISE}`)
+      .replace('#include <color_fragment>', `#include <color_fragment>\n${HEIGHT[kind]}\ndiffuseColor.rgb*=clamp(1.+tH*tC,.6,1.4);`)
+      .replace('#include <roughnessmap_fragment>', `#include <roughnessmap_fragment>${m ? '\nroughnessFactor=mix(roughnessFactor,.3,vTis);' : ''}`)
+      .replace('#include <normal_fragment_begin>', `#include <normal_fragment_begin>
+{vec3 dpx=dFdx(-vViewPosition)*1000.,dpy=dFdy(-vViewPosition)*1000.;vec2 dH=vec2(dFdx(tH),dFdy(tH));
+ vec3 R1=cross(dpy,normal),R2=cross(normal,dpx);float det=dot(dpx,R1)*faceDirection;
+ if(abs(det)>1e-9) normal=normalize(abs(det)*normal-sign(det)*(dH.x*R1+dH.y*R2));}`);
+  };
+  mat.customProgramCacheKey = () => `tissue-${kind}`;
+  return mat;
+}
+const hash1 = (s) => { let x = 2166136261; for (let i = 0; i < s.length; i++) x = Math.imul(x ^ s.charCodeAt(i), 16777619); return ((x >>> 0) / 4294967295) * 2 - 1; };
+const TENDON_RE = /tendon|aponeuro|linea alba|retinacul|thoracolumbar fascia|iliotibial|galea|bicipital|palmar fascia|plantar fascia/i;
+
 // natural tissue colours (linear-ish sRGB hex), picked per part name inside a system
 const C = {
-  cardiac: [[/valve|cusp|leaflet/i, 0xf1d9c6], [/cavity/i, 0x7e1f1f], [/./, 0xa5322c]],
-  arterial: [[/./, 0xc0302b]],
-  venous: [[/portal|mesenteric|splenic/i, 0x5a4f9a], [/./, 0x2f5aa6]],
-  nervous: [[/nerve|ganglion|cauda|root|plexus|ansa/i, 0xf0d27a], [/spinal cord/i, 0xf0e1c0], [/ventricle|aqueduct|foramen|canal/i, 0x7fb2d9], [/dura|falx|tentorium/i, 0xd9c8b4], [/./, 0xe9c3b6]],
-  respiratory: [[/parenchyma/i, 0xe3a3a6], [/trachea|bronch/i, 0xf0dccd], [/./, 0xe8c3b2]],
-  digestive: [[/hepatovenous|liver/i, 0x7c2d25], [/gallbladder|cystic/i, 0x4f7f3d], [/biliary|hepatic duct|bile/i, 0x6f9a52], [/pancrea/i, 0xe5b27c],
-    [/stomach|esophag|duoden|jejun|ileum/i, 0xdd8f82], [/colon|rectum|appendix|taenia/i, 0xc98770], [/tongue/i, 0xc55f5c], [/gland/i, 0xe2b48c], [/mesent|mesocolon|mesoapp/i, 0xf0d2a8], [/./, 0xd99a8a]],
-  urinary: [[/kidney/i, 0x8c3a30], [/./, 0xd9a390]],
-  reproductive: [[/testis|epididym/i, 0xe4c2b2], [/./, 0xcf8f98]],
-  endocrine: [[/thyroid/i, 0xa8443f], [/adrenal/i, 0xd9a146], [/./, 0xc9857f]],
-  lymphatic: [[/spleen/i, 0x7a2b40], [/./, 0xd8a3a0]],
-  sensory: [[/sclera/i, 0xf4f0ea], [/cornea|lens|chamber|vitreous/i, 0xdcecf5], [/iris/i, 0x5b7fa6], [/choroid|retina/i, 0xa14d3d], [/ear/i, 0xe2b49b], [/./, 0xe6c0a9]],
-  connective: [[/./, 0xe3dac7]],
-  integumentary: [[/hair|eyebrow/i, 0x3a2a22], [/lip/i, 0xc47c72], [/./, 0xe2b59b]],
+  cardiac: [[/valve|cusp|leaflet|chorda/i, 0xf3e3cf], [/cavity/i, 0x6e1518], [/coronary|aort|pulmonary trunk/i, 0xc4201c], [/./, 0x9c2423]],
+  arterial: [[/pulmonary arter|pulmonary trunk/i, 0x3a5fc0], [/./, 0xcf231d]],
+  venous: [[/portal|mesenteric|splenic/i, 0x6a3fa8], [/pulmonary vein/i, 0xd0302a], [/./, 0x2452b8]],
+  nervous: [[/nerve|ganglion|cauda|root|plexus|ansa|trunk/i, 0xf5cf4f], [/spinal cord|medulla oblong/i, 0xf2e2c4], [/ventricle|aqueduct|foramen|canal/i, 0x5fa9e8],
+    [/dura|falx|tentorium/i, 0xdcc9b0], [/white matter|corpus callosum|capsule/i, 0xf4e9dd], [/./, 0xeab7a8]],
+  respiratory: [[/parenchyma|lobe|segment/i, 0xe7959a], [/trachea|bronch|cartila/i, 0xf2e1cf], [/laryn|epiglott|vocal/i, 0xe9b4a4], [/./, 0xe3b0a2]],
+  digestive: [[/hepatovenous|liver/i, 0x7a2218], [/gallbladder|cystic/i, 0x3f8a3a], [/biliary|hepatic duct|bile/i, 0x5fa34a], [/pancrea/i, 0xeab06a],
+    [/stomach|esophag|duoden/i, 0xd98f86], [/jejun|ileum|small intestine/i, 0xe6a8a0], [/colon|rectum|appendix|taenia|cecum/i, 0xd9a08f], [/tongue/i, 0xcc4f4f], [/tooth|teeth|incisor|canine|molar/i, 0xf7f1e4],
+    [/gland/i, 0xe9b07c], [/mesent|mesocolon|mesoapp|omentum/i, 0xf3cf8e], [/./, 0xdc9a8c]],
+  urinary: [[/kidney|renal/i, 0x8a2a22], [/bladder/i, 0xe4a08e], [/./, 0xe0a590]],
+  reproductive: [[/testis|epididym/i, 0xeec9b4], [/prostat/i, 0xc9735f], [/./, 0xd9838f]],
+  endocrine: [[/thyroid/i, 0xb2352f], [/adrenal|suprarenal/i, 0xe3a23c], [/pituitar|hypophys/i, 0xd48a6a], [/./, 0xcf7f76]],
+  lymphatic: [[/spleen/i, 0x7c1f3c], [/thymus/i, 0xe7b48a], [/./, 0xdf9c8e]],
+  sensory: [[/sclera/i, 0xf7f4ee], [/cornea|lens|chamber|vitreous/i, 0xd6ecfa], [/iris/i, 0x4f82c0], [/choroid|retina/i, 0xa63a2c], [/ear|cochlea|ossicle|malleus|incus|stapes/i, 0xeed7b8], [/./, 0xe9bca4]],
+  connective: [[/./, 0xeee7da]],
+  integumentary: [[/hair|eyebrow/i, 0x33241c], [/lip/i, 0xc9736a], [/./, 0xe8b496]],
 };
 const colorFor = (sys, name) => (C[sys] || [[/./, 0xcccccc]]).find(([re]) => re.test(name))[1];
 
@@ -56,20 +97,24 @@ export async function atlas({ el, setTitle }) {
 
   let L;
   try { L = await libs(); } catch (e) { loading.querySelector('b').textContent = '3D kutubxona yuklanmadi. Sahifani yangilang.'; return; }
-  const { THREE, GLTFLoader, OrbitControls, RoomEnvironment, MeshoptDecoder } = L;
+  const { THREE, GLTFLoader, OrbitControls, RoomEnvironment, MeshoptDecoder, EffectComposer, RenderPass, GTAOPass, OutputPass } = L;
 
   // ---------- renderer, camera, light ----------
-  const renderer = new THREE.WebGLRenderer({ antialias: true, alpha: true, powerPreference: 'high-performance' });
-  renderer.setPixelRatio(Math.min(window.devicePixelRatio || 1, 2));
+  // Rendered supersampled (at least 1.5x, up to 2x) into a 4x MSAA half-float target, then ambient occlusion for the contact
+  // shadows between muscles, organs and bones, then Khronos PBR Neutral tone mapping, which keeps tissue colours true.
+  const renderer = new THREE.WebGLRenderer({ antialias: false, alpha: true, powerPreference: 'high-performance' });
+  const DPR = Math.min(Math.max(window.devicePixelRatio || 1, 1.5), 2);
+  renderer.setPixelRatio(DPR);
   renderer.outputColorSpace = THREE.SRGBColorSpace;
-  renderer.toneMapping = THREE.AgXToneMapping; renderer.toneMappingExposure = 1.1;
+  renderer.toneMapping = THREE.NeutralToneMapping; renderer.toneMappingExposure = 1.0;
   stage.append(renderer.domElement);
   const scene = new THREE.Scene();
   const pmrem = new THREE.PMREMGenerator(renderer);
-  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture;
-  const key = new THREE.DirectionalLight(0xfff3e6, 1.5); key.position.set(1.6, 3, 2.4); scene.add(key);
-  const rim = new THREE.DirectionalLight(0xdfeaff, 0.8); rim.position.set(-2.4, 2, -2.2); scene.add(rim);
-  scene.add(new THREE.HemisphereLight(0xffffff, 0xd8e2ef, 0.35));
+  scene.environment = pmrem.fromScene(new RoomEnvironment(), 0.04).texture; scene.environmentIntensity = 0.75;
+  const key = new THREE.DirectionalLight(0xfff6ee, 2.2); key.position.set(1.4, 3, 2.6); scene.add(key);
+  const fill = new THREE.DirectionalLight(0xe8f0ff, 0.55); fill.position.set(-2.2, 1.2, 1.6); scene.add(fill);
+  const rim = new THREE.DirectionalLight(0xffffff, 1.1); rim.position.set(-1.6, 2.4, -2.6); scene.add(rim);
+  scene.add(new THREE.HemisphereLight(0xffffff, 0xcfd9e6, 0.25));
   const camera = new THREE.PerspectiveCamera(28, 1, 0.01, 50);
   const controls = new OrbitControls(camera, renderer.domElement);
   controls.enableDamping = true; controls.dampingFactor = 0.08; controls.minDistance = 0.15; controls.maxDistance = 7; controls.screenSpacePanning = true;
@@ -84,20 +129,40 @@ export async function atlas({ el, setTitle }) {
   }
   setView(HOME.dir, HOME.t, HOME.d, true);
 
+  const rt = new THREE.WebGLRenderTarget(1, 1, { type: THREE.HalfFloatType, samples: 4 });
+  const composer = new EffectComposer(renderer, rt);
+  composer.addPass(new RenderPass(scene, camera));
+  const ao = new GTAOPass(scene, camera, 1, 1, undefined, { radius: 0.045, distanceExponent: 1.4, thickness: 1.2, scale: 1.15, samples: 16, distanceFallOff: 1 },
+    { lumaPhi: 10, depthPhi: 2, normalPhi: 3, radius: 6, rings: 2, samples: 16 });
+  ao.blendIntensity = 1;
+  // see-through layers (skin, x-rayed muscles, the highlight) must not cast occlusion on what shows through them
+  const ov = ao.overrideVisibility.bind(ao);
+  ao.overrideVisibility = () => { ov(); scene.traverse((o) => { if (o.isMesh && o.material?.transparent) o.visible = false; }); };
+  composer.addPass(ao); composer.addPass(new OutputPass());
+  let dirty = 2; const need = () => { dirty = Math.max(dirty, 2); };
+  let quality = 2, slow = 0, last = 0;
+  function degrade() {
+    quality--; slow = 0;
+    if (quality === 1) ao.enabled = false;
+    else { renderer.setPixelRatio(1); composer.setPixelRatio(1); resize(); }
+    need();
+  }
+
   function resize() {
     const w = stage.clientWidth, hh = stage.clientHeight; if (!w || !hh) return;
-    renderer.setSize(w, hh, false); camera.aspect = w / hh; camera.updateProjectionMatrix();
+    renderer.setSize(w, hh, false); composer.setPixelRatio(renderer.getPixelRatio()); composer.setSize(w, hh);
+    camera.aspect = w / hh; camera.updateProjectionMatrix(); need();
   }
   const ro = new ResizeObserver(resize); ro.observe(stage); resize();
 
   // ---------- materials ----------
   const mats = {
-    bone: new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.62, metalness: 0, clearcoat: 0.12, clearcoatRoughness: 0.6 }),
-    muscle: new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.45, sheen: 0.6, sheenRoughness: 0.45, sheenColor: new THREE.Color(0xffc8bc), clearcoat: 0.3, clearcoatRoughness: 0.35 }),
-    organ: new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.38, clearcoat: 0.55, clearcoatRoughness: 0.28, sheen: 0.3, sheenColor: new THREE.Color(0xffe0d6) }),
-    skin: new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.55, sheen: 0.5, sheenColor: new THREE.Color(0xffd9c8), transparent: true, opacity: 0.35, depthWrite: false }),
+    bone: tissue(new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.55, metalness: 0, clearcoat: 0.15, clearcoatRoughness: 0.5 }), 'bone'),
+    muscle: tissue(new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.5, sheen: 0.45, sheenRoughness: 0.55, sheenColor: new THREE.Color(0xff8a78), clearcoat: 0.32, clearcoatRoughness: 0.3 }), 'muscle'),
+    organ: tissue(new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.48, clearcoat: 0.45, clearcoatRoughness: 0.24, sheen: 0.25, sheenColor: new THREE.Color(0xffd0c4) }), 'organ'),
+    skin: new THREE.MeshPhysicalMaterial({ vertexColors: true, roughness: 0.5, sheen: 0.4, sheenColor: new THREE.Color(0xffc4b0), transparent: true, opacity: 0.35, depthWrite: false }),
   };
-  mats.muscleSup = mats.muscle.clone();
+  mats.muscleSup = tissue(mats.muscle.clone(), 'muscle');
   // the selected part glows through whatever covers it (depth test off), drawn last
   const hiMat = new THREE.MeshStandardMaterial({ color: 0x5aa9ff, emissive: 0x0b66d0, emissiveIntensity: 0.6, roughness: 0.4, transparent: true, opacity: 0.78, depthTest: false, depthWrite: false });
 
@@ -108,21 +173,58 @@ export async function atlas({ el, setTitle }) {
   const tmp = new THREE.Vector3(); const nm3 = new THREE.Matrix3(); const col = new THREE.Color();
 
   // merge a list of meshes into one geometry; parts keep their index range
-  function merge(list, colorOf) {
+  // Écorché vertex colours carry baked occlusion (value) and a muscle-belly / tendon mask (saturation) but muddy hues;
+  // keep the shading and the mask, repaint with fresh tissue colours, and give every part a slight tone of its own.
+  const lin = (hex) => new THREE.Color().setHex(hex).convertSRGBToLinear();
+  const TONE = { belly: lin(0xbd3b33), deep: lin(0xad3631), tendon: lin(0xf3f1ee), bone: lin(0xe7e2d8), cart: lin(0xe9ecea) };
+  const smooth = (a, b, x) => { const t = Math.min(1, Math.max(0, (x - a) / (b - a))); return t * t * (3 - 2 * t); };
+  function merge(list, colorOf, kind) {
     let nv = 0, ni = 0;
     for (const { mesh } of list) { nv += mesh.geometry.attributes.position.count; ni += mesh.geometry.index ? mesh.geometry.index.count : mesh.geometry.attributes.position.count; }
     const P = new Float32Array(nv * 3), N = new Float32Array(nv * 3), K = new Float32Array(nv * 3), I = new Uint32Array(ni);
+    const musc = kind === 'muscle' || kind === 'deep';
+    const T = musc ? new Float32Array(nv) : null, F = musc ? new Float32Array(nv * 3) : null;
     const parts = []; let vo = 0, io = 0;
     for (const { mesh, name } of list) {
       mesh.updateWorldMatrix(true, false); nm3.getNormalMatrix(mesh.matrixWorld);
       const g = mesh.geometry, p = g.attributes.position, n = g.attributes.normal, c = g.attributes.color;
-      const base = colorOf ? col.setHex(colorOf(name)).convertSRGBToLinear() : null;
+      const j = hash1(name);
+      const base = colorOf ? col.setHex(colorOf(name)).convertSRGBToLinear().multiplyScalar(1 + 0.06 * j) : null;
       const mw = mesh.matrixWorld;
+      let maxV = 1e-4;
+      if (c && kind) for (let i = 0; i < c.count; i++) maxV = Math.max(maxV, c.getX(i), c.getY(i), c.getZ(i));
+      const forcedTendon = musc && TENDON_RE.test(name) && !/tensor fasciae/i.test(name);
+      const cartil = kind === 'bone' && /cartilage|disc|menisc|symphysis/i.test(name);
+      const belly = kind === 'deep' ? TONE.deep : TONE.belly;
+      const bj = 1 + 0.08 * j, bg = 1 + 0.12 * hash1(name + '#');
       for (let i = 0; i < p.count; i++) {
         const o = (vo + i) * 3;
         tmp.fromBufferAttribute(p, i).applyMatrix4(mw); P[o] = tmp.x; P[o + 1] = tmp.y; P[o + 2] = tmp.z;
         if (n) { tmp.fromBufferAttribute(n, i).applyMatrix3(nm3).normalize(); N[o] = tmp.x; N[o + 1] = tmp.y; N[o + 2] = tmp.z; }
-        if (c) { K[o] = c.getX(i); K[o + 1] = c.getY(i); K[o + 2] = c.getZ(i); } else if (base) { K[o] = base.r; K[o + 1] = base.g; K[o + 2] = base.b; } else { K[o] = K[o + 1] = K[o + 2] = 1; }
+        if (c && kind) {
+          const r = c.getX(i), gg = c.getY(i), b = c.getZ(i), v = Math.max(r, gg, b), s = (v - Math.min(r, gg, b)) / (v + 1e-4);
+          const aoV = Math.min(1, v / maxV);
+          if (kind === 'bone') {
+            const sh = 0.5 + 0.5 * aoV * (1 + 0.04 * j), bt = cartil ? TONE.cart : TONE.bone;
+            K[o] = bt.r * sh; K[o + 1] = bt.g * sh; K[o + 2] = bt.b * sh;
+          } else {
+            const t = forcedTendon ? 1 : smooth(0.84, 0.46, s); const sh = 0.5 + 0.5 * aoV;
+            K[o] = (belly.r * bj * (1 - t) + TONE.tendon.r * t) * sh;
+            K[o + 1] = (belly.g * bj * bg * (1 - t) + TONE.tendon.g * t) * sh;
+            K[o + 2] = (belly.b * bj * (1 - t) + TONE.tendon.b * t) * sh;
+            T[vo + i] = t;
+          }
+        } else if (c) { K[o] = c.getX(i); K[o + 1] = c.getY(i); K[o + 2] = c.getZ(i); } else if (base) { K[o] = base.r; K[o + 1] = base.g; K[o + 2] = base.b; } else { K[o] = K[o + 1] = K[o + 2] = 1; }
+      }
+      if (F) { // fibre direction = the part's longest principal axis (power iteration on the covariance)
+        let mx = 0, my = 0, mz = 0; const cnt = p.count;
+        for (let i = 0; i < cnt; i++) { const o = (vo + i) * 3; mx += P[o]; my += P[o + 1]; mz += P[o + 2]; }
+        mx /= cnt; my /= cnt; mz /= cnt;
+        let xx = 0, xy = 0, xz = 0, yy = 0, yz = 0, zz = 0;
+        for (let i = 0; i < cnt; i++) { const o = (vo + i) * 3, dx = P[o] - mx, dy = P[o + 1] - my, dz = P[o + 2] - mz; xx += dx * dx; xy += dx * dy; xz += dx * dz; yy += dy * dy; yz += dy * dz; zz += dz * dz; }
+        let ax = 0.3, ay = 1, az = 0.2;
+        for (let it = 0; it < 24; it++) { const nx = xx * ax + xy * ay + xz * az, ny = xy * ax + yy * ay + yz * az, nz = xz * ax + yz * ay + zz * az; const l = Math.hypot(nx, ny, nz) || 1; ax = nx / l; ay = ny / l; az = nz / l; }
+        for (let i = 0; i < cnt; i++) { const o = (vo + i) * 3; F[o] = ax; F[o + 1] = ay; F[o + 2] = az; }
       }
       const start = io;
       if (g.index) { const ix = g.index; for (let k = 0; k < ix.count; k++) I[io++] = ix.getX(k) + vo; } else for (let k = 0; k < p.count; k++) I[io++] = k + vo;
@@ -131,6 +233,7 @@ export async function atlas({ el, setTitle }) {
     }
     const geo = new THREE.BufferGeometry();
     geo.setAttribute('position', new THREE.BufferAttribute(P, 3)); geo.setAttribute('normal', new THREE.BufferAttribute(N, 3)); geo.setAttribute('color', new THREE.BufferAttribute(K, 3));
+    if (T) { geo.setAttribute('tis', new THREE.BufferAttribute(T, 1)); geo.setAttribute('fib', new THREE.BufferAttribute(F, 3)); }
     geo.setIndex(new THREE.BufferAttribute(I, 1)); geo.userData.full = I; geo.computeBoundingSphere(); geo.computeBoundingBox();
     return { geo, parts };
   }
@@ -141,11 +244,11 @@ export async function atlas({ el, setTitle }) {
   }
   function rebuildIndex(S) {
     const full = S.mesh.geometry.userData.full;
-    if (!S.hidden.size) { S.mesh.geometry.setIndex(new THREE.BufferAttribute(full, 1)); return; }
+    if (!S.hidden.size) { S.mesh.geometry.setIndex(new THREE.BufferAttribute(full, 1)); need(); return; }
     let n = 0; for (const p of S.parts) if (!S.hidden.has(p)) n += p.count;
     const I = new Uint32Array(n); let o = 0;
     for (const p of S.parts) if (!S.hidden.has(p)) { I.set(full.subarray(p.start, p.start + p.count), o); o += p.count; }
-    S.mesh.geometry.setIndex(new THREE.BufferAttribute(I, 1));
+    S.mesh.geometry.setIndex(new THREE.BufferAttribute(I, 1)); need();
   }
 
   let bodyDoc = null;
@@ -160,17 +263,18 @@ export async function atlas({ el, setTitle }) {
   async function ensure(S, onp) {
     if (S.mesh) return S;
     if (!S.loading) S.loading = (async () => {
-      let list, colorOf = null, mat;
+      let list, colorOf = null, mat, kind = null;
       if (S.src === 'body') {
         bodyLayers ||= await loadBody(onp);
         list = bodyLayers[S.layer]; mat = S.layer === 'skeleton' ? mats.bone : S.outer ? mats.muscleSup : mats.muscle;
+        kind = S.layer === 'skeleton' ? 'bone' : S.outer ? 'muscle' : 'deep';
       } else {
         const g = await loadGlb(`${A}${S.file}.glb`, onp);
         list = []; g.scene.traverse((o) => { if (o.isMesh) { const u = o.userData.name ? o.userData : o.parent?.userData || {}; list.push({ mesh: o, name: u.name || o.name }); } });
         colorOf = (n) => colorFor(S.id, n); mat = S.id === 'integumentary' ? mats.skin : mats.organ;
       }
-      const { geo, parts } = merge(list, colorOf);
-      S.mesh = new THREE.Mesh(geo, mat); S.mesh.userData.sys = S; S.parts = parts; S.mesh.visible = false; scene.add(S.mesh);
+      const { geo, parts } = merge(list, colorOf, kind);
+      S.mesh = new THREE.Mesh(geo, mat); S.mesh.userData.sys = S; S.parts = parts; S.mesh.visible = false; scene.add(S.mesh); need();
       return S;
     })();
     return S.loading;
@@ -183,6 +287,7 @@ export async function atlas({ el, setTitle }) {
     S.on = on; paintChip(S);
     if (on && !S.mesh) { S.busy = true; paintChip(S); try { await ensure(S); } catch (e) { S.on = false; toast('Model yuklanmadi. Internetni tekşiring.'); } S.busy = false; paintChip(S); }
     if (S.mesh) S.mesh.visible = S.on;
+    need();
     if (sel && sel.S === S && !on) select(null);
   }
   for (const S of sys.values()) {
@@ -192,7 +297,7 @@ export async function atlas({ el, setTitle }) {
   xray.addEventListener('input', () => {
     const v = xray.value / 100;
     for (const m of [mats.muscleSup]) { m.transparent = v < 1; m.opacity = Math.max(0.06, v); m.depthWrite = v >= 1; m.needsUpdate = true; }
-    mats.skin.opacity = 0.35 * Math.max(0.15, v); mats.skin.needsUpdate = true;
+    mats.skin.opacity = 0.35 * Math.max(0.15, v); mats.skin.needsUpdate = true; need();
   });
 
   // ---------- views ----------
@@ -209,7 +314,7 @@ export async function atlas({ el, setTitle }) {
     while (lo < hi) { const m = (lo + hi + 1) >> 1; if (P[m].start <= k) lo = m; else hi = m - 1; } return P[lo]; }
   function select(hit) {
     if (hiMesh) { scene.remove(hiMesh); hiMesh.geometry.dispose(); hiMesh = null; }
-    sel = hit; info.hidden = !hit;
+    sel = hit; info.hidden = !hit; need();
     if (!hit) return;
     const { S, part } = hit; const g = S.mesh.geometry;
     const hg = new THREE.BufferGeometry(); hg.setAttribute('position', g.attributes.position); hg.setAttribute('normal', g.attributes.normal);
@@ -240,7 +345,7 @@ export async function atlas({ el, setTitle }) {
   function showAllBtn() { allBtn.hidden = ![...sys.values()].some((x) => x.hidden.size) && !isolated; }
   function showAll() {
     for (const x of sys.values()) { if (x.hidden.size) { x.hidden.clear(); rebuildIndex(x); } if (x.mesh) x.mesh.visible = x.on; }
-    isolated = null; showAllBtn();
+    isolated = null; showAllBtn(); need();
   }
   function resetAll() { showAll(); select(null); setView(HOME.dir); }
 
@@ -287,19 +392,25 @@ export async function atlas({ el, setTitle }) {
   try {
     for (const S of sys.values()) if (S.on) await ensure(S, (e) => { if (e.total) small.textContent = `${Math.round((e.loaded / e.total) * 100)}%`; });
     for (const S of sys.values()) if (S.mesh) S.mesh.visible = !!S.on;
-    loading.classList.add('done');
+    need(); loading.classList.add('done');
   } catch (e) { loading.querySelector('b').textContent = 'Model yuklanmadi. Internetni tekşirib, sahifani yangilang.'; return; }
 
   // ---------- loop ----------
   let alive = true;
   function frame(now) {
-    if (!renderer.domElement.isConnected) { alive = false; ro.disconnect(); renderer.dispose(); pmrem.dispose(); return; }
+    if (!renderer.domElement.isConnected) { alive = false; ro.disconnect(); composer.dispose(); ao.dispose(); rt.dispose(); renderer.dispose(); pmrem.dispose(); return; }
     if (fly) {
       const t = Math.min(1, (now - fly.t0) / 650); const e = 1 - (1 - t) ** 3;
       controls.target.lerpVectors(fly.a.t, fly.b.t, e); camera.position.lerpVectors(fly.a.p, fly.b.p, e);
       if (t >= 1) fly = null;
+      need();
     }
-    controls.update(); renderer.render(scene, camera);
+    if (controls.update()) need();
+    if (dirty > 0) {
+      // weak GPUs: if frames keep coming slower than ~22 fps while moving, drop AO, then the supersampling
+      if (last && now - last < 250) { slow = slow * 0.9 + (now - last > 45 ? 0.1 : 0); if (slow > 0.88 && quality > 0) degrade(); }
+      last = now; dirty--; composer.render();
+    } else last = 0;
     if (alive) requestAnimationFrame(frame);
   }
   requestAnimationFrame(frame);
