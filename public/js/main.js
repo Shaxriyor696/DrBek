@@ -154,7 +154,7 @@ function shell(route) {
   const bottom = h('nav', { class: 'bottom-nav', 'aria-label': 'Pastki menyu' }, BOTTOM.map((n) => h('a', { href: n.href, 'aria-current': n.match.test(path) ? 'page' : null }, navIcon(n), h('span', {}, n.short))));
   const back = h('div', { class: 'drawer-back hidden', id: 'sb-back', onclick: () => toggleSidebar(false) });
   // floating AI mascot; hidden where the AI is already open (assistant, lesson side panel), where the page has its own (analytics) or would distract (tests, admin)
-  const fab = ['assistant', 'reader', 'admin', 'analytics'].includes(route.page) || route.fn === 'attempt' ? null : mascot(() => navigate('/assistant'));
+  const fab = ['assistant', 'reader', 'admin', 'analytics', 'atlas'].includes(route.page) || route.fn === 'attempt' ? null : mascot(() => navigate('/assistant'));
   const app = h('div', { class: `app${sbPref() ? ` sb-${sbPref()}` : ''}` }, sidebar, back, h('div', { class: 'main' }, topbar, h('div', { style: { padding: '0 28px' }, class: 'verify-wrap' }, verify), main), bottom, fab);
   return { app, main };
 }

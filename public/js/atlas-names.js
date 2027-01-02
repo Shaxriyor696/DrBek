@@ -103,6 +103,89 @@ const SEG = { apical: 'çöqqi', posterior: 'orqa', anterior: 'oldingi', lateral
   'superior lingular': 'yuqori tilça', 'inferior lingular': 'pastki tilça', 'anterior basal': 'oldingi bazal', 'medial basal': 'medial bazal', 'lateral basal': 'lateral bazal', 'posterior basal': 'orqa bazal' };
 const cap = (s) => s.charAt(0).toUpperCase() + s.slice(1);
 
+// more muscles (Uzbek textbook names)
+Object.assign(D, Object.fromEntries(Object.entries({
+  'abductor digiti minimi': 'jimjiloqni uzoqlaştiruvçi muşak', 'flexor digiti minimi brevis': 'jimjiloqni bukuvçi kalta muşak', 'abductor hallucis': 'bosh barmoqni uzoqlaştiruvçi muşak',
+  'abductor pollicis brevis': 'bosh barmoqni uzoqlaştiruvçi kalta muşak', 'abductor pollicis longus': 'bosh barmoqni uzoqlaştiruvçi uzun muşak', 'adductor pollicis': 'bosh barmoqni yaqinlaştiruvçi muşak',
+  'anconeus': 'tirsak muşagi', 'depressor anguli oris': 'oğiz burçagini tuşiruvçi muşak', 'depressor labii inferioris': 'pastki labni tuşiruvçi muşak',
+  'extensor carpi radialis brevis': 'bilakning kalta bilak tomon yozuvçisi', 'extensor carpi radialis longus': 'bilakning uzun bilak tomon yozuvçisi', 'extensor carpi ulnaris': 'bilakning tirsak tomon yozuvçisi',
+  'extensor digiti minimi': 'jimjiloqni yozuvçi muşak', 'extensor digitorum': 'barmoqlarni yozuvçi muşak', 'extensor digitorum longus': 'barmoqlarni yozuvçi uzun muşak', 'extensor digitorum brevis': 'barmoqlarni yozuvçi kalta muşak',
+  'extensor hallucis longus': 'bosh barmoqni yozuvçi uzun muşak', 'extensor pollicis longus': 'bosh barmoqni yozuvçi uzun muşak', 'extensor pollicis brevis': 'bosh barmoqni yozuvçi kalta muşak', 'extensor indicis': 'körsatkiç barmoqni yozuvçi muşak',
+  'flexor carpi radialis': 'bilakning bilak tomon bukuvçisi', 'flexor carpi ulnaris': 'bilakning tirsak tomon bukuvçisi', 'flexor digitorum superficialis': 'barmoqlarning yuza bukuvçisi', 'flexor digitorum profundus': 'barmoqlarning çuqur bukuvçisi',
+  'flexor digitorum longus': 'barmoqlarni bukuvçi uzun muşak', 'flexor digitorum brevis': 'barmoqlarni bukuvçi kalta muşak', 'flexor hallucis longus': 'bosh barmoqni bukuvçi uzun muşak', 'flexor hallucis brevis': 'bosh barmoqni bukuvçi kalta muşak',
+  'flexor pollicis longus': 'bosh barmoqni bukuvçi uzun muşak', 'flexor pollicis brevis': 'bosh barmoqni bukuvçi kalta muşak', 'opponens pollicis': 'bosh barmoqni qarşi qöyuvçi muşak', 'opponens digiti minimi': 'jimjiloqni qarşi qöyuvçi muşak',
+  'palmaris longus': 'uzun kaft muşagi', 'palmaris brevis': 'kalta kaft muşagi', 'pronator teres': 'yumaloq pronator', 'pronator quadratus': 'kvadrat pronator', 'supinator': 'supinator muşak',
+  'fibularis longus': 'uzun kiçik boldir muşagi', 'fibularis brevis': 'kalta kiçik boldir muşagi', 'fibularis tertius': 'uçinçi kiçik boldir muşagi', 'tibialis posterior': 'katta boldir orqa muşagi', 'plantaris': 'tovon muşagi', 'popliteus': 'taqim muşagi',
+  'gemellus superior': 'yuqori egizak muşak', 'gemellus inferior': 'pastki egizak muşak', 'obturator internus': 'içki yopqiç muşak', 'obturator externus': 'taşqi yopqiç muşak', 'quadratus femoris': 'sonning kvadrat muşagi', 'piriformis': 'noksimon muşak',
+  'adductor minimus': 'eng kiçik yaqinlaştiruvçi muşak', 'iliacus': 'yonboş muşagi', 'psoas major': 'katta bel muşagi', 'psoas minor': 'kiçik bel muşagi', 'tensor fasciae latae': 'sonning keng fastsiyasini taranglovçi muşak',
+  'iliocostalis cervicis': 'böyinning yonboş-qovurğa muşagi', 'iliocostalis thoracis': 'kökrakning yonboş-qovurğa muşagi', 'iliocostalis lumborum': 'belning yonboş-qovurğa muşagi',
+  'longissimus capitis': 'boşning eng uzun muşagi', 'longissimus cervicis': 'böyinning eng uzun muşagi', 'longissimus thoracis': 'kökrakning eng uzun muşagi',
+  'multifidus cervicis': 'böyinning köp bölimli muşagi', 'multifidus thoracis': 'kökrakning köp bölimli muşagi', 'multifidus lumborum': 'belning köp bölimli muşagi', 'rotatores': 'aylantiruvçi muşaklar',
+  'semispinalis capitis': 'boşning yarim qirrali muşagi', 'semispinalis cervicis': 'böyinning yarim qirrali muşagi', 'semispinalis thoracis': 'kökrakning yarim qirrali muşagi', 'spinalis thoracis': 'kökrakning qirrali muşagi',
+  'splenius capitis': 'boşning tasmasimon muşagi', 'splenius cervicis': 'böyinning tasmasimon muşagi', 'obliquus capitis superior': 'boşning yuqori qiya muşagi', 'obliquus capitis inferior': 'boşning pastki qiya muşagi',
+  'rectus capitis posterior major': 'boşning katta orqa töğri muşagi', 'rectus capitis posterior minor': 'boşning kiçik orqa töğri muşagi', 'corrugator supercilii': 'qoşni çimiruvçi muşak', 'procerus': 'burun ildizi muşagi',
+  'risorius': 'kulgi muşagi', 'mentalis': 'iyak muşagi', 'nasalis': 'burun muşagi', 'zygomaticus major': 'katta yonoq muşagi', 'zygomaticus minor': 'kiçik yonoq muşagi', 'levator labii superioris': 'yuqori labni kötaruvçi muşak',
+  'levator palpebrae superioris': 'yuqori qovoqni kötaruvçi muşak', 'medial pterygoid': 'medial qanotsimon muşak', 'lateral pterygoid': 'lateral qanotsimon muşak', 'scalenus anterior': 'old narvonsimon muşak', 'scalenus medius': 'örta narvonsimon muşak', 'scalenus posterior': 'orqa narvonsimon muşak',
+  'serratus anterior': 'old tişsimon muşak', 'serratus posterior superior': 'yuqori orqa tişsimon muşak', 'serratus posterior inferior': 'pastki orqa tişsimon muşak', 'subclavius': 'ömrov osti muşagi', 'supraspinatus': 'qirra usti muşagi', 'infraspinatus': 'qirra osti muşagi',
+  'teres major': 'katta yumaloq muşak', 'teres minor': 'kiçik yumaloq muşak', 'omohyoid': 'kurak-til osti muşagi', 'sternohyoid': 'töş-til osti muşagi', 'sternothyroid': 'töş-qalqonsimon muşak', 'thyrohyoid': 'qalqon-til osti muşagi', 'stylohyoid': 'bigizsimon-til osti muşagi',
+  'lumbricals': 'çuvalçangsimon muşaklar', 'lumbrical': 'çuvalçangsimon muşak', 'dorsal interossei': 'orqa suyaklararo muşaklar', 'palmar interossei': 'kaft suyaklararo muşaklar', 'external intercostal muscle': 'taşqi qovurğalararo muşak', 'internal intercostal muscle': 'içki qovurğalararo muşak',
+  'flexor retinaculum of wrist': 'bilak bukuvçilar tutqiçi', 'extensor retinaculum of wrist': 'bilak yozuvçilar tutqiçi', 'posterior layer of thoracolumbar fascia': 'kökrak-bel fastsiyasining orqa varağı', 'iliotibial tract': 'yonboş-katta boldir tutami',
+  'levator ani': 'orqa çiqaruv teşigini kötaruvçi muşak', 'sphincter ani externus': 'orqa çiqaruv teşigining taşqi sfinkteri',
+}).filter(([k]) => !D[k])));
+// single words for composed vessel / nerve / brain names: adjectives keep the English order, the noun takes the possessive
+const W = { anterior: 'old', posterior: 'orqa', superior: 'yuqori', inferior: 'pastki', lateral: 'lateral', medial: 'medial', middle: 'örta', deep: 'çuqur', superficial: 'yuzaki', common: 'umumiy',
+  internal: 'içki', external: 'taşqi', proper: 'xususiy', dorsal: 'orqa', palmar: 'kaft', plantar: 'oyoq tagi', digital: 'barmoq', descending: 'tuşuvçi', ascending: 'kötariluvçi', transverse: 'köndalang',
+  recurrent: 'qaytuvçi', circumflex: 'aylanma', perforating: 'teşib ötuvçi', communicating: 'qöşuvçi', collateral: 'kollateral', accessory: 'qöşimça', great: 'katta', greater: 'katta', small: 'kiçik', lesser: 'kiçik',
+  long: 'uzun', short: 'kalta', marginal: 'çekka', central: 'markaziy', interventricular: 'qorinçalararo', coronary: 'toj', cerebral: 'miya', cerebellar: 'miyaça', femoral: 'son', brachial: 'yelka', radial: 'bilak',
+  ulnar: 'tirsak', tibial: 'katta boldir', fibular: 'kiçik boldir', peroneal: 'kiçik boldir', popliteal: 'taqim', axillary: 'qöltiq osti', subclavian: 'ömrov osti', carotid: 'uyqu', vertebral: 'umurtqa', basilar: 'asosiy',
+  temporal: 'çakka', frontal: 'peşona', parietal: 'tepa', occipital: 'ensa', facial: 'yuz', lingual: 'til', labial: 'lab', nasal: 'burun', ophthalmic: 'köz', orbital: 'köz kosasi', maxillary: 'yuqori jağ', mandibular: 'pastki jağ',
+  mental: 'iyak', buccal: 'lunj', auricular: 'quloq', thyroid: 'qalqonsimon bez', renal: 'buyrak', suprarenal: 'buyrak usti', hepatic: 'jigar', gastric: 'oşqozon', splenic: 'taloq', pancreatic: 'oşqozon osti bezi',
+  mesenteric: 'tutqiç', colic: 'çambar içak', ileocolic: 'yonboş-çambar içak', iliac: 'yonboş', gluteal: 'dumba', obturator: 'yopqiç', pudendal: 'uyat', epigastric: 'qorin usti', intercostal: 'qovurğalararo',
+  subcostal: 'qovurğa osti', lumbar: 'bel', sacral: 'dumğaza', phrenic: 'diafragma', pericardial: 'perikard', bronchial: 'bronx', esophageal: 'qizilöngaç', oesophageal: 'qizilöngaç', pulmonary: 'öpka', jugular: 'böyinturuq',
+  saphenous: 'teri osti', azygos: 'toq', hemiazygos: 'yarim toq', portal: 'darvoza', cubital: 'tirsak', antebrachial: 'bilak', metacarpal: 'kaft', metatarsal: 'oyoq kafti', carpal: 'kaft usti', tarsal: 'oyoq kafti usti',
+  genicular: 'tizza', spinal: 'orqa miya', cervical: 'böyin', thoracic: 'kökrak', abdominal: 'qorin', pectoral: 'kökrak', scapular: 'kurak', suprascapular: 'kurak usti', subscapular: 'kurak osti', thoracodorsal: 'kökrak-orqa',
+  acromial: 'akromial', humeral: 'yelka', interosseous: 'suyaklararo', musculocutaneous: 'muşak-teri', cutaneous: 'teri', median: 'örta', optic: 'körish', oculomotor: 'köz harakatlantiruvçi', trochlear: 'ğaltak',
+  trigeminal: 'uç şoxli', abducens: 'uzoqlaştiruvçi', vestibulocochlear: 'dahliz-çiğanoq', glossopharyngeal: 'til-halqum', vagus: 'adaşgan', hypoglossal: 'til osti', olfactory: 'hid biliş', lacrimal: 'köz yoşi',
+  alveolar: 'alveolyar', meningeal: 'miya pardasi', choroidal: 'tomirli parda', ciliary: 'kiprikli', retinal: 'tör parda', tympanic: 'noğora', laryngeal: 'hiqildoq', pharyngeal: 'halqum', palatine: 'tanglay',
+  sublingual: 'til osti', submental: 'iyak osti', thymic: 'ayrisimon bez', testicular: 'moyak', ureteric: 'siydik nayi', rectal: 'töğri içak', sigmoid: 'sigmasimon', cecal: 'körçak', gastroepiploic: 'oşqozon-çarvi',
+  gastroduodenal: 'oşqozon-ön ikki barmoqli içak', celiac: 'qorin', segmental: 'segmentar', basal: 'bazal', apical: 'çöqqi', lingular: 'tilçasimon', apicoposterior: 'çöqqi-orqa', anterolateral: 'old-lateral',
+  anteromedial: 'old-medial', posterolateral: 'orqa-lateral', posteromedial: 'orqa-medial', diagonal: 'diagonal', septal: 'töşiq', ventricular: 'qorinça', atrial: 'bölmaça', supratrochlear: 'ğaltak usti', infratrochlear: 'ğaltak osti',
+  supraorbital: 'köz kosasi usti', infraorbital: 'köz kosasi osti', angular: 'burçak', precentral: 'markaz oldi', postcentral: 'markaz orqa', supramarginal: 'çekka usti', cingulate: 'belboğ', fusiform: 'duksimon',
+  parahippocampal: 'gippokamp yoni', insular: 'orol', paracentral: 'markaz yoni', calcarine: 'pix', orbitofrontal: 'köz kosasi-peşona', straight: 'töğri', sagittal: 'sagittal', cavernous: 'ğorsimon', petrosal: 'toşsimon',
+  sigmoidal: 'sigmasimon', emissary: 'çiqaruvçi', diploic: 'diploe', retromandibular: 'jağ orqa', brachiocephalic: 'yelka-boş', thyrocervical: 'qalqon-böyin', costocervical: 'qovurğa-böyin', vesical: 'qovuq',
+  uterine: 'baçadon', ovarian: 'tuxumdon', penile: 'jinsiy olat', inguinal: 'çov', umbilical: 'kindik', splanchnic: 'içki a’zolar', sympathetic: 'simpatik', greater_: '',
+  first: 'I', second: 'II', third: 'III', fourth: 'IV', fifth: 'V', sixth: 'VI', seventh: 'VII', eighth: 'VIII', ninth: 'IX', tenth: 'X', eleventh: 'XI', twelfth: 'XII' };
+const NOUN = { artery: 'arteriyasi', arteries: 'arteriyalari', vein: 'venasi', veins: 'venalari', nerve: 'nervi', nerves: 'nervlari', trunk: 'stvoli', arch: 'ravoği', plexus: 'çigali', ganglion: 'tuguni',
+  sinus: 'sinusi', gyrus: 'puştasi', sulcus: 'egati', nucleus: 'yadrosi', lobe: 'böligi', lobule: 'bölakçasi', network: 'töri', tributary: 'irmoği', branch: 'tarmoği', branches: 'tarmoqlari' };
+const words = (txt) => { const out = []; for (const w of txt.toLowerCase().split(/\s+/)) { if (!w) continue; const u = W[w]; if (u === undefined || u === '') return ''; out.push(u); } return out.join(' '); };
+function compose(low) {
+  let m;
+  // "<adjectives> head|part|belly of <muscle>" → "<muscle>ning <adj> boşi|qismi|qorinçasi"
+  if ((m = low.match(/^(.+?) (head|part|belly) of (.+)$/))) {
+    const a = HP[m[1]] || words(m[1]); const inner = D[m[3]] || compose(m[3]);
+    if (a && inner) return `${inner}ning ${a} ${{ head: 'boşi', part: 'qismi', belly: 'qorinçasi' }[m[2]]}`;
+  }
+  // "<adjectives> branch(es) of <vessel|nerve>"
+  if ((m = low.match(/^(.+?) (branch|branches) of (.+)$/))) {
+    const a = words(m[1]); const inner = D[m[3]] || compose(m[3]);
+    if (a && inner) return `${inner}ning ${a} ${NOUN[m[2]]}`;
+  }
+  // "trunk|tributary|branch of <vessel>" and "artery|vein|nerve of <place>"
+  if ((m = low.match(/^(trunk|tributary|branch|branches) of (.+)$/))) { const inner = D[m[2]] || compose(m[2]); if (inner) return `${inner}ning ${NOUN[m[1]]}`; }
+  if ((m = low.match(/^(artery|vein|nerve) of (.+)$/))) { const inner = D[m[2]] || compose(m[2]) || words(m[2]); if (inner) return `${inner} ${NOUN[m[1]]}`; }
+  // "<muscle> of hand|foot|wrist"
+  if ((m = low.match(/^(.+) of (hand|foot|wrist|forearm|leg)$/)) && (D[m[1]] || compose(m[1]))) return `${D[m[1]] || compose(m[1])} (${{ hand: 'qöl', foot: 'oyoq', wrist: 'bilak', forearm: 'bilak', leg: 'boldir' }[m[2]]})`;
+  // "<adjectives> artery|vein|nerve|…"
+  if ((m = low.match(/^(.+) (artery|arteries|vein|veins|nerve|nerves|trunk|arch|plexus|ganglion|sinus|gyrus|sulcus|nucleus|lobe|lobule|network|tributary)$/))) {
+    const a = words(m[1]); if (a) return `${a} ${NOUN[m[2]]}`;
+  }
+  return '';
+}
+const HP = { long: 'uzun', short: 'kalta', lateral: 'lateral', medial: 'medial', humeral: 'yelka', ulnar: 'tirsak', radial: 'bilak', clavicular: 'ömrov', sternocostal: 'töş-qovurğa', abdominal: 'qorin',
+  acromial: 'akromial', spinal: 'kurak qirrasi', descending: 'tuşuvçi', ascending: 'kötariluvçi', transverse: 'köndalang', oblique: 'qiya', deep: 'çuqur', superficial: 'yuza', superior: 'yuqori', inferior: 'pastki',
+  'humeroulnar': 'yelka-tirsak', 'inferior head of lateral': '', sternal: 'töş', 'superior head of lateral': '' };
+
+
 export function uzName(en) {
   if (!en) return '';
   let n = en.trim().replace(/\s*\(2\)$/, '');
@@ -131,6 +214,7 @@ export function uzName(en) {
   if (!uz && /canine/.test(low)) uz = 'qoziq tiş';
   if (!uz && /premolar/.test(low)) uz = 'kiçik oziq tiş';
   if (!uz && /molar/.test(low)) uz = 'katta oziq tiş';
+  if (!uz) uz = compose(low);
   if (!uz) return '';
   return side ? `${side} ${uz}` : cap(uz);
 }

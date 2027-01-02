@@ -93,5 +93,7 @@ export async function assistant({ el, query, state }) {
   }
   mount(el, h('div', { class: 'ai-layout' }, listBox, chatBox, srcBox));
   openChat();
+  // a question handed over by another page (e.g. the 3D atlas: "tell me about this part") starts a new chat
+  if (query.ask && !current) chat.ask({ text: String(query.ask).slice(0, 1500) });
   return () => chat?.stop();
 }
